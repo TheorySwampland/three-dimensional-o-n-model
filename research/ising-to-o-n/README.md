@@ -14,6 +14,8 @@
 
 [平移不变 Gibbs 态](work/continuity/face.md)在任意有限 $N\ge2$ 的齐次正场中唯一。在零场，沿给定方向达到最大磁化的态唯一，故最大磁化为零时全部平移不变态相同。证明用[随机仿射权](work/os/vector/activate.md)识别余维二投影，再用[平稳随机耦合中的双流](work/continuity/environment.md)识别剩下的圆周。若 $\beta_*$ 仍有正磁化，[无对数体压强界](work/continuity/join.md)及[纯态路径](work/os/vector/branch.md)迫使高温侧端点态的红外极限为非退化高斯自由场，且全闭球的磁化向量均由同温度纯态实现。仍需排除这一可能性。
 
+**三分量已接回固定温度的自由态。** [稀疏改动](work/continuity/anneal.md)给出三维最近邻 $O(3)$ 各温度下全体平移遍历 Gibbs 态磁化长度相同，且此长度随温度连续。特别地，在 $\beta_*$ 没有正磁化，普通自由盒、周期盒和高温侧的极限相同。证明先由[振幅与球谐](work/embedding/association/harmonic.md)排除[纵向长波](work/embedding/association/longitudinal.md)，再用[随机激活](work/continuity/activation.md)与[淬火压强延拓](work/embedding/quenched.md)区分磁化长度。这尚未排除临界自旋涨落为高斯。
+
 ## 当前首选问题
 
 在边长 $n=2^k$ 的周期立方体，给每条边取整数净流 $I_e$，权重为各边修正 Bessel 函数 $I_{|I_e|}(\beta_\chi)$ 的乘积，各点守恒。$W_n$ 是一个方向上穿过任一完整截面的总净流。**证明 $\inf_{k\ge2}\Pr(W_{2^k}=0)>0$。** 这是尚未得到的估计。也可只攻[同一温度的中性剩余力](work/large-charge/slab.md)上界 $\Pi_n=O(n^{-3})$，其余前提已满足。
@@ -28,6 +30,6 @@
 
 * **非高斯性。** 上述任一条件经[联合压强](work/continuity/pressure.md)推出[正场判据](work/lee/volume.md)，排除所有二点非接触的高斯子列。另可攻[双层压力](work/dimer-hit/subtraction.md)或[镜面标记](work/sector/README.md)。
 * **唯一性与共形性。** [热迹与平面信息](work/ising-ii/thermal.md)接[整层 Markov 性](work/ising-ii/plane.md)和[外部信息](work/ising-ii/rate.md)。任意混号场的同图比较在[横向](work/ising-ii/background.md)及[纵向](work/continuity/longitudinal.md)均有反例。
-* **应力与 Ward。** [一次内部旋转流](work/ising-iii/current.md)及[平移荷](work/ward/charge.md)无需共形假设。[局域双自旋与接触推导](work/ising-iii/README.md)仍需磁场共形极限、径向谱控制和正的自旋二读数。[强竖向的各向异性临界线](work/ising-iii/plateau/README.md)上已有单轴平移通量。
+* **应力与 Ward。** [一次内部旋转流](work/ising-iii/current.md)及[平移荷](work/ward/charge.md)无需共形假设。对各有限 $N\ge2$ 的高温侧端点有[法向角流下界](work/ward/peak.md) $R^{-4-o(1)}$。[局域双自旋与接触推导](work/ising-iii/README.md)仍需磁场共形极限、径向谱控制和正的自旋二读数。[强竖向的各向异性临界线](work/ising-iii/plateau/README.md)上已有单轴平移通量。
 
 各页区分 $G_{xy}=\langle s_x\cdot s_y\rangle$ 与单分量核 $G_{xy}/N$。另见三、四分量的[高温侧端点](work/os/vector/endpoint.md)和[树上单泡定理](work/sector/tree.md)。

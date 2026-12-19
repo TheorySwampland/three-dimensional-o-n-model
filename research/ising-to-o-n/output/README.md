@@ -202,3 +202,7 @@ $$
                     \exp(-C\sqrt{\log R\log\log R}) .
 $$
 在临界自由 XY，右端可在一组[有正下密度的二进尺度](../work/ward/density.md)上取为 $c R^{-4}$。这里没有对磁场高斯性或临界指数作先验假设。对实非零光滑紧支 $\xi$，真空整数流单缝 $\sum_{z\in\mathbb Z^2}\xi(z/R)I_1(0,z)$ 的[方差至少为 $c_\xi\log R$](../work/ward/trace.md)。这与周期绕数不同，也不妨碍沿法向再平均。对后者，[六个厚面窗](../work/dimer-color/pressure.md)给出了由每个固定实参数的真空指数矩一致有界推出四阶缺口的判据，指数矩输入仍缺。
+
+## 三分量的磁化长度与固定端点
+
+对 $N=3$，从[量子位的实稳定性](../work/os/vector/qubit.md)和[每个正磁化可逼近纯态的纵向零振幅](../work/embedding/association/longitudinal.md)，经[稀疏激活方差](../work/continuity/activation.md)、[退火压强的一阶项](../work/continuity/anneal.md)和[淬火压强延拓](../work/embedding/quenched.md)，得到同温度全部平移遍历 Gibbs 态有同一磁化长度。该长度连续，$\beta_*$ 处为零。固定此温度时的一般自由盒无需选择移动根，远离边缘即可，总有与高温侧相同的临界极限。该态的非零场论重构仍取子列。对 $N=4$，纵向零振幅及场与激活强度之比充分大时的退火一阶式也成立，这里使用的复场延拓只覆盖三分量。
