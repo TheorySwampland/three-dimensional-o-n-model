@@ -121,3 +121,17 @@ $$
 * [自由薄层](../work/embedding/association/slab.md)给 $\beta\le\beta_m$ 时任意固定厚度的横向指数衰减，允许相关长度为厚度的高次幂。[无接触读数和 Wolff 簇](../work/os/disintegration.md)在曲率一致有界时把全部接触质量解释成独立的白噪声。
 * [分段折返](../work/sector/slab.md)、[消圈后的匹配](../work/loop/contact.md)和[有向吸收概率](../work/loop/absorption.md)提供带荷穿越的局部估计。[开迹占用](../work/lee/density.md)和[逐路删谱](../work/dimer-color/spectrum.md)分别从双层压强和匹配零点控制多荷状态。尚缺足够大的相遇损失。
 * [三、四分量的重叠压强](../work/dimer-hit/vector.md)以及[两个横向颜色](../work/dimer-hit/transverse.md)用振幅分组检验多分量迁移。平面信息及接触的不同目标见[唯一性路线](../work/ising-ii/README.md)和[平面自旋二判据](../work/ising-iii/plane.md)。
+
+## 任意块混合与纯态涨落
+
+[有限块标量](../work/continuity/block.md)与[任意块最大相关](../work/continuity/maximal.md)只用平移混合、立方对称以及坐标、面对角反射正性。在三维，半径 $r,s$ 两个立方体的中心距离 $D\ge4(1+\max(r,s))$ 时，全部平方可积函数的最大相关至多 $C\sqrt{(1+r)(1+s)}/D$。同样得到单块至远半空间的平方根衰减。这里没有给定第三组观测，亦未以此控制全部外部联合信息。
+
+[齐向态](../work/continuity/spin-wave.md)在任一固定逆温度先减去磁化再按 $R^{-5/2}$ 定标，纵横分量沿全部尺度趋于独立的、允许退化的高斯自由场。其证明结合[牛顿协方差的四点检验](../work/continuity/free.md)与[有符号背景行列式](../work/walsh/finite/pencil.md)。有序相 $m>0$ 时横向振幅满足 $\rho A_T\ge m^2$，[纵向振幅](../work/continuity/long-wave.md)在几乎每个有序逆温度为零。未排除例外温度。
+
+[相对角信息与 Hellinger 亲和](../work/continuity/overlap.md)把临界热迹问题等价为周期体积相隔半周期两层自旋的互信息有界。也可只测一个额外的整体转角携带的信息。在有序相，该角信息为 $\tfrac12\log n+O(1)$。
+
+## 平板、路径与平移通量
+
+* [端层碰撞](../work/ising-ii/force.md)、[热核积分](../work/ising-i/heat.md)和[相同标签回返](../work/ising-i/return.md)分别解释中性力与两端压强。[弱场替代](../work/ising-ii/weak.md)、[分片接线](../work/walsh/finite/block.md)及[逐端口释放](../work/embedding/release.md)减小所需的边界强度或连线范围。
+* [电荷切缝](../work/dimer-color/diagram/seam.md)给整缝 $1/R$ 量级的无对数扰动窗口。[路由损失](../work/loop/loss.md)将累计代价联系到吸收概率的分散，[随机标记](../work/sector/gate.md)利用多次共访。[横向质量](../work/lee/marginal.md)与[跨截面一荷投影](../work/lee/cylinder.md)给出部分幂次增益。
+* [强竖向临界 XY](../work/ising-iii/plateau/README.md)在竖耦合 $v\ge8/5$ 时有一个轴的局域转移生成元和分离磁窗上的闭面平移公式。这没有包括各向同性临界模型。[回到 Ising](../work/ising-iii/plateau/flow.md)则在所有各向同性正逆温度给出转移对数的算子范数局域性。另见[无磁荷自旋二](../work/ward/README.md)的条件排除与[平面局域性](../work/ising-iii/lift.md)。

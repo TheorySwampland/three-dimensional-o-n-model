@@ -16,10 +16,12 @@
 
 [大电荷能隙](work/large-charge/proof.md)给出偏离估计所必需的温度与接缝窗口。可在[折返公式](work/large-charge/return.md)中对两条活动迹选择探索次序。已由电荷压强积分得[周期压强下界的尺度分布](work/continuity/scale.md#无条件的对数平均)。
 
+[两层自旋与相对角信息](work/continuity/overlap.md)给出同一个判据的观测版本。均匀随机转动第二层，已知相隔半周期的两层自旋后，对转角得到的互信息是否有界。无条件的[任意块最大相关界](work/continuity/maximal.md)已适用于全格自由态，但没有直接给出周期两层的信息上界。
+
 ## 推进方向
 
 * **非高斯性。** 上述任一条件经[联合压强](work/continuity/pressure.md)推出[正场判据](work/lee/volume.md)，排除所有二点非接触的高斯子列。另可攻[双层压力](work/dimer-hit/subtraction.md)或[镜面标记](work/sector/README.md)。
 * **唯一性与共形性。** [热迹与平面信息](work/ising-ii/thermal.md)接[整层 Markov 性](work/ising-ii/plane.md)和[外部信息](work/ising-ii/rate.md)。任意混号场的同图比较在[横向](work/ising-ii/background.md)及[纵向](work/continuity/longitudinal.md)均有反例。
-* **应力与 Ward。** [一次内部旋转流](work/ising-iii/current.md)及[平移荷](work/ward/charge.md)无需共形假设。[局域双自旋与接触推导](work/ising-iii/README.md)仍需磁场共形极限、径向谱控制和正的自旋二读数。
+* **应力与 Ward。** [一次内部旋转流](work/ising-iii/current.md)及[平移荷](work/ward/charge.md)无需共形假设。[局域双自旋与接触推导](work/ising-iii/README.md)仍需磁场共形极限、径向谱控制和正的自旋二读数。[强竖向的各向异性临界线](work/ising-iii/plateau/README.md)上已有单轴平移通量。
 
 各页区分 $G_{xy}=\langle s_x\cdot s_y\rangle$ 与单分量核 $G_{xy}/N$。一般 $N$ 的选择与适用范围见[高温侧端点](work/os/vector/endpoint.md)和[树上单泡定理](work/sector/tree.md)。
