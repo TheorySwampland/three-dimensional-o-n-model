@@ -212,7 +212,7 @@ $$
  \le C_k\big[p^{(k-4)/2}\delta^2+e^{-p/2}\big].
 $$
 
-与 (9) 相加，取 $p=4\log(e/\delta)$；若 $\delta=0$ 则令 $p\to\infty$。由此得到 (2)。
+与 (9) 相加，取 $p=4\log(e/\delta)$。若 $\delta=0$ 则令 $p\to\infty$。由此得到 (2)。
 
 ## 对临界场的含义
 
