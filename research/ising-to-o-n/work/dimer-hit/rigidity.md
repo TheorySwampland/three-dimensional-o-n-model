@@ -105,3 +105,61 @@ $$
 ## 定量检验的范围
 
 若沿一列定标有某个非负非零窗 $f$ 的归一化四阶亏损趋零，则该列上任何具有上述端点性质且该窗方差非零的极限都满足本定理。反之若给定定标下所有非零极限均非高斯且该窗方差有正下界、场律和矩具有上述共同紧性，则该窗有严格正的一致归一化亏损下界。这仍未在三维临界态证明亏损确实离开零。
+
+## 有限图上的严格下界
+
+取单点指示 $\mathbf e_i$，用[钉住单点](pin.md#单点条件均值和剩余项)的条件二点式。在 $s_i=e_1$ 下记两点的纵向中心化协方差为 $L^i$，横向二点为 $T^i$，第一轴均值为 $m_a=N G_{ai}$。积分回 $s_i$ 的方向，得到
+$$
+ N(N+2)W_{ai|bi}
+ =g_{ab}-N T^i_{ab}=m_a m_b+L^i_{ab}-T^i_{ab}
+ \le N^2 G_{ai}G_{bi}.
+$$
+这里 $a,b$ 可为顶点或任意非负涂抹。于是
+$$
+ U(ai|bi)\ge\frac2{N+2}G_{ai}G_{bi}.
+$$
+又由 $D(ff;ij)=D(ij;ff)\ge0$，给 $g$ 的两槽只保留相同标签得到
+$$
+ \boxed{
+ d(f,g)\ge\sum_i g_i^2 d(f,\mathbf e_i)
+ \ge \frac2{N+2}\sum_i g_i^2 G_{fi}^2
+ \ge \frac{2G_{fg}^2}{(N+2)|\operatorname{supp}g|}.
+ }
+ \tag{3a}
+$$
+$f,g$ 可换位。特别 $\operatorname{Var}X(f)=1$ 时 $d(f)\ge 2/[(N+2)|\operatorname{supp}f|]$。这是独立点、同权测试可达到的常数。还有逐组版本。任意非负分解 $f=\sum_\alpha f_\alpha$、$g=\sum_\beta g_\beta$ 都满足
+$$
+ d(f,g)\ge\sum_{\alpha,\beta}d(f_\alpha,g_\beta).
+$$
+先对 $D(ff;gg)$ 的前两槽保留同组项，再对每个保留项交换两对，重复一次即可。该式是下界，不能据此排除随着窗增大归一化亏损趋零。
+
+## 三条同窗腿的增强
+
+还有一个能读出局部磁化响应三次幂的下界。给定 $f\ge0$，记 $h_i=G_{fi}$，$r_i=U(ff|fi)$。则
+$$
+ \boxed{
+ r_i\ge\frac{2N}{N+2}h_i^3,\qquad
+ d(f)\ge\frac{2N}{N+2}\sum_i f_i h_i^3
+ \ge\frac{2N}{N+2}\frac{G_{ff}^3}{(\sum_i f_i)^2}.
+ }                                                                    \tag{4}
+$$
+最后一式取 $f\ne0$。这是 (3a) 之外的另一种加权下界。
+
+确实，$D(fi;\cdot,\cdot)$ 半正定，而且
+$$
+ D(fi;ff)=2r_i,\qquad
+ D(fi;ii)=\frac{4h_i}{N(N+2)} .
+$$
+第二式用 $W_{fi|ii}=h_i/(N+2)$，由给定单点方向的条件均值及球面四矩即得。另一方面，因 $|s_i|=1$，
+$$
+ G_{ff}=N W_{ff|ii}+2W_{fi|fi}.
+$$
+所以
+$$
+ D(fi;fi)=U(ff|ii)+U(fi|fi)
+ =h_i^2-\frac{N-2}{N} W_{fi|fi}
+ \ge\frac4{N+2}h_i^2 ,
+$$
+使用上一节钉住 $i$ 的估计。对两列 $f,i$ 作 Cauchy–Schwarz 得首式，包括 $h_i=0$ 时的非负性。乘 $f_i$ 求和，再用三次幂的凸性得到 (4)。
+
+例如方窗有 $n$ 个点，取指标 $f$，记 $\chi=G_{ff}/n$ 为窗平均的单分量磁化率。则 $d(f)/G_{ff}^2\ge 2N\chi/((N+2)n)$，无需平移不变性。此式可配合[温度微分界](thermal.md)使用。它仍可随临界窗趋于零。
