@@ -131,3 +131,44 @@ $$
 $$
 
 先沿该列令 $n\to\infty$，再令 $L_*\to\infty$，得矛盾。这个推论使用的好尺度条件比要求正密度弱，但结论也只排除正的极限刚度。
+
+## 严格低于磁化阈值时的绝对可和性
+
+对 $0<\beta<\beta_m$，还有全部分量、所有方向的同一估计
+
+$$
+ \boxed{\qquad
+ \sum_{j\ge0}2^{3j}\sup_{|x|_\infty\ge2^j,\,i,l}
+          |K_{il}(x)|
+ \le C\big(1+(\beta_m-\beta)^{-1}\big).
+ \qquad}                                                                \tag{5}
+$$
+
+记
+$D(R)=\sup_{|x|_\infty\ge R,\,i}|K_{ii}(x)|$，
+$S(R)=\sup_{|x|_\infty\ge R,\,i,l}|K_{il}(x)|$。
+在相距 $R$ 以上的两个边中点之间，垂直于最大分离坐标选靠近中垂面的一个反射面。两个自镜像配对都保持原边方向或反转方向，且距离至少 $R-O(1)$。由反射 Cauchy–Schwarz，对充分大 $R$ 有 $S(R)\le D(R/2)$。跨分量总和因此只须处理对角项。
+
+对 $R\le |x|_\infty<2R$，在 $x$ 的 $4\epsilon R$ 邻域按[差分正则化](decay.md#空间正则化)，一步差至多为 $C R^{-1}S(cR)$，这里直接使用该处谱估计的两个自镜像项，$c>0$ 固定。沿第 $i$ 坐标向远离其零面的方向移动 $\lceil2\epsilon R\rceil$，再在新中心半径 $\lfloor\epsilon R\rfloor$ 的立方体平均。故
+
+$$
+ |K_{ii}(x)|\le C\epsilon D(c'R)
+     +C(\epsilon R)^{-3}\sum_{\epsilon R\le t\le3R}\beta g(2t).
+$$
+
+最后一项用 (1) 整面绝对和值，负半轴由反射给出。取 $R=2^j$，固定 $\epsilon$ 后对全部 $j$ 而言，每一个 $t$ 在上面求和区间中只出现 $O(1+\log(1/\epsilon))$ 次。由[内壳温度估计](../os/temperature.md#结论)，$\sum_t g(2t)\le C(1+(\beta_m-\beta)^{-1})$。像[中性余弦的远尾](neutral.md#三维点态及全部远尾)一样先对更远的环带取上确界，再对 $j$ 的有限区间加权求和。取 $\epsilon$ 充分小以吸收差分误差，有限起始段用 $\|K\|\le\beta$，即得 (5)。
+
+特别地，$\widehat K$ 在零点有连续代表，且由守恒每个分量在零点等于零。因此
+$\sum_x\langle j_i(0)j_l(x)\rangle=\beta g(1)\delta_{il}$
+在此开温区是普通绝对收敛的和。本文未从端点 $\beta_m$ 上的零刚度推出上述绝对可和性。
+
+对角谱在原点附近还满足无角向权的积分估计
+$$
+ \int_{|p|\le1} \frac{\operatorname{Tr}\widehat K(p)}{|p|^3}\,dp
+ \le C(1+(\beta_m-\beta)^{-1}).                                           \tag{6}
+$$
+为证取边中点约定，$v_i(p)=\sin(p_i/2)$，取非负径向光滑函数 $\chi$ 支在 $1/2<|p|<3$ 且在 $1\le|p|\le2$ 上大于一。对每个 $r=2^{-j}$，$j\ge1$，取矩阵测试
+$$
+ A_r(p)=r^{-3}\chi(p/r)\big[I-3v(p)v(p)^{\mathsf T}/|v(p)|^2\big].
+$$
+其积分矩阵由立方对称及迹为零而为零。缩放后在固定环带各阶导数一致有界，故在所有实位移 $x$ 上反变换至多为 $C\min(r|x|,(1+r|x|)^{-2})$，对全部二进 $r$ 求和仍一致有界。边中点的半格偏移照常代入。由守恒，$\operatorname{Tr}(A_r\widehat K)=r^{-3}\chi(p/r)\operatorname{Tr}\widehat K\ge0$。右侧对 $r$ 求和支配所需被积函数的常数倍，左侧积分后求和由 (5) 给出上界，即得 (6)。

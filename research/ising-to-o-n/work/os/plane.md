@@ -196,9 +196,9 @@ $$
 
 实际上，令 $a,c$ 所在部分与 $b,d$ 所在部分只经一个顶点相接即可，不必要求关节本身固定于镜面。在给定该点的角度后，$z_a\bar z_c$ 和 $z_b\bar z_d$ 独立，各自的条件均值还都是常数。这便使 $F_{ab;cd}=F_{ad;bc}=G_{ac}G_{bd}$，(9) 左边为零。因而即使镜面有很多点，只要 $a$ 到镜面的路径必经 $c$，同一证明依旧适用。
 
-## 从块下界到点下界的附加条件
+## 同一比较给出点下界
 
-若另有某个 $\alpha>1/2$ 使 $g(R)\lesssim (r/R)^\alpha g(r)$ 对所有 $R\ge r\ge1$ 成立，则在 (2) 下还能推出逐点的 $g(n)\gtrsim n^{-3/2}$。说明这一附加条件与滑动红外的区别。对横向环带半径 $s\ge n$，位置比较给 $u\lesssim g(\lfloor c s\rfloor)$。令 $K_s(t)=G(t,z)$。同一[分离二点差分证明](../ward/flux/gap.md)给
+[近反射范数的预测界](../continuity/prediction.md)已给出 $g(R)\lesssim (r/R)g(r)$ 对所有 $R\ge r\ge1$ 成立。在 (2) 下还能推出逐点的 $g(n)\gtrsim n^{-3/2}$。对横向环带半径 $s\ge n$，位置比较给 $u\lesssim g(\lfloor c s\rfloor)$。令 $K_s(t)=G(t,z)$。同一[分离二点差分证明](../ward/flux/gap.md)给
 
 $$
  |\Delta_{e_1}^2 K_s(t)|\lesssim s^{-2}g(\lfloor c s\rfloor)
@@ -214,7 +214,7 @@ $$
 
 在最后一项中只需对 $\delta_{e_i}$ 的估计取有限平移和，便得法向二阶界。$n\le s<8n$ 时只用沿 $e_1$ 在 $t=n+O(1)$ 处的一阶估计即可。
 
-对 $s\ge8n$ 由法向偶性与二阶估计望远镜，较小组用一阶估计，均得 $u-v\lesssim n s^{-2}g(\lfloor c s\rfloor)$。因此 (2) 给每组的通量至多 $C\sqrt n\,s g(\lfloor c s\rfloor)^2$。按附加条件求和得
+对 $s\ge8n$ 由法向偶性与二阶估计望远镜，较小组用一阶估计，均得 $u-v\lesssim n s^{-2}g(\lfloor c s\rfloor)$。因此 (2) 给每组的通量至多 $C\sqrt n\,s g(\lfloor c s\rfloor)^2$。按逐点预测界求和得
 
 $$
  g(2n)\lesssim n^{3/2}g(\lfloor c n\rfloor)^2.
@@ -222,4 +222,4 @@ $$
 
 取 $c$ 为二的负整数幂，在二进尺度上写 $d_j=2^{3j/2}g(2^j)$，得某个固定 $k>0$ 满足 $d_{j+k}\le C d_j^2$。若某个充分大尺度有 $C d_j<1$，则在此等差子列上超指数衰减，与 $g(r)\gtrsim r^{-2}$ 矛盾。由单调性即得逐点下界。若前面无逃逸讨论中的 $X_R\gtrsim R^2$ 分支发生，直接用 $X_r\lesssim r^2$ 先将足够小的内盒剔除，也有 $g(n)\gtrsim1/n$。
 
-这个附加的点值比较尚未从格点输入得出。滑动红外用 $X_r/r^3$ 代替 $g(r)$，当接触质量占优时可能显著更大。
+这里用到的预测界只比较两个正间距的反射配对。在接触质量占优时，通常滑动红外里的 $X_r/r^3$ 可能显著大于 $g(r)$。仍需证明的是 (2) 或等效的环带控制。
