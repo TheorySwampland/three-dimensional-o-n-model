@@ -14,7 +14,7 @@
 
 [反射与拼接](work/continuity/glue.md)使每个平移遍历分量都是纯态。减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。二、三、四分量的有序平移遍历态恰有 $N-1$ 个[独立等振幅的横向自由场](work/continuity/transverse.md)。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
 
-[单分量的对应结论](work/continuity/scalar.md)另列已有 Ising 定理的输入。有序集恰为 $(\beta_{\rm ord},\infty)$ 在 $N=1,2$ 成立。一般 $N$ 已知该集开、含充分大的逆温度，仍须排除重入。对 $N\ge5$，有序态的[严格纵横差](work/embedding/association/gap.md)给 $0\le a_L<a_T$，尚缺 $a_L=0$。
+[单分量的对应结论](work/continuity/scalar.md)另列已有 Ising 定理的输入。有序集恰为 $(\beta_{\rm ord},\infty)$ 在 $N=1,2$ 成立。一般 $N$ 已知该集开、含充分大的逆温度，仍须排除重入。对 $N\ge5$，有序态的[严格纵横差](work/embedding/association/gap.md)给 $0\le a_L<a_T$，尚缺 $a_L=0$。两项都可以在[齐次零场周期格上用两窗检验](work/continuity/radius.md)。
 
 ## 临界 Gibbs 态
 
