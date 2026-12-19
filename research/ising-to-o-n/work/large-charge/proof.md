@@ -10,6 +10,37 @@ $$
 $$
 下列常数均可只取决于临界模型。
 
+**自由柱的全尺度结论。** 写 $\gamma_q=E_{q+1}+E_{q-1}-2E_q$。对每个 $R\ge1$ 有
+$$
+ \boxed{\displaystyle
+ E_1(R)\ge \frac{c}{R^{5/3}\sqrt{\log(2R)}},\qquad
+ \gamma_1(R)=E_2(R)-2E_1(R)\ge c(2R)^{-C}.}
+$$
+由整数荷凸性，对每个 $|q|\ge1$ 同时得到
+$$
+ E_q(R)\ge |q| E_1(R)+c(|q|-1)(2R)^{-C}.
+$$
+第一项比按面积均摊虚角的 $c q^2/R^2$ 在 $1\le|q|\ll R^{1/3}/\sqrt{\log(2R)}$ 占优。第二项是在同一自由柱上直接估计出的严格余量。两者都未达到固定大荷所需的超线性下界。
+
+一荷证明从[零场两点开路](passage.md)的共同前段出发。记真实传递核的一荷、零荷单位首向量为 $\psi_1,\psi_0$，$a_x=\langle\psi_1,e^{\mathrm i\omega_x}\psi_0\rangle$、$a_*=\max_x a_x$、$S=\sum a_x^2$。以 $G_{\rm cyl}$ 表示无限自由柱的点积。固定截面，先作柱体自由穷竭，再送两个相反端点的时间距离到无穷。改换终点得到[任意非负权估计](profile.md)
+$$
+ \min_i\sum_y G_{\rm cyl}((0,i),(0,y)) f_y
+ \le C a_*\left(\sum_y f_y a_y\right)S\log(2R).
+$$
+其中 $S\ge c$。取 $k=\lfloor1/E_1\rfloor$，$H=kG_\infty(k e_1)$，$G_\infty$ 为全格自由态点积。只须处理 $k\ge 10R$。临界红外界及一荷首投影给出 $H\le C$、$a_*^2\le C H E_1$。[双重滑动折叠](slide.md)及[保留内部终点的软截断](transfer.md)给出同一 $H$ 所约束的自由盒下界。在零层取 $f_y$ 等于到最外圈距离加一的 $-2/3$ 次幂，左侧至少 $c H^{2/3}$。右侧至多 $C R^{10/3} a_*^4\log(2R)$，得所述结果，见[自选尺度证明](scale.md)。另有[多盒平方矩界](window.md)保留了实际的刚度损失。[有序访问矩](visit.md)在附加条件 $G_\infty(x)\lesssim(1+|x|)^{-3/2}$ 下给 $E_1\gtrsim1/[R\log^{4/3}(2R)]$。正文不假设这个衰减。
+
+二荷证明利用[镜像连接](split.md)和[全尺度排斥](repulsion.md)，得到
+$$
+ E_1(r)-E_1(3r)\ge\frac{c}{r^{21/2}\log^2(2r)}.
+$$
+连接两个相同柱，带荷对称组合在连接强度的一阶已有增益，中性配分代价由两份临界二点的乘积控制到二阶。若 $\gamma_1$ 很小，前两个荷增量就都低于角区的一荷能隙。用[越出子区域的估计](escape.md)把单荷插入的大值点连到角区外，沿[双落点矩阵的三角式](lorentz.md)只累加路径长度。最后在角区外用一次[自由面下界](face.md)，再由[分隔取样](landing.md)得第一处曲率的逆幂下界。
+
+**整段电荷的子列。** 有只依赖模型的 $C$。每次先固定 $p\ge1$，存在无穷多个共同半径 $R$ 满足
+$$
+ \gamma_q(R)\ge R^{-C q\log(2p)}\qquad(1\le q\le p).
+$$
+[平铺证明](packing.md)给出更一般的可变窗口版。这些半径从一荷能量的尺度降幅选取，未证明与无界刚度的假想纪录重合。另由[跨时三角比较](slow.md)，若前一处曲率有逆幂下界而当前曲率比任意逆幂还小，则同一扇区内两次单荷插入可见的激发能隙也比任意逆幂还小。
+
 **正场与自由柱。** [单点删减 (1)–(2)](deletion.md)给出
 $$
  \chi_T m_T\ge \frac{c M(h)^{-1/3}}{\sqrt{\log(2/M(h))}},\qquad
@@ -18,11 +49,15 @@ $$
 $$
 对所有充分小的 $h$ 和所有 $q,R$ 同时成立。第二式是在 $g(\mu)\le hM(h)/6$ 的允许区间端点取 $\mu$ 与 $q$ 同号。可以在给定 $q,R$ 后优化 $h$。证明从[吸收过程](absorption.md)开始，按过去实际削弱格点的次序，对每一步只计访问该点的正场开路。以条件终点概率计算损失，用[辅助温度的单层下界](history.md)保留有限距离内的临界信息。先固定 $h$，随后选远层和有限盒，最后才送 $h$ 趋零。对照[屏蔽判据](../lee/screen.md)，尚需 $\chi_T m_T\gtrsim(\chi_T M(h))^{2/3}$ 才能沿此法闭合。另有[半空间读数](renewal.md)、[首达后的局域磁化率](detector.md)、[逐层损失](thin.md)和[线性密度历史](density.md)等比较。最后两页中有关质量发散因子的附加条件已由单点删减消去。
 
-**电荷曲率。** 对 $q\ge1$，写 $\gamma_q=E_{q+1}+E_{q-1}-2E_q$。由[全体共访点](hazard.md)和[两条末段的落点](landing.md)，直接在自由侧壁有
+**正场上极限。** 在上述正场记号下，[重访与终点鞅](repeated.md)及[球内访问估计](occupation.md)还证明，对每个 $p<16/25$ 有 $\limsup_{h\downarrow0}M(h)^p\chi_T(h)m_T(h)=\infty$。这里只取上极限。
+
+**其余电荷曲率与切缝。** 对所有 $q\ge1$，由[全体共访点](hazard.md)和[两条末段的落点](landing.md)，直接在自由侧壁有
 $$
  \gamma_q(R)\ge {c\over M_B}\exp[-Cq\log^2(2R)].
 $$
 关键是从右端首次到达同层后的两段反转，给出 $\sum_{x\le y}|\langle\psi_{q+1},z_x z_y\psi_{q-1}\rangle|^2\ge1$，随后稀疏地取层控制逆向段。此处先固定截面和荷取无限长柱，最终常数对两者一致。周期侧壁的幂次余量不能直接转移给自由侧壁的 $\gamma_q$。[自由角点](corner.md)给出了用有限盒厚环磁化率改进损失的条件。[同层接回](bridge.md)可在两份初始荷差很大时一次处理多对端头。[内区比较](integrate.md)扩大了整批低能荷的切缝稳定区间，[完全切断](finite.md)给出扣除中性基态后的二次误差，但对整缝仍过大。
+
+[三角图估计](triangle.md)允许按位置选择减弱量。[沿时间平滑减弱](taper.md)则在刚度纪录上给出下列结论。记 $X_R=\sum_{|x|_\infty\le R}G_\infty(x)$。对每层横边和通往下一层的边分别减去 $\Delta_e\in[0,\beta_\chi]$，沿时间重复。若总减量不超过 $A\min\{R^2/X_R,\sqrt{\mathcal T_R}\}$，则减弱后仍有 $R E_p\le C_A p$ 对 $1\le p\le\lfloor\mathcal T_R\rfloor$ 一致成立。$A$ 可以是任意固定常数。这允许每层完全删去任意固定条数的边。要切出固定比例的独立子盒还需处理每层与 $R$ 同阶的整缝。
 
 采用并行研究稿 [临界零剩余刚度 (2)](https://github.com/TheorySwampland/three-dimensional-o-n-model/blob/f8ab10483ce13b92e8e09542e2f5d5759cad0de0/research/ising-to-o-n/work/continuity/onset.md) 的 $g(\mu)=o(\mu^2)$，另有
 $$
@@ -35,7 +70,7 @@ $$
  n^2(d_{n/16}-d_n)\le
        \frac{C x_n}{(\log x_n)(\log\log x_n)^{3+\epsilon}} .
 $$
-[纪录判据](record.md)用传递谱的长度凸性和相对角零点的解析界证明此归约。缺少这个相对损失上界。另见[凸共轭比较](conjugate.md)中热力学压强对周期柱每个绕数原子的约束。
+[纪录判据](record.md)用传递谱的长度凸性和相对角零点的解析界证明此归约。缺少这个相对损失上界。[实扭角的中层密度](cross.md)给出再利用一个实边界读数时对对数因子的改进。另见[凸共轭比较](conjugate.md)中热力学压强对周期柱每个绕数原子的约束。
 
 ## 贯穿迹的表示
 
