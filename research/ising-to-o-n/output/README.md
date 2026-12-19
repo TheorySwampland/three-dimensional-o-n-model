@@ -134,4 +134,10 @@ $$
 
 * [端层碰撞](../work/ising-ii/force.md)、[热核积分](../work/ising-i/heat.md)和[相同标签回返](../work/ising-i/return.md)分别解释中性力与两端压强。[弱场替代](../work/ising-ii/weak.md)、[分片接线](../work/walsh/finite/block.md)及[逐端口释放](../work/embedding/release.md)减小所需的边界强度或连线范围。
 * [电荷切缝](../work/dimer-color/diagram/seam.md)给整缝 $1/R$ 量级的无对数扰动窗口。[路由损失](../work/loop/loss.md)将累计代价联系到吸收概率的分散，[随机标记](../work/sector/gate.md)利用多次共访。[横向质量](../work/lee/marginal.md)与[跨截面一荷投影](../work/lee/cylinder.md)给出部分幂次增益。
-* [强竖向临界 XY](../work/ising-iii/plateau/README.md)在竖耦合 $v\ge8/5$ 时有一个轴的局域转移生成元和分离磁窗上的闭面平移公式。这没有包括各向同性临界模型。[回到 Ising](../work/ising-iii/plateau/flow.md)则在所有各向同性正逆温度给出转移对数的算子范数局域性。另见[无磁荷自旋二](../work/ward/README.md)的条件排除与[平面局域性](../work/ising-iii/lift.md)。
+* [强竖向临界 XY](../work/ising-iii/plateau/README.md)在竖耦合 $v\ge21/20$ 时有一个轴的局域转移生成元和分离磁窗上的闭面平移公式。这没有包括各向同性临界模型。[回到 Ising](../work/ising-iii/plateau/flow.md)则在所有各向同性正逆温度给出转移对数的算子范数局域性。另见[无磁荷自旋二](../work/ward/README.md)的条件排除与[平面局域性](../work/ising-iii/lift.md)。
+
+## 平板与电荷的进一步估计
+
+* [中层条件图](../work/ising-i/middle.md)用同一幅图上的逐标号平方和与总和的条件方差分别表示中性压强差和角曲率差。式 (4) 只需两者的相对比较再有一个双对数增益。[端角最大值原理](../work/embedding/cone.md)允许一侧各点的端角相异。[端口混合子式](../work/embedding/contact.md)和[单向有限增边](../work/walsh/finite/bond.md)把中性测试改为局部接线或有限能量响应。
+* [横放窄柱](../work/lee/tube.md)在 $\beta_\chi$ 给出全部截面半径 $R$ 与整数 $q\ge1$ 的严格能量曲率下界 $E_{q+1}+E_{q-1}-2E_q\ge(2R)^{-Cq\log(2q)}$。这还达不到 $1/R$ 的尺度。[共同访问](../work/sector/chain.md)控制整块二阶矩，[闭圈链](../work/loop/circuit.md)允许沿多条不共用的实际闭迹折返。几何障碍见[路径索引](../work/loop/README.md)。
+* [三、四分量的端点角比较](../work/ising-ii/vector.md)给源强单调性、环带与标准柱的比较、稀薄大荷判据。任意 $N\ge3$ 还可用转移本征值的旋转重数从热迹控制绕数矩。对于应力，[校正后的平面能量](../work/ising-iii/calibrated.md)用切向差分保持平面平移荷，在文中共形与分隔假设下定标同一个局域模板。
