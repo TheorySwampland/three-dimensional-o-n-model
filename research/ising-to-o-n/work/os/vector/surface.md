@@ -86,3 +86,35 @@ $$
  \le C'_D\sum_x t_x^2 + D(\eta_{Q_{L+c_D}}\Vert\pi_{Q_{L+c_D}}).
 $$
 取 $t_x$ 为相应期望的固定小正倍数，再合并各网格即得 (5)。若一个 Gibbs 态消去所有方向、平移和测试的这些反对称期望，则由[相邻两层到全反射](../../continuity/plane.md#把一般半空间测试移到邻层)及[有限指标周期消失](../../continuity/glue.md)得全平移不变，因而是 $\pi$。对偏差至少为 $\epsilon$ 的 Gibbs 态紧集用有限个这样的测试覆盖，再用 (5) 即得 (4)。特别是若还在一条坐标轴平移下不变，则在正交截面内该计数为 $o(L)$。这里没有把 $o(L^2)$ 改进为任意固定点的偏差必为零。
+
+由 (4) 还有
+$$
+ \boxed{\quad
+ \text{若 }\eta\text{ 在任意两个线性无关的格平移下不变，则 }\eta=\pi .
+ \quad}                                                               \tag{6}
+$$
+否则某个有界局部连续测试在一个点有固定偏差，它在该点的平移轨道与 $Q_L$ 的交上有同样偏差，点数至少为常数乘 $L^2$。
+
+## 远处条件数据与梯度
+
+取 $w=w_L\to\infty$，没有给定增长率。在任一 Gibbs 态 $\eta$ 中，令 $\mathcal O$ 为 $Q_{L+w}^c$ 上的全体数据，或其任一子记录。则
+$$
+             \sup_{\eta\in\mathcal D} I_\eta(s_{Q_L}:\mathcal O)
+                      =o(L^2) .                                        \tag{7}
+$$
+给定外部，$Q_L$ 边缘是有至少 $w$ 厚缓冲的有限核边缘。按 (1) 及联合凸性，相对于 $\pi_{Q_L}$ 的条件相对熵一致为 $o(L^2)$。平均该熵得到互信息加边缘相对熵，故 (7) 成立。同样可由 (1) 直接给两个任意外部条件核的反向熵上界。这一步只对固定的 $\beta$ 适用。
+
+给定单点实多项式 $F$，置 $m_x^\mathcal O=\mathbb E_\eta[F(s_x)\mid\mathcal O]$。还有一致的
+$$
+ \boxed{\qquad
+ \sum_{\{x,y\}\subset Q_L:\ x\sim y}|m_x^\mathcal O-m_y^\mathcal O|^2
+            =o_F(L^2) \quad\text{几乎处处。}
+ \qquad}                                                              \tag{8}
+$$
+这里上界是确定的，不依赖记录的实现。用有向差分算子 $d$，令 $f$ 为仅支在盒内边的任意确定实权。由[单点多项式支配](../../embedding/polynomial.md)对参考态 $\pi$，有
+$$
+ \log \pi\exp\Big(\sum_e f_e\,d_e F\Big)
+ \le C_F\langle d^*f,L_{\rm lat}^{-1} d^* f\rangle
+ \le C_F\sum_e f_e^2.
+$$
+$L_{\rm lat}=d^*d$，末式由梯度正交投影或 Fourier 表示。对每个条件核使用相对熵变分下界，得到 (8) 左端至多为 $4C_F$ 倍相对于 $\pi_{Q_L}$ 的条件相对熵。也可取 $\mathcal O$ 为空。若 $\eta$ 沿一条坐标轴平稳，对空记录的 (8) 除以相应轴长，给出二维截面上 $o_F(L)$ 的梯度平方和。以上结果都不把允许的偏差点数直接降至零。

@@ -14,13 +14,19 @@
 
 [反射与拼接](work/continuity/glue.md)使每个平移遍历分量都是纯态。减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。二、三、四分量的有序平移遍历态恰有 $N-1$ 个[独立等振幅的横向自由场](work/continuity/transverse.md)。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
 
+[单分量的对应结论](work/continuity/scalar.md)另列已有 Ising 定理的输入。有序集恰为 $(\beta_{\rm ord},\infty)$ 在 $N=1,2$ 成立。一般 $N$ 已知该集开、含充分大的逆温度，仍须排除重入。对 $N\ge5$，有序态的[严格纵横差](work/embedding/association/gap.md)给 $0\le a_L<a_T$，尚缺 $a_L=0$。
+
 ## 临界 Gibbs 态
 
 固定 $\beta=\beta_{\rm ord}$。对任意有限 $N\ge2$，[平行层的反向相对熵](work/os/vector/bridge.md)将唯一性从平移不变态扩到在任意两条坐标轴方向平移不变的 Gibbs 态，无须有限图逼近。首要问题是去掉剩余平移条件，证明任意确定性外自旋下固定内盒边缘的总变差直径随外盒扩大趋于零。
 
-[表面积以下的相对熵](work/os/vector/surface.md)给出每个固定局部测试偏离 $\pi$ 超过固定量的根点数是 $o(L^2)$，一致于所有 Gibbs 态。整格总变差可由[任一奇偶子格上的余维一投影](work/ising-ii/scalar.md)完整保留。两者都允许稀疏异常。在 XY，[任意外角的径向输运](work/lee/phase/exterior.md)另可处理共线而正负任意的远处边界。
+[表面积以下的相对熵](work/os/vector/surface.md)给出每个固定局部测试偏离 $\pi$ 超过固定量的根点数是 $o(L^2)$，一致于所有 Gibbs 态。整格总变差可由[任一奇偶子格上的余维一投影](work/ising-ii/scalar.md)完整保留。两者都允许稀疏异常。因而[两个线性无关格平移](work/os/vector/surface.md#局部偏差的计数)已足以保证唯一性。XY 另可处理[同一闭半圆内的任意远处外角](work/lee/phase/exterior.md#共同半平面及其有限偏差)。
+
+对全体边界和普通自由盒都可用[原点的单坐标判据](work/continuity/probe.md)。只在不含原点的两个相邻层加任意小的固定局部试验，所需上界分别为 (1) 和 (2)。
 
 另一目标是普通零场自由立方盒固定原点、全部整数半径的极限。[多标号球面回路](work/continuity/return.md)把它等价地化成有限支撑顶点削弱的配分比单侧界 (2)。$N\ge5$ 时，[分块半径](work/ising-ii/quartet.md)可把与平移不变态的整格总变差精确保留到每点 $\lceil N/4\rceil-1$ 个实数上，也可用同样个数的[非负整数](work/embedding/association/count.md)。若走[自由端配分](work/ising-ii/center.md)，把 $O(L\log^2 L)$ 改成 $o(L\log L)$ 即足够。[两键正关联的等价问题](work/continuity/permanent.md)另给一条有限矩阵路线，在[树宽至多二](work/continuity/series.md)时已由[球面卷积](work/continuity/convolution.md)证明。
+
+更强的[远处壳层公式](work/lee/mass.md#单层隔离和任意内区)用一层删除加壳外额外削弱，恢复任意零场可逼近态与 $\pi$ 的整格总变差。若不同，必有[二点和的超线性增长](work/embedding/association/damping.md#任意零场可逼近态的交叉行和)。直接的自由盒判据还有[相邻层的单点后验](work/switch/propagate.md)。[半步相对熵](work/switch/fold.md)已控制中央厚块的累计损失，仍可能集中在指定位置。
 
 ## 临界刚度与非高斯性
 

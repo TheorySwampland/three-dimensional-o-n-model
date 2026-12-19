@@ -72,3 +72,90 @@ $$
 固定正交轴 $X=e$、$Y\perp e$，置 $v=cX+\sqrt{1-c^2}\,Y$，$0\le c\le1$。则 $q$ 的全格律随 $c$ 随机递增。同样，把 $v$ 与一条固定的同时垂直于 $X,Y$ 的轴 $Z$ 组成平面时，$r$ 的律也随机递增。事实上给定 $X,Y$ 平面外的坐标，只需比较同一个条件 XY 的两个取向。在 $v$ 和 $u=\sqrt{1-c^2}X-cY$ 两轴中，有限齐向角盒的外边界两幅度比例为 $c,\sqrt{1-c^2}$，符号均正。给定盒内幅度，第一系外边场随 $c$ 增，第二系外边场随 $c$ 减。两个 Ising 配分函数乘积在增加 $c$ 后的比值关于盒内每个 $q_i$ 递增，由 Griffiths 对场和耦合的比较即可。再用幅度正关联并送盒极限。半径 $r_i=q_i+Z_i^2$ 只多给定的固定项。任意不在这条圆弧上的取向只须利用固定 $e$ 的旋转对称。
 
 式 (1) 把可能的纵向波限制在整份平方记录中，尚不说明必须与 $Z_R(q_0)$ 共线。特别地，知道一个保序函数能从无噪全格记录恢复，不能据此直接从加噪低频观测恢复。
+
+## 二阶转动给恢复精度的限制
+
+现在取 $X$ 为磁化轴，$Y$ 为任一横轴。给定任一记录 $\mathcal A$，要求它在每个格点独立地旋转 $X,Y$ 平面时都不变。也允许记录由独立噪声及这样的不变量组成。令 $\bar X_R=|Q_R|^{-1}\sum_{Q_R}X_i$。则
+$$
+ \boxed{\quad
+  \nu\operatorname{Var}(\bar X_R\mid\mathcal A)
+      \ge c_\beta m^2/R^2 .
+ \quad}                                                               \tag{3}
+$$
+所以[单个横轴的恢复](replace.md#给定一个横向坐标)不应加强为均方根误差 $o(1/R)$。在该应用中只须让 $Y$ 垂直于被记录的轴。
+
+固定非零的光滑 $g$，紧支在 $(-1,1)^3$ 内。令 $D$ 为以角速度 $a_i=R^{-1/2}g(i/R)$ 旋转各自旋的无穷小变分。记 $H$ 为一切涉及旋转点的 Gibbs 指数之和，$P=e^H$，
+$$
+ S=P^{-1}D^2P=(DH)^2+D^2H .
+$$
+逐个有限区条件积分得 $\nu(S\mid\mathcal A)=0$，以及
+$$
+ \nu(S\bar X_R)=\nu(D^2\bar X_R)
+   =-m |Q_R|^{-1}\sum_{Q_R} a_i^2 .
+$$
+这一式也适用于任意有界的记录测试，因变元替换使它不变，无需求测试函数的坐标偏导。边作用仅依赖相对角，故
+$|D^2H|\le\beta\sum_{ij}(a_i-a_j)^2\le C_\beta$。再由分部积分，
+$$
+ \nu((DH)^2)=-\nu(D^2H),\qquad
+ \nu((DH)^4)=-3\nu((DH)^2D^2H).
+$$
+于是 $\|S\|_2\le C_\beta$。用条件中心化和 Cauchy 即得 (3)，其中 $g$ 可固定成在原点非零，使所有 $R\ge1$ 均适用。
+
+### 对任意符号的平方格林核下界
+
+更精确地，记 $d$ 为每边取一次定向的格点差分，$G=(d^{\mathsf T}d)^{-1}$ 为三维无质量格林核。仍取上述记录。对任意有限支撑的实权 $b$，有
+$$
+ \boxed{\quad
+ \nu\operatorname{Var}\left(\sum_i b_i X_i\ \middle|\ \mathcal A\right)
+ \ \ge\ \frac{m^2}{2\beta^2+\beta}
+          \sum_{i,j}b_i b_j\,G(i,j)^2 .
+ \quad}                                                               \tag{4}
+$$
+右端取逐项平方。只要有确定的单点磁化均值和零场 Gibbs 律，这一步无需有限图可逼近性或 $N$ 的较大下界，$N\ge2$ 即可。
+
+写 $\partial_i$ 为第 $i$ 点的单位角速度导数，彼此交换。对任意实对称有限支撑矩阵 $B$，取
+$$
+ S_B=\sum_{ij}B_{ij}S_{ij},\qquad
+ S_{ij}=P^{-1}\partial_i\partial_jP=H_iH_j+H_{ij},
+$$
+其中下标表示相应偏导，$H$ 只需包含所有接触支撑的键。同理 $\nu(S_B\mid\mathcal A)=0$，与被测和的配对为 $-m\sum_i b_i B_{ii}$。由两次分部积分，
+$$
+ \nu(S_{ij}S_{kl})
+ =\nu(\partial_i\partial_j S_{kl})
+ =\nu(H_{ik}H_{jl}+H_{il}H_{jk}-H_{ijkl}).
+$$
+事实上中间展开中的 $H_{ijk}H_l,H_{ijl}H_k$ 各再分部积分一次都给 $-H_{ijkl}$ 的期望。因每条边上只出现相对角，$H''=d^{\mathsf T}W d$，其中 $W$ 为绝对值至多 $\beta$ 的实对角阵。四阶导则是 $\sum_e W'_e d_e^{\otimes4}$，$d_e$ 表示差分矩阵第 $e$ 行，$|W'_e|\le\beta$。故
+$$
+ \begin{aligned}
+ \nu(S_B^2)
+ &\le 2\beta^2\|d B d^{\mathsf T}\|_{\rm HS}^2+
+       \beta\sum_e |(d B d^{\mathsf T})_{ee}|^2\\
+ &\le (2\beta^2+\beta)\|d B d^{\mathsf T}\|_{\rm HS}^2 .
+ \end{aligned}
+$$
+在含 $b$ 支撑的有限盒取零外值 Dirichlet 格林矩阵 $G_D$，置 $B=G_D\operatorname{diag}(b)G_D$，外面补零。于是
+$$
+ \sum_i b_i B_{ii}=\|d B d^{\mathsf T}\|_{\rm HS}^2
+                 =\sum_{ij}b_i b_j G_D(i,j)^2.
+$$
+用条件中心化的 Cauchy 不等式再增大盒子，得 (4)。这项下界在立方体均匀平均上为 $R^{-2}$ 阶，并不迫使通常纵向自由场的 $R^{-1}$ 阶方差系数非零。
+
+### 观测既有边的带噪半径
+
+对[带噪中点的径向观测](../../embedding/association/radial.md)，即令任意一批最近邻边各给出一次
+$$
+ R_e=\left|\gamma_e+\sqrt{\eta_e}(s_i+s_j)\right|,
+ \qquad 0<\eta_e\le\beta ,
+$$
+其中 $\gamma_e$ 是相互独立的标准 $N$ 维高斯，(4) 仍成立，只把分母换成 $2C^2+C$，可取
+$C=3\beta+\sqrt{\beta N}$。此处允许观察全格每条最近邻边。也允许再加入上述逐点不变记录，或只观察与自旋独立选取的一部分边。
+
+确实，按带噪中点的条件密度，增广图上的边指数为
+$$
+ (\beta-\eta_e)s_i\cdot s_j+
+       \sqrt{\eta_e}R_e\,v_e\cdot(s_i+s_j),
+$$
+辅助点 $v_e$ 是单位方向。取定边的次序，让 $v_e$ 与 $s_i$ 同时转动，不改变 $R_e$。这使第一条辅助边的变分为零，第二条的角差正好是原格点上的角差。因而上节二阶和四阶导的每边系数绝对值都至多
+$D_e=\beta-\eta_e+\sqrt{\eta_e}R_e$，未观测边取 $\beta$。在联合律下 $\|D_e\|_2\le C$。对任意两边用 $\nu(D_e D_f)\le C^2$，上节 Hilbert–Schmidt 估计和后续结论照常适用。所有分部积分都只改变有限个点及其邻边的辅助方向，条件于记录亦可进行。
+
+特别是对有序态，即使利用所有这些边的带噪半径，中心化纵向块平均的估计均方根也不能为 $o(R^{-1})$。

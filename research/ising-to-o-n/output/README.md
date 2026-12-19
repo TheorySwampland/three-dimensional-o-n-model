@@ -37,7 +37,7 @@
 
 [磁化阈值的扩展](../work/infrared/sharpness/extension.md)表明，对 $\beta_\chi\le\beta\le\beta_m$ 的每个固定温度，三维 XY 自由态都满足重构所需的二点输入。由此，上述非零重构子列、一般正归一化和四阶等价判据也适用于固定角磁化阈值处的自由态。这里不需要先识别两阈值。文中未主张任意 Gibbs 态唯一，也未排除两个阈值之间有区间。
 
-在 $N=3,4$，[多分量配对和聚簇](../work/os/vector/cluster.md)与[高温侧端点](../work/os/vector/endpoint.md)给出另一种选态下的非零 OS 子列。先在周期磁化率一致有界的高温区取热力学极限，再从下方趋向其端点并选局部极限。尚未把这个选择等同于在端点固定温度取自由边界。
+在 $N=3,4$，[多分量配对和聚簇](../work/os/vector/cluster.md)与[高温侧端点](../work/os/vector/endpoint.md)给出另一种选态下的非零 OS 子列。先在周期磁化率一致有界的高温区取热力学极限，再从下方趋向其端点并选局部极限。由后来的[全分量分类](../work/continuity/sphere.md)和[固定正场比较及去边](../work/ising-ii/positive.md)，这两个分量数在端点固定温度的普通自由盒也有同一深内点极限。
 
 [正场横向核](../work/lee/transverse.md)给出 XY 的 $m(h)\ge c h^{1/3}$（自由磁化率发散时）与树图上界。[相对角配分函数](../work/lee/phase/angle.md)把两正源的混合压强控制在一次横向耦合读数的常数倍以内。[温度导数](../work/infrared/sharpness/flow.md)将对数二点函数的导数化为随机多重图上的单位流能量。三者提供不同的判据，未直接给出正边界磁化的目标上界。
 
