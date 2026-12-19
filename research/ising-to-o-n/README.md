@@ -8,8 +8,8 @@
 
 ## 下一步
 
-* **非高斯性。** [四阶等价判据](work/os/gaussian.md)只需一个正窗。[分离两端扭转](work/lee/phase/angle.md)在非退化尺度上把问题化成排除完全锁角。[重叠压力](work/dimer-hit/edge.md)在有平方泡图上界的尺度上给出精确的极点判据。格点主攻方向是[带标记四流](work/triality/identity.md)与[切面估计](work/sector/residue/flux.md)。单配对独立全相交的比较已被[一维链](work/loop/obstruction.md)排除。
-* **唯一性与共形性。** 先看[整层 Markov 性](work/ising-ii/plane.md)及[条件信息](work/ising-ii/seam.md)。任意背景下的同图协方差控制有[反例](work/ising-ii/background.md)。[红外单位的全极限](work/os/vector/infrared.md)容许零场，未给出方差单位的全律收敛。
-* **应力与 Ward。** [平移荷](work/ward/charge.md)无需共形假设。[局域双自旋](work/ising-iii/pair.md)及[接触推导](work/ising-iii/contact.md)仍需磁场共形极限、径向谱控制与正的自旋二读数。单个四磁腿读数足以定标，另见[最低磁层](work/ising-iii/vector.md)。
+* **非高斯性。** [四阶判据](work/os/gaussian.md)只需一个正窗。优先攻[横向正弦电流](work/continuity/wave.md)的一个小指数矩，或[立方环绕数](work/continuity/winding.md)的全部指数矩。任一条件给出[两端扭转上界](work/lee/spectrum.md)，从而排除所有二点非接触的高斯子列。另可攻[扣除二点项的双层压力](work/dimer-hit/subtraction.md)，或[镜面标记](work/sector/README.md)的多尺度传递。
+* **唯一性与共形性。** [热迹与平面信息](work/ising-ii/thermal.md)用到更弱的绕数条件，接[整层 Markov 性](work/ising-ii/plane.md)和[外部信息](work/ising-ii/purification.md)。任意混号场的同图比较在[横向](work/ising-ii/background.md)及[纵向](work/continuity/longitudinal.md)均有反例。[红外单位的全极限](work/os/vector/infrared.md)容许零场。
+* **应力与 Ward。** [平移荷](work/ward/charge.md)无需共形假设。[局域双自旋与接触推导](work/ising-iii/README.md)仍需磁场共形极限、径向谱控制和正的自旋二读数。另见[观测屏蔽的高斯检验](work/ward/gaussian.md)。
 
 各页区分 $G_{xy}=\langle s_x\cdot s_y\rangle$ 与单分量核 $G_{xy}/N$。一般 $N$ 的选择与适用范围见[高温侧端点](work/os/vector/endpoint.md)和[树上单泡定理](work/sector/tree.md)。

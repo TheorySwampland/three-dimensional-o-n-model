@@ -69,3 +69,19 @@
 * 在适当尺度，[双层压强](../work/dimer-hit/volume.md)于高斯极点的一致有界性同时检测平方泡图上界和正的四阶亏损。[四副本局部锁定](../work/loop/pin.md)已在全部点强制相位约束时提供所需正性，尚缺部分约束或去权版本。
 
 [三、四分量专页](../work/os/vector/README.md)另列不同端点、四阶判据及其分量限制。[有向源的矩阵比较](../work/embedding/magnetic.md)及其[谱表示](../work/embedding/pencil.md)涉及同号微分，未完成一般有符号迹协方差比较。
+
+## 环面与平面信息
+
+[双盖恒等式](../work/continuity/winding.md)把归一化热迹的二进增量写成配对圈奇绕数事件的负对数。立方环面的时间净流具有一致的全部固定指数矩，当且仅当柱体固定端曲率有界。若只在三种固定比例环面上有一致二阶矩，则等价于立方周期压强误差为 $O(n^{-3})$，也等价于短时间热迹上界。[横向正弦测试](../work/continuity/wave.md)把两个目标合并为一个充分条件，只需一种波形的电流在立方环面有一个一致的小指数矩。尚无此矩的临界证明。
+
+[平面信息估计](../work/ising-ii/thermal.md)由热迹控制两个可用直条带分隔的方块的量子互信息，适用于一般球面自旋。[纯化转移](../work/ising-ii/purification.md)给出对整个外部的充分条件。有关 Ising 比较，混号场使同图的**纵向**连通二点也可比零场大指数倍，见[交错场环](../work/continuity/longitudinal.md)。
+
+## 温度、平方泡图与双层读数
+
+[定向偏差的平方界](../work/os/direction.md)给出 $|j|\le p^2$，$j$ 是各标号副本的定向均值，$p$ 是它落在源开迹上的条件概率。[多尺度温度积分](../work/infrared/inverse.md)由此得到三维 $\beta>\beta_\chi$ 时 $\sum_k 2^{-3k}/G(2^k e_1)^2<\infty$，故 $r^{3/2} G(r e_1)\to\infty$。证明没有覆盖端点 $\beta=\beta_\chi$。仅用逐图长度和电流作更强比较有[分叉反例](../work/continuity/channel.md)。[有限平方泡图下的响应](../work/infrared/sharpness/bubble.md)另给四维及以上的阈值相等，三维问题仍在。
+
+在 $X_s/X_R\le C(s/R)^{3/2}$ 的共同纪录尺度上，[双层压强的扣除公式](../work/dimer-hit/subtraction.md)给出
+$$
+ F_R(1)-\frac N2\operatorname{tr}K_R^2=\frac N4\log(1/d_R)+O(1).
+$$
+这里 $K_R$ 是将单分量协方差按算子范数归一化后的矩阵，$d_R$ 是其最高模的四阶亏损除以三。适用 $N=1,2$，无需平方泡图上界。右侧是否一致有界正是非高斯性问题的一种形式。[正场回归检验](../work/switch/diagonal.md)给另一种检测法。
