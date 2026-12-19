@@ -153,3 +153,9 @@ $$
 ## 反射奇性与体积涨落
 
 [块的反射奇性](../work/ward/parity.md)将最大相关界的单端幂次从 $1/2$ 分别提高至 $3/2$ 和 $5/2$，后者包括空间对称无迹二阶张量。[角流白噪声](../work/infrared/noise.md)说明在零磁化区，$R^{-3/2}$ 定标的微观角流沿任一磁场极限列均为与磁场独立的高斯白噪声。它不决定 $R^{-1}$ 定标的守恒流在分离点的极限。最近邻点积可微时，体积平方根定标的中心化键能量也有独立白噪声极限。另见[几乎处处的中性可和性](../work/infrared/neutral.md)。
+
+## 正间隙预测、倍荷与应变
+
+[近处的反射配对](../work/continuity/prediction.md)足以控制任意远处的半空间预测，无需两次插入重合处的方差。在 $\beta\le\beta_m$，各整数荷的轴向相关统一满足 $g_m(R)\le C(r/R)g_m(r)$。[同侧反射](../work/infrared/reflection.md)和[倍荷温度积分](../work/infrared/multiple.md)据此控制荷一与荷二的温度响应，特别是 $\beta_\chi<\beta\le\beta_m$ 时 $r^4g_2(r)\to\infty$。在 $\beta_\chi$，若能证明[平面角流的有号比较](../work/os/plane.md)，即可得到所有半径的 $g_1(r)\gtrsim r^{-3/2}$。参见[正交磁窗上的后验交叉响应](../work/switch/visit/transverse.md)和[双簇割](../work/switch/visit/diameter.md)。
+
+[无迹键能量](../work/ward/white.md)在体积平方根定标下收敛到与磁场独立的非退化白噪声，无需热容假设。离接触的[五次齐次项](../work/ward/leading.md)只能是 $\kappa\partial_i^2\partial_j^2(4\pi |x|)^{-1}$，$\kappa\ge0$，XY 与 Ising 均适用。[原场](../work/ward/primitive.md)与[谱修正](../work/ward/filter.md)可以保持整面配对，但依赖整张平面，尚缺横向局域性。
