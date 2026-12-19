@@ -12,6 +12,8 @@
 
 **任意有限 $N\ge2$ 的非零重构。** [周期磁化率阈值](work/continuity/endpoint.md) $\beta_*$ 处，任意趋于无穷的偶周期立方体的磁化率都趋于无穷。[从高温侧](work/os/vector/fixed.md)以普通自由盒和偶周期盒的共同热力学极限逼近，任一所得端点态均为临界纯态，方差单位下有非零 Wightman 重构子列。[两窗密度](work/continuity/window.md)排除平移不变可逼近态在零整体磁化下的混相。[四点刚性](work/dimer-hit/rigidity.md)把非高斯性化为一个正窗的严格四阶缺口。尚未在一般 $N$ 下把上述态与固定 $\beta_*$ 的普通自由盒极限统一。
 
+[平移不变 Gibbs 态](work/continuity/face.md)在任意有限 $N\ge2$ 的齐次正场中唯一。在零场，沿给定方向达到最大磁化的态唯一，故最大磁化为零时全部平移不变态相同。证明用[随机仿射权](work/os/vector/activate.md)识别余维二投影，再用[平稳随机耦合中的双流](work/continuity/environment.md)识别剩下的圆周。若 $\beta_*$ 仍有正磁化，[无对数体压强界](work/continuity/join.md)及[纯态路径](work/os/vector/branch.md)迫使高温侧端点态的红外极限为非退化高斯自由场，且全闭球的磁化向量均由同温度纯态实现。仍需排除这一可能性。
+
 ## 当前首选问题
 
 在边长 $n=2^k$ 的周期立方体，给每条边取整数净流 $I_e$，权重为各边修正 Bessel 函数 $I_{|I_e|}(\beta_\chi)$ 的乘积，各点守恒。$W_n$ 是一个方向上穿过任一完整截面的总净流。**证明 $\inf_{k\ge2}\Pr(W_{2^k}=0)>0$。** 这是尚未得到的估计。也可只攻[同一温度的中性剩余力](work/large-charge/slab.md)上界 $\Pi_n=O(n^{-3})$，其余前提已满足。
