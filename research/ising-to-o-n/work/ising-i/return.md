@@ -119,3 +119,47 @@ $$
  =\int_\beta^\infty \lim\mathbb E_{\pi/2}\sum_{i,a\in i}p_a^2\,\frac{du}u . \tag{8}
 $$
 这里 $K$ 为平板传递核，$F_n^\perp$ 对固定横截面定义。直接把 (8) 右端当作剩余力的充分小量，会损失一个重要差别。事实上 $t_n\le F_n^\perp\le2\log(2)t_n$，且固定中层给 $2s_{2n}\le s_n$。故从 $n$ 到 $2n$ 的正交右端积分总和除以面积，在横向极限至少为 $(1-\log 2)s_n$。要在这个尺度上得到相对 $s_n$ 趋零的改进，需要用 (4) 与 (5) 的差别，或直接控制回返。本文没有证明所需的回返界。
+
+## 按右腿逐个取随机符号
+
+仍令 $w=0$。还有一个实变量插值，可以把 (4) 和 (5) 在 $\phi=\pi/2$ 的情形相连。对各条右腿 $c$ 先取独立符号 $\sigma_c$，均值为 $t_{j(c)}\in[-1,1]$，$j(c)$ 是这条腿所在的点。记
+$$
+ \widehat U(\sigma)=\sum_S U(S)\prod_{c\in S}\sigma_c,\qquad
+ \widehat V_a(\sigma)=\sum_S V_a(S)\prod_{c\in S}\sigma_c .
+$$
+这相当于单层每个右腿用方向向量 $(1,\sigma_c)$。两条右腿彼此接通的权为 $1+\sigma_c\sigma_d$，接到普通左腿的权为一。故 $\widehat U\ge0$，$|\widehat V_a|\le\widehat U$。记 $r_a=\widehat V_a/\widehat U$，零分母时取零。它是单层给定次数、符号后，左腿 $a$ 的搭档若在右端则读其符号、否则取零的条件均值。
+
+用 $d\mu$、符号的乘积律和额外权 $\widehat U^2$ 抽图，归一化后记期望为 $\mathcal E_t$。第二份模型右端改用 $v_j t_jY_j$，记新下标为 $tY$，左场照旧。则归一化常数和两种插入为
+$$
+ \begin{aligned}
+ \int \mathbb E_{\rm 符号}\widehat U^2\,d\mu&=Z_+ Z_{tY},\\
+ \mathcal E_t\sum_{a\in i}r_a^2&=h_i(m_{+,i}-m_{tY,i}),\\
+ \mathcal E_t\sum_{a\in i}r_a&=h_i\langle Y_i\rangle_{tY}.
+ \end{aligned}                                                       \tag{9}
+$$
+确实，两层同一右腿的乘积对符号平均后恰是
+$$
+ (\cos\alpha_j\cos\delta_j+\sin\alpha_j\sin\delta_j)
+ +t_j(\sin\alpha_j\cos\delta_j+\cos\alpha_j\sin\delta_j)
+ =X_j+t_jY'_j .
+$$
+其余按 (6) 插入。$t=0$ 的正交符号单项式给出 (4)，$t=\mathbf1$ 给出 (5) 的正交端。两种情形的图律已经随 $t$ 改变。
+
+还有完整的符号和读取。令 $G_j=\sum_{c\in j}\sigma_c$，$R_i=\sum_{a\in i}r_a$。以 $Z_X(b)$、$Z_Y(b)$ 分别表示左场固定为 $h$、右端按 $b$ 加在第一、第二轴的配分。对任意实 $d=(d_j)_{j\in H}$，
+$$
+ \begin{aligned}
+ \mathcal E_0 e^{d\cdot G}
+   &=\frac{Z_X(v\cosh d)Z_Y(v\sinh d)}{Z_+ Z_0},\\
+ \frac{\mathcal E_0(R_i e^{d\cdot G})}{\mathcal E_0 e^{d\cdot G}}
+   &=h_i\langle Y_i\rangle_{Y(v\sinh d)} .                           \tag{10}
+ \end{aligned}
+$$
+右边乘法按分量取。证明只须把每个符号的原始权改乘 $e^{d_j\sigma}$，上面的右腿乘积变成 $X_j\cosh d_j+Y'_j\sinh d_j$。从 (4)、(10) 得到一个明示的联合协方差
+$$
+ \operatorname{Cov}_{\mathcal E_0}(R,G)=
+ \begin{pmatrix}
+ D & H_L K_{0,LH}H_R\\
+ H_R K_{0,HL} H_L & H_R K_{0,HH}H_R+\operatorname{diag}(v_j m_{+,j})
+ \end{pmatrix},                                                     \tag{11}
+$$
+其中 $H_L=\operatorname{diag}(h),H_R=\operatorname{diag}(v)$。左侧表示拼接向量的协方差矩阵。分块作 Schur 补给出回返矩阵的下界。相应的上界不能仅由符号平均后的单腿均值推出。

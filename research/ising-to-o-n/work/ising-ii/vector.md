@@ -145,3 +145,94 @@ $$
  H(l)\le lbc\,(p_{\min(l,b,c)}-p_\infty).
 $$
 对固定 $p$，这在 $n,b,c$ 长宽比有界时给出一致上界。另由逐点增长时的 $H(l)\le C'(p+1)^2$，对 $1\le p\le n-1$ 有 $\log\mathbb E(1+2|W_n|)^p\le C'(p+1)^3$，所以在 $1\ll\log w\le c n^2$ 范围内以 $p\asymp\sqrt{\log w}$ 优化 Markov 不等式，得到 $\Pr(|W_n|\ge w)\le C\exp[-c'(\log w)^{3/2}]$。这项热迹推论不需要荷能量的凸性，仍没有反向控制热迹。
+
+## 三、四分量的大荷充分条件
+
+以下再取 $N=3,4$。给任意一族有限自由横截面 $B$，$M=|B|$。对其正传递核 $K$ 和一个固定旋转平面定义
+$$
+ E_q(B)=\log\frac{\|K\|}{\|K|_{\text{荷 }q}\|},\qquad
+ g_*(\mu)=\sup_B\frac1M\sup_{q\in\mathbb Z}(\mu q-E_q(B)).
+$$
+这里只对截面取上确界，不假定其等于某一热力学压强。若
+$$
+ g_*(\mu)\le C|\mu|^3\qquad (|\mu|\le\mu_0),                         \tag{7}
+$$
+则该族内一致有
+$$
+ \boxed{\qquad t_n(B)\le C' M/n^2\qquad(n\ge1).\qquad}                 \tag{8}
+$$
+当截面族取 $[-4R,4R]^2$ 时即得标准柱曲率有界。此处给出单向充分条件，未建立 (7)。
+
+记 $\boldsymbol e$ 为全层各点都取第一基向量，$\boldsymbol e_\theta$ 为它整体旋转后的构形，$Z_n(\theta)=K^n(\boldsymbol e,\boldsymbol e_\theta)$。令 $\lambda_0=\|K\|$、$\psi_0$ 为单位正首向量。由严格正的连续核，首向量唯一且旋转不变。置
+$$
+ D_n^0=\log\frac{Z_n(0)}{\lambda_0^n\psi_0(\boldsymbol e)^2}.
+$$
+对 $n\ge2$，谱分解给 $D_n^0\ge0$，而平稳柱中相距 $n$ 的两层同时全固定所产生的混合压强恰为 $D_n^0$。具体地，平稳层边缘密度为 $\psi_0(x)^2$，两层联合密度为 $\lambda_0^{-n}\psi_0(x)K^n(x,y)\psi_0(y)$，在两层都取 $\boldsymbol e$ 时除以两个边缘密度之积即可。用两组有限纵场，先在有限外接长柱上用 (2)，再将两层固定并送外接长度趋于无穷，得 $D_n^0\le 2\log(2)t_n(B)$。
+
+写 $b_q(n)$ 为 $Z_n(\theta)$ 的 Fourier 系数。对 $n>k\ge2$ 有
+$$
+ 0\le b_q(n)\le (\lambda_0 e^{-E_q(B)})^{n-k} b_q(k).
+$$
+确实，$Z_n$ 的系数为向量 $K(\boldsymbol e,\cdot)$ 在对应荷上投影后对 $K^{n-2}$ 的二次型，荷正负约定可用反射互换。插入纯虚角时 Fourier 级数仍绝对收敛，因为旋转后单层的有限图积分对角度整解析。故对实 $A$，
+$$
+ \tfrac12 A^2 t_n(B)
+ \le \log\frac{Z_n(-\mathrm i A)}{Z_n(0)}
+ \le D_k^0-D_n^0+(n-k)M g_*\!\left(\frac A{n-k}\right).
+$$
+左边来自 (1)。与 [XY 的荷能谱比较](../large-charge/proof.md)同样，这一步无需非零荷扇区之间的凸性。现在固定 $A=8$，取 $k=\lfloor n/2\rfloor$，对充分大的 $n$ 得
+$$
+ \frac{t_n(B)}M
+ \le \frac{C''}{n^2}+\frac{\log 2}{16}\frac{t_k(B)}M .
+$$
+因为 $n/k\le3$ 且 $9(\log2)/16<1$，用初始界 $t_l(B)\le\beta M/l$ 归纳得 (8)。
+
+最后，(7) 当且仅当存在 $c>0$ 对族内全部 $q,B$ 有
+$$
+ E_q(B)\ge c\min\{|q|,|q|^{3/2}/\sqrt M\}.
+$$
+必要性在 $\mu q-C M|\mu|^3$ 中取 $\mu$ 与 $q$ 同号、绝对值为 $c_0\min(1,\sqrt{|q|/M})$，$c_0$ 足够小。充分性在 $|\mu|\le c/2$ 时略去 $|q|\ge M$ 的非正项，对余下的 $|q|$ 当实数优化即可。
+
+## 分开平面内外的耦合
+
+上述源场论证也给出精确的各向异性方向。允许内边作用为
+$$
+ J_e^\parallel(X_iX_j+Y_iY_j)+
+ J_e^\perp\sum_{a=3}^N s_i^a s_j^a,
+ \qquad J_e^\parallel,J_e^\perp\ge0 .
+$$
+旋转仍限于首个平面。$D_h,P_h,V_h$ 各自随 $J_e^\parallel$ 递增，随 $J_e^\perp$ 递减。因为第一块边强对数导数是随 $r$ 递增的条件 XY 点积乘 $\sqrt{r_i r_j}$，第二块的边强对数导数则随 $r$ 递减。增大第一类边时条件相位代价也直接递增，增大第二类边时条件相位代价不变。这个方向相反的比较说明两个分量块的耦合不能在上述证明中同时放大。
+
+对 $N=4$，还可给余下两坐标所在平面也加角。用 $D_{12}(A,B),P_{12}(A,B)$ 表示两平面分别取相位 $A,B$ 时相对于零偏移的对数代价和纯虚增压，单一平面的值分别记为 $D_1(A),D_2(B)$ 等。场仍可沿第一平面的 $X$ 轴。有
+$$
+ D_{12}(A,B)\ge D_1(A)+D_2(B),\qquad
+ P_{12}(A,B)\le P_1(A)+P_2(B).
+$$
+给定 $r$ 后，两块配分比分解为乘积。两个实角配分比分别随 $r$ 递减和递增，两个纯虚角配分比分别随 $r$ 递增和递减，故均用 FKG 的负向比较。若一实一虚，则对相应两项的乘积改用正向比较。
+
+特别地，对任意两个平面内的边流线性读数 $U,V$，各自取平方后，在**不同且正交**的两个旋转平面上有 $\operatorname{Cov}(U^2,V^2)\le0$，在**同一个**平面上则有 $\operatorname{Cov}(U^2,V^2)\ge0$。第一式在给定振幅后独立，两个条件方差沿 $r$ 相反单调。第二式对 $N=3,4$ 均成立，两个条件方差同向单调，且在同一块内[整数流四阶正性](../continuity/cumulant.md#四阶张量)给出条件协方差至少为两倍条件交叉协方差的平方。取平均还得到同平面上 $\operatorname{Cov}(U^2,V^2)\ge2\operatorname{Cov}(U,V)^2$。这些符号都针对零偏移流律。
+
+## 假想无界曲率的荷密度
+
+(8) 失败时，还能直接找到违反能量下界的荷。取 $n,B$ 使 $n^2 t_n(B)/M$ 趋于无穷，选 $1\le m\le n$ 最大化该截面上的 $m^2t_m(B)$。由 $t_m(B)\le\beta M/m$ 可知 $m\to\infty$ 且 $m^2t_m(B)/M\to\infty$。则存在正整数 $q$ 满足
+$$
+ q\ge c t_m(B),\qquad E_q(B)\le C q/m,\qquad
+ \frac{m^2q}{M}\to\infty,\qquad \frac qM\le C_\beta/m .                \tag{9}
+$$
+事实上取 $k=\lfloor m/2\rfloor$，有 $t_k(B)\le9t_m(B)$。在上述谱比较中保留本截面的上确界，令 $A=8$，则
+$$
+ \sup_q[8q-(m-k)E_q(B)]\ge(32-18\log 2)t_m(B).
+$$
+取达到右侧一半的荷即可，因所有 $E_q\ge0$，前三项随即得到。
+
+最后一项可由复偏移均摊直接证明。对单步时间传递核，在所有时间键上置同一纯虚角 $-\mathrm i\mu$，取模后逐点受 $e^{\beta M(\cosh\mu-1)}K$ 控制，因此算子范数至多为相同因子乘 $\|K\|$。在每个荷 $q$ 上新核却恰为 $e^{\mu q}K$，因为相应实角时是整体旋转，取固定荷的矩阵元后两侧整解析。故
+$$
+ E_q(B)\ge\mu q-\beta M(\cosh\mu-1).
+$$
+取 $\mu=2C/m$ 与 $E_q(B)\le Cq/m$ 合并即给 (9)。特别地，所需的 $|q|^{3/2}/\sqrt M$ 下界只要在趋零荷密度处证明，固定正密度以上由同一不等式取充分小的固定 $|\mu|$ 即得线性界。这里的 $m$ 未必与初始长度 $n$ 同阶。
+
+对最初的标准柱 $n=2R+2, M=(8R+1)^2$，有 $M/m^2\ge c>0$，因而 (9) 中还必有 $q\to\infty$。同时
+$$
+ \frac{\sqrt{M} E_q(B)}{q^{3/2}}
+ \le C\sqrt{\frac M{m^2 q}}\to0 .
+$$
+所以专为证明 $\sup_R\mathcal T_R<\infty$，只需在 $R\to\infty$、$q\to\infty$ 且 $q/M\to0$ 的联合极限证明上述比值的下极限严格为正。这个版本不要求各个固定荷的下界。与先固定 $q$ 取大截面的判据相比，此处要对稀薄但增长的荷数给出统一控制。
