@@ -114,3 +114,10 @@ $$
 由[压强积分推论](../work/continuity/scale.md#无条件的对数平均)，在 $\beta_\chi$ 的二进周期立方体，$n^3(p_n-p_\infty)<\delta$ 的尺度上密度至多 $C\sqrt\delta/(1+\log(1/\delta))^{3/2}$。这项下界不提供临界压强误差的上界。
 
 [自由投影簇的一臂概率](../work/continuity/arm.md)与齐向边界磁化在 $g_\beta(s)=o(s^3\log(1/s))$ 时都有轴向点积二点一半的上下指数。若进一步扭转曲率有界，[纯接触子列](../work/lee/plateau.md)必须在每个固定比例周期立方体中使磁场读数与电荷渐近解耦。两项都是条件结论。
+
+## 周期原子、自由薄层与带荷路径
+
+* [层磁化与原子](../work/continuity/atom.md)用荷一的有界乘算子处理三维 XY 偶周期立方体。在有序区 $\operatorname{Var}W_n\asymp n$，$\Pr(W_n=0)\asymp n^{-1/2}$，且绕数质量的平方根有离散梯度界。在零磁化区，$\sqrt n\,\Pr(W_n=0)\to\infty$。[纪录尺度判据](../work/large-charge/record.md)只需控制刷新纪录的平板长度上的中性损失。
+* [自由薄层](../work/embedding/association/slab.md)给 $\beta\le\beta_m$ 时任意固定厚度的横向指数衰减，允许相关长度为厚度的高次幂。[无接触读数和 Wolff 簇](../work/os/disintegration.md)在曲率一致有界时把全部接触质量解释成独立的白噪声。
+* [分段折返](../work/sector/slab.md)、[消圈后的匹配](../work/loop/contact.md)和[有向吸收概率](../work/loop/absorption.md)提供带荷穿越的局部估计。[开迹占用](../work/lee/density.md)和[逐路删谱](../work/dimer-color/spectrum.md)分别从双层压强和匹配零点控制多荷状态。尚缺足够大的相遇损失。
+* [三、四分量的重叠压强](../work/dimer-hit/vector.md)以及[两个横向颜色](../work/dimer-hit/transverse.md)用振幅分组检验多分量迁移。平面信息及接触的不同目标见[唯一性路线](../work/ising-ii/README.md)和[平面自旋二判据](../work/ising-iii/plane.md)。
