@@ -7,7 +7,9 @@
 $K$ 表示相位曲率，即 Fourier 整数流的协方差。在不同边上，它是实自旋电流关联的负值。同轴读数记为 $L(t)=K_{00}(te_0)$。
 
 * [任意温度的无限体积估计](decay.md)给 $K_{ij}(x)=O((1+|x|)^{-3})$。对 $0<\alpha<2$，单线 $L(t)=O(t^{-3-\alpha})$ 等价于谱为 $O(|k|^\alpha)$，也等价于所有位移有该点态衰减。
-* [主项与方向](stiffness.md)给 $\widehat K(k)=\rho(\mathbf1-kk^{\mathsf T}/|k|^2)+o(1)$，其中 $\rho$ 等于齐次正场的零场极限刚度，且 $2\pi t^3 L(t)\to\rho$。[平面求和](plane.md)把 $\rho$ 与化学势增压的二次项及自旋二点相连，特别在 $\beta<\beta_m$ 有 $\rho=0$。若 $\beta=\beta_\chi$ 有 $\rho>0$，则磁场落在高斯自由场分支，[触面迹](sharpness/terminal.md)还必须具有正比例的弹道片段。
+* [主项与方向](stiffness.md)给 $\widehat K(k)=\rho(\mathbf1-kk^{\mathsf T}/|k|^2)+o(1)$，其中 $\rho$ 等于齐次正场的零场极限刚度，且 $2\pi t^3 L(t)\to\rho$。[平面求和](plane.md)把 $\rho$ 与化学势增压的二次项及自旋二点相连，特别在 $\beta<\beta_m$ 有 $\rho=0$。
+* [镜像质量层](barrier.md)与[两流解耦](../continuity/decouple.md)共同排除零磁化高斯自由场分支上的正刚度。由[刚度阈值](../continuity/onset.md)得到 $\rho>0$ 与自发磁化为正等价。[斜条带的累计谱界](strip.md)把柱体曲率估计传至周期立方体的一整段频率。特别地，在 $\beta\le\beta_m$，周期体积的横向频率趋于零时，相应角流曲率一致趋于零。
+* [触面迹](sharpness/terminal.md)给出条件定向的二阶比较及正刚度下的弹道必要条件。若原归一化磁场为非零高斯自由场，[零容量删边](sharpness/capacity.md)及[指定端点的开迹](sharpness/short.md)给出进一步的有条件检验。
 * [四点相位探针](square.md)给相反方向的限制。在 $[\beta_\chi,\beta_m]$ 上，纵向单线不可能有 $L(t)=O(t^{-4-\epsilon})$，任意 $\epsilon>0$ 均如此。若平方泡图在全部尺度有 $B_R\lesssim X_R^2/R^3$，则 $\widehat K_{00}(0,p,p)\gtrsim p$。
 * [偶周期立方环面](current.md)上，单线 $t^{-4}$ 的统一上界足以控制横向正弦电流的方差。[带限波形提升](sharpness/amplification.md)把此方差转为带限电流的全部固定指数矩。[双盖等价](../embedding/cover.md)说明只用立方体绕数方差即可推出固定端曲率有界，[稀疏尺度](sharpness/sparse.md)给出只为得到一个非高斯子列所需的密度条件。
 

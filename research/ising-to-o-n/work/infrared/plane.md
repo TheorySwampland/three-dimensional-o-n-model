@@ -83,7 +83,7 @@ $$
 
 反过来，固定正场，记增压为 $D_\beta(\mu,h)$。由[整数电流的纯虚比较](../continuity/cumulant.md)有 $D_\beta(\mu,h)\ge 4D_\beta(\mu/2,h)$，因有限图可把正场接至同一鬼点。迭代并用正场的二次首项得到 $D_\beta(\mu,h)\ge\rho_\beta(h)\mu^2/2$。对固定 $\mu$，由[增压比较](../lee/stiffness.md#开口和周期的极限)有 $0\le D_\beta(\mu,h)-g_\beta^{\rm chem}(\mu)\le h$。令 $h\downarrow0$，即得 $g_\beta^{\rm chem}(\mu)\ge \rho\mu^2/2$。因此上面所有 $\rho=0$ 的情形均有 $g_\beta^{\rm chem}(\mu)=o(\mu^2)$。
 
-若 $\beta=\beta_\chi$ 且 $\rho>0$，则由 (3) 和[滑动红外界](scale.md)有 $X_R\asymp R^2$。由[红外二分](../os/vector/infrared.md)，这将迫使磁化场收敛到高斯自由场。这里没有排除这个分支。反之，$\rho=0$ 也未得到三次化学势压强上界。
+若 $\beta=\beta_\chi$ 且 $\rho>0$，则由 (3) 和[滑动红外界](scale.md)有 $X_R\asymp R^2$。由[红外二分](../os/vector/infrared.md)，这将迫使磁化场收敛到高斯自由场。结合[镜像质量层](barrier.md)和[两流解耦](../continuity/decouple.md)，可进一步排除这个正刚度分支。反之，$\rho=0$ 也未得到三次化学势压强上界。
 
 ## 从自旋异常指数到电流增益
 

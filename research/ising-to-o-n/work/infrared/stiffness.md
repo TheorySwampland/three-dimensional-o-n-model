@@ -31,7 +31,7 @@ $$
           \sum_x x_0^2\langle\sin\theta_0\sin\theta_x\rangle_{\beta,h}.}          \tag{2}
 $$
 
-此处正场为齐次 $h\sum_x\cos\theta_x$，先在自由图中取热力学极限。右侧是[正场屏蔽刚度](../lee/stiffness.md#正场刚度)。计算 (1) 无须平移不变态的分类。$\beta<\beta_\chi$ 时 $\rho=0$，因为二点指数衰减，且由[方向比较](../os/direction.md)和[同号荷上界](../switch/identity.md)，远距离的 $K$ 也指数衰减，故谱连续且其零值被守恒式消去。在 $\beta=\beta_\chi$ 时，这里没有判定 $\rho$ 为零；即使为零，(1) 也未给出 $|x|^{-4}$ 的衰减。
+此处正场为齐次 $h\sum_x\cos\theta_x$，先在自由图中取热力学极限。右侧是[正场屏蔽刚度](../lee/stiffness.md#正场刚度)。计算 (1) 无须平移不变态的分类。$\beta<\beta_\chi$ 时 $\rho=0$，因为二点指数衰减，且由[方向比较](../os/direction.md)和[同号荷上界](../switch/identity.md)，远距离的 $K$ 也指数衰减，故谱连续且其零值被守恒式消去。在 $\beta=\beta_\chi$ 时，$\rho=0$ 另见[镜像质量层](barrier.md)和[刚度阈值](../continuity/onset.md)。(1) 本身未给出 $|x|^{-4}$ 的衰减。
 
 以下在两点层次推广 [Qiu，§§3.4–3.5](https://arxiv.org/abs/2612.26587) 的复旋转和双镜面论证。那里的空间标量定理不能直接套用到电流。这里反射作用于电流的方向，复旋转的增长估计也要另计两个方向向量。
 
