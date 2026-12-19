@@ -58,3 +58,14 @@
 ## 温度与 Gibbs 态
 
 [有序区的加强](../work/continuity/order.md)把自由与齐向边界的 $O(2)$ 不变读数比较扩展至全部 $0<\beta<\infty$。正磁化时用四单位电荷在合流中产生至少两条无限轨道的正概率事件，并用红色遍历性及蓝色条件能量的下界在该事件上读取无条件能量。由此得到[平移不变 Gibbs 态分类](../work/continuity/state.md)与三维磁化的全温度连续性。这里不分类破坏平移的界面态。
+
+## 扭转与非高斯性
+
+在三维 XY 的两个候选临界点，有以下相互衔接的判据。
+
+* 对两个分离正窗，[四阶亏损乘柱体扭转曲率](../work/os/vector/twist.md)有正下界，前提是按窗口方差归一化后互协方差不消失。[接线串联](../work/lee/series.md)已给扭转本身的全尺度正下界。仍需曲率的上界。
+* [电荷压强](../work/lee/potential.md)表明，全尺度曲率有界等价于实化学势的单位体积增压 $g_\beta(\mu)=O(|\mu|^3)$，也等价于大整数荷的有限截面能量条件。[屏蔽估计](../work/lee/screen.md)给出一个充分条件 $m_T(h)\gtrsim(hM(h))^{1/3}$，其中 $m_T$ 是正场横向质量。已得到的反向估计有对数损失。
+* [一般实相位的二次上界](../work/walsh/finite/opposite.md)从零相位曲率控制扭至对向的代价，给出分离面补偿的加权估计。[任意角度的全对齐比较](../work/ising-ii/annulus/twist.md)用同一类量控制分离区域的经典信息。[复源恒等式](../work/walsh/finite/route/complex.md)给出开迹上的方差解释。
+* 在适当尺度，[双层压强](../work/dimer-hit/volume.md)于高斯极点的一致有界性同时检测平方泡图上界和正的四阶亏损。[四副本局部锁定](../work/loop/pin.md)已在全部点强制相位约束时提供所需正性，尚缺部分约束或去权版本。
+
+[三、四分量专页](../work/os/vector/README.md)另列不同端点、四阶判据及其分量限制。[有向源的矩阵比较](../work/embedding/magnetic.md)及其[谱表示](../work/embedding/pencil.md)涉及同号微分，未完成一般有符号迹协方差比较。
