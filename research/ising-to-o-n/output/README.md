@@ -159,3 +159,17 @@ $$
 [近处的反射配对](../work/continuity/prediction.md)足以控制任意远处的半空间预测，无需两次插入重合处的方差。在 $\beta\le\beta_m$，各整数荷的轴向相关统一满足 $g_m(R)\le C(r/R)g_m(r)$。[同侧反射](../work/infrared/reflection.md)和[倍荷温度积分](../work/infrared/multiple.md)据此控制荷一与荷二的温度响应，特别是 $\beta_\chi<\beta\le\beta_m$ 时 $r^4g_2(r)\to\infty$。在 $\beta_\chi$，若能证明[平面角流的有号比较](../work/os/plane.md)，即可得到所有半径的 $g_1(r)\gtrsim r^{-3/2}$。参见[正交磁窗上的后验交叉响应](../work/switch/visit/transverse.md)和[双簇割](../work/switch/visit/diameter.md)。
 
 [无迹键能量](../work/ward/white.md)在体积平方根定标下收敛到与磁场独立的非退化白噪声，无需热容假设。离接触的[五次齐次项](../work/ward/leading.md)只能是 $\kappa\partial_i^2\partial_j^2(4\pi |x|)^{-1}$，$\kappa\ge0$，XY 与 Ising 均适用。[原场](../work/ward/primitive.md)与[谱修正](../work/ward/filter.md)可以保持整面配对，但依赖整张平面，尚缺横向局域性。
+
+## 任意分量数与任意平移不变态
+
+[稀疏改动层间核](../work/continuity/plane.md)利用周期转移算子的范数，得到任意平移不变最近邻球面 Gibbs 态的坐标反射对称性及正性。[按尾事件耦合两份自旋](../work/continuity/glue.md)证明尾事件域等于平移不变事件域，进而沿斜面交替拼接，并以熵比较恢复原态，得到面对角反射正性。包括 $N=1$。
+
+因此三维每一平移遍历 Gibbs 态都有[全尺度自由涨落](../work/continuity/ergodic.md)。令 $m$ 为该态的磁化向量，取 $R^{-5/2}\sum_x f(x/R)(s_x-m)$，极限协方差为 $A/(4\pi|x-y|)$，其中
+$$
+  |m|^2 I-mm^{\mathsf T}\preceq \beta A\preceq I .
+$$
+高斯性使用中心化高斯支配、反射零范数和聚簇，不需要四点不等式。未给出全部遍历态的分类。这个归一化下若零场临界遍历态有非退化极限，它必为自由场，故要找有不同涨落律的临界场，仍需在零振幅方向用方差重新定标。
+
+[量子核的 Lorentzian 收缩](../work/ising-ii/lorentz.md)及[逐点弦定位](../work/ising-ii/annulus/chord.md)给任意 $N\ge3$、外场共用余维至少二的子空间时，该子空间内的两点协方差算子范数不超过一个未受场分量的两点函数。[半圆插值](../work/ising-ii/semicircle.md)给出任意 $N\ge2$、有符号同轴背景下逐点独立选方向的次高斯压强界。另见[力矩与压强的联合圆盘](../work/ising-ii/torque.md)。
+
+[真实软场释放](../work/embedding/soften.md)以每个外标签初始的传输份额分别计费。[长边层级](../work/embedding/hierarchy.md)用有限面密度的增强实现压强误差 $Cs_l/J$，增强本身的中性压强仍待控制。[弱场频率响应](../work/lee/logistic.md)给有序区的配对终点方差消失与尺度方程。
