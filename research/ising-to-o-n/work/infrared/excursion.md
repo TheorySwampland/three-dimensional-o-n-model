@@ -2,7 +2,7 @@
 
 ## 结论
 
-使用[易轴响应](anisotropy.md)的 $Q_R,X_R,B_R,D_R,f,V_R,E_R,H_R$，以及同一对相距 $LR$ 的盒和其间走廊 $P_R$。本页给出单份整数流中的精确局部恒等式，并把 $\beta_\chi=\beta_m$ 归结到一个**平均**损耗上界。这个上界尚待证明。无条件地，若存在中间相，则在其中几乎每个温度上、无界的尺度列上，下面的 (7) 必然失败，且不能只在有限尺度失效。
+使用[易轴响应](anisotropy.md)的 $Q_R,X_R,B_R,D_R,f,V_R,E_R,H_R$，以及同一对相距 $LR$ 的盒和其间走廊 $P_R$。本页给出单份整数流中的精确局部恒等式，并把 $\beta_\chi=\beta_m$ 归结到一个**平均**损耗上界。这个上界尚待证明。若存在中间相，则在其中几乎每个温度上，沿一列无界尺度，(7) 两边之比趋于无穷，且损耗几乎全由局部时间总量至少为 $c_\beta\log\log R$ 的闭迹产生。
 
 记 $u_y=\langle z_y\bar z_f\rangle$，$C_{yw}=\cos(\theta_y-\theta_w)$，定义
 
@@ -87,7 +87,7 @@ $$
 +\sum_{v\sim w}J_{wv}r_v\operatorname{Cov}_{J^t}(|z_{rf}|^2,C_{wv})$，
 用同号荷上界、Ginibre 与邻边移荷即可。右侧采用未削弱的 $u$。
 
-**判据。** 若在任一候选开区间 $(\beta_\chi,\beta_m)$ 内某非退化闭子区间上、几乎每个 $\beta$ 和全部充分大的二进 $R$ 有
+**判据。** 若在任一候选开区间 $(\beta_\chi,\beta_m)$ 内某个正 Lebesgue 测度的集合 $S$ 上、每个 $\beta\in S$ 和全部充分大的二进 $R$ 有
 
 $$
 \sum_{y\in P_R}\int(V_R-V(t))\,d\mathcal L_y
@@ -95,7 +95,7 @@ $$
        \sum_{y\in P_R}\int\sum_w\ell_w u_w\sqrt{b_w}\,d\mathcal L_y,             \tag{7}
 $$
 
-则该区间不可能存在。允许充分大所需的阈值依赖 $\beta$。右端的 $u_w\sqrt{b_w}$ 是 (6) 中的上界与未弱化时局部导数的几何平均，另允许平方根对数损失。以下证明只需在 (3) 型尺度或后面选出的正幂纪录上有 (7)。
+则该区间不可能存在。允许充分大所需的阈值依赖 $\beta$。右端的 $u_w\sqrt{b_w}$ 是 (6) 中的上界与未弱化时局部导数的几何平均，另允许平方根对数损失。以下证明只需在[易轴响应的 (3)](anisotropy.md) 所用的纪录以及后面选出的合适尺度上有 (7)。
 
 先估计右侧。令 $W_w=\sum_{y\in P_R}G_{yw}^2$。有 $\sup_w W_w\le C B_R$，由 Cauchy–Schwarz、分壳和位置比较即得。具体地，在 $O_L(R)$ 内用 $B_{C_L R}\lesssim_L B_R$，远处用[滑动红外界](scale.md) $G_{yw}\le C_L X_R/(R^2 |w|_\infty)$。后者还给 $u_w\le C_L R X_R/|w|_\infty$。因 $B_R\gtrsim X_R^2/R^3$，得到
 
@@ -125,14 +125,13 @@ $$
 
 ## 由纪录到整个温区的矛盾
 
-先固定 (7) 与[温度预算](anisotropy.md)同时成立的 $\beta$。沿 (3) 型纪录（这里指 [anisotropy.md 的 (3)](anisotropy.md)），$q_R\le C_\beta(\log R)^3$，$D_R\gtrsim_\beta1$，$B_R\lesssim_\beta D_R\log R$，所以 (9) 迫使
+从 $S$ 中选一个 (7) 与[温度预算](anisotropy.md)同时成立的 $\beta_0$，并选 $\beta_0<\beta_1<\beta_m$，使 $S\cap[\beta_0,\beta_1]$ 仍有正测度。沿 $\beta_0$ 的纪录，$q_R\le C_{\beta_0}(\log R)^3$，$D_R\gtrsim_{\beta_0}1$，$B_R\lesssim_{\beta_0} D_R\log R$，所以 (9) 迫使
 
 $$
-X_R\ge c_\beta R^2/(\log R)^{12}.
+X_R(\beta_0)\ge c_{\beta_0} R^2/(\log R)^{12}.
 $$
 
-因而可选内温区中的一个 $\beta_0$，使一列 $N\to\infty$ 上
-$X_{2^N}(\beta_0)/2^{2N}\ge c N^{-12}$。以下对 $\beta>\beta_0$ 的一段非退化闭区间处理，可安排仍位于 (7) 的适用温区。
+因而一列 $N\to\infty$ 上 $X_{2^N}(\beta_0)/2^{2N}\ge c N^{-12}$。
 
 写 $a_k=X_{2^k}/2^{2k}$。由[滑动红外界](scale.md)，存在统一 $C$ 使 $a_k\le C a_j$ 对 $k\ge j$ 成立；$a_k$ 随温度单调不减且在整个温区一致有界。取 $\eta=1/8$。称 $k$ 为合适尺度，若
 
@@ -143,7 +142,7 @@ $$
 在所选的 $N$ 上，对所有 $\beta\ge\beta_0$，$k\in[N/2,N]$ 中除去 $O(\log N)$ 个以外都合适。为证，置 $m_k=\min_{j\le k}a_j$，故 $m_k\le a_k\le C m_k$。若不合适，某 $j<k$ 有
 $\log(m_j/m_k)\ge\log 2+\eta(k-j)\log2$。选择最靠右的坏 $k$ 及一个见证区间 $(j,k]$，去掉整个区间再从剩余者中最靠右者重复，直到穷尽。各区间不交，坏点数至多是区间总长度，而总对数下降量不超过 $\log(m_0/m_N)=O(\log N)$。这证明了断言。
 
-合适尺度上 $X_s/X_R\lesssim(s/R)^{2-\eta}$，故 $B_R\lesssim D_R$，且 (4) 型易轴响应下界仍可用（固定的 $L$ 不变）。这里及下文 $R=2^k$。由 $a_k\ge c N^{-12}$，$D_R=a_k^2 R$ 在该段指数级增长。于是 (9) 中无论哪项占优都有
+合适尺度上 $X_s/X_R\lesssim(s/R)^{2-\eta}$，故 $B_R\lesssim D_R$，且[易轴响应的乘积下界](anisotropy.md)仍可用（固定的 $L$ 不变）。这里及下文 $R=2^k$。由 $a_k\ge c N^{-12}$，$D_R=a_k^2 R$ 在该段指数级增长。于是对 $\beta\in S\cap[\beta_0,\beta_1]$，(9) 中无论哪项占优都有
 
 $$
 q_R\ge c_\beta (k a_k)^{-1/3} .
@@ -152,13 +151,13 @@ $$
 若第一项占优，$q_R\gtrsim_\beta\sqrt{R D_R}$ 已远大于右边。若第二项占优，代入 $X_R=a_kR^2$ 约分即可。由[全部内壳的温度估计](../os/temperature.md)，$k a_k\to0$，故在合适尺度上 $q_R$ 可换成 $E_R/V_R$，允许改变常数。
 
 置 $A_k=V_R/R^5\asymp a_k$。固定 $k$ 时 $A_k$ 随 $\beta$ 单调，且
-$A_k'\ge E_R/R^5$ 几乎处处，由有限盒先积分、留下有限边、热力学极限及 Lebesgue 微分即得。因此在几乎处处的 $\beta$ 上，所选各段的全部合适 $k$（充分大）满足
+$A_k'\ge E_R/R^5$ 几乎处处，由有限盒先积分、留下有限边、热力学极限及 Lebesgue 微分即得。因此在 $S\cap[\beta_0,\beta_1]$ 几乎处处，所选各段的全部合适 $k$（充分大）满足
 
 $$
 \frac{d}{d\beta} A_k^{1/3}\ge c_\beta\, k^{-1/3}.                               \tag{10}
 $$
 
-取 $k\in[N/2,N]$ 的平均，把 (10) 乘 $N^{1/3}$，下极限在几乎处处严格正。由 Fatou，对温度积分后的下极限也严格正。另一方面单调函数的导数积分至多是端点之差，在所取闭区间右端 $\beta_1<\beta_m$，有 $a_k(\beta_1)=o(1/k)$，所以这些积分平均乘 $N^{1/3}$ 后趋于零。矛盾。
+取 $k\in[N/2,N]$ 的平均，把 (10) 乘 $N^{1/3}$，下极限在 $S\cap[\beta_0,\beta_1]$ 几乎处处严格正，在其余温度几乎处处非负。由 Fatou，对整个 $[\beta_0,\beta_1]$ 积分后的下极限也严格正。另一方面单调函数的导数积分至多是端点之差，在所取闭区间右端 $\beta_1<\beta_m$，有 $a_k(\beta_1)=o(1/k)$，所以这些积分平均乘 $N^{1/3}$ 后趋于零。矛盾。
 
 ## 未解步骤
 
@@ -171,3 +170,27 @@ $$
 $$
 
 这解释了为何尝试几何平均。额外的 $Z/Z_t$ 在闭迹积分中恰消掉 $Z_t/Z$，但单独的未归一化游走积分未由 (4) 控制，不能丢失原有配分比。要完成 (7)，需控制长闭迹造成的放大，或用另一种保留相同热响应量级的上界。
+
+## 中间相要求的长闭迹
+
+记 (7) 的左侧为 $F_R$，右侧去掉 $C_\beta\sqrt{\log(2R)}$ 为 $T_R$。二者有限，且 $T_R>0$，后者只需取 $A\cap P_R$ 中一点上的二步返回。各量随 $\beta$ 可测，由局部读数的极限和单调求和可见。上述判据说明若存在中间相，则在其中几乎处处
+
+$$
+\limsup_{R=2^k\to\infty}\frac{F_R}{T_R\sqrt{\log(2R)}}=\infty.                 \tag{11}
+$$
+
+在任一对应比值趋于无穷的子列，令 $F_R^{\le h}$ 只计 $\sum_w\ell_w\le h$ 的闭迹。对沿弱化的每个中间图，由单边能量的绝对值至多一，
+
+$$
+\log(Z/Z_t)\le \beta\sum_{\{v,w\}}(1-r_v r_w)\le 6\beta\sum_w \ell_w .
+$$
+
+对上节的几何平均积分，得到 $F_R^{\le h}\le C e^{6\beta h}T_R$。故取 $h=(12\beta)^{-1}\log\log(2R)$，即有 $F_R^{\le h}/F_R\to0$。每点至多贡献一个单位时间，长闭迹至少访问 $h$ 个不同点。
+
+若某个满足温度预算的 $\beta$ 还满足 $\limsup\log X_R/\log R<2$，则可把上述 $h$ 增至 $c_\beta\log R$。事实上，沿最初的纪录尺度（无需 (7)），(4) 的访问代价及 Cauchy–Schwarz 给 $T_R/V_R\le C B_R\sqrt{X_R q_R}$。另一方面 (5) 及[易轴响应的乘积下界](anisotropy.md)给 $F_R/V_R\ge c R D_R/q_R-Cq_R$。代入 $q_R=O_\beta((\log R)^3)$ 和 $B_R\lesssim_\beta D_R\log R$，在全部充分大的纪录尺度有
+
+$$
+\frac{F_R}{T_R}\ge c_\beta\,\frac{R}{\sqrt{X_R}(\log R)^{11/2}} .
+$$
+
+若 $X_R\le R^{2-\rho}$ 且 $\rho>0$，则 $h=(\rho/(24\beta))\log R$ 已足够。
