@@ -50,3 +50,39 @@ $$
  \Pr(W_n=0)\ge \exp(-H_B(n))\gtrsim1
 $$
 （本节 $B$ 为边长 $n$ 的周期方格）。两项分别使用对应电荷块的首态。结合[零绕数判据](../ising-ii/winding.md)，可见任一端点若有热迹上界，则该尺度的电荷波动也不能退化为恒零。
+
+## 无条件的对数平均
+
+记 $u_n=\Pr(W_n\ne0)$，$H_n$ 为周期立方的对数热迹。由[临界电荷能量的和式与压强积分 (8)–(9)](../large-charge/proof.md#临界尺度与压强)可加强 (1)。对每个 $N\ge4$，
+$$
+ \boxed{\quad
+ \sum_{4\le n\le N,\ n=2^k}
+ \left\{\frac{(1+\log_+(1/A_n))^{3/2}}{\sqrt{A_n}}+
+      \log_+\frac1{H_n}+\log\frac1{u_n}\right\}
+ \le C_\beta \log N .\quad}
+ \tag{3}
+$$
+特别是，$A_n<\delta$ 的二进尺度上密度至多 $C_\beta\sqrt\delta/(1+\log(1/\delta))^{3/2}$，$0<\delta<1$。这里没有热迹上界假设。对 $\beta>\beta_\chi$，引用的两个输入仍可在 $\beta_\chi$ 取值，因为增大逆温度 $\beta$ 时化学势增压不减，一荷能量不增。
+
+**压强项。** 只考虑 $A_n\le e^{-2}/8$，令 $L_n=\log(1/(8A_n))\ge2$。由 (1) 可舍去有限项后设 $L_n/(2n)\le1$。对
+$$
+ I_n=[L_n/(4n), L_n/(2n)],\qquad
+ w_n=L_n^{3/2}/\sqrt{A_n},
+$$
+(2) 给出 $\sqrt{s^3/g_\beta(s)}\gtrsim w_n$，$s\in I_n$。这些区间不必互不相交，但同一点的总权至多常数倍最大权。确实，固定 $s$ 后只计 $s\in I_n$ 的项，每把二进边长乘四，$2ns\le L_n\le4ns$ 迫使 $L_n$ 至少加倍，按奇偶级别各自对 $w_n=\sqrt8 L_n^{3/2}e^{L_n/2}$ 逆向求和即可。于是
+$$
+ \log 2\sum_n w_n
+ =\int_{1/(2N)}^1\sum_n\mathbf1_{I_n}(s)w_n\,\frac{ds}s
+ \lesssim\int_{1/(2N)}^1\sqrt{\frac{s^3}{g_\beta(s)}}\,\frac{ds}s
+ \lesssim_\beta \log N .
+$$
+这里求和仅含上述保留的 $n\le N$，最后一步正是所引 (9)。
+
+**热迹与非零绕数。** 取 $8^i\le (n-1)/8<8^{i+1}$，令 $m_i$ 为半径参数 $8^i$ 的自由横截面一荷能隙。周期立方的一荷能量不超过 $m_i$，所以 $H_n\ge\log(1+e^{-nm_i})\ge e^{-nm_i}/2$。又由[双盖恒等式 (2)](winding.md#双盖恒等式)，
+$$
+ H_n\le2D_n(\pi/2),\qquad
+ e^{-D_n(\pi/2)}\ge1-2u_n .
+$$
+若 $u_n\le1/4$，则 $H_n\le8u_n$。所以后两项各为 $O(1+n m_i)$。每个 $i$ 至多用三次，且 $n\lesssim8^i$，故 (8) 的和式给出 (3)。
+
+这给出小读数的尺度频率。它不能控制 $H_n$ 很大时零绕数的概率，因而尚不解决热迹上界。

@@ -6,10 +6,18 @@
 
 [镜面折叠](work/sector/fold.md)现已给出 XY 的反射差分下界。对 $\beta_\chi\le\beta\le\beta_m$，[尺度推论](work/os/reflection.md)有 $X_R/R^{4/3}\to\infty$、$B_R\ge c\log R$，并有同一列尺度使 $X_r/X_R\le C(r/R)^{3/2}$ 对所有 $1\le r\le R$ 成立。还要把指数严格推过 $3/2$ 并去掉子列限制。
 
-## 下一步
+## 当前首选问题
 
-* **非高斯性。** [四阶判据](work/os/gaussian.md)只需一个正窗。优先攻[横向正弦电流](work/continuity/wave.md)的一个小指数矩，或[立方环绕数](work/continuity/winding.md)的全部指数矩。任一条件给出[两端扭转上界](work/lee/spectrum.md)，从而排除所有二点非接触的高斯子列。另可攻[扣除二点项的双层压力](work/dimer-hit/subtraction.md)，或[镜面标记](work/sector/README.md)的多尺度传递。
-* **唯一性与共形性。** [热迹与平面信息](work/ising-ii/thermal.md)用到更弱的绕数条件，接[整层 Markov 性](work/ising-ii/plane.md)和[外部信息](work/ising-ii/purification.md)。任意混号场的同图比较在[横向](work/ising-ii/background.md)及[纵向](work/continuity/longitudinal.md)均有反例。[红外单位的全极限](work/os/vector/infrared.md)容许零场。
-* **应力与 Ward。** [平移荷](work/ward/charge.md)无需共形假设。[局域双自旋与接触推导](work/ising-iii/README.md)仍需磁场共形极限、径向谱控制和正的自旋二读数。另见[观测屏蔽的高斯检验](work/ward/gaussian.md)。
+在边长 $n=2^k$ 的周期立方体，给每条边取整数净流 $I_e$，权重为各边修正 Bessel 函数 $I_{|I_e|}(\beta_\chi)$ 的乘积，各点守恒。$W_n$ 是一个方向上穿过任一完整截面的总净流。**证明 $\inf_{k\ge2}\Pr(W_{2^k}=0)>0$。** 这是尚未得到的估计。
+
+[零绕数比较](work/ising-ii/winding.md)和[同号双盖](work/embedding/cover.md)已将它与 $\sup_k\operatorname{Var}W_{2^k}<\infty$、周期立方体压强误差 $O(n^{-3})$、固定端扭转曲率有界相互化归。[Ising 检验](work/continuity/ising.md)用已有格点输入得到三维临界 Ising 压强误差 $\asymp n^{-3}$。
+
+[大电荷能隙](work/large-charge/proof.md)给出偏离估计所必需的温度与接缝窗口。可在[折返公式](work/large-charge/return.md)中对两条活动迹选择探索次序。已由电荷压强积分得[周期压强下界的尺度分布](work/continuity/scale.md#无条件的对数平均)。
+
+## 推进方向
+
+* **非高斯性。** 上述任一条件经[联合压强](work/continuity/pressure.md)推出[正场判据](work/lee/volume.md)，排除所有二点非接触的高斯子列。另可攻[双层压力](work/dimer-hit/subtraction.md)或[镜面标记](work/sector/README.md)。
+* **唯一性与共形性。** [热迹与平面信息](work/ising-ii/thermal.md)接[整层 Markov 性](work/ising-ii/plane.md)和[外部信息](work/ising-ii/rate.md)。任意混号场的同图比较在[横向](work/ising-ii/background.md)及[纵向](work/continuity/longitudinal.md)均有反例。
+* **应力与 Ward。** [一次内部旋转流](work/ising-iii/current.md)及[平移荷](work/ward/charge.md)无需共形假设。[局域双自旋与接触推导](work/ising-iii/README.md)仍需磁场共形极限、径向谱控制和正的自旋二读数。
 
 各页区分 $G_{xy}=\langle s_x\cdot s_y\rangle$ 与单分量核 $G_{xy}/N$。一般 $N$ 的选择与适用范围见[高温侧端点](work/os/vector/endpoint.md)和[树上单泡定理](work/sector/tree.md)。

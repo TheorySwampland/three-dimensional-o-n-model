@@ -72,9 +72,24 @@
 
 ## 环面与平面信息
 
-[双盖恒等式](../work/continuity/winding.md)把归一化热迹的二进增量写成配对圈奇绕数事件的负对数。立方环面的时间净流具有一致的全部固定指数矩，当且仅当柱体固定端曲率有界。若只在三种固定比例环面上有一致二阶矩，则等价于立方周期压强误差为 $O(n^{-3})$，也等价于短时间热迹上界。[横向正弦测试](../work/continuity/wave.md)把两个目标合并为一个充分条件，只需一种波形的电流在立方环面有一个一致的小指数矩。尚无此矩的临界证明。
+[双盖恒等式](../work/continuity/winding.md)把归一化热迹的二进增量写成配对圈无奇绕事件的负对数。[单角与零绕数](../work/ising-ii/winding.md)和[纯虚同号双盖](../work/embedding/cover.md)接起来，证明下列条件等价。这里只要求同一个固定温度，尚未判定三维 XY 临界点是否满足它们。
 
-[平面信息估计](../work/ising-ii/thermal.md)由热迹控制两个可用直条带分隔的方块的量子互信息，适用于一般球面自旋。[纯化转移](../work/ising-ii/purification.md)给出对整个外部的充分条件。有关 Ising 比较，混号场使同图的**纵向**连通二点也可比零场大指数倍，见[交错场环](../work/continuity/longitudinal.md)。
+* 二进边长 $n$ 的周期立方体上，第一方向净绕数 $W_n$ 取零的概率有统一正下界。也可以只测 $\pi/2$ 的实扭角，要求配分比一致远离零。
+* $\sup_n\operatorname{Var}W_n<\infty$。等价地，有一个一致的小指数矩，或每个固定指数矩均一致有界。定量形式见[绕数尾界](../work/embedding/association/tail.md)。
+* 立方体每点对数配分函数的误差 $p_n-p_\infty=O(n^{-3})$，或固定比例立方体的归一化热迹一致有界。另见[无条件下界](../work/continuity/scale.md)。
+* 全尺度固定端柱体扭转曲率有界，或 $g_\beta(\mu)=O(|\mu|^3)$。
+
+[横向正弦测试](../work/continuity/wave.md)另给只用一个非零横向频率的充分条件。由[有限体积电流谱](../work/infrared/current.md)，要证明绕数方差上界，只需控制一条直线上相距 $t$ 的电流协方差为 $O(t^{-4})$，$1\le t\le n/2$。无限自由态的[零动量系数](../work/infrared/stiffness.md)等于正场刚度极限，又由[压强的联合凸性与二次比较](../work/continuity/pressure.md)等于 $\lim_{\mu\to0}2g_\beta(\mu)/\mu^2$。即使该系数为零，尚不足以推出所需的有限体积估计。
+
+[平面信息估计](../work/ising-ii/thermal.md)由热迹控制两个可用直条带分隔的方块的量子互信息，适用于一般球面自旋。再由[条带熵率与面积律](../work/ising-ii/area.md)及[切口的尺度差](../work/ising-ii/rate.md)控制同心圆盘对整个远外部的二进平均信息。混号场下同图的**纵向**连通二点也可比零场大指数倍，见[交错场环](../work/continuity/longitudinal.md)。
+
+[双盖回到临界 Ising](../work/continuity/ising.md)利用已有的分别接线、单臂、协方差和滑动估计，得到 $p_n-p_\infty\asymp n^{-3}$、立方热迹上界与正下界、第一奇扇区能隙 $O(n^{-1})$。因而热迹到平面信息的条件在该模型中可以满足。这里没有假定自旋临界指数存在。
+
+## 内部流与空间应力
+
+[一次内部流](../work/ising-iii/current.md)由折叠正性和整面通量得到 $a^{-2}j_i(x)$ 与任意有限磁窗的共同子列极限，允许磁窗互相重叠。该极限满足内部旋转 Ward 恒等式，二点非接触时非零。这个无条件结果只涉及一次插入。[电流的壳预测](../work/ising-iii/current-shell.md)给出了得到两流界并排除异常幂律高斯场的附加条件。
+
+空间应力另见[构造入口](../work/ising-iii/README.md)。由[多环弱重叠](../work/dimer-hit/chain.md)和[径向指数作用](../work/ising-iii/flow.md)，若全格距共形磁极限与紧的径向表示成立且 $1/2\le\Delta<1$，则 XY 的最低磁向量层单纯，无需先证局部平方收敛。仍需给出磁场共形极限、径向输入及自旋二的正读数。
 
 ## 温度、平方泡图与双层读数
 
@@ -85,3 +100,11 @@ $$
  F_R(1)-\frac N2\operatorname{tr}K_R^2=\frac N4\log(1/d_R)+O(1).
 $$
 这里 $K_R$ 是将单分量协方差按算子范数归一化后的矩阵，$d_R$ 是其最高模的四阶亏损除以三。适用 $N=1,2$，无需平方泡图上界。右侧是否一致有界正是非高斯性问题的一种形式。[正场回归检验](../work/switch/diagonal.md)给另一种检测法。
+
+## 电荷差与尺度窗口
+
+[电荷能隙](../work/large-charge/proof.md)把固定端曲率的无界性转成一列温度与接缝窗口中对多个荷差同时成立的上界。[两迹折返](../work/large-charge/return.md)把 $E_{q+1}+E_{q-1}-2E_q$ 写成两条差方向迹在长柱中均能贯通的概率衰减率。所需的累计折返损失下界仍缺。[同尺度化学势与高斯判据](../work/large-charge/mass.md)已经证明，若二点非纯接触的子列是高斯，则同一列对某个固定 $s$ 有 $R^3g_\beta(s/R)\to\infty$。
+
+由[压强积分推论](../work/continuity/scale.md#无条件的对数平均)，在 $\beta_\chi$ 的二进周期立方体，$n^3(p_n-p_\infty)<\delta$ 的尺度上密度至多 $C\sqrt\delta/(1+\log(1/\delta))^{3/2}$。这项下界不提供临界压强误差的上界。
+
+[自由投影簇的一臂概率](../work/continuity/arm.md)与齐向边界磁化在 $g_\beta(s)=o(s^3\log(1/s))$ 时都有轴向点积二点一半的上下指数。若进一步扭转曲率有界，[纯接触子列](../work/lee/plateau.md)必须在每个固定比例周期立方体中使磁场读数与电荷渐近解耦。两项都是条件结论。
