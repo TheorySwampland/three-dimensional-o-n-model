@@ -127,3 +127,200 @@ $$
 * $\alpha$ 为 $P$ 而 $\eta$ 两迹同过 $e$，权至多 $2W_P W_R$。确实，在 $e$ 一个端点处暂不配对，四条外腿都通到该点时，将外端定向从 $\eta$ 换成 $\alpha$ 不改变总权。此时两种允许的 $\alpha$ 配对等权，所以 $\eta$ 两迹都访问该点的总权至多 $2W_R$。这个[拆点计数](../../switch/identity.md)允许同位的带标签外腿。
 
 平方差的绝对值至多 $M_e^2$，合计权至多 $4(W_P+W_Q)W_R$，与前因子 $1/4$ 抵消。得到 (6)。应用同一多边尾界，将 $s_0$ 取为 $21+5\log m$ 以令尾积分至多 $1/(2m)$，即证 (5)。
+
+## 按切面总强度改进
+
+还能将切面大小与总耦合 $K=\sum_e b_e$ 分开。常数只依赖单边上界 $b_*$，有
+
+$$
+\boxed{J(ff;gg)\ge c(b_*)\frac{G^2}{m(1+K)}.}
+\tag{7}
+$$
+
+同分量 $D$ 也有同样界，因为 $2D\ge J(ff;gg)$。当 $K$ 一致有界时，(7) 的 $1/m$ 量级对于任意内部图不能提高。例如 $m$ 条独立同权桥，$f,g$ 各自在一岸全取一。若单桥二点函数为 $u$，二阶谐波为 $v$，则 $G=mu$，独立性给 $J=m(u^2-v/2)\le m u^2$。可取 $b_e=1/m$。
+
+### 强度变形与微分不等式
+
+在 $0<t\le1$ 把所有跨边耦合乘 $t$，其余边不动。设
+
+$$
+A(t)=Z(t)G(t),\qquad N(t)=Z(t)^2J_t(ff;gg).
+$$
+
+两者均有非负幂级数，因而递增。记 $\nu_t$ 为 (6) 中对应的亏损测度，$\mathbb P_t$ 为双源总图概率。则
+
+$$
+\nu_t\le\mathbb P_t,\quad
+\nu_t(\Omega)=N(t)/A(t)^2,\qquad
+\int\sum_e M_e\,d\nu_t=tN'(t)/A(t)^2.
+\tag{8}
+$$
+
+导数等式用每个总图权关于 $t$ 的幂次恰为所有跨边重数之和。下文只在 $G(1)>0$ 情形讨论，此时 $A(t)>0$。
+
+设 $S(t)=\sum_e|j_e(t)|$。一份有源流在跨边 $e=vw$ 的两个有向次数均值分别为
+
+$$
+\frac{tb_e}{2G(t)} F_{fv;gw}(t),\qquad
+\frac{tb_e}{2G(t)} F_{fw;gv}(t),
+$$
+
+顺序视方向约定而定。这两个均值中较小者至多为 $tb_e$。确实，分别去掉非负缺损后，两项的四点函数都至多为 $G G_{vw}$ 加上 $G_{fv}G_{gw}$ 或 $G_{fw}G_{gv}$ 之一。两个交叉乘积的积为 $(G_{fv}G_{gv})(G_{fw}G_{gw})\le G^2$，沿用[三点比较](cut.md)。两个均值之差为净流。因此
+
+$$
+1\le S(t),\qquad tA'(t)/A(t)\le S(t)+2tK.
+\tag{9}
+$$
+
+以下证明有统一常数 $C=C(b_*)$ 使
+
+$$
+\boxed{S(t)A(t)\le C\sqrt{m\big(tN'(t)+(1+K)N(t)\big)} .}
+\tag{10}
+$$
+
+其中关键是避免对所有 $m$ 条边各付一个固定截尾代价。
+
+### 高重数的联合尾界
+
+设 $a_e=t b_e$，$c_e=\min(1,a_e)$。对任意跨边子集 $I$，将其中每个耦合放大 $\exp(1)/c_e$ 倍。由 (4) 的逐边对数导数证明，得到
+
+$$
+\mathbb E_{\mathbb P_t}\prod_{e\in I}(\exp(1)/c_e)^{M_e}
+\le \prod_{e\in I} C_0 c_e^{-4}.
+$$
+
+因放大后的耦合不超过 $e\max(1,b_*)$，常数 $C_0$ 与 $t,m,K$ 无关。于是对每个整数 $n\ge5$，
+
+$$
+\mathbb P_t(\forall e\in I:M_e\ge n)
+\le \prod_{e\in I} C_0 c_e^{n-4}e^{-n}.
+\tag{11}
+$$
+
+令 $Y_e=(M_e-7)_+$、$Q=\sum Y_e^2$。单边尾和给 $\mathbb E_{\mathbb P_t}Y_e^4\le C_1 c_e^4$。对 $Y_e$ 的第 $k$ 大值 $Y_{(k)}$，由 (11) 及 $\sum c_e\le K$ 得
+
+$$
+\mathbb P_t(Y_{(k)}\ge n)
+\le\frac{(C_0 K e^{-n})^k}{k!}
+\le\left(\frac{e C_0 K}{k}\right)^k e^{-kn},
+\qquad n\ge1.
+$$
+
+写 $R=e C_0(1+K)\ge1$。对 $s\ge1$，除去至多 $e^{-s}$ 的概率，所有 $k$ 同时满足
+
+$$
+Y_{(k)}\le \max(0,\log(R/k))+(s+2\log(k+1))/k .
+$$
+
+这是因为违反第 $k$ 个上界的概率至多 $e^{-s}/(k+1)^2$。右侧的平方和至多 $C_2(1+K+s^2)$，由 $\sum_{k\le R}\log^2(R/k)\le2R$ 和 $\sum_k\log^2(k+1)/k^2<\infty$ 即得。
+
+取 $s=s_*+8\log(1+K)$，$s_*$ 为只依赖 $b_*$ 的充分大常数。于是有事件 $B$ 满足 $\mathbb P_t(B)\le e^{-s}$，且在 $B^c$ 上 $Q\le C_3(1+K)$。对 $B$ 内的贡献分边估计，得到
+
+$$
+\sum_e\left(\int_B Y_e^2\,d\nu_t\right)^{1/2}
+\le C_1^{1/4}\sum_e c_e\,e^{-s/4}\le\tfrac12.
+$$
+
+这一步保留了小耦合因子，因而不需要把尾概率选为 $m$ 的负幂。对其余部分用 $M_e\le\sqrt{7M_e}+Y_e$ 及 (6)、(8)，
+
+$$
+\begin{aligned}
+S(t)
+&\le \sqrt{7m\int\sum_e M_e\,d\nu_t}
++\sqrt{m\int_{B^c}Q\,d\nu_t}+\tfrac12\\
+&\le \frac{\sqrt{7m tN'(t)}+\sqrt{C_3m(1+K)N(t)}}{A(t)}
++\tfrac12 .
+\end{aligned}
+$$
+
+因 $S(t)\ge1$，吸收 $1/2$ 即得 (10)。
+
+### 短区间积分
+
+取 $\delta=1/(2+K)$。由 $N$ 递增，可在 $[1-\delta,1]$ 中取 $s$ 使 $N'(s)\le N(1)/\delta$。在此处 (9)、(10) 给出
+
+$$
+A(s)\le C_4\sqrt{m(1+K)N(1)} .
+$$
+
+再在 $s\le t\le1$ 使用 (9)、(10)，因 $t\ge1/2$，
+
+$$
+A'(t)\le 2K A(t)+C_5\sqrt{m}\big(\sqrt{N'(t)}+\sqrt{(1+K)N(t)}\big).
+$$
+
+积分因子至多为 $e^{2K\delta}\le e^2$，且 $\int_s^1\sqrt{N'}\le\sqrt{\delta N(1)}$。故 $A(1)\le C_6\sqrt{m(1+K)N(1)}$。除以配分函数即得 (7)。
+
+## 非均匀桥权
+
+同一论证可以保留强弱边各自的代价，得到绝对常数 $c>0$ 下的
+
+$$
+\boxed{J(ff;gg)\ge
+\frac{c\,G^2}{m+\left(\sum_e\sqrt{b_e}\right)^2+K^2}.}
+\tag{12}
+$$
+
+这里不需要预先指定单边上界。当大量极弱桥只承担少量总耦合时，分母可以小于 $m(1+K)$。
+
+记 $d_e=1+b_e$、$c_e=b_e/d_e$。引入逐边权 $0<w_e\le1$，令
+
+$$
+L_w=\sum_e d_e^2/w_e,\qquad K_w=\sum_e w_e c_e.
+$$
+
+跨边耦合改为 $b_e(t)=b_e t^{w_e/d_e}$。仍用未归一化 $A,N$，在 $t>0$ 逐项可导且递增。此时
+
+$$
+tN'/A^2=\int\sum_e w_e H_e\,d\nu_t,
+\quad H_e=M_e/d_e,\qquad
+1\le S(t),\quad tA'/A\le S(t)+2K_w .
+$$
+
+净流 $S(t)$ 仍为不加权的绝对值之和。只需把 (10) 换成
+
+$$
+S(t)A(t)\le C\sqrt{L_w\big(t N'(t)+(1+K_w)N(t)\big)}.\tag{13}
+$$
+
+然后短区间取 $\delta=1/(2+K_w)$ 即证 $A(1)^2\le C' L_w(1+K_w) N(1)$。
+
+为证 (13)，对任意 $I$ 将 $b_e(t)$ 乘 $e/c_e$，新值至多 $e d_e$。由逐边有源对数导数上界可取绝对常数 $C_7$，使
+
+$$
+\mathbb E_{\mathbb P_t}\prod_{e\in I}(e/c_e)^{M_e}
+\le\prod_{e\in I} e^{C_7 d_e} c_e^{-4}.
+$$
+
+取绝对常数 $r_0\ge C_7+10$，令 $Y_e=(H_e-r_0)_+$。对所有 $u\ge0$ 得
+
+$$
+\mathbb P_t(\forall e\in I:Y_e>u)
+\le\prod_{e\in I} c_e^4 e^{-d_e(1+u)},\qquad
+\mathbb E_{\mathbb P_t}Y_e^4\le C_8 c_e^4 d_e^{-4}.
+$$
+
+对每个整数 $l\ge0$ 将 $2^{-l-1}<w_e\le2^{-l}$ 的边放进 $I_l$。记 $K_l=\sum_{e\in I_l}c_e$。在每组内做 (11) 后的降序估计，得到坏事件 $B_l$，概率不超过 $e^{-s_l}$，在其外有 $\sum_{e\in I_l}Y_e^2\le C_9(1+K_l+s_l^2)$。这一处 $Y_e$ 可以是实数，直接对 $Y_{(k)}>u$ 应用上面的联合尾界即可。取 $s_l=s_*+8\log(1+K_l)+8l$，则
+
+$$
+\sum_l\sum_{e\in I_l}d_e\left(\int_{B_l}Y_e^2\,d\nu_t\right)^{1/2}
+\le C_8^{1/4}\sum_l K_l e^{-s_l/4}\le1/2.
+$$
+
+另有
+
+$$
+\sum_l\sum_{e\in I_l}w_eY_e^2\mathbf1_{B_l^c}
+\le C_{10}\sum_l 2^{-l}(1+K_l+s_l^2)\le C_{11}(1+K_w).
+$$
+
+这是因为 $\sum 2^{-l}(1+l^2)<\infty$，$\log^2(1+x)\le C x$，而 $\sum 2^{-l}K_l\le2K_w$。将 $H_e\le\sqrt{r_0 H_e}+Y_e$ 代入 (6)，对好部分按 $d_e/\sqrt{w_e}$ 与 $\sqrt{w_e}$ 用 Cauchy–Schwarz，坏部分由 $1\le S(t)$ 吸收。即得 (13)。
+
+最后令 $L_0=\sum_e d_e^2$，$P=\sum_e d_e\sqrt{c_e}$，取
+
+$$
+w_e=\min\{1,d_e/\sqrt{L_0 c_e}\}.
+$$
+
+于是 $L_w\le L_0+\sqrt{L_0}P$，$K_w\le P/\sqrt{L_0}$，故 $L_w(1+K_w)\le(\sqrt{L_0}+P)^2$。由 $\sqrt{L_0}\le\sqrt m+K$ 与 $P\le\sum_e\sqrt{b_e}+K$ 得 (12)。
