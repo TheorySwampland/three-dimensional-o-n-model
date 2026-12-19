@@ -1,116 +1,81 @@
-# 净流切面与反射折叠
+# 负余弦区间的折叠
 
-沿用[切面设定](screen.md)。这里给出另一种正算子。它有精确的迹和开迹单访公式。它与直接控制四点亏损的开迹留左算子之间还差一次边界比较。
-
-## 净流核
-
-现在单层跨面数据 $m$ 只记录每条跨面边的有向净流，权为
-
+沿用[逐点端角力矩](../continuity/torque.md)的有限图及端点 $A,B$。令
 $$
-w(m)=\prod_{i\in\Sigma} I_{|m_i|}(J_{ii^*}),
+ \varphi_j(\theta)=Z_j(\theta)/Z_j(0),\qquad
+ H(\theta)=\varphi_F(\theta)-\varphi_P(\theta)
+          =\varphi_F(\theta)(1-e^{-F_B(\theta)}).
 $$
+由[实相位比较](../lee/phase/rayleigh.md)，$H\ge0$。取各端角在 $[-\pi,\pi]$ 中的代表。下文先比较未除以 $\varphi_F$ 的差，再对单一端角给出已归一化的压强估计。
 
-$\Sigma$ 是左侧切面顶点集。把 $m$ 看成左图上的整电荷，延拓为其余点取零。对左端点 $a$ 令
+## 多端
 
+记 $\psi_i=\min(|\theta_i|,\pi/2)$，则
 $$
-v_a(m)=\sqrt{w(m)/Z}\,Z_{J^-}(a-m).
+ \boxed{\quad
+ H(\theta)\le H(|\theta|)\le\frac{2}{1-e^{-1}}H(\psi)
+ \le C\varphi_F(\psi)\sum_i t_i\psi_i^2 .
+ \quad}                                                       \tag{1}
 $$
+最后一步用力矩上界。这里 $t_i=-\operatorname{Cov}_P(Q_i,Q_B)$ 在全部端角为零时读出。
 
-单份流的切面分解给 $\langle v_a,v_c\rangle=G_{ac^*}$。固定 $m,n$，取左图上电荷 $a-m,c-n$ 的两份流，第二份反向后合并为 $\alpha$。给出正、负端头 $a,c$ 之外，只取边界净电荷 $n-m$ 的端头，即每个边界点有 $|n_i-m_i|$ 个同向端头。加上端头后各点均匀配对。记
+用[双角配对](../ising-i/return.md#两个端角配分之比)，原来的 $F,P$ 两份角分别写作 $\alpha+\delta,\alpha-\delta$。$B$ 端先在 $P$ 上用有限正场，故只出现竖边 $v\cos(\alpha-\delta)$。$A$ 点在两层各保留同样多的半边，其指定角为两份原角的半和、半差。固定端点上用半和与半差没有二重覆盖的歧义，因为两层在同一点有相同的半边数。对每条原边展开
+$\exp(2J\cos\nabla\alpha\cos\nabla\delta)$，内点两层分别按圆周偶矩配对，沿开迹得到两端方向向量的点积，沿闭迹取迹。所有零角权均非负，按 $Z_F(0)Z_P(0)$ 归一。
 
+记 $c_i=\cos(\theta_i/2)$、$s_i=\sin(\theta_i/2)$，对端点为 $i,k$ 的开迹 $e$ 写
 $$
-A_{ac}(m,n)=v_a(m)v_c(n)\,
-\mathbb P_{a-m,c-n}(a\text{ 接到 }c),
+ d_e=c_i c_k+s_i s_k,\qquad b_e=c_i c_k-s_i s_k .
 $$
-
-零质量样本取零。这里的接通指两条指定外腿由同一条有向开迹相连。$a,c$ 与边界上的外腿仍以不同的标签处理。
-
-按[开迹披露](gram.md)保留 $a\to c$ 的开迹 $\gamma$，得到相同的总量一余荷 $r$ 和 $K^-_{ij}=p_i p_j J^-_{ij}$。写
-
+不论两端是否同号，精确表示为
 $$
-C_m(\gamma)=\sqrt{w(m)/Z}\, Z_{K^-}(r-m).
+ H(\theta)=\mathbb E\left[
+ \prod_{e\text{ 同层}}d_e
+ \left(\prod_{e\text{ 跨层}}d_e-\prod_{e\text{ 跨层}}b_e\right)
+ \right].                                                      \tag{2}
 $$
+这是因为第一项两端角的分配是 $F$ 给 $\theta$、$P$ 给零，第二项交换这两种分配。把乘积展开成 $c_i,s_i$ 的单项式，跨层部分只保留选取奇数个 $s_i s_k$ 的项，所有系数非负。又每个 $c_i\ge0$，所以换成 $|\theta|$ 后不减。
 
-由于边界只剩 $|n_i-m_i|$ 个额外端头，未披露部分给出
-
+现取 $0\le\theta_i\le\pi$。截断后的对应量加撇。对任意一条开迹，
 $$
-A_{ac}(m,n)=\int C_m(\gamma) C_n(\gamma)
-\prod_{i\in\Sigma}p_i^{|m_i-n_i|}\,d\rho_{ac}(\gamma).
-\tag{1}
+ |b_e|\le d_e\le d'_e,\qquad
+ 0\le b'_e\le d'_e,\qquad
+ 0\le d_e-b_e=2s_i s_k\le 2(d'_e-b'_e).
 $$
-
-这里 $\gamma$ 同时代表披露数据与阶乘积分变量。对 $0\le p<1$，$p^{|h-k|}$ 是整数指标上的正核，因为其 Fourier 密度为 $(1-p^2)/(1-2p\cos t+p^2)$，$p=1$ 时取常数核。因此 (1) 半正定。对角 $m=n$ 时 $\alpha$ 层只有 $a,c$ 这两个端头，必相接，故
-
+第二个不等号用截断不增角差，末式用 $s_i\le\sqrt2\sin(\psi_i/2)$。置 $u_e=1-b'_e/d'_e\in[0,1]$，这里只对跨层开迹求和。原跨层乘积差可直接估为 $2\prod d'_e$，也可按各因子望远镜化估为 $2(\sum u_e)\prod d'_e$。截断后的跨层乘积差则至少为
 $$
-A_{ac}(m,m)=v_a(m)v_c(m),\qquad
-\operatorname{Tr} A_{ac}=G_{ac^*}.
-\tag{2}
+ (1-e^{-\sum u_e})\prod d'_e\ge
+ (1-e^{-1})\min(1,\textstyle\sum u_e)\prod d'_e .
 $$
+乘上同层因子后取期望。最后将 $B$ 的正场强度送到无穷，便是固定端点的 (1)。若 $B$ 本来是只在 $P$ 加场的标签，无须作此极限。
 
-对角和有限，算子为迹类。$a,c$ 任取非负加权后仍可逐式求和。
+## 一个共同端角
 
-## 折叠后的精确单访
-
-将单份有源流 $a-c^*$ 沿对称平面折叠，右侧的全部内部箭头先反向。给定跨面净流 $m$，两半图的内部流独立，源分别为 $a-m$ 与 $c-m$，这正是 (2) 的对角。取前一节的 $\alpha$ 开迹 $\gamma$，对每个左侧点 $z$，有
-
+取 $I\subset A$，给 $I$ 共同的角 $\theta$，其余角仍固定到零。用 $H(\theta),\varphi_j(\theta)$ 简记这些读数，置
 $$
-\boxed{\displaystyle
-G_{ac^*}\,\mathbb P_{a-c^*}(z\in\gamma)
-=C(a+c-z-z^*).}
-\tag{3}
+ S=-\varphi_F''(0),\qquad t_I=\sum_{i\in I}t_i,\qquad
+ D_I=\varphi_F''(0)-\varphi_P''(0).
 $$
-
-证明固定 $m$ 和内部无向重数，另一层 $\delta$ 取两个左图流之和，源为 $a+c-2m$。固定 $\delta$ 定向，在 $z$ 拆开 $\alpha$ 层的配对。若 $z$ 被访问，反转从 $c$ 到 $z$ 的外腿段，$\alpha$ 电荷由 $a-c$ 变成 $a+c-2z$。未配对处的计数和为一，其他点的配对权在反转下保持。这个变换是[单访](../ising-i/trace.md)的双射。把两定向层反解为两份流后，源成了 $a+c-z-m$ 和 $z-m$。按同一净流 $m$ 展回整图，右侧源反号，得到 (3)。端点同址亦成立。如果 $G_{ac^*}=0$，则公式解释为未条件化的零质量等式。
-
-由 (1) 在 $m=n$ 时的定义，同一公式也为
-
+从 (2) 直接读出
 $$
-\int\mathbf1_{z\in\gamma}\sum_m C_m(\gamma)^2\,d\rho_{ac}(\gamma)
-=C(a+c-z-z^*).
-\tag{4}
+ \varphi_F(\theta)=\mathbb E(\cos(\theta/2))^K,\qquad
+ \varphi_P(\theta)=\mathbb E(\cos(\theta/2))^K(\cos\theta)^L,
+                                                                    \tag{3}
 $$
-
-例如取一个左侧正窗 $f$，则折叠开迹在切面邻层 $\Sigma$ 内所见的不同点数平均值为
-
+其中 $K$ 计一端在 $I$ 的开迹，恰有一端在 $I$ 才计。$L$ 计两端都在 $I$ 的跨层开迹。于是 $D_I=\mathbb E L\in[0,t_I]$。最后一个上界也可由[全部端角的下降矩阵](release.md#一整板的望远镜化)逐项非负及行和为 $t_i$ 得到。由 $1-(\cos\theta)^L\le2\mathbf1_{L>0}$，
 $$
-\frac{\sum_{z\in\Sigma}\langle (\sum_a f_a z_a)^2\bar z_z\bar z_{z^*}\rangle}{G_{ff^*}}.
+ 0\le H(\theta)\le 2 H(\pi/2)
+   \le C t_I e^{-S}\qquad(\pi/2\le|\theta|\le\pi).             \tag{4}
 $$
+后一不等式用了[端荷弦长下界](phase.md)及逐点力矩。若正场送到无穷，(3) 的右边可用有限场极限理解，(4) 是直接的有限图量。
 
-这里下标 $z$ 表示顶点，$z_z=e^{i\theta_z}$。由[局部换位](energy.md)，若跨面耦合有统一正下界和有限上界，该分子与将 $z^*$ 也换成 $z$ 后的荷二读数之和可比。
-
-## 与原切面的精确关系
-
-若在[留左算子](screen.md)中，只在由净流生成的子空间计算二次型，相当于把给定净流后的正反向总次数按原条件分布平均。对每个 $i$ 其因子为
-
+因此放开这一个共同端角的实际损失 $\delta_I$ 满足
 $$
-b_{m_i}(p_i)=\frac{I_{|m_i|}(p_i J_{ii^*})}{I_{|m_i|}(J_{ii^*})}.
+ \boxed{\qquad
+ 0\le\delta_I=\log\frac{\int\varphi_F(\theta)d\theta}
+                           {\int\varphi_P(\theta)d\theta}
+ \le C\log\left(1+\frac{t_I}{1+S}\right).
+ \qquad}                                                      \tag{5}
 $$
+小角区间有 $H(\theta)\le C t_I\theta^2 e^{-S(1-\cos\theta)}$，合并 (4) 后 $\int H\le C t_I(1+S)^{-3/2}$。由[实角两侧界](phase.md)，$\int\varphi_F\asymp(1+S)^{-1/2}$，$\int\varphi_P\asymp(1+S+D_I)^{-1/2}$。当 $t_I/(1+S)$ 充分小时，先估 $1-e^{-\delta_I}$ 再取对数，其余情形直接用两侧估计比值即可。负余弦部分对 $1-e^{-\delta_I}$ 的贡献至多 $C t_I\sqrt{1+S}e^{-S}$，没有独立的尾概率项。此处无须限制 $B$ 上的度数、总场强或点数。
 
-零耦合时保留 $m_i=0$ 并取因子一。于是此压缩算子为
-
-$$
-D_{ac}(m,n)=\int C_m C_n\prod_{i\in\Sigma}
- b_{m_i}(p_i)b_{n_i}(p_i)\,d\rho_{ac}.
-\tag{5}
-$$
-
-形式上，向总次数空间的等距嵌入把每一净流分量乘以给定该净流后的次数分布的平方根。原来的左右端点向量均在该子空间，故 $\langle v_{x^*},D_{ac}v_{y^*}\rangle=S_{ac;xy}$。由级数 $b_m(p)\le p^{|m|}$，逐项有 $0\le D_{ac}(m,n)\le A_{ac}(m,n)$。这里的逐项比较不主张为算子序。
-
-把 (1) 的积分限制在开迹不访问 $\Sigma$，记为 $A_{ac}^{\circ}$。在这一事件上 $p_i=1$ 对所有 $i\in\Sigma$ 成立，两式的核完全一致。故 $0\preceq A_{ac}^{\circ}\preceq D_{ac}$，且
-
-$$
-\operatorname{Tr} A_{ac}^{\circ}
-=G_{ac^*}\,\mathbb P_{a-c^*}(\gamma\cap\Sigma=\varnothing).
-$$
-
-更一般地，对左侧正窗 $f$，令 $D_{ff}$ 为相应求和，则
-
-$$
-\operatorname{Tr}(D_{ff}^2)\le L_{ff;f^* f^*}.
-\tag{6}
-$$
-
-事实上将 (5) 的两份独立披露分别作为左右两侧开迹披露，两个内积给原跨面副本的两套边权。每个跨面边副本在两端各有一个剩余半边，完整质量在反向次数求和时给出
-$I_{|m|}(p_i p_{i^*}J)/I_{|m|}(J)$，而 (5) 的乘积给出 $b_m(p_i)b_m(p_{i^*})$。前者不小于后者，因为对同一个给定净流后的总次数 $d$，$p_i^d$ 和 $p_{i^*}^d$ 均递减。对角外腿分别相连且两条开迹各在一侧，是完整 $L$ 事件的子事件。也可在未压缩的切面空间得到这个子事件质量为留左算子的 Hilbert–Schmidt 范数平方，正交压缩只会减小它。
-
-与此相对，直接将 (6) 的 $D$ 换成 $A$ 是错误的。只有一条正耦合跨面边 $a a^*$、取 $f$ 为左顶点时，净流只有 $m=1$，由 (2) 得 $\operatorname{Tr}(A_{ff}^2)=G_{aa^*}^2$，四点读数却为 $G_{aa^*}^2-K_{aa^*}/2<G_{aa^*}^2$。该例只否定系数一，不排除带常数的比较。折叠单访 (3) 与 (5) 将真正要控制的损失定位在路径触及切面的位置、相应的衰减因子以及正算子的有效秩。另见[二分匹配的反射构造](../sector/residue/mirror.md)。
+当 $I$ 只有一个点时，(5) 真正放开该自旋。$I$ 有多个点则仍保留共同角约束。对许多彼此独立的端角直接积分 (1) 时，$\varphi_F(\psi)$ 的积分与 $\varphi_F(\theta)$ 的积分之比尚未控制。逐个使用 (5) 又会改变剩余各端口的 $t_i$。
