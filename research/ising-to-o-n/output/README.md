@@ -168,7 +168,7 @@ $$
 $$
   |m|^2 I-mm^{\mathsf T}\preceq \beta A\preceq I .
 $$
-高斯性使用中心化高斯支配、反射零范数和聚簇，不需要四点不等式。未给出全部遍历态的分类。这个归一化下若零场临界遍历态有非退化极限，它必为自由场，故要找有不同涨落律的临界场，仍需在零振幅方向用方差重新定标。
+高斯性使用中心化高斯支配、反射零范数和聚簇，不需要四点不等式。遍历态分类另见[磁化长度定理](../work/continuity/sphere.md)。这个归一化下若零场临界遍历态有非退化极限，它必为自由场，故要找有不同涨落律的临界场，仍需在零振幅方向用方差重新定标。
 
 [量子核的 Lorentzian 收缩](../work/ising-ii/lorentz.md)及[逐点弦定位](../work/ising-ii/annulus/chord.md)给任意 $N\ge3$、外场共用余维至少二的子空间时，该子空间内的两点协方差算子范数不超过一个未受场分量的两点函数。[半圆插值](../work/ising-ii/semicircle.md)给出任意 $N\ge2$、有符号同轴背景下逐点独立选方向的次高斯压强界。另见[力矩与压强的联合圆盘](../work/ising-ii/torque.md)。
 
@@ -208,3 +208,9 @@ $$
 ## 三分量的磁化长度与固定端点
 
 对 $N=3$，从[量子位的实稳定性](../work/os/vector/qubit.md)和[每个正磁化可逼近纯态的纵向零振幅](../work/embedding/association/longitudinal.md)，经[稀疏激活方差](../work/continuity/activation.md)、[退火压强的一阶项](../work/continuity/anneal.md)和[淬火压强延拓](../work/embedding/quenched.md)，得到同温度全部平移遍历 Gibbs 态有同一磁化长度。该长度连续，$\beta_*$ 处为零。固定此温度时的一般自由盒无需选择移动根，远离边缘即可，总有与高温侧相同的临界极限。该态的非零场论重构仍取子列。对 $N=4$，纵向零振幅及场与激活强度之比充分大时的退火一阶式也成立，这里使用的复场延拓只覆盖三分量。
+
+## 自由盒、纵向模与四阶缺口
+
+* 对全部有限 $N\ge3$ 的固定零场温度，允许原格外面接任意有限零场铁磁图。[含噪边观测与刚性](../work/ising-ii/rigid.md)给出内区离平移及内部均不变的参考态有固定局部差距的点至多为 $O(R\log^2(2R))$。[嵌套投影](../work/ising-ii/prism/joint.md)给出全自旋内外互信息的同阶上界。对 $N\ge5$，精确中心仍有[采样条件](../work/ising-ii/prism/comb.md)。
+* 在 $N\ge4$ 的有序平移遍历态，[两个横向反号](../work/os/vector/shear.md)排除非标量、非向量的长波。[单轴平方](../work/os/vector/recover.md)给出任一非正交方向线性波的恢复公式。恢复使用全格平方记录，尚未从这里推出 $N\ge5$ 无纵向波。另有[三点核的矩阵序](../work/embedding/association/response.md)。
+* 对 XY 的两个不交非负磁窗，仅用一种[电荷分配的四阶缺口](../work/dimer-color/shape.md)，乘以两端接线曲率就至少为归一交叉二点除以 $4e^2$。在平方泡图和行平方和受控的常数窗上，若磁窗极限高斯，[易轴传播](../work/lee/easy.md)和[多角度推广](../work/lee/phase/mixed.md)说明给同号二次型加入小倾斜后，受该窗支配的磁读数仍联合高斯。中性点积扰动只得到[有限阶消失](../work/lee/energy.md)。
