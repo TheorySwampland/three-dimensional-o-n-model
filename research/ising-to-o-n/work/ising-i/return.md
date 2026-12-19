@@ -163,3 +163,38 @@ $$
  \end{pmatrix},                                                     \tag{11}
 $$
 其中 $H_L=\operatorname{diag}(h),H_R=\operatorname{diag}(v)$。左侧表示拼接向量的协方差矩阵。分块作 Schur 补给出回返矩阵的下界。相应的上界不能仅由符号平均后的单腿均值推出。
+
+## 两个端角配分之比
+
+与[端角最大值原理](../embedding/cone.md)相接。仍在 $w=0$ 的图上，$Z_+(\theta)$ 表示左场的各个角是 $\theta_i$，右场为 $v$，$Z_0(\theta)$ 则右端无场。设 $0\le\theta_i\le s<\pi/2$。在上述两层配对图中，所有左外腿在上下两层都用角 $\theta_i/2$，每条开迹因而乘其两端夹角的余弦。按此权归一化记期望为 $\mathbb E_*$。对每条从上层 $i$ 到下层 $k$ 的开迹 $\gamma$，写 $d_\gamma=(\theta_i-\theta_k)/2$、$b_\gamma=(\theta_i+\theta_k)/2$。有
+$$
+ \begin{aligned}
+ \log\frac{Z_0(\theta)Z_+(0)}{Z_0(0)Z_+(\theta)}
+ &= -\log\mathbb E_*\prod_{\gamma}
+           \frac{\cos b_\gamma}{\cos d_\gamma}\\
+ &\le C_s\,\mathbb E_*\sum_{\gamma}\theta_i\theta_k .               \tag{12}
+ \end{aligned}
+$$
+只计跨层开迹。确实原分子的两层角相同，分母把下层角改成负号。层内开迹无变化，跨层开迹给所列比值。对数 Jensen 后用 $\cos d_\gamma-\cos b_\gamma=2\sin(\theta_i/2)\sin(\theta_k/2)$ 及 $\cos b_\gamma\ge\cos s$。若令 $v$ 趋于无穷，左侧给出完全固定右层时的比较量，右侧先以有限强度解释。
+
+当全部 $\theta_i=0$，从指定上层点 $i$ 出发的跨层开迹数均值正是 $h_i(K_{+,LH}v)_i$，由 (2) 的逐行形式得到。角度不齐时，不能直接把 (12) 的右侧均值换成零角均值。例如给上下两组角分别增加和减去 $t/2$，得到精确式
+$$
+ \mathbb E_*\prod_\gamma (\cos t-\tan d_\gamma\sin t)
+       =Z_+(t\mathbf1)/Z_+(0).
+$$
+取纯虚 $t$ 时各项可有复相抵消，所以该式并不直接给出开迹数的指数矩上界。
+
+还能读出逐点比较所差的协方差。对每条开迹任选两端的次序 $a,b$，层号 $\epsilon_a,\epsilon_b$ 在上下层分别为 $1,-1$。记
+$$
+ d_{ab}=(\theta_{i(a)}-\theta_{i(b)})/2,\qquad
+ c_{ab}(f)=(\epsilon_a f_{i(a)}-\epsilon_b f_{i(b)})/2,
+ \qquad L_f=\sum_{ab}\tan d_{ab}\, c_{ab}(f).
+$$
+这里求和包含同层开迹。把各腿的角度增量取为 $\epsilon_a f_{i(a)}/2$，仍只会改变 $Z_+$ 的左场角。对数配分在方向 $f,\mathbf1$ 作混合二阶微分，得到
+$$
+ \mathbb E_*\sum_{\gamma:i\to k}
+       \frac{f_i+f_k}{2}\sec^2 d_\gamma
+ =\sum_i f_i h_i(K_{+,LH}v)_i+
+       \operatorname{Cov}_*(L_f,L_{\mathbf1}).
+$$
+左边只剩跨层开迹，因为同层的 $c_{ab}(\mathbf1)=0$。在 (12) 后取 $f_i=\theta_i^2$，因 $\theta_i\theta_k\le(f_i+f_k)/2$，若能把协方差从上方控制在同式的第一项以内或其固定倍数，就能得到按点的二次平均上界。
