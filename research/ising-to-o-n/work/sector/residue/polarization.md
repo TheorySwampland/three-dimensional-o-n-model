@@ -85,3 +85,86 @@ $$
 $$
 
 式 (1) 和 (3) 各有用途。前者能直接控制固定一端的任意有符号读数。后者表明若归一化四点缺损消失，则沿开路删点后正测试窗的二点函数在二阶均值中稳定。其方差小这一事实本身尚不能将局部硬约束提升到同尺度四点缺损。
+
+## 双窗极化与长度约束
+
+现要求两侧同标且边权矩阵 $W$ 对称。给定另一非负测试 $h$，用 $\langle A,B\rangle_{ab}$ 表示沿 $\mu_{ab}$ 的二阶积分，包含前文的去分母延拓。先在有限克隆图上对边权作 $W\mapsto W+t hh^\mathsf{T}$ 扰动，右导数取在 $t=0$。当 $h=e_x$ 为单个克隆时有
+
+$$
+\boxed{2\langle D_{ff},D_{hh}\rangle_{ff}
+=\|D_{ff}\|_{hh}^2 +\|D_{fh}-D_{hf}\|_{ff}^2
+-\tfrac12\partial_t J_f.}
+\tag{5}
+$$
+
+**计数证明。** 记 $g=G_{hh}$、$u=G_{fh}$、$j=J(fh;ff)$、$r=J(fh;fh)$、$P=F_{ffh;ffh}$。取三正三负洞全为红的叠加，蓝为完美匹配，双方各有一条外腿权 $h$，其余外腿权 $f$。指定的两条 $h$ 腿没有相连的质量记为 $Q$。令
+
+$$
+A=\langle G^\gamma_{ff},G^\gamma_{hh}\rangle_{ff},\quad
+B=\langle G^\gamma_{fh},G^\gamma_{hf}\rangle_{ff},\quad
+C=\langle G^\gamma_{ff},G^\gamma_{hf}\rangle_{fh},\quad
+E=\|G^\gamma_{ff}\|_{hh}^2.
+$$
+
+用 (2) 中红异号直连数 $m$ 计数，有
+
+$$
+\begin{aligned}
+4A&=gF_4+P-Q,\\
+2B+2C&=uF_{ff;fh}+Q/2,\\
+A+2C+E&=VF_{fh;fh}+P/2-Q/4 .
+\end{aligned}
+\tag{6}
+$$
+
+第一式取蓝洞 $h,h$。第二式取蓝洞 $h,f$，红洞 $ff;fh$。额外直连的质量是全红六洞中正 $h$ 接到指定负 $f$ 的质量，恰为 $Q/2$。第三式取蓝洞 $f,f$，红洞 $fh;fh$。额外直连的质量等于指定正 $f$ 接指定负 $f$ 的质量。当两条 $h$ 相连时占 $1/2$，不相连时占 $1/4$。这给出 $(P-Q)/2+Q/4$。交换正负侧后所得的数量相同，故两项都用 $C$。
+
+记 $A_0,B_0,C_0,E_0$ 为将 $A,B,C,E$ 中的 $G^\gamma$ 换成 $D$ 的结果。用一阶式得
+
+$$
+\begin{aligned}
+A&=A_0+gV^2-Vr-gJ_f,\qquad &B&=B_0+Vu^2-2uj,\\
+C&=C_0+Vu^2-uj-Vr, &E&=E_0+gV^2-2Vr.
+\end{aligned}
+$$
+
+代回 (6) 消去 $Q$，得到
+
+$$
+A_0+B_0=uj+E_0/2+(P-gF_4)/8+Vr-Vu^2/2 .
+$$
+
+逐边求导给 $\partial_t V=F_{fh;fh}-Vg=u^2-2r$，$\partial_t F_4=P-gF_4$，故最后三项之和为 $-\partial_t J_f/4$。
+
+这里还要注意 $h$ 不是单个克隆时不能把 (1) 对同一端随意极化。令
+
+$$
+M_h=\|D_{hf}\|_{ff}^2=\|D_{fh}\|_{ff}^2 .
+$$
+
+单个克隆 $h=e_x$ 时才由 (1) 直接得 $M_h=uj$。一般 $M_h\le uj$，见下文。因此 (5) 的一般形式精确为
+
+$$
+\boxed{2\langle D_{ff},D_{hh}\rangle_{ff}
+=\|D_{ff}\|_{hh}^2 +\|D_{fh}-D_{hf}\|_{ff}^2
++2(uj-M_h)-\tfrac12\partial_t J_f.}
+\tag{7}
+$$
+
+为证 $M_h\le uj$，对每个克隆 $i$ 记 $u_i=G_{if}$、$j_i=J(if;ff)$。由 (1) 与三角不等式，
+
+$$
+\|D_{hf}\|_{ff}\le\sum_i h_i\sqrt{u_i j_i}
+\le\sqrt{\big(\sum_i h_i u_i\big)\big(\sum_i h_i j_i\big)}.
+$$
+
+**XY 单点推论。** 取 $h$ 为一个原格点的所有克隆之和，先取有限克隆再趋于全克隆。此时 $g\to1$，$F_{fh;fh}\to V$，$P\to F_4$，因为插入 $|z_x|^2=1$。因此 $\partial_t J_f\to0$。由 (7) 和一阶式，
+
+$$
+\liminf \langle D_{ff},D_{hh}\rangle_{ff}
+\ \ge\ \tfrac12\liminf\|D_{ff}\|_{hh}^2
+\ \ge\ \tfrac18 G_{fx}^4 .
+\tag{8}
+$$
+
+这里的最后一步使用 $\|D_{ff}\|^2_{hh}\ge J(fh;fh)^2/g$ 和 $J(fh;fh)\to G_{fx}^2/2$。式 (8) 给出了一个混合残差非负性。它并未给出跨所有尺度的单泡下界。
