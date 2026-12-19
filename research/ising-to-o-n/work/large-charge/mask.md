@@ -6,7 +6,7 @@
 
 任取整数 $n\ge2$ 和正偶数 $L$，定义
 $$
- U_{n,L}(f)=2\!\!\sum_{\substack{k\ge1\ {\rm 奇}\\ kL<n}}\ 
+ U_{n,L}(f)=2\!\!\sum_{\substack{k\ge1\ {\rm 奇}\\ kL<n}}
        \sum_{x,y\in B}|f_x f_y|\,G(kL,x-y),\qquad
  d_j=\min\{j,n-j\}-1\quad(0\le j<n).
 $$
