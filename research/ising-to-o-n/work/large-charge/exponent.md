@@ -24,14 +24,19 @@ $$
 $$
 特别地，$Q(h)$ 在零附近有界蕴含 (1)，因为[正场二阶矩判据](../lee/volume.md)排除了所有协方差不纯为接触项的高斯极限。这里不假定临界指数存在。(1) 比 $X_R=o(R^2)$ 多给了两个任意尺度之间的幂次增益。
 
-还能对单个场值作检验。任给 $D<\infty$，存在整数 $t\ge1$、$j_0\ge1$ 和 $\delta>0$，使得对全部整数 $m\ge n\ge j_0$ 有
+还能对单个场值作检验。记 $\mathcal T_R$ 为自由侧壁、截面 $[-4R,4R]^2$、长度 $2R+2$ 的双固定端柱相对角曲率。定义
+$$
+ B_R^*=\min\left\{\frac{\chi(h_R)}{X_R},\,\frac{\xi(h_R)}R,\,
+                  Q(h_R),\,\mathcal T_R\right\}.
+$$
+任给 $D<\infty$，存在整数 $j_0\ge1$ 和 $\delta>0$，使得对全部整数 $m\ge n\ge j_0$ 有
 $$
  \boxed{\quad
  \frac{X_{2^m}}{X_{2^n}}\le C 2^{2(m-n)}
- \exp\!\left[-\delta\,\#\{j:n\le j<m,\ Q(t h_{2^j})\le D\}\right].
+ \exp\!\left[-\delta\,\#\{j:n\le j<m,\ B_{2^j}^*\le D\}\right].
  \quad}                                                               \tag{2}
 $$
-$C$ 只依赖模型，其余常数可另依赖 $D$。因而只要所测场值中满足上界的尺度在从头数起的二进区间有正的下密度，就已有 $X_R\le C R^{2-\eta}$。若对每个 $\eta>0$ 都有 $\sup_R X_R/R^{2-\eta}=\infty$，则对每个固定 $D$，可选上式的 $t$，使 $Q(t h_{2^j})>D$ 的尺度在某列越来越长的初始二进区间中所占比例趋于一。
+$C$ 只依赖模型，其余常数可另依赖 $D$。因而只要满足上界的尺度在从头数起的二进区间有正的下密度，就已有 $X_R\le C R^{2-\eta}$。若对每个 $\eta>0$ 都有 $\sup_R X_R/R^{2-\eta}=\infty$，则对每个固定 $D$，四个量同时大于 $D$ 的尺度在某列越来越长的初始二进区间中所占比例趋于一。
 
 ## 轴向谱的单步降幅
 
@@ -86,21 +91,32 @@ $$
 
 ## 只在被标记的半径上迭代
 
-取固定光滑紧支撑测试 $f$，$0\le f\le1$，在单位立方体等于一。沿任一满足 $H(2R)/H(R)\to1$ 的列抽得上述收敛子列，$f$ 的负四阶累积量除三倍方差平方趋零。且
+沿任一满足 $H(2R)/H(R)\to1$ 的列抽得上述收敛子列。对每个固定正整数 $A$ 有
 $$
- X_{\lfloor R/2\rfloor}/X_R\longrightarrow 1/4 .
+ X_{AR}/X_R\longrightarrow A^2 .
 $$
 事实上 $F(1/R)^{-1}\sum_x G(x)\delta_{x/R}$ 收敛到密度 $1/(4\pi |x|)$，对单个 Schwartz 测试用上面同一谱公式即得。盒的边界零质量，故比值趋于两盒的极限质量比。
 
-按[正场二阶矩判据 (1)–(3)](../lee/volume.md)，在上述子列对任意固定 $t>0$ 有 $\liminf Q(t h_R)\ge c t^2$，$c>0$ 可统一取值，因为可固定 $X_{\lfloor R/2\rfloor}\le X_R/2$。先取整数 $t$ 使 $ct^2>D$。于是存在 $\delta>0$，使所有充分大的整数 $R$ 满足
+取固定光滑紧支撑测试 $f$，$0\le f\le1$，在单位立方体等于一。写 $d_{AR}$ 为 $\sum_x f(x/(AR))s_x^1$ 的负四阶累积量除三倍方差平方。因 $f(\cdot/A)$ 是固定测试，$d_{AR}\to0$。固定 $t>0$ 及场 $h=t h_R$，在**较大半径** $AR$ 用[正场二阶矩判据 (1)](../lee/volume.md)，
 $$
- Q(t h_R)\le D\quad\Longrightarrow\quad H(2R)\le e^{-\delta} H(R).
+ \frac{\chi(h)}{X_R}\ \ge\
+ \frac{X_{AR}/X_R}{2[1+C_f (h/h_{AR})^2\sqrt{d_{AR}}]} .
 $$
-否则只在这些满足场值条件的半径中就能选出 $H(2R)/H(R)\to1$ 的列，产生矛盾。对 $R=2^j$ 逐步应用，未被计数的步只用 $H$ 的单调性，即得 (2)。最后，若没有任何正的幂次增益，则可选 $m\to\infty$ 使 $\log(2^{2m}/X_{2^m})=o(m)$，这是由 $X_R\le C R^2$ 和向上取二进半径得到的。固定 $n=j_0$ 代入 (2)，被计数的尺度个数只能为 $o(m)$。
+因 $h/h_{AR}\to t A^{5/2}$，先取 $R$ 的下极限得至少 $A^2/2$，再令 $A\to\infty$。故 $\chi(h)/X_R\to\infty$。若 $\xi(h)/R$ 有界于某子列，则由二阶矩定义及 $K_h(x)\le G(x)/2$，
+$$
+ \chi(h)\le X_{\lceil 4\xi(h)\rceil}\le X_{AR}
+$$
+对某个固定 $A$ 成立，矛盾。第一步因 $\sum_x|x|^2K_h(x)=6\chi(h)\xi(h)^2$ 使盒内至少保留一半行和。因此 $\xi(h)/R\to\infty$，且 $Q(h)=t^2(\chi(h)/X_R)(\xi(h)/R)^3\to\infty$。最后，[有限半径状态方程 (3)](../lee/equation.md) 给 $\chi(h_R)/X_R\le C(1+\sqrt{\mathcal T_R})$，故 $\mathcal T_R\to\infty$。
+
+于是存在 $\delta>0$，使所有充分大的整数 $R$ 满足
+$$
+ B_R^*\le D\quad\Longrightarrow\quad H(2R)\le e^{-\delta} H(R).
+$$
+否则只在 $B_R^*\le D$ 的半径中就能选出 $H(2R)/H(R)\to1$ 的列，产生矛盾。对 $R=2^j$ 逐步应用，未被计数的步只用 $H$ 的单调性，即得 (2)。最后，若没有任何正的幂次增益，则可选 $m\to\infty$ 使 $\log(2^{2m}/X_{2^m})=o(m)$，这是由 $X_R\le C R^2$ 和向上取二进半径得到的。固定 $n=j_0$ 代入 (2)，被计数的尺度个数只能为 $o(m)$。
 
 本页没有证明 $Q$ 在零附近有界，亦没有无条件排除 $H(2R)/H(R)\to1$ 的列。对于有界 $Q$ 的推论，二阶矩定义及 $K_h(x)\le G(x)/2$ 还给出
 $$
  \chi(h)\le X_{\lceil4\xi(h)\rceil}\le C\xi(h)^{2-\eta}
  \quad(h\text{ 充分小}).
 $$
-第一步因 $\sum_x |x|^2K_h(x)=6\chi(h)\xi(h)^2$ 使盒内至少保留一半行和，第二步用 $\chi(h)\to\infty$ 保证 $\xi(h)\to\infty$。这允许在正场传回自由侧壁柱时保留严格的幂次。
+第一步已证，第二步用 (1) 及 $\chi(h)\to\infty$ 保证 $\xi(h)\to\infty$。这允许在正场传回自由侧壁柱时保留严格的幂次。
