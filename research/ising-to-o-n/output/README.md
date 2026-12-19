@@ -193,3 +193,12 @@ $$
 [对数凹权与随机激活](../work/os/vector/activate.md)首先确定任意正场平移不变 Gibbs 态的余维二投影联合律。余下角变量在给定投影后是随机耦合的圆周铁磁。[双流在平稳环境中的延伸](../work/continuity/environment.md)恢复全部条件律，得到[正场、零场最大磁化及联合支撑面的唯一性](../work/continuity/face.md)。若最大磁化为零，全部平移不变 Gibbs 态相同。适用任意有限 $N\ge2$，不要求点积随所有耦合单调。
 
 [相邻盒合并](../work/continuity/join.md)给出任一平移不变可逼近态上的盒场压强与体压强之差至多 $C\sqrt h/R$。若有平移不变的正磁化态，则 $\liminf X_R/R^2>0$。在 $\beta_*$ 此情形迫使高温侧端点在红外单位下给非退化高斯自由场，且存在从该态出发、磁化遍历全部中间长度的[连续纯态路径](../work/os/vector/branch.md)。[磁化与键能的权衡](../work/os/vector/trade.md)还给出在固定能量平面上最大可达磁化的平方为凹函数。一般分量数的共存尚未排除。
+
+## 法向角流与光滑截面
+
+对任意固定 $2\le N<\infty$，在上述高温侧端点态中取一对正交分量 $X,Y$，写 $j_i(x)=\beta_*(X_xY_{x+e_i}-Y_xX_{x+e_i})$。由[平移磁腿的格点 Ward 估计](../work/ward/peak.md)，
+$$
+ -\langle j_1(0)j_1(Re_1)\rangle\ge cR^{-4}
+                    \exp(-C\sqrt{\log R\log\log R}) .
+$$
+在临界自由 XY，右端可在一组[有正下密度的二进尺度](../work/ward/density.md)上取为 $c R^{-4}$。这里没有对磁场高斯性或临界指数作先验假设。对实非零光滑紧支 $\xi$，真空整数流单缝 $\sum_{z\in\mathbb Z^2}\xi(z/R)I_1(0,z)$ 的[方差至少为 $c_\xi\log R$](../work/ward/trace.md)。这与周期绕数不同，也不妨碍沿法向再平均。对后者，[六个厚面窗](../work/dimer-color/pressure.md)给出了由每个固定实参数的真空指数矩一致有界推出四阶缺口的判据，指数矩输入仍缺。

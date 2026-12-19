@@ -124,3 +124,29 @@ $$
 * 对任一固定 $0<q<1$，$D_2(q)\to0$。
 
 前两项由[四点刚性](rigidity.md)等价。若极限高斯，则由一致次高斯性，$M^1$ 的矩母函数在每个固定实数处趋于标准高斯值，故 $T\to\infty$。反向见 (2)，其它各项用 (3)、(4)。无须假设二点平方尾紧，因为这里没有把其它空间模式纳入耦合。该判据尚未确定临界时 $B(1)$ 是否一致有界。
+
+## 每个格点的实场偏差
+
+(2) 还有逐点版本。仍取 $G_{ff}=1$，令 $a_i=G_{if}$、$r_i=U(ff|fi)$，$m_i(h)=\mathbb E_h s_i^1$。若 $a_i>0$，则
+$$
+ \boxed{
+ a_i-\frac{m_i(h)}h
+ \ge c\min(h^2,1)\,\frac{r_i}{\log^2(e a_i/r_i)}
+ \ge c_N\min(h^2,1)\,\frac{a_i^3}{\log^2(e/a_i)}\quad(h>0).
+ }
+ \tag{7}
+$$
+由[三腿下界](rigidity.md#三条同窗腿的增强)及 $W_{ff|fi}\ge0$，有 $2N a_i^3/(N+2)\le r_i\le a_i$。按[单点割证明](pin.md#秩一割的自由子图比较)，
+$Q_i(h)=1-m_i(h)/(h a_i)$ 在正轴非减且非负。在零附近用球面正配对展开得到
+$$
+ |\mathbb E[s_i^1 e^{zM^1}]|
+ \le\mathbb E[s_i^1 e^{|z|M^1}]\le |z|a_i e^{|z|^2/2}.
+$$
+因此 $Q_i(\sqrt x)$ 在固定小复圆盘一致有界，不因 $a_i$ 趋零而改变；其原点导数为 $r_i/(2a_i)$。将 (2) 的实区间多项式证明中的 $d$ 换成 $r_i/a_i$ 即得第一式，再用三腿下界得到第二式。$a_i=0$ 时右端可取零，此时无场响应以及全部正向响应都为零。
+
+上述对数还可略微改进。令
+$$
+ \mathcal L(\delta)=\frac{\log(e/\delta)}
+                         {\log(e+\log(e/\delta))},\qquad 0<\delta\le1 .
+$$
+在 (2)、(4) 中可用 $\mathcal L(d)$ 替代 $\log(e/d)$，在 (7) 的首个下界中相应使用 $\mathcal L(r_i/a_i)$。事实上先给 $Q_i(\sqrt x)$ 或 $Q(\sqrt x)$ 乘 $Z(\sqrt x)=\mathbb E e^{\sqrt x M^1}$。实正轴上乘积仍非负、非减，零点及原点一阶导数不变。新函数在整个复 $x$ 平面解析且绝对值至多 $2e^{|x|/2}$，由前面的正配对估计和偶性得到。对 $0<x\le1$，$n$ 次 Taylor 截断误差至多 $C x(C/n)^n$，只需在半径 $2n$ 上用 Cauchy 公式。故对原点导数 $\delta/2$ 取 $n=\lceil C_0\mathcal L(\delta)\rceil$ 已使误差的 Markov 代价至多 $\delta/4$。最后除去实轴的 $Z(\sqrt x)\le e^{1/2}$，即得改进。

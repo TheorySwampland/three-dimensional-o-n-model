@@ -196,3 +196,26 @@ $$
 这里 $m_a$ 正是加场后的第一分量均值。
 
 最后，在 (7) 的证明中可把全部 $e^D$ 代价换成多项式。设所有外界面点在原图中加权度至多 $D$，每次删点前后的 $V$ 至多 $D^2/N$。用 (11) 替代 (4) 的两次出现，常数可取 $[C_N(1+D^2)^2]^m$。
+
+## 以向内方差替代两端的对数
+
+在两外端点问题 (8) 中，令 $V_v$ 为在内部图连同 $u$ 的模型上加入 $v$ 时的入射场方差，仍不包含 $uv$ 直接边。即令 $b_i=J_{iv}$ 对 $i\in S$，则 $V_v=b^{\mathsf T}G^{S\cup\{u\}}b$。交换两端得到 $V_u$。可把 (8) 的对数括号进一步改为
+$$
+ \boxed{
+  \left[1+\log\left(1+\min\!\left\{\tau^{-1},
+                    \sqrt{1+\max(V_u,V_v)}\right\}\right)\right]^2 .
+ }
+ \tag{13}
+$$
+因此若每列向内的强度和至多 $D$，实际只需 $C_N[1+\log(1+D)]^2$。常数不含外侧边强。
+
+确实，由 (11) 及单点割，
+$$
+ \tau_\lambda\le\min\{\lambda^{-1},e^{1/2}\lambda(1+V_v)\}\,\tau .
+$$
+令 $r=(1+V_v)^{-1/2}$，$s=\max(r,\tau/\epsilon_N)$。在 (8) 的积分证明中，$\sqrt{\tau_\lambda A}$ 部分如前，积分至多 $C_N\sqrt A$。对于 $\sqrt{\lambda\tau_\lambda B_*}$ 部分，若 $\lambda\le r$ 用新增的第二个上界，得到积分至多
+$$
+ C\sqrt{\tau B_*}\int_0^r \frac{\lambda}{r}\frac{d\lambda}{\lambda}
+ = C\sqrt{\tau B_*}.
+$$
+其余区间为 $[s,1]$，仅需付出 $\sqrt{\tau B_*}\log(1/s)$。交换两端后同样成立。因此 (13) 成立。这里若 $\tau\ge\epsilon_N$，原证明已给常数界。
