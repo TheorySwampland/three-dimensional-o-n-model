@@ -49,3 +49,76 @@ $$
  T(u,v)\ge\frac{m_x(h)^2}{4K(x,x)}.
 $$
 主张只涉及消去单个点的 Schur 补逐项非负。没有由此断言任意多点的 Schur 补保留该性质。
+
+## 与实际删点比较
+
+对 $i,j\ne x$，写 $K^{\setminus x}$ 为删除 $x$ 及其所有邻边后、保持其它纵场的横向核。令
+$$
+ P_{ij}=\frac{K(i,x)K(x,j)}{K(x,x)},\qquad
+ d=\sum_yJ_{xy},\qquad m=m_x(h),\qquad s=\frac{2m}{1-m^2}.
+$$
+有以下双侧比较，
+$$
+ \boxed{\quad
+ P_{ij}+e^{-3d}K^{\setminus x}(i,j)
+ \le K(i,j)
+ \le c(s)P_{ij}+e^{\pi^2 s}K^{\setminus x}(i,j),
+ \quad}                                                         \tag{2}
+$$
+其中 $c(s)=2$ 在 $s\ge1/2$ 时成立，在 $0\le s<1/2$ 时可取
+$$
+ c(s)=\min\left\{2,\ 1+\frac{s^2}{(1-2s)^2}\right\}.
+$$
+所以 $m\downarrow0$ 时，单点投影项的上界系数为 $1+O(m^2)$，删点项的上界系数为 $1+O(m)$。若 $m=0$，得到逐项的无损上界。这里仍不主张对实向量的半正定序。
+
+**下界。** 在 (1) 的证明中保留第一步丢掉的余项，即
+$$
+ K(i,j)-P_{ij}\ge
+ \mathbb E[R_iR_j(\Gamma_{ij}-\Gamma_{ix}\Gamma_{xj})].
+$$
+给定全部幅度，在横向 Ising 中钉住 $\sigma_x=1$，括号正是其余点的协方差。它等于删点 Ising 再加纵场 $g_y=J_{xy}R_xR_y$ 的协方差。
+
+对任意零场铁磁 Ising 系统，加实场 $g$ 后有
+$$
+ \operatorname{Cov}_{g}(\sigma_i,\sigma_j)
+ \ge e^{-2\|g\|_1}\langle\sigma_i\sigma_j\rangle_0 .
+$$
+取两独立副本，二倍协方差是 $(\sigma_i-\sigma_i')(\sigma_j-\sigma_j')$ 的期望。按两副本的异号集 $D$ 分组。只有 $i,j\in D$ 才有贡献，边指数在 $D$ 和补集内各为原来两倍，跨边项为零。场只在补集内，$D$ 内读数是非负零场关联，补集配分函数加场后由整体反射和 Jensen 不减。分母至多增加 $e^{2\|g\|_1}$，得到所需下界。
+
+最后，带场 XY 的幅度律相对于删掉所有触及 $x$ 的边、保留孤立 $x$ 与原场的幅度律，密度至少 $e^{-d}$。确实给定幅度，增边使两个同向场 Ising 的符号配分函数均不减，整体归一化至多增加 $e^d$。结合 $\|g\|_1\le d$ 即得 (2) 左侧。
+
+**上界。** 沿用[单点回归](site.md)的 $F(t),g_i(t)$ 和半圆倾斜 $\nu$，令 $S=F'(1)/F(1)$。$F$ 的对数导数不增，圆周分部积分给
+$$
+ m=\langle Y_x^2 F'(X_x)/F(X_x)\rangle_h\ge K(x,x) S.
+$$
+因 $K(x,x)\ge (1-m^2)/2$，得 $S\le s$。有限逼近每个分母 $a+t$ 都满足 $1/(a+1)\le S_n$，其中 $S_n\to S$ 为逼近的对数导数。若 $s<1/2$，逐项比较再取极限给
+$$
+ 0\le g_i(t)-g_i(1)\le \frac{2s}{1-2s}g_i(1).
+$$
+一维有界变量的方差至多为振幅平方的四分之一。因此
+$$
+ \mathbb E_\nu[g_i g_j]\le
+ \left(1+\frac{s^2}{(1-2s)^2}\right)
+ \mathbb E_\nu[g_i]\,\mathbb E_\nu[g_j].
+$$
+用单点回归的一般上界二取小，即得条件均值乘积的贡献至多为 $c(s)P_{ij}$。
+
+对余下的条件协方差，把 $x$ 视为固定角标签。设 $\theta\in[-\pi,\pi]$，角代价
+$\log[F(1)/F(\cos\theta)]\le S\theta^2/2$，由[全相位二次上界](opposite.md)。[非共线场比较](offset.md#非共线场的协方差)给
+$$
+ |\operatorname{Cov}(Y_i,Y_j\mid\theta_x=\theta)|
+ \le e^{S\theta^2} K^{x,+}(i,j)
+ \le e^{\pi^2 s} K^{\setminus x}(i,j).
+$$
+末步因钉住 $x$ 在零角等价于在删点图各加非负纵场。积分并加回条件均值乘积得 (2) 右侧。
+
+## 多个串联分隔点
+
+若 $i=x_0,x_1,\dots,x_k,x_{k+1}=j$ 互异，且每个中间点 $x_r$ 都将 $x_{r-1}$ 和 $j$ 分开，记 $m_r=m_{x_r}(h)$。若全部 $m_r\le1/8$，由 (2) 在删点读数为零时迭代，得到
+$$
+ \prod_{r=0}^{k}\rho(x_r,x_{r+1})
+ \le \rho(i,j)
+ \le \exp\!\left(C\sum_{r=1}^k m_r^2\right)
+       \prod_{r=0}^{k}\rho(x_r,x_{r+1})
+$$
+其中 $C$ 为绝对常数，所有读数均在同一个原图及同一个背景场上。一般立方体的切面不能用一串单点分隔替换。

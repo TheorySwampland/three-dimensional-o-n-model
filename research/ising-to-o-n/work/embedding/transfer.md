@@ -142,3 +142,84 @@ $$
 事实上只需在 $t=\min\{1,p/(2\sqrt{96q}\,b^{\mathsf T}m)\}$ 上的概率下界。三维柱体可取三张间距各为柱长固定比例的横截面，$b$ 为中部块的概率权。若二点函数的宏观量级是 $g_R$，所需比值量级为 $q\asymp 1/g_R$；再有 $b^{\mathsf T}m\lesssim\sqrt{g_R}$ 即可闭合。这两项临界估计均未在此证明。一般非均匀图可能有稀疏的高传输路径，所以把随机比值中的每个二点函数替换为各自均值没有依据。
 
 上述 $T$ 一致界与[立方绕数的零原子](../ising-ii/winding.md)、[同号双盖的指数矩判据](cover.md)相联。式 (2) 对 XY 也成立；三张分隔面的下界则仍在条件 Ising 上使用二次分离。
+
+## 正场下延拓比较
+
+这里补充 (2) 的一个确定性用途。仍取有限 XY 图，零场点积核记为 $G$，非负平行场 $w$ 的纵向均值写作 $m(w)$，横向核为 $K_w$。令 $m=m(w)$。把场连到一个自由角顶点 $o$，在扩图上记点积二点为 $G^w$。原图点满足 $G^w_{io}=m_i$，且逐项有
+
+$$
+ G\le G^w\le G+mm^{\mathsf T},\qquad
+ 2K_w\le G^w\le 2K_w+mm^{\mathsf T}.
+$$
+
+第一项下界来自 Ginibre。由[荷二与横向核](../lee/phase/flow.md#单边上界)，$G^w-2K_w$ 等于两点和角余弦的均值，逐项位于零和 $mm^{\mathsf T}$ 之间。再用[横向核逐项随场下降](../lee/response.md)，$2K_w\le G$，即得第一项上界。
+
+对非负 $a$ 写 $B=a^{\mathsf T}m$，取 $c\ge0$。应用 (2) 时把 $a$ 在 $o$ 处补零，右侧势取为 $G^w e_o$ 的倍数，得到两个延拓式。
+
+$$
+ \begin{array}{ll}
+ Ga\le c m\text{ 在 }\operatorname{supp}a
+ &\Longrightarrow\quad G^w a\le4(c+B)m\text{ 在全原图},\\[2mm]
+ K_w a\le c m\text{ 在 }\operatorname{supp}a
+ &\Longrightarrow\quad K_w a\le2(2c+B)m\text{ 在全原图}.
+ \end{array}                                                     \tag{5}
+$$
+
+例如正源 $a$ 在自身支撑上满足 $m(a)\le m(w)$ 时，即使两组场不可逐点排序，仍有
+
+$$
+ m(a)\le 4(1+B)m(w)\quad\text{在全图}.                         \tag{6}
+$$
+
+事实上共同转角恒等式 $K_a a=m(a)$ 和上面的核比较给
+$Ga\le G^a a\le(2+a^{\mathsf T}m(a))m(a)$。在 $a$ 的支撑上这至多是 $(2+B)m(w)$，再用 (5) 第一行及 $m(a)\le Ga/2$。这里 (6) 尤其适用于以 $B\le1$ 归一化的试探源。
+
+最后，在任意集合 $S$ 上用 $C_H$ 表示
+$\sup (a^{\mathsf T}m)^2/(a^{\mathsf T}Ha)$，上确界限于 $S$ 上非负非零 $a$。逐项核比较给出
+
+$$
+ C_G\le C_{2K_w}\le\frac{C_G}{1-C_G}\quad (C_G<1).
+$$
+
+设 $a$ 最大化 $2a^{\mathsf T}m-a^{\mathsf T}Ga$，仍限制在该正锥上。则 $B=C_G$，在 $S$ 上 $Ga\ge m$，在全图 $Ga\le4(1+C_G)m$。因而小容量时可用一组确定的正源从 $S$ 上方逼近纵向响应，并在全图保留常数倍上界。这里没有从 $S$ 上的下界推出 $S$ 外的下界。
+
+对分隔带中少数异常点的处理，可改用[带内流量](association/corridor.md)的逐样本割条件，从而放宽 (4) 中的最大值要求。
+
+## 在一条真实双流上读出异常点
+
+在[带内流量](association/corridor.md)的记号下，$D_1,\ldots,D_L$ 是互不相交的分隔带，$L\ge3$。记 $A=f^{\mathsf T}M$，$E$ 为所有有跨带配对 $\Gamma_{xy}>q(\Gamma f)_x(\Gamma f)_y$ 的异常端点，$\delta=1/384$。固定每带中的一张分隔面 $S_l$，允许这些面依赖于全部幅度。先抽 $r\sim\nu_t$，再在增广 Ising 图抽一份 $g,k$ 两源流和一份独立真空流，记两者合图中 $g$ 的分量为 $\mathscr A$。有
+
+$$
+ \boxed{\quad
+ \mathbb E\#\{l:\mathscr A\cap E\cap S_l\ne\varnothing\}
+ \ge \frac{(5/7)^3\delta}{2}(L-2)
+ \left(1-6e^{-2t^2T}-\sqrt{384q}\,t\,b^{\mathsf T}m\right).
+ \quad}                                                       \tag{7}
+$$
+
+特别地，每带可以选择使条件击中概率最小的分隔面。这里在同一份双流上读取各次命中，不要求其相互独立。
+
+证明先固定 $r$。由于 Griffiths 不等式 $\Gamma_{ig}\ge G_*\Gamma_{ik}$ 及反向式，两点 $z=g,k$ 都有
+
+$$
+ G_*M_i\le\Gamma_{iz}\le M_i .
+$$
+
+取某个面的最优 $a=a^l$，及该面的任意集合 $B$。令 $D_B=\sum_{i\in B}a_iM_i$，定义
+
+$$
+ X_B=\sum_{i\in B}\frac{a_i}{M_i}\mathbf1_{\{i\in\mathscr A\}} .
+$$
+
+由单访和双访，
+
+$$
+ \mathbb E_r X_B\ge G_* D_B,\qquad
+ \mathbb E_r X_B^2
+ \le\frac2{G_*}\sum_{i,j\in B} a_i \Gamma_{ij}a_j
+ \le\frac2{G_*}D_B .
+$$
+
+最后一步用最优系数正支撑上的等式。由 Cauchy–Schwarz，$\Pr_r(\mathscr A\cap B\ne\varnothing)\ge G_*^3 D_B/2$，也包括 $D_B=0$。
+
+在 $d\le1/6$、$qA^2\le\delta$ 时，$G_*\ge5/7$，且除至多两张面外都有 $D_{E\cap S_l}>\delta$。否则可取三张不满足者，在其任意两个面的交叉项中先求和异常端点。由 (3)，这部分至多 $4\delta$，其余部分至多 $4qA^2$，总和小于 $1/24$，矛盾。将每个面的条件概率相加，再由 (1) 和 Markov 不等式估计上述幅度事件的概率，得 (7)。这一结论把异常集合的几何要求补成一个概率要求，未把条件 Ising 双流等同于 XY 的两套角流。
