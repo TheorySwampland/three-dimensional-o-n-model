@@ -2,6 +2,75 @@
 
 取三维零场最近邻铁磁 XY 模型，临界参数为全格自由态点积磁化率首次发散的 $\beta_\chi$。问题是控制自由侧壁、横截面 $[-4R,4R]^2$、长 $2R+2$、两端各自全固定的相对角曲率 $\mathcal T_R$。本稿为部分证明，**尚未得到** $\sup_R\mathcal T_R<\infty$。以下所有角均用弧度，所有对数均为自然对数。
 
+## 目前最强的比较与缺口
+
+### 正场窗口给出的刚度上界
+
+沿第一自旋分量加齐次场 $h>0$，先取全格自由极限，写
+$$
+ M(h)=\langle\cos\theta_0\rangle_h,\qquad
+ K_h(x)=\langle\sin\theta_0\sin\theta_x\rangle_h,\qquad
+ \chi_h=\sum_x K_h(x)=M(h)/h,
+$$
+$$
+ \xi_h^2=\frac{1}{2\chi_h}\sum_x x_1^2K_h(x),\quad
+ Q(h)=hM(h)\xi_h^3,\quad A(h)=M(h)^3/h .
+$$
+在本节取小的固定 $h_0>0$，令 $U_R=1+\sup_{R^{-4}\le h\le h_0}Q(h)$、$D_R=1+\sup_{R^{-10}\le h\le h_0}A(h)$，空上确界取零。对原自由截面、真实转移和全部半径，[按损失重选弱场盒 (1)–(2)](loss.md)证明
+$$
+ \boxed{\qquad \mathcal T_R\le C U_R^2 D_R^{4/3},\qquad
+ g_{\beta_\chi}(\mu)\le C|\mu|^3 U_{1/|\mu|}^2 D_{1/|\mu|}^{4/3}.\qquad}
+$$
+压强界用于充分小的非零 $|\mu|$。这个比较本身不对两个上确界作假设。与[原有限场窗口界](fieldenvelope.md)相比，磁化因子的幂从 $4$ 降到 $4/3$。困难集中在控制 $Q$ 及避免为很大的 $M^3/h$ 付费。
+
+这里有三个关键步骤。
+
+1. [连续标记 (1)–(5)](clock.md)把一次径向削弱连续展开，任一中间状态的剩余磁化损失逐点受终点分布控制。对任意不依赖场值的路径事件 $E$ 及 $H\ge h>0$，有 $\mathbb P_H(E)\ge\mathbb P_h(E)^{H/h}$，从而横向指数质量满足 $m_T(H)\le(H/h)m_T(h)$。这一步不限于临界点。
+2. [访问集中](cluster.md)和[远处增场](holes.md)将远端开路上磁化高的位置分组。[整段损失 (7)](loss.md)进一步在每次选中心时固定一组仅在盒外增大的场。只在累计损失达到一或遇到远处的高磁化位置时重选。低磁化部分则用立即吸收概率支付代价。
+3. [缓变实场 (1)–(4)](smoothfield.md)对齐次正场 $H$ 的有限支撑修改 $a_{j,y}=H+f_j(y)\in[h,H]$，用全格反射转移控制对数配分。各层首值之和与实际对数增量之差至多为
+$$
+                   \chi_h\xi_h^2\sum_{j,y}|f_j(y)-f_{j-1}(y)|^2 .
+$$
+这使中心附近可沿时间方向缓慢过渡到强场，而在其余整层使用强场的奇通道谱隙。
+
+**条件性结论。** 若 $Q(h)$ 有界且零场全格点积 $G(x)\le C(1+|x|_\infty)^{-3/2}$，则 $A(h)$ 也有界。事实上半径 $C\xi_h$ 内至少有半数横向质量，$2K_h\le G$ 给 $\chi_h\lesssim \xi_h^{3/2}$，用 $Q$ 即得 $M^3\lesssim h$。由此或直接由[去掉全部对数的证明](endpoint.md)，有
+$$
+ \boxed{\quad \sup_R\mathcal T_R<\infty,\qquad
+ g_{\beta_\chi}(\mu)=O(|\mu|^3),\qquad
+ E_q(R)\ge c |q|^{3/2}/\sqrt{|B_R|}\quad (1\le |q|\le |B_R|).\quad}
+$$
+末式先固定整数 $q>0$ 再送 $R\to\infty$ 给 $\liminf R E_q(R)/q\ge c'\sqrt q$。这些假设尚未从 $\beta_\chi$ 推出。临界性用于磁化下界 $M\gtrsim h^{1/3}$ 和自由态红外界。较早的[远端磁化](farfield.md)有对数损失。若只给较慢的二点衰减，[非端点优化](armgain.md)和[两次使用立即吸收](localtime.md)另给出依赖衰减率的幂次，例如 $Q$ 有界、$G(x)\lesssim(1+|x|)^{-5/4}$ 时 $\mathcal T_R\lesssim R^{3/17}$。
+
+### 只需一个格点的另一条路线
+
+令 $L=(hM(h))^{-1/3}$。固定某个 $B>0,\epsilon>0$。若对所有充分小的正场都有
+$$
+              K_h(\lceil B L\log(2L)\rceil e_1)\le C L^{-2-\epsilon},
+$$
+则也得到上面方框内的全部结论，**不需要**另设 $Q$ 或 $A$ 有界。[单点证明 (A)、(6)–(11)](site.md)将两个软带的虚角对称地放在零两侧，使极远项只付半角的放大。改变场值把单点界转成远区幂律，再对慢谱平移，补上短距离处无法直接使用单点界的部分。该点态上界仍待证明。
+
+若有发散的纪录 $T=\mathcal T_R=\max_{r\le R}\mathcal T_r$，[整段正场](fieldrange.md)和[可积亏损](fieldcost.md)给出区间 $\max(2,R/T)\le L\le R$ 上的低质量谱权必要条件。去掉两端各 $b$ 的对数宽度后，该文的归一化谱亏损的对数积分至多为 $Ce^{-b/2}$。另有[温度变化与谱底原子 (1)](atom.md)，固定 $h>0$ 时指数长度平方的增加量由温度区间内谱底原子的贡献控制。
+
+### 原自由柱中的近线性谱
+
+令 $m=E_1(R)$，$\delta=\min(1,\Delta_{0,+})$，$\Delta_{0,+}$ 是与真空正交的中性角反射偶空间的最低相对能量。$\Pi_s$ 是所有荷的能量不超过 $s$ 的投影，$z_x=e^{\mathrm i\omega_x}$。对每个固定 $a\ge1$，存在一个固定整数 $q_0>2a$ 及 $c_a,C_a,\eta_a>0$ 使
+$$
+ \boxed{\quad E_{q_0}(R)\le a q_0 m\quad\Longrightarrow\quad
+ \max_{x\in B_R}\|\Pi_{\eta_a\delta} z_x\Pi_{\eta_a\delta}\|^2
+                  \le C_a m e^{-c_a\delta/m}.\quad}
+$$
+[整带谱权 (2)–(6)](residuegap.md)用同时经过正负荷的两列 Ginibre 插入向上递推同一个一荷振幅。[小盒相对熵](plan3.md)与[中间尺度 (1)–(3)](mesoscopic.md)再将其传到全格。若发散纪录上 $\liminf Rm>0$ 且 $R\delta/\sqrt{T\log(2+T)}\to\infty$，则在所有 $\delta d\to\infty$、$d\sqrt{T\log(2+T)}/R\to0$ 的尺度上，规范化二点测度只能留下接触项。尚未排除这种退化，也未排除 $Rm\to0$ 或中性激发足够低。
+
+还有两个无需假定幂律的估计。[首态相位跃迁](phasejump.md)和[整条路径的变差下尾](variation.md)从各荷能量约束圆周相位。[实场配对](fieldpair.md)与[任意阶张量 (1)–(3)](fieldtensor.md)在纪录 $T\ge1$ 上取 $hM(h)=T/R^3$，对能量不超过 $C_0 T/R$ 的带内任意两个单位向量 $\phi,\psi$ 及 $k\ge1$ 给出
+$$
+ \sum_{\mathbf x\in B_R^k}\left|\left\langle\phi,
+           \prod_{j=1}^k z_{x_j}\psi\right\rangle\right|^2
+       \le [C R^2 M(h)^2]^k .
+$$
+这里的上界不含一荷能隙分母。仅有能量低尚未推出足够强的反向矩阵元下界。
+
+以下保留各阶段的有限尺度估计及其推导。相同前提下的带对数界已由上面的条件定理加强。
+
 ## 自由柱上的排斥与正场的两个长度
 
 ### 无条件估计
