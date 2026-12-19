@@ -21,7 +21,7 @@ $$
  b\sum_{i\sim j}(f_i-f_j)^2\mu(X_iX_j+Y_iY_j)+hm\sum_i f_i^2
  \le b\langle f,Lf\rangle+hm\sum_i f_i^2 .
 $$
-将此导数与 $\sum f_iY_i$ 配对，绝对值为 $m\sum_i f_i^2$。对离散 Fourier 模取 Cauchy–Schwarz，使用实部和虚部或各自的实特征向量，得到
+将此导数与 $\sum f_iY_i$ 配对，绝对值为 $m\sum_i f_i^2$。当 $m>0$ 时，对离散 Fourier 模取 Cauchy–Schwarz，使用实部和虚部或各自的实特征向量，得到
 $$
  \widehat K(p)\ge\frac{m^2}{b\widehat L(p)+hm},\qquad
  h\sum_x K(x)(1-\cos(p\cdot x))\le \frac b h\widehat L(p).
