@@ -2,6 +2,65 @@
 
 取三维零场最近邻铁磁 XY 模型，临界参数为全格自由态点积磁化率首次发散的 $\beta_\chi$。问题是控制自由侧壁、横截面 $[-4R,4R]^2$、长 $2R+2$、两端各自全固定的相对角曲率 $\mathcal T_R$。本稿为部分证明，**尚未得到** $\sup_R\mathcal T_R<\infty$。以下所有角均用弧度，所有对数均为自然对数。
 
+## 纪录刚度与正场低质量谱
+
+令 $T=\mathcal T_R=\max_{1\le j\le R}\mathcal T_j$。先在固定正场 $h$ 取全格自由极限，写
+$$
+ K_h(x)=\langle\sin\theta_0\sin\theta_x\rangle_h,\quad
+ \chi_h=\sum_x K_h(x),\quad A(h)=hM(h)=h^2\chi_h ,
+$$
+$M(h)$ 为纵向磁化。以概率 $\pi_h$ 表示轴向平面谱，
+$$
+ \sum_{x_1=j}K_h(x)
+ =\chi_h\int\frac{1-e^{-E}}{1+e^{-E}}e^{-E|j|}\,d\pi_h(E),\qquad
+ \mathcal S_h(v)=\chi_h\,\pi_h\{E\le v\}.
+$$
+
+### 无条件的谱权下界
+
+在充分大的纪录上选 $A(h_R)=T/R^3$。[长平板定理](tail.md)在这个场值对所有 $a\ge1$ 同时给出
+$$
+ \boxed{\qquad
+ \mathcal S_{h_R}\!\left(\frac C R\left(1+\frac{\log R}a\right)\right)
+       \ge c R e^{-C a}.
+ \qquad}
+$$
+因此若 $T\to\infty$，质量低于 $C T^{-1/6} A(h_R)^{1/3}$ 的部分就必须承担至少 $cR\exp[-C(\log R)/T^{1/6}]=R^{1-o(1)}$ 的磁化率。原题只需证明存在某个固定 $\delta>0,\ 0<\epsilon<1$ 使
+$$
+ \mathcal S_h(\delta A(h)^{1/3})\le C A(h)^{-(1-\epsilon)/3}
+ \qquad (h\downarrow0).
+$$
+这里允许任意小的质量及发散的低质量磁化率。**该上界尚未证明。**
+
+先由自由柱的近线性谱得 $g(b/R)\ge D T/R^3$，其中 $D$ 可任意预定，$b$ 随之选定。用压强在长约 $aR$ 的平板读取虚角增量。由[分组扭矩](terminal.md)，撤去一端时的损失受加场后两端的直接横向响应控制。用[相邻两层切割和体积平均](casimir.md)把两硬端换成宽约 $R$ 的软带。[虚角放大](amplify.md)证明了任意图上的比较
+$$
+ B(u,v;z+s+t)\ge B(u\cosh s,v\cosh t;z),\qquad z,s,t\ge0 ,
+$$
+其中 $B$ 是相对虚角下的对数配分，扣除两单场的对数配分并加回真空。因而能以附加 $O(a+\log R)$ 的角度降到 $h_R$。在长柱上只需 $O((1+\log R/a)/R)$ 的斜率，快速谱在正场开路上界中的贡献可吸收，余下慢谱给出所示下界。临界输入及极限次序见[长平板证明](tail.md)。
+
+### 一个随场值选择的矩
+
+记 $d_p(h)^p=\chi_h^{-1}\sum_x |x_1|^p K_h(x)$，此处 $d_p(h)$ 是长度。由[高阶矩推论](order.md)，若存在某个 $\lambda>0$，对每个充分小的 $h$ 只在 $p=\lceil\lambda\log(1/h)\rceil$ 有
+$$
+ d_p(h)\le C p\,A(h)^{-1/3},
+$$
+则 $\sup_R\mathcal T_R<\infty$，且先固定正整数 $q$ 再放大截面有 $\liminf_R R E_q(R)/q\ge c\sqrt q$。若只在某个固定 $p>2$ 有 $A(h)d_p(h)^3\le C_p$，则 $\mathcal T_R\le C R^\alpha\log^2(2R)$，其中 $\alpha=(1-\eta)/(p+2-\eta)$，$\eta>0$ 来自[严格降幂](exponent.md)。这两个正场假设均待证。
+
+### 原截面的逐荷投影
+
+在 $B_R$ 自由侧壁上从真空出发连续 $w\asymp R$ 层施加齐次场 $h$，所得向量除以真空重叠，记作 $g_h$。令 $H=C_*\sqrt T/R^2$。由[端场导数与选带](star.md)，可选 $w$，使所有 $0<h\le H,\ |q|\le cT$ 同时有
+$$
+ \left\|\mathbf1_{\{Q=q,\ E\le C(T+|q|\log(H/h))/R\}}g_h\right\|^2
+ \ge \tfrac12 e^{-Cq^2/T-2|q|\log(H/h)} .
+$$
+这里 $E=-\log(K_R/\lambda_0)$ 仍是原零场算子，$Q$ 是旋转荷。关键是合并相邻两荷的两份流后，在同一端上各场腿对相邻荷系数比的对数导数非负且总和至多一。于是 $h=h_R$ 时在能量 $CT/R$ 以下有 $e^{-CT}$ 的投影下界，荷窗到 $cT/(1+\log(H/h_R))$。尚缺把这一窗扩到 $cT$ 的估计。另由[中性谱替代](casimir.md)，在亚临界峰值及固定临界下降纪录上，即使把两端换成指定的趋零体积场向量，激发能量的集中仍然存在。
+
+### 首态四阶矩与边导数
+
+写 $m=E_1(R)$，$f=\psi_1/\psi_0$，概率为 $\psi_0^2 d\omega$。[一步四次增量](lowband.md)给出 $\int|f|^4\le 2+O(m)$。若 $\varepsilon=m+(2-\int|f|^4)_+$ 趋零，则每个 $|q|+2k\le c\log(1/\varepsilon)$，$k$ 为非负整数，在荷 $q$ 中有真实本征能量满足 $|E/m-(|q|+2k)|\le\varepsilon^{1/16}$，而 $Rm$ 有界时 $Rm\,\mathcal T_R\gtrsim\log(1/\varepsilon)$。另若一荷空间有 $N$ 个计重能级在 $[m,(1+\delta)m]$，则当 $\delta+m+1/N$ 充分小时，[近简并估计](crowd.md)给短柱对数热迹及刚度至少为 $c(\delta+m+1/N)^{-1/2}$。这些是对假想低能态的限制，近线性首值本身还没有推出所需的波函数性质。
+
+[温度导数的 Gram 下界](disorder.md)和[整组目标点投影](ratio.md)则对任意荷给出开迹条件访问概率的变化上界。其六次方范数平方由该边的负荷能导数控制，临界常数与荷、柱宽无关。这里仍缺从净荷量推出访问概率变化的下界。
+
 ## 同一自由截面上的新限制
 
 以下先把靠近题设极限顺序的结论列在一起。每项所需的额外条件分别标出。
