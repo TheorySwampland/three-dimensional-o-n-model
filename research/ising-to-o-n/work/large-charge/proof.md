@@ -57,7 +57,7 @@ $$
 $$
 关键是从右端首次到达同层后的两段反转，给出 $\sum_{x\le y}|\langle\psi_{q+1},z_x z_y\psi_{q-1}\rangle|^2\ge1$，随后稀疏地取层控制逆向段。此处先固定截面和荷取无限长柱，最终常数对两者一致。周期侧壁的幂次余量不能直接转移给自由侧壁的 $\gamma_q$。[自由角点](corner.md)给出了用有限盒厚环磁化率改进损失的条件。[同层接回](bridge.md)可在两份初始荷差很大时一次处理多对端头。[内区比较](integrate.md)扩大了整批低能荷的切缝稳定区间，[完全切断](finite.md)给出扣除中性基态后的二次误差，但对整缝仍过大。
 
-[三角图估计](triangle.md)允许按位置选择减弱量。[沿时间平滑减弱](taper.md)则在刚度纪录上给出下列结论。记 $X_R=\sum_{|x|_\infty\le R}G_\infty(x)$。对每层横边和通往下一层的边分别减去 $\Delta_e\in[0,\beta_\chi]$，沿时间重复。若总减量不超过 $A\min\{R^2/X_R,\sqrt{\mathcal T_R}\}$，则减弱后仍有 $R E_p\le C_A p$ 对 $1\le p\le\lfloor\mathcal T_R\rfloor$ 一致成立。$A$ 可以是任意固定常数。这允许每层完全删去任意固定条数的边。要切出固定比例的独立子盒还需处理每层与 $R$ 同阶的整缝。
+[三角图估计](triangle.md)允许按位置选择减弱量。[沿时间平滑减弱](taper.md)则在刚度纪录上给出下列结论。记 $X_R=\sum_{|x|_\infty\le R}G_\infty(x)$。对每层横边和通往下一层的边分别减去 $\Delta_e\in[0,\beta_\chi]$，沿时间重复。若总减量不超过 $A\min\{R^2/X_R,\sqrt{\mathcal T_R}\}$，则减弱后仍有 $R E_p\le C_A p$ 对 $1\le p\le\lfloor\mathcal T_R\rfloor$ 一致成立。$A$ 可以是任意固定常数。这允许每层完全删去任意固定条数的边。对集中在整缝上的改动，[完全切开](partition.md)进一步允许每层删去总长度 $O(R)$、连通分支数有界的切口，仍有 $R E_p\le C p$ 同时对 $1\le p\le\lfloor T\rfloor$ 成立。其证明把电荷分配给保留下来的独立小柱，允许重选荷态。[凸对偶面积](coarea.md)给出在同一大测度缝强度集合上对全部这些荷成立的 $2/3$ 次变化界。切开后的能量上界尚不能反推原荷态中不同迹的相遇概率。
 
 采用并行研究稿 [临界零剩余刚度 (2)](https://github.com/TheorySwampland/three-dimensional-o-n-model/blob/f8ab10483ce13b92e8e09542e2f5d5759cad0de0/research/ising-to-o-n/work/continuity/onset.md) 的 $g(\mu)=o(\mu^2)$，另有
 $$
@@ -71,6 +71,72 @@ $$
        \frac{C x_n}{(\log x_n)(\log\log x_n)^{3+\epsilon}} .
 $$
 [纪录判据](record.md)用传递谱的长度凸性和相对角零点的解析界证明此归约。缺少这个相对损失上界。[实扭角的中层密度](cross.md)给出再利用一个实边界读数时对对数因子的改进。另见[凸共轭比较](conjugate.md)中热力学压强对周期柱每个绕数原子的约束。
+
+## 纪录尺度上的大荷与正场
+
+称 $T=\mathcal T_R\ge\max_{1\le j\le R}\mathcal T_j$ 时 $R$ 为纪录半径。以下两组估计分别跟踪原荷态和正场响应。沿假想无界纪录取 $p=\lfloor T\rfloor$ 只用于推出必要条件。原谱问题仍是先固定整数荷，后放大截面，再增大整数荷。
+
+### 原荷态中的不同贯穿迹
+
+取 $T\ge2$。按下文的两份流表示，分别取荷 $p$ 和 $0$，第二份箭头反向，均匀配对入边与出边。先固定 $R,p$ 取得平稳长柱。记 $V_t(S)$ 为 $p$ 条贯穿迹中至少一次访问 $\{t\}\times S$ 的不同迹数，包含折返后的访问，同一条迹只计一次。对任意确定集合 $S\subset B_R$，有
+$$
+ \boxed{\quad
+ \left(\frac{\mathbb E V_0(S)}p\right)^2
+ \le \frac{C |S| X_R^{1/4}}{R^{3/2}}
+ \le \frac{C|S|}{R},\qquad
+ X_R=\sum_{|x|_\infty\le R}G_\infty(x).
+ \quad}
+$$
+这里 $G_\infty$ 为零场全格自由态点积。[两层反转](spread.md)只在选中的 $k$ 条迹各自的两次到访之间交换流，保留长柱两端的荷。[保留真空配对](fraction.md)在原零荷那份保留 $k$ 对跨层收缩，在原带荷那份用固定边界比较，再对层距求和。若下述 $Q$ 有界，右端还可换成 $C|S|/(R[p\log(2+p)]^{1/3})$。
+
+[可选择的窗口](concentration.md)给出另一无条件结论。对任意固定 $\epsilon>0$ 和有限 $A>0$，每个 $R$ 预先给出至多 $R^A$ 个大小不超过 $R^{1-\epsilon}$ 的集合。沿任何 $T\to\infty$ 的纪录序列，
+$$
+ \mathbb E\left[\max_{S}\frac{V_0(S)}p\right]\longrightarrow0 .
+$$
+最大值可在看过全部流及配对后取，无须 $T$ 有任何指定的发散速度。此结论排除了在单层小区域内聚集正比例的迹。它仍容许不同迹分散通过，未给出下文所需的相遇下界。
+
+### 两个正场与原柱曲率
+
+全格自由穷竭后，记 $A(h)=hM(h)$，令
+$$
+ \xi^2(h)=\frac{1}{2\chi_T(h)}
+     \sum_x x_1^2\langle\sin\theta_0\sin\theta_x\rangle_h,\quad
+ \rho(h)=A(h)\xi^2(h),\qquad Q(h)=A(h)\xi^3(h).
+$$
+在每个纪录半径置
+$$
+ B'_R=1+\sum_{j=1}^R G_\infty(je_1),\qquad
+ N=\max\{1,\ \sup_{1\le R^3 A(h)\le\max(1,T^3)} Q(h)\}.
+$$
+有无条件的[有限尺度反向估计](volume.md)
+$$
+ \boxed{\quad T^{11}[1+\log_+^2(T/N)]\le C R^3(B'_R)^3 N^{14}.\quad}
+$$
+证明中，[混合扭角](arm.md)把虚角全放在弱场一侧，用两份整数流的下界和反射比较，在较小场限制全固定边界下的中心磁化。再取较大场使 $R\rho(h)$ 略小于 $T$。由[固定端贯穿](penetration.md)及[正场层内截断](layer.md)，在有场的中间带仍保留至少 $cT$ 的直接贯穿权重，改换终点时只收取分离面附近的历史损失。[加权访问](mesh.md)给出保留每个距离壳层零场读数的加强版。临界输入包括 $T=o(R)$ 及全格自由态的滑动红外估计，后者还给出 $B'_R\le C\log(2R)$。
+
+若**另假设** $\sup_{0<h\le1} Q(h)<\infty$，则对全部半径和充分小的 $|\mu|>0$ 有
+$$
+ \mathcal T_R\le C R^{3/11}\log^{1/11}(2R),\qquad
+ g(\mu)\le C|\mu|^{30/11}\log^{1/11}(2/|\mu|).
+$$
+因此若 $1\le|q|\le M_B$，则
+$$
+ E_q(R)\ge c |q|\left(\frac{|q|}{M_B}\right)^{11/19}
+              \log^{-1/19}(2M_B/|q|).
+$$
+常数还可依赖所假设的上界。该假设尚未证明，固定荷时尺寸幂次 $22/19$ 仍大于一。另见[方向偏置](bias.md)对指数质量版本 $A/m_T^3$ 的充分条件。该量与 $Q$ 在论证中不可互换。
+
+### 整带估计与压强的缺口
+
+写 $P=K_R/\lambda_0$，$\mathcal P_p$ 为 $-\log P$ 在 $[0,E_p]$ 的谱投影，$z_x=e^{\mathrm i\omega_x}$。[交替插入](band.md)和[张量收缩](tensor.md)给出任意 $1\le k\le 2p$ 的无条件估计
+$$
+ \left\|\mathcal P_p\left(\prod_{\nu=1}^k z_{x_\nu}\right)
+                  \mathcal P_p\right\|^2
+ \le [C E_p(1+\log_+(p^2/k))]^k.
+$$
+[时间键的高斯平移](commutator.md)控制去掉输出投影后的磁化二阶矩。[有限时段的正场](pulse.md)从真空出发控制整批大荷低能态的投影，仍缺反向的谱权重。
+
+[倾斜磁化](detachment.md)、[特征线](characteristic.md)及[净流读数](inference.md)研究同一障碍的压强形式。即使 $Q$ 有界，仍须排除少数轴向位移很大的开路承载几乎全部倾斜净流。以下给出其余结论及共同的格点基础。
 
 ## 贯穿迹的表示
 
