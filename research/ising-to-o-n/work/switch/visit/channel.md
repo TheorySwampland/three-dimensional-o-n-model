@@ -149,7 +149,7 @@ $$
 
 取伴随算子便得 (4)。这里要的是最大相关而非其平方，也只需同层两块的边缘。
 
-对 XY 振幅，任意两个有限区域 $U,V$ 的联合振幅密度对边缘乘积的上下界可由[轴向扭转的交比](../../ising-ii/annulus/split.md)控制。记 $D(U,V)=2\log(Z_{uu}/Z_{uv})$，其中两区域各自的自旋方向只可取规定直线上的正负号，两条直线分别同向或垂直。交比不等式对换一对记录可得反向，积分掉相应的两份拷贝，故该联合密度介于 $e^{-D}$ 和 $e^D$。减去常数一并用 Cauchy–Schwarz 可得
+对 XY 振幅，任意两个有限区域 $U,V$ 的联合振幅密度对边缘乘积的上下界可由[轴向扭转的交比](../../ising-ii/annulus/split.md)控制。使用[此处的交比推导](ising.md)，记 $D(U,V)=2\log(Z_{uu}/Z_{uv})$，其中两区域各自的自旋方向只可取规定直线上的正负号，两条直线分别同向或垂直。交比不等式对换一对记录可得反向，积分掉相应的两份拷贝，故该联合密度介于 $e^{-D}$ 和 $e^D$。减去常数一并用 Cauchy–Schwarz 可得
 
 $$
 \rho(U,V)\le\min(1,e^{D(U,V)}-1).
@@ -158,3 +158,24 @@ $$
 如果每个点处每个直接子块与其余兄弟块之并之间的 $D$ 一致有界，则依次加入子块并乘密度比，得到 (1)，常数允许依赖固定的 $d$。
 
 举例说，若分离盒边长比为 $b$，同层两个子块向上 $k$ 层首次合并，且 $D(U,V)\lesssim b^{-\eta k}$，则对 $j$ 层子块的最大相关行和至多 $1+C\sum_{k=1}^j d^k b^{-\eta k}$。只要 $d b^{-\eta}<\lambda^2$ 就可选 (4) 中的 $\tau$。在假设的荷二幂律 $K(r)\asymp r^{-2\Delta_2}$ 下，正则分离盒给出 $\lambda=d b^{-2\Delta_2}$ 时，条件变为 $\eta>4\Delta_2-\log_b d$。这只是参数换算。三维临界模型上尺度一致的扭转估计、协方差增长以及[磁化平方的投影](../observation.md)仍需另证。
+
+## 一致的一阶展开
+
+上述证明还给出观测后验的线性主项。具体地，对任意高度为 $H$ 的块和任意中心化 $h\in L^2(r_{I_a})$，
+
+$$
+\left|\operatorname{Var}(\mathbb E[h\mid Y_{I_a}])
+-t\sum_{i\in I_a}\operatorname{Cov}(h,r_i)^2\right|
+\le C t^2\lambda^{2H}\|h\|_2^2.\tag{6}
+$$
+
+事实上，一个分块步骤的平方完成恒等式同时给出 (2) 的双侧误差界。单叶的 Hermite 上界中 $e^{2t}=1+O(t)$，而用观测本身作线性预测给出下界 $t\operatorname{Cov}(u,r_i)^2/(1+t\operatorname{Var}r_i)$。所以叶的主项系数也是一，误差至多 $C t^2\|u\|_2^2$。应用 (5) 控制每个子通道的最大相关平方，再按 (4) 汇总绝对误差，就得到 (6)。当 $t\lambda^H$ 不小时也可直接用方差上界及 (3)。
+
+若 $P_t h=\mathbb E[\mathbb E[h\mid Y_{I_a}]\mid r_{I_a}]$，则 (6) 等价于中心化空间上的算子范数估计
+
+$$
+\left\|P_t-t\sum_i (r_i-\mathbb E r_i)\otimes(r_i-\mathbb E r_i)\right\|_{\rm op}
+\le C t^2\lambda^{2H}.
+$$
+
+特别地，最大相关平方本身是 $t\|\operatorname{Cov}(r_{I_a})\|_{\rm op}+O(t^2\lambda^{2H})$。若用[纪录半径的上包络](sparse.md)，以上估计中的 $\lambda^H$ 可同样换成 $\Lambda_H$。

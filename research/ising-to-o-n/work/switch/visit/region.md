@@ -31,9 +31,12 @@ $$
 $$
 \begin{aligned}
 \chi_a&\le C\lambda^h,\\
-\sum_{i\in I_a}\|\mathbb E[r_i\mid\Theta_a]\|_2^2&\le C\lambda^h,\tag{2}\\
-\sum_{v:\,\text{在 }a\text{ 下第 }j\text{ 层}}\|T_{v,a}\|^2&\le C\tau^j.\tag{3}
-\end{aligned}
+\sum_{i\in I_a}\|\mathbb E[r_i\mid\Theta_a]\|_2^2&\le C\lambda^h,\end{aligned}\tag{2}
+$$
+
+$$
+\begin{aligned}
+\sum_{v:\,\text{在 }a\text{ 下第 }j\text{ 层}}\|T_{v,a}\|^2&\le C\tau^j.\end{aligned}\tag{3}
 $$
 
 **命题。** 在 (1)–(3) 下，有
