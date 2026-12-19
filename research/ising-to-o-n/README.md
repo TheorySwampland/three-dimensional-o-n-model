@@ -10,6 +10,8 @@
 
 对任意有限 $N$ 的最近邻模型，[坐标反射](work/continuity/plane.md)及[尾事件与斜面拼接](work/continuity/glue.md)把整套反射正性推广到任意平移不变 Gibbs 态。每个平移遍历分量都是纯态，减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。正磁化时横向非退化。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
 
+**任意有限 $N\ge2$ 的非零重构。** [四腿切面](work/continuity/cut.md)与[远处选态](work/continuity/endpoint.md)在周期磁化率阈值 $\beta_*$ 上给出一个内部对称、平移不变的临界纯态，方差单位下有非零 Wightman 重构子列。可由温度趋于端点、在远处允许增加铁磁边的零场周期图逼近。尚未把一般 $N$ 的这个选态与固定端点温度的普通自由盒统一。
+
 ## 当前首选问题
 
 在边长 $n=2^k$ 的周期立方体，给每条边取整数净流 $I_e$，权重为各边修正 Bessel 函数 $I_{|I_e|}(\beta_\chi)$ 的乘积，各点守恒。$W_n$ 是一个方向上穿过任一完整截面的总净流。**证明 $\inf_{k\ge2}\Pr(W_{2^k}=0)>0$。** 这是尚未得到的估计。也可只攻[同一温度的中性剩余力](work/large-charge/slab.md)上界 $\Pi_n=O(n^{-3})$，其余前提已满足。
@@ -26,4 +28,4 @@
 * **唯一性与共形性。** [热迹与平面信息](work/ising-ii/thermal.md)接[整层 Markov 性](work/ising-ii/plane.md)和[外部信息](work/ising-ii/rate.md)。任意混号场的同图比较在[横向](work/ising-ii/background.md)及[纵向](work/continuity/longitudinal.md)均有反例。
 * **应力与 Ward。** [一次内部旋转流](work/ising-iii/current.md)及[平移荷](work/ward/charge.md)无需共形假设。[局域双自旋与接触推导](work/ising-iii/README.md)仍需磁场共形极限、径向谱控制和正的自旋二读数。[强竖向的各向异性临界线](work/ising-iii/plateau/README.md)上已有单轴平移通量。
 
-各页区分 $G_{xy}=\langle s_x\cdot s_y\rangle$ 与单分量核 $G_{xy}/N$。一般 $N$ 的选择与适用范围见[高温侧端点](work/os/vector/endpoint.md)和[树上单泡定理](work/sector/tree.md)。
+各页区分 $G_{xy}=\langle s_x\cdot s_y\rangle$ 与单分量核 $G_{xy}/N$。另见三、四分量的[高温侧端点](work/os/vector/endpoint.md)和[树上单泡定理](work/sector/tree.md)。

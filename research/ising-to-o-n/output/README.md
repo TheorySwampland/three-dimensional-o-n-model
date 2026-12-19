@@ -173,3 +173,13 @@ $$
 [量子核的 Lorentzian 收缩](../work/ising-ii/lorentz.md)及[逐点弦定位](../work/ising-ii/annulus/chord.md)给任意 $N\ge3$、外场共用余维至少二的子空间时，该子空间内的两点协方差算子范数不超过一个未受场分量的两点函数。[半圆插值](../work/ising-ii/semicircle.md)给出任意 $N\ge2$、有符号同轴背景下逐点独立选方向的次高斯压强界。另见[力矩与压强的联合圆盘](../work/ising-ii/torque.md)。
 
 [真实软场释放](../work/embedding/soften.md)以每个外标签初始的传输份额分别计费。[长边层级](../work/embedding/hierarchy.md)用有限面密度的增强实现压强误差 $Cs_l/J$，增强本身的中性压强仍待控制。[弱场频率响应](../work/lee/logistic.md)给有序区的配对终点方差消失与尺度方程。
+
+## 周期端点与统一定标
+
+对所有整数 $N\ge2$，[切面不等式](../work/continuity/cut.md)从任意有符号纵场的协方差支配得到两个交叉配对和的上界，再用相邻点移动得到统一收缩判据。[端点的非零重构](../work/continuity/endpoint.md)在周期磁化率首次无界的逆温度下确界选出内部不变的平移遍历 Gibbs 态。先连续调温使有限周期磁化率趋于无穷而磁化率除以体积趋零，再用移到无穷远的铁磁测试选择分量。格点二点满足 $X_R\ge cR$，沿纪录半径可得无接触的场和非零 Wightman 重构。未对所有 $N$ 识别固定温度自由盒的极限。
+
+## 磁场与角流的尺度分离
+
+在三维临界 XY，若 $R G(Re_1)$ 与 $R^3 K_{11}(Re_1)$ 在同一振幅上呈非零牛顿核及其二阶导数，并满足相应小尺度上界，[镜像质量层](../work/ward/wall.md)使平滑缝流趋于零，而[远处的触面迹](../work/infrared/wall.md)给出相反的概率下界。[谱下降计数](../work/ward/step.md)将矛盾传回二进尺度。没有排除角流振幅相对磁振幅趋零的情形。另有[平滑净流的四阶上界](../work/infrared/fourth.md)，量级至多 $C R B_R$。
+
+在有序区，[非齐次弱场](../work/lee/resolvent.md)取 $R^{-2}a$，在共同子列以 $m(D+a)^{-1}$ 表示横向高斯协方差。[弱场与纯态的流](../work/lee/ward.md)给出联合高斯性。还需识别 $D$ 的唯一性和 $\rho A_T=m^2$。
