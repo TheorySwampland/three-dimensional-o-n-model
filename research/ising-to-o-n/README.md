@@ -4,6 +4,8 @@
 
 研究稿，尚待复核。最近邻三维 XY 采用零场自由态。$\beta_\chi$ 是自由磁化率首次发散点，$\beta_m$ 是固定角磁化阈值。两个端点均有[非零 Wightman 重构子列](work/os/field.md)。[双流换向](work/continuity/current.md)给出 $m^+(\beta_m)=0$，[有序区的延伸](work/continuity/order.md)给出全温度的[平移不变态分类](work/continuity/state.md)。尚未由此证明两阈值相同。
 
+[镜面折叠](work/sector/fold.md)现已给出 XY 的反射差分下界。对 $\beta_\chi\le\beta\le\beta_m$，[尺度推论](work/os/reflection.md)有 $X_R/R^{4/3}\to\infty$、$B_R\ge c\log R$，并有同一列尺度使 $X_r/X_R\le C(r/R)^{3/2}$ 对所有 $1\le r\le R$ 成立。还要把指数严格推过 $3/2$ 并去掉子列限制。
+
 ## 下一步
 
 * **非高斯性。** [四阶等价判据](work/os/gaussian.md)只需一个正窗。[分离两端扭转](work/lee/phase/angle.md)在非退化尺度上把问题化成排除完全锁角。[重叠压力](work/dimer-hit/edge.md)在有平方泡图上界的尺度上给出精确的极点判据。格点主攻方向是[带标记四流](work/triality/identity.md)与[切面估计](work/sector/residue/flux.md)。单配对独立全相交的比较已被[一维链](work/loop/obstruction.md)排除。

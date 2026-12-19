@@ -4,7 +4,8 @@
 
 ## 已得格点估计
 
-* [两尺度估计与非退化子列](../work/infrared/scale.md)以 $G(x)=\langle s_0\cdot s_x\rangle$ 记点积二点函数。写 $X_R=\sum_{|x|_\infty\le R}G(x)$，已有 $X_R\ge cR$、$X_R/R^2\le C X_r/r^2$（$R\ge r\ge1$）及沿同一列半径的正反射块下界。全尺度平方泡图上界等价于 $X_R/X_r\ge c(R/r)^{3/2+\epsilon}$，此加强尚缺。
+* [两尺度估计与非退化子列](../work/infrared/scale.md)以 $G(x)=\langle s_0\cdot s_x\rangle$ 记点积二点函数。写 $X_R=\sum_{|x|_\infty\le R}G(x)$，$B_R=\sum_{|x|_\infty\le R}G(x)^2$。已有 $X_R/R^2\le C X_r/r^2$（$R\ge r\ge1$）及沿同一列半径的正反射块下界。全尺度平方泡图上界 $B_R\le C X_R^2/R^3$ 等价于 $X_R/X_r\ge c(R/r)^{3/2+\epsilon}$，此加强尚缺。
+* [镜面折叠](../work/sector/fold.md)以随机连续参数刻画镜面访问，独立重复一次后得到 XY 的 Duminil-Copin–Panis 型反射差分下界。[尺度推论](../work/os/reflection.md)给出 $X_R/R^{4/3}\to\infty$、$B_R\gtrsim\log R$，以及 $\limsup(\log X_R)/\log R\ge3/2$。若严格大于 $3/2$，则可抽出有平方泡图上界且小半径平方质量一致消失的尺度。单用这些空间二点估计不能排除白噪声子列，见[质量混合核](../work/os/mixture.md)。
 * [全阶跨组配对](../work/os/cluster.md)以 $G/2$ 为单分量协方差。任意两组自旋单项式的协方差绝对值受含跨组边的 Wick 配对之和控制，常数为一。回到 Ising 时用两份独立副本作正交变换。
 * [固定内区混合](../work/ising-ii/mixing.md)从投影簇与幅度单调性推出固定区域和全部远外部的总变差混合，给出自由态的尾平凡性。内区随尺度扩大时没有同样的一致估计。
 * [双副本](../work/switch/identity.md)把同分量负四阶累积量写为同图上两次配对的端点分割不同的正权和。直接把四条外腿合到一个顶点可证严格下界，但在相互距离相当的四点上只给出 $G^4$ 量级。[四副本](../work/triality/identity.md)用同一张图上的定向与 Walsh 变换提取四条独立臂和平方泡图代价，所需平均比较仍待解决。
