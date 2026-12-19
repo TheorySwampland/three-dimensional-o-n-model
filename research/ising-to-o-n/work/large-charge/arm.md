@@ -15,9 +15,9 @@ $$
 在 $Q_{4R}$ 上取内部场 $u$，支撑在 $Q_R$，$0\le u_i\le h$。外邻居全固定，其等效纵向场为 $v$，每条出盒边贡献 $\beta$。记 $T(u,v)=u^\mathsf T K_{u+v}v$，核在此有限盒中计算。则
 $$
  \boxed{\quad T(u,v)\le
- \frac{C T}{1+\log_+\!\big(T/(R\rho(h))\big)} .\quad}                 \tag{1}
+ \frac{C T}{1+\log_+^2\!\big(T/(R\rho(h))\big)} .\quad}                 \tag{1}
 $$
-令 $D(h)=1+\log_+(T/(R\rho(h)))$。可得
+令 $D(h)=1+\log_+^2(T/(R\rho(h)))$。可得
 $$
  \boxed{\quad W_{5R}\le \min\{M(h),\,h X_{2R}/2\}
                   +\frac{C T}{R^3 h D(h)} .\quad}                    \tag{2}
@@ -26,17 +26,17 @@ $$
 $$
  \boxed{\quad
  \frac{R^3 W_{5R}^2}{X_R}
-       \left[1+\log_+\!\left(\frac{T}{Q(h_0)}\right)\right]\le C T.
+       \left[1+\log_+^2\!\left(\frac{T}{Q(h_0)}\right)\right]\le C T.
  \quad}                                                             \tag{3}
 $$
 这改进[全体积一臂估计 (5)](../os/vector/twist.md)在正场二阶矩体积相对刚度较小时的系数。进一步，若有附加条件 $\sup_{0<h\le1}Q(h)<\infty$，取 $h_*>0$ 唯一满足
 $$
- R^3 h_* M(h_*)=\frac{T}{\log(2+T)} ,
+ R^3 h_* M(h_*)=\frac{T}{\log^2(2+T)} ,
 $$
 则
 $$
  W_{5R}\le C M(h_*),\qquad
- W_{5R}^2\le C\,\frac{T}{\log(2+T)}\,\frac{X_R}{R^3}.                \tag{4}
+ W_{5R}^2\le C\,\frac{T}{\log^2(2+T)}\,\frac{X_R}{R^3}.                \tag{4}
 $$
 这里 $C$ 还可依赖所假设的上界。以上都不用选纪录尺度。
 
@@ -50,10 +50,14 @@ $$
 由[相对角的乘积表示 (1)、(3)](../lee/phase/angle.md)及其正场比较，
 $$
  0\le D_{ab}\le 2\log(2)\,T(a,b),\qquad
- 4\log\cosh(s/2)\,T(a,b)\le L_{ab}(s)
+ \tfrac12 s^2\,T(a,b)\le L_{ab}(s)
  \le(\cosh s-1) T(a,b).                                             \tag{5}
 $$
-确实对每个因子 $\log(1+p(\cosh s-1))$ 在 $0\le p\le1/2$ 用割线下界和切线上界，再用 $\sum p\to T(a,b)$。
+上界用每个因子 $\log(1+p(\cosh s-1))$ 的切线上界及 $\sum p\to T(a,b)$。第二式中的下界另用[整数电流的二倍偏移比较 (1)–(3)](../continuity/cumulant.md)。为清楚起见，取两份独立无偏移电流，边副本统一编号，给定无向重数后两份的和定向及差定向独立同律。源边的外端都不施加守恒，故该表示适用。记 $U$ 为给定重数后两份第一组源净荷之和在参数 $s$ 的条件矩母函数。由和、差的条件独立同律，有
+$$
+ e^{L_{ab}(2s)}=\mathbb E U^2\ge(\mathbb E U)^2=e^{4L_{ab}(s)} .
+$$
+反复对半并用 $L_{ab}''(0)=T(a,b)$，得 $L_{ab}(s)\ge s^2 T(a,b)/2$。这一步将单凭相对角零点可得的线性增长改为二次增长。
 
 设两场在一个格点反射面两侧，均不接触该面，盒关于该面反射 $\vartheta$ 对称。将相对偏移均分为两侧的 $s/2,-s/2$，这由无场总荷守恒合法。给定中间面的角，两半盒的内部积分条件独立。用两侧条件积分的 Cauchy 不等式，取模平方时正负荷交换，得
 $$
@@ -90,7 +94,7 @@ $$
 
 由 (5)、(7)，对 $s\ge 2$ 有
 $$
- s\,T(u,v_i)\le C(T+ e^{2s}R\rho(h)).
+ s^2\,T(u,v_i)\le C(T+ e^{2s}R\rho(h)).
 $$
 另一方面不反射，直接用原盒的两标签单调性和环带估计有 $T(u,v)\le 6T$。当 $T/(R\rho(h))\ge e^4$ 时选 $s=\tfrac12\log(T/(R\rho(h)))$，六面求和，其余情形用粗界，得到 (1)。
 
@@ -107,10 +111,10 @@ $$
 $$
  R\rho(h_0)\le C T^{1/3}Q(h_0)^{2/3}.
 $$
-在 (2) 用 $h=h_0/\sqrt{D(h_0)}$，因[刚度随正场不减](../lee/stiffness.md)，有 $D(h)\ge D(h_0)$，得到 (3)。若 $Q$ 一致有界，$T\le C_\beta R$ 使 $h_*\le1$ 对充分大 $R$ 成立。定义给 $R\rho(h_*)\le C (T/\log(2+T))^{1/3}$，故 $D(h_*)\ge c\log(2+T)$，代入 (2) 得 (4) 首式。第二式来自 (3)，有限个小半径并入常数。
+在 (2) 用 $h=h_0/\sqrt{D(h_0)}$，因[刚度随正场不减](../lee/stiffness.md)，有 $D(h)\ge D(h_0)$，得到 (3)。若 $Q$ 一致有界，$T\le C_\beta R$ 使 $h_*\le1$ 对充分大 $R$ 成立。定义给 $R\rho(h_*)\le C (T/\log^2(2+T))^{1/3}$，故 $D(h_*)\ge c\log^2(2+T)$，代入 (2) 得 (4) 首式。第二式来自 (3)，有限个小半径并入常数。
 
 对 $\beta_\chi$，由[临界零剩余刚度研究稿](../continuity/onset.md)及[主文 (7)](proof.md) 有 $T=o(R)$，结合[临界红外估计](../infrared/scale.md) $X_R\lesssim R^2$ 和原有一臂界得 $W_{5R}\to0$，从 (2) 还得到更直接的无条件读数。定义 $h_R$ 使 $M(h_R)=W_{5R}/2$，令 $V_R=R^3h_R M(h_R)$。此时 $M(0+)=0$ 由固定边界上界给出，正场磁化连续严格递增，故 $h_R$ 存在且趋零。由 (2) 有 $V_R D(h_R)\le C T$，从而
 $$
- \boxed{\quad V_R\,\big[1+\log_+(T/Q(h_R))\big]\le C T .\quad}       \tag{8}
+ \boxed{\quad V_R\,\big[1+\log_+^2(T/Q(h_R))\big]\le C T .\quad}       \tag{8}
 $$
 事实上 $R\rho(h_R)=V_R^{1/3}Q(h_R)^{2/3}$。若无界纪录上有 $V_R\gtrsim T$，则同列必有 $Q(h_R)\gtrsim T$。反之即使 $Q$ 有界，仍须排除 $V_R/T\to0$ 的情形。一般有序相没有上述零场消失的输入，且 $M(h_R)=W_{5R}/2$ 在大半径未必有解。尚未由此推出刚度一致上界。
