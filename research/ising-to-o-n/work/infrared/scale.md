@@ -29,7 +29,7 @@ $$
 G_{\beta_\chi}(x)\ge \frac{c}{(1+|x|_\infty)^2},\qquad X_R\ge cR.             \tag{2}
 $$
 
-(1) 的常数不需要 $\beta$ 的下界。证明不用周期态与自由态相同，也不用临界 Gibbs 态唯一。磁化阈值 $\beta_m=\inf\{\beta:m^+(\beta)>0\}$ 的等号 $\beta_m=\beta_\chi$ 未在此证明。若临界点专指 $\beta_m$，不能只凭 (1) 在 $\beta_m$ 使用以下结论。后文无下标 $G$ 默认在 $\beta_\chi$。
+(1) 的常数不需要 $\beta$ 的下界。证明不用周期态与自由态相同，也不用临界 Gibbs 态唯一。磁化阈值 $\beta_m=\inf\{\beta:m^+(\beta)>0\}$ 的等号 $\beta_m=\beta_\chi$ 未在此证明。[磁化阈值的扩展证明](sharpness/extension.md) 在 $\beta_\chi\le\beta\le\beta_m$ 也直接得到 (1)–(2)，无须假设两阈值相等。后文无下标 $G$ 默认在 $\beta_\chi$。
 
 思路来自 [Aizenman–Duminil-Copin，§5.3、附录 A.3](https://arxiv.org/abs/1912.07973) 的 Ising 型滑动红外界。以下把证明改成自由态反射正性下的频率比较，用偶子格移频项的乘性界和立方块 Fejér 核避开另行引用临界红外界。XY 最近邻单分量及磁化率阈值的归一化可参照 [Duminil-Copin–Markar–Panis–Slade，§6.6](https://arxiv.org/abs/2605.21438)。该文的高维主定理没有用于 (1)–(2)。
 
@@ -184,7 +184,7 @@ $$
 cD_R\le B_R\le CR,\qquad B_R-B_{\lfloor R/2\rfloor}\le C D_R,\qquad D_R=X_R^2/R^3 .
 $$
 
-在 $B_R/R^\delta$ 的真二进纪录半径，或在 $D_R/R^\delta$ 的真二进纪录半径，均有 $B_R\le C_\delta D_R$。前者由末壳占比 $1-2^{-\delta}$，后者按壳几何求和。这与 [Ising I 的平方泡图入口](https://hexagonmath.org/pdf/2612.02172v1) 及本机源码 IsingI/Record/Basic.lean 的思路一致。需要进一步证明这两种纪录之一无界，或直接证全尺度的严格下比界 $X_R/X_r\gtrsim(R/r)^{3/2+\varepsilon}$。(7) 本身还不够。
+在 $B_R/R^\delta$ 的真二进纪录半径，或在 $D_R/R^\delta$ 的真二进纪录半径，均有 $B_R\le C_\delta D_R$。前者由末壳占比 $1-2^{-\delta}$，后者按壳几何求和。这与 [Ising I 的平方泡图入口](https://hexagonmath.org/pdf/2612.02172v1) 及[公开源码](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/IsingI/Record/Basic.lean) 的思路一致。需要进一步证明这两种纪录之一无界，或直接证全尺度的严格下比界 $X_R/X_r\gtrsim(R/r)^{3/2+\varepsilon}$。(7) 本身还不够。
 
 反过来，假若 $B_R\le C D_R$ 在所有尺度成立，则 $X_{\lfloor aR\rfloor}\le C'a^{3/2}X_R$（$aR\ge1$）由 Cauchy–Schwarz 得到。此时 (7) 的对数凸性证明适用所有尺度，故 $B_R-B_{\lfloor R/2\rfloor}\ge cD_R\ge c'B_R$。二进迭代得 $B_R/B_r\gtrsim(R/r)^{2\varepsilon}$，即上述严格下比界。因此全尺度平方泡图上界与此严格下比界等价。
 

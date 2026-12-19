@@ -195,9 +195,9 @@ $$
 
 ## 与 Ising I 的对应
 
-核对了本机 Lean 源码中的以下接口。
+以下比较采用 [Ising I 公开证明](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/tree/f339630163792719524599b8a05268244be3bf3a/IsingI) 和[公开的场论定义](https://github.com/TheoryLandscape/three-dimensional-ising-model/blob/0ba07c4ef6e8796826458b18cc4a89f8ba87ed48/QFTModel/Ising3D/QuantumFieldTheory/Definition.lean)。
 
 * `IsingI/Universal.lean` 的 `every_subsequential_limit_is_qft` 保留给定格距、任意正单位和已知非零弱极限，结论含同列混合矩收敛及非零重构。`IsingI/CommonUnits.lean` 的单位变换对应上节的后选择测试。
 * `IsingI/UniversalOS.lean` 的 `properRotation_of_selection` 利用滑动红外、分离点旋转和全阶无对角质量。`IsingI/UniversalCluster.lean` 中 `universalPolynomialCluster` 先做截断再移去截断。本证明用 Qiu 的碰撞旋转结论及跨组配对直接给出 (4)。二者都在固定的极限上工作。
 * `IsingI/Contact.lean` 的 `exists_linear_susceptibility_modulus` 与 `IsingI/PositivePair.lean` 的 `hasPositiveReflectedPairing` 用全尺度下比界排除纯接触。本证明的 (6) 先把高阶**连通**接触剔除，未把二点接触也剔除。
-* `QFTModel/Ising3D/QuantumFieldTheory/Definition.lean` 的 `IsWightmanReconstruction` 包含正反射配对与 $W_2\ne0$。单标量重构的精确增长半范数见 `QFTInfra/Foundation/TestFunction.lean` 的 `growthSeminorm`、`QFTInfra/OsterwalderSchraderAxiom/LinearGrowth.lean` 的 `OriginalGrowth`。对应正向证明见 `osterwalder-schrader-reconstruction--lean/Solution.lean` 的 `from_schwinger_to_wightman_uniqueness_and_growth`。
+* `QFTModel/Ising3D/QuantumFieldTheory/Definition.lean` 的 `IsWightmanReconstruction` 包含正反射配对与 $W_2\ne0$。单标量重构的精确增长半范数见 `QFTInfra/Foundation/TestFunction.lean` 的 `growthSeminorm`、`QFTInfra/OsterwalderSchraderAxiom/LinearGrowth.lean` 的 `OriginalGrowth`。正向重构使用上引 OS II §IV.1。
