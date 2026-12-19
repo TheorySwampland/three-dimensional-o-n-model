@@ -87,3 +87,23 @@ $$
  \le \sum_j c_j^2 E_j .
 $$
 这种读法同时测试了所有相邻荷。上述约束还缺一种反向估计，把荷窗口的长度转化为相应测试的下界。不同输入态各自使用 (2) 时，不能把它们的平方和自动按单个输入态来计。
+
+## 按整批电荷的实际能量选取时间
+
+取临界自由柱，令 $\mathcal P_p=\Pi_{E_p}$，$p\ge1$。该投影至少包含所有 $|j|\le p$ 的首态，且可同时包含任意多个激发态。在同一条能带的两侧压缩，有与 $R,p$ 一致的界
+$$
+ \boxed{\qquad
+ \|\mathcal P_p z_x\mathcal P_p\|^2
+ \le C E_p\big[1+\log(E_p/m)\big]
+ \le C E_p\log(2p).
+ \qquad}                                                                 \tag{5}
+$$
+这里即使 $mR$ 很小也没有尺寸的对数。事实上 $E_p>1/4$ 用乘算子的酉性即可。其余取 $L$ 为不小于 $1/E_p$ 的最小正偶数，在 (2) 使用 $E=F=E_p$，则 $L E_p\le 2$，所以 (3) 中只改变绝对常数。最后用[双定向平方倍增 (11)](mass.md)的 $E_p\le p^2 m$。若临界轴向核另满足 $G_\infty(te_1)\le C_\eta (1+t)^{-1-\eta}$，$\eta>0$，同理直接求收敛级数得到 $\|\mathcal P_p z_x\mathcal P_p\|^2\le C'_\eta E_p^{1+\eta}$，此处是条件结论。
+
+例如假想的 $R d_p\le C_0$ 窗口中，$d_p=E_p-E_{p-1}$，用 $E_p\le p d_p$ 得
+$$
+ \sup_{\substack{v\in\operatorname{Ran}\mathcal P_p\\ \|v\|=1}}
+ \sum_i|\langle u_i,z_x v\rangle|^2
+ \le C(C_0)\frac{p\log(2p)}R ,
+$$
+其中 $(u_i)$ 可取整带的任意正交基。单读各个首态时，这也把[跨层切换 (2)](seam.md)点态界中的 $\log^2(2p)$ 降到 $\log(2p)$。
