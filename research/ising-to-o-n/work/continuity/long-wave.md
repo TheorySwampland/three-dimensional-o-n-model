@@ -2,6 +2,8 @@
 
 取三维最近邻铁磁 XY 的全零角边界态，记 $X_x=\cos\theta_x$，$s_x=(X_x,\sin\theta_x)$，$m=m(\beta)>0$。用[齐向纯态的红外涨落](spin-wave.md)中的 $A_L,A_T$ 定标。
 
+[球谐与振幅秩一](transverse.md#圆周的单点论证)已经去掉下述可和性假设，得到每个有序温度上的纵向零振幅。这里保留从温度导数控制固定中性读数的独立论证。
+
 **定理。** 若格点纵向磁化对温度的局部响应可和，即
 $$
  \sum_{x\in\mathbb Z^3}\operatorname{Cov}^+(X_x,C_e)<\infty,

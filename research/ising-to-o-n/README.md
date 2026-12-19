@@ -8,13 +8,11 @@
 
 [两流解耦](work/continuity/decouple.md)配合[镜像质量层](work/infrared/barrier.md)证明[零动量刚度为正当且仅当自发磁化为正](work/continuity/onset.md)。在 $\beta_\chi$ 与 $\beta_m$ 均有 $\mathcal T_R=o(R)$、$\operatorname{Var}W_n=o(n)$。还需要将次线性加强为有界。
 
-对任意有限 $N$ 的最近邻模型，[坐标反射](work/continuity/plane.md)及[尾事件与斜面拼接](work/continuity/glue.md)把整套反射正性推广到任意平移不变 Gibbs 态。每个平移遍历分量都是纯态，减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。正磁化时横向非退化。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
+**全体有限 $N\ge2$ 的平移不变态与临界重构。** [磁化长度定理](work/continuity/sphere.md)给出每个正温度全部平移遍历 Gibbs 态的磁化长度相同，且随温度连续。给定方向的最大磁化态唯一。全体平移不变态恰是它们的混合。对 $N\ge4$，证明的关键是[稀疏单点权的淬火变分式](work/continuity/quenched.md)和[单点球谐正性](work/embedding/charge-axis.md)。三分量用[稀疏铁磁改动与压强延拓](work/continuity/anneal.md)。
 
-**任意有限 $N\ge2$ 的非零重构。** [周期磁化率阈值](work/continuity/endpoint.md) $\beta_*$ 处，任意趋于无穷的偶周期立方体的磁化率都趋于无穷。[从高温侧](work/os/vector/fixed.md)以普通自由盒和偶周期盒的共同热力学极限逼近，任一所得端点态均为临界纯态，方差单位下有非零 Wightman 重构子列。[两窗密度](work/continuity/window.md)排除平移不变可逼近态在零整体磁化下的混相。[四点刚性](work/dimer-hit/rigidity.md)把非高斯性化为一个正窗的严格四阶缺口。尚未在一般 $N$ 下把上述态与固定 $\beta_*$ 的普通自由盒极限统一。
+在[周期磁化率端点](work/continuity/endpoint.md) $\beta_*$ 与[体磁化起点](work/continuity/boundary.md) $\beta_{\rm ord}$，均可固定温度、取偶周期立方体。无限体积极限是唯一平移不变 Gibbs 态且为纯态，方差归一磁场具有非零 Wightman 重构子列。普通自由盒在 $N\le4$ 时也有[同一深内点极限](work/ising-ii/positive.md)，一般 $N$ 可[选择趋近中心的观测点](work/os/vector/root.md)。尚未证明两端点相等。[四点刚性](work/dimer-hit/rigidity.md)把非高斯性化为一个正窗的严格四阶缺口。
 
-[平移不变 Gibbs 态](work/continuity/face.md)在任意有限 $N\ge2$ 的齐次正场中唯一。在零场，沿给定方向达到最大磁化的态唯一，故最大磁化为零时全部平移不变态相同。证明用[随机仿射权](work/os/vector/activate.md)识别余维二投影，再用[平稳随机耦合中的双流](work/continuity/environment.md)识别剩下的圆周。若 $\beta_*$ 仍有正磁化，[无对数体压强界](work/continuity/join.md)及[纯态路径](work/os/vector/branch.md)迫使高温侧端点态的红外极限为非退化高斯自由场，且全闭球的磁化向量均由同温度纯态实现。仍需排除这一可能性。
-
-**三分量已接回固定温度的自由态。** [稀疏改动](work/continuity/anneal.md)给出三维最近邻 $O(3)$ 各温度下全体平移遍历 Gibbs 态磁化长度相同，且此长度随温度连续。特别地，在 $\beta_*$ 没有正磁化，普通自由盒、周期盒和高温侧的极限相同。证明先由[振幅与球谐](work/embedding/association/harmonic.md)排除[纵向长波](work/embedding/association/longitudinal.md)，再用[随机激活](work/continuity/activation.md)与[淬火压强延拓](work/embedding/quenched.md)区分磁化长度。这尚未排除临界自旋涨落为高斯。
+[反射与拼接](work/continuity/glue.md)使每个平移遍历分量都是纯态。减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。二、三、四分量的有序平移遍历态恰有 $N-1$ 个[独立等振幅的横向自由场](work/continuity/transverse.md)。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
 
 ## 当前首选问题
 

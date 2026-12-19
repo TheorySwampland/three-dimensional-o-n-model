@@ -76,4 +76,4 @@ $$
 $$
 对 $b=\beta+t\epsilon$、$u=\lambda_1\epsilon$、$v=\lambda_2\epsilon$，$t\in\mathbb R$ 固定，$0<\lambda_1<\lambda_2$ 固定，(3) 的第一式使右端为 $o(1)\log(\lambda_2/\lambda_1)$。由[压强方向导数](../os/vector/trade.md#压强的方向导数)及[支撑面的唯一性](../continuity/face.md)，极限 $m_t(\lambda)=\partial_\lambda\Phi(t,\lambda)$ 因而在 $\lambda>0$ 恒定。送 $\lambda\to\infty$ 得该常数是 $m_*$。再由最大磁化向量唯一，同一态同时实现所有支撑方向 $(t,1)$。取 $t\to\pm\infty$ 得 $e_-=e_+$。这也说明零场压强作为逆温度的函数处处可微。
 
-(3) 只在有限对数长度的场区间强制磁化变化趋零。若 $\beta_*$ 仍有 $m_*>0$，令 $b_n\uparrow\beta_*$ 从高温侧趋近，在各 $b_n$ 选两个正场分别达到 $0<m_1<m_2<m_*$。这些场存在且趋零，因为各 $b_n$ 的零场最大磁化为零，而每个固定正场在 $\beta_*$ 的磁化至少为 $m_*$。于是这两场之比必趋于无穷。此处没有排除这种过渡。
+(3) 只在有限对数长度的场区间强制磁化变化趋零。若 $\beta_*$ 仍有 $m_*>0$，令 $b_n\uparrow\beta_*$ 从高温侧趋近，在各 $b_n$ 选两个正场分别达到 $0<m_1<m_2<m_*$。这些场存在且趋零，因为各 $b_n$ 的零场最大磁化为零，而每个固定正场在 $\beta_*$ 的磁化至少为 $m_*$。于是这两场之比必趋于无穷。单靠 (3) 没有排除这种过渡。结合额外的[三分量退火与淬火比较](../continuity/anneal.md)和[高次球谐的支撑分离](../continuity/sphere.md#高次球谐排除这段区间)，则可排除该前提。

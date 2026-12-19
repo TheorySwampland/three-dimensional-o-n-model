@@ -23,7 +23,7 @@ $$
 
 ## 在边核的特征空间中旋转
 
-先作一个标量多项式。令 $\mathcal H_n=(\mathbb R^N)^{\otimes n}$，零阶取实数，使用完整张量积空间。置
+先作一个标量多项式。对于一般的圆周卷积核，可比较[傅里叶系数上的正交扰动](../walsh/kernel.md#一个带-fourier-系数的红外界)。令 $\mathcal H_n=(\mathbb R^N)^{\otimes n}$，零阶取实数，使用完整张量积空间。置
 $$
  c_n=\frac{\beta^n}{n!},\quad
  \Phi_n(s)=\sqrt{c_n}\,s^{\otimes n},\quad

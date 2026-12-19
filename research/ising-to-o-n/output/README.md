@@ -126,7 +126,7 @@ $$
 
 [有限块标量](../work/continuity/block.md)与[任意块最大相关](../work/continuity/maximal.md)只用平移混合、立方对称以及坐标、面对角反射正性。在三维，半径 $r,s$ 两个立方体的中心距离 $D\ge4(1+\max(r,s))$ 时，全部平方可积函数的最大相关至多 $C\sqrt{(1+r)(1+s)}/D$。同样得到单块至远半空间的平方根衰减。这里没有给定第三组观测，亦未以此控制全部外部联合信息。
 
-[齐向态](../work/continuity/spin-wave.md)在任一固定逆温度先减去磁化再按 $R^{-5/2}$ 定标，纵横分量沿全部尺度趋于独立的、允许退化的高斯自由场。其证明结合[牛顿协方差的四点检验](../work/continuity/free.md)与[有符号背景行列式](../work/walsh/finite/pencil.md)。有序相 $m>0$ 时横向振幅满足 $\rho A_T\ge m^2$，[纵向振幅](../work/continuity/long-wave.md)在几乎每个有序逆温度为零。未排除例外温度。
+[齐向态](../work/continuity/spin-wave.md)在任一固定逆温度先减去磁化再按 $R^{-5/2}$ 定标，纵横分量沿全部尺度趋于独立的、允许退化的高斯自由场。其证明结合[牛顿协方差的四点检验](../work/continuity/free.md)与[有符号背景行列式](../work/walsh/finite/pencil.md)。有序相 $m>0$ 时横向振幅满足 $\rho A_T\ge m^2$，[振幅秩一与转动](../work/continuity/transverse.md)给出每个有序温度的纵向振幅均为零。三分量下任意有序的平移遍历态有两个独立等振幅的横向自由场，四分量的全部有序平移遍历态有三个。
 
 [相对角信息与 Hellinger 亲和](../work/continuity/overlap.md)把临界热迹问题等价为周期体积相隔半周期两层自旋的互信息有界。也可只测一个额外的整体转角携带的信息。在有序相，该角信息为 $\tfrac12\log n+O(1)$。
 
@@ -192,7 +192,9 @@ $$
 
 [对数凹权与随机激活](../work/os/vector/activate.md)首先确定任意正场平移不变 Gibbs 态的余维二投影联合律。余下角变量在给定投影后是随机耦合的圆周铁磁。[双流在平稳环境中的延伸](../work/continuity/environment.md)恢复全部条件律，得到[正场、零场最大磁化及联合支撑面的唯一性](../work/continuity/face.md)。若最大磁化为零，全部平移不变 Gibbs 态相同。适用任意有限 $N\ge2$，不要求点积随所有耦合单调。
 
-[相邻盒合并](../work/continuity/join.md)给出任一平移不变可逼近态上的盒场压强与体压强之差至多 $C\sqrt h/R$。若有平移不变的正磁化态，则 $\liminf X_R/R^2>0$。在 $\beta_*$ 此情形迫使高温侧端点在红外单位下给非退化高斯自由场，且存在从该态出发、磁化遍历全部中间长度的[连续纯态路径](../work/os/vector/branch.md)。[磁化与键能的权衡](../work/os/vector/trade.md)还给出在固定能量平面上最大可达磁化的平方为凹函数。一般分量数的共存尚未排除。
+[相邻盒合并](../work/continuity/join.md)给出盒场压强与体压强之差至多 $C\sqrt h/R$。若两种磁化长度共存，[弱场路径](../work/os/vector/branch.md)在有零磁化可逼近纯态时会实现全部中间长度。[一般分量数的分类](../work/continuity/sphere.md)已经排除这种共存。
+
+在 $N\ge4$，可用[淬火变分](../work/continuity/quenched.md)将[固定一个磁化坐标的约束](../work/embedding/association/constraint.md)施加在纯态上。[带状球谐](../work/embedding/charge-axis.md)的符号使短磁化态和最大磁化态不能同时存在。配合二、三分量结论，得到全部 $N\ge2$ 在[体磁化起点](../work/continuity/boundary.md)及周期磁化率端点处都有唯一平移不变态。两处分别固定温度取偶周期盒即可得到临界纯态和非零重构子列。对固定温度下的普通自由盒，$N\le4$ 时[任意深内点](../work/ising-ii/positive.md)也成立。
 
 ## 法向角流与光滑截面
 
