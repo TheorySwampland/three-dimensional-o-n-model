@@ -10,7 +10,7 @@
 
 对任意有限 $N$ 的最近邻模型，[坐标反射](work/continuity/plane.md)及[尾事件与斜面拼接](work/continuity/glue.md)把整套反射正性推广到任意平移不变 Gibbs 态。每个平移遍历分量都是纯态，减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。正磁化时横向非退化。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
 
-**任意有限 $N\ge2$ 的非零重构。** [四腿切面](work/continuity/cut.md)与[远处选态](work/continuity/endpoint.md)在周期磁化率阈值 $\beta_*$ 上给出一个内部对称、平移不变的临界纯态，方差单位下有非零 Wightman 重构子列。可由温度趋于端点、在远处允许增加铁磁边的零场周期图逼近。尚未把一般 $N$ 的这个选态与固定端点温度的普通自由盒统一。
+**任意有限 $N\ge2$ 的非零重构。** [周期磁化率阈值](work/continuity/endpoint.md) $\beta_*$ 处，任意趋于无穷的偶周期立方体的磁化率都趋于无穷。[从高温侧](work/os/vector/fixed.md)以普通自由盒和偶周期盒的共同热力学极限逼近，任一所得端点态均为临界纯态，方差单位下有非零 Wightman 重构子列。[两窗密度](work/continuity/window.md)排除平移不变可逼近态在零整体磁化下的混相。[四点刚性](work/dimer-hit/rigidity.md)把非高斯性化为一个正窗的严格四阶缺口。尚未在一般 $N$ 下把上述态与固定 $\beta_*$ 的普通自由盒极限统一。
 
 ## 当前首选问题
 
