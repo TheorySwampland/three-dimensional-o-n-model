@@ -2,6 +2,70 @@
 
 取三维零场最近邻铁磁 XY 模型，临界参数为全格自由态点积磁化率首次发散的 $\beta_\chi$。问题是控制自由侧壁、横截面 $[-4R,4R]^2$、长 $2R+2$、两端各自全固定的相对角曲率 $\mathcal T_R$。本稿为部分证明，**尚未得到** $\sup_R\mathcal T_R<\infty$。以下所有角均用弧度，所有对数均为自然对数。
 
+## 直接面向刚度的估计
+
+设 $T=\mathcal T_R$ 是截至 $R$ 的最大值。全格自由穷竭取齐次纵场 $h>0$，记
+$$
+ K_h(x,y)=\langle\sin\theta_x\sin\theta_y\rangle_h,\quad
+ V_h(t)=h^2\sum_x K_h(0,x)(1-\cos(t x_1)),\quad
+ A(h)=h\langle\cos\theta_0\rangle_h,\quad
+ \rho(h)=V_h''(0)/2,\quad Q(h)^2=\rho(h)^3/A(h).
+$$
+$Q=A\xi^3$ 采用横向二阶矩长度。以下常数与半径及荷一致。正场只用于估计零场模型，未改变能隙定义。
+
+### 无条件的单频率下界与反向限制
+
+对每个充分大的纪录半径和任意 $h>0$，
+$$
+ \boxed{\quad R^3 V_h(1/R)\ge c\min\{T,h^2 R^4\},\qquad
+ T\le C R^{1/4} Q(\sqrt T/R^2).\quad}
+$$
+见[中间两层切割](frequency.md)。在 $g(\mu)/\mu^3\ge1$ 且该比值为 $[\mu,1]$ 上最大值的充分小正 $\mu$，还有
+$$
+ g(\mu)\le C V_{\sqrt{\mu g(\mu)}}(\mu).
+$$
+由[尺度比求和](lower.md)另得全尺度 $\rho(h)\ge V_h(\sqrt h)/h\ge c_\epsilon h^{1/2+\epsilon}$，对任意 $\epsilon>0$ 和充分小的正场成立。后一个结论使用临界全尺度扭角下界，不要求纪录性。
+
+证明的有限图起点是[四腿双定向比较](derivative.md)。对任意非负纵场 $b=u+v+w$ 和普通边 $ij$，有
+$$
+ \partial_{J_{ij}}(u^\mathsf T K_b v)
+ \le (K_bu)_i(K_bv)_j+(K_bu)_j(K_bv)_i .
+$$
+它同时保留两端在全部场下的响应。[固定盒的嵌套](budget.md)把新增场的逐点约束放宽为总量 $hR^3$。在中间相邻两层集中这笔总量，横向加边成环使两个响应逐点可控，然后把层间全部时间边降至零。由此迫使所示频率的响应至少达到给定大小。比较的起点是原自由柱，环面只用于有限图上的上界。
+
+### 任意位置的减弱与条件谱界
+
+令 $N=\max(1,\sup_{1\le R^3 A(h)\le\max(1,T^3)}Q(h))$，$H=\max(1,T/N)$，$b=\lceil R/H\rceil$，$Z_b=X_b/b^2$，其中 $X_b$ 是零场全格点积在半径 $b$ 立方体中的和。[分批选择普通边](adaptive.md)证明
+$$
+ H^4\le C R Z_b,\qquad
+ \sum_{e\ {\rm 每步}}\Delta_e\le c H^4/Z_b
+ \quad\Longrightarrow\quad
+ R E_q(\beta_\chi-\Delta)\le C q\quad(1\le q\le\lfloor T\rfloor).
+$$
+第一式独立成立。第二式中允许完全删边，沿时间重复，横截面与自由侧壁不变。只在原柱中央长度约为 $R$ 的一段中实施减弱时，甚至允许总体任意分布的 $c R H^4/Z_b$ 减量，原长柱曲率仍至少 $T/2$。方法是先处理两端响应都小的边，每批至少完成一半剩余减量，改换场值及分布后的误差可求和。
+
+**若另假设** $Q$ 在零附近有界，则由[轴向谱单步降幅](exponent.md)及[单频率估计 (4)](frequency.md)，有某个 $0<\eta<1/2$，令 $\alpha=(1-\eta)/(4-\eta)<1/4$，则
+$$
+ \boxed{\quad
+ \mathcal T_R\le C R^\alpha,\qquad
+ g(\mu)\le C|\mu|^{3-\alpha},\qquad
+ E_q(R)\ge c|q|\left(\frac{|q|}{|B_R|}\right)^{1/(2-\alpha)}
+ \quad(1\le |q|\le |B_R|).
+ \quad}
+$$
+常数可依赖附加上界。适用于全部半径和充分小的化学势。这加强了下文较早的 $3/11$ 次界，但固定荷时的尺寸分母幂仍大于 $1$。假想无界纪录上，还可用[倾斜场可见谱](dispersion.md)限制同时有实场和化学势时的慢模。
+
+以 $P(h)$ 表示实场增压。[相对熵比较](entropy.md)给 $g(\mu)\ge(2/27)\mu^2\rho(h)-[hM(h)-P(h)]$。[正场温度变化](thermal.md)、[逐边平方表示](harmonic.md)和[二荷响应下界](companion.md)给出降低逆温度时可保留的刚度和质量估计。仍缺排除慢衰减的亚临界质量下界。
+
+### 有限长柱中指定两份净荷
+
+在对齐端面的两份独立流中，第二份反向后在内点均匀配对。令 $C_x$ 为经过中央点 $x$ 的不同左右贯穿迹数。对每个固定 $A_0<\infty$，在充分大的纪录值 $T$ 上，有一个预先指定的中央点，对所有整数 $|q|\le A_0 T$ 同时有
+$$
+ \Pr(C_x\ge2\mid q_1=q+1,\ q_2=q-1)
+ \ge \exp\{-C_{A_0}[\log(2R)+T^{1/3}\log^{2/3}(2R)]\}.
+$$
+[单点直角投影](orthogonal.md)和[总荷抽取](canonical.md)先处理恰有两条贯穿迹的情形。[高偶荷小扭角](meeting.md)去掉贯穿数条件。若 $T/\log(2R)\to\infty$，相遇事件中可同时要求贯穿数介于 $cT,CT$。这一步仍需转入固定截面的长柱极限并控制沿时间的累积，才能用于下文的谱曲率。
+
 ## 临界估计与缺口
 
 令 $M_B=|B_R|=(8R+1)^2$，能量采用下文的 $K$ 及 $E_q=\log(\lambda_0/\lambda_q)$。全格自由态加纵场 $h>0$，记 $M(h)=\langle\cos\theta_0\rangle_h$，$\chi_T=M(h)/h$，$m_T$ 为横向二点函数 $\langle\sin\theta_0\sin\theta_x\rangle_h$ 的轴向指数矩收敛半径。写
