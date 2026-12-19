@@ -94,3 +94,39 @@ $$
 W_j=W_{xy}\left(u+i\sum_{a\le j}\xi_a v_a+\sum_{a>j}v_a\right).
 $$
 它是平方可积鞅，(4) 的方差可写为 $\sum_j\mathbb E\|W_j-W_{j-1}\|^2$。这把同一个两源扭转量拆成非负的逐批贡献。这里未证在三维临界比例柱体中方差和为常数量级。
+
+## 弱场高斯假设下的高频质量
+
+考虑非负 $u,v$，令
+$$
+H(s)=\operatorname{Re} u^{\mathsf T}m(u+i s v),\quad c=u^{\mathsf T}K_0v,\quad
+V=(u+v)^{\mathsf T}K_0(u+v),\quad D=-\kappa_4\left(\sum_x(u_x+v_x)X_x\right).
+$$
+无 $u$ 的分支直接忽略。对 $L\ge1,R\ge0$ 有
+$$
+\boxed{\quad
+\mathbb E[\mathbf1_{|\xi|>R}H(\xi)]\ge
+c-\frac{L^2 D}{6}-\frac{1+R^2}{L^2+R^2}V.
+\quad}                                                        \tag{6}
+$$
+
+确实，$H\ge0$，由 (3) 及横向核的正场上界，
+$$
+\mathbb E H(\xi)=u^{\mathsf T}m(u+v)\le V,\qquad
+\frac1L u^{\mathsf T}m(u+Lv)
+=\mathbb E\frac{1+\xi^2}{L^2+\xi^2}H(\xi).
+$$
+右边按 $|\xi|\le R$ 与其补集拆开，即得所需上界。另一方面，$m(u+Lv)\ge m(Lv)$。写 $w=u+v$，由横向核对非负场的逐元比较与[单方向响应亏损](../../../lee/response.md)，
+$$
+c-u^{\mathsf T}m(Lv)/L
+=u^{\mathsf T}(K_0-K_{Lv})v
+\le w^{\mathsf T}(K_0-K_{Lw})w
+\le L^2D/6 .
+$$
+这证明 (6)。同样证明适用于将 $v$ 分为多个独立 Cauchy 变量的版本，但改变所有变量尺度时要用联合密度比，不能原样套用一维尾界。
+
+例如一列有限图上 $c\ge c_*>0,V\le V_*<\infty,D\to0$，取 $L^2=3c_* /(2D)$，$R^2=c_*L^2/(8V_*)$。在足够靠后处有
+$$
+\mathbb E[\mathbf1_{|\xi|>R}H(\xi)]\ge c_*/2 .
+$$
+因此某一固定 $R$ 以外的这个质量若能一致小于 $c_*/2$，将排除相应高斯行为。此处频率的单位由已给定的两支测试决定。在固定图上尾质量趋零与沿图序列一致趋零必须区分。目前尚未建立对临界分离窗的一致尾界。

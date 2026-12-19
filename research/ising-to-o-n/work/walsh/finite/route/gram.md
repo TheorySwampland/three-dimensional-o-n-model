@@ -113,3 +113,22 @@ f^{\mathsf T}B(tf,sf) f&=2\frac{sM(t)-tM(s)}{s^2-t^2}.
 \end{aligned}
 $$
 对角值由连续性给出。这同[双匹配的割线分解](../../../dimer-hit/secant.md)相容。本文的向量表示直接使用有限 XY 图，并同时保留两个任意实场与每个自由端点。
+
+## 有符号补偿的逐点界
+
+给定两个非负场 $u,b$，写 $p=u+b$、$q=u-b$，$\Delta=\log(Z(p)/Z(q))$。由 (1) 及每一项的 Cauchy 不等式，
+$$
+|m_x(p)+m_x(q)|\le2\sqrt{(K_pu)_x(K_qu)_x}.
+$$
+将 $q$ 改为 $-q$ 得到差的版本，右边用 $b$ 代替 $u$。$K_q$ 的未归一化分子按边和场展开后，单项式系数非负，因为每个格点上的 $X,Y$ 都必须各自出现偶数次。因此逐项 $0\le K_q\le e^\Delta K_p$，非负性也由 (1) 直接得到。于是
+$$
+\begin{aligned}
+|m_x(p)+m_x(q)|&\le 2e^{\Delta/2}(K_p u)_x\le2e^{\Delta/2}m_x(u),\\
+|m_x(p)-m_x(q)|&\le 2e^{\Delta/2}(K_p b)_x\le2e^{\Delta/2}m_x(b).
+\end{aligned}
+$$
+特别地，在满足 $m_x(u-b)=0$ 的任意活跃点，正场单调性给出
+$$
+m_x(b)\le 2e^{\Delta/2}m_x(u).
+$$
+结合[对向扭转界](../opposite.md)，因子至多为 $2\exp(\pi^2 T(u,b)/4)$。因此对补偿代价有界的场，这是一条逐点界。它本身不能推出该代价一致有界。这里也没有证明任意补偿场都能达到指定的分离压强。
