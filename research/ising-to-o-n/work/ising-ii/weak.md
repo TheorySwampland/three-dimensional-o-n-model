@@ -175,3 +175,45 @@ $$
                                   +\frac{W^+_{k-1}}v s_n\right].        \tag{15}
 $$
 对 (13)，右侧末项中的 $s_k$ 亦可改成 $s_n$。若第二次替代时保留的远标签是多层之和，则先锁定该标签的最近一层，另一端同理，按相位单调性所得曲率仍不超过 $t_n$。
+
+## 只看趋零的场强
+
+固定 $0<\beta_0<\beta_\chi$，取 $\beta_0<\beta<\beta_\chi$。记
+$$
+ X^*=\max_{l\ge2}l^2s_l,\qquad x_n=n^2s_n,\qquad
+ a_n=n s_n,\qquad n\in\operatorname*{arg\,max}_{l\ge2}x_l .
+$$
+由于零场指数衰减，这些最大值存在。以下常数可在此温度区间一致取定。由[单臂压强比较](../lee/equation.md)、[平板与标准柱](../large-charge/force.md)及红外上界，
+$$
+ (W^+_{k-1})^2\le C\, X^*/k,\qquad k\ge2 .                            \tag{16}
+$$
+具体地，对大 $k$ 取 $r=\lfloor(k-1)/5\rfloor$，先用 $W^+_{k-1}\le W^+_{5r}$，再用 $(W^+_{5r})^2\lesssim \mathcal T_r\chi_{2r}/r^3$、$\mathcal T_r\lesssim X^*$ 与 $\chi_{2r}\lesssim r^2$。小 $k$ 时 $X^*\ge4s_2(\beta_0)>0$。
+
+置 $\delta=a_n/v^2$，$0<v\le1$。有
+$$
+ 0\le d_l-f_l(v)\le C s_n\min(1,\delta^{1/3}),
+ \qquad n/2-1\le l\le n,\quad l\ge2 .                                  \tag{17}
+$$
+先说明实用的整数取整。长度 $l$ 为奇数时，(15) 中将 $s_{l/2}$ 换成 $s_{\lfloor l/2\rfloor}$ 即可，此变动只来自凸性粗界 $\Pi_l\le C s_{\lfloor l/2\rfloor}/l$。对 $l\asymp n$ 及 $n$ 充分大，$s_{\lfloor l/2\rfloor}\le C X^*/n^2=C s_n$。当 $\delta$ 小时取 $k=\lceil n\delta^{1/3}\rceil$，此时 $\delta\ge4s_2(\beta_0)/n$，向上取整无碍。(16) 得 $W^+_{k-1}/v\le C\sqrt{\delta n/k}$，代入 (15) 即得 (17)。其余情形用 $f_l(v)\ge0$ 与 $d_l\le 2\log(2)s_l$。
+
+这给出一个等价判据。令
+$$
+ v_n=\min(1,a_n^{1/4}).
+$$
+采用[单温零刚度](../continuity/onset.md)的研究输入 $\rho(\beta_\chi)=0$，则
+$$
+ \boxed{\quad
+ \sup_R\mathcal T_R(\beta_\chi)<\infty
+ \quad\Longleftrightarrow\quad
+ \sup_{\beta_0<\beta<\beta_\chi}\quad
+ \sup_{n\in\operatorname*{arg\,max}x_l,\ n\ge4}
+ n^2\big[f_{\lfloor n/2\rfloor}(v_n)-f_n(v_n)\big]<\infty .
+ \quad}                                                                  \tag{18}
+$$
+右端的 $\operatorname*{arg\,max}$ 按 $l\ge2$ 取。必要性由 $0\le f_l(v)\le d_l$、$d_l\le 2\log(2)s_l$ 及增温比较立即得到。若左侧失败，按[中性力 (5)](../large-charge/force.md)可选 $\beta\uparrow\beta_\chi$、极大尺度 $n\to\infty$，使 $x_n\to\infty$ 且
+$$
+ d_{\lfloor n/2\rfloor}-d_n\ge c\,s_n .
+$$
+此时 $a_n(\beta)\le a_n(\beta_\chi)\to0$，故 $v_n\to0$ 且 $\delta\to0$。由 (17)，同一差换成 $f(v_n)$ 仍至少为 $c s_n/2$，与右侧矛盾。证明也允许在这些极大尺度上用任意满足 $v_n\le1$、$a_n/v_n^2\to0$ 的场代替。若用 $p$ 层版本，取 $k=\lceil C_0 n\delta\rceil$、$p=\lceil\log_2(1/\delta)\rceil$，以充分大的 $C_0$ 使 (13) 中的括号至多 $1/2$。当 $\delta$ 充分小时，(17) 的误差改为 $C\delta\log(2/\delta)s_n$。这里使用了 (14) 后的改进。
+
+(18) 检验的是同一温度、同一场强、两个距离的混合压强差。它消去了无限钉扎和单步插值，但所需有限场上界依旧未得。
