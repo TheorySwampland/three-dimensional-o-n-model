@@ -1,0 +1,231 @@
+# 三维临界 XY 模型的电荷能隙与扭转刚度
+
+取三维零场最近邻铁磁 XY 模型，临界参数为全格自由态点积磁化率首次发散的 $\beta_\chi$。问题是控制自由侧壁、横截面 $[-4R,4R]^2$、长 $2R+2$、两端各自全固定的相对角曲率 $\mathcal T_R$。本稿为部分证明，**尚未得到** $\sup_R\mathcal T_R<\infty$。以下所有角均用弧度，所有对数均为自然对数。
+
+最直接的结果是[折返概率公式与逐步探索估计](return.md)。在长为 $n$ 的自由柱，取两份荷均为 $q$ 的独立流。反向第二份流的箭头，在两个源点各补一入一出两条外腿，各点均匀配对入出半边。记 $\mathcal A$ 为两条左腿均接到右端的事件。则
+
+$$
+ E_{q+1}+E_{q-1}-2E_q
+   =\lim_{n\to\infty}-n^{-1}\log\mathbb P_{q,q}(\mathcal A)
+   \ \ge\ \mathcal L_q(R)\ \ge\ f_q(R).
+$$
+
+$\mathcal L_q$ 为在荷 $q+1,q-1$ 的两条贯穿迹上计算的累计折返损失的指数矩增长率，详见末节。$f_q$ 只计两条迹首次到达每层时停在同一点的事件，按该点半度的倒数加权，取单位长度期望的上极限。前者还允许回访和自适应探索。固定 $R$ 与 $q$ 时，即使 $f_q$ 也严格正。事实上可强制某内层前后两割仅在同一位置有 $q+1$ 条红箭头和 $q-1$ 条蓝箭头，原向均向前，内层无横向箭头。两个首次抵达点必然重合，半度为 $2q$。如同[固定图样的投影证明](collision.md)，两份流各自指定的两步算子分别在相应首向量上有正期望，故此图样有正的单位长度频率。这里 $q\ge1$，频率依赖截面。
+
+对大荷一次分裂，还有[相遇的熵增益](collision.md)。把净荷为 $p,0$ 的两份流合并，依据无向资料逐次揭示部分入出配对，直到剩下的段形成有向无环图。入度 $d$ 的保留点计 $\lfloor d/2\rfloor$ 次相遇，取期望、优化揭示规则、除以柱长再取长柱上极限，记为 $\rho_p(R)$。则
+
+$$
+ E_p-E_{p-k}-E_k\ge
+ \frac{2k(p-k)\log 2}{p(p-1)}\,\rho_p(R),\qquad 1\le k<p.
+$$
+
+每个固定截面及 $p\ge2$ 有 $\rho_p(R)>0$。末节证明，若刚度无界，则不但在临界点，而且在一段由平方泡图决定的温度区间及一段缝强度区间内，这些相遇的加权和必须保持有界。所缺的是能在这些区间之一内排除这种情形的下界。
+
+其余结论按证明依赖分列如下。
+
+* [局域磁化矩](moment.md)利用端点求导的零点交错，以 $4p$ 倍真空二阶矩控制任意荷 $p\ge1$。由此得到[多荷开迹指数矩与温度响应](trajectory.md)和[相邻扇区的切缝估计](seam.md)。在 $R(E_p-E_{p-1})$ 有界时，整条缝上边际能量导数的界为 $O(p\log(2p))$，无截面尺寸损失。
+* 本页 (1)–(9) 证明任意尺度的边际能隙上界及反向压强估计。[中性剩余力](force.md)再把临界目标等价改写为亚临界同向平板压强差的一致 $O(n^{-3})$ 界。[单点条件扭矩](torque.md)给出这一条件的局域形式。
+* [同尺度的压强判据](mass.md)证明若 $R^3g(s/R)$ 有界且标度极限高斯，则极限二点的时间谱除接触项外支撑于 $[s,\infty)$。因此任意二点非纯接触的高斯子列都在同一列上迫使某个固定 $s$ 的压强比发散。该页也给出无条件的 $\mathcal T_R X_R^2\ge cR^3$，$X_R$ 为半径 $R$ 的全格点积磁化率。
+* [正场质量比较](screening.md)给出 $m_T(\beta_\chi,h)\ge m_{\rm ax}(\beta_\chi e^{-cP(h)})+cP(h)$。这里 $P(h)$ 为外场增压，$m_T$ 为正场横向质量，$m_{\rm ax}$ 为零场轴向质量。这仍达不到压强路线所需的 $P(h)^{1/3}$ 量级。
+
+## 自由柱的边际能隙
+
+取零场最近邻 XY，单边权为 $\exp(\beta\cos(\theta_x-\theta_y))$，$0<\beta<\infty$，单点参考测度为圆周 Haar 概率。固定有限连通自由截面 $B\subset\mathbb Z^2$，记 $M=|B|$。令
+
+$$
+ U(\omega)=\beta\sum_{x\sim y\text{ in } B}\cos(\omega_x-\omega_y),\qquad
+ K(\omega,\omega')=
+ \exp\left(\frac{U(\omega)+U(\omega')}2+
+      \beta\sum_{x\in B}\cos(\omega_x-\omega'_x)\right)
+$$
+
+（横向每边一次）。在 $f(\omega+\alpha)=e^{iq\alpha} f(\omega)$ 的扇区取范数 $\lambda_q$，置
+
+$$
+ E_q=\log(\lambda_0/\lambda_q),\qquad
+ d_q=E_q-E_{q-1}\quad(q\ge1).
+$$
+
+两端各层全固定，$Z_n(\varphi)=K^n(\mathbf0,\boldsymbol\varphi)$，$t_n=-(\log Z_n)''(0)$。端层计半权只差与角无关的常数。存在绝对常数 $c_0,C_0>0$ 和只依赖 $\beta$ 的 $c_\beta>0$，对所有 $n>k\ge2$、整数 $q\ge1$ 有
+
+$$
+ \boxed{t_n\le C_0(q-1)+C_0 e^{-c_\beta(n-k)d_q}t_k.} \tag{1}
+$$
+
+特别地，当 $q=1$ 或 $q-1\le c_0 t_n$ 时，
+
+$$
+ \boxed{\frac{E_q}{q}\le d_q\le
+ \frac{C_\beta}{n-k}\left(1+\log\frac{t_k}{t_n}\right).} \tag{2}
+$$
+
+这一估计还有一项加强。记 $H_B(s)=\sup_{m\in\mathbb Z}(sm-E_m)$。对任意 $A>0$ 及上述 $n,k$，
+
+$$
+ b(A)t_n\le (n-k)H_B\!\left(\frac A{n-k}\right)+2\log(2)t_k,\qquad
+ b(A)=4\log\cosh(A/2). \tag{3}
+$$
+
+对比[原谱估计 (5)–(6)](../lee/spectrum.md)，(2) 在所有半径直接控制边际能隙，尤其允许前一尺度的刚度远大于当前刚度。(3) 则不必先选出一个荷。
+
+## 谱与相对角的输入
+
+引用以下研究稿在 [ba72157 的版本](https://github.com/TheorySwampland/three-dimensional-o-n-model/tree/ba72157b49a02edb5ee75df99ff90eace83f0373/research/ising-to-o-n/work)。所需事实及其适用理由如下。
+
+* [相对角分解](../lee/phase/angle.md)给 $Z_n(\varphi)/Z_n(0)$ 为 $\prod_i(1-p_i+p_i\cos\varphi)$ 的复紧集一致极限，$0\le p_i\le1/2$，$\sum_i p_i\to t_n$。删去端层后只是内部第一、末层上的两组强度 $\beta$ 的非负场，$n=2$ 时允许重合。
+* [传递谱 (3)–(4)](../lee/spectrum.md)给 Fourier 系数 $b_m(n)\ge0$、$b_m(n)\le\lambda_m^{n-k}b_m(k)$，以及
+  $$
+   0\le D_n:=\log\frac{Z_n(0)}{\lambda_0^n\psi_0(\mathbf0)^2}
+          \le 2\log(2)t_n ,
+  $$
+  其中 $\psi_0$ 为正单位基态。该论证只用截面有限连通。具体地，卷积的 Bessel 系数严格正，层内半权有非负 Fourier 系数，故每个扇区最大特征向量可取 Fourier 系数非负，在全零层取正值。谱矩给出 $b_m(n)^{1/n}\to\lambda_m$，且 $D_n\ge0$。在无限自由柱中对两层作正交钉扎得到 $Z_n(\pi/2)\le\lambda_0^n\psi_0(\mathbf0)^2$，用角分解即得上界。各三点质量 $(p_i/2,1-p_i,p_i/2)$ 对数凹，卷积及逐点极限保留对数凹，取 $n$ 次根给出 $E_m$ 偶且整数凸。正核最大本征值单重，故 $d_q\ge d_1>0$。
+* [相位 Rayleigh 单调性](../lee/phase/rayleigh.md)给 $t_n\le t_k$。在长柱中把第 $k$ 层也锁到右端，右半段即贡献与角无关的因子。该操作可先加到右标签的有限铁磁边再送至无穷。沿时间均分角差并丢弃得分的方差还给 $t_k\le\beta M/k$。有限正耦合有 $t_n>0$，例如保留一条纵链即可。
+
+## 在虚角上同时使用上下界
+
+记 $\Delta=n-k$。对 $0\le p\le1/2$，凹函数 $\log(1+p(\cosh A-1))$ 不小于连接区间端点的弦。因此
+
+$$
+ \log\frac{Z_n(-iA)}{Z_n(0)}
+ \ge 2t_n\log\frac{1+\cosh A}{2}=b(A)t_n .
+$$
+
+另一方面按荷求和，
+
+$$
+ \frac{Z_n(-iA)}{Z_n(0)}
+ \le e^{D_k-D_n}\sum_m
+       \frac{b_m(k)}{Z_k(0)} e^{A m-\Delta E_m}
+ \le \exp\{D_k-D_n+\Delta H_B(A/\Delta)\}.
+$$
+
+有限柱的角配分在每个有界复带上有界，故上述 Fourier 求和绝对收敛。代入 $D$ 的界得到 (3)。由整数凸性，若 $\Delta d_q\ge A$，则 $m\ge q$ 时 $E_m\ge (m-q+1)d_q$，$m<q$ 时用 $E_m\ge0$ 即可，因而
+
+$$
+ t_n\le \frac{A}{b(A)}(q-1)+\frac{2\log2}{b(A)}t_k. \tag{4}
+$$
+
+固定 $A=4$，写 $\rho=2\log(2)/b(4)<1$。以步长 $\ell=\lceil4/d_q\rceil$ 连用 (4) 共 $j=\lfloor\Delta/\ell\rfloor$ 次，余长用单调性。得
+
+$$
+ t_n\le \frac4{b(4)(1-\rho)}(q-1)+\rho^j t_k . \tag{5}
+$$
+
+若 $q-1\ge t_n/2$，(1) 已成立。其余情形 $q\le1+\beta M/2$。在独立的 $M$ 条时间链上分配 $2q$ 个单位荷，各链荷 $m_x\le\lceil2+\beta\rceil$。在两端分别接线成两个自由角的有限柱中，第 $2q$ 个余弦矩为 $b_{2q}(n)/b_0(n)$，由 Ginibre 不等式随横向增边不减。独立链的分子至少包含所选分配的乘积，分母在取 $n$ 次根后趋于 $I_0(\beta)^M$。因此
+
+$$
+ (q+1)d_q\le E_{2q}
+ \le\sum_x\log\frac{I_0(\beta)}{I_{m_x}(\beta)}
+ \le 2q\max_{1\le m\le\lceil2+\beta\rceil}
+                 \log\frac{I_0(\beta)}{I_m(\beta)}.
+$$
+
+这里 $I_m$ 为修正 Bessel 函数。于是 $\ell\le (4+C_\beta)/d_q$，(5) 给 (1)。取 $c_0\le1/(2C_0)$，把第一项移至左边即得 (2)。
+
+## 临界尺度与压强
+
+现在 $B=B_R=[-4R,4R]^2\cap\mathbb Z^2$，$L=2R+2$，$\mathcal T_R=t_L$。按[短柱分片](../lee/spectrum.md)，$R\ge16$ 时 $t_{L/2}\le C\mathcal T_{\lfloor R/8\rfloor}$。由 (2) 得
+
+$$
+ R d_q(R)\le C_\beta\left(1+
+     \log_+\frac{\mathcal T_{\lfloor R/8\rfloor}}{\mathcal T_R}\right)
+ \quad(q-1\le c_0\mathcal T_R). \tag{6}
+$$
+
+记 $g_\beta(s)=\sup_R H_{B_R}(s)/|B_R|$。有跨尺度估计，对 $R\ge16$ 成立
+
+$$
+ c R^3 g_\beta(1/R)\le \mathcal T_R
+ \le C R^3\sum_{j=0}^{J-1}
+ \frac{\rho^j}{(j+1)^2}
+ g_\beta\!\left(\frac{32(j+1)^2}{R}\right)
+     + C\beta R \rho^J,\qquad J=\lfloor\sqrt{R/4}\rfloor. \tag{7}
+$$
+
+左边用[化学势压强 (5)](../lee/potential.md)取柱长 $8R$。右边从 $n_0=L$ 向前递推 $n_{j+1}=n_j-\Delta_j$，其中 $\Delta_j=\lfloor R/(4(j+1)^2)\rfloor$。在 $j<J$ 有 $R/(8(j+1)^2)\le\Delta_j\le R/(4(j+1)^2)$，且 $\sum_j\Delta_j\le\pi^2 R/24<R$。逐步用 (3) 取 $A=4$，用 $H_B\le M g_\beta$ 与 $g_\beta$ 在非负轴不减，末段用 $t_{n_J}\le\beta M/R$。这就给出 (7)。
+
+因此对任意固定 $\alpha\ge0$，零附近 $g_\beta(s)=O(|s|^3(1+\log(1/|s|))^\alpha)$ 与 $\mathcal T_R=O((1+\log R)^\alpha)$ 等价。右推左用 (7) 左边及单调性，左推右在和中用 $\sum_j\rho^j(j+1)^4<\infty$，自变量超过小常数的部分由 $g_\beta(s)\le\beta(\cosh s-1)$ 在 $[0,8]$ 有界及指数尾处理。对任意 $2\le a\le3$，同理 $g_\beta(s)=o(|s|^a)$ 等价于 $\mathcal T_R=o(R^{3-a})$，将小参数部分除以 $R^{3-a}$ 后用可和支配即可。
+
+最后固定 $\beta=\beta_\chi$，即全格自由态点积磁化率首次发散的逆温度。此处用[接线串联 (4)](../lee/series.md)的临界输入 $\mathcal T_R\ge c_*>0$。取 $q=1$ 对 (6) 的原始对数形式沿 $R_i=8^i$ 求和。由于 $t_{L/2}\le C\mathcal T_{R_{i-1}}$，对任意 $b\ge a\ge2$ 有
+
+$$
+ \sum_{i=a}^b R_i E_1(R_i)
+ \le C_\beta\left(b-a+1+\log\frac{\mathcal T_{R_{a-1}}}{c_*}\right). \tag{8}
+$$
+
+特别地从 $a=2$ 开始，$R_i E_1(R_i)$ 的算术平均一致有界。在至少一半的这些尺度上 $R_i E_1(R_i)\le C'_\beta$，因而取 $s_i=(C'_\beta+1)/R_i$ 得 $g_\beta(s_i)\ge c_\beta s_i^3$。这把已有的无界子列下界加强为几何尺度中的正下密度下界。
+
+还可直接控制小压强的对数测度。令 $m_R=E_1(R)$，由一荷两端接线矩随横截面扩大而上升，取长柱极限知 $m_R$ 不增。按八进区间分组，(8) 给 $\sum_{R\le N}m_R\le C_\beta\log(2N)$。写 $r(s)=\min\{R:m_R\le s/2\}$。上式与单调性给 $m_R\le C_\beta\log(2R)/R$，故 $r(s)\le C_\beta s^{-2}$（$0<s\le1$）。用 $g_\beta(s)\ge s/(2|B_{r(s)}|)$ 以及 $r(s)=1+\sum_{R\ge1}\mathbf1_{\{s<2m_R\}}$，有
+
+$$
+ \int_\epsilon^1\sqrt{\frac{s^3}{g_\beta(s)}}\,\frac{ds}{s}
+ \le C\int_\epsilon^1r(s)\,ds
+ \le C\left(1+2\sum_{R\le r(\epsilon)}m_R\right)
+ \le C_\beta\log(2/\epsilon). \tag{9}
+$$
+
+从而 $g_\beta(s)<\delta s^3$ 的上对数密度至多 $C_\beta\sqrt\delta$，这里的密度将 $(\epsilon,1)$ 中的 $ds/s$ 测度除以 $\log(1/\epsilon)$ 再取上极限。
+
+(1)–(7) 在有序相也适用。它们控制给定刚度时的谱与压强，(8) 控制一荷能隙偏大的频率。尚缺对固定大荷的反向估计，尤其在 $\mathcal T_R$ 大而与较短尺度同阶时，(6) 仍允许线性谱。不能据此推出非高斯性。
+
+
+## 假想近线性谱所强迫的相遇上界
+
+对任意一套允许的耦合，用 $\rho_p(R;J)$ 标记[相遇计数](collision.md)。该文逐图计数与正谱投影适用于按时间平移不变的任意正耦合 $J$。假设 $\mathcal T_R$ 在 $\beta_\chi$ 无界。取创纪录半径 $R\to\infty$，并取整数 $P_R\to\infty$ 满足 $P_R\asymp\mathcal T_R$ 且 $P_R-1\le c_0\mathcal T_R$。由 (6)，原模型在 $p\le P_R$ 同时有 $R E_p\le C p$。
+
+记 $H_R=(R^3\mathcal B_3(R))^{1/2}$，其中 $\mathcal B_3(R)$ 是[多荷开迹估计](trajectory.md)定义的临界平方泡图。固定任意 $A<\infty$。可先令所有边的耦合改为 $\beta_\chi e^{-t/H_R}$，$0\le t\le A$。再把任一条沿时间重复的横向直缝的边强度减少 $v/(R\sqrt{\log(2R)\mathcal B_2(R)})$，$0\le v\le A$。记所得耦合为 $J(t,v)$。充分大 $R$ 时所有耦合仍有统一正下界，第二次改变的对数幅度至多 $C A/(R\sqrt{\log(2R)\mathcal B_2(R)})$。连续两次使用[开迹响应 (3)](trajectory.md)，有
+
+$$
+ \sup_{0\le t,v\le A}\ \max_{1\le p\le P_R}
+ \frac{R E_p(R;J(t,v))}{p}\le C_A .
+$$
+
+取 $m_R=\lfloor\log_2 P_R\rfloor$（仅在本节使用这个记号）。由[二进荷分裂 (8)](collision.md)，必有
+
+$$
+ \boxed{\displaystyle
+ \sup_{0\le t,v\le A}\sum_{j=1}^{m_R}
+       \frac{R\rho_{2^j}(R;J(t,v))}{2^j}
+ \le \frac{2C_A}{\log 2}.}                                             \tag{10}
+$$
+
+若只需控制每个固定荷，还可把缝强度减少到幅度 $A/R$，这时[边际能隙比较 (3)](seam.md)的常数随荷增长，不能据此对整个 $P_R$ 窗口断言 (10)。
+
+举例说明足够的下界及极限次序。即使只在未改变的临界模型下，若有非负数 $b_j$ 满足
+$\liminf_{R\to\infty}R\rho_{2^j}(R)/2^j\ge b_j$ 且 $\sum_{j\ge1} b_j=\infty$，则先固定 $m$，用有限和下极限得
+
+$$
+ \liminf_{R\to\infty} R E_{2^m}(R)/2^m
+ \ge \tfrac12(\log2)\sum_{j=1}^m b_j.
+$$
+
+再令 $m\to\infty$ 即得所求超线性。要直接反驳 (10)，还可以用温度与缝参数的平均相遇数替代逐个参数的下界。整个证明没有把普通几何交点都计入熵增益。无向揭示时可能消去相遇，当前的开迹长度上界也未保证保留下来的相遇密度。这是本路线仍缺少的临界格点估计。
+
+
+## 只用两条迹的必要界
+
+在上述扰动窗口内还可不做二进分组。固定 $q\ge1$，在[折返公式 (4)](return.md)中取 $a=q+1,b=q-1,k=1$。从荷 $q+1,q-1$ 的两份流及其差方向配对出发，等概率选一条贯穿迹反向。探索每步只看已经公开的资料。若两端头同处一点，该步折返概率为剩余半度的倒数，否则为零，记为 $u_i$。定义
+
+$$
+ \mathcal L_q(R;J)=
+ \limsup_{n\to\infty}\frac1n\sup_\pi
+ \log\mathbb E\prod_i(1-u_i)^{-1}.
+$$
+
+其中 $\pi$ 是该页允许的探索规则，反向后的样本全都成功，故各分母均正。由 (4) 和二阶差分的望远镜公式，对任意 $P\ge2$ 有
+
+$$
+ \sum_{q=1}^{P-1}(1-q/P)\mathcal L_q(R;J)
+ \le E_P(R;J)/P-E_1(R;J).
+$$
+
+取 $P=P_R$ 得到与 (10) 平行的必要界
+
+$$
+ \boxed{\displaystyle
+ \sup_{0\le t,v\le A}
+ \sum_{q=1}^{\lfloor P_R/2\rfloor} R\mathcal L_q(R;J(t,v))
+ \le 2C_A .}                                                         \tag{11}
+$$
+
+(11) 先在每个截面、每个荷求长柱极限或上极限，随后才求和。因每项均非负，若仅在原临界点证明 $\sum_{q\ge1}\liminf_{R\to\infty}R\mathcal L_q(R)=\infty$，则取任意固定 $M$，对 $P\ge 2M$ 先保留 $q\le M$ 再令 $R\to\infty$，便得到 $\liminf_R R E_P/P\ge \tfrac12\sum_{q\le M}\liminf_R R\mathcal L_q$。这足以推出目标。更弱地，只须沿假想纪录尺度在允许的参数内使 (11) 的和无界。当前严格正性的证明使用了整层指定图样，随截面扩大可能极其稀少，不能给出这样的结论。
