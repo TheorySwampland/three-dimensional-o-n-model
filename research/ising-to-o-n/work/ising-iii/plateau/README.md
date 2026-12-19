@@ -4,7 +4,7 @@
 
 ## 格点结论
 
-* **三维临界 XY 的各向异性分支。** 取竖向耦合 $v\ge8/5$，沿两横向共同耦合 $b$ 的参数线，可选自由磁化率临界 $b_\chi(v)$ 或压力自发磁化临界 $b_m(v)$。[axis](axis.md) 给出 $0<b_\chi\le b_m\le0.79/v$，未使用端点相等。[rotor](rotor.md) 从两个切面的对数变分证明竖向转移在半层上具有非有界单点动能与指数局域的有界横键能量分解。[energy](energy.md) 构造带动量幂的能量及横向流，给精确连续性和接触。[contact-axis](contact-axis.md) 在自由磁配对中证明对任意分离闭面和两两分离的光滑磁窗，包括同层标记，
+* **三维临界 XY 的各向异性分支。** 取竖向耦合 $v\ge21/20$，沿两横向共同耦合 $b$ 的参数线，可选自由磁化率临界 $b_\chi(v)$ 或压力自发磁化临界 $b_m(v)$。[axis](axis.md) 给出 $0<b_\chi\le b_m\le\min\{13/40,0.79/v\}$，未使用端点相等。[rotor](rotor.md) 从两个切面的对数变分证明竖向转移在半层上具有非有界单点动能与指数局域的有界横键能量分解。[energy](energy.md) 构造带动量幂的能量及横向流，给精确连续性和接触。[contact-axis](contact-axis.md) 在自由磁配对中证明对任意分离闭面和两两分离的光滑磁窗，包括同层标记，
   $$
   a^{-1}\left\langle\mathcal F(\partial D_a)\prod_j\Phi_a(f_j)\right\rangle
    =-\sum_{i\in I}\left\langle\Phi_a(\partial_3 f_i)

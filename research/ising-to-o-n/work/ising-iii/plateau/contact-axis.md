@@ -4,7 +4,7 @@
 
 ## 结论
 
-假设 [rotor](rotor.md) 式 (3)，例如取 [axis](axis.md) 中 $v\ge8/5$ 的两种各向异性临界参数之一。空间是自由边界穷竭的 $\mathbb Z^3$，第三轴为竖向。取格距 $a\downarrow0$，
+假设 [rotor](rotor.md) 式 (3)，例如取 [axis](axis.md) 中 $v\ge21/20$ 的两种各向异性临界参数之一。空间是自由边界穷竭的 $\mathbb Z^3$，第三轴为竖向。取格距 $a\downarrow0$，
 $$
  \Phi_a(f)=z_a a^3\sum_{y\in\mathbb Z^3} f(ay)\cdot s_y
 $$

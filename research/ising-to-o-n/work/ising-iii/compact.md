@@ -21,12 +21,12 @@
     $$
     可在两侧保留较小的正间隔来容纳取整。只用每对固定边界的定性极限。
 
-那么在上述共同空间中：
+在上述共同空间中有两项结论。
 
 1. 若 $F_a$ 支在 $Q'$ 中，$\sup_a\|F_a\|_2<\infty$，则 $P_{a,Q}F_a$ 在普通 $L^2$ 中强预紧，全部极限均能由 $Q$ 的任意薄外环带的极限磁场读取。
 2. 若另有 $F_a\to F$ 强收敛，且 $F$ 为 $Q$ 内紧支磁场的变量，则 $P_{a,Q}F_a\to P_Q F$ 强收敛。此项不需先验概率比。
 
-[三维临界自由 Ising 的报告输入](../ward/ising.md#格点输入及归一)给出这些条件。具体地，取 $\gamma=3/2-\Delta$，在固定尺度上格点方差单位可用 [Ising II 的轴向归一](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/TwoPoint/Full.lean#L51)。[任意固定分隔比](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/ExternalField/Separated.lean#L98)给先验。[exists_band_decay](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/ExternalField/Screening.lean#L20) 在匹配输入下控制对数交比的真实平均，用报告格距尺度 $\ell=h/a$，报告区与格胞相交的部分作实际信号。放在环带严格内部的小带满足正剂量下界。交比上界 $e^q$ 给总变差至多 $\min(1,e^q-1)\le Cq$。有限自由盒取极限时，固定格距和有界报告区只用有限个报告分量，任意有限组内外事件可先行取极限；由可数生成代数与单调类得整个外部版本。也可在原来的有限带表上控制交比，再由最近邻分隔扩至任意外部。矩条件 (1) 和强收敛见[报告连续化的式 (4)、(5)](../ward/ising.md#连续化真实报告)。开立方壳 Markov 性见[同文的连续分隔](../ward/ising.md#从报告屏蔽推出空间-markov-分隔)。这里没有使用 Ising III 的应力结论。
+[三维临界自由 Ising 的报告输入](../ward/ising.md#格点输入及归一)给出这些条件。具体地，取 $\gamma=3/2-\Delta$，在固定尺度上格点方差单位可用 [Ising II 的轴向归一](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/TwoPoint/Full.lean#L51)。[任意固定分隔比](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/ExternalField/Separated.lean#L98)给先验。[exists_band_decay](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/ExternalField/Screening.lean#L20) 在匹配输入下控制对数交比的真实平均，用报告格距尺度 $\ell=h/a$，报告区与格胞相交的部分作实际信号。放在环带严格内部的小带满足正剂量下界。交比上界 $e^q$ 给总变差至多 $\min(1,e^q-1)\le Cq$。有限自由盒取极限时，固定格距和有界报告区只用有限个报告分量，任意有限组内外事件可先行取极限。由可数生成代数与单调类得整个外部版本。也可在原来的有限带表上控制交比，再由最近邻分隔扩至任意外部。矩条件 (1) 和强收敛见[报告连续化的式 (4)、(5)](../ward/ising.md#连续化真实报告)。开立方壳 Markov 性见[同文的连续分隔](../ward/ising.md#从报告屏蔽推出空间-markov-分隔)。这里没有使用 Ising III 的应力结论。
 
 ## 固定噪声的紧化
 
