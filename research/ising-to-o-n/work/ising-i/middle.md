@@ -148,3 +148,66 @@ $$
 与 (7) 合并，取 $J$ 充分大以吸收末项，得 $\sum_j b_j<\infty$，与 $a_n\to0$ 矛盾。这就证明了判据。
 
 上面的证明也允许将 (4) 第一项的系数 $C(\log\log n)^{-2-\eta}$ 换成任意 $o((\log\log n)^{-2})$。这里缺的是在临界柱上对这些**同一重数的带符号标号**证明这样的比较。只由某一层角后的方差非负，或者把所有标号都当作同号，均不能推出 (4)。
+
+## 条件图的 Fisher 信息和有限角
+
+固定 $r,u$ 以及横截面。写 $F(\varphi)$ 为给定中层角 $\varphi$ 的半柱配分，暂不计 $H$ 内的横边。用不带共轭的乘积记
+$$
+ V(\varphi)_l=\sqrt{w_l}U_l(\varphi).
+$$
+任意实中层角 $\varphi,\psi$ 都有
+$$
+ \sum_l V(\varphi)_l V(\psi)_l
+     =F((\varphi-\psi)/2) F((\varphi+\psi)/2).                       \tag{8}
+$$
+在两角积分中分别取 $\alpha_H=\varphi/2,\delta_H=\psi/2$，再换回原变量即得。各角须取实代表，左侧在改变单个代表元时也会有相应的符号。设 $\Psi(\varphi)=V(\varphi)/\sqrt{F(0)F(\varphi)}$，它在实角上是单位向量。以 $\partial$ 表示中层全部角同增的方向导数。因转动所有左腿等价于把所有右端角反向转同一角，$\partial U_l=-\tfrac12\sum_a V_{l,a}$。于是
+$$
+ 4\|\partial \Psi(\varphi)\|^2=\operatorname{Var}(Q\mid\varphi).
+                                                                        \tag{9}
+$$
+条件次数律 $p_l(\varphi)=\Psi(\varphi)_l^2$ 的对数导数为 $-Q+\mathbb E(Q\mid\varphi)$。故 (9) 正是转动给定中层时，次数律的 Fisher 信息。与 (1) 同样，忽略非平凡 $U_l$ 的零集即可。
+
+还有相应的有限虚角恒等式。写 $F(\mathrm i a)$ 时表示一致虚角，各根变量都允许复延拓。设
+$$
+ Z_2(2\mathrm i a)=\int e^{U_H(\varphi)}
+                      |F(\varphi+\mathrm i a)|^2\,d\varphi,
+$$
+其中 $U_H$ 是中层全部横边指数。这是对称柱的左、右两端场相对转动 $2\mathrm i a$ 的配分函数。先对实的相反端角用条件独立性，再对共同参数作解析延拓即可。令 $\varphi$ 仍按未转角的对称柱边缘抽取，定义单位复向量
+$$
+ z_l(\varphi,a)=\frac{V(\varphi+\mathrm i a)_l}
+                        {\sqrt{F(\mathrm i a)F(\varphi)}} .
+$$
+单位性来自 (8) 中两组角互为复共轭。再取两组复角相同，得
+$$
+ \boxed{\quad
+ 1-\frac{Z_2(2\mathrm i a)}{Z_2(0)}
+     \left(\frac{F(0)}{F(\mathrm i a)}\right)^2
+ =\frac12\mathbb E_{\varphi}
+      \sum_{l,k}|z_l\bar z_k-z_k\bar z_l|^2 .\quad}                   \tag{10}
+$$
+事实上实中层边缘正比于 $e^{U_H} F(\varphi)^2$，将 $|\sum_l z_l^2|^2$ 代回便可。所有复角展开在紧集上由有界度的指数级数支配，$F(\mathrm i a)$ 因整数流权非负而严格为正。左侧在 $a=0$ 的二次项系数正是 $T_r(u)-2T_{2r}(u,u)$，与 (9) 相符。若两端均取全固定极限，这就是[解析纪录比较](../large-charge/record.md)的同一个虚角损失在有限截面上的指数形式。尚未由有限角直接反控其二次项。
+
+还可以同时取所有虚角。写
+$$
+ f(a)=F(\mathrm i a)/F(0),\qquad
+ R(a)=\frac{Z_2(2\mathrm i a)}{Z_2(0) f(a)^2},\qquad
+ s=(a+b)/2,\quad t=(a-b)/2 .
+$$
+则有限截面的实对称核
+$$
+ \boxed{\qquad
+ W(a,b)=\frac{f(s)^2 f(t)^2}{f(a)f(b)}[R(t)-R(s)]
+ \quad\text{在整个实轴上半正定。}\qquad}                               \tag{11}
+$$
+在 (10) 的右边将 $a$ 的向量与 $b$ 的向量作内积即可。具体地，把 $z(\varphi,a)$ 记为 $z_a$，内积等于
+$$
+ \mathbb E_{\varphi}\left(
+ |\langle z_a,z_b\rangle|^2-|\langle z_a,\bar z_b\rangle|^2
+ \right).
+$$
+第一项的分子由 (8) 给出 $F(\mathrm i s)^2|F(\varphi+\mathrm i t)|^2$，第二项交换 $s,t$，即得 (11)。例如取 $b\to0$ 并用 $W(b,b)/b^2\to T_r(u)-2T_{2r}(u,u)$，有
+$$
+ \frac{f(a/2)^8}{f(a)^2}R'(a/2)^2
+ \le [1-R(a)]\,[T_r(u)-2T_{2r}(u,u)] .
+$$
+其中前面的比值可随截面面积增长而很小，不可直接在面积极限中取消。

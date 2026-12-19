@@ -97,3 +97,56 @@ $$
  \le (2r+1)^2\operatorname{Tr}D(h)
 $$
 其中左侧为有序点对之和，用的是 $2D_{ij}\le D_{ii}+D_{jj}$。所以在固定 $\beta\le h\le H$ 上，局部项总量除以 $M$ 再积分的上极限至多 $2H(1+H)(2r+1)^2\Pi_n$。全矩阵的对应总量下极限至少为 $(H-\beta)s_{n+1}$。因此若在某列上 $\Pi_n/s_{n+1}\to0$，任何 $r^2\Pi_n=o(s_{n+1})$ 的窗口都只占消失比例。此结论针对对齐两板间角响应的**矩阵差**，不主张每个给定重数的端口转移矩阵都满足相同的界。
+
+## 只取一个弱场参数的纪录判据
+
+取 $\beta=\beta_\chi$，令
+$$
+ X_N=\sum_{|x|_\infty\le N}G(0,x),\qquad
+ x_N=N^2s_N .
+$$
+以下取充分大的二进严格纪录 $N$，即 $x_N$ 大于所有更小二进长度的相应值；还设 $x_N$ 足够大。固定 $\epsilon>0$，记
+$$
+ n=N/32,\qquad M_* = \sqrt{x_N X_N/N^3},\qquad
+ L=(\log x_N)(\log\log x_N)^{3+\epsilon},
+$$
+$$
+ h_- = \frac{\sqrt{x_N}}{L\sqrt{N X_N}},\qquad
+ h_+=\min(\beta,L M_*),\qquad
+ J_N=1+\log_+(L^2 X_N/N).
+$$
+以 $[h_-,h_+]$ 为空时的积分为零。这里的 $h$ 是单个内层的纵场，另一层全固定，保留两个外侧的自由延伸。令 $Q(h)=\operatorname{Tr}D(h)/T_h$，分母为零时取零。这个量和[单侧柱的端点碰撞](../ising-ii/force.md#标号和位置的两种碰撞)含有同样的对角修正；这里在施场面的另一侧还保留半柱。
+
+有
+
+$$
+ \boxed{\quad
+ d_{N/16}\le C_\beta\frac{s_N}{L}
+ +\limsup_{R\to\infty}\limsup_{m\to\infty}
+ \frac1M\int_{h_-}^{h_+}\operatorname{Tr}D(h)\frac{dh}{h}.
+ \quad}                                                          \tag{6}
+$$
+尤其若在所有上述纪录上
+$$
+ \limsup_{R\to\infty}\limsup_{m\to\infty}
+ \int_{h_-}^{h_+} Q(h)\frac{dh}{h}\le C/L,                        \tag{7}
+$$
+就有 $\sup_R\mathcal T_R<\infty$。更强而容易陈述的条件是把 (7) 中的积分换成窗口内的上确界，右端换成 $C/(L J_N)$。这些仍是未验证的充分条件；(5) 中已有的强场界没有覆盖这个窗口。
+
+**证明。** 在纪录尺度上，距正钉扎面 $n$ 的磁化至多 $C_\beta M_*$。具体把该点附近距离 $n-1$ 的立方壳全锁定；利用[一臂体积估计](../os/vector/twist.md#同样的柱体给出完整体积的一臂估计)，取 $r=N/256$，有
+$$
+ W^+_{n-1}\le C\sqrt{\mathcal T_r X_r/r^3}
+ \le C_\beta M_* .
+$$
+第二步用 $\mathcal T_r\le (8r+1)^2 s_{2r+2}$、$s_j$ 递减与二进纪录，及 $X_r\le X_N$。同样 $s_n\le 32^2s_N$。
+
+由正场下 $m(a+b)\le m(a)+m(b)$，在原有限图上有
+$I(h_-)/M\le C h_- M_*=C s_N/L$。若 $h_+<\beta$，取两组相距 $2n$ 的全钉扎层 $L_0,H_0$，在中央层加场 $W=h_+$。由同向交互非负和[背景下的弱场分隔](../ising-ii/weak.md#任意背景下的两点界)，
+$$
+ F(L_0,H_0\mid0)
+ \le F(L_0,W\mid0)+F(L_0,H_0\mid W)
+ \le F(L_0,W\mid0)+ C_\beta\frac{W^+_{n-1}}{h_+}\,t_n(R).
+$$
+这里引用的首达一步对 $h_+\le\beta$ 仅将单点常数放宽为 $2e^{7\beta}$；最后在中层锁定后只剩长度 $n$ 的曲率。先送自由延伸长度到无穷，第一项即 $I(h_+)$ 的相应极限。若 $h_+=\beta$，则直接由 (3) 及剩余压强递减得到 $d_{2n}\le d_{n+1}\le\liminf_R\liminf_m I(\beta)/M$。两个情形统一后用 (1) 对场积分，得到 (6)。
+
+在窗口内 $T_h\le t_n(R)$，故 (7) 使 (6) 的右侧至多为 $C s_N/L$。所需积分长度 $\log_+(h_+/h_-)\le J_N$。由[零刚度结论](../continuity/onset.md)及[严格纪录判据](../large-charge/record.md#判据)，$N^2(d_{N/16}-d_N)\le C x_N/L$ 即足以推出刚度有界。以上使用的是单层一参数窗口，和[双热核的行列碰撞](../ising-i/heat.md#两端分散与角曲率的导数)对两个参数同时变化的要求有所不同。
