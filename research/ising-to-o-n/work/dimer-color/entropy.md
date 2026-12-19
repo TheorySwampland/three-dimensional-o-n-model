@@ -9,14 +9,14 @@ $$
  \epsilon=\frac{G_{ig}G_{kf}}{G_{if}G_{kg}},\qquad
  h=\frac{J(ik;fg)}{G_{if}G_{kg}}\le\min(1,\epsilon).
 $$
-主分配的原始律是独立取红匹配缺行 $i$ 及按 $f$ 加权的列洞，蓝匹配缺行 $k$ 及按 $g$ 加权的列洞。与[交替路切换](../sector/matching.md)相同，$C=\{i\leftrightarrow k\}$ 的概率为 $h$。假设 $h<1$。令 $Q$ 为主分配条件于非 $C$，记 $J_0$ 为带权 $f$ 的列洞，$\gamma$ 为从 $k$ 出发的完整交替路，逐步揭示规则同[沿路后验](posterior.md)。以 $H_{\rm b}$ 表示二元熵。则
+主分配的原始律是独立取红匹配缺行 $i$ 及按 $f$ 加权的列洞，蓝匹配缺行 $k$ 及按 $g$ 加权的列洞。与[交替路切换](../sector/matching.md)相同，$C=\{i\leftrightarrow k\}$ 的概率为 $h$。假设 $h<1$。令 $Q$ 为主分配条件于非 $C$，记 $J_0$ 为带权 $f$ 的列洞，$\gamma$ 为从 $k$ 出发的完整交替路，逐步揭示规则同[沿路后验](posterior.md)。则
 $$
 \boxed{\displaystyle
  I_Q(J_0;\gamma)\le
- \frac{H_{\rm b}(h)+(1+\epsilon)H_{\rm b}(1/(1+\epsilon))}{1-h}.}
+ \log\frac{1+\epsilon-2h}{(1-h)^2}.}
 \tag{1}
 $$
-尤其当 $\epsilon\le1/2$ 时，右侧至多 $C_1\epsilon\log(e/\epsilon)$。
+尤其当 $\epsilon\le1/2$ 时，右侧至多 $4\epsilon$；在 $J(ik;fg)=0$ 时则至多 $\epsilon$。
 
 **证明。** 增加一种反分配，让红列洞用 $g$ 且蓝列洞用 $f$。按两类的原始质量相加后归一，令 $A$ 表示主分配。则 $\Pr(A)=1/(1+\epsilon)$。现在 $J_0$ 始终表示用 $f$ 的列洞，允许重合。
 
@@ -24,23 +24,15 @@ $$
 
 对列步，先给定 $A$，不固定 $C$。此时在任一已知前缀后，下一步也与 $J_0$ 独立。因为这是询问蓝匹配，$J_0$ 在红匹配中。
 
-用 $X_t$ 记下一条记录，过去记 $B_t$。行步在非 $C$ 下，有
+用 $X_t$ 记下一条记录，过去记 $B_t$。采用[共同记录的相对熵分解](record.md)。对行步，$Q$ 下给定过去后 $J_0$ 与 $X_t$ 的互信息不超过
 $$
-\begin{aligned}
- \Pr(A\mid C^c) I_Q(J_0;X_t\mid B_t)
- &\le I(J_0,1_A;X_t\mid B_t,C^c)\\
- &= I(1_A;X_t\mid J_0,B_t,C^c).
-\end{aligned}
+ \mathbb E_Q D\big(Q(X_t\mid B_t,J_0)\Vert P(X_t\mid B_t,C^c)\big)
+ =\mathbb E_Q D\big(Q(X_t\mid B_t,J_0)\Vert P(X_t\mid B_t,J_0,C^c)\big).
 $$
-这里 $C^c$ 表示条件事件，$1_A$ 表示二值变量。各行步相加至多为 $H(1_A\mid C^c)$。列步同理，在 $A$ 下得到
-$$
- (1-h) I_Q(J_0;X_t\mid B_t)
- \le I(1_C;X_t\mid J_0,B_t,A).
-$$
-各列步相加至多为 $H_{\rm b}(h)$。由 $\Pr(C^c)H(1_A\mid C^c)\le H(1_A)$ 合并两式，再对整路使用链式法则即得 (1)。
+这里 $P$ 是两分配混合律。第一步是条件相对熵的链式法则，等号用行步独立性。对行步求和至多 $D(Q\Vert P(\cdot\mid C^c))=-\log P(A\mid C^c)$。列步同理，用 $P(\cdot\mid A)$ 作比较，代价至多 $-\log(1-h)$。在主分配和反分配下未归一化的同号连通质量相同，因翻转两列洞间整条路可交换标签。因此 $P(A\mid C^c)=(1-h)/(1+\epsilon-2h)$。两项相加即证 (1)。
 
 例如 $f_j=W_{ij}$ 时，$G_{if}=1$，带权列洞等价于一份完美匹配在 $i$ 行的列选择。此时
-$\epsilon=(G_{ig}/G_{kg})\sum_j W_{ij}G_{kj}$。当这个数小，直接配对下观察另一整路对该行赋值的信息小。此例对应的原始取样中，$i$ 行的边已经移除；在该行边未移除的通常单路过程中，还要区分另一整路是否先到达 $i$。
+$\epsilon=(G_{ig}/G_{kg})\sum_j W_{ij}G_{kj}$。当这个数小，直接配对下观察另一整路对该行赋值的信息小。这里恰有 $2h=\epsilon$，见[整行的记录](record.md)。此例对应的原始取样中，$i$ 行的边已经移除；在该行边未移除的通常单路过程中，还要区分另一整路是否先到达 $i$。
 
 ## 两列同权
 
