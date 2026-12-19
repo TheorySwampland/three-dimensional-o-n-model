@@ -166,3 +166,58 @@ $$
 ## 适用边界
 
 (2) 控制有限磁窗的响应。由于 $e^{\lambda Q_a}$ 对折叠模长是正权，保留[一次折叠](vector.md#一次折叠的正性)的单项式定号，且不需先估计 $E_0 Q_a^2$。若要据此处理不满足平方可积的径向锥，尚需证明对已收缩的磁态、若干分离的耦合权和相应分离极限的方向微分可同时使用。不能直接把 (9) 当作所有外测的总变差或后验屏蔽。
+
+## 奇奇响应的三次误差
+
+式 (2) 还能加强。设 $F,G$ 均为奇多项式，则误差为 $O(|\lambda|^3)$，并有
+
+$$
+\|m_F-\sqrt\lambda A_F\|_{L^2(\pi_\lambda)}=O_F(\lambda^{3/2}) .
+\tag{10}
+$$
+
+写双线性量 $B(F,G)=E_\gamma A_F A_G$ 并引入单磁窗
+
+$$
+T_G(s)=\sum_x w_x E_0[G s_x]\cdot s_x.
+$$
+
+其窗系数 $f(x)z E_0[G s_x]$ 一致有界。记 $C(F,G)=E_0[T_F T_G]$。则 $E_0[F T_G]=B(F,G)$ 且 $B(F,T_G)=C(F,G)$。下面均用双线性记号，计算范数时置 $G=\overline F$。
+
+先令 $R_F=m_F-\sqrt\lambda A_F$，由 (9) 得
+
+$$
+E_\lambda[F(s)T_G(t)]
+=\sqrt\lambda E_{\pi_\lambda}[A_F m_{T_G}]
+ +E_{\pi_\lambda}[R_F m_{T_G}]
+=\lambda C(F,G)+O(\lambda^2+\lambda^{1/2}\|R_F\|_2).
+$$
+
+第一项用给定两层后的高斯均值，第二项用 $\|m_{T_G}\|_2=O(\sqrt\lambda)$。再由 (4) 及高斯条件律，
+
+$$
+\begin{aligned}
+E_{\pi_\lambda}[m_F A_G]
+ &=\sqrt\lambda E_\lambda[F(s)(T_G(s)+T_G(t))]\\
+ &=\sqrt\lambda B(F,G)+\lambda^{3/2} C(F,G)
+   +O(\lambda^{5/2}+\lambda\|R_F\|_2),\\
+E_{\pi_\lambda}[A_F A_G]
+ &=B(F,G)+2\lambda C(F,G)+O(\lambda^2).
+\end{aligned}
+$$
+
+取 $F$ 为非负窗的单个奇符号字，$G=\overline F$。展开 $\|R_F\|_2^2$，用 (8) 控制 $\|m_F\|_2^2$，一次、二次项同时消去，余下
+
+$$
+\|R_F\|_2^2\le C(\lambda^3+\lambda^{3/2}\|R_F\|_2).
+$$
+
+这证明 (10)，再线性推广至任意奇多项式。最后用上述两个等式展开
+
+$$
+E_\lambda[F(s)G(t)]
+=E_{\pi_\lambda}[R_F R_G]+\sqrt\lambda E_{\pi_\lambda}[m_F A_G+m_G A_F]
+  -\lambda E_{\pi_\lambda}[A_F A_G]
+$$
+
+得到所称三次误差。全部界对固定阶、固定紧支内有统一上确界界的格点窗一致，包括计算中随 $a$ 改变的 $T_G$。
