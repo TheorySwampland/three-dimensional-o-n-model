@@ -6,9 +6,11 @@
 
 [镜面折叠](work/sector/fold.md)现已给出 XY 的反射差分下界。对 $\beta_\chi\le\beta\le\beta_m$，[尺度推论](work/os/reflection.md)有 $X_R/R^{4/3}\to\infty$、$B_R\ge c\log R$，并有同一列尺度使 $X_r/X_R\le C(r/R)^{3/2}$ 对所有 $1\le r\le R$ 成立。还要把指数严格推过 $3/2$ 并去掉子列限制。
 
+[两流解耦](work/continuity/decouple.md)配合[镜像质量层](work/infrared/barrier.md)证明[零动量刚度为正当且仅当自发磁化为正](work/continuity/onset.md)。在 $\beta_\chi$ 与 $\beta_m$ 均有 $\mathcal T_R=o(R)$、$\operatorname{Var}W_n=o(n)$。还需要将次线性加强为有界。
+
 ## 当前首选问题
 
-在边长 $n=2^k$ 的周期立方体，给每条边取整数净流 $I_e$，权重为各边修正 Bessel 函数 $I_{|I_e|}(\beta_\chi)$ 的乘积，各点守恒。$W_n$ 是一个方向上穿过任一完整截面的总净流。**证明 $\inf_{k\ge2}\Pr(W_{2^k}=0)>0$。** 这是尚未得到的估计。
+在边长 $n=2^k$ 的周期立方体，给每条边取整数净流 $I_e$，权重为各边修正 Bessel 函数 $I_{|I_e|}(\beta_\chi)$ 的乘积，各点守恒。$W_n$ 是一个方向上穿过任一完整截面的总净流。**证明 $\inf_{k\ge2}\Pr(W_{2^k}=0)>0$。** 这是尚未得到的估计。也可只攻[同一温度的中性剩余力](work/large-charge/slab.md)上界 $\Pi_n=O(n^{-3})$，其余前提已满足。
 
 [零绕数比较](work/ising-ii/winding.md)和[同号双盖](work/embedding/cover.md)已将它与 $\sup_k\operatorname{Var}W_{2^k}<\infty$、周期立方体压强误差 $O(n^{-3})$、固定端扭转曲率有界相互化归。[Ising 检验](work/continuity/ising.md)用已有格点输入得到三维临界 Ising 压强误差 $\asymp n^{-3}$。
 

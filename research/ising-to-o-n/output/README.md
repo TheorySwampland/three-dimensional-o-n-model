@@ -70,6 +70,12 @@
 
 [三、四分量专页](../work/os/vector/README.md)另列不同端点、四阶判据及其分量限制。[有向源的矩阵比较](../work/embedding/magnetic.md)及其[谱表示](../work/embedding/pencil.md)涉及同号微分，未完成一般有符号迹协方差比较。
 
+## 刚度阈值
+
+[两流解耦](../work/continuity/decouple.md)说明在磁二点无接触质量的任何联合子列上，按体积平方根归一的角流，在给定全部宏观磁窗后的均值与二阶矩都是常数。证明以分组平移传播反射零范数，再用高频振荡和两变量的散度恒等式处理全部碰撞部位。这里没有断言两类随机场独立。
+
+[镜像质量层](../work/infrared/barrier.md)据此排除了零磁化临界点的正刚度。[两种有序性的阈值](../work/continuity/onset.md)给出三维 $\rho(\beta)>0$ 当且仅当 $\beta>\beta_m$，且 $\rho$ 在 $\beta_m$ 连续。在 $\beta\le\beta_m$，$\mathcal T_R=o(R)$、电流协方差 $o(|x|^{-3})$、周期压强误差 $o(n^{-2})$。由[平板极限](../work/large-charge/slab.md)，现仅需同一温度的中性剩余力 $\Pi_n=O(n^{-3})$ 即得下节的全部等价条件。目前只得到 $\Pi_n=o(n^{-2})$。
+
 ## 环面与平面信息
 
 [双盖恒等式](../work/continuity/winding.md)把归一化热迹的二进增量写成配对圈无奇绕事件的负对数。[单角与零绕数](../work/ising-ii/winding.md)和[纯虚同号双盖](../work/embedding/cover.md)接起来，证明下列条件等价。这里只要求同一个固定温度，尚未判定三维 XY 临界点是否满足它们。
