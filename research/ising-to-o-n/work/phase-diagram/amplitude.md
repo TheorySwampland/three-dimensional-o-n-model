@@ -113,11 +113,38 @@ $$
 $$
 优化即 (2)。
 
-## 四　还需控制的量
+## 四　正场斜率和振幅协方差的两个判据
 
-对每个候选重入对，(4) 把不能由重采消掉的代价明确定位在 $\lambda$ 的变温上。若 $\chi_\theta<\infty$，只需证明 $H_{\alpha,\theta}$ 小于 (2) 强制的下界。即使目标点不可和，也可直接用任意 $q>0$ 验证
+为了在磁化率不可和时也写出跨温度的下界，令
 $$
- H_{\alpha,\theta}<q e^{c_1\Delta}m_*(\alpha)
-                               -p(\theta,q)+p(\theta,0)
+ d_t(q)=\frac{p(t,q)-p(t,0)}q,\qquad
+ \Omega_J(q)=\sup_{t\in J,\ 0<v\le q}[d_t(q)-d_t(v)] .
 $$
-来排除该候选对。现在没有这样的统一估计。尤其 $\rho_\theta$ 不是已知的新温度 Gibbs 态，(3) 本身不能当作真实磁化的温度微分不等式。
+这是只用压强割线的量。它随 $q\downarrow0$ 趋零，因为各 $d_t(q)$ 单调降至 $m_*(t)$，而后者在紧区间连续，用 Dini 定理。由 (1) 对每个 $q>0$ 有
+$$
+ \boxed{\quad m_*(\theta)\ge e^{c_1\Delta}m_*(\alpha)
+      -\inf_{q>0}\big[H_{\alpha,\theta}/q+\Omega_J(q)\big].\quad}      \tag{5}
+$$
+确实 $q e^{c_1\Delta}m_*(\alpha)-H_{\alpha,\theta}\le qd_\theta(q)$，再用 $d_\theta(q)-m_*(\theta)\le\Omega_J(q)$。因此给定覆盖候选对的区间，若能把右侧损失控制到严格小于第一项，即可排除该对。单用连续性没有给出所需速率。
+
+还可在原有限图上直接识别必须发生的相对负响应。令 $S=\sum_i X_i$，现在振幅与条件律都在同一 $(t,h,n)$ 处，写
+$$
+ P_t(r)=\mathbb E(S\mid r),\quad Q_t(r)=\mathbb E(U\mid r),
+ \qquad m_{t,h,n}=\mathbb E S/V .
+$$
+总协方差公式的条件项恰为第一节在固定当前边缘时求出的导数。因此
+$$
+ \partial_t\log m_{t,h,n}
+   \ge c_1+
+    \frac{\operatorname{Cov}_{\lambda_{t,h,n}}(P_t,Q_t)}
+         {V m_{t,h,n}} .                                             \tag{6}
+$$
+若 $m_*(\alpha)>0=m_*(\theta)$，则沿 $h=h_n$，
+$$
+ \int_\alpha^\theta
+       \frac{-\operatorname{Cov}_{\lambda_{t,h_n,n}}(P_t,Q_t)}
+            {V m_{t,h_n,n}}\,dt
+ \ge c_1\Delta+\log\frac{m_{\alpha,h_n,n}}{m_{\theta,h_n,n}}
+ \longrightarrow+\infty .
+$$
+这里保留带符号的积分。有别于[全坐标环带分解](annulus.md)，它只读一个轴的绝对值，扣去的条件响应至少给固定正的相对增益。只须沿任一无穷子列把左侧从上方控制在常数内。困难在于 $Q_t$ 既含增强的纵轴符号能量，又含剩余球面系统的能量，二者随振幅的变化方向可能相反。试验态 $\rho_\theta$ 的严格增益本身无法决定真实 Gibbs 磁化的变化。
