@@ -214,3 +214,9 @@ $$
 * 对全部有限 $N\ge3$ 的固定零场温度，允许原格外面接任意有限零场铁磁图。[含噪边观测与刚性](../work/ising-ii/rigid.md)给出内区离平移及内部均不变的参考态有固定局部差距的点至多为 $O(R\log^2(2R))$。[嵌套投影](../work/ising-ii/prism/joint.md)给出全自旋内外互信息的同阶上界。对 $N\ge5$，精确中心仍有[采样条件](../work/ising-ii/prism/comb.md)。
 * 在 $N\ge4$ 的有序平移遍历态，[两个横向反号](../work/os/vector/shear.md)排除非标量、非向量的长波。[单轴平方](../work/os/vector/recover.md)给出任一非正交方向线性波的恢复公式。恢复使用全格平方记录。排除纵向波还可用[稀疏观测的高频消去](../work/longitudinal-zero/sparse.md)及其[条件方差应用](../work/longitudinal-zero/proof.md)。另有[三点核的矩阵序](../work/embedding/association/response.md)。
 * 对 XY 的两个不交非负磁窗，仅用一种[电荷分配的四阶缺口](../work/dimer-color/shape.md)，乘以两端接线曲率就至少为归一交叉二点除以 $4e^2$。在平方泡图和行平方和受控的常数窗上，若磁窗极限高斯，[易轴传播](../work/lee/easy.md)和[多角度推广](../work/lee/phase/mixed.md)说明给同号二次型加入小倾斜后，受该窗支配的磁读数仍联合高斯。中性点积扰动只得到[有限阶消失](../work/lee/energy.md)。
+
+## 任意分量的实外场与随机观测
+
+[张量形式的自适应 Wick 泛函](../work/dimer-hit/color-wick.md)与[一个实方向的相位选择](../work/continuity/real-wick.md)给出所有整数 $N\ge1$ 的任意实场协方差估计。在通常铁磁图上，$N\|\operatorname{Cov}(s_i,s_j)\|_{\rm op}$ 至多为插入点积后两腿互连且不用场腿的权，不要求有公共的无场方向。证明也容许任意实矩阵边和单点负半定二次项。对零场反射图，普通单份根闭迹的触面概率平方由二阶球谐的归一化镜像二点控制。另有[圆周的完整路径解释](../work/embedding/association/probe-mirror.md)。
+
+在每点以任意固定正强度作一次独立的全分量高斯观测，[条件互信息](../work/continuity/noisy-path.md)在原图距离上指数衰减，可另行告知任意确定集的真实自旋。三维零场铁磁图局部极限的后验态几乎处处尾平凡。这是在真实记录下平均得到的结果。它没有比较不同原态产生的记录律，尚不推出零场全体 Gibbs 态唯一。
