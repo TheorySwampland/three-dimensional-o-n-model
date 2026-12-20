@@ -16,7 +16,7 @@
 
 在 XY 模型每个固定 $\beta<\beta_m$，[正场与零场的混合 Gram 估计](work/xy-threshold/field.md)给出 $\sum_{n\ge1}(2^n M(2^{-n})^5)^{1/2}<\infty$。若 $\beta_\chi<\beta_m$，由[根闭迹的两个平方恒等式](work/xy-threshold/closed.md)得到几乎每个中间温度在正下密度的场尺度上有[超对数的损耗放大](work/xy-threshold/criterion.md)。[二访三角界](work/xy-threshold/erasure/triangle.md)与[全阶标记](work/xy-threshold/erasure/potential.md)控制了单条根闭迹的加权耗时。[温度积分](work/xy-threshold/donor.md)和[多条闭迹的重叠](work/xy-threshold/overlap.md)各给出另一种检验。[独立删迹下界](work/xy-threshold/erasure/intersection.md)说明直接分别取样时，配分比代价可能很大。尚未排除这种放大。
 
-[反射与拼接](work/continuity/glue.md)使每个平移遍历分量都是纯态。减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。每个有限 $N\ge2$ 的有序平移遍历态恰有 $N-1$ 个[独立等振幅的横向自由场](work/continuity/transverse.md)。[任意有限窗的联合极限](work/continuity/local-wave.md)把强对偶上的依律收敛和二阶矩收敛推广到所有平方可积局部读数，振幅允许为零。先对相邻两层控制一个方向的平移差，再用最大相关和有限区更新。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
+[反射与拼接](work/continuity/glue.md)使每个平移遍历分量都是纯态。减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。每个有限 $N\ge2$ 的有序平移遍历态恰有 $N-1$ 个[独立等振幅的横向自由场](work/continuity/transverse.md)。[任意有限窗的联合极限](work/continuity/local-wave.md)把强对偶上的依律收敛和二阶矩收敛推广到所有平方可积局部读数，振幅允许为零。对有界 Borel 读数，[相反的阶乘估计](work/continuity/factorial.md)还给出全部混合矩收敛。先对相邻两层控制一个方向的平移差，再按总次数分解读数。向内消两层只付一个阶乘，向外更新则得到一个阶乘分母，插值后的可用矩指数倒数关于厚度成有界凸列。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
 
 [单分量的对应结论](work/continuity/scalar.md)另列已有 Ising 定理的输入。有序集恰为 $(\beta_{\rm ord},\infty)$ 在 $N=1,2$ 成立。一般 $N$ 已知该集开、含充分大的逆温度，仍须排除重入。[非负动量占据数](work/lee/momentum.md)把重入与一个混合协方差的区间积分发散联系起来。另有[齐次零场周期格的两窗检验](work/continuity/radius.md)。
 
