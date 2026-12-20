@@ -6,7 +6,7 @@
 
 [镜面折叠](work/sector/fold.md)现已给出 XY 的反射差分下界。对 $\beta_\chi\le\beta\le\beta_m$，[保留首次失败后的远腿](work/xy-threshold/mirror.md)给出 $nG(ne_1)\sum_{k\le n} kG(ke_1)\to\infty$，从而 $X_R/R^{4/3}\to\infty$、$B_R/\log R\to\infty$。另有[同一列尺度](work/os/reflection.md)使 $X_r/X_R\le C(r/R)^{3/2}$ 对所有 $1\le r\le R$ 成立。还要把指数严格推过 $3/2$ 并去掉子列限制。
 
-[任意固定阶的分离端](work/xy-threshold/dormant/matching.md)在上述闭温带有局部相对极限。给定同样多的单位正、负荷，只须任意两个标号的最小距离趋于无穷，不限最远距离。把各端换成同总荷的固定模板，磁矩比趋于各模板的一荷系数之积。[直径受限版本](work/xy-threshold/order.md)及[平移比和空窗](work/xy-threshold/power-window.md)另有定量误差。这些读数没有把分母换成 Wick 和，对[净荷至多二的外团](work/xy-threshold/dormant/double.md)还可保留带重合的端点，未覆盖更高荷。
+[固定普通端的任意外荷](work/xy-threshold/dormant/ladder.md)在上述闭温带有相对极限。把原点一荷或中性空表换成同总荷固定模板，只须其余固定数的标号都趋远，它们可任意重合，磁矩比趋于一荷系数或原中性矩。[任意固定阶的分离端](work/xy-threshold/dormant/matching.md)逐端替换即得乘积。[直径受限版本](work/xy-threshold/order.md)及[平移比和空窗](work/xy-threshold/power-window.md)另有定量误差。这些读数没有把分母换成 Wick 和。[同向非负外场](work/xy-threshold/dormant/ambient.md)允许任意多趋远的场点，局部弱场在一阶另给显式卷积。[确定外角](work/xy-threshold/dormant/exterior.md)的高次谐波以齐向磁化为标尺。
 
 [自适应 Wick 泛函](work/embedding/association/probe-wick.md)给出[单流触面估计](work/embedding/association/probe-root.md)。任意有限零场铁磁 XY 反射图上，普通根闭迹触及公共镜面的概率平方不超过根与镜像的二荷关联。证明对任意实平面场直接比较协方差算子范数和不使用外场腿的单路质量。结合[固定点融合系数](work/xy-threshold/zero.md)，在上述整个温度区间，距镜面 $r$ 处的普通根闭迹触面概率为 $o(G(2r e_1))$。这个上界不排除固定正窗的高斯极限。
 
