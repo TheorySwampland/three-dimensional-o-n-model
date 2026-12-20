@@ -6,7 +6,7 @@
 
 [镜面折叠](work/sector/fold.md)现已给出 XY 的反射差分下界。对 $\beta_\chi\le\beta\le\beta_m$，[保留首次失败后的远腿](work/xy-threshold/mirror.md)给出 $nG(ne_1)\sum_{k\le n} kG(ke_1)\to\infty$，从而 $X_R/R^{4/3}\to\infty$、$B_R/\log R\to\infty$。另有[同一列尺度](work/os/reflection.md)使 $X_r/X_R\le C(r/R)^{3/2}$ 对所有 $1\le r\le R$ 成立。还要把指数严格推过 $3/2$ 并去掉子列限制。
 
-[任意固定阶的分离端](work/xy-threshold/dormant/matching.md)在上述闭温带有局部相对极限。给定同样多的单位正、负荷，只须任意两个标号的最小距离趋于无穷，不限最远距离。把各端换成同总荷的固定模板，磁矩比趋于各模板的一荷系数之积。[直径受限版本](work/xy-threshold/order.md)及[平移比和空窗](work/xy-threshold/power-window.md)另有定量误差。这些读数没有把分母换成 Wick 和，也未覆盖标号重合形成的高荷端。
+[任意固定阶的分离端](work/xy-threshold/dormant/matching.md)在上述闭温带有局部相对极限。给定同样多的单位正、负荷，只须任意两个标号的最小距离趋于无穷，不限最远距离。把各端换成同总荷的固定模板，磁矩比趋于各模板的一荷系数之积。[直径受限版本](work/xy-threshold/order.md)及[平移比和空窗](work/xy-threshold/power-window.md)另有定量误差。这些读数没有把分母换成 Wick 和，对[净荷至多二的外团](work/xy-threshold/dormant/double.md)还可保留带重合的端点，未覆盖更高荷。
 
 [自适应 Wick 泛函](work/embedding/association/probe-wick.md)给出[单流触面估计](work/embedding/association/probe-root.md)。任意有限零场铁磁 XY 反射图上，普通根闭迹触及公共镜面的概率平方不超过根与镜像的二荷关联。证明对任意实平面场直接比较协方差算子范数和不使用外场腿的单路质量。结合[固定点融合系数](work/xy-threshold/zero.md)，在上述整个温度区间，距镜面 $r$ 处的普通根闭迹触面概率为 $o(G(2r e_1))$。这个上界不排除固定正窗的高斯极限。
 
@@ -74,7 +74,7 @@
 
 [任意有限分量数的单轴重构](work/embedding/association/projection.md)可去掉随机转动。甚至只在[固定厚度的一个平板](work/continuity/cap.md)内报告同一根轴的投影平方，每点只在任一预定的正测度纬带内报告数值，也足以识别临界态。尚待比较这份记录本身。对 $m_*=0$ 的 XY 模型，只记偶点第一坐标符号、奇点第二坐标符号，[每点一位且容许独立误报](work/embedding/association/bit.md)，仍有后验指数混合，给出[与一个二态规格的双向对应](work/embedding/association/bit-dual.md)。由[二值 Ward 恒等式](work/embedding/association/bit-current.md)和[螺旋报告](work/embedding/association/bit-helix.md)，在同一报告下，[梯度角流的方差](work/embedding/association/bit-energy.md)保留和损失的部分都至少占固定正比例。[任意边表](work/embedding/association/bit-edge.md)也有与其平方和配套的保留与损失下界。对两种一致小的扭转，报告的[双向相对熵](work/embedding/association/bit-twist.md)至少为两张扭转表之差的平方和乘正常数。相对于参考态，任意[逐点旋转](work/embedding/association/bit-rotation.md)后报告律的绝对连续部分由原态的参考分量及两种奇偶约定下的 Dirichlet 能量确定。若 [XY 单星 Fourier 比值矩阵](work/embedding/association/star-ratio.md)在一定有限阶内半正定，即有全律相等，但[远边削弱](work/embedding/association/star-obstacle.md)表明有限范围的 Ward 和双角正性尚不足以给此条件。全 $N$ 的[一二阶矩标记](work/embedding/association/matrix-tag.md)可检测任意矩阵边强差，且有[独立随机正交变换的单星检验](work/embedding/association/matrix-mixture.md)。在[有限字母的逐点观测](work/ising-ii/random.md)下，给定记录后的边界影响按距离指数衰减，尚待控制记录律本身。
 
-在[严格高温的一个显式区域](work/continuity/many-mix.md)，固定有限 $N$ 有全体 Gibbs 态唯一和任意外自旋的指数混合。充分条件是 $\beta/N\le G_0-\delta$ 及 $N\delta^3\ge C\log^2(2N)$。证明由[任意半径的有质量上界](work/continuity/many-gap.md)控制有限盒上的场响应，再按小立方体计数作耦合。尚未到临界点。
+在[严格高温的一个显式区域](work/continuity/many-trace.md)，固定有限 $N$ 有全体 Gibbs 态唯一和任意外自旋的指数混合。充分条件是 $\beta/N\le G_0-\delta$ 及 $N\delta^2\ge C\log^2(2N)$。证明由[任意半径的有质量上界](work/continuity/many-gap.md)和[投影方差](work/continuity/many-variance.md)控制方向空间的逐层损失，再[按小立方体计数](work/continuity/many-mix.md)作耦合。尚未到临界点。
 
 [分量数和边界距离同时趋于无穷](work/continuity/many-component.md)时，在 $\beta_{\rm ord}(N)$ 或 $\beta_*(N)$，任意外自旋的固定内窗都在最大弦长的 $W_p$ 距离下趋近同一组 Haar 随机转动的向量，$1\le p<\infty$。其 Gram 矩阵是三维单位对角的无质量格林核。两个极限不要求相对速率。关键是[无限矩阵唯一性](work/continuity/many-component.md#二无平移假设的无限矩阵唯一性)，允许矩阵有负项。[球面分部积分的定量版本](work/continuity/score.md)给出任意外自旋在边界距离 $R$ 处的固定窗 $W_2$ 直径上界 $C_A(N^{-1/6}+(\log(2R)/R)^{1/4})$。该结论没有给出固定有限 $N$ 的唯一性。
 
