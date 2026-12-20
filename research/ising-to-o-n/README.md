@@ -48,6 +48,8 @@
 
 对[所有有限 $N\ge2$](work/os/vector/low.md) 的有序平移遍历态，取任意有界可测局部读数 $F$，减去它在磁化方向稳定子下的共同旋转及反射平均 $PF$。[全部这类读数的长波](work/continuity/observable.md)都是同一组 $N-1$ 个横向自由场的线性组合，各系数是期望的旋转导数除以 $m$。沿所有实尺度有强 Schwartz 对偶联合依律收敛和混合矩收敛。一般的 $PF-\nu F$ 由上面的全有限窗结论处理。结合纵向消失，[单标号磁化路径](work/os/vector/share.md)上的纵向导数鞅实际恒零，另见[有限闭路判据](work/os/vector/detour.md)。[连续时钟](work/os/vector/clock.md)把横向二点写成单腿路径的带权停留时间。
 
+**有序 XY 的非齐次弱场。** 固定 $m>0$ 的温度，$\rho$ 为[齐次正场刚度的零场极限](work/lee/stiffness.md)。施加同向场 $R^{-2}a(x/R)$，其中 $a$ 连续且 $0<c\le a\le C$。在自由穷竭态中减去各点磁化，按 $R^{-5/2}$ 定标，[带标签的角度输运](work/continuity/scalar-variance/transport.md)和[二阶矩尾界](work/continuity/scalar-variance/mass.md)把[非齐次弱场定理](work/lee/resolvent.md)推到全部尺度。纵向为零，横向为协方差 $m(-(\rho/m)\Delta+a)^{-1}$ 的高斯场。对齐次场 $h$，按 $hK_h(x)/M(h)$ 抽取的终点在乘 $\sqrt h$ 后有[任意阶矩收敛](work/continuity/displacement.md)。尚未由此识别严格零场的 $\rho A_T=m^2$。
+
 ## 临界 Gibbs 态
 
 固定 $\beta=\beta_{\rm ord}$。对任意有限 $N\ge2$，[平行层的反向相对熵](work/os/vector/bridge.md)将唯一性从平移不变态扩到在任意两条坐标轴方向平移不变的 Gibbs 态，无须有限图逼近。首要问题是去掉剩余平移条件，证明任意确定性外自旋下固定内盒边缘的总变差直径随外盒扩大趋于零。
