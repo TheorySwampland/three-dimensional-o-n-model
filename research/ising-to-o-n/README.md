@@ -30,13 +30,17 @@
 
 对全体边界和普通自由盒都可用[原点的单坐标判据](work/continuity/probe.md)。只在不含原点的两个相邻层加任意小的固定局部试验，所需上界分别为 (1) 和 (2)。另一种方法只读[共同单轴绝对值](work/continuity/magnitude.md)，对原态作一次整体随机转动后，各有限窗内一个坐标的绝对值联合律足以识别 $\pi$。在 $N=2,3$，[这个投影还保留整格总变差](work/ising-ii/overlap.md)。对 XY，只要[任一非零中性电荷的 Fourier 模长](work/ising-ii/prism/strict.md#复-fourier-模长的唯一最大化)达到 $\pi$ 的值，就已强制全态相同。即使另一端任意远移，[相对缺损](work/ising-ii/remote.md)也控制固定端点的邻边差。
 
+任意 $N$ 的[有限点削弱配分比](work/embedding/association/dilation.md)已能确定所有内积的联合律。对 XY，若有异于 $\pi$ 的极端 Gibbs 态，任取正交轴，在固定绝对值并给定符号尾后，[两色符号](work/embedding/association/split.md)都须在每点有非零条件均值，且每一色都须同时有正负无穷簇。只在[远处有限环层重抽振幅](work/embedding/association/annulus.md)还须能以正概率同时逼近两份反号核。
+
 [任意有限分量数的单轴重构](work/embedding/association/projection.md)可去掉随机转动。甚至只在[固定厚度的一个平板](work/continuity/cap.md)内报告同一根轴的投影平方，每点只在任一预定的正测度纬带内报告数值，也足以识别临界态。尚待比较这份记录本身。在[有限字母的逐点观测](work/ising-ii/random.md)下，给定记录后的边界影响按距离指数衰减，尚待控制记录律本身。
 
 [单点传播](work/switch/period.md)和[零场星边判据](work/switch/hub.md)把两个问题分别化为同一类检验。在原点与固定厚度平板的有限多个点之间加任意弱的正耦合，比较原点两条镜像近邻键的能量差。对普通自由盒只比较它与周期态，对全体 Gibbs 态还要在任意确定性外自旋下一致比较。
 
 另一目标是普通零场自由立方盒固定原点、全部整数半径的极限。[多标号球面回路](work/continuity/return.md)把它等价地化成有限支撑顶点削弱的配分比单侧界 (2)。$N\ge5$ 时，[分块半径](work/ising-ii/quartet.md)可把与平移不变态的整格总变差精确保留到每点 $\lceil N/4\rceil-1$ 个实数上，也可用同样个数的[非负整数](work/embedding/association/count.md)。若走[自由端配分](work/ising-ii/center.md)，把 $O(L\log^2 L)$ 改成 $o(L\log L)$ 即足够。[两键正关联的等价问题](work/continuity/permanent.md)另给一条有限矩阵路线，在[树宽至多二](work/continuity/series.md)时已由[球面卷积](work/continuity/convolution.md)证明。
 
-若自由盒固定中心有异态，则在有限削弱后给一个点连出一组微弱的远程边，必有[两条共端点键出现定量负关联](work/switch/spoke.md)。排除这种情形的一条充分路线是证明[全部标记高斯矩阵上的共端点不等式](work/continuity/trace.md#只要共端点时)。[精确计算](work/continuity/trace.md#五个公共指标)处理了至多五个公共指标，球面极限需要标记数趋于无穷。任意阶的[路径端点公式](work/continuity/terminal.md)给出一组行和与行平方范数条件下的解析证明。
+若自由盒固定中心有异态，则在有限削弱后给一个点连出一组微弱的远程边，必有[两条共端点键出现定量负关联](work/switch/spoke.md)。排除这种情形的一条充分路线是证明[全部标记高斯矩阵上的共端点不等式](work/continuity/trace.md#只要共端点时)。[精确计算](work/continuity/trace.md#五个公共指标)处理了至多五个公共指标，球面极限需要标记数趋于无穷。任意阶的[路径端点公式](work/continuity/terminal.md)给出一组行和与行平方范数条件下的解析证明。[沿固定射线的最大值原理](work/switch/ray.md)还可处理一类多层增边图。
+
+对 $N\ge4$，在固定温度 $m_*=0$ 时，若内盒有趋零的非负同向场且 $\liminf Lh_L>0$，则[两层切口估计](work/switch/wall.md#强度只需任意固定倍的逆边长)给固定中心选择 $\pi$。也可在[单个切口的稀疏网](work/switch/membrane.md)上加场。回到零场，若原自由盒中心有异态，在固定削弱后必有一列 $k_L\to\infty$、$k_L=o(L^2)$，从指定远壳均匀无放回选 $k_L$ 条等强星边再加一条，某固定近邻键的[平均下降量](work/switch/mask.md#均匀抽取固定个数)乘 $L^2$ 趋于无穷。另有[齐次均场扰动](work/switch/uniform.md)下两条不相交真键的负协方差条件。
 
 更强的[远处壳层公式](work/lee/mass.md#单层隔离和任意内区)用一层删除加壳外额外削弱，恢复任意零场可逼近态与 $\pi$ 的整格总变差。若不同，必有[二点和的超线性增长](work/embedding/association/damping.md#任意零场可逼近态的交叉行和)。直接的自由盒判据还有[相邻层的单点后验](work/switch/propagate.md)。[半步相对熵](work/switch/fold.md)已控制中央厚块的累计损失，仍可能集中在指定位置。用[共同参考臂](work/switch/compare.md)可以在单条接缝把局部反对称偏差归到两个有向相对熵。[中央接缝](work/switch/seam.md)把固定大小的反对称读数超过阈值的位置数压到 $O(\log^2 L)$。[正转移核反例](work/continuity/excursion.md)说明，仅有逐核支配和半步正性时，即使 $q_L/L\le2\log L-K$，也可能出现单个中央异常。[分数步端向量](work/ising-iii/fine.md)给出另一组仅需 $O(\log L)$ 个检验的条件。
 
