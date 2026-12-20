@@ -76,7 +76,9 @@
 
 在[严格高温的一个显式区域](work/continuity/many-trace.md)，固定有限 $N$ 有全体 Gibbs 态唯一和任意外自旋的指数混合。充分条件是 $\beta/N\le G_0-\delta$ 及 $N\delta^2\ge C\log^2(2N)$。证明由[任意半径的有质量上界](work/continuity/many-gap.md)和[投影方差](work/continuity/many-variance.md)控制方向空间的逐层损失，再[按小立方体计数](work/continuity/many-mix.md)作耦合。尚未到临界点。
 
-[分量数和边界距离同时趋于无穷](work/continuity/many-component.md)时，在 $\beta_{\rm ord}(N)$ 或 $\beta_*(N)$，任意外自旋的固定内窗都在最大弦长的 $W_p$ 距离下趋近同一组 Haar 随机转动的向量，$1\le p<\infty$。其 Gram 矩阵是三维单位对角的无质量格林核。两个极限不要求相对速率。关键是[无限矩阵唯一性](work/continuity/many-component.md#二无平移假设的无限矩阵唯一性)，允许矩阵有负项。[球面分部积分的定量版本](work/continuity/score.md)给出任意外自旋在边界距离 $R$ 处的固定窗 $W_2$ 直径上界 $C_A(N^{-1/6}+(\log(2R)/R)^{1/4})$。该结论没有给出固定有限 $N$ 的唯一性。
+[分量数和边界距离同时趋于无穷](work/continuity/many-component.md)时，在 $\beta_{\rm ord}(N)$ 或 $\beta_*(N)$，任意外自旋的固定内窗都在最大弦长的 $W_p$ 距离下趋近同一组 Haar 随机转动的向量，$1\le p<\infty$。其 Gram 矩阵是三维单位对角的无质量格林核。两个极限不要求相对速率。关键是[无限矩阵唯一性](work/continuity/many-component.md#二无平移假设的无限矩阵唯一性)，允许矩阵有负项。[球面分部积分](work/continuity/score.md)与[一列核的调和试验](work/continuity/many-column.md)给出任意外自旋在边界距离 $r$ 处的固定窗 $W_2$ 直径上界 $C_A(N^{-1/5}+r^{-1/2})$。该结论没有给出固定有限 $N$ 的唯一性。
+
+[同时增大的临界场](work/continuity/many-field.md)以 $\sqrt{N}R^{-5/2}$ 乘自旋和。观察尺度 $R\to\infty,\ R=o(\sqrt N)$，普通自由盒半径 $L/R\to\infty$，则任意固定个分量沿全列趋于独立的无质量高斯自由场，含 Schwartz 强对偶和混合矩。相同结论适用于上述两个端点的平移不变态。任意外自旋版本要取共同 Haar 转动并将尺度限于 $o(N^{2/5})$。固定有限 $N$ 的临界非高斯性仍开。
 
 [单点传播](work/switch/period.md)和[零场星边判据](work/switch/hub.md)把两个问题分别化为同一类检验。在原点与固定厚度平板的有限多个点之间加任意弱的正耦合，比较原点两条镜像近邻键的能量差。对普通自由盒只比较它与周期态，对全体 Gibbs 态还要在任意确定性外自旋下一致比较。
 
