@@ -4,7 +4,7 @@
 
 研究稿，尚待复核。最近邻三维 XY 采用零场自由态。$\beta_\chi$ 是自由磁化率首次发散点，$\beta_m$ 是固定角磁化阈值。两个端点均有[非零 Wightman 重构子列](work/os/field.md)。[双流换向](work/continuity/current.md)给出 $m^+(\beta_m)=0$，[有序区的延伸](work/continuity/order.md)给出全温度的[平移不变态分类](work/continuity/state.md)。尚未由此证明两阈值相同。
 
-[镜面折叠](work/sector/fold.md)现已给出 XY 的反射差分下界。对 $\beta_\chi\le\beta\le\beta_m$，[尺度推论](work/os/reflection.md)有 $X_R/R^{4/3}\to\infty$、$B_R\ge c\log R$，并有同一列尺度使 $X_r/X_R\le C(r/R)^{3/2}$ 对所有 $1\le r\le R$ 成立。还要把指数严格推过 $3/2$ 并去掉子列限制。
+[镜面折叠](work/sector/fold.md)现已给出 XY 的反射差分下界。对 $\beta_\chi\le\beta\le\beta_m$，[保留首次失败后的远腿](work/xy-threshold/mirror.md)给出 $nG(ne_1)\sum_{k\le n} kG(ke_1)\to\infty$，从而 $X_R/R^{4/3}\to\infty$、$B_R/\log R\to\infty$。另有[同一列尺度](work/os/reflection.md)使 $X_r/X_R\le C(r/R)^{3/2}$ 对所有 $1\le r\le R$ 成立。还要把指数严格推过 $3/2$ 并去掉子列限制。
 
 [两流解耦](work/continuity/decouple.md)配合[镜像质量层](work/infrared/barrier.md)证明[零动量刚度为正当且仅当自发磁化为正](work/continuity/onset.md)。在 $\beta_\chi$ 与 $\beta_m$ 均有 $\mathcal T_R=o(R)$、$\operatorname{Var}W_n=o(n)$。还需要将次线性加强为有界。
 

@@ -21,6 +21,8 @@ $$
 
 三个较早的检验仍有别的用途。[三次磁读数](star.md)给单边三次项显式系数和未归一化的体积平方根误差。[混合远端](exception.md)在温度几乎处处还给 $O(|x|^{-2+\epsilon})$ 的定量余项，改进了[平方可和](rank.md)的速率。[分离能量与场强检验](record.md)给两套充分条件。后一文讨论的磁投影失败分支已由极分离壳的证明排除，不能反推其充分条件。
 
+[最后离盒切口](../embedding/association/last-exit.md)表明，普通单臂所造成的削弱使每个固定点的剩余远腿系数几乎必然为零。因而[单臂访问概率的平方和](../embedding/association/arm-square.md)发散。由[仅要求平均平移比的链端定理](average.md)，可在[镜面下界](mirror.md)中保留这个小量，得到 $nG(ne_1)\sum_{k\le n}kG(ke_1)\to\infty$ 和 $B_R/\log R\to\infty$。
+
 ## 对中间温区的限制
 
 [混合场的一束线](field.md)推出 $\beta<\beta_m$ 时 $M(h)=o(h^{1/5}/\log^{2/5}(1/h))$。[两组供体](donor.md)和[有限键增强](support.md)给出假设温区内场增量的可和性，[联合极限末节](coherence.md#对增压估计的改进)在零融合分支还有额外的小量。
