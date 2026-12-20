@@ -50,7 +50,7 @@
 
 若非参考极端态的局部折叠交比满足上述下界，[一条无穷迹以外的比较](work/embedding/association/ray-cover.md)把它的单轴振幅及开边在同一耦合中逐点、逐边压到一份对参考态绝对连续的记录之下，例外仅在这条迹上。实际的正号和负号无穷开路均须无限多次访问这条迹，尚未由此排除共存。[同一环境中的两条独立开迹](work/embedding/association/intersection.md)具有[无穷多个公共路段](work/embedding/association/splice.md)，[两色似然的乘积](work/embedding/association/evidence.md)还约束了在实际开边上读出的两个后验。
 
-[无色配对图的逐事件比较](work/embedding/association/aligned.md)把这一分支转到普通全对齐盒。[不同轴的有序投影](work/embedding/association/tensor.md)配合[二次谐波](work/embedding/association/harmonic-readout.md)，迫使给定全部无向直线的共同正交轨道后，原点纵向均值的一阶绝对矩与对齐磁化之比沿子列趋于无穷。[较强的二阶矩判据](work/embedding/association/director.md)还需有限盒中的实际符号磁化下界。一般图上的[双真空比较](work/embedding/association/two-vacuum.md)有反例。
+[无色配对图的逐事件比较](work/embedding/association/aligned.md)把这一分支转到普通全对齐盒。[不同轴的有序投影](work/embedding/association/tensor.md)配合[二次谐波](work/embedding/association/harmonic-readout.md)，迫使给定全部无向直线的共同正交轨道后，原点纵向均值的一阶绝对矩与对齐磁化之比沿子列趋于无穷。[较强的二阶矩判据](work/embedding/association/director.md)还需有限盒中的实际符号磁化下界。[中间窗比较](work/embedding/association/wired.md)可将这一步换成二端读数。若强二阶矩下界成立，还会迫使[投影后验的角变差](work/embedding/association/angular-cost.md)无界，可进一步只检验[振幅交叉导数](work/embedding/association/field-derivative.md)。一般图上的[双真空比较](work/embedding/association/two-vacuum.md)有反例。
 
 [任意有限分量数的单轴重构](work/embedding/association/projection.md)可去掉随机转动。甚至只在[固定厚度的一个平板](work/continuity/cap.md)内报告同一根轴的投影平方，每点只在任一预定的正测度纬带内报告数值，也足以识别临界态。尚待比较这份记录本身。在[有限字母的逐点观测](work/ising-ii/random.md)下，给定记录后的边界影响按距离指数衰减，尚待控制记录律本身。
 
