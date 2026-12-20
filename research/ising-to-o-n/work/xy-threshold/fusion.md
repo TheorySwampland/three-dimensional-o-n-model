@@ -1,5 +1,7 @@
 # 单臂访问的极限系数与二荷分支
 
+[固定点二荷融合定理](zero.md)现已证明 $\kappa=0$。下文包含反证所需的正分支条件推导。
+
 取三维最近邻零场铁磁 XY 的自由立方盒极限，固定 $\beta_\chi\le\beta\le\beta_m$。沿用[一荷秩一](separation.md)的记号，$G(x)=c(0-x)$，$X_R=\sum_{Q_R}G$，$|x|=|x|_\infty$。另记
 $$
  K(x)=c(2\delta_0-2\delta_x),\qquad k(R)=K(Re_1),\qquad

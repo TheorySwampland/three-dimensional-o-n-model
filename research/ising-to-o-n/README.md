@@ -78,7 +78,7 @@
 
 ## 临界刚度与非高斯性
 
-在 $\beta_\chi\le\beta\le\beta_m$，令 $\kappa$ 为从原点出发的普通单臂在远点 $x$ 的访问概率除以 $G(x)$ 的极限。若 $\kappa>0$，则[同尺度两枚远腿的平均饱和](work/embedding/association/ordered-time.md)与[二荷比较](work/xy-threshold/third.md)给出 $G(x)=|x|^{-1+o(1)}$、$K(x)=|x|^{-2+o(1)}$。在 $\beta_\chi$，结合[二荷增长判据](work/large-charge/chargecriterion.md)得到非高斯重构子列。因此四点全为 Wick 的反设只能落在 $\kappa=0$ 分支，仍需控制在分离窗口中看到的四阶亏损。
+**三维 XY 的固定点二荷融合。** 对全部 $\beta_\chi\le\beta\le\beta_m$，[二荷融合系数为零](work/xy-threshold/zero.md)。普通单臂访问远点的概率是 $o(G(x))$，并且 $K(x)=o(G(x)^2)$。证明用[无向切口](work/embedding/association/undirected-cut.md)和[两个时刻的切链](work/embedding/association/ordered-time.md)，使正融合反设下的二荷读数在同一批尺度上满足[不相容的两条界](work/xy-threshold/third.md)。因此 $(\beta_\chi-s)\chi(s)\to\infty$ 且 $M_{\beta_\chi}(h)^3/h\to\infty$。固定点融合的消失仍允许荷二二点和有幂次增长。尚未排除所有四点极限均为 Wick 的情形。
 
 在 $\beta_\chi$ 的 XY 自由态，[普通二点越过有界端点](work/large-charge/strictendpoint.md)给 $\limsup_R R^{3/2}G(0,Re_1)=\infty$。结合[从普通二点传到荷二](work/large-charge/outerleg.md)，若有双边纯幂比较就得到非高斯重构子列。由[双对数幂下界](work/large-charge/loglog.md)，到半径 $N$ 前的最大值至少是 $(\log\log N)^\epsilon$ 的固定倍。再由[四点行列式](work/large-charge/conedrop.md)，若 $\limsup\log X_R/\log R>5/3$，也有非高斯重构子列。尚未无条件排除缓变修正。
 
