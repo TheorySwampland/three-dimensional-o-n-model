@@ -2,6 +2,8 @@
 
 取整数 $N=2\alpha\ge2$。本页证明[谱余项条件 (6)](../infrared/spectral-residue.md#一个充分的谱条件)在两个操作下保持，即取独立直和及加入一份公共高斯。因此对任意有限层次树的协方差、与根相配的窗口，可以同时证明全部谱余项前缀半正定、[首根切向比较](orthogonal.md)和[有符号径向四点界](../infrared/radial-sign.md)。单一公共因子的情形另见[独立叶点积分](../infrared/star-positive.md)。
 
+全部图上若有第一前缀的半正定性，便有[有符号混合比较](leaf.md)。在 $N=2$ 这与[有限环反例](cubic/xy-cycle.md)矛盾。本页证明的保持性本身只需初图满足前缀条件。
+
 ## 记号及条件
 
 沿用[一阶极点](../infrared/spectral-residue.md#一阶极点)。设 $A$ 为 $n$ 阶实对称正定逆 $M$ 矩阵，$A^{-1}\mathbf1\ge0$。矩阵 $X$ 的 $N$ 列独立，都是协方差 $A$ 的中心高斯。对 $y\in\mathbb R^N$ 及 $z=|y|^2/2$，置

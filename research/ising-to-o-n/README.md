@@ -6,7 +6,7 @@
 
 [镜面折叠](work/sector/fold.md)现已给出 XY 的反射差分下界。对 $\beta_\chi\le\beta\le\beta_m$，[保留首次失败后的远腿](work/xy-threshold/mirror.md)给出 $nG(ne_1)\sum_{k\le n} kG(ke_1)\to\infty$，从而 $X_R/R^{4/3}\to\infty$、$B_R/\log R\to\infty$。另有[同一列尺度](work/os/reflection.md)使 $X_r/X_R\le C(r/R)^{3/2}$ 对所有 $1\le r\le R$ 成立。还要把指数严格推过 $3/2$ 并去掉子列限制。
 
-[任意固定阶的普通端](work/xy-threshold/order.md)在上述闭温带有局部相对极限。最小端距 $r\to\infty$、直径 $\le r^d$，$d$ 固定时，把各个普通端换成同总荷的固定模板，原磁矩只须乘各模板的一荷系数之积，误差相对于原磁矩趋零。[平移比和空窗](work/xy-threshold/power-window.md)有幂次误差。对[四腿](work/xy-threshold/dormant/four.md)，固定模板结论不要求直径上界。这些读数没有把分母换成 Wick 和。
+[任意固定阶的普通端](work/xy-threshold/order.md)在上述闭温带有局部相对极限。最小端距 $r\to\infty$、直径至多 $\exp(r^\omega)$，$\omega>0$ 依赖阶数且足够小时，把各个普通端换成同总荷的固定模板，原磁矩只须乘各模板的一荷系数之积，误差相对于原磁矩趋零。[平移比和空窗](work/xy-threshold/power-window.md)有幂次误差。对[四腿](work/xy-threshold/dormant/four.md)，固定模板结论不要求直径上界。这些读数没有把分母换成 Wick 和。
 
 [自适应 Wick 泛函](work/embedding/association/probe-wick.md)给出[单流触面估计](work/embedding/association/probe-root.md)。任意有限零场铁磁 XY 反射图上，普通根闭迹触及公共镜面的概率平方不超过根与镜像的二荷关联。证明对任意实平面场直接比较协方差算子范数和不使用外场腿的单路质量。结合[固定点融合系数](work/xy-threshold/zero.md)，在上述整个温度区间，距镜面 $r$ 处的普通根闭迹触面概率为 $o(G(2r e_1))$。这个上界不排除固定正窗的高斯极限。
 
@@ -14,7 +14,7 @@
 
 **任意有限 $N\ge2$ 的 Lee–Yang 定理。** [波算子闭包](work/continuity/cone-heat.md)用实根簇在首次碰撞时的平方偏差控制齐次多项式的演化。应用于[球面单点积分](work/continuity/cone-source.md)，在任意有限图上，只要第一坐标的边强不小于其余作用矩阵的算子范数，就有 $\operatorname{Re}h_{i1}>|\operatorname{Im}h_{i,\perp}|$ 的多变量无零区。还有两种独立平面荷源的实稳定多项式逼近及允许定向权的版本。另有[四分量的高斯行列式表示](work/dimer-hit/complex.md)。未由此得到任意两键的正关联。
 
-在[充分弱耦合](work/dimer-hit/direct.md)下，任意固定顶点数及 $N\ge1$ 都有两键协方差的锐夹逼。用[割点拼接](work/dimer-hit/glue.md)可以接任意强度的桥。另有[平方重权高斯树](work/dimer-hit/tree-heat.md)上两个非负源与任意有符号测试的混合四阶界。这些结果的耦合或图形限制仍然存在。
+在[充分弱耦合](work/dimer-hit/direct.md)下，任意固定顶点数及 $N\ge1$ 都有两键协方差的锐夹逼。用[割点拼接](work/dimer-hit/glue.md)可以接任意强度的桥。另有[平方重权高斯树](work/dimer-hit/tree-heat.md)上两个非负源与任意有符号测试的混合四阶界。[十二点环](work/dimer-hit/cubic/xy-cycle.md)已否定混号方向的全图推广，即使 $N=2$ 也是如此。这个反例没有否定真正的两键正关联。[热核图的边时间](work/dimer-hit/metric.md)给出一个等价判据。
 
 **任意有限 $N\ge2$ 的严格电荷凸性。** 对非空有限连通截面、每条纵边耦合正且层间重复的零场球面柱，[整数荷扇区能量](work/continuity/charge-face.md)满足 $E_{j-1}+E_{j+1}>2E_j$。从三分量起，可在第三轴乘四个独立的[仿射因子](work/longitudinal-zero/symbol.md)，用等号所迫的四点相消与首态聚簇矛盾。[定量版](work/continuity/charge-quantitative.md)根据下一档曲率、当前扇区内谱隙和一次跃迁振幅，给出了当前曲率的下界，未给截面增长时的一致下界。
 
@@ -88,7 +88,7 @@
 
 更强的[远处壳层公式](work/lee/mass.md#单层隔离和任意内区)用一层删除加壳外额外削弱，恢复任意零场可逼近态与 $\pi$ 的整格总变差。若不同，必有[二点和的超线性增长](work/embedding/association/damping.md#任意零场可逼近态的交叉行和)。直接的自由盒判据还有[相邻层的单点后验](work/switch/propagate.md)。[半步相对熵](work/switch/fold.md)已控制中央厚块的累计损失，仍可能集中在指定位置。用[共同参考臂](work/switch/compare.md)可以在单条接缝把局部反对称偏差归到两个有向相对熵。[中央接缝](work/switch/seam.md)把固定大小的反对称读数超过阈值的位置数压到 $O(\log^2 L)$。[正转移核反例](work/continuity/excursion.md)说明，仅有逐核支配和半步正性时，即使 $q_L/L\le2\log L-K$，也可能出现单个中央异常。[分数步端向量](work/ising-iii/fine.md)给出另一组仅需 $O(\log L)$ 个检验的条件。若中心异常，[中间场下的守恒流](work/ising-ii/prism/mass.md)必须有超过对数的能量损失，另有[确定的齐次中场检验](work/ising-ii/prism/uniform.md)，要求按弱响应加权后的开迹平均长度仍是 $o(n^2)$。同一障碍还有一个[球面输运版本](work/infrared/hodge.md)。两个方向的瞬时速率平方之和相对有限转角的距离平方必须发散。用[径向积分构造速度](work/infrared/velocity.md)，其二次代价要求两条同终点路径在增长的终点球外仍有相邻或相交。另可用[折叠角流](work/infrared/sharpness/angle.md)直接保留跨截面的二阶矩。[截面三角矩阵](work/infrared/sharpness/triangle.md)给出一个对数增益和逐尺度的一阶矩条件。
 
-若中心异常，[真实层输运](work/center-kernel/rigid.md)说明任意耦合在一段长度至少 $cL$ 的远带上都须付出至少 $cL\log L$ 的期望平方距离。[端角响应的精确变分式](work/longitudinal-zero/variational.md)将带场的单样本估计变成四项非负代价的上界。[逐次删边的试验速度](work/center-plane/sign-speed.md)消去了最后一项，还需估计速度及其导数的二阶矩。
+若中心异常，[真实层输运](work/center-kernel/rigid.md)说明任意耦合在一段长度至少 $cL$ 的远带上都须付出至少 $cL\log L$ 的期望平方距离。[只读一臂](work/center-kernel/gap.md)的估计还在同一张柱上比较相隔 $k$ 步的相邻层之和，给出 $k(R_{k/2}-V_0)$ 量级的输运下界。[端角响应的精确变分式](work/longitudinal-zero/variational.md)将带场的单样本估计变成四项非负代价的上界。[逐次删边的试验速度](work/center-plane/sign-speed.md)消去了最后一项，还需估计速度及其导数的二阶矩。
 
 对 $N\ge5$ 的自由柱，[单侧荷源与端场锁定](work/center-plane/lock.md)和[截面净流](work/center-plane/current.md)已将固定中心的一个充分条件压到[两端共同的荷损失 (4)](work/center-plane/one-end.md#剩余量的符号)。单端误差已降至横截面积除以距离。[单端切面](work/center-plane/cut-charge.md)还可只看一端有负荷时的远带增压与切面反向重叠。后者由[条件圆周增边](work/center-plane/radial-cut.md)控制。用[四维半径](work/infrared/four-radius.md)代替远带时，[菱形反例](work/infrared/sharpness/diamond.md)在充分大的固定 $\beta$ 推翻了扩大半柱后的逐点单调性，临界温度的情形未决。
 
