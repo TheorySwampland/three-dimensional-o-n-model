@@ -129,3 +129,22 @@ $$
     \|S_R(F;f)\|_p\le C_{D,p}\|F\|_p\sup_y(1+|y|)^5|f(y)|.
 $$
 由[联合二阶定理](local-wave.md)已经有全尺度强对偶依律收敛。有界读数的各阶混合矩由更高阶界一致可积。若只有 $k$ 阶矩，对各读数先截断，再用上式在 $p=k$ 时的界与 Hölder 一致消去截断误差。也可直接用 $F-\gamma_D F$ 在 $L^k$ 的涂抹误差趋零，将全部问题转给有界的 $\gamma_D F$。这证明开头的定理。
+
+## 有序态的系数
+
+取 $2\le N<\infty$ 和上文的任意平移遍历态，设磁化为 $me_X$，$m>0$。选定正交单位横轴 $Y_1,\ldots,Y_{N-1}$。对任意实局部 $L^2$ 读数 $F$ 记
+$$
+ d_a(F)=\left.\frac{d}{dt}\right|_{t=0}\nu(F(e^{tD_a}s)),
+                 \qquad D_a X=-Y_a,\quad D_a Y_a=X .
+$$
+导数作用于同一有限窗的光滑边缘密度，见[均值的转动导数](observable.md)。结合[高分量有限窗定理](../longitudinal-zero/local.md)与[二至四分量有限窗定理](../longitudinal-zero/low.md)，开头的极限系数完全确定为
+$$
+             A(F,H)=\frac{a_T}{m^2}\sum_{a=1}^{N-1}d_a(F)d_a(H),
+                      \qquad m^2\le\beta a_T\le 1.                    \tag{8}
+$$
+特别地，对 $2\le p<\infty$ 且 $F\in L^p$，有
+$$
+        \left\|S_R(F;f)-\frac1m\sum_a d_a(F)S_R(Y_a;f)\right\|_p
+                         \longrightarrow0 .
+$$
+确实二阶结论由这两篇给出。先对有界读数用 (1) 在任意更高阶的界插值，再以截断处理一般 $L^p$ 读数。故在同一组自旋的 $N-1$ 个自由场之外，没有其它由固定有限窗产生的此阶涨落。最近邻点积、任意固定形状的局部能量多项式等旋转不变读数均有零极限。更小量级的涨落没有由此确定。
