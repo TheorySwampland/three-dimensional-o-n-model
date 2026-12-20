@@ -58,7 +58,7 @@ $L(t)=\langle e^{t p\cdot z+q\cdot\bar z}\rangle$
 
 ## 分离密度和插入链
 
-格点的[滑动比较](../infrared/sharpness/extension.md)给
+格点的[反射一步差分](envelope.md)和[滑动比较](../infrared/sharpness/extension.md)分别给
 $g(x)\le C X_l/l^3$，$l=|x|_\infty\ge1$，以及 $X_l/l^2\le C X_n/n^2$ 当 $l\ge n$。短距用 $X_l\le X_n$。于是单分量二点在 $x\ne y$ 上有 Lebesgue 密度上界
 $$
                   C(|x-y|^{-3}+|x-y|^{-1}).                           \tag{4}
