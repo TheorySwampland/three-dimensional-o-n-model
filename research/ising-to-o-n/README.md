@@ -40,13 +40,13 @@
 
 另一目标是普通零场自由立方盒固定原点、全部整数半径的极限。[多标号球面回路](work/continuity/return.md)把它等价地化成有限支撑顶点削弱的配分比单侧界 (2)。$N\ge5$ 时，[分块半径](work/ising-ii/quartet.md)可把与平移不变态的整格总变差精确保留到每点 $\lceil N/4\rceil-1$ 个实数上，也可用同样个数的[非负整数](work/embedding/association/count.md)。若走[自由端配分](work/ising-ii/center.md)，把 $O(L\log^2 L)$ 改成 $o(L\log L)$ 即足够。[两键正关联的等价问题](work/continuity/permanent.md)另给一条有限矩阵路线，在[树宽至多二](work/continuity/series.md)时已由[球面卷积](work/continuity/convolution.md)证明。
 
-若自由盒固定中心有异态，则在有限削弱后给一个点连出一组微弱的远程边，必有[两条共端点键出现定量负关联](work/switch/spoke.md)。排除这种情形的一条充分路线是证明[全部标记高斯矩阵上的共端点不等式](work/continuity/trace.md#只要共端点时)。[精确计算](work/continuity/trace.md#五个公共指标)处理了至多五个公共指标，球面极限需要标记数趋于无穷。任意阶的[路径端点公式](work/continuity/terminal.md)给出一组行和与行平方范数条件下的解析证明。[沿固定射线的最大值原理](work/switch/ray.md)还可处理一类多层增边图。
+若自由盒固定中心有异态，则在有限削弱后给一个点连出一组微弱的远程边，必有[两条共端点键出现定量负关联](work/switch/spoke.md)。排除这种情形的一条充分路线是证明[全部标记高斯矩阵上的共端点不等式](work/continuity/trace.md#只要共端点时)。[精确计算](work/continuity/trace.md#五个公共指标)处理了至多五个公共指标，球面极限需要标记数趋于无穷。任意阶的[路径端点公式](work/continuity/terminal.md)给出一组行和与行平方范数条件下的解析证明。有限图另可处理[两条跨割键](work/dimer-hit/bridge-index.md)、[一条任意强度测量键和小总余场](work/dimer-hit/anchor.md)及[顶点数固定、分量数充分大](work/dimer-hit/cubic/uniform.md)的任意非负耦合。双副本的[局部换线公式](work/dimer-hit/contact.md)给出各阶接触系数，但[固定和差线路后](work/dimer-hit/turn.md)已有严格负项。[沿固定射线的最大值原理](work/switch/ray.md)还可处理一类多层增边图。
 
 对 $N\ge4$，在固定温度 $m_*=0$ 时，若内盒有趋零的非负同向场且 $\liminf Lh_L>0$，则[两层切口估计](work/switch/wall.md#强度只需任意固定倍的逆边长)给固定中心选择 $\pi$。也可在[单个切口的稀疏网](work/switch/membrane.md)上加场。回到零场，若原自由盒中心有异态，在固定削弱后必有一列 $k_L\to\infty$、$k_L=o(L^2)$，从指定远壳均匀无放回选 $k_L$ 条等强星边再加一条，某固定近邻键的[平均下降量](work/switch/mask.md#均匀抽取固定个数)乘 $L^2$ 趋于无穷。另有[齐次均场扰动](work/switch/uniform.md)下两条不相交真键的负协方差条件。
 
 用[有序辅助盒和等强路径](work/switch/bridge.md)可把反例放到同一强度 $\beta$ 的某个固定维数整数格子图上，两键任意远且负量一致离零。若另取任一三维有序强度 $B$，则所有有限图上的两键非负性等价于[四维固定厚度的诱导子图](work/continuity/stack.md)上远隔竖键的协方差负部一致趋零，所有边都用 $B$。这两个条件尚未排除负相关。
 
-更强的[远处壳层公式](work/lee/mass.md#单层隔离和任意内区)用一层删除加壳外额外削弱，恢复任意零场可逼近态与 $\pi$ 的整格总变差。若不同，必有[二点和的超线性增长](work/embedding/association/damping.md#任意零场可逼近态的交叉行和)。直接的自由盒判据还有[相邻层的单点后验](work/switch/propagate.md)。[半步相对熵](work/switch/fold.md)已控制中央厚块的累计损失，仍可能集中在指定位置。用[共同参考臂](work/switch/compare.md)可以在单条接缝把局部反对称偏差归到两个有向相对熵。[中央接缝](work/switch/seam.md)把固定大小的反对称读数超过阈值的位置数压到 $O(\log^2 L)$。[正转移核反例](work/continuity/excursion.md)说明，仅有逐核支配和半步正性时，即使 $q_L/L\le2\log L-K$，也可能出现单个中央异常。[分数步端向量](work/ising-iii/fine.md)给出另一组仅需 $O(\log L)$ 个检验的条件。
+更强的[远处壳层公式](work/lee/mass.md#单层隔离和任意内区)用一层删除加壳外额外削弱，恢复任意零场可逼近态与 $\pi$ 的整格总变差。若不同，必有[二点和的超线性增长](work/embedding/association/damping.md#任意零场可逼近态的交叉行和)。直接的自由盒判据还有[相邻层的单点后验](work/switch/propagate.md)。[半步相对熵](work/switch/fold.md)已控制中央厚块的累计损失，仍可能集中在指定位置。用[共同参考臂](work/switch/compare.md)可以在单条接缝把局部反对称偏差归到两个有向相对熵。[中央接缝](work/switch/seam.md)把固定大小的反对称读数超过阈值的位置数压到 $O(\log^2 L)$。[正转移核反例](work/continuity/excursion.md)说明，仅有逐核支配和半步正性时，即使 $q_L/L\le2\log L-K$，也可能出现单个中央异常。[分数步端向量](work/ising-iii/fine.md)给出另一组仅需 $O(\log L)$ 个检验的条件。若中心异常，[中间场下的守恒流](work/ising-ii/prism/mass.md)必须有超过对数的能量损失，另有[确定的齐次中场检验](work/ising-ii/prism/uniform.md)，要求按弱响应加权后的开迹平均长度仍是 $o(n^2)$。
 
 ## 临界刚度与非高斯性
 
