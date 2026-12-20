@@ -12,11 +12,13 @@
 
 在[周期磁化率端点](work/continuity/endpoint.md) $\beta_*$ 与[体磁化起点](work/continuity/boundary.md) $\beta_{\rm ord}$，均可固定温度、取偶周期立方体。无限体积极限是唯一平移不变 Gibbs 态且为纯态，方差归一磁场具有非零 Wightman 重构子列。[两种荷源和斜镜反射](work/os/angular.md)给多分量场的分离旋转，[接触配对](work/os/contact.md)在任意收敛网格上延拓到所有联合矩，三阶及以上连通矩无对角质量。普通自由盒在 $N\le4$ 时也有[同一深内点极限](work/ising-ii/positive.md)，一般 $N$ 可[选择趋近中心的观测点](work/os/vector/root.md)。尚未证明两端点相等。[四点刚性](work/dimer-hit/rigidity.md)把非高斯性化为一个正窗的严格四阶缺口。
 
+对于任意有限 $N\ge2$ 的零场偶周期极限，只要二点不可和，[多次切链和短弦计数](work/periodic-threshold/chord.md)给出 $X_r/r\to\infty$、$r^2g(r e_1)\to\infty$，并且 $\sum_{j\ge0}(2^j/X_{2^j})^{1+\epsilon}<\infty$ 对每个 $\epsilon>0$ 成立。两个端点各自满足此前提。
+
 [反射与拼接](work/continuity/glue.md)使每个平移遍历分量都是纯态。减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。二、三、四分量的有序平移遍历态恰有 $N-1$ 个[独立等振幅的横向自由场](work/continuity/transverse.md)。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
 
 [单分量的对应结论](work/continuity/scalar.md)另列已有 Ising 定理的输入。有序集恰为 $(\beta_{\rm ord},\infty)$ 在 $N=1,2$ 成立。一般 $N$ 已知该集开、含充分大的逆温度，仍须排除重入。[非负动量占据数](work/lee/momentum.md)把重入与一个混合协方差的区间积分发散联系起来。对 $N\ge5$，有序态的[严格纵横差](work/embedding/association/gap.md)给 $0\le a_L<a_T$，尚缺 $a_L=0$。两项都可以在[齐次零场周期格上用两窗检验](work/continuity/radius.md)。
 
-若有序态的 $a_L>0$，则纵向长波能从[任一横轴的局部平方乘积](work/embedding/association/projection.md#状态和长波)恢复，且在[单轴弱线性权](work/embedding/association/linear.md)下必有相距 $R$ 阶的两点出现 $-c/R$ 或更负的协方差。还需排除这种负相关。
+若有序态的 $a_L>0$，则纵向长波能从[任一横轴的局部平方乘积](work/embedding/association/projection.md#状态和长波)恢复，且在[单轴弱线性权](work/embedding/association/linear.md)下必有相距 $R$ 阶的两点出现 $-c/R$ 或更负的协方差。还需排除这种负相关。[双窗响应](work/longitudinal-zero/response.md)还给出三点不等式中若有纵向振幅则必须保留的平方项。
 
 对 $N\ge5$ 的有序平移遍历态和正交横轴 $Y,Z$，固定原点插入 $Y_0 Z_0$。[两条横向腿的极限](work/os/vector/ray.md)允许两个外点的涂抹尺度各自趋于无穷，核是 $\gamma G(x)G(z)$，其中 $G(x)=1/(4\pi |x|)$。由[无穷路的重配对](work/os/vector/splice.md)、[三点下界](work/os/vector/vertex.md)及[同点严格亏损](work/os/vector/deficit.md)，有 $0<\gamma<a_T^2$。两个内点重合，这与横向自旋本身的高斯极限相容。由[反射正性下的条件期望](work/os/vector/isolate.md)，给定全部自旋长波后，该二次场的条件均值恰为 $\gamma/a_T^2$ 倍的 Wick 乘积。[无限路径上的局部访问](work/os/vector/decorate.md)给出[横向长波空间的一维性](work/os/vector/one.md)，从而 $\gamma=a_T^2\nu(X_0^2-Y_0^2)/m^2$，其中 $X$ 沿磁化方向。
 
