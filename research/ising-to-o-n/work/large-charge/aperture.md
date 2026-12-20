@@ -29,7 +29,11 @@ $$
 $$
 把两硬端记作 $L_0,L_N$，令 $U_H,V_H$ 是 $[2R,4R]$ 和 $[N-4R,N-2R]$ 两条全截面等强场带。以 $F(u,v;z)$ 表示两组场相对虚角 $\mathrm i z$ 的对数配分增量。以下均不加周期侧边，除非特别说明。
 
-先有 $F(L_0,L_N;z)\ge 2 D P N A$。事实上[纪录的真实能量上界 (6)](../lee/spectrum.md)给出 $q\ge cT$ 满足 $E_q(R)\le C q/R$。在原横截面 $B_R$ 的长度 $N$ 柱中，记 $b_j(N)$ 为固定端配分的 Fourier 系数，$t_N$ 为零角曲率。[串接接线](bracket.md)给
+先有 $F(L_0,L_N;z)\ge 2 D P N A$。这里对所有纪录半径可统一取 $q=\lceil T\rceil$。具体地，[临界全尺度下界](../lee/series.md)给 $T\ge c_*>0$，对 $l=2R+2$，将长度 $l/2$ 的底面按半径 $\lfloor R/16\rfloor$ 分片，由[六面比较](rim.md)有 $t_{l/2}\le C T$。[双长度能量上界 (1) 的上界证明](bracket.md)给
+$$
+ E_q(R)\le q^2/(lT)+4\log(2)t_{l/2}/l\le C q/R .
+$$
+该上界只需 $t_l=T>0$，带 $t\ge1$ 的限制用于该文的另一侧。大纪录时也可直接用[纪录的真实能量上界 (6)](../lee/spectrum.md)选取 $q\asymp T$。在原横截面 $B_R$ 的长度 $N$ 柱中，记 $b_j(N)$ 为固定端配分的 Fourier 系数，$t_N$ 为零角曲率。[串接接线](bracket.md)给
 $$
  b_q(N)/b_0(N)\ge e^{-N E_q(R)},\qquad
  \log(Z_N(0)/b_0(N))\le 2\log(2)t_N .
