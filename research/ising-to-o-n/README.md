@@ -20,7 +20,7 @@
 
 对 $N\ge5$ 的有序平移遍历态和正交横轴 $Y,Z$，固定原点插入 $Y_0 Z_0$。[两条横向腿的极限](work/os/vector/ray.md)允许两个外点的涂抹尺度各自趋于无穷，核是 $\gamma G(x)G(z)$，其中 $G(x)=1/(4\pi |x|)$。由[无穷路的重配对](work/os/vector/splice.md)、[三点下界](work/os/vector/vertex.md)及[同点严格亏损](work/os/vector/deficit.md)，有 $0<\gamma<a_T^2$。两个内点重合，这与横向自旋本身的高斯极限相容。由[反射正性下的条件期望](work/os/vector/isolate.md)，给定全部自旋长波后，该二次场的条件均值恰为 $\gamma/a_T^2$ 倍的 Wick 乘积。[无限路径上的局部访问](work/os/vector/decorate.md)给出[横向长波空间的一维性](work/os/vector/one.md)，从而 $\gamma=a_T^2\nu(X_0^2-Y_0^2)/m^2$，其中 $X$ 沿磁化方向。
 
-对[所有有限 $N\ge2$](work/os/vector/low.md) 的有序平移遍历态，取任意有界可测局部读数 $F$，减去它在磁化方向稳定子下的共同旋转及反射平均 $PF$。[全部这类读数的长波](work/continuity/observable.md)都是同一组 $N-1$ 个横向自由场的线性组合，各系数是期望的旋转导数除以 $m$。沿所有实尺度有强 Schwartz 对偶联合依律收敛和混合矩收敛。尚未处理一般的 $PF-\nu F$。若 $N\ge5$ 有纵向振幅，则只看无色边重数的[纵向导数总变差](work/os/vector/measure.md)在半径 $r$ 必恰为 $\sqrt r$ 阶。
+对[所有有限 $N\ge2$](work/os/vector/low.md) 的有序平移遍历态，取任意有界可测局部读数 $F$，减去它在磁化方向稳定子下的共同旋转及反射平均 $PF$。[全部这类读数的长波](work/continuity/observable.md)都是同一组 $N-1$ 个横向自由场的线性组合，各系数是期望的旋转导数除以 $m$。沿所有实尺度有强 Schwartz 对偶联合依律收敛和混合矩收敛。尚未处理一般的 $PF-\nu F$。若 $N\ge5$ 有纵向振幅，则只看无色边重数的[纵向导数总变差](work/os/vector/measure.md)在半径 $r$ 必恰为 $\sqrt r$ 阶。只读一条[单标号磁化路径](work/os/vector/share.md)就有更弱的检验。路径上的纵向导数鞅 $M_n$ 满足[次线性二阶矩](work/os/vector/step.md) $\mathbb E M_n^2=o(n)$。由[加接有限闭路](work/os/vector/detour.md)，$a_L=0$ 当且仅当 $\sup_n\mathbb E|M_n|<\infty$。即使只控制其中一侧的均值也足够。
 
 ## 临界 Gibbs 态
 
