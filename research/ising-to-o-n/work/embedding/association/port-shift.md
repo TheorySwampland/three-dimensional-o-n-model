@@ -126,3 +126,45 @@ $$
 ## 任意局部源
 
 对有限支撑 $g$ 取 $h_{xy}=g_x-g_y$，(1) 给出 (2) 在 $f=Lg$ 上的结论。对 $d\ge3$ 的一般有限支撑 $f$，按[任意平移态的格林核逼近](../../continuity/ergodic.md#一任何平移不变态的高斯支配)，取 $P=I-L/(4d)$ 和 $f_n=(1-P^n)f$。$f_n$ 是有限支撑向量的 $L$ 像，按联合平移谱定理，左侧指数中的线性统计量在 $L^2$ 下趋向 $\sum_x f_x\cdot(s_x-m)$。$\sum_x|f_{n,x}|\le2\sum_x|f_x|$ 给出指数的一致有界性，而右侧按 Fourier 积分支配收敛。这就得到 (2)。
+
+## 三维有序态的严格振幅界
+
+取 $d=3$，零单点势，整数 $N\ge2$，任意 $0<\beta<\infty$ 和磁化 $m e$ 满足 $m>0$ 的任意平移遍历 Gibbs 态 $\nu$。取单位 $b\perp e$，以 $B$ 表示该平面内 $Be=b,\ Bb=-e$、其余方向为零的生成元。记
+$$
+   d_B=\nu[(Bs_0)\cdot(Bs_{\mathbf e_1})],\qquad
+   c_N=e^{-12\beta}/N .
+$$
+由[平移遍历态的分类](../../continuity/sphere.md)及晶格对称性，$d_B$ 与所取坐标键无关。按[有序场归一化](../../longitudinal-zero/proof.md#定理)，实尺度 $R\to\infty$ 下，$\Psi_R(g)=R^{-5/2}\sum_x g(x/R)(s_x-me)$ 的极限二点核为
+$a_T(I-ee^{\mathsf T})/(4\pi |x-y|)$。则
+$$
+ \boxed{\qquad
+     m^2<\frac{m^2}{d_B}
+           <\frac{m^2}{d_B-2\beta c_N^2}
+           \ \le\ \beta a_T\ \le\ 1-2\beta\delta<1 .
+ \qquad}                                                            \tag{7}
+$$
+上界的 $\delta$ 就是 (1) 的常数，取 $U=0$。下界没有用到 (1)。
+
+取非零实 $f\in C_c^\infty(\mathbb R^3)$，$f_x=f(x/R)$，$g=-\Delta f$。在 (1) 中取 $h_{xy}=uR^{-1/2}(f_x-f_y)b$ 并在 $u=0$ 求二阶导，得到
+$$
+ \operatorname{Var}_\nu\left(R^{-1/2}\sum_x (Lf_\cdot)_x\, b\cdot s_x\right)
+       \le (\beta^{-1}-2\delta)R^{-1}\sum_{xy}(f_x-f_y)^2 .
+$$
+求和中每条无向键计一次。格点读数与 $b\cdot\Psi_R(g)$ 的差为 $O(R^{-3/2})$，由二阶中心差分的四阶余项和 $|s_x|=1$ 可得。左侧趋于 $a_T\int|\nabla f|^2$，右侧的格点能量趋于 $\int|\nabla f|^2$，即得上界。
+
+下界从[格点 Ward 恒等式](../../continuity/ergodic.md#五格点-ward-下界)再扣除一项条件方差。写 $\mathcal O$ 为奇子格的全部自旋，负对数权在旋转 $R^{-1/2} f_x B$ 下的变分为
+$$
+    D_R=\frac{\beta}{\sqrt R}\sum_{x\ {\rm 偶}}
+                 s_x\cdot B\sum_{y\sim x}(f_x-f_y)s_y .
+$$
+给定任一子格，另一个子格的自旋独立，每点协方差矩阵至少为 $c_N I$。确实单点密度相对球面均匀律至少为 $e^{-12\beta}$，对减去任意实常数后的平方积分即可。先固定奇子格并在偶点取条件方差，再对每个邻点和使用给定偶子格后的独立性，得到
+$$
+ \begin{aligned}
+ \mathbb E_\nu\operatorname{Var}(D_R\mid\mathcal O)
+ &\ge \frac{\beta^2 c_N}{R}\sum_{x\ {\rm 偶}}
+       \mathbb E_\nu\left|B\sum_{y\sim x}(f_x-f_y)s_y\right|^2\\
+ &\ge\frac{2\beta^2c_N^2}{R}\sum_{xy}(f_x-f_y)^2,
+ \end{aligned}
+$$
+其中 $\operatorname{Tr}(B^{\mathsf T}B)=2$。另一方面，$\mathbb E_\nu\operatorname{Var}(b\cdot\Psi_R(g)\mid\mathcal O)=O(R^{-2})$，且 $\nu[D_R^2]=\beta d_B R^{-1}\sum_{xy}(f_x-f_y)^2$。因此将 $D_R$ 换成 $\mathbb E_\nu[D_R\mid\mathcal O]$ 后，它和 $b\cdot\Psi_R(g)$ 的内积仍趋于 $m\int|\nabla f|^2$。条件投影后的 Cauchy–Schwarz 给
+$m^2\le(\beta d_B-2\beta^2c_N^2)a_T$，特别保证分母严格正。由有限能量有 $d_B<1$，这完成 (7)。
