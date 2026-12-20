@@ -6,6 +6,8 @@
 
 [镜面折叠](work/sector/fold.md)现已给出 XY 的反射差分下界。对 $\beta_\chi\le\beta\le\beta_m$，[保留首次失败后的远腿](work/xy-threshold/mirror.md)给出 $nG(ne_1)\sum_{k\le n} kG(ke_1)\to\infty$，从而 $X_R/R^{4/3}\to\infty$、$B_R/\log R\to\infty$。另有[同一列尺度](work/os/reflection.md)使 $X_r/X_R\le C(r/R)^{3/2}$ 对所有 $1\le r\le R$ 成立。还要把指数严格推过 $3/2$ 并去掉子列限制。
 
+[自适应 Wick 泛函](work/embedding/association/probe-wick.md)给出[单流触面估计](work/embedding/association/probe-root.md)。任意有限零场铁磁 XY 反射图上，普通根闭迹触及公共镜面的概率平方不超过根与镜像的二荷关联。证明对任意实平面场直接比较协方差算子范数和不使用外场腿的单路质量。结合[固定点融合系数](work/xy-threshold/zero.md)，在上述整个温度区间，距镜面 $r$ 处的普通根闭迹触面概率为 $o(G(2r e_1))$。这个上界不排除固定正窗的高斯极限。
+
 [两流解耦](work/continuity/decouple.md)配合[镜像质量层](work/infrared/barrier.md)证明[零动量刚度为正当且仅当自发磁化为正](work/continuity/onset.md)。在 $\beta_\chi$ 与 $\beta_m$ 均有 $\mathcal T_R=o(R)$、$\operatorname{Var}W_n=o(n)$。还需要将次线性加强为有界。
 
 **任意有限 $N\ge2$ 的 Lee–Yang 定理。** [波算子闭包](work/continuity/cone-heat.md)用实根簇在首次碰撞时的平方偏差控制齐次多项式的演化。应用于[球面单点积分](work/continuity/cone-source.md)，在任意有限图上，只要第一坐标的边强不小于其余作用矩阵的算子范数，就有 $\operatorname{Re}h_{i1}>|\operatorname{Im}h_{i,\perp}|$ 的多变量无零区。还有两种独立平面荷源的实稳定多项式逼近及允许定向权的版本。另有[四分量的高斯行列式表示](work/dimer-hit/complex.md)。未由此得到任意两键的正关联。
