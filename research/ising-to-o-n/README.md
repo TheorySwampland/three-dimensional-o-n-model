@@ -74,11 +74,17 @@
 
 更强的[远处壳层公式](work/lee/mass.md#单层隔离和任意内区)用一层删除加壳外额外削弱，恢复任意零场可逼近态与 $\pi$ 的整格总变差。若不同，必有[二点和的超线性增长](work/embedding/association/damping.md#任意零场可逼近态的交叉行和)。直接的自由盒判据还有[相邻层的单点后验](work/switch/propagate.md)。[半步相对熵](work/switch/fold.md)已控制中央厚块的累计损失，仍可能集中在指定位置。用[共同参考臂](work/switch/compare.md)可以在单条接缝把局部反对称偏差归到两个有向相对熵。[中央接缝](work/switch/seam.md)把固定大小的反对称读数超过阈值的位置数压到 $O(\log^2 L)$。[正转移核反例](work/continuity/excursion.md)说明，仅有逐核支配和半步正性时，即使 $q_L/L\le2\log L-K$，也可能出现单个中央异常。[分数步端向量](work/ising-iii/fine.md)给出另一组仅需 $O(\log L)$ 个检验的条件。若中心异常，[中间场下的守恒流](work/ising-ii/prism/mass.md)必须有超过对数的能量损失，另有[确定的齐次中场检验](work/ising-ii/prism/uniform.md)，要求按弱响应加权后的开迹平均长度仍是 $o(n^2)$。同一障碍还有一个[球面输运版本](work/infrared/hodge.md)。两个方向的瞬时速率平方之和相对有限转角的距离平方必须发散。用[径向积分构造速度](work/infrared/velocity.md)，其二次代价要求两条同终点路径在增长的终点球外仍有相邻或相交。另可用[折叠角流](work/infrared/sharpness/angle.md)直接保留跨截面的二阶矩。[截面三角矩阵](work/infrared/sharpness/triangle.md)给出一个对数增益和逐尺度的一阶矩条件。
 
-对 $N\ge5$ 的自由柱，[单侧荷源与端场锁定](work/center-plane/lock.md)和[截面净流](work/center-plane/current.md)已将固定中心的一个充分条件压到[两端共同的荷损失 (4)](work/center-plane/one-end.md#剩余量的符号)。单端误差已降至横截面积除以距离。另有[真实路径的输运比较](work/center-kernel/action.md)和[转移对数](work/center-time/README.md)的独立路线。
+对 $N\ge5$ 的自由柱，[单侧荷源与端场锁定](work/center-plane/lock.md)和[截面净流](work/center-plane/current.md)已将固定中心的一个充分条件压到[两端共同的荷损失 (4)](work/center-plane/one-end.md#剩余量的符号)。单端误差已降至横截面积除以距离。[单端切面](work/center-plane/cut-charge.md)还可只看一端有负荷时的远带增压与切面反向重叠。后者由[条件圆周增边](work/center-plane/radial-cut.md)控制。用[四维半径](work/infrared/four-radius.md)代替远带时，[菱形反例](work/infrared/sharpness/diamond.md)在充分大的固定 $\beta$ 推翻了扩大半柱后的逐点单调性，临界温度的情形未决。
+
+独立的[转移能量](work/center-kernel/README.md)路线给出一条必要条件。固定 $m_*=0$ 的正温度，若立方盒中心沿一列局部趋于异态，则对每个 $\epsilon\in(0,1)$，沿这列有概率一致离零的事件。在此事件上，[三根轴同时](work/center-kernel/cube.md)在所有 $(\log L)^{K_\epsilon}\le j\le L$ 上，较高端的层能量读数都比中心大至少 $(2-\epsilon)\log j$。还有[与各内层用同一函数比较](work/center-kernel/flux.md)的版本。现有上界仍允许该落差。另一条[转移对数路线](work/center-time/README.md)研究短虚时间的采样。
+
+固定 $N\ge2$。对任意有限零场球面铁磁图，[开路径删标](work/dimer-hit/path-split.md)把两键协方差负部的有限常数交叉界与[两非负磁窗平方模的锐绝对值界](work/dimer-hit/amplification.md)证明为等价条件。同维度的普遍两键正关联也足以推出后者。这些条件对一般 $N$ 仍未证明。
 
 ## 临界刚度与非高斯性
 
-**三维 XY 的固定点二荷融合。** 对全部 $\beta_\chi\le\beta\le\beta_m$，[二荷融合系数为零](work/xy-threshold/zero.md)。普通单臂访问远点的概率是 $o(G(x))$，并且 $K(x)=o(G(x)^2)$。证明用[无向切口](work/embedding/association/undirected-cut.md)和[两个时刻的切链](work/embedding/association/ordered-time.md)，使正融合反设下的二荷读数在同一批尺度上满足[不相容的两条界](work/xy-threshold/third.md)。因此 $(\beta_\chi-s)\chi(s)\to\infty$ 且 $M_{\beta_\chi}(h)^3/h\to\infty$。固定点融合的消失仍允许荷二二点和有幂次增长。尚未排除所有四点极限均为 Wick 的情形。
+**三维 XY 的固定点二荷融合。** 对全部 $\beta_\chi\le\beta\le\beta_m$，[二荷融合系数为零](work/xy-threshold/zero.md)。普通单臂访问远点的概率是 $o(G(x))$，并且 $K(x)=o(G(x)^2)$。证明用[无向切口](work/embedding/association/undirected-cut.md)和[两个时刻的切链](work/embedding/association/ordered-time.md)，使正融合反设下的二荷读数在同一批尺度上满足[不相容的两条界](work/xy-threshold/third.md)。因此 $(\beta_\chi-s)\chi(s)\to\infty$ 且 $M_{\beta_\chi}(h)^3/h\to\infty$。[再一次镜面折叠](work/xy-threshold/mirror.md)还给出 $\sum_{x\in Q_n}G(x)^2/\log n\to\infty$。固定点融合的消失仍允许荷二二点和有幂次增长。尚未排除所有四点极限均为 Wick 的情形。
+
+在同一闭温带，单源与真空在[一根轴的投影平方](work/xy-threshold/dormant/axis.md)上互奇。只记[带噪的单色半度数](work/xy-threshold/dormant/count.md)也可在任意远区把两者分开。反之，若两阈值严格分离，在开区间内几乎每个温度，充分弱的[有噪点积记录](work/xy-threshold/dormant/equivalence.md)给等价的两律。所用记录不同，还未由此排除中间温区。
 
 在 $\beta_\chi$ 的 XY 自由态，[普通二点越过有界端点](work/large-charge/strictendpoint.md)给 $\limsup_R R^{3/2}G(0,Re_1)=\infty$。结合[从普通二点传到荷二](work/large-charge/outerleg.md)，若有双边纯幂比较就得到非高斯重构子列。由[双对数幂下界](work/large-charge/loglog.md)，到半径 $N$ 前的最大值至少是 $(\log\log N)^\epsilon$ 的固定倍。再由[四点行列式](work/large-charge/conedrop.md)，若 $\limsup\log X_R/\log R>5/3$，也有非高斯重构子列。尚未无条件排除缓变修正。
 

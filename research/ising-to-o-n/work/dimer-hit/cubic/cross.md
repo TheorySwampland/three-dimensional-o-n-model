@@ -136,3 +136,45 @@ $G$ 逐项严格正。对 $a,b$ 固定，向量 $m_{ab}$ 的正支撑是 $\mathc
 若两条块路径有公共块，$G_{ic}/G_{id}$ 在该块上不恒定，而 $m_{ab}$ 在该块上处处正，(4) 给严格性。若无公共块，则 $G_{ic}/G_{id}$ 在 $m_{ab}$ 的正支撑上恒定，所以 (4) 给零。此时读数独立也可直接看出。以块割树的某一点为根，从根向外依次抽取各块的相对构形，每个新块只固定接入割点的方向。相对该方向的构形可在固定轴下独立抽取，再用将固定轴送到接入方向的正交变换搬回。各块的条件配分函数与接入方向无关。两个点的点积只用它们之间块路径上的独立构形，因为路径之前的共同转动相消。故不交块路径给独立读数。
 
 若图不连通，每个连通分支独立，跨分支的两个读数只有连接同一对分支时才可能有关。若 $a,c$ 同属一个分支，$b,d$ 同属另一个分支，则其协方差恰为 $g_{ac}g_{bd}/N$，由共同旋转或分量展开即得。自旋与自身的点积恒为一，可单独略去。
+
+## 任意非负窗口的锐值及其缺口
+
+在同一固定顶点数范围，取两个非零非负向量 $u,v$，允许其支撑重叠。写
+$$
+ S=\sum_i u_i s_i,\quad T=\sum_i v_i s_i,\quad
+ m=u^{\mathsf T}Gv,\quad s=\min(|\operatorname{supp}u|,|\operatorname{supp}v|).
+$$
+只要 $N\ge N_0(n)$，还有
+$$
+ \boxed{
+   |\operatorname{Cov}(|S|^2,|T|^2)|
+     \le \frac2N\left(1-\frac1{2s}\right)\langle S\cdot T\rangle^2 .}
+                                                                         \tag{7}
+$$
+该常数严格低于[定宽放大的阈值](../amplification.md)。阈值 $N_0(n)$ 对所有非负耦合和所有这类窗口一致。
+
+确实，令
+$$
+ x_u=(Gu)^{\circ2}=\sum_{a,b}u_a u_b x_{ab},\qquad
+ \theta_u=V^{-1}x_u\ge0,
+$$
+同样定义 $x_v,\theta_v$。按 (1) 求和得到
+$$
+ \begin{aligned}
+ \langle S\cdot T\rangle&=m+O_n(m/N),\\
+ N\operatorname{Cov}(|S|^2,|T|^2)
+    &=2m^2-2\theta_u^{\mathsf T}x_v+O_n(m^2/N).
+ \end{aligned}
+$$
+由 (2) 知 $\theta_u^{\mathsf T}x_v\le m^2$。另一方面，
+$$
+ \begin{aligned}
+ m^2
+ &=\left[\sum_j v_j\sqrt{\sum_i\theta_u(i)G_{ij}^2}\right]^2\\
+ &\le |\operatorname{supp}v|\sum_i\theta_u(i)\sum_j v_j^2 G_{ij}^2
+ \le |\operatorname{supp}v|\,\theta_u^{\mathsf T}x_v .
+ \end{aligned}
+$$
+交换 $u,v$ 后有 $\theta_u^{\mathsf T}x_v\ge m^2/s$。因 $s\le n$，取足够大的 $N_0(n)$ 即得 (7)。当 $s=1$ 时，较小支撑的模平方为常数，协方差本来为零。
+
+若把 $1-1/(2s)$ 换为主项的 $1-1/s$，该主项常数对固定 $s$ 不能再减小。取 $s$ 个独立自旋，两个权都取全一，方差为 $2s(s-1)/N$，此时取等。
