@@ -34,6 +34,8 @@
 
 任取有限盒及确定性外角，固定一根轴并给出盒内各点在该轴的投影绝对值。若原自旋律趋于 $\eta$，则中心[条件符号均值在零点的极限质量](work/ising-ii/prism/atom.md)恰为 $1-\|\eta-\pi\|_{\rm TV}$。全体有限分量数另有[两个可能的分支](work/ising-ii/prism/atom.md#任意有限分量数的分支)。对 XY，若固定内盒有定量偏差，则任意正交基的[两轴折叠配分交比](work/ising-ii/prism/quadrant.md)至多是全对齐边界中心磁化平方的固定倍。
 
+固定振幅后，[两份 Ising 符号的比较](work/embedding/association/sandwich.md)用单点磁化给出了任意外符号与全正外符号之间二点差的上下界。最近邻下界在三维重抽局部振幅后有统一的严格改进。[协方差的半正定序](work/embedding/association/hessian.md)还给出一个单位球表示。[局部折叠](work/embedding/association/fold.md)的负对数可用[割集上的双向响应](work/embedding/association/gate.md)控制。若它沿一列至多为有效尺度的对数平方阶，则[两色无穷簇的共同邻域](work/embedding/association/logarithm.md)常返。[互伴随的角方程](work/embedding/association/adjoint.md)仍有势项，不能只靠常返得到唯一性。
+
 [任意有限分量数的单轴重构](work/embedding/association/projection.md)可去掉随机转动。甚至只在[固定厚度的一个平板](work/continuity/cap.md)内报告同一根轴的投影平方，每点只在任一预定的正测度纬带内报告数值，也足以识别临界态。尚待比较这份记录本身。在[有限字母的逐点观测](work/ising-ii/random.md)下，给定记录后的边界影响按距离指数衰减，尚待控制记录律本身。
 
 [单点传播](work/switch/period.md)和[零场星边判据](work/switch/hub.md)把两个问题分别化为同一类检验。在原点与固定厚度平板的有限多个点之间加任意弱的正耦合，比较原点两条镜像近邻键的能量差。对普通自由盒只比较它与周期态，对全体 Gibbs 态还要在任意确定性外自旋下一致比较。
