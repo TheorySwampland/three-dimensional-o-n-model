@@ -52,7 +52,7 @@ $$
  \lim_{l\to\infty}\limsup_R
    \mathbb E|e^{\lambda\langle Q_l x,Q_l x'\rangle}-1|^2=0.            \tag{3}
 $$
-简述所用的格林估计。次高斯矩阵为 $K_R=C R^{-2}L^{-1}|_{D_R\times D_R}$。在 $D$ 上按每格常数等距嵌入后，矩阵核为 $CR L^{-1}(i,j)$，在平方可积意义下收敛到牛顿核乘 $C$。这里用 $L^{-1}(i,j)\le C'/(1+|i-j|)$ 及远处渐近。因此 $\|K_R\|_{\rm HS}$ 一致有界，且 $\lim_{l\to\infty}\limsup_R\|Q_lK_RQ_l\|_{\rm HS}=0$。取 $K=T K_R T$，对独立副本先用一次次高斯界，再用标准高斯把二次式线性化后再用一次该界，得到
+这里也可以只用[二进块的平方迹估计](block.md)，不需要逐点渐近。简述原来的格林估计。次高斯矩阵为 $K_R=C R^{-2}L^{-1}|_{D_R\times D_R}$。在 $D$ 上按每格常数等距嵌入后，矩阵核为 $CR L^{-1}(i,j)$，在平方可积意义下收敛到牛顿核乘 $C$。这里用 $L^{-1}(i,j)\le C'/(1+|i-j|)$ 及远处渐近。因此 $\|K_R\|_{\rm HS}$ 一致有界，且 $\lim_{l\to\infty}\limsup_R\|Q_lK_RQ_l\|_{\rm HS}=0$。取 $K=T K_R T$，对独立副本先用一次次高斯界，再用标准高斯把二次式线性化后再用一次该界，得到
 $$
  \mathbb E e^{s\langle Tx,Tx'\rangle}
             \le\det(I-s^2K^2)^{-1/2}\quad (|s|\|K\|_{\rm op}<1).
