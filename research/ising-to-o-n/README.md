@@ -16,15 +16,15 @@
 
 在 XY 模型每个固定 $\beta<\beta_m$，[正场与零场的混合 Gram 估计](work/xy-threshold/field.md)给出 $\sum_{n\ge1}(2^n M(2^{-n})^5)^{1/2}<\infty$。若 $\beta_\chi<\beta_m$，由[根闭迹的两个平方恒等式](work/xy-threshold/closed.md)得到几乎每个中间温度在正下密度的场尺度上有[超对数的损耗放大](work/xy-threshold/criterion.md)。尚未排除这种放大。
 
-[反射与拼接](work/continuity/glue.md)使每个平移遍历分量都是纯态。减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。二、三、四分量的有序平移遍历态恰有 $N-1$ 个[独立等振幅的横向自由场](work/continuity/transverse.md)。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
+[反射与拼接](work/continuity/glue.md)使每个平移遍历分量都是纯态。减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。每个有限 $N\ge2$ 的有序平移遍历态恰有 $N-1$ 个[独立等振幅的横向自由场](work/continuity/transverse.md)。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
 
-[单分量的对应结论](work/continuity/scalar.md)另列已有 Ising 定理的输入。有序集恰为 $(\beta_{\rm ord},\infty)$ 在 $N=1,2$ 成立。一般 $N$ 已知该集开、含充分大的逆温度，仍须排除重入。[非负动量占据数](work/lee/momentum.md)把重入与一个混合协方差的区间积分发散联系起来。对 $N\ge5$，有序态的[严格纵横差](work/embedding/association/gap.md)给 $0\le a_L<a_T$，尚缺 $a_L=0$。两项都可以在[齐次零场周期格上用两窗检验](work/continuity/radius.md)。
+[单分量的对应结论](work/continuity/scalar.md)另列已有 Ising 定理的输入。有序集恰为 $(\beta_{\rm ord},\infty)$ 在 $N=1,2$ 成立。一般 $N$ 已知该集开、含充分大的逆温度，仍须排除重入。[非负动量占据数](work/lee/momentum.md)把重入与一个混合协方差的区间积分发散联系起来。另有[齐次零场周期格的两窗检验](work/continuity/radius.md)。
 
-若有序态的 $a_L>0$，则纵向长波能从[任一横轴的局部平方乘积](work/embedding/association/projection.md#状态和长波)恢复，且在[单轴弱线性权](work/embedding/association/linear.md)下必有相距 $R$ 阶的两点出现 $-c/R$ 或更负的协方差。还需排除这种负相关。[双窗响应](work/longitudinal-zero/response.md)还给出三点不等式中若有纵向振幅则必须保留的平方项。[双端均值比较](work/longitudinal-zero/pair.md)给出 $\rho=a_L/a_T$ 满足 $\rho^2(2+\rho)/(1+\rho+\rho^2)\le1-m^2$。[局部改动的极值](work/longitudinal-zero/maximum.md)不能在有限改动中以非零值取到。
+**任意有限分量数的 Goldstone 极限。** 对 $N\ge5$，在任意固定 $\beta>0$ 和任一零场平移遍历 Gibbs 态中，若磁化为 $me$、$m>0$，则[斜轴的稀疏观测](work/longitudinal-zero/proof.md)给 $a_L=0$，$m^2\le\beta a_T\le1$，所有单点多项式的长波也都由这 $N-1$ 个模式决定。证明将[后验观测的高频消去](work/longitudinal-zero/sparse.md)与有符号权的条件方差比较合用。任一斜轴上若有两种独立的长波，一至三次读数会迫使 $\nu(X^2-Y^2)=m$，与同点上界 $m^2<m$ 矛盾。此前的[严格纵横差](work/embedding/association/gap.md)、[双端比较](work/longitudinal-zero/pair.md)、[局部改动](work/longitudinal-zero/maximum.md)另有有限图应用。
 
 对 $N\ge5$ 的有序平移遍历态和正交横轴 $Y,Z$，固定原点插入 $Y_0 Z_0$。[两条横向腿的极限](work/os/vector/ray.md)允许两个外点的涂抹尺度各自趋于无穷，核是 $\gamma G(x)G(z)$，其中 $G(x)=1/(4\pi |x|)$。由[无穷路的重配对](work/os/vector/splice.md)、[三点下界](work/os/vector/vertex.md)及[同点严格亏损](work/os/vector/deficit.md)，有 $0<\gamma<a_T^2$。两个内点重合，这与横向自旋本身的高斯极限相容。由[反射正性下的条件期望](work/os/vector/isolate.md)，给定全部自旋长波后，该二次场的条件均值恰为 $\gamma/a_T^2$ 倍的 Wick 乘积。[无限路径上的局部访问](work/os/vector/decorate.md)给出[横向长波空间的一维性](work/os/vector/one.md)，从而 $\gamma=a_T^2\nu(X_0^2-Y_0^2)/m^2$，其中 $X$ 沿磁化方向。
 
-对[所有有限 $N\ge2$](work/os/vector/low.md) 的有序平移遍历态，取任意有界可测局部读数 $F$，减去它在磁化方向稳定子下的共同旋转及反射平均 $PF$。[全部这类读数的长波](work/continuity/observable.md)都是同一组 $N-1$ 个横向自由场的线性组合，各系数是期望的旋转导数除以 $m$。沿所有实尺度有强 Schwartz 对偶联合依律收敛和混合矩收敛。尚未处理一般的 $PF-\nu F$。若 $N\ge5$ 有纵向振幅，则只看无色边重数的[纵向导数总变差](work/os/vector/measure.md)在半径 $r$ 必恰为 $\sqrt r$ 阶。只读一条[单标号磁化路径](work/os/vector/share.md)就有更弱的检验。路径上的纵向导数鞅 $M_n$ 满足[次线性二阶矩](work/os/vector/step.md) $\mathbb E M_n^2=o(n)$。由[加接有限闭路](work/os/vector/detour.md)，$a_L=0$ 当且仅当 $\sup_n\mathbb E|M_n|<\infty$。即使只控制其中一侧的均值也足够。[连续时钟](work/os/vector/clock.md)把横向二点写成单腿路径的带权停留时间。若有纵向振幅，任意窄的响应区间内，星形边的正、负响应都须在桥概率加权下发散。
+对[所有有限 $N\ge2$](work/os/vector/low.md) 的有序平移遍历态，取任意有界可测局部读数 $F$，减去它在磁化方向稳定子下的共同旋转及反射平均 $PF$。[全部这类读数的长波](work/continuity/observable.md)都是同一组 $N-1$ 个横向自由场的线性组合，各系数是期望的旋转导数除以 $m$。沿所有实尺度有强 Schwartz 对偶联合依律收敛和混合矩收敛。尚未处理一般的 $PF-\nu F$。结合纵向消失，[单标号磁化路径](work/os/vector/share.md)上的纵向导数鞅实际恒零，另见[有限闭路判据](work/os/vector/detour.md)。[连续时钟](work/os/vector/clock.md)把横向二点写成单腿路径的带权停留时间。
 
 ## 临界 Gibbs 态
 

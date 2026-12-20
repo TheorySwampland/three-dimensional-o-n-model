@@ -126,7 +126,7 @@ $$
 
 [有限块标量](../work/continuity/block.md)与[任意块最大相关](../work/continuity/maximal.md)只用平移混合、立方对称以及坐标、面对角反射正性。在三维，半径 $r,s$ 两个立方体的中心距离 $D\ge4(1+\max(r,s))$ 时，全部平方可积函数的最大相关至多 $C\sqrt{(1+r)(1+s)}/D$。同样得到单块至远半空间的平方根衰减。这里没有给定第三组观测，亦未以此控制全部外部联合信息。
 
-[齐向态](../work/continuity/spin-wave.md)在任一固定逆温度先减去磁化再按 $R^{-5/2}$ 定标，纵横分量沿全部尺度趋于独立的、允许退化的高斯自由场。其证明结合[牛顿协方差的四点检验](../work/continuity/free.md)与[有符号背景行列式](../work/walsh/finite/pencil.md)。有序相 $m>0$ 时横向振幅满足 $\rho A_T\ge m^2$，[振幅秩一与转动](../work/continuity/transverse.md)给出每个有序温度的纵向振幅均为零。三分量下任意有序的平移遍历态有两个独立等振幅的横向自由场，四分量的全部有序平移遍历态有三个。
+[齐向态](../work/continuity/spin-wave.md)在任一固定逆温度先减去磁化再按 $R^{-5/2}$ 定标，纵横分量沿全部尺度趋于独立的、允许退化的高斯自由场。其证明结合[牛顿协方差的四点检验](../work/continuity/free.md)与[有符号背景行列式](../work/walsh/finite/pencil.md)。有序相 $m>0$ 时横向振幅满足 $\rho A_T\ge m^2$，[振幅秩一与转动](../work/continuity/transverse.md)给出每个有序温度的纵向振幅均为零。结合[斜轴观测与纵向消失](../work/longitudinal-zero/proof.md)，在每个有限 $N\ge2$、每个固定 $\beta>0$，任一磁化 $me$、$m>0$ 的平移遍历 Gibbs 态都沿全部正实尺度给出恰好 $N-1$ 个独立等振幅的横向自由场，$m^2\le\beta a_T\le1$。
 
 [相对角信息与 Hellinger 亲和](../work/continuity/overlap.md)把临界热迹问题等价为周期体积相隔半周期两层自旋的互信息有界。也可只测一个额外的整体转角携带的信息。在有序相，该角信息为 $\tfrac12\log n+O(1)$。
 
@@ -212,5 +212,5 @@ $$
 ## 自由盒、纵向模与四阶缺口
 
 * 对全部有限 $N\ge3$ 的固定零场温度，允许原格外面接任意有限零场铁磁图。[含噪边观测与刚性](../work/ising-ii/rigid.md)给出内区离平移及内部均不变的参考态有固定局部差距的点至多为 $O(R\log^2(2R))$。[嵌套投影](../work/ising-ii/prism/joint.md)给出全自旋内外互信息的同阶上界。对 $N\ge5$，精确中心仍有[采样条件](../work/ising-ii/prism/comb.md)。
-* 在 $N\ge4$ 的有序平移遍历态，[两个横向反号](../work/os/vector/shear.md)排除非标量、非向量的长波。[单轴平方](../work/os/vector/recover.md)给出任一非正交方向线性波的恢复公式。恢复使用全格平方记录，尚未从这里推出 $N\ge5$ 无纵向波。另有[三点核的矩阵序](../work/embedding/association/response.md)。
+* 在 $N\ge4$ 的有序平移遍历态，[两个横向反号](../work/os/vector/shear.md)排除非标量、非向量的长波。[单轴平方](../work/os/vector/recover.md)给出任一非正交方向线性波的恢复公式。恢复使用全格平方记录。排除纵向波还可用[稀疏观测的高频消去](../work/longitudinal-zero/sparse.md)及其[条件方差应用](../work/longitudinal-zero/proof.md)。另有[三点核的矩阵序](../work/embedding/association/response.md)。
 * 对 XY 的两个不交非负磁窗，仅用一种[电荷分配的四阶缺口](../work/dimer-color/shape.md)，乘以两端接线曲率就至少为归一交叉二点除以 $4e^2$。在平方泡图和行平方和受控的常数窗上，若磁窗极限高斯，[易轴传播](../work/lee/easy.md)和[多角度推广](../work/lee/phase/mixed.md)说明给同号二次型加入小倾斜后，受该窗支配的磁读数仍联合高斯。中性点积扰动只得到[有限阶消失](../work/lee/energy.md)。
