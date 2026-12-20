@@ -16,7 +16,7 @@ $$
      R_{j,t}=\exp\{\beta(t-X_j)\cdot Y_j\},\qquad
      k_j(X,t)=\frac{\eta(R_{j,t}\mid X)}{\pi(R_{j,t}\mid X)} .
 $$
-按[条件 Gram 核](normal.md#条件-gram-核)，$0<k_j\le1$。称 $j$ 已知，若 $k_j(X,t)=1$ 对几乎所有 $X$ 及所有 $t$ 成立。由[该文 (2)–(4)](normal.md#径向导数)，这等价于 $\eta(X_j\cdot Y_j)=\pi(X_j\cdot Y_j)$。该文用到的 $\pi$ 的[整面 Markov 性](../ising-ii/plane.md#整层-markov-性)对两平面均成立。
+按[条件 Gram 核](normal.md#条件-gram-核)，$0<k_j\le1$。称 $j$ 已知，若 $k_j(X,t)=1$ 对几乎所有 $X$ 及所有 $t$ 成立。由[该文 (2)–(4)](normal.md#径向导数)，这等价于 $\eta(X_j\cdot Y_j)=\pi(X_j\cdot Y_j)$。该文用到的 $\pi$ 的[整面 Markov 性](../ising-ii/plane.md#整层-markov-性)对两平面均成立。$m_*=0$ 时也可用[有限链与最低次矩](short.md)只证相邻三层的条件独立和法向等号。
 
 若 $I$ 由已知位置组成，$j\notin I$，令 $\mathcal H=\sigma(X,(Y_i)_{i\in I})$。则对每个有界 $\mathcal H$ 可测函数 $F$，
 $$
