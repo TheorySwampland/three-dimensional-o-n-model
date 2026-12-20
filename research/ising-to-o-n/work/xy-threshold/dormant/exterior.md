@@ -34,7 +34,7 @@ $$
                     \right\|_{L^p(d\sigma_n)}=o(M_n).
        \quad}                                                        \tag{3}
 $$
-$b_A$ 的总荷一读数恰为[普通系数](../separation.md) $a_P(\beta)$，其它读数为零。负一阶用共轭。条件 (2) 只看未归一的极限态，无相对速度要求。特别地：
+$b_A$ 的总荷一读数恰为[普通系数](../separation.md) $a_P(\beta)$，其它读数为零。负一阶用共轭。条件 (2) 只看未归一的极限态，无相对速度要求。以下是三个特例。
 
 * 取 $s_n=\beta$，$\sigma_n$ 为 $\pi$ 的域外边缘。任意支在 $A$ 的有界可测 $F$ 满足 $F(\theta+t\mathbf1)=e^{\mathrm i t}F(\theta)$ 时，
   $$
