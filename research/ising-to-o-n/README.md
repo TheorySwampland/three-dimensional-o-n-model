@@ -42,6 +42,10 @@
 
 单轴磁化加权后，有两种方向相反的振幅输运。[连续路径](work/embedding/association/trajectory.md)从交换两色的振幅律出发，独立指数时刻回到原加权律。[有限簇增长](work/embedding/association/growth.md)从原律出发，每步只改变一个有限连通集，终点得到交换律。[逐簇求和](work/embedding/association/continuous.md)消去了第一色磁化导数的全部[远处余项](work/embedding/association/defect.md)，故第一色最大态磁化沿连续路径局部绝对连续。[自适应屏蔽](work/embedding/association/neumann.md)给出[速度上界](work/embedding/association/speed.md)。若第一色有序事件有正质量，[有序入口](work/embedding/association/entrance.md)要求对数导数发散，另有正概率使第二色在起点瞬时失去磁化，不要求两事发生在同一路径上。瞬时失磁时，[一条加权级数](work/embedding/association/passage.md)必然发散。保留冻结核的正磁化分支另有[从根角零开始的增长过程](work/embedding/association/chronology.md)和[常返网络上的角电流](work/embedding/association/drift.md)。尚未排除该分支。
 
+保留[两份符号核](work/embedding/association/marked.md)或[两色开边](work/embedding/association/front.md)可分别描述运动及[终点的开边律](work/embedding/association/exit.md)。还有一条[逐边转色的无穷开迹](work/embedding/association/trail.md)。在完整的单轴加权极限上，换色后的[所有振幅与两色重数](work/embedding/association/reversal.md)恰与起点交换两色同律。[按同一份配对再换一次](work/embedding/association/involution.md)给出有序事件的对应，另有[首返公式](work/embedding/association/stack.md)和[双向无穷轨道的访问上界](work/embedding/association/return.md)。
+
+若非参考极端态的局部折叠交比满足上述下界，[一条无穷迹以外的比较](work/embedding/association/ray-cover.md)把它的单轴振幅及开边在同一耦合中逐点、逐边压到一份对参考态绝对连续的记录之下，例外仅在这条迹上。实际的正号和负号无穷开路均须无限多次访问这条迹，尚未由此排除共存。
+
 [任意有限分量数的单轴重构](work/embedding/association/projection.md)可去掉随机转动。甚至只在[固定厚度的一个平板](work/continuity/cap.md)内报告同一根轴的投影平方，每点只在任一预定的正测度纬带内报告数值，也足以识别临界态。尚待比较这份记录本身。在[有限字母的逐点观测](work/ising-ii/random.md)下，给定记录后的边界影响按距离指数衰减，尚待控制记录律本身。
 
 [单点传播](work/switch/period.md)和[零场星边判据](work/switch/hub.md)把两个问题分别化为同一类检验。在原点与固定厚度平板的有限多个点之间加任意弱的正耦合，比较原点两条镜像近邻键的能量差。对普通自由盒只比较它与周期态，对全体 Gibbs 态还要在任意确定性外自旋下一致比较。
