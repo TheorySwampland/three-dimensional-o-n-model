@@ -21,7 +21,7 @@ $$
 $$
  m^2(I-ee^{\mathsf T})\preceq\beta A\preceq I.
 $$
-[轴向稳定子对称性](face.md)给 $A=a(I-ee^{\mathsf T})+a_L ee^{\mathsf T}$。对 $N=3,4$，上述逼近正满足[纵向零长波](../embedding/association/longitudinal.md)的假设，故 $a_L=0$。这里不需对 $\beta$ 作几乎处处的选取。四分量下也可以直接由[两个条件圆周](../embedding/biplane.md)得到同一纵向结论。这条途径无须先有磁化长度分类。
+[轴向稳定子对称性](face.md)给 $A=a(I-ee^{\mathsf T})+a_L ee^{\mathsf T}$。对 $N=3,4$，上述逼近正满足[纵向零长波](../embedding/association/longitudinal.md)的假设，故 $a_L=0$。这里不需对 $\beta$ 作几乎处处的选取。二至四分量也有[统一的四次证明](small.md#二至四分量的纵向振幅)，只用稀疏二元记录、纵向内积和单键扰动。四分量下也可以直接由[两个条件圆周](../embedding/biplane.md)得到同一纵向结论。这条途径无须先有磁化长度分类。
 
 对 $N\ge5$，用[斜轴稀疏二元观测](../longitudinal-zero/proof.md)得到 $a_L=0$。其中先用横向一维性消去一个带标号的横向多项式，再以记录本身作为有符号权比较两种条件方差。最后只需一、二、三次幂的转动恒等式。这一部分也适用于每个固定的有序温度。
 
