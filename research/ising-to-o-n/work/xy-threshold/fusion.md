@@ -127,7 +127,7 @@ $$
 $$
 有限项由 $Y_R\ge1$ 吸收，非二进半径用 $B_{2R}\lesssim B_R$ 即可，这一倍增界只用外壳上 $G\lesssim X_R/R^3$ 与 Cauchy–Schwarz。
 
-因而在 $\beta_\chi$，若 $\kappa>0$ 且没有非高斯重构子列，则由[二荷增长判据](../large-charge/chargecriterion.md)有 $B_R=R^{o(1)}$，再由[反射下界 (3)](../os/reflection.md)得
+以下说明仅用 (11) 时剩余的情形。该情形现已由[同尺度饱和与三分之一上界](third.md)排除。在 $\beta_\chi$，若 $\kappa>0$ 且没有非高斯重构子列，则由[二荷增长判据](../large-charge/chargecriterion.md)有 $B_R=R^{o(1)}$，再由[反射下界 (3)](../os/reflection.md)得
 $$
              G(x)=|x|^{-3/2+o(1)},\qquad X_R=R^{3/2+o(1)} .
 $$

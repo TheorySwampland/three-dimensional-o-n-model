@@ -74,7 +74,11 @@
 
 更强的[远处壳层公式](work/lee/mass.md#单层隔离和任意内区)用一层删除加壳外额外削弱，恢复任意零场可逼近态与 $\pi$ 的整格总变差。若不同，必有[二点和的超线性增长](work/embedding/association/damping.md#任意零场可逼近态的交叉行和)。直接的自由盒判据还有[相邻层的单点后验](work/switch/propagate.md)。[半步相对熵](work/switch/fold.md)已控制中央厚块的累计损失，仍可能集中在指定位置。用[共同参考臂](work/switch/compare.md)可以在单条接缝把局部反对称偏差归到两个有向相对熵。[中央接缝](work/switch/seam.md)把固定大小的反对称读数超过阈值的位置数压到 $O(\log^2 L)$。[正转移核反例](work/continuity/excursion.md)说明，仅有逐核支配和半步正性时，即使 $q_L/L\le2\log L-K$，也可能出现单个中央异常。[分数步端向量](work/ising-iii/fine.md)给出另一组仅需 $O(\log L)$ 个检验的条件。若中心异常，[中间场下的守恒流](work/ising-ii/prism/mass.md)必须有超过对数的能量损失，另有[确定的齐次中场检验](work/ising-ii/prism/uniform.md)，要求按弱响应加权后的开迹平均长度仍是 $o(n^2)$。同一障碍还有一个[球面输运版本](work/infrared/hodge.md)。两个方向的瞬时速率平方之和相对有限转角的距离平方必须发散。用[径向积分构造速度](work/infrared/velocity.md)，其二次代价要求两条同终点路径在增长的终点球外仍有相邻或相交。另可用[折叠角流](work/infrared/sharpness/angle.md)直接保留跨截面的二阶矩。[截面三角矩阵](work/infrared/sharpness/triangle.md)给出一个对数增益和逐尺度的一阶矩条件。
 
+对 $N\ge5$ 的自由柱，[单侧荷源与端场锁定](work/center-plane/lock.md)和[截面净流](work/center-plane/current.md)已将固定中心的一个充分条件压到[两端共同的荷损失 (4)](work/center-plane/one-end.md#剩余量的符号)。单端误差已降至横截面积除以距离。另有[真实路径的输运比较](work/center-kernel/action.md)和[转移对数](work/center-time/README.md)的独立路线。
+
 ## 临界刚度与非高斯性
+
+在 $\beta_\chi\le\beta\le\beta_m$，令 $\kappa$ 为从原点出发的普通单臂在远点 $x$ 的访问概率除以 $G(x)$ 的极限。若 $\kappa>0$，则[同尺度两枚远腿的平均饱和](work/embedding/association/ordered-time.md)与[二荷比较](work/xy-threshold/third.md)给出 $G(x)=|x|^{-1+o(1)}$、$K(x)=|x|^{-2+o(1)}$。在 $\beta_\chi$，结合[二荷增长判据](work/large-charge/chargecriterion.md)得到非高斯重构子列。因此四点全为 Wick 的反设只能落在 $\kappa=0$ 分支，仍需控制在分离窗口中看到的四阶亏损。
 
 在 $\beta_\chi$ 的 XY 自由态，[普通二点越过有界端点](work/large-charge/strictendpoint.md)给 $\limsup_R R^{3/2}G(0,Re_1)=\infty$。结合[从普通二点传到荷二](work/large-charge/outerleg.md)，若有双边纯幂比较就得到非高斯重构子列。由[双对数幂下界](work/large-charge/loglog.md)，到半径 $N$ 前的最大值至少是 $(\log\log N)^\epsilon$ 的固定倍。再由[四点行列式](work/large-charge/conedrop.md)，若 $\limsup\log X_R/\log R>5/3$，也有非高斯重构子列。尚未无条件排除缓变修正。
 
