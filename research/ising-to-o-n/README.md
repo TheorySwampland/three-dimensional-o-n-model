@@ -10,7 +10,7 @@
 
 **全体有限 $N\ge2$ 的平移不变态与临界重构。** [磁化长度定理](work/continuity/sphere.md)给出每个正温度全部平移遍历 Gibbs 态的磁化长度相同，且随温度连续。给定方向的最大磁化态唯一。全体平移不变态恰是它们的混合。对 $N\ge4$，证明的关键是[稀疏单点权的淬火变分式](work/continuity/quenched.md)和[单点球谐正性](work/embedding/charge-axis.md)。三分量用[稀疏铁磁改动与压强延拓](work/continuity/anneal.md)。等长推出连续性及支撑面唯一推出面对角反射正性各有一条[有限周期证明](work/continuity/periodic.md)。
 
-在[周期磁化率端点](work/continuity/endpoint.md) $\beta_*$ 与[体磁化起点](work/continuity/boundary.md) $\beta_{\rm ord}$，均可固定温度、取偶周期立方体。无限体积极限是唯一平移不变 Gibbs 态且为纯态，方差归一磁场具有非零 Wightman 重构子列。[两种荷源和斜镜反射](work/os/angular.md)给多分量场的分离旋转，[接触配对](work/os/contact.md)在任意收敛网格上延拓到所有联合矩，三阶及以上连通矩无对角质量。普通自由盒在 $N\le4$ 时也有[同一深内点极限](work/ising-ii/positive.md)，一般 $N$ 可[选择趋近中心的观测点](work/os/vector/root.md)。尚未证明两端点相等。[四点刚性](work/dimer-hit/rigidity.md)把非高斯性化为一个正窗的严格四阶缺口。
+在[周期磁化率端点](work/continuity/endpoint.md) $\beta_*$ 与[体磁化起点](work/continuity/boundary.md) $\beta_{\rm ord}$，均可固定温度、取偶周期立方体。无限体积极限是唯一平移不变 Gibbs 态且为纯态，方差归一磁场具有非零 Wightman 重构子列。[两种荷源和斜镜反射](work/os/angular.md)给多分量场的分离旋转，[接触配对](work/os/contact.md)在任意收敛网格上延拓到所有联合矩，三阶及以上连通矩无对角质量。[同一插入间距的截断链](work/os/time.md)直接给出任意混合词的全复时间延拓、增长界及正实时间复原。普通自由盒在 $N\le4$ 时也有[同一深内点极限](work/ising-ii/positive.md)，一般 $N$ 可[选择趋近中心的观测点](work/os/vector/root.md)。尚未证明两端点相等。[四点刚性](work/dimer-hit/rigidity.md)把非高斯性化为一个正窗的严格四阶缺口。
 
 对于任意有限 $N\ge2$ 的零场偶周期极限，只要二点不可和，[多次切链和短弦计数](work/periodic-threshold/chord.md)给出 $X_r/r\to\infty$、$r^2g(r e_1)\to\infty$，并且 $\sum_{j\ge0}(2^j/X_{2^j})^{1+\epsilon}<\infty$ 对每个 $\epsilon>0$ 成立。两个端点各自满足此前提。
 
