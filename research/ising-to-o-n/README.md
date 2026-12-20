@@ -10,6 +10,8 @@
 
 **任意有限 $N\ge2$ 的 Lee–Yang 定理。** [波算子闭包](work/continuity/cone-heat.md)用实根簇在首次碰撞时的平方偏差控制齐次多项式的演化。应用于[球面单点积分](work/continuity/cone-source.md)，在任意有限图上，只要第一坐标的边强不小于其余作用矩阵的算子范数，就有 $\operatorname{Re}h_{i1}>|\operatorname{Im}h_{i,\perp}|$ 的多变量无零区。还有两种独立平面荷源的实稳定多项式逼近及允许定向权的版本。另有[四分量的高斯行列式表示](work/dimer-hit/complex.md)。未由此得到任意两键的正关联。
 
+**任意有限 $N\ge2$ 的严格电荷凸性。** 对非空有限连通截面、每条纵边耦合正且层间重复的零场球面柱，[整数荷扇区能量](work/continuity/charge-face.md)满足 $E_{j-1}+E_{j+1}>2E_j$。从三分量起，可在第三轴乘四个独立的[仿射因子](work/longitudinal-zero/symbol.md)，用等号所迫的四点相消与首态聚簇矛盾。这是固定截面的严格性，未给截面增长时的一致下界。
+
 **全体有限 $N\ge2$ 的平移不变态与临界重构。** [磁化长度定理](work/continuity/sphere.md)给出每个正温度全部平移遍历 Gibbs 态的磁化长度相同，且随温度连续。给定方向的最大磁化态唯一。全体平移不变态恰是它们的混合。对 $N\ge4$，证明的关键是[稀疏单点权的淬火变分式](work/continuity/quenched.md)和[单点球谐正性](work/embedding/charge-axis.md)。在稀疏变分式中可以只处理[单点边缘的紧性和尾条件期望](work/continuity/marginal.md)。三分量用[稀疏铁磁改动与压强延拓](work/continuity/anneal.md)。等长推出连续性及支撑面唯一推出面对角反射正性各有一条[有限周期证明](work/continuity/periodic.md)。
 
 在[周期磁化率端点](work/continuity/endpoint.md) $\beta_*$ 与[体磁化起点](work/continuity/boundary.md) $\beta_{\rm ord}$，均可固定温度、取偶周期立方体。无限体积极限是唯一平移不变 Gibbs 态且为纯态，方差归一磁场具有非零 Wightman 重构子列。[两种荷源和斜镜反射](work/os/angular.md)给多分量场的分离旋转，[接触配对](work/os/contact.md)在任意收敛网格上延拓到所有联合矩，三阶及以上连通矩无对角质量。[同一插入间距的截断链](work/os/time.md)直接给出任意混合词的全复时间延拓、增长界及正实时间复原。普通自由盒在 $N\le4$ 时也有[同一深内点极限](work/ising-ii/positive.md)，一般 $N$ 可[选择趋近中心的观测点](work/os/vector/root.md)。尚未证明两端点相等。[四点刚性](work/dimer-hit/rigidity.md)把非高斯性化为一个正窗的严格四阶缺口。
