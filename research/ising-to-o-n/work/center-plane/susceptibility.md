@@ -17,14 +17,14 @@ $$
 $$
  \boxed{\qquad
  S(p,r)\ \le\ [1+3\,E(M_j)](s_j+s_{j+1}),
- \qquad E(M)=\int_0^1 e^{2Mt}\,dt .
+ \qquad E(M)=e^{2M} .
  \qquad}                                                            \tag{1}
 $$
 特别地，若沿一列各边同阶的自由柱，存在固定 $c>0,K<\infty$ 使
 $$
                     \sum_{2\le j<L/2:\ M_j\le K}1/j\ge c\log L ,
 $$
-则沿该列每个中心聚点都沿柱方向平移不变。也允许在这样的指标上 $M_j\le(1/2-\epsilon)\log\log L$，只需某个 $\epsilon>0$。事实上此时 $E(M_j)\le(\log L)^{1-2\epsilon}$，故[累积判据](../center-kernel/action.md#三跨两步比较的累积)中的 $\mathcal L_R$ 至少为常数乘 $(\log L)^{2\epsilon}$。下文可把上确界换成沿两个指定输运的加权均值。
+则沿该列每个中心聚点都沿柱方向平移不变。也允许在这样的指标上 $M_j\le(1/2-\epsilon)\log\log L$，只需某个 $\epsilon>0$。事实上此时 $E(M_j)\le(\log L)^{1-2\epsilon}$，故[累积判据](../center-kernel/action.md#三跨两步比较的累积)中的 $\mathcal L_R$ 至少为常数乘 $(\log L)^{2\epsilon}$。下文可把上确界换成沿两条指定轨道的加权均值。只用终点距离的推导已更正，这里控制整条轨道的漂移差。
 
 ## 配平测度与真实半柱
 
@@ -74,39 +74,48 @@ $$
                          \le4(s_j+s_{j+1}).                           \tag{5}
 $$
 
-## 只用一个方向的方差
+## 沿途协方差
 
-令 $D_t^a=Z_t^a-Z_t^0$，$b_t^a=D_t^a/|D_t^a|$，在零点令 $b_t^a=0$。沿两场之间的线段取一个实读数
+令 $D_t^a=Z_t^a-Z_t^0$，$b_t^a=D_t^a/|D_t^a|$，在零点令 $b_t^a=0$。沿两场之间的线段取
 $$
-    \kappa_t^a=\beta\int_0^1
-       \operatorname{Var}_{\mu_{(1-u)h_t^0+u h_t^a}}(b_t^a\cdot x)\,du .
+ H_t^a=\beta\int_0^1 H((1-u)h_t^0+u h_t^a)\,du,\qquad
+ \kappa_t^a=(b_t^a)^{\mathsf T}H_t^a b_t^a,\quad
+ \eta_t^a=|H_t^a b_t^a| .
 $$
-相减 (4)，由均值对场的导数是协方差，
+相减 (4)，使用均值对场的导数为协方差，几乎处处有
 $$
-              \frac{d}{dt}|D_t^a|\le |e_t^a|+\kappa_t^a |D_t^a|
+ \dot D_t^a=e_t^a+H_t^aD_t^a,\qquad
+ \frac{d}{dt}|D_t^a|\le |e_t^a|+\kappa_t^a |D_t^a| .
 $$
-几乎处处成立。故只需
+于是
 $$
-   |D_1^a|^2\le \mathcal B_a\int_0^1|e_t^a|^2dt,\qquad
-   \mathcal B_a=\int_0^1\exp\left(2\int_t^1\kappa_s^a\,ds\right)dt .   \tag{6}
+ \boxed{\quad
+ |\dot D_t^a|\le |e_t^a|+\eta_t^a\int_0^t
+          \exp\left(\int_s^t\kappa_v^a\,dv\right)|e_s^a|\,ds
+                    =:R_t^a .
+ \quad}                                                               \tag{6}
 $$
-两个 $T^a$ 通过共同 $T^0$ 耦合，因而
-$$
- W_2^2(B_{pq},B_{qr})
-       \le2\sum_{a=-,+}\mathbb E\left[\mathcal B_a\int_0^1|e_t^a|^2dt\right].
-$$
-代入[中点比较 (1)](geodesic.md)，使用 $\mathcal B_a\le E(M_j)$ 与 (5)，得 (1)。同一推导允许把 $E(M_j)$ 改成
-$$
-      K_j=\frac{\sum_{a=-,+}\mathbb E[\mathcal B_a\int_0^1|e_t^a|^2 dt]}
-                       {\sum_{a=-,+}\mathbb E\int_0^1|e_t^a|^2 dt}.
-                                                                        \tag{7}
-$$
-若分母为零，由 (6) 已有两个中点同律，约定 $K_j=1$ 即可。
+方向方差 $\kappa$ 控制沿途放大，最后还要一次协方差向量的范数 $\eta$，不能直接用前者代替后者。用 $\kappa,\eta\le M_j$，卷积核 $M_j e^{M_j t}\mathbf1_{[0,1]}(t)$ 的一范数为 $e^{M_j}-1$。因此
+$\int_0^1 (R_t^a)^2dt\le e^{2M_j}\int_0^1|e_t^a|^2dt$。
 
-进一步，令 $I_j=\sum_{a=-,+}\int_0^1\mathbb E[\kappa_t^a|D_t^a|^2]dt$。它只读**一次**沿途方差。由
-$\frac d{dt}|D_t^a|^2\le |D_t^a|^2+|e_t^a|^2+2\kappa_t^a|D_t^a|^2$
-积分可得
+[同步观测](geodesic.md#给定共同中层的同步观测)的路径只须在 (4) 中给 $Z_t^a$ 加上 $\sqrt\beta\,tY$。两侧漂移差恰为 $\dot D_t^- -\dot D_t^+$。故
 $$
-            W_2^2(B_{pq},B_{qr})\le 8e(s_j+s_{j+1})+4e I_j.           \tag{8}
+   \mathcal A\le2\sum_{a=-,+}\mathbb E\int_0^1(R_t^a)^2dt
+               \le8e^{2M_j}(s_j+s_{j+1}).
 $$
-因而也只需在上述有对数权重的一组指标上有 $I_j\le C(s_j+s_{j+1})$。这里的方向由两预测差给出，不能把它当作独立于场的确定性方向。此处没有得到 $\beta_{\rm ord}$ 下的 (7) 或 (8) 所需上界。
+代入[中点比较 (1)](geodesic.md)，得本页 (1)。也可把 $E(M_j)$ 换成
+$$
+      K_j=\frac{\sum_{a=-,+}\mathbb E\int_0^1(R_t^a)^2 dt}
+                       {\sum_{a=-,+}\mathbb E\int_0^1|e_t^a|^2 dt}.      \tag{7}
+$$
+若分母为零，两条轨道与参考轨道重合，约定 $K_j=1$。
+
+还有一个不作指数放大的读数。令
+$$
+       I_j=\sum_{a=-,+}\int_0^1\mathbb E |H_t^aD_t^a|^2dt .
+$$
+由 $\dot D=e+HD$ 和 (5) 直接得
+$$
+               \mathcal A\le 16(s_j+s_{j+1})+4I_j .                  \tag{8}
+$$
+因而也只需在上述有对数权重的一组指标上有 $I_j\le C(s_j+s_{j+1})$。这里协方差作用的方向取决于观测，不可当作独立于场的确定性方向。此处尚未得到 $\beta_{\rm ord}$ 下的 (7) 或 (8) 所需上界。

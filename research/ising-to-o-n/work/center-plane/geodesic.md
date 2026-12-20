@@ -8,18 +8,19 @@ $$
 $$
              B_{pq}=\operatorname{Law}(\sqrt\beta(X+Y)+G).
 $$
-这是[层间布朗桥](../center-kernel/heat.md#一连续切口)半步处的真实边缘乘 $2\sqrt\beta$，并且 $B_{pq}=B_{qp}$。定义 $W_2$ 使用普通欧氏距离。
+这是[层间布朗桥](../center-kernel/heat.md#一连续切口)半步处的真实边缘乘 $2\sqrt\beta$，并且 $B_{pq}=B_{qp}$。
 
-**定理。** 有无维数损失的不等式
+**更正。** 两个中点用共同的中层 $Y$ 和同一布朗噪声生成。以下 $\mathcal A$ 是两条路径的漂移差平方积分。只用中点终点律的 $W_2^2$ 代替 $\mathcal A$ 的早先论证有一个反向的不等式，本文撤回该替换，见末节。
+
+**定理。** 取下文的同步观测，则
 $$
- \boxed{\quad S(p,r)\le S(p,q)+S(q,r)
-                  +\tfrac38 W_2^2(B_{pq},B_{qr}).\quad}                \tag{1}
+ \boxed{\quad S(p,r)\le S(p,q)+S(q,r)+\tfrac38\mathcal A .\quad}       \tag{1}
 $$
 对[真实三层](../center-kernel/action.md#结论) $p=p_{j-1},q=p_j,r=p_{j+1}$，第二个变分不等式给
 $$
-       V(p_j)-V(p_0)\le \tfrac38 W_2^2(B_{pq},B_{qr}).                 \tag{2}
+                 V(p_j)-V(p_0)\le \tfrac38\mathcal A .                 \tag{2}
 $$
-这里 $p_0$ 为柱中心边缘，$j$ 是到中心的距离。故要跨过一步，额外需要的量可只取相邻两张**中点**边缘的输运距离。它们使用了实际相邻层耦合，与[单层各加独立噪声](../center-kernel/gaussian.md)不同。
+这里 $p_0$ 为柱中心边缘，$j$ 是到中心的距离。
 
 ## 平分熵
 
@@ -55,106 +56,106 @@ $$
 $$
 第一项中的归一化因子 $v_p$ 正好消去。
 
-## 中点之间的位移
+## 给定共同中层的同步观测
 
-取两份达到 (3) 等号的三元组
+抽 $Y\sim q$。分别考虑 $(X,Y)\sim\Gamma_{pq}$ 与 $(Z,Y)\sim\Gamma_{rq}$。用 $a=-,+$ 标记两个核，令 $\nu^y_-,\nu^y_+$ 分别为 $X,Z$ 给定 $Y=y$ 的条件律。对每个 $a$，目标轨道分布是先抽 $\xi\sim\nu_a^y$，再加独立布朗噪声，读出
 $$
-           (X,T,Y_1),\qquad (Z,U,Y_2)
+             \sqrt\beta\,t(y+\xi)+\widetilde W_t,\qquad 0\le t\le1 .
 $$
-分别对应 $(p,q)$、$(r,q)$，记 $\rho=B_{pq},\sigma=B_{rq}$。把 $T,U$ 按平方距离最优耦合，再各自按原条件分布独立抽两组端点。记
+时刻 $t$ 的漂移预测 $b_a(t,z,y)$ 为给定观测后的 $\sqrt\beta (y+\xi)$ 均值。后验是将 $\nu_a^y$ 乘上
 $$
-   W=(T+U)/2,\quad D_0=T-U,\quad w=\mathbb E|D_0|^2,\qquad
-   l_\rho=\log(d\rho/d\varphi)
+      \exp\big(\sqrt\beta\, z\cdot(y+\xi)-t\beta|y+\xi|^2/2\big)
 $$
-并同样定义 $l_\sigma$。下列两条估计只用欧氏熵的位移凸性，
-$$
- \begin{aligned}
- D(\operatorname{Law}(W)\Vert\varphi)
-       &\le \tfrac12[D(\rho\Vert\varphi)+D(\sigma\Vert\varphi)]-w/8,\\
- \mathbb E[D_0\cdot(\nabla l_\rho(T)-\nabla l_\sigma(U))]&\le w .
- \end{aligned}                                                       \tag{5}
-$$
+再归一。因而只读当时位置 $z$，漂移有界，且关于 $z$ 一致 Lipschitz，导数是有界信号的后验协方差。
 
-为说明这里所用的具体形式，取 $W_a=(1-a)T+aU$。最优耦合可由紧性取到，其支撑循环单调，否则可取有限个近邻中等小质量的限制律循环互换第二边缘，严格节省平方代价。于是有凸函数 $\psi$ 使支撑上 $U\in\partial\psi(T)$。直接构造时固定一对 $(t_0,u_0)$，对从这对开始的任意有限支撑点链取
-$\sum_{i=0}^{k-1}u_i\cdot(t_{i+1}-t_i)+u_k\cdot(t-t_k)$
-的上确界。闭合到 $t_0$ 给在各支撑第一坐标处的有限上界，再续一点即得次梯度条件。
-
-$0<a<1$ 时，$T$ 是 $W_a$ 的 Lipschitz 函数。它是强凸函数 $(1-a)|t|^2/2+a\psi(t)$ 的共轭函数的梯度。$U$ 有对称结论。两端都有光滑正密度，所以 $W_a$ 也绝对连续，因为其零体积集在上述 Lipschitz 映射下像仍为零体积集。这两个映射在共同的满测集上一一对应到各自端点，由凸函数几乎处处可微可见。记其导数为 $P,Q$，几乎处处半正定对称且 $(1-a)P+aQ=I$。由面积公式，按 $W_a$ 平均时，两端 Lebesgue 熵 $\int f\log f$ 分别为 $W_a$ 的 Lebesgue 熵减去 $\mathbb E\log\det P$、$\mathbb E\log\det Q$。这些式子也可先逐点用密度变换，再用二阶矩有界和端点熵有限积分。由 $\log\det$ 凹得到 Lebesgue 熵不超过两端线性插值。加回高斯二次项就给第一式及一般 $a$ 时的改进 $-a(1-a)w/2$。
-
-在 $a=0$ 端用非负相对熵得
+以独立于 $Y$ 的**同一**标准布朗运动 $W$ 生成
 $$
- D(\operatorname{Law}(W_a)\Vert\varphi)-D(\rho\Vert\varphi)
-                    \ge\mathbb E[l_\rho(W_a)-l_\rho(T)] .
+  dT_t^a=dW_t+b_a(t,T_t^a,Y)\,dt,\qquad T_0^a=0 .
 $$
-$l_\rho$ 的梯度有界，因为它是紧支高斯移位混合对标准高斯密度比的对数。两边除以 $a$，用刚证的上界，令 $a\downarrow0$。加上另一端的对应式就得 (5) 第二行。
+因原观测减去预测积分是协变差为 $tI$ 的连续鞅，每侧都具有所需轨道分布。给定 $Y$，每条轨道都能恢复 $W$。所以 $b_t^a=b_a(t,T_t^a,Y)$ 同时是公共滤过下的鞅。置
+$$
+ T=T_1^-,\quad U=T_1^+,\quad M=(T+U)/2,\qquad
+ \mathcal A=\int_0^1\mathbb E|b_t^- - b_t^+|^2\,dt .
+$$
+$T,U$ 分别服从 $\rho=B_{pq},\sigma=B_{rq}$。在抽完两份轨道后，再各按其终点后验条件独立抽 $X,Z$。这些后验各自只依赖 $T$ 或 $U$，因为按 (3) 等号的三元组结构，原来的 $X,Y$ 给定 $T$ 独立，$Z,Y$ 给定 $U$ 独立。于是
+$$
+ \boxed{\qquad
+   \sqrt\beta\,\mathbb E[(T-U)\cdot(X-Z)]
+     =\mathbb E\left[\left(\int_0^1(b_t^--b_t^+)\,dt\right)
+                             \cdot(b_1^--b_1^+)\right]=\mathcal A .
+ \qquad}                                                              \tag{5}
+$$
+末步用公共滤过鞅性质。这里直接估计伸缩项，无需两份终点之间的最优输运映射。
+
+## 条件熵还原成无条件熵
+
+用 $D_c(H)=\mathbb E D(\operatorname{Law}(H\mid Y)\Vert\varphi)$。有
+$$
+ D_c(M)\le\tfrac12[D_c(T)+D_c(U)]-\tfrac18\mathcal A .
+$$
+确实 $D_c(T_1^a)=\tfrac12\mathbb E\int_0^1 |b_t^a|^2dt$，因为对上面的后验归一因子取对数并沿轨道用 Itô 公式，漂移为 $|b_t^a|^2/2$，且终点归一因子正是相对于标准高斯的密度。对 $M$ 使用平均漂移平方积分的一半作上界。取任意光滑有界且导数有界的测试 $g$，对标准高斯热半群写 $u(t,z)=\log P_{1-t}e^g(z)$，则
+$\partial_tu+\Delta u/2=-|\nabla u|^2/2$。给定 $Y$，沿平均轨道的期望增量至多为平均漂移平方积分的一半。以 $g$ 取熵的变分上确界即得。此处没有要求平均漂移可由平均轨道恢复。
+
+写 $A_q^z$ 对 $q$ 的对数密度为
+$$
+        h(y,z)=\log k(y,z)+\log(d\alpha_q/dq)(y)-\log v_q(z).
+$$
+它对 $z$ 凹。对 $H=T,U,M$ 记
+$$
+ d_H=\mathbb E D(\operatorname{Law}(Y\mid H)\Vert A_q^H).
+$$
+熵链式法则给
+$$
+       D(\operatorname{Law}(H)\Vert\varphi)=D_c(H)-\mathbb E h(Y,H)-d_H .
+$$
+对 $M$ 丢去 $-d_M$，由凹性
+$$
+ D(\operatorname{Law}(M)\Vert\varphi)\le
+ \tfrac12[D(\rho\Vert\varphi)+D(\sigma\Vert\varphi)+d_T+d_U]
+                                                  -\tfrac18\mathcal A . \tag{6}
+$$
 
 ## 省去中间一层
 
-给定 $W$ 就确定 $T,U$。将 (3) 用于 $X,W,Z$，由 (4)、(5) 得
+保留 $(X,M)$ 和 $(Z,M)$ 的联合律，重新按 $M$ 条件独立拼接。由 (3) 得 $S(p,r)\le L_p(X,M)+L_r(Z,M)$。在 (4) 中把 $T$ 换成 $M$ 时，$X$ 的条件熵项相对其先验只会减小，因为 $X$ 给定 $T$ 后与 $M$ 条件独立。另一端同样处理。两端的 $-\log k$ 总变化是
+$\sqrt\beta\,\mathbb E[(T-U)\cdot(X-Z)]/2$。由 (5)、(6)，
 $$
- S(p,r)\le L_p(X,T)+L_r(Z,U)
-           +\frac{\sqrt\beta}2\mathbb E[D_0\cdot(X-Z)]-\frac w8 .      \tag{6}
+ S(p,r)\le L_p(X,T)+L_r(Z,U)+\tfrac12(d_T+d_U)+\tfrac38\mathcal A .
 $$
-对 $\rho,\sigma$ 求对数梯度，分别给出
+在右端加减 $L_q(Y,T)+L_q(Y,U)$，用原两次 (3) 的等号，得到
 $$
- \nabla l_\rho(T)=\sqrt\beta\,\mathbb E[X+Y_1\mid T],\qquad
- \nabla l_\sigma(U)=\sqrt\beta\,\mathbb E[Z+Y_2\mid U].
-$$
-因而 (6) 最后两项至多为
-$$
-             \frac38 w-\frac{\sqrt\beta}2\mathbb E[D_0\cdot(Y_1-Y_2)] .
-$$
-对后一项，无需两个 $Y$ 条件均值之间的 Lipschitz 界。给定 $T=t,U=u$，设 $Y_1,Y_2$ 的条件律为 $\lambda,\zeta$。由
-$\log(d A_q^t/d A_q^u)(y)=\sqrt\beta(t-u)\cdot y+\log(v_q(u)/v_q(t))$
-得
-$$
- \begin{aligned}
- -\sqrt\beta(t-u)\cdot(\lambda Y_1-\zeta Y_2)
-   &=D(\lambda\Vert A_q^t)+D(\zeta\Vert A_q^u)
-          -D(\lambda\Vert A_q^u)-D(\zeta\Vert A_q^t) .
- \end{aligned}
-$$
-取平均并代入，可保留如下加强，
-$$
- \begin{aligned}
- S(p,r)&+\tfrac12\big[D(\rho\Vert B_{qq})+D(\sigma\Vert B_{qq})\big]\\
-       &+\tfrac12\mathbb E\big[D(\lambda\Vert A_q^t)+D(\zeta\Vert A_q^u)
-                      + D(\lambda\Vert A_q^u)+D(\zeta\Vert A_q^t)\big]\\
-       &\le S(p,q)+S(q,r)+\tfrac38 w .
- \end{aligned}                                                        \tag{7}
+ \boxed{\quad
+ S(p,r)+\tfrac12\big[D(\rho\Vert B_{qq})+D(\sigma\Vert B_{qq})+d_T+d_U\big]
+       \le S(p,q)+S(q,r)+\tfrac38\mathcal A .
+ \quad}                                                               \tag{7}
 $$
 这证明 (1)。
 
+若容许将 (1) 的 $3/8$ 换为 $1/2$，有更短的证明。给定同一组 $X,T,U,Z$，以独立公平硬币选 $T,U$ 之一为新中点 $M'$，在 (3) 中仍按这个中点条件独立拼接。中点的相对熵由凸性至多为两端平均，两个条件熵项仍按数据处理。两份 $-\log k$ 的变化平均仍恰为 (5) 的一半。丢弃原来的两项 $L_q$ 即得此版本，无需 (6)。
+
 ## 柱上的一个充分条件
 
-设在距中心 $j$ 步处，对于两边的真实中点 $\rho,\sigma$ 都有
-$$
-       W_2^2(\rho,B_{qq})\le C_j D(\rho\Vert B_{qq}),
-       \qquad W_2^2(\sigma,B_{qq})\le C_j D(\sigma\Vert B_{qq}).        \tag{8}
-$$
-只要求指定的这两份律。由 (3) 的等号版，
-$D(\rho\Vert B_{qq})+D(\sigma\Vert B_{qq})\le2(s_j+s_{j+1})$。
-用 $W_2$ 的三角不等式与 (7)，得
-$$
-             S(p,r)\le \max(1,3C_j/2)(s_j+s_{j+1}).
-$$
-于是若有与 $L$ 无关的 $C$、$c>0$，每个充分大的 $L$ 都有
-$$
-           \sum_{\substack{2\le j<L/2\\ C_j\le C}} \frac1j
-                                    \ge c\log L ,
-$$
-则由[跨两步比较的累积](../center-kernel/action.md#三跨两步比较的累积)与[端部上界](../ising-ii/center.md)，普通居中自由柱的局部聚点沿柱方向平移不变。也可以直接使用 $w\le C(s_j+s_{j+1})$。
-
-还可将 (8) 换成给定共同自旋层 $Y$ 后的比较。给定 $Y$ 时，自耦合中点的核为
+给定共同自旋层 $Y$ 后，自耦合中点的核为
 $$
             B_q^Y(dt)= k(Y,t)v_q(t)\varphi(dt)/(C\alpha_q)(Y).
 $$
-它是 $\sqrt\beta(Y+Y')+G$ 的律，其中 $Y'$ 取自耦合的另一层条件律。若相对这份核，两个实际中点条件律都满足 (8) 型界，则积分所需的两个条件相对熵之和至多为 $2(s_j+s_{j+1})$。例如
+它是 $\sqrt\beta(Y+Y')+G$ 的律，其中 $Y'$ 取自耦合的另一层条件律。因此
 $$
-  D(\operatorname{Law}(Y_1,T)\Vert q(dy)B_q^y(dt))
-   = D(\rho\Vert B_{qq})+\mathbb E D(\lambda\Vert A_q^t)
-   \le 2L_q(Y_1,T).
+  D(\operatorname{Law}(Y,T)\Vert q(dy)B_q^y(dt))
+   = D(\rho\Vert B_{qq})+d_T\le 2L_q(Y,T),
 $$
-给定共同 $Y$ 后分别耦合，再积分，故 $w\le4C_j(s_j+s_{j+1})$。条件耦合也可先在有限网格上优化，再取二阶矩极限。
+另一侧类似。按[沿途协方差](susceptibility.md)可将这些条件熵转换为 $\mathcal A$ 的一个带放大倍数的上界。若每个充分大的 $L$ 都有
+$$
+              \sum_{2\le j<L/2:\ \mathcal A\le C(s_j+s_{j+1})}
+                                   \frac1j\ge c\log L
+$$
+且 $C,c>0$ 与 $L$ 无关，则由[跨两步比较的累积](../center-kernel/action.md#三跨两步比较的累积)与[端部上界](../ising-ii/center.md)，普通居中自由柱的局部聚点沿柱方向平移不变。这里尚未证明这些指标的存在。
 
-以上均未在临界点对这些中点证明统一输运常数。即使已知[任意两侧条件下的平面混合](layer.md)，给定一侧时另一侧仍须积分，不能把只适用于固定两侧的估计直接用于 $B_q^Y$。
+## 只比较终点时的方向
+
+若用 $W_2$ 的最优耦合 $(T',U')$，相对标准高斯的对数密度记为 $l_\rho,l_\sigma$，高斯相对熵的位移凸性给
+$$
+  \mathbb E[(T'-U')\cdot(\nabla l_\rho(T')-\nabla l_\sigma(U'))]
+                          \ \ge\ W_2^2(\rho,\sigma).
+$$
+两端一阶切线界相加给此方向，不能用右侧上界左侧。比如一维中心高斯标准差分别为 $a,b>0$ 时，左边是 $(a-b)^2(1+1/(ab))$。因此 (5) 特意使用同步观测的漂移差。虽然 $W_2^2(\rho,\sigma)\le\mathcal A$，其反向比较没有从这些式子得到。
