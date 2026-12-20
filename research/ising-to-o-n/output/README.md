@@ -15,6 +15,8 @@
 
 对每个 $N\ge2$ 的有序平移遍历态，长波磁涨落有[恰好 $N-1$ 个等振幅横向自由场](../work/continuity/transverse.md)。对 XY，在[同向弱场](../work/lee/resolvent.md)的尺度上，[二阶位移矩的一致可积性](../work/continuity/scalar-variance/mass.md)确定了全尺度极限的扩散系数为 $\rho/m$。
 
+**齐次弱场的全部位移矩。** 对每个固定有序温度和全部有限 $N\ge2$，记 $K_h$ 为单位横向二点，$M(h)$ 为齐次场磁化。则[正场刚度](../work/continuity/warm.md) $h^2\sum_x x_1^2K_h(x)/2$ 在 $h\downarrow0$ 时趋于 $\rho=m^2/A_T$，且按概率 $hK_h(x)/M(h)$ 取样的 $\sqrt h\,x$ 连同各阶矩收敛到 Fourier 变换为 $1/(1+(\rho/m)|p|^2)$ 的位移律。[两组背景共用横向探针](../work/continuity/probe-field.md)可以把均匀场在远端改为可和场，保留零场的锐常数。
+
 **全部有限 $N\ge2$ 的有序态刚度。** 对每个固定温度和任一磁化 $me$、$m>0$ 的平移遍历态，[零场刚度张量](../work/continuity/stiffness.md)在反对称生成元 $T,S$ 上等于 $(m^2/A_T)(Te\cdot Se)$，其中 $A_T$ 是单位横向磁窗的牛顿核系数。角流与全部横向磁窗有联合高斯极限，减去磁场导数后只余独立白噪声。证明将[平面旋转](../work/continuity/ordered-current.md)用于倾斜的内部平面，再用[选择格边端点](../work/continuity/span.md)及[变半径能量估计](../work/continuity/variable.md)处理二维投影半径接近零的位置。
 
 **有序 XY 的刚度等号。** 对每个固定有序温度，[严格零场的横向振幅](../work/continuity/scalar-variance/equality.md)满足 $\rho A_T=m^2$。证明以两种方式计算同一个平面预测的旋转响应。[面上密度平方根的高斯刚性](../work/continuity/orbit-score.md)和[局部配对](../work/continuity/scalar-variance/slice.md)确定有界区域的极限。[两色逆矩](../work/continuity/stem.md)、[外壳能量衰减](../work/continuity/scalar-variance/shell.md)和[在源区消去带权总量](../work/continuity/balance.md)给出[远带平方和](../work/continuity/strip-tail.md)，允许撤掉空间截断。这项证明无需先证明标记核本身趋于常数。
