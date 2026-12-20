@@ -32,7 +32,9 @@
 
 在 XY 模型每个固定 $\beta<\beta_m$，[正场与零场的混合 Gram 估计](work/xy-threshold/field.md)给出 $\sum_{n\ge1}(2^n M(2^{-n})^5)^{1/2}<\infty$。若 $\beta_\chi<\beta_m$，由[根闭迹的两个平方恒等式](work/xy-threshold/closed.md)得到几乎每个中间温度在正下密度的场尺度上有[超对数的损耗放大](work/xy-threshold/criterion.md)。[二访三角界](work/xy-threshold/erasure/triangle.md)与[全阶标记](work/xy-threshold/erasure/potential.md)控制了单条根闭迹的加权耗时。[温度积分](work/xy-threshold/donor.md)和[多条闭迹的重叠](work/xy-threshold/overlap.md)各给出另一种检验。[独立删迹下界](work/xy-threshold/erasure/intersection.md)说明直接分别取样时，配分比代价可能很大。若中间温带存在，在其中几乎每个逆温度，[小场差商的局部极限](work/xy-threshold/quadrupole.md)只能保留总荷 $\pm2$，并满足线性的零场 Gibbs 条件方程。[边界读数](work/xy-threshold/boundary.md)给出这份响应的密度二阶下界。尚未排除这种放大。在几乎每个正逆温度，[固定中性余弦](work/xy-threshold/tilt.md)有单侧次高斯估计，在其中的无磁化区间还有[全矩白噪声极限](work/xy-threshold/transfer.md)，后者用 $R^{-3/2}$ 定标。如果中间温区存在，在其中几乎每个逆温度，固定一荷模板的[远距离相关](work/xy-threshold/rank.md)等于两端系数乘自旋二点再加平方可和的余项。同一组系数也给[小场磁化的线性项](work/xy-threshold/marked.md)。利用[反号偶读数的平方和界](work/xy-threshold/even.md)及[混合模板的温度变差](work/xy-threshold/exception.md)，可将逐点余项改善为任意 $\epsilon>0$ 下的 $O(|x|^{-2+\epsilon})$，并将所有有界局部读数的磁化尺度投影推广到除 Hausdorff 零维集外的整个闭区间。进一步，[极分离壳与预留半键](work/xy-threshold/separation.md)在**每个** $\beta_\chi\le\beta\le\beta_m$ 都给出了全方向的一荷二点比值极限、同一组小场系数和全矩局部磁投影，无须假设两阈值不同。这个定温结论没有给出上述几乎处处的误差速率。早先的[能量检验](work/xy-threshold/record.md)只用固定最近邻能量与普通磁窗平方的协方差。[单键三次磁读数](work/xy-threshold/star.md)的系数已能在整个区间无例外确定。假如有中间温区，其中几乎每点还有[单荷通量的统一场近似](work/xy-threshold/profile.md)。[磁化率阈值研究](work/xy-threshold/README.md)把同一组系数传到高温磁化率、低温自发磁化和零场周期盒。重要推论是[有源物理流两端局部独立](work/xy-threshold/arm.md)，适用于每个临界端点及任意趋远方向。
 
-[反射与拼接](work/continuity/glue.md)使每个平移遍历分量都是纯态。减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。每个有限 $N\ge2$ 的有序平移遍历态恰有 $N-1$ 个[独立等振幅的横向自由场](work/continuity/transverse.md)。[任意有限窗的联合极限](work/continuity/local-wave.md)把强对偶上的依律收敛和二阶矩收敛推广到所有平方可积局部读数，振幅允许为零。对有界 Borel 读数，[相反的阶乘估计](work/continuity/factorial.md)还给出全部混合矩收敛。先对相邻两层控制一个方向的平移差，再按总次数分解读数。向内消两层只付一个阶乘，向外更新则得到一个阶乘分母，插值后的可用矩指数倒数关于厚度成有界凸列。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
+[反射与拼接](work/continuity/glue.md)使每个平移遍历分量都是纯态。减去各自磁化后的[红外涨落](work/continuity/ergodic.md)以 $R^{-5/2}$ 定标，在全部尺度上趋于允许退化的高斯自由场。每个有限 $N\ge2$ 的有序平移遍历态恰有 $N-1$ 个[独立等振幅的横向自由场](work/continuity/transverse.md)。在 $1/(4\pi|x|)$ 的牛顿核归一化下，每个正磁化有序态满足[严格振幅界](work/embedding/association/port-shift.md#三维有序态的严格振幅界) $m^2<\beta a_T<1$。由[最近邻能量与球谐反射代价](work/embedding/association/port-onset.md)，$\beta_{\rm ord}<G_0(N-1/10)$，其中 $G_0$ 是每条边权为一的正 Laplace 算子的原点格林核，XY 还得到 $\beta_{\rm ord}<0.48$。
+
+[任意有限窗的联合极限](work/continuity/local-wave.md)把强对偶上的依律收敛和二阶矩收敛推广到所有平方可积局部读数，振幅允许为零。对有界 Borel 读数，[相反的阶乘估计](work/continuity/factorial.md)还给出全部混合矩收敛。先对相邻两层控制一个方向的平移差，再按总次数分解读数。向内消两层只付一个阶乘，向外更新则得到一个阶乘分母，插值后的可用矩指数倒数关于厚度成有界凸列。这个定标下的结论容许临界时为零，方差定标下的临界非高斯性另待证明。
 
 有限图上的两键正关联已覆盖可沿两点粘合成树的[四点图及两端替换](work/longitudinal-zero/tree.md)，其中 $N\ge3$。当 $N\ge4$，[共根两键](work/longitudinal-zero/apex.md)只须删去公共根后有此结构，包含五点完全图的共根情形。这里的两键读数用底点内积，尚未覆盖一般立方格。
 
@@ -75,6 +77,8 @@
 [单点传播](work/switch/period.md)和[零场星边判据](work/switch/hub.md)把两个问题分别化为同一类检验。在原点与固定厚度平板的有限多个点之间加任意弱的正耦合，比较原点两条镜像近邻键的能量差。对普通自由盒只比较它与周期态，对全体 Gibbs 态还要在任意确定性外自旋下一致比较。
 
 对每个固定有限窗，沿三根轴比较窗口边缘移动一步前后的总变差。任意 $s>2$ 时，[这些差的 $s$ 次幂和](work/continuity/slope.md)由稍大区域的相对熵控制。在 $m_*=0$ 时，所有 Gibbs 态于 $Q_L$ 上的该和一致为 $o(L^2)$。对[任意有限零场铁磁外图](work/ising-ii/prism/binary.md)，任意固定温度还能给 $O(L\log^2(2L))$，在 $N=2$ 给 $O(L)$。证明用[保留 $N-1$ 个坐标的密度比较](work/ising-ii/prism/hyperplane.md)和一棵固定树上的二值边读数恢复测试期望。仍需从这些和式估计走到指定点。
+
+[按时钟逐点生长的截面](work/continuity/growing-cut.md)用相邻同心立方体上的信息增量直接支付边界梯度平方和，避开截面积因子。对普通自由盒，若沿一面延长一格后的零场参考律在半径 $l$ 的这些壳上满足常数 $O(l)$ 的对数 Sobolev 不等式，就能固定原点、沿全部整数半径收敛。对全体 Gibbs 态唯一，同温周期纯态上的一个充分条件是对大熵测试有 $o(l)$ 界。两个函数不等式仍待证明。去掉大熵限制后的 $o(l)$ 界与临界二点不可和矛盾。
 
 另一目标是普通零场自由立方盒固定原点、全部整数半径的极限。[任意弱观测带](work/center-plane/record.md)给出一个只读远带的新判据。若有固定中心异常，则给厚度与 $L$ 同阶的远带各点独立加单位高斯噪声，只保留 $\sqrt{\log^3(2L)/L}$ 倍自旋信号，仍能以一致正优势辨别柱长相差一格的两根真实自由柱。它使用[全分量的配对路上界](work/continuity/real-wick.md)和[给定记录后的指数衰减](work/continuity/noisy-path.md)。
 
