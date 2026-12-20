@@ -10,7 +10,9 @@
 
 **任意有限 $N\ge2$ 的 Lee–Yang 定理。** [波算子闭包](work/continuity/cone-heat.md)用实根簇在首次碰撞时的平方偏差控制齐次多项式的演化。应用于[球面单点积分](work/continuity/cone-source.md)，在任意有限图上，只要第一坐标的边强不小于其余作用矩阵的算子范数，就有 $\operatorname{Re}h_{i1}>|\operatorname{Im}h_{i,\perp}|$ 的多变量无零区。还有两种独立平面荷源的实稳定多项式逼近及允许定向权的版本。另有[四分量的高斯行列式表示](work/dimer-hit/complex.md)。未由此得到任意两键的正关联。
 
-**任意有限 $N\ge2$ 的严格电荷凸性。** 对非空有限连通截面、每条纵边耦合正且层间重复的零场球面柱，[整数荷扇区能量](work/continuity/charge-face.md)满足 $E_{j-1}+E_{j+1}>2E_j$。从三分量起，可在第三轴乘四个独立的[仿射因子](work/longitudinal-zero/symbol.md)，用等号所迫的四点相消与首态聚簇矛盾。这是固定截面的严格性，未给截面增长时的一致下界。
+**任意有限 $N\ge2$ 的严格电荷凸性。** 对非空有限连通截面、每条纵边耦合正且层间重复的零场球面柱，[整数荷扇区能量](work/continuity/charge-face.md)满足 $E_{j-1}+E_{j+1}>2E_j$。从三分量起，可在第三轴乘四个独立的[仿射因子](work/longitudinal-zero/symbol.md)，用等号所迫的四点相消与首态聚簇矛盾。[定量版](work/continuity/charge-quantitative.md)根据下一档曲率、当前扇区内谱隙和一次跃迁振幅，给出了当前曲率的下界，未给截面增长时的一致下界。
+
+同一无零区给[只留一根轴的估计](work/continuity/last-axis.md)。任意有限 $N\ge2$ 可在其余 $N-1$ 个坐标上加任意实场和负半定单点二次项，任意两点协方差矩阵的算子范数仍恰为剩余一轴的二点函数。还有对全部正交坐标作带噪观测时，磁窗平方的预测增益与四阶亏损的比较。
 
 **全体有限 $N\ge2$ 的平移不变态与临界重构。** [磁化长度定理](work/continuity/sphere.md)给出每个正温度全部平移遍历 Gibbs 态的磁化长度相同，且随温度连续。给定方向的最大磁化态唯一。全体平移不变态恰是它们的混合。对 $N\ge4$，证明的关键是[稀疏单点权的淬火变分式](work/continuity/quenched.md)和[单点球谐正性](work/embedding/charge-axis.md)。在稀疏变分式中可以只处理[单点边缘的紧性和尾条件期望](work/continuity/marginal.md)。三分量用[稀疏铁磁改动与压强延拓](work/continuity/anneal.md)。等长推出连续性及支撑面唯一推出面对角反射正性各有一条[有限周期证明](work/continuity/periodic.md)。
 
