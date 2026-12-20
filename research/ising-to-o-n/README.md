@@ -8,6 +8,8 @@
 
 [两流解耦](work/continuity/decouple.md)配合[镜像质量层](work/infrared/barrier.md)证明[零动量刚度为正当且仅当自发磁化为正](work/continuity/onset.md)。在 $\beta_\chi$ 与 $\beta_m$ 均有 $\mathcal T_R=o(R)$、$\operatorname{Var}W_n=o(n)$。还需要将次线性加强为有界。
 
+**任意有限 $N\ge2$ 的 Lee–Yang 定理。** [波算子闭包](work/continuity/cone-heat.md)用实根簇在首次碰撞时的平方偏差控制齐次多项式的演化。应用于[球面单点积分](work/continuity/cone-source.md)，在任意有限图上，只要第一坐标的边强不小于其余作用矩阵的算子范数，就有 $\operatorname{Re}h_{i1}>|\operatorname{Im}h_{i,\perp}|$ 的多变量无零区。还有两种独立平面荷源的实稳定多项式逼近及允许定向权的版本。另有[四分量的高斯行列式表示](work/dimer-hit/complex.md)。未由此得到任意两键的正关联。
+
 **全体有限 $N\ge2$ 的平移不变态与临界重构。** [磁化长度定理](work/continuity/sphere.md)给出每个正温度全部平移遍历 Gibbs 态的磁化长度相同，且随温度连续。给定方向的最大磁化态唯一。全体平移不变态恰是它们的混合。对 $N\ge4$，证明的关键是[稀疏单点权的淬火变分式](work/continuity/quenched.md)和[单点球谐正性](work/embedding/charge-axis.md)。在稀疏变分式中可以只处理[单点边缘的紧性和尾条件期望](work/continuity/marginal.md)。三分量用[稀疏铁磁改动与压强延拓](work/continuity/anneal.md)。等长推出连续性及支撑面唯一推出面对角反射正性各有一条[有限周期证明](work/continuity/periodic.md)。
 
 在[周期磁化率端点](work/continuity/endpoint.md) $\beta_*$ 与[体磁化起点](work/continuity/boundary.md) $\beta_{\rm ord}$，均可固定温度、取偶周期立方体。无限体积极限是唯一平移不变 Gibbs 态且为纯态，方差归一磁场具有非零 Wightman 重构子列。[两种荷源和斜镜反射](work/os/angular.md)给多分量场的分离旋转，[接触配对](work/os/contact.md)在任意收敛网格上延拓到所有联合矩，三阶及以上连通矩无对角质量。[同一插入间距的截断链](work/os/time.md)直接给出任意混合词的全复时间延拓、增长界及正实时间复原。普通自由盒在 $N\le4$ 时也有[同一深内点极限](work/ising-ii/positive.md)，一般 $N$ 可[选择趋近中心的观测点](work/os/vector/root.md)。尚未证明两端点相等。[四点刚性](work/dimer-hit/rigidity.md)把非高斯性化为一个正窗的严格四阶缺口。
@@ -82,7 +84,7 @@
 
 ## 临界刚度与非高斯性
 
-**三维 XY 的固定点二荷融合。** 对全部 $\beta_\chi\le\beta\le\beta_m$，[二荷融合系数为零](work/xy-threshold/zero.md)。普通单臂访问远点的概率是 $o(G(x))$，并且 $K(x)=o(G(x)^2)$。证明用[无向切口](work/embedding/association/undirected-cut.md)和[两个时刻的切链](work/embedding/association/ordered-time.md)，使正融合反设下的二荷读数在同一批尺度上满足[不相容的两条界](work/xy-threshold/third.md)。因此 $(\beta_\chi-s)\chi(s)\to\infty$ 且 $M_{\beta_\chi}(h)^3/h\to\infty$。[再一次镜面折叠](work/xy-threshold/mirror.md)还给出 $\sum_{x\in Q_n}G(x)^2/\log n\to\infty$。固定点融合的消失仍允许荷二二点和有幂次增长。尚未排除所有四点极限均为 Wick 的情形。
+**三维 XY 的固定点二荷融合。** 对全部 $\beta_\chi\le\beta\le\beta_m$，[二荷融合系数为零](work/xy-threshold/zero.md)。普通单臂访问远点的概率是 $o(G(x))$，并且 $K(x)=o(G(x)^2)$。证明用[无向切口](work/embedding/association/undirected-cut.md)和[两个时刻的切链](work/embedding/association/ordered-time.md)，使正融合反设下的二荷读数在同一批尺度上满足[不相容的两条界](work/xy-threshold/third.md)。因此 $(\beta_\chi-s)\chi(s)\to\infty$ 且 $M_{\beta_\chi}(h)^3/h\to\infty$。固定点融合的消失仍允许荷二二点和有幂次增长。尚未排除所有四点极限均为 Wick 的情形。
 
 在同一闭温带，单源与真空在[一根轴的投影平方](work/xy-threshold/dormant/axis.md)上互奇。只记[带噪的单色半度数](work/xy-threshold/dormant/count.md)也可在任意远区把两者分开。反之，若两阈值严格分离，在开区间内几乎每个温度，充分弱的[有噪点积记录](work/xy-threshold/dormant/equivalence.md)给等价的两律。所用记录不同，还未由此排除中间温区。
 
