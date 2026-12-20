@@ -13,9 +13,11 @@
 
 ## 有序相
 
-对每个 $N\ge2$ 的有序平移遍历态，长波磁涨落有[恰好 $N-1$ 个等振幅横向自由场](../work/continuity/transverse.md)。对 XY，在[同向弱场](../work/lee/resolvent.md)的尺度上，[二阶位移矩的一致可积性](../work/continuity/scalar-variance/mass.md)确定了全尺度极限的扩散系数为 $\rho/m$。严格零场振幅与刚度的等号还有以下判据。
+对每个 $N\ge2$ 的有序平移遍历态，长波磁涨落有[恰好 $N-1$ 个等振幅横向自由场](../work/continuity/transverse.md)。对 XY，在[同向弱场](../work/lee/resolvent.md)的尺度上，[二阶位移矩的一致可积性](../work/continuity/scalar-variance/mass.md)确定了全尺度极限的扩散系数为 $\rho/m$。
 
-[局部终点概率](../work/continuity/road.md)和[全格平方和](../work/continuity/square.md)处理 $hR^2\le1$ 的小窗。[短程扣除](../work/continuity/scalar-variance/potential.md)在严格零场仍给标记势的任意阶矩。[两色随机核](../work/continuity/macro-potential.md)给出一个刚度充分条件，只需同一磁窗的两种归一标记核在一列尺度上依概率相合。两者协方差已趋零。另一条充分条件来自[一阶形式](../work/continuity/angle-kernel.md)、[象限角扩散](../work/continuity/scalar-variance/bridge.md)和[平面反射](../work/continuity/plane-stiffness.md)，还要消去截面预测在象限角上能量估计的对数损失。
+**有序 XY 的刚度等号。** 对每个固定有序温度，[严格零场的横向振幅](../work/continuity/scalar-variance/equality.md)满足 $\rho A_T=m^2$。证明以两种方式计算同一个平面预测的旋转响应。[面上密度平方根的高斯刚性](../work/continuity/orbit-score.md)和[局部配对](../work/continuity/scalar-variance/slice.md)确定有界区域的极限。[两色逆矩](../work/continuity/stem.md)、[外壳能量衰减](../work/continuity/scalar-variance/shell.md)和[在源区消去带权总量](../work/continuity/balance.md)给出[远带平方和](../work/continuity/strip-tail.md)，允许撤掉空间截断。这项证明无需先证明标记核本身趋于常数。
+
+[局部终点概率](../work/continuity/road.md)和[全格平方和](../work/continuity/square.md)处理 $hR^2\le1$ 的小窗。[短程扣除](../work/continuity/scalar-variance/potential.md)在严格零场仍给标记势的任意阶矩。另有[两色核的协方差](../work/continuity/macro-potential.md)、[象限角扩散的热方程极限](../work/continuity/scalar-variance/evolution.md)及[块热浴的截面估计](../work/continuity/scalar-variance/bath.md)。
 
 ## 对照
 
@@ -134,7 +136,7 @@ $$
 
 [有限块标量](../work/continuity/block.md)与[任意块最大相关](../work/continuity/maximal.md)只用平移混合、立方对称以及坐标、面对角反射正性。在三维，半径 $r,s$ 两个立方体的中心距离 $D\ge4(1+\max(r,s))$ 时，全部平方可积函数的最大相关至多 $C\sqrt{(1+r)(1+s)}/D$。同样得到单块至远半空间的平方根衰减。这里没有给定第三组观测，亦未以此控制全部外部联合信息。
 
-[齐向态](../work/continuity/spin-wave.md)在任一固定逆温度先减去磁化再按 $R^{-5/2}$ 定标，纵横分量沿全部尺度趋于独立的、允许退化的高斯自由场。其证明结合[牛顿协方差的四点检验](../work/continuity/free.md)与[有符号背景行列式](../work/walsh/finite/pencil.md)。有序相 $m>0$ 时横向振幅满足 $\rho A_T\ge m^2$，[振幅秩一与转动](../work/continuity/transverse.md)给出每个有序温度的纵向振幅均为零。结合[斜轴观测与纵向消失](../work/longitudinal-zero/proof.md)，在每个有限 $N\ge2$、每个固定 $\beta>0$，任一磁化 $me$、$m>0$ 的平移遍历 Gibbs 态都沿全部正实尺度给出恰好 $N-1$ 个独立等振幅的横向自由场，$m^2\le\beta a_T\le1$。
+[齐向态](../work/continuity/spin-wave.md)在任一固定逆温度先减去磁化再按 $R^{-5/2}$ 定标，纵横分量沿全部尺度趋于独立的、允许退化的高斯自由场。其证明结合[牛顿协方差的四点检验](../work/continuity/free.md)与[有符号背景行列式](../work/walsh/finite/pencil.md)。有序相 $m>0$ 时 XY 横向振幅满足[刚度等号](../work/continuity/scalar-variance/equality.md) $\rho A_T=m^2$，[振幅秩一与转动](../work/continuity/transverse.md)给出每个有序温度的纵向振幅均为零。结合[斜轴观测与纵向消失](../work/longitudinal-zero/proof.md)，在每个有限 $N\ge2$、每个固定 $\beta>0$，任一磁化 $me$、$m>0$ 的平移遍历 Gibbs 态都沿全部正实尺度给出恰好 $N-1$ 个独立等振幅的横向自由场，$m^2\le\beta a_T\le1$。
 
 [相对角信息与 Hellinger 亲和](../work/continuity/overlap.md)把临界热迹问题等价为周期体积相隔半周期两层自旋的互信息有界。也可只测一个额外的整体转角携带的信息。在有序相，该角信息为 $\tfrac12\log n+O(1)$。
 
@@ -194,7 +196,7 @@ $$
 
 在三维临界 XY，若 $R G(Re_1)$ 与 $R^3 K_{11}(Re_1)$ 在同一振幅上呈非零牛顿核及其二阶导数，并满足相应小尺度上界，[镜像质量层](../work/ward/wall.md)使平滑缝流趋于零，而[远处的触面迹](../work/infrared/wall.md)给出相反的概率下界。[谱下降计数](../work/ward/step.md)将矛盾传回二进尺度。没有排除角流振幅相对磁振幅趋零的情形。另有[平滑净流的四阶上界](../work/infrared/fourth.md)，量级至多 $C R B_R$。
 
-在有序区，[非齐次弱场](../work/lee/resolvent.md)取 $R^{-2}a$，在共同子列以 $m(D+a)^{-1}$ 表示横向高斯协方差。[弱场与纯态的流](../work/lee/ward.md)给出联合高斯性。还需识别 $D$ 的唯一性和 $\rho A_T=m^2$。
+在有序区，[非齐次弱场](../work/lee/resolvent.md)取 $R^{-2}a$，在共同子列以 $m(D+a)^{-1}$ 表示横向高斯协方差。[弱场与纯态的流](../work/lee/ward.md)给出联合高斯性。由[终点矩](../work/continuity/scalar-variance/mass.md)与[平面旋转](../work/continuity/scalar-variance/equality.md)，沿全部尺度有 $D=-(m/A_T)\Delta$。
 
 ## 一般分量数的选态
 

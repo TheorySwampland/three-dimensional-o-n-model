@@ -50,9 +50,11 @@
 
 对[所有有限 $N\ge2$](work/os/vector/low.md) 的有序平移遍历态，取任意有界可测局部读数 $F$，减去它在磁化方向稳定子下的共同旋转及反射平均 $PF$。[全部这类读数的长波](work/continuity/observable.md)都是同一组 $N-1$ 个横向自由场的线性组合，各系数是期望的旋转导数除以 $m$。沿所有实尺度有强 Schwartz 对偶联合依律收敛和混合矩收敛。一般的 $PF-\nu F$ 由上面的全有限窗结论处理。结合纵向消失，[单标号磁化路径](work/os/vector/share.md)上的纵向导数鞅实际恒零，另见[有限闭路判据](work/os/vector/detour.md)。[连续时钟](work/os/vector/clock.md)把横向二点写成单腿路径的带权停留时间。
 
-**有序 XY 的非齐次弱场。** 固定 $m>0$ 的温度，$\rho$ 为[齐次正场刚度的零场极限](work/lee/stiffness.md)。施加同向场 $R^{-2}a(x/R)$，其中 $a$ 连续且 $0<c\le a\le C$。在自由穷竭态中减去各点磁化，按 $R^{-5/2}$ 定标，[带标签的角度输运](work/continuity/scalar-variance/transport.md)和[二阶矩尾界](work/continuity/scalar-variance/mass.md)把[非齐次弱场定理](work/lee/resolvent.md)推到全部尺度。纵向为零，横向为协方差 $m(-(\rho/m)\Delta+a)^{-1}$ 的高斯场。对齐次场 $h$，按 $hK_h(x)/M(h)$ 抽取的终点在乘 $\sqrt h$ 后有[任意阶矩收敛](work/continuity/displacement.md)。尚未由此识别严格零场的 $\rho A_T=m^2$。
+**有序 XY 的非齐次弱场。** 固定 $m>0$ 的温度，$\rho$ 为[齐次正场刚度的零场极限](work/lee/stiffness.md)。施加同向场 $R^{-2}a(x/R)$，其中 $a$ 连续且 $0<c\le a\le C$。在自由穷竭态中减去各点磁化，按 $R^{-5/2}$ 定标，[带标签的角度输运](work/continuity/scalar-variance/transport.md)和[二阶矩尾界](work/continuity/scalar-variance/mass.md)把[非齐次弱场定理](work/lee/resolvent.md)推到全部尺度。纵向为零，横向为协方差 $m(-(\rho/m)\Delta+a)^{-1}$ 的高斯场。对齐次场 $h$，按 $hK_h(x)/M(h)$ 抽取的终点在乘 $\sqrt h$ 后有[任意阶矩收敛](work/continuity/displacement.md)。
 
-[局部终点概率](work/continuity/road.md)和[全格平方和](work/continuity/square.md)处理 $hR^2\le1$ 的小窗。[短程扣除](work/continuity/scalar-variance/potential.md)在严格零场仍给标记势的任意阶矩。[两色随机核](work/continuity/macro-potential.md)给出一个刚度充分条件，只需同一磁窗的两种归一标记核在一列尺度上依概率相合。两者协方差已趋零。另一条充分条件来自[一阶形式](work/continuity/angle-kernel.md)、[象限角扩散](work/continuity/scalar-variance/bridge.md)和[平面反射](work/continuity/plane-stiffness.md)，还要消去截面预测在象限角上能量估计的对数损失。
+**有序 XY 的刚度等号。** 对每个固定有序温度，[严格零场的横向振幅](work/continuity/scalar-variance/equality.md)满足 $\rho A_T=m^2$。证明以两种方式计算同一个平面预测的旋转响应。[面上密度平方根的高斯刚性](work/continuity/orbit-score.md)和[局部配对](work/continuity/scalar-variance/slice.md)确定有界区域的极限。[两色逆矩](work/continuity/stem.md)、[外壳能量衰减](work/continuity/scalar-variance/shell.md)和[在源区消去带权总量](work/continuity/balance.md)给出[远带平方和](work/continuity/strip-tail.md)，允许撤掉空间截断。这项证明无需先证明标记核本身趋于常数。
+
+[局部终点概率](work/continuity/road.md)和[全格平方和](work/continuity/square.md)处理 $hR^2\le1$ 的小窗。[短程扣除](work/continuity/scalar-variance/potential.md)在严格零场仍给标记势的任意阶矩。另有[两色核的协方差](work/continuity/macro-potential.md)、[象限角扩散的热方程极限](work/continuity/scalar-variance/evolution.md)及[块热浴的截面估计](work/continuity/scalar-variance/bath.md)。
 
 ## 临界 Gibbs 态
 
