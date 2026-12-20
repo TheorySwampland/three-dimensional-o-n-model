@@ -58,6 +58,8 @@ $\sum J_{xy}s_x\cdot(s_y-e_X)$，其中 $e_X$ 为正第一轴。每个外邻点�
 
 ## 回到零场
 
+这里也可只用[两块坐标单项式的夹逼](../center-plane/twoblock.md)直接比较零场与两个对齐边界。
+
 对于 $N=2,3,4$，在任意有限铁磁图上有
 $$
  \langle X_iX_j\rangle_{h,V}
