@@ -21,6 +21,21 @@ $$
 
 其中 $m^+_r$ 是 $Q_r$ 中心的固定角磁化。由 $m^+_r\downarrow m^+=0$ 得 $G_\beta(x)\to0$。$G_\beta$ 为平移不变协方差核，设其 Bochner 谱概率测度为 $\mu$，约定 $G_\beta(x)=\int e^{ip\cdot x}\,d\mu(p)$。$M_f^2$ 就是 $\mu(\{0\})$，因为归一化立方体字符平均的模平方有界且逐点趋于原点指示函数。这一存在性论证对所有 $\beta$ 有效。
 
+### 谱概率测度的盒构造
+
+上述存在性只需 $G(0)=1$ 和 $G(x-y)$ 的正半定性，也适用于任意有限分量数的归一点积核。记 $B_r=\{0,\ldots,r-1\}^3$，在三维环面 $\mathbb T^3$ 的概率 Haar 测度上取密度
+$
+         f_r(p)=\frac1{|B_r|}
+          \sum_{x,y\in B_r}G(x-y)e^{-\mathrm i p\cdot(x-y)} .
+$
+在有限正半定矩阵上用向量 $(e^{\mathrm i p\cdot x})_{x\in B_r}$ 即有 $f_r\ge0$。若 $G$ 是实协方差，可分别取余弦、正弦两份二次型相加。由字符正交，
+$
+     \int_{\mathbb T^3} e^{\mathrm i p\cdot k} f_r(p)\,\frac{dp}{(2\pi)^3}
+         =G(k)\frac{|B_r\cap(B_r+k)|}{|B_r|}
+         =G(k)\prod_{j=1}^3(1-|k_j|/r)_+ .
+$
+特别地总质量是一。紧环面上取概率弱聚点，每个固定 $k$ 的字符连续有界，上式给极限字符矩 $G(k)$。三角多项式一致稠密，故极限唯一。也可在每个 $r$ 用 $(\pi/r)\{0,\ldots,2r-1\}^3$ 上的均匀概率替代 Haar。正交条件改成 $x-y\equiv k\bmod 2r$，当 $|k|_\infty<r$ 时仍等价于 $x-y=k$。这一构造允许谱测度有原子。
+
 ### 条件一维谱
 
 写 $p=(\omega,q)$，对后两个频率的边缘 $\nu$ 作测度分解 $d\mu=d\mu_q(\omega)\,d\nu(q)$。$\mu_q$ 为条件概率。置
