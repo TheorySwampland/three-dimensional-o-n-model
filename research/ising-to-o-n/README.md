@@ -20,13 +20,13 @@
 
 对 $N\ge5$ 的有序平移遍历态和正交横轴 $Y,Z$，固定原点插入 $Y_0 Z_0$。[两条横向腿的极限](work/os/vector/ray.md)允许两个外点的涂抹尺度各自趋于无穷，核是 $\gamma G(x)G(z)$，其中 $G(x)=1/(4\pi |x|)$。由[无穷路的重配对](work/os/vector/splice.md)、[三点下界](work/os/vector/vertex.md)及[同点严格亏损](work/os/vector/deficit.md)，有 $0<\gamma<a_T^2$。两个内点重合，这与横向自旋本身的高斯极限相容。由[反射正性下的条件期望](work/os/vector/isolate.md)，给定全部自旋长波后，该二次场的条件均值恰为 $\gamma/a_T^2$ 倍的 Wick 乘积。[无限路径上的局部访问](work/os/vector/decorate.md)给出[横向长波空间的一维性](work/os/vector/one.md)，从而 $\gamma=a_T^2\nu(X_0^2-Y_0^2)/m^2$，其中 $X$ 沿磁化方向。
 
-对[所有有限 $N\ge2$](work/os/vector/low.md) 的有序平移遍历态，取任意有界可测局部读数 $F$，减去它在磁化方向稳定子下的共同旋转及反射平均 $PF$。[全部这类读数的长波](work/continuity/observable.md)都是同一组 $N-1$ 个横向自由场的线性组合，各系数是期望的旋转导数除以 $m$。沿所有实尺度有强 Schwartz 对偶联合依律收敛和混合矩收敛。尚未处理一般的 $PF-\nu F$。若 $N\ge5$ 有纵向振幅，则只看无色边重数的[纵向导数总变差](work/os/vector/measure.md)在半径 $r$ 必恰为 $\sqrt r$ 阶。只读一条[单标号磁化路径](work/os/vector/share.md)就有更弱的检验。路径上的纵向导数鞅 $M_n$ 满足[次线性二阶矩](work/os/vector/step.md) $\mathbb E M_n^2=o(n)$。由[加接有限闭路](work/os/vector/detour.md)，$a_L=0$ 当且仅当 $\sup_n\mathbb E|M_n|<\infty$。即使只控制其中一侧的均值也足够。
+对[所有有限 $N\ge2$](work/os/vector/low.md) 的有序平移遍历态，取任意有界可测局部读数 $F$，减去它在磁化方向稳定子下的共同旋转及反射平均 $PF$。[全部这类读数的长波](work/continuity/observable.md)都是同一组 $N-1$ 个横向自由场的线性组合，各系数是期望的旋转导数除以 $m$。沿所有实尺度有强 Schwartz 对偶联合依律收敛和混合矩收敛。尚未处理一般的 $PF-\nu F$。若 $N\ge5$ 有纵向振幅，则只看无色边重数的[纵向导数总变差](work/os/vector/measure.md)在半径 $r$ 必恰为 $\sqrt r$ 阶。只读一条[单标号磁化路径](work/os/vector/share.md)就有更弱的检验。路径上的纵向导数鞅 $M_n$ 满足[次线性二阶矩](work/os/vector/step.md) $\mathbb E M_n^2=o(n)$。由[加接有限闭路](work/os/vector/detour.md)，$a_L=0$ 当且仅当 $\sup_n\mathbb E|M_n|<\infty$。即使只控制其中一侧的均值也足够。[连续时钟](work/os/vector/clock.md)把横向二点写成单腿路径的带权停留时间。若有纵向振幅，任意窄的响应区间内，星形边的正、负响应都须在桥概率加权下发散。
 
 ## 临界 Gibbs 态
 
 固定 $\beta=\beta_{\rm ord}$。对任意有限 $N\ge2$，[平行层的反向相对熵](work/os/vector/bridge.md)将唯一性从平移不变态扩到在任意两条坐标轴方向平移不变的 Gibbs 态，无须有限图逼近。首要问题是去掉剩余平移条件，证明任意确定性外自旋下固定内盒边缘的总变差直径随外盒扩大趋于零。
 
-[表面积以下的相对熵](work/os/vector/surface.md)给出每个固定局部测试偏离 $\pi$ 超过固定量的根点数是 $o(L^2)$，一致于所有 Gibbs 态。整格总变差可由[任一奇偶子格上的余维一投影](work/ising-ii/scalar.md)完整保留。两者都允许稀疏异常。因而[两个线性无关格平移](work/os/vector/surface.md#局部偏差的计数)已足以保证唯一性。XY 另可处理[同一闭半圆内的任意远处外角](work/lee/phase/exterior.md#共同半平面及其有限偏差)。
+[表面积以下的相对熵](work/os/vector/surface.md)给出每个固定局部测试偏离 $\pi$ 超过固定量的根点数是 $o(L^2)$，一致于所有 Gibbs 态。整格总变差可由[任一奇偶子格上的余维一投影](work/ising-ii/scalar.md)完整保留。两者都允许稀疏异常。因而[两个线性无关格平移](work/os/vector/surface.md#局部偏差的计数)已足以保证唯一性。XY 任意外角下固定窗的[非中性密度](work/continuity/mirror.md#固定窗的密度)一致由全对齐磁化控制。对全部矩，另可处理[同一闭半圆内的任意远处外角](work/lee/phase/exterior.md#共同半平面及其有限偏差)。
 
 对全体边界和普通自由盒都可用[原点的单坐标判据](work/continuity/probe.md)。只在不含原点的两个相邻层加任意小的固定局部试验，所需上界分别为 (1) 和 (2)。另一种方法只读[共同单轴绝对值](work/continuity/magnitude.md)，对原态作一次整体随机转动后，各有限窗内一个坐标的绝对值联合律足以识别 $\pi$。在 $N=2,3$，[这个投影还保留整格总变差](work/ising-ii/overlap.md)。对 XY，只要[任一非零中性电荷的 Fourier 模长](work/ising-ii/prism/strict.md#复-fourier-模长的唯一最大化)达到 $\pi$ 的值，就已强制全态相同。即使另一端任意远移，[相对缺损](work/ising-ii/remote.md)也控制固定端点的邻边差。
 
