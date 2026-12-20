@@ -4,6 +4,77 @@
 
 ## 目前最强的比较与缺口
 
+### 原自由柱的逐荷对数下界
+
+令 $m=E_1(R)$，$\Delta_{0,+}$ 是荷零、关于角反射偶的第一激发相对真空的能量，记
+$$
+ b=Rm,\qquad T=\mathcal T_R,\qquad U=1+\sqrt{T/(R\Delta_{0,+})}.
+$$
+对每个 $R$ 及每个非零整数荷，[中性硬端的松弛时间 (1)–(6)](relaxation.md)给出
+$$
+ \boxed{\qquad
+      \frac{R E_q(R)}{|q|}\ge c\left[b+
+                \frac{\log(1+bU |q|)}{U}\right].
+ \qquad}
+$$
+此处 $R$ 无需创纪录。先在长度 $N\asymp R U$ 处压低中性硬端谱矩，再用一荷传递到长度 $2N$，此时固定端曲率至多 $4/(Nm)$。把接线比较用于这一长度，估计角分布的整个尾部。小 $Nm$ 时反过来用原长度上的 $m(2R+2)T\gtrsim1$，从而消去对小能量取对数的损失。
+
+若在临界点 $\liminf_R b>0$ 且 $U$ 有界，则先固定正整数荷取 $R\to\infty$ 的下极限，得 $c'\log(1+q)$ 的增益，再送 $q\to\infty$。两项条件都尚未证明。沿无界纪录有 $bT\asymp1$ 或 $R\Delta_{0,+}\le C T/\log^2(2+bT)$。在其中 $b\ge b_0>0$ 的部分，再用[软端阈值 (1)–(4)](threshold.md)对不同长度反复减半场强，可同时得到
+$$
+ R\Delta_{0,+}\le C_{b_0}\min\left\{
+ \frac{T}{\log^2(2+T)},\frac{\log(2R)}{\log(2+T)}\right\}.
+$$
+特别地，若还有 $T\ge R^\alpha$，$\alpha>0$ 固定，则中性偶隙至多为 $C_{\alpha,b_0}/R$。此结论不要求全格二点有非接触的极限。
+
+### 同一正场上的全部距离和全部矩
+
+取齐次纵场 $h>0$，先取全格自由极限，写 $M=\langle\cos\theta_0\rangle_h$，$K_h(x)=\langle\sin\theta_0\sin\theta_x\rangle_h$，$\chi=M/h=\sum_xK_h(x)$。在下面的估计中 $T=\mathcal T_R=\max_{j\le R}\mathcal T_j$。定义
+$$
+ V_h(t)=h^2\sum_x K_h(x)(1-\cos(t x_1)),\qquad
+ d_p(h)^p=\chi^{-1}\sum_x |x_1|^p K_h(x),\quad
+ \rho(h)=h^2\chi d_2(h)^2/2 .
+$$
+对所有充分大的纪录半径，只要 $R^3 hM\le T$ 或 $R^3V_h(1/R)\le\epsilon T$，就有
+$$
+ \boxed{\qquad K_h(n e_1)\ge c R^{-2} e^{-C n/R},\qquad
+ \sum_{n\le |x|_\infty\le C R e^{Cn/R}} K_h(x)\ge c R e^{-C n/R}
+                 \quad(n\ge1).\qquad}
+$$
+常数仅依赖模型。[有限横宽 (3)](aperture.md)在两带上取得虚角下界。[保留强带 (1)–(10)](guard.md)给新增的齐次场安排恒定角度的邻域，使短距对只有齐次场贡献。远过带宽的部分用整个环带的曲率支付，再将横向三角权对应的慢谱平移到指定距离。这样消去了磁化率损失和指数中含 $\log R$ 的附加项。
+
+设 $L=(hM)^{-1/3}$。在 $n\le\lceil BL\log(2L)\rceil$ 内，[有限平均 (1)–(4)](nearby.md)将逐点下界保持到 $R/L\le\min(c_B T,c'R^{1/7})$。反过来，若某个 $B>0,\alpha\in(0,1]$ 及所有充分小场满足
+$$
+        L^2 K_h(\lceil B L\log(2L)\rceil e_1)
+                       \le C\exp[-c_1(\log(2L))^\alpha],
+$$
+则[单频响应 (7)](reach.md)给 $\mathcal T_R\le C'(\log(2R))^{1-\alpha}$。端点 $\alpha=1$ 足以闭合，尚未由 $\beta_\chi$ 推出。
+
+在每个充分大的纪录取 $R^3 V_h(1/R)=\epsilon T$。由[同时取矩 (1)–(5)](momentwindow.md)，同一个场满足
+$$
+        T\le C R\rho(h),\qquad
+        \chi\, d_p(h)^p\ge c R(c p R)^p\qquad (2\le p<\infty).
+$$
+因此只须证明
+$$
+ \sup_{0<h<h_0}\rho(h)\inf_{2\le p<\infty}
+                 \left[\chi(d_p(h)/p)^p\right]^{1/(p+1)}<\infty .
+$$
+这个上界尚缺。若只假定某个固定 $p\ge2$ 的 $hM d_p^3$ 有界，则存在 $0<\eta<1/2$，令 $\alpha=(1-\eta)/(p+2-\eta)$，有
+$$
+ \mathcal T_R\le C R^\alpha,\qquad
+ E_q(R)\ge c |q| (|q|/|B_R|)^{1/(2-\alpha)}
+                       \quad (1\le |q|\le |B_R|).
+$$
+较[原固定阶估计 (4)](order.md)去掉了对数因子。固定阶仍有尺寸幂损失。
+
+### 开路与 Ising 换源的差别
+
+[强带开路的阶乘矩](factorial.md)在 $R^3 hM\le T$ 给出两块相距常数倍 $R$、边长也为常数倍 $R$ 的长方体。对每个 $1\le q\le cT$，给每块各插入 $q$ 条求和的横向外腿，只保留全部跨块配对，所得权仍至少是 $q!(cR^4)^q$。这个下界容许 Wick 配对的阶乘量级，尚不能排除高斯性。
+
+[幽灵点折叠 (1)–(5)](ghostfold.md)在同一份随机径向削弱 $D_i=1-t_i$ 上给出 $\mathbb E D_i=m_i^2$ 和 $|\operatorname{Cov}(D_i,D_j)|\le 5m_im_jK_{ij}$，其中 $m_i$ 为局部磁化。Ising 双流的幽灵簇指示有相应方差恒等式。XY 要另外保留四腿均不通幽灵点的直连权，才能消去短距离的裸平方项。
+
+还有一条针对 $Q=hM\xi^3$ 有界时剩余困难的路径结论。设 $\xi=d_2/\sqrt2$，$m_T(h)$ 为正场横向指数质量，$v=1/(m_T(h)L)$。若此时刚度无界，就有 $v\to\infty$ 的场列。[首达整带](invisibility.md)、[撤场后补探针](localprobe.md)、[稀疏集合](patchprobe.md)及[零场荷矩](cavitymoment.md)可用于同一段受削弱的轨迹。[收缩盒 (2)](shrinkingprobe.md)在 $r=\lfloor L v^{-2/5}\rfloor$ 给出自由半空间边界原点的零场局部磁化率与全格对应量之比至多 $Cv^{-14/15}$。[整段贯穿 (1)–(2)](corridor.md)还迫使一条连续轨迹各点的局部响应很小，即使恢复根附近的普通边也一样，而周围同尺度大盒的二点总亏损却很小。尚未证明两者不能共存。
+
 ### 正场窗口给出的刚度上界
 
 沿第一自旋分量加齐次场 $h>0$，先取全格自由极限，写
