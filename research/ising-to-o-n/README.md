@@ -6,7 +6,9 @@
 
 [镜面折叠](work/sector/fold.md)现已给出 XY 的反射差分下界。对 $\beta_\chi\le\beta\le\beta_m$，[保留首次失败后的远腿](work/xy-threshold/mirror.md)给出 $nG(ne_1)\sum_{k\le n} kG(ke_1)\to\infty$，从而 $X_R/R^{4/3}\to\infty$、$B_R/\log R\to\infty$。另有[同一列尺度](work/os/reflection.md)使 $X_r/X_R\le C(r/R)^{3/2}$ 对所有 $1\le r\le R$ 成立。还要把指数严格推过 $3/2$ 并去掉子列限制。
 
-[固定普通端的任意外荷](work/xy-threshold/dormant/ladder.md)在上述闭温带有相对极限。把原点一荷或中性空表换成同总荷固定模板，只须其余固定数的标号都趋远，它们可任意重合，磁矩比趋于一荷系数或原中性矩。[任意固定阶的分离端](work/xy-threshold/dormant/matching.md)逐端替换即得乘积。[直径受限版本](work/xy-threshold/order.md)及[平移比和空窗](work/xy-threshold/power-window.md)另有定量误差。这些读数没有把分母换成 Wick 和。[同向非负外场](work/xy-threshold/dormant/ambient.md)允许任意多趋远的场点，局部弱场在一阶另给显式卷积。[确定外角](work/xy-threshold/dormant/exterior.md)的高次谐波以齐向磁化为标尺。
+**同一子列上的所有固定整数荷。** 对 $\beta_\chi\le\beta\le\beta_m$，用[共同正规尺度](work/embedding/association/harmonic-power.md)及[成对的辅助荷](work/embedding/association/harmonic-all.md)，各个 $q\ne0$ 的格点谐波按自身轴向二点归一后，分离数据给出同一实时间理论中的非零温和场，具有唯一真空线、共同不变词域、闭前锥谱和类空交换。[有限维转角轨道](work/embedding/association/harmonic-orbit.md)尚未给出一般高荷的洛伦兹标量性。另在[附加的合格条件](work/embedding/association/harmonic-complete.md)下，一、二荷有联合标量 Wightman 重构且相应三点非零。可另读[二点的自旋限制](work/embedding/association/harmonic-spin.md)及[一荷高斯反设的交换关系](work/embedding/association/harmonic-commutator.md)。这些结论不等于一荷非高斯性。
+
+[固定普通端的任意外荷](work/xy-threshold/dormant/ladder.md)在上述闭温带有相对极限。把原点一荷或中性空表换成同总荷固定模板，只须其余固定数的标号都趋远，它们可任意重合，磁矩比趋于一荷系数或原中性矩。[任意固定阶的分离端](work/xy-threshold/dormant/matching.md)逐端替换即得乘积。参看[候选温区的读数](work/xy-threshold/dormant/README.md)和[荷数窗口](work/embedding/association/charge-window.md)。[直径受限版本](work/xy-threshold/order.md)及[平移比和空窗](work/xy-threshold/power-window.md)另有定量误差。这些读数没有把分母换成 Wick 和。[同向非负外场](work/xy-threshold/dormant/ambient.md)允许任意多趋远的场点，局部弱场在一阶另给显式卷积。[确定外角](work/xy-threshold/dormant/exterior.md)的高次谐波以齐向磁化为标尺。
 
 [自适应 Wick 泛函](work/embedding/association/probe-wick.md)给出[单流触面估计](work/embedding/association/probe-root.md)。任意有限零场铁磁 XY 反射图上，普通根闭迹触及公共镜面的概率平方不超过根与镜像的二荷关联。证明对任意实平面场直接比较协方差算子范数和不使用外场腿的单路质量。结合[固定点融合系数](work/xy-threshold/zero.md)，在上述整个温度区间，距镜面 $r$ 处的普通根闭迹触面概率为 $o(G(2r e_1))$。这个上界不排除固定正窗的高斯极限。
 
@@ -14,7 +16,7 @@
 
 **任意有限 $N\ge2$ 的 Lee–Yang 定理。** [波算子闭包](work/continuity/cone-heat.md)用实根簇在首次碰撞时的平方偏差控制齐次多项式的演化。应用于[球面单点积分](work/continuity/cone-source.md)，在任意有限图上，只要第一坐标的边强不小于其余作用矩阵的算子范数，就有 $\operatorname{Re}h_{i1}>|\operatorname{Im}h_{i,\perp}|$ 的多变量无零区。还有两种独立平面荷源的实稳定多项式逼近及允许定向权的版本。另有[四分量的高斯行列式表示](work/dimer-hit/complex.md)。未由此得到任意两键的正关联。
 
-在[充分弱耦合](work/dimer-hit/direct.md)下，任意固定顶点数及 $N\ge1$ 都有两键协方差的锐夹逼。用[割点拼接](work/dimer-hit/glue.md)可以接任意强度的桥。另有[平方重权高斯树](work/dimer-hit/tree-heat.md)上两个非负源与任意有符号测试的混合四阶界。[十二点环](work/dimer-hit/cubic/xy-cycle.md)已否定混号方向的全图推广，即使 $N=2$ 也是如此。这个反例没有否定真正的两键正关联。[热核图的边时间](work/dimer-hit/metric.md)给出一个等价判据。
+在[分量数对给定图大小充分大](work/dimer-hit/saddle-guide.md)时，两键正关联已覆盖任意非负作用强度。分量阈值依赖顶点数，尚未得到固定 $N$ 下的一般图结论。在[充分弱耦合](work/dimer-hit/direct.md)下，任意固定顶点数及 $N\ge1$ 都有两键协方差的锐夹逼。用[割点拼接](work/dimer-hit/glue.md)可以接任意强度的桥。另有[平方重权高斯树](work/dimer-hit/tree-heat.md)上两个非负源与任意有符号测试的混合四阶界。[十二点环](work/dimer-hit/cubic/xy-cycle.md)已否定混号方向的全图推广，即使 $N=2$ 也是如此。这个反例没有否定真正的两键正关联。[热核图的边时间](work/dimer-hit/metric.md)给出一个等价判据。
 
 **任意有限 $N\ge2$ 的严格电荷凸性。** 对非空有限连通截面、每条纵边耦合正且层间重复的零场球面柱，[整数荷扇区能量](work/continuity/charge-face.md)满足 $E_{j-1}+E_{j+1}>2E_j$。从三分量起，可在第三轴乘四个独立的[仿射因子](work/longitudinal-zero/symbol.md)，用等号所迫的四点相消与首态聚簇矛盾。[定量版](work/continuity/charge-quantitative.md)根据下一档曲率、当前扇区内谱隙和一次跃迁振幅，给出了当前曲率的下界，未给截面增长时的一致下界。
 
@@ -38,7 +40,7 @@
 
 有限图上的两键正关联已覆盖可沿两点粘合成树的[四点图及两端替换](work/longitudinal-zero/tree.md)，其中 $N\ge3$。当 $N\ge4$，[共根两键](work/longitudinal-zero/apex.md)只须删去公共根后有此结构，包含五点完全图的共根情形。这里的两键读数用底点内积，尚未覆盖一般立方格。
 
-[单分量的对应结论](work/continuity/scalar.md)另列已有 Ising 定理的输入。有序集恰为 $(\beta_{\rm ord},\infty)$ 在 $N=1,2$ 成立。一般 $N$ 已知该集开、含充分大的逆温度，仍须排除重入。[非负动量占据数](work/lee/momentum.md)把重入与一个混合协方差的区间积分发散联系起来。另有[齐次零场周期格的两窗检验](work/continuity/radius.md)。
+[单分量的对应结论](work/continuity/scalar.md)可用[两色换流](work/continuity/scalar-phase/index.md)和平移不变正边界态的[截断二点估计](work/continuity/scalar-variance/main.md)得到。有序集恰为 $(\beta_{\rm ord},\infty)$ 在 $N=1,2$ 成立。一般 $N$ 已知该集开、含充分大的逆温度，仍须排除重入。[非负动量占据数](work/lee/momentum.md)把重入与一个混合协方差的区间积分发散联系起来。另有[齐次零场周期格的两窗检验](work/continuity/radius.md)。
 
 **任意有限分量数的 Goldstone 极限。** 对 $N\ge5$，在任意固定 $\beta>0$ 和任一零场平移遍历 Gibbs 态中，若磁化为 $me$、$m>0$，则[斜轴的稀疏观测](work/longitudinal-zero/proof.md)给 $a_L=0$，$m^2\le\beta a_T\le1$，所有单点多项式的长波也都由这 $N-1$ 个模式决定。证明将[后验观测的高频消去](work/longitudinal-zero/sparse.md)与有符号权的条件方差比较合用。任一斜轴上若有两种独立的长波，一至三次读数会迫使 $\nu(X^2-Y^2)=m$，与同点上界 $m^2<m$ 矛盾。另有[仅用三个倾角和四次以内多项式的短证](work/longitudinal-zero/short.md)，不需无穷路径的重配对。还可用[直线段上的稀疏观测](work/longitudinal-zero/line.md)和[多结果记录](work/longitudinal-zero/product.md)，使格轴上任意两点的[有界读数](work/longitudinal-zero/edge.md)在二阶意义下只剩均值旋转导数指定的横向部分。进一步，[任意有限窗的后验估计](work/longitudinal-zero/window.md)与[单轴重构](work/longitudinal-zero/local.md)处理 $N\ge5$，[双组振幅](work/longitudinal-zero/low.md)处理 $2\le N\le4$。因此在每个正磁化平移遍历态中，**全部固定有限窗**的平方可积读数只剩相同的横向自由场，系数由[均值转动导数](work/continuity/factorial.md#有序态的系数)给出。任意有界局部读数有全矩收敛。[高分量的直接证明](work/longitudinal-zero/direct.md)和[二至四分量的倾角证明](work/longitudinal-zero/tilt.md)均可省去有序态无穷路径。[零磁化时的判据](work/longitudinal-zero/critical.md)仍含条件矩阵比较。特别地，最近邻点积的这一长波为零。此前的[严格纵横差](work/embedding/association/gap.md)、[双端比较](work/longitudinal-zero/pair.md)、[局部改动](work/longitudinal-zero/maximum.md)另有有限图应用。
 
@@ -50,7 +52,11 @@
 
 **有序 XY 的非齐次弱场。** 固定 $m>0$ 的温度，$\rho$ 为[齐次正场刚度的零场极限](work/lee/stiffness.md)。施加同向场 $R^{-2}a(x/R)$，其中 $a$ 连续且 $0<c\le a\le C$。在自由穷竭态中减去各点磁化，按 $R^{-5/2}$ 定标，[带标签的角度输运](work/continuity/scalar-variance/transport.md)和[二阶矩尾界](work/continuity/scalar-variance/mass.md)把[非齐次弱场定理](work/lee/resolvent.md)推到全部尺度。纵向为零，横向为协方差 $m(-(\rho/m)\Delta+a)^{-1}$ 的高斯场。对齐次场 $h$，按 $hK_h(x)/M(h)$ 抽取的终点在乘 $\sqrt h$ 后有[任意阶矩收敛](work/continuity/displacement.md)。尚未由此识别严格零场的 $\rho A_T=m^2$。
 
+[局部终点概率](work/continuity/road.md)和[全格平方和](work/continuity/square.md)处理 $hR^2\le1$ 的小窗。[短程扣除](work/continuity/scalar-variance/potential.md)在严格零场仍给标记势的任意阶矩。[两色随机核](work/continuity/macro-potential.md)给出一个刚度充分条件，只需同一磁窗的两种归一标记核在一列尺度上依概率相合。两者协方差已趋零。另一条充分条件来自[一阶形式](work/continuity/angle-kernel.md)、[象限角扩散](work/continuity/scalar-variance/bridge.md)和[平面反射](work/continuity/plane-stiffness.md)，还要消去截面预测在象限角上能量估计的对数损失。
+
 ## 临界 Gibbs 态
+
+任取 $m_*=0$ 的固定温度。[分块长度](work/center-kernel/partition.md)把任意 Gibbs 态与平移不变态的总变差保留在整体正交旋转平均后的少量实读数上，每个格点只需 $\lceil(N-1)/4\rceil$ 个数。给定绝对值后的条件符号若另有唯一性，见[纯态的实场扰动](work/center-kernel/pure.md)。固定中心问题另有[自由柱判据及记录](work/center-kernel/README.md)。
 
 固定 $\beta=\beta_{\rm ord}$。对任意有限 $N\ge2$，[平行层的反向相对熵](work/os/vector/bridge.md)将唯一性从平移不变态扩到在任意两条坐标轴方向平移不变的 Gibbs 态，无须有限图逼近。首要问题是去掉剩余平移条件，证明任意确定性外自旋下固定内盒边缘的总变差直径随外盒扩大趋于零。
 

@@ -11,11 +11,19 @@
 * [双副本](../work/switch/identity.md)把同分量负四阶累积量写为同图上两次配对的端点分割不同的正权和。直接把四条外腿合到一个顶点可证严格下界，但在相互距离相当的四点上只给出 $G^4$ 量级。[四副本](../work/triality/identity.md)用同一张图上的定向与 Walsh 变换提取四条独立臂和平方泡图代价，所需平均比较仍待解决。
 * [平移荷](../work/ward/charge.md)以闭面附近格点自旋构造任意多重嵌套的平移 Ward 插入，适用于所有 $N\ge1$。荷在闭面上可含远程配对，直接平方有指数方差障碍。
 
+## 有序相
+
+对每个 $N\ge2$ 的有序平移遍历态，长波磁涨落有[恰好 $N-1$ 个等振幅横向自由场](../work/continuity/transverse.md)。对 XY，在[同向弱场](../work/lee/resolvent.md)的尺度上，[二阶位移矩的一致可积性](../work/continuity/scalar-variance/mass.md)确定了全尺度极限的扩散系数为 $\rho/m$。严格零场振幅与刚度的等号还有以下判据。
+
+[局部终点概率](../work/continuity/road.md)和[全格平方和](../work/continuity/square.md)处理 $hR^2\le1$ 的小窗。[短程扣除](../work/continuity/scalar-variance/potential.md)在严格零场仍给标记势的任意阶矩。[两色随机核](../work/continuity/macro-potential.md)给出一个刚度充分条件，只需同一磁窗的两种归一标记核在一列尺度上依概率相合。两者协方差已趋零。另一条充分条件来自[一阶形式](../work/continuity/angle-kernel.md)、[象限角扩散](../work/continuity/scalar-variance/bridge.md)和[平面反射](../work/continuity/plane-stiffness.md)，还要消去截面预测在象限角上能量估计的对数损失。
+
 ## 对照
 
 [Ising 证明入口](../input/README.md)列出三组精确量词。格点同分量的四阶亏损、共同格距子列上的场重构、所有格距的唯一极限，以及从磁场极限到局部应力插入是分开的任务。个别文件采用方差为一的 $\sqrt2\,s^1$，涉及四阶量时与单位圆坐标 $s^1$ 差因子四。
 
 ## 场论结果
+
+**同一子列上的所有固定整数荷。** 对 $\beta_\chi\le\beta\le\beta_m$，用[共同正规尺度](../work/embedding/association/harmonic-power.md)及[成对的辅助荷](../work/embedding/association/harmonic-all.md)，各个 $q\ne0$ 的格点谐波按自身轴向二点归一后，分离数据给出同一实时间理论中的非零温和场，具有唯一真空线、共同不变词域、闭前锥谱和类空交换。[有限维转角轨道](../work/embedding/association/harmonic-orbit.md)尚未给出一般高荷的洛伦兹标量性。另在[附加的合格条件](../work/embedding/association/harmonic-complete.md)下，一、二荷有联合标量 Wightman 重构且相应三点非零。可另读[二点的自旋限制](../work/embedding/association/harmonic-spin.md)及[一荷高斯反设的交换关系](../work/embedding/association/harmonic-commutator.md)。这些结论不等于一荷非高斯性。
 
 [欧氏极限与重构](../work/os/field.md)给出沿一条共同子列的非零两分量场、混合矩、OS 性质与非零 Wightman 重构。使用了 [Qiu 的连续场旋转定理](https://arxiv.org/abs/2612.26587)。以 $(n^3X_n)^{-1/2}$ 乘格点自旋和，$n=\lfloor 1/a\rfloor$。每一条格距序列都可再抽出非零弱场极限，每个非零有符号实 Schwartz 测试的方差均为正。二点纯接触的极限会是白噪声，重构退化。排除一切此类子列等价于某个正幂的全尺度磁化率下比界。若其他正标量归一化沿某序列有非零弱极限，则上述规范场在原序列上收敛，归一化之比也收敛到唯一正数。全格距唯一性另待证明。
 
