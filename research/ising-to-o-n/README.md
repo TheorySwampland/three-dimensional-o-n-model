@@ -6,6 +6,8 @@
 
 [镜面折叠](work/sector/fold.md)现已给出 XY 的反射差分下界。对 $\beta_\chi\le\beta\le\beta_m$，[保留首次失败后的远腿](work/xy-threshold/mirror.md)给出 $nG(ne_1)\sum_{k\le n} kG(ke_1)\to\infty$，从而 $X_R/R^{4/3}\to\infty$、$B_R/\log R\to\infty$。另有[同一列尺度](work/os/reflection.md)使 $X_r/X_R\le C(r/R)^{3/2}$ 对所有 $1\le r\le R$ 成立。还要把指数严格推过 $3/2$ 并去掉子列限制。
 
+在 $\beta_\chi$ 的三维零场自由 XY 中，[普通二点严格幂次上界](work/large-charge/magneticpower.md)给出 $G(x)\le C(1+|x|)^{-1-\varepsilon}$。另有[荷二幂次与高荷可和性](work/large-charge/chargedrop.md)，$G_2(x)\le C(1+|x|)^{-2-2\tau}$，且所有 $|q|\ge3$ 的 $G_q$ 具有一致的 $2\tau$ 阶加权和。这些上界尚未给出普通平方泡图与末尺度量的比较。
+
 **同一子列上的所有固定整数荷。** 对 $\beta_\chi\le\beta\le\beta_m$，用[共同正规尺度](work/embedding/association/harmonic-power.md)及[成对的辅助荷](work/embedding/association/harmonic-all.md)，各个 $q\ne0$ 的格点谐波按自身轴向二点归一后，分离数据给出同一实时间理论中的非零温和场，具有唯一真空线、共同不变词域、闭前锥谱和类空交换。[有限维转角轨道](work/embedding/association/harmonic-orbit.md)尚未给出一般高荷的洛伦兹标量性。另在[附加的合格条件](work/embedding/association/harmonic-complete.md)下，一、二荷有联合标量 Wightman 重构且相应三点非零。可另读[二点的自旋限制](work/embedding/association/harmonic-spin.md)及[一荷高斯反设的交换关系](work/embedding/association/harmonic-commutator.md)。这些结论不等于一荷非高斯性。
 
 [固定普通端的任意外荷](work/xy-threshold/dormant/ladder.md)在上述闭温带有相对极限。把原点一荷或中性空表换成同总荷固定模板，只须其余固定数的标号都趋远，它们可任意重合，磁矩比趋于一荷系数或原中性矩。[任意固定阶的分离端](work/xy-threshold/dormant/matching.md)逐端替换即得乘积。参看[候选温区的读数](work/xy-threshold/dormant/README.md)和[荷数窗口](work/embedding/association/charge-window.md)。[直径受限版本](work/xy-threshold/order.md)及[平移比和空窗](work/xy-threshold/power-window.md)另有定量误差。这些读数没有把分母换成 Wick 和。[同向非负外场](work/xy-threshold/dormant/ambient.md)允许任意多趋远的场点，局部弱场在一阶另给显式卷积。[确定外角](work/xy-threshold/dormant/exterior.md)的高次谐波以齐向磁化为标尺。
@@ -51,6 +53,8 @@
 对[所有有限 $N\ge2$](work/os/vector/low.md) 的有序平移遍历态，取任意有界可测局部读数 $F$，减去它在磁化方向稳定子下的共同旋转及反射平均 $PF$。[全部这类读数的长波](work/continuity/observable.md)都是同一组 $N-1$ 个横向自由场的线性组合，各系数是期望的旋转导数除以 $m$。沿所有实尺度有强 Schwartz 对偶联合依律收敛和混合矩收敛。一般的 $PF-\nu F$ 由上面的全有限窗结论处理。结合纵向消失，[单标号磁化路径](work/os/vector/share.md)上的纵向导数鞅实际恒零，另见[有限闭路判据](work/os/vector/detour.md)。[连续时钟](work/os/vector/clock.md)把横向二点写成单腿路径的带权停留时间。
 
 **有序 XY 的非齐次弱场。** 固定 $m>0$ 的温度，$\rho$ 为[齐次正场刚度的零场极限](work/lee/stiffness.md)。施加同向场 $R^{-2}a(x/R)$，其中 $a$ 连续且 $0<c\le a\le C$。在自由穷竭态中减去各点磁化，按 $R^{-5/2}$ 定标，[带标签的角度输运](work/continuity/scalar-variance/transport.md)和[二阶矩尾界](work/continuity/scalar-variance/mass.md)把[非齐次弱场定理](work/lee/resolvent.md)推到全部尺度。纵向为零，横向为协方差 $m(-(\rho/m)\Delta+a)^{-1}$ 的高斯场。对齐次场 $h$，按 $hK_h(x)/M(h)$ 抽取的终点在乘 $\sqrt h$ 后有[任意阶矩收敛](work/continuity/displacement.md)。
+
+**任意有限分量的非齐次弱场。** 在固定有序温度，令同向场为 $R^{-2}a_{R,i}$，其中 $0<c\le a_{R,i}\le C$，格胞延拓局部弱星收敛到 $a$。自由穷竭下按各点真实均值中心化，$R^{-5/2}$ 磁窗沿[全部尺度](work/continuity/weak-profile.md)趋于 $N-1$ 个独立横向高斯场，协方差为 $m(-(\rho/m)\Delta+a)^{-1}$，纵向为零。用局部磁化的长度约束对横向场微分两次，给出核随纵向场变化的方程。
 
 **齐次弱场的全部位移矩。** 对每个固定有序温度和全部有限 $N\ge2$，记 $K_h$ 为单位横向二点，$M(h)$ 为齐次场磁化。则[正场刚度](work/continuity/warm.md) $h^2\sum_x x_1^2K_h(x)/2$ 在 $h\downarrow0$ 时趋于 $\rho=m^2/A_T$，且按概率 $hK_h(x)/M(h)$ 取样的 $\sqrt h\,x$ 连同各阶矩收敛到 Fourier 变换为 $1/(1+(\rho/m)|p|^2)$ 的位移律。[两组背景共用横向探针](work/continuity/probe-field.md)可以把均匀场在远端改为可和场，保留零场的锐常数。
 

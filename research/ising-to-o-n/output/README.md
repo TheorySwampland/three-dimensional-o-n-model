@@ -6,6 +6,7 @@
 
 * [两尺度估计与非退化子列](../work/infrared/scale.md)以 $G(x)=\langle s_0\cdot s_x\rangle$ 记点积二点函数。写 $X_R=\sum_{|x|_\infty\le R}G(x)$，$B_R=\sum_{|x|_\infty\le R}G(x)^2$。已有 $X_R/R^2\le C X_r/r^2$（$R\ge r\ge1$）及沿同一列半径的正反射块下界。全尺度平方泡图上界 $B_R\le C X_R^2/R^3$ 等价于 $X_R/X_r\ge c(R/r)^{3/2+\epsilon}$，此加强尚缺。
 * [镜面折叠](../work/sector/fold.md)以随机连续参数刻画镜面访问，独立重复一次后得到 XY 的 Duminil-Copin–Panis 型反射差分下界。[尺度推论](../work/os/reflection.md)给出 $X_R/R^{4/3}\to\infty$、$B_R\gtrsim\log R$，以及 $\limsup(\log X_R)/\log R\ge3/2$。若严格大于 $3/2$，则可抽出有平方泡图上界且小半径平方质量一致消失的尺度。单用这些空间二点估计不能排除白噪声子列，见[质量混合核](../work/os/mixture.md)。
+* 在 $\beta_\chi$ 的三维零场自由 XY 中，[普通二点严格幂次上界](../work/large-charge/magneticpower.md)给出 $G(x)\le C(1+|x|)^{-1-\varepsilon}$。另有[荷二幂次与高荷可和性](../work/large-charge/chargedrop.md)，$G_2(x)\le C(1+|x|)^{-2-2\tau}$，且所有 $|q|\ge3$ 的 $G_q$ 具有一致的 $2\tau$ 阶加权和。这些上界尚未给出普通平方泡图与末尺度量的比较。
 * [全阶跨组配对](../work/os/cluster.md)以 $G/2$ 为单分量协方差。任意两组自旋单项式的协方差绝对值受含跨组边的 Wick 配对之和控制，常数为一。回到 Ising 时用两份独立副本作正交变换。
 * [固定内区混合](../work/ising-ii/mixing.md)从投影簇与幅度单调性推出固定区域和全部远外部的总变差混合，给出自由态的尾平凡性。内区随尺度扩大时没有同样的一致估计。
 * [双副本](../work/switch/identity.md)把同分量负四阶累积量写为同图上两次配对的端点分割不同的正权和。直接把四条外腿合到一个顶点可证严格下界，但在相互距离相当的四点上只给出 $G^4$ 量级。[四副本](../work/triality/identity.md)用同一张图上的定向与 Walsh 变换提取四条独立臂和平方泡图代价，所需平均比较仍待解决。
@@ -14,6 +15,8 @@
 ## 有序相
 
 对每个 $N\ge2$ 的有序平移遍历态，长波磁涨落有[恰好 $N-1$ 个等振幅横向自由场](../work/continuity/transverse.md)。对 XY，在[同向弱场](../work/lee/resolvent.md)的尺度上，[二阶位移矩的一致可积性](../work/continuity/scalar-variance/mass.md)确定了全尺度极限的扩散系数为 $\rho/m$。
+
+**任意有限分量的非齐次弱场。** 在固定有序温度，令同向场为 $R^{-2}a_{R,i}$，其中 $0<c\le a_{R,i}\le C$，格胞延拓局部弱星收敛到 $a$。自由穷竭下按各点真实均值中心化，$R^{-5/2}$ 磁窗沿[全部尺度](../work/continuity/weak-profile.md)趋于 $N-1$ 个独立横向高斯场，协方差为 $m(-(\rho/m)\Delta+a)^{-1}$，纵向为零。用局部磁化的长度约束对横向场微分两次，给出核随纵向场变化的方程。
 
 **齐次弱场的全部位移矩。** 对每个固定有序温度和全部有限 $N\ge2$，记 $K_h$ 为单位横向二点，$M(h)$ 为齐次场磁化。则[正场刚度](../work/continuity/warm.md) $h^2\sum_x x_1^2K_h(x)/2$ 在 $h\downarrow0$ 时趋于 $\rho=m^2/A_T$，且按概率 $hK_h(x)/M(h)$ 取样的 $\sqrt h\,x$ 连同各阶矩收敛到 Fourier 变换为 $1/(1+(\rho/m)|p|^2)$ 的位移律。[两组背景共用横向探针](../work/continuity/probe-field.md)可以把均匀场在远端改为可和场，保留零场的锐常数。
 
