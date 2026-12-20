@@ -20,7 +20,7 @@
 
 对 $N\ge5$ 的有序平移遍历态和正交横轴 $Y,Z$，固定原点插入 $Y_0 Z_0$。[两条横向腿的极限](work/os/vector/ray.md)允许两个外点的涂抹尺度各自趋于无穷，核是 $\gamma G(x)G(z)$，其中 $G(x)=1/(4\pi |x|)$。由[无穷路的重配对](work/os/vector/splice.md)、[三点下界](work/os/vector/vertex.md)及[同点严格亏损](work/os/vector/deficit.md)，有 $0<\gamma<a_T^2$。两个内点重合，这与横向自旋本身的高斯极限相容。由[反射正性下的条件期望](work/os/vector/isolate.md)，给定全部自旋长波后，该二次场的条件均值恰为 $\gamma/a_T^2$ 倍的 Wick 乘积。[无限路径上的局部访问](work/os/vector/decorate.md)给出[横向长波空间的一维性](work/os/vector/one.md)，从而 $\gamma=a_T^2\nu(X_0^2-Y_0^2)/m^2$，其中 $X$ 沿磁化方向。
 
-对[所有有限 $N\ge2$](work/os/vector/low.md) 的有序平移遍历态，取任意有界可测局部读数 $F$，减去它在磁化方向稳定子下的共同旋转及反射平均 $PF$。[全部这类读数的长波](work/continuity/observable.md)都是同一组 $N-1$ 个横向自由场的线性组合，各系数是期望的旋转导数除以 $m$。沿所有实尺度有强 Schwartz 对偶联合依律收敛和混合矩收敛。尚未处理一般的 $PF-\nu F$。
+对[所有有限 $N\ge2$](work/os/vector/low.md) 的有序平移遍历态，取任意有界可测局部读数 $F$，减去它在磁化方向稳定子下的共同旋转及反射平均 $PF$。[全部这类读数的长波](work/continuity/observable.md)都是同一组 $N-1$ 个横向自由场的线性组合，各系数是期望的旋转导数除以 $m$。沿所有实尺度有强 Schwartz 对偶联合依律收敛和混合矩收敛。尚未处理一般的 $PF-\nu F$。若 $N\ge5$ 有纵向振幅，则只看无色边重数的[纵向导数总变差](work/os/vector/measure.md)在半径 $r$ 必恰为 $\sqrt r$ 阶。
 
 ## 临界 Gibbs 态
 
@@ -30,7 +30,7 @@
 
 对全体边界和普通自由盒都可用[原点的单坐标判据](work/continuity/probe.md)。只在不含原点的两个相邻层加任意小的固定局部试验，所需上界分别为 (1) 和 (2)。另一种方法只读[共同单轴绝对值](work/continuity/magnitude.md)，对原态作一次整体随机转动后，各有限窗内一个坐标的绝对值联合律足以识别 $\pi$。在 $N=2,3$，[这个投影还保留整格总变差](work/ising-ii/overlap.md)。对 XY，只要[任一非零中性电荷的 Fourier 模长](work/ising-ii/prism/strict.md#复-fourier-模长的唯一最大化)达到 $\pi$ 的值，就已强制全态相同。即使另一端任意远移，[相对缺损](work/ising-ii/remote.md)也控制固定端点的邻边差。
 
-任意 $N$ 的[有限点削弱配分比](work/embedding/association/dilation.md)已能确定所有内积的联合律。对 XY，若有异于 $\pi$ 的极端 Gibbs 态，任取正交轴，在固定绝对值并给定符号尾后，[两色符号](work/embedding/association/split.md)都须在每点有非零条件均值，且每一色都须同时有正负无穷簇。只在[远处有限环层重抽振幅](work/embedding/association/annulus.md)还须能以正概率同时逼近两份反号核。
+任意 $N$ 的[有限点削弱配分比](work/embedding/association/dilation.md)已能确定所有内积的联合律。对 XY，若有异于 $\pi$ 的极端 Gibbs 态，任取正交轴，在固定绝对值并给定符号尾后，[两色符号](work/embedding/association/split.md)都须在每点有非零条件均值，且每一色都须同时有正负无穷簇。只在[远处有限环层重抽振幅](work/embedding/association/annulus.md)还须能以正概率同时逼近两份反号核。此过程要求[每个大壳有固定的偶读数差距](work/embedding/association/barrier.md)，也要求[任意多层绝对值与一张外壳符号](work/embedding/association/relay.md)协同传递同一符号。
 
 [任意有限分量数的单轴重构](work/embedding/association/projection.md)可去掉随机转动。甚至只在[固定厚度的一个平板](work/continuity/cap.md)内报告同一根轴的投影平方，每点只在任一预定的正测度纬带内报告数值，也足以识别临界态。尚待比较这份记录本身。在[有限字母的逐点观测](work/ising-ii/random.md)下，给定记录后的边界影响按距离指数衰减，尚待控制记录律本身。
 
@@ -41,6 +41,8 @@
 若自由盒固定中心有异态，则在有限削弱后给一个点连出一组微弱的远程边，必有[两条共端点键出现定量负关联](work/switch/spoke.md)。排除这种情形的一条充分路线是证明[全部标记高斯矩阵上的共端点不等式](work/continuity/trace.md#只要共端点时)。[精确计算](work/continuity/trace.md#五个公共指标)处理了至多五个公共指标，球面极限需要标记数趋于无穷。任意阶的[路径端点公式](work/continuity/terminal.md)给出一组行和与行平方范数条件下的解析证明。[沿固定射线的最大值原理](work/switch/ray.md)还可处理一类多层增边图。
 
 对 $N\ge4$，在固定温度 $m_*=0$ 时，若内盒有趋零的非负同向场且 $\liminf Lh_L>0$，则[两层切口估计](work/switch/wall.md#强度只需任意固定倍的逆边长)给固定中心选择 $\pi$。也可在[单个切口的稀疏网](work/switch/membrane.md)上加场。回到零场，若原自由盒中心有异态，在固定削弱后必有一列 $k_L\to\infty$、$k_L=o(L^2)$，从指定远壳均匀无放回选 $k_L$ 条等强星边再加一条，某固定近邻键的[平均下降量](work/switch/mask.md#均匀抽取固定个数)乘 $L^2$ 趋于无穷。另有[齐次均场扰动](work/switch/uniform.md)下两条不相交真键的负协方差条件。
+
+用[有序辅助盒和等强路径](work/switch/bridge.md)可把反例放到同一强度 $\beta$ 的某个固定维数整数格子图上，两键任意远且负量一致离零。若另取任一三维有序强度 $B$，则所有有限图上的两键非负性等价于[四维固定厚度的诱导子图](work/continuity/stack.md)上远隔竖键的协方差负部一致趋零，所有边都用 $B$。这两个条件尚未排除负相关。
 
 更强的[远处壳层公式](work/lee/mass.md#单层隔离和任意内区)用一层删除加壳外额外削弱，恢复任意零场可逼近态与 $\pi$ 的整格总变差。若不同，必有[二点和的超线性增长](work/embedding/association/damping.md#任意零场可逼近态的交叉行和)。直接的自由盒判据还有[相邻层的单点后验](work/switch/propagate.md)。[半步相对熵](work/switch/fold.md)已控制中央厚块的累计损失，仍可能集中在指定位置。用[共同参考臂](work/switch/compare.md)可以在单条接缝把局部反对称偏差归到两个有向相对熵。[中央接缝](work/switch/seam.md)把固定大小的反对称读数超过阈值的位置数压到 $O(\log^2 L)$。[正转移核反例](work/continuity/excursion.md)说明，仅有逐核支配和半步正性时，即使 $q_L/L\le2\log L-K$，也可能出现单个中央异常。[分数步端向量](work/ising-iii/fine.md)给出另一组仅需 $O(\log L)$ 个检验的条件。
 
@@ -56,7 +58,7 @@
 
 ## 推进方向
 
-* **非高斯性。** 上述任一条件经[联合压强](work/continuity/pressure.md)推出[正场判据](work/lee/volume.md)，排除所有二点非接触的高斯子列。另可攻[双层压力](work/dimer-hit/subtraction.md)或[镜面标记](work/sector/README.md)。
+* **非高斯性。** 在 $\beta_\chi$，另有[荷二二点和的判据](work/large-charge/chargecriterion.md)。若 $\sum_{x\in Q_R}\langle z_x^2\bar z_0^2\rangle$ 的对数除以 $\log R$ 的上极限严格正，就有非高斯重构子列。上面的刚度条件经[联合压强](work/continuity/pressure.md)推出[正场判据](work/lee/volume.md)，排除所有二点非接触的高斯子列。另可攻[双层压力](work/dimer-hit/subtraction.md)或[镜面标记](work/sector/README.md)。
 * **唯一性与共形性。** [热迹与平面信息](work/ising-ii/thermal.md)接[整层 Markov 性](work/ising-ii/plane.md)和[外部信息](work/ising-ii/rate.md)。任意混号场的同图比较在[横向](work/ising-ii/background.md)及[纵向](work/continuity/longitudinal.md)均有反例。
 * **应力与 Ward。** [一次内部旋转流](work/ising-iii/current.md)及[平移荷](work/ward/charge.md)无需共形假设。对各有限 $N\ge2$ 的高温侧端点有[法向角流下界](work/ward/peak.md) $R^{-4-o(1)}$。[局域双自旋与接触推导](work/ising-iii/README.md)仍需磁场共形极限、径向谱控制和正的自旋二读数。[强竖向的各向异性临界线](work/ising-iii/plateau/README.md)上已有单轴平移通量。
 
