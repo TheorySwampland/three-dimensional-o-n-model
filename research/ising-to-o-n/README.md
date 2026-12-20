@@ -46,7 +46,9 @@
 
 保留[两份符号核](work/embedding/association/marked.md)或[两色开边](work/embedding/association/front.md)可分别描述运动及[终点的开边律](work/embedding/association/exit.md)。还有一条[逐边转色的无穷开迹](work/embedding/association/trail.md)。在完整的单轴加权极限上，换色后的[所有振幅与两色重数](work/embedding/association/reversal.md)恰与起点交换两色同律。[按同一份配对再换一次](work/embedding/association/involution.md)给出有序事件的对应，另有[首返公式](work/embedding/association/stack.md)和[双向无穷轨道的访问上界](work/embedding/association/return.md)。
 
-若非参考极端态的局部折叠交比满足上述下界，[一条无穷迹以外的比较](work/embedding/association/ray-cover.md)把它的单轴振幅及开边在同一耦合中逐点、逐边压到一份对参考态绝对连续的记录之下，例外仅在这条迹上。实际的正号和负号无穷开路均须无限多次访问这条迹，尚未由此排除共存。
+若非参考极端态的局部折叠交比满足上述下界，[一条无穷迹以外的比较](work/embedding/association/ray-cover.md)把它的单轴振幅及开边在同一耦合中逐点、逐边压到一份对参考态绝对连续的记录之下，例外仅在这条迹上。实际的正号和负号无穷开路均须无限多次访问这条迹，尚未由此排除共存。[同一环境中的两条独立开迹](work/embedding/association/intersection.md)具有[无穷多个公共路段](work/embedding/association/splice.md)，[两色似然的乘积](work/embedding/association/evidence.md)还约束了在实际开边上读出的两个后验。
+
+[无色配对图的逐事件比较](work/embedding/association/aligned.md)把这一分支转到普通全对齐盒。[不同轴的有序投影](work/embedding/association/tensor.md)配合[二次谐波](work/embedding/association/harmonic-readout.md)，迫使给定全部无向直线的共同正交轨道后，原点纵向均值的一阶绝对矩与对齐磁化之比沿子列趋于无穷。[较强的二阶矩判据](work/embedding/association/director.md)还需有限盒中的实际符号磁化下界。一般图上的[双真空比较](work/embedding/association/two-vacuum.md)有反例。
 
 [任意有限分量数的单轴重构](work/embedding/association/projection.md)可去掉随机转动。甚至只在[固定厚度的一个平板](work/continuity/cap.md)内报告同一根轴的投影平方，每点只在任一预定的正测度纬带内报告数值，也足以识别临界态。尚待比较这份记录本身。在[有限字母的逐点观测](work/ising-ii/random.md)下，给定记录后的边界影响按距离指数衰减，尚待控制记录律本身。
 
