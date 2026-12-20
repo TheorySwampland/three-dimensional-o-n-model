@@ -14,6 +14,8 @@
 
 **任意有限 $N\ge2$ 的 Lee–Yang 定理。** [波算子闭包](work/continuity/cone-heat.md)用实根簇在首次碰撞时的平方偏差控制齐次多项式的演化。应用于[球面单点积分](work/continuity/cone-source.md)，在任意有限图上，只要第一坐标的边强不小于其余作用矩阵的算子范数，就有 $\operatorname{Re}h_{i1}>|\operatorname{Im}h_{i,\perp}|$ 的多变量无零区。还有两种独立平面荷源的实稳定多项式逼近及允许定向权的版本。另有[四分量的高斯行列式表示](work/dimer-hit/complex.md)。未由此得到任意两键的正关联。
 
+在[充分弱耦合](work/dimer-hit/direct.md)下，任意固定顶点数及 $N\ge1$ 都有两键协方差的锐夹逼。用[割点拼接](work/dimer-hit/glue.md)可以接任意强度的桥。另有[平方重权高斯树](work/dimer-hit/tree-heat.md)上两个非负源与任意有符号测试的混合四阶界。这些结果的耦合或图形限制仍然存在。
+
 **任意有限 $N\ge2$ 的严格电荷凸性。** 对非空有限连通截面、每条纵边耦合正且层间重复的零场球面柱，[整数荷扇区能量](work/continuity/charge-face.md)满足 $E_{j-1}+E_{j+1}>2E_j$。从三分量起，可在第三轴乘四个独立的[仿射因子](work/longitudinal-zero/symbol.md)，用等号所迫的四点相消与首态聚簇矛盾。[定量版](work/continuity/charge-quantitative.md)根据下一档曲率、当前扇区内谱隙和一次跃迁振幅，给出了当前曲率的下界，未给截面增长时的一致下界。
 
 同一无零区给[只留一根轴的估计](work/continuity/last-axis.md)。任意有限 $N\ge2$ 可在其余 $N-1$ 个坐标上加任意实场和负半定单点二次项，任意两点协方差矩阵的算子范数仍恰为剩余一轴的二点函数。还有对全部正交坐标作带噪观测时，磁窗平方的预测增益与四阶亏损的比较。
@@ -85,6 +87,8 @@
 用[有序辅助盒和等强路径](work/switch/bridge.md)可把反例放到同一强度 $\beta$ 的某个固定维数整数格子图上，两键任意远且负量一致离零。若另取任一三维有序强度 $B$，则所有有限图上的两键非负性等价于[四维固定厚度的诱导子图](work/continuity/stack.md)上远隔竖键的协方差负部一致趋零，所有边都用 $B$。这两个条件尚未排除负相关。
 
 更强的[远处壳层公式](work/lee/mass.md#单层隔离和任意内区)用一层删除加壳外额外削弱，恢复任意零场可逼近态与 $\pi$ 的整格总变差。若不同，必有[二点和的超线性增长](work/embedding/association/damping.md#任意零场可逼近态的交叉行和)。直接的自由盒判据还有[相邻层的单点后验](work/switch/propagate.md)。[半步相对熵](work/switch/fold.md)已控制中央厚块的累计损失，仍可能集中在指定位置。用[共同参考臂](work/switch/compare.md)可以在单条接缝把局部反对称偏差归到两个有向相对熵。[中央接缝](work/switch/seam.md)把固定大小的反对称读数超过阈值的位置数压到 $O(\log^2 L)$。[正转移核反例](work/continuity/excursion.md)说明，仅有逐核支配和半步正性时，即使 $q_L/L\le2\log L-K$，也可能出现单个中央异常。[分数步端向量](work/ising-iii/fine.md)给出另一组仅需 $O(\log L)$ 个检验的条件。若中心异常，[中间场下的守恒流](work/ising-ii/prism/mass.md)必须有超过对数的能量损失，另有[确定的齐次中场检验](work/ising-ii/prism/uniform.md)，要求按弱响应加权后的开迹平均长度仍是 $o(n^2)$。同一障碍还有一个[球面输运版本](work/infrared/hodge.md)。两个方向的瞬时速率平方之和相对有限转角的距离平方必须发散。用[径向积分构造速度](work/infrared/velocity.md)，其二次代价要求两条同终点路径在增长的终点球外仍有相邻或相交。另可用[折叠角流](work/infrared/sharpness/angle.md)直接保留跨截面的二阶矩。[截面三角矩阵](work/infrared/sharpness/triangle.md)给出一个对数增益和逐尺度的一阶矩条件。
+
+若中心异常，[真实层输运](work/center-kernel/rigid.md)说明任意耦合在一段长度至少 $cL$ 的远带上都须付出至少 $cL\log L$ 的期望平方距离。[端角响应的精确变分式](work/longitudinal-zero/variational.md)将带场的单样本估计变成四项非负代价的上界。[逐次删边的试验速度](work/center-plane/sign-speed.md)消去了最后一项，还需估计速度及其导数的二阶矩。
 
 对 $N\ge5$ 的自由柱，[单侧荷源与端场锁定](work/center-plane/lock.md)和[截面净流](work/center-plane/current.md)已将固定中心的一个充分条件压到[两端共同的荷损失 (4)](work/center-plane/one-end.md#剩余量的符号)。单端误差已降至横截面积除以距离。[单端切面](work/center-plane/cut-charge.md)还可只看一端有负荷时的远带增压与切面反向重叠。后者由[条件圆周增边](work/center-plane/radial-cut.md)控制。用[四维半径](work/infrared/four-radius.md)代替远带时，[菱形反例](work/infrared/sharpness/diamond.md)在充分大的固定 $\beta$ 推翻了扩大半柱后的逐点单调性，临界温度的情形未决。
 
