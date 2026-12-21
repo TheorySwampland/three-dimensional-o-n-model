@@ -66,6 +66,8 @@
 
 **有序相的体电荷系数。** 对任意有限 $N\ge2$ 和固定 $m>0$ 的温度，$g(\mu)\sim m^2\mu^2/(2A_T)$，$e(x)\sim A_T x^2/(2m^2)$。证明用[随机反射](work/continuity/fold-spectrum.md)把均匀偏移分散到体频率，再由[条件方差](work/continuity/pressure-stiffness.md)控制体压强的二次系数。后一上界也适用于 $m=0$，不依赖增边单调性。
 
+**全温度的零动量公式。** [横截面随机分块](work/continuity/pressure-reverse.md)给出反向比较。对所有有限 $N\ge2$ 和 $\beta>0$，$\lim_{\mu\to0}2g(\mu)/\mu^2=\inf_{\mu>0}2g(\mu)/\mu^2$，等于各平移遍历态在非零频率趋零时的最大相位曲率，因而随温度上半连续。尚未在一般分量数的零磁化区证明它为零。
+
 **齐次弱场的全部位移矩。** 对每个固定有序温度和全部有限 $N\ge2$，记 $K_h$ 为单位横向二点，$M(h)$ 为齐次场磁化。则[正场刚度](work/continuity/warm.md) $h^2\sum_x x_1^2K_h(x)/2$ 在 $h\downarrow0$ 时趋于 $\rho=m^2/A_T$，且按概率 $hK_h(x)/M(h)$ 取样的 $\sqrt h\,x$ 连同各阶矩收敛到 Fourier 变换为 $1/(1+(\rho/m)|p|^2)$ 的位移律。[两组背景共用横向探针](work/continuity/probe-field.md)可以把均匀场在远端改为可和场，保留零场的锐常数。
 
 **全部有限 $N\ge2$ 的有序态刚度。** 对每个固定温度和任一磁化 $me$、$m>0$ 的平移遍历态，[零场刚度张量](work/continuity/stiffness.md)在反对称生成元 $T,S$ 上等于 $(m^2/A_T)(Te\cdot Se)$，其中 $A_T$ 是单位横向磁窗的牛顿核系数。角流与全部横向磁窗有联合高斯极限，减去磁场导数后只余独立白噪声。证明将[平面旋转](work/continuity/ordered-current.md)用于倾斜的内部平面，再用[选择格边端点](work/continuity/span.md)及[变半径能量估计](work/continuity/variable.md)处理二维投影半径接近零的位置。
