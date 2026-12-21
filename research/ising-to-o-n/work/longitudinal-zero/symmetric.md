@@ -116,4 +116,4 @@ $$
     +\frac1n\sum_{\lceil n/2\rceil\le j\le n}
                  \int_{1/n}^1 t^2\operatorname{Cov}(Y_L^2,X_R)\,dt .
 $$
-若第一项上界为 $o(D)$，只需将第二项从上控制到 $o(D)$，不用绝对值。对一般 $N\ge5$ 未证此式的所需小量。已有[三点半正定式](../embedding/association/response.md)控制的是 $-\operatorname{Cov}(Y_L Y_R,X_R)$ 以及相应的极化，不能将 $Y_R$ 单独换成 $Y_L$。直接把 (6) 的一致上界用于 (1)，仍只有 $n d_n=O(D\log^2 n)$。
+当 $m_\beta=0$ 且正方截面的边长与 $n$ 同阶时，由[体增压的上界](../center-plane/tilt-cost.md#三同强实场只剩一个三点积分)第一项已为 $o(D)$。在这种情形下，只需将第二项从上控制到 $o(D)$，不用绝对值。对一般 $N\ge5$ 未证此式的所需小量。已有[三点半正定式](../embedding/association/response.md)控制的是 $-\operatorname{Cov}(Y_L Y_R,X_R)$ 以及相应的极化，不能将 $Y_R$ 单独换成 $Y_L$。直接把 (6) 的一致上界用于 (1)，仍只有 $n d_n=O(D\log^2 n)$。
