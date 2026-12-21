@@ -21,6 +21,12 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 
 两条结论的观测精度不同。尚须排除这样的非线性读数。
 
+## 在触面集上修正试探势
+
+在四点 Wick 反设下，记 $A_R=X_R/R^3$，$D_R=A_R X_R$，$F$ 为单份折叠真空中的触面点集。对任意固定深窗 $K$，[无偏容量估计](hole/cost.md)给出 $\mathbb E C_+(F\cap RK)\lesssim X_R(\log R)^{-c}$，不要求四点亏损有给定收敛速度。
+
+若 $D_R$ 沿某列至多为固定对数幂，且 $\limsup \log X_R/\log R\le 3/2+\xi$（$\xi>0$ 依赖该幂），则在固定正源的同一列转折尺度上，[分段估计](hole/layer.md)及[纪录稀疏障碍](hole/profile.md)把归一容量 $A_R\mathbb E C_+(F\cap RK)$ 压到 $O(1/\log R)$。在这组条件下，[旧稿 (14)](../large-charge/positiveobstacle.md)的修正已够用，仍缺 (15) 的正源延拓。完整适用范围与各步见[孔集入口](hole/README.md)。
+
 ## 在哪些半径检测预测差
 
 [失控区间的尺度选择](spectrum/stationary.md)给出两类可能的质量谱。[荷比传递](spectrum/transfer.md)在四点 Wick 反设下把普通二点和的全尺度下增长等价为荷二二点的单向比较。若没有纯接触协方差子列，[同一列上纪录](spectrum/rank.md)对任意固定有限维正时间磁窗空间都有一致的非线性预测差下界，常数可依赖该空间。
