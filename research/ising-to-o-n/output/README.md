@@ -48,6 +48,8 @@
 
 **任意有限分量的非高斯判据。** 取 $\beta_{\rm ord}$ 或 $\beta_*$ 的平移不变态。若[正场相关体积](../work/continuity/response-volume.md) $hM(h)\xi(h)^3$ 在零附近有界，$\xi$ 为横向二阶矩长度，则任一二点含非接触部分的标度极限在每个非负非零实 Schwartz 窗上都有严格负的四阶累积量，且存在非高斯重构子列。对每个这类窗，$\lim_{t\to\infty}2t^{-2}\log\mathbb E e^{t\Phi(f)}$ 恰为该分量二点的接触原子乘 $\|f\|_2^2$。体积上界仍待证。
 
+**二进尺度的频率。** 若每个临界子列都满足四点 Wick 分解，则对每个固定常数 $B$，$Q(2^{-j})>B$ 和 $2^{3i}g(2^{-i})>B$ 的[指标下密度](../work/continuity/volume-frequency.md)分别至少为 $1/100$ 和 $1/150$。$N=2,3,4$ 可取 $1/2$ 和 $1/3$，XY 自由磁化率端点可取 $8/13$ 和 $4/9$。任何一项失败都给出无接触的非高斯重构子列。
+
 **体电荷能量。** [固定密度极限](../work/continuity/density-energy.md) $e(x)=\lim_{|B|\to\infty,\ q/|B|\to x} E_B(q)/|B|$ 对全部有限 $N\ge2$ 存在。上述两个临界温度均有 $\liminf_{x\downarrow0}e(x)/x^{3/2}<\infty$，零场化学势增压在正下密度的对数尺度上至少有三次量级。若这个下极限严格正，就有前述相关体积上界。尚缺严格正性。
 
 **同一子列上的所有固定整数荷。** 对 $\beta_\chi\le\beta\le\beta_m$，用[共同正规尺度](../work/embedding/association/harmonic-power.md)及[成对的辅助荷](../work/embedding/association/harmonic-all.md)，各个 $q\ne0$ 的格点谐波按自身轴向二点归一后，分离数据给出同一实时间理论中的非零温和场，具有唯一真空线、共同不变词域、闭前锥谱和类空交换。[有限维转角轨道](../work/embedding/association/harmonic-orbit.md)尚未给出一般高荷的洛伦兹标量性。另在[附加的合格条件](../work/embedding/association/harmonic-complete.md)下，一、二荷有联合标量 Wightman 重构且相应三点非零。可另读[二点的自旋限制](../work/embedding/association/harmonic-spin.md)及[一荷高斯反设的交换关系](../work/embedding/association/harmonic-commutator.md)。这些结论不等于一荷非高斯性。
