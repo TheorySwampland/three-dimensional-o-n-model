@@ -101,6 +101,10 @@ $\beta=\lim P(Re_1)/b_R$ 及[二访约束](ratio/second.md)，有 $\alpha\le\bet
 
 [在终点小胞的入步记录上取条件期望](interior/entrance.md)，也给出一条不经过三壳与时间衰减的充分条件，要求首次进入小胞后的外层时间随小胞缩小趋零。[相对迟返](interiorbox/late.md)把这个充分条件化到远离终点的小盒实际命中概率具有任意正幂的平均上界。[逐层覆盖](interiorbox/cover.md)给出另一充分条件，只涉及用真终点选胞后多次时钟试验全失败的速度。两项均未从 W 导出。
 
+对与全格核有下比较的未动内胞，[平滑任意阶矩](interiorbox/envelope.md)、[从远处的普通目标交换](interiorbox/far.md)及[稀疏子集版](interiorbox/sparse.md)无需 W。用[受限实心柱](interiorbox/slab.md)也可控制原始步列对小盒的命中，保留切口处的[局部响应](interiorbox/seam.md)即有对应的端面总量上界。去掉两处权重时，[中段的重叠代价](interiorbox/overlap.md)还须控制。
+
+在上述弱外端等号的假设下，[用一枚外层时间标记换端](interiorbox/reverse.md)还可从真实终点反读，至离开任意固定比例的终点盒以前，定标时间的低尾质量趋零。[超远回返](interiorbox/distant.md)允许去掉在更大幂次距离之外才发生的回返，尚未处理所有发散的倍率。
+
 从远端到首次触面后再返向访问的时间，等于[三腿同面](arm/README.md)读数的一半。它的上界可用首达权、自由半图及触面根闭迹表示。任意强割上的三腿反射范数比较，已由[等强方格图](arm/failure.md)排除常数一，仍可能有统一常数。
 
 ## 从角流看普通二点谱
