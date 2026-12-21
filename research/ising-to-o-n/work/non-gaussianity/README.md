@@ -33,7 +33,9 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 
 1. [排除最短配对](mirror/pair.md)使按真实协方差作 Wick 排序的各阶矩核具有可求和的平方界，允许 $\mathcal B_R R^3/X_R^2$ 无界。[整盒报告](mirror/noise.md)在足够小的固定 $\lambda$ 下，以单点精度 $\lambda/X_R$ 观测全部自旋，联合律与同协方差的高斯律在总变差下趋近。
 2. [反射后的条件矩](mirror/layer.md)允许同时给定更早的真实自旋和插入更晚的磁窗。[分层报告](mirror/interval.md)由此把 $\lambda$ 放宽到任意固定有限数，报告区可取有限多个充分薄、留正间隙的层。
-3. [分层报告的最佳预测](mirror/passage.md)与线性预测的差趋零。对照[零融合](../xy-threshold/zero.md)，普通单链在整段层带的不同访问点数本来就是 $o(X_R)$（依概率）。所以在这些精度上，普通链存活权已不能反映真实后验协方差的下降。不能靠排除快速穿越来提高预测精度。
+3. [整盒相对熵](posterior/entropy.md)用局部精度导数和随机平移填满层间空隙，任意固定 $\lambda$ 的整盒结论成立。[自适应线性报告](posterior/prediction.md)的后验均值和协方差也有高斯近似。另有[稀疏一次谐波报告](posterior/sparse.md)的线性预测结论。
+4. [分层预测与普通单链](mirror/passage.md)对照[零融合](../xy-threshold/zero.md)，普通单链在整段层带的不同访问点数本来就是 $o(X_R)$（依概率）。所以在这些精度上，普通链存活权已不能反映真实后验协方差的下降。不能靠排除快速穿越来提高预测精度。
+5. 若同一列上还有整面预测差，则[厚壳平均](posterior/shell.md)与[弱场正曲率](posterior/excess.md)要求在比 $1/X_R$ 高的某些精度上，后验协方差的算子范数超过高斯上限。现有下界只保证小概率，尚缺反向估计。
 
 下面的有限图和单尺度补充估计不作为上述归约的前提。
 
