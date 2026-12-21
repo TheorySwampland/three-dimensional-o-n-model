@@ -97,6 +97,12 @@ $\beta=\lim P(Re_1)/b_R$ 及[二访约束](ratio/second.md)，有 $\alpha\le\bet
 
 从远端到首次触面后再返向访问的时间，等于[三腿同面](arm/README.md)读数的一半。它的上界可用首达权、自由半图及触面根闭迹表示。任意强割上的三腿反射范数比较，已由[等强方格图](arm/failure.md)排除常数一，仍可能有统一常数。
 
+## 从角流看普通二点谱
+
+在 W、无纯接触及所选普通上纪录上，[角流的电荷识别](angular/charge.md)迫使 $Y_R=R b(R)\to\infty$，这里 $b(R)$ 是[角流谱](angular/README.md)，与荷二轴值 $b_R$ 有别。否则带电的磁谱在每个有界质量区间内只有有限个原子，违反所选半径的零附近质量聚集。现有[上界](angular/amplitude.md)为 $Y_R\lesssim (2+\max_{s\le R}X_s/s^{3/2})^8$。
+
+[固定八倍端距的四段检验](angular/threshold.md)给出一项格点充分条件。在从零到 $8r e_1$ 的一份荷二桥上，从两端分别读两条开链的首次出半径 $r$ 初段，取四段步数的最大值 $H_r$。若 $\Pr\{H_r\le r^3 b_r/u\}\lesssim u^{-2}(1+\log u)^{-\gamma}$ 于所有二进 $r$ 和 $u\ge1$ 成立，某个 $\gamma>8$，就能排除这个分支。这里还缺这项低尾上界。
+
 ## 高斯反设下的带噪预测
 
 考虑普通二点和的上纪录，要求 $X_s/X_R\lesssim(s/R)^{3/2}$（$s\le R$）。[已知泡图纪录](../large-charge/bubblemean.md)保证这类尺度无界，另有[全尺度的对数增益](../xy-threshold/mirror.md)。若沿一列这样的半径磁场所有极限均高斯，则有以下结论。
