@@ -73,6 +73,8 @@ $\beta=\lim P(Re_1)/b_R$ 及[二访约束](ratio/second.md)，有 $\alpha\le\bet
 
 有纯接触列时，[多枚小偶极](ratio/dipole.md)与[单尺度体积估计](ratio/volume.md)仍允许在二荷合格的半径上使用起点无快离，另有[放宽指数](ratio/wide.md)。若 $\limsup \log X_R/\log R>3/2$，[乘积纪录](ratio/product.md)可避免一批半径上仅有单一正质量。若遇到单一正质量，[端点记忆](ratio/memory.md)在起点附近的真实有向重数上区分有限远端及真正无穷端。又有[纯接触区间内的分离判据](ratio/cliff.md)。还未排除全部这些分支。
 
+[只读磁二点的检验](ratio/README.md#纯磁二点的新检测)给出高振幅纯接触半径 $R$ 的必要条件。记 $D$ 为 $R$ 之后首个三半上纪录。若 W 且普通增长上指数超过 $3/2$，对任意预先固定的有限阶数表，都可选出这样的同一批半径使 $R^{4k}\Delta_{\rm lat}^{2k}G(Re_1)/g_R\gtrsim_k R/D$。这迫使[低能磁谱](ratio/support.md)偏离无质量色散面，能排除[具有节点下增长的格点正质量混合](ratio/resolvent.md)。实际磁谱是否满足相应上界还不清楚。
+
 ## 给出原格点历史以后
 
 下列各项仍取 W、无纯接触子列和普通上纪录。按时钟读到位置 $x$ 时，即使给出[真实格点前缀](transport/README.md)，终点后验仍由 $g(b)G(x-b)$ 归一化给出，$g$ 是终点窗。按时钟的轨迹可以取右连续且有左极限的版本。[停点的近场](transport/landing.md)把原格点首次触面到下一处定标位置所发生的偏移写成活动端响应的损失。
