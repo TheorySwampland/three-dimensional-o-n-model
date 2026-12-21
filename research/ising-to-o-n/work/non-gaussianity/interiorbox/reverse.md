@@ -83,7 +83,7 @@ $$
 
 ## 带远壳的回返
 
-固定 $0<c<d$。从 $b$ 起反读，在离开 $b+Q_{\lfloor cR\rfloor}$ 以后且不迟于 $\tau_d$，再到过 $b+Q_{\lfloor\epsilon R\rfloor}$，记作 $A_{c,d,\epsilon}$。由[普通桥终点的原步列迟返](../transport/variation.md#终点以未加权概率迟返)，(1) 的读数在 $\epsilon\downarrow0$ 时趋零，取测试窗覆盖分离端点即可。因此
+固定 $0<c<d$。从 $b$ 起反读，在离开 $b+Q_{\lfloor cR\rfloor}$ 以后且不迟于 $\tau_d$，再到过 $b+Q_{\lfloor\epsilon R\rfloor}$，记作 $A_{c,d,\epsilon}$。由[普通桥终点的原步列迟返](../fourarm/terminal.md#反读发生迟返)，(1) 的读数在 $\epsilon\downarrow0$ 时趋零，取测试窗覆盖分离端点即可。因此
 $$
         \lim_{\epsilon\downarrow0}\limsup_R
              \mathbb E_R[\mathbf1_{A_{c,d,\epsilon}} Z_{s,R}]=0
