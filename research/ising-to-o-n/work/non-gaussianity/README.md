@@ -58,6 +58,14 @@ $$
 
 [矩阵标记](branch/order.md)和[成对插入](branch/scalar.md)还能区分部分次序。由此有[首个指数标记的分布](branch/first.md)，及[按时间抽点时两侧占据测度的条件独立性](branch/palm.md)。它们只读到付出定标时间的部分。对原格点上可能没有留下定标时间的前缀，[活动端换终点](clock/active.md)和[起点换窗](clock/exit.md)证明，若快速离开起点大盒有正概率，则须有可观的未来时间落在前缀已强烈削弱的稀疏点集上。这要求[带时间标记的迟返](clock/return.md)。在 W 且无纯接触的普通上纪录处，[两个未削弱的小偶极](clock/dipole.md)与[小盒命中](transport/box.md)给出[任意停时后的体积界](clock/volume.md)。因此这类稀疏集不能承担后段的自然时间，[每一对磁端都排除起点快离](clock/start.md)，仍须控制两磁端中间的快穿。
 
+[时间半群](branch/time.md)还确定全程总时间的极限律。取非负非零、支撑正距的两端磁窗 $f,g$。若磁质量谱有至少两个支撑点，令 $\mathcal L=(\alpha G)^{-1}$，则[全程时间低尾](branch/short.md)的未归一质量为
+$$
+            \mathbb M_{fg}\{T\le t\}
+               =-\frac{\langle f,\mathcal Lg\rangle}{2\alpha}\,t^2
+                  +o(t^2)\qquad(t\downarrow0),
+$$
+二次项系数严格正。单质量时该低尾快于任何固定幂。对上述连通核和极限时间的计算，[放宽格点幂界](branch/range.md)允许 $3/2<\rho<3$，只须极限 $G$ 的短距幂上界严格小于二。
+
 ## 高斯反设下的带噪预测
 
 考虑普通二点和的上纪录，要求 $X_s/X_R\lesssim(s/R)^{3/2}$（$s\le R$）。[已知泡图纪录](../large-charge/bubblemean.md)保证这类尺度无界，另有[全尺度的对数增益](../xy-threshold/mirror.md)。若沿一列这样的半径磁场所有极限均高斯，则有以下结论。
