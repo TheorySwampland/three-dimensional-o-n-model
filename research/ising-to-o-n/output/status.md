@@ -7,6 +7,7 @@
 * **齐次相。** [任意 $N\ge2$](../work/continuity/sphere.md)，每个固定 $\beta>0$ 的平移遍历 Gibbs 态有相同的磁化长度 $m_*$，由磁化向量唯一指定。$m_*$ 在正温区连续。记 $\beta_{\rm ord}=\inf\{\beta:m_*>0\}$，$\beta_*$ 为偶周期极限的磁化率首次发散点。已得 $\beta_*\le\beta_{\rm ord}$，两个端点各自固定温度均有唯一平移不变 Gibbs 态，是纯态，点积二点不可和，[有非零场论重构子列](../work/continuity/endpoint.md)。在 $N=2$，$\beta_*=\beta_\chi$ 也等于自由磁化率阈值。
 * **有序相。** [任意 $N\ge2$](../work/continuity/transverse.md)，对任意正磁化平移遍历态，在全部实尺度 $R\to\infty$ 下，$R^{-5/2}$ 中心化磁窗恰给 $N-1$ 个独立等振幅的横向无质量高斯自由场。单横向协方差为 $A/(4\pi|x-y|)$，[刚度](../work/continuity/stiffness.md)为 $\rho=m_*^2/A$。[变温与弱场](../work/continuity/thermal-limit.md)另给联合极限。[单分量](../work/continuity/scalar.md)的同尺度极限为零，有独立的相分类和拉伸指数衰减论证。
 * **电荷。** [各荷能量严格凸](../work/continuity/charge-face.md)，[多平面固定荷首能量](../work/continuity/charge-sum.md)只读各荷绝对值之和。[化学势零增压区](../work/continuity/charge-mass.md)端点恰为轴向质量。$N\ge3$ 有[正荷长波激发](../work/continuity/charge-wave.md)。$N\ge4$ 固定正密度，至少两荷各占正比例时，[分别固定各荷](../work/continuity/charge-split.md)仍有至少 $\exp(c L^2\sqrt v)$ 个态距首能量不超过 $vL^2$，先固定充分小的 $v$ 再放大横截面。
+* **分荷与时间长度。** $N\ge4$ 时，固定正密度并假定对偶压强在支撑斜率处可微，[任意增长方窗共用同一随机方向](../work/continuity/charge-order.md)，另有[稀荷版本](../work/continuity/charge-dilute.md)和[横向涨落的 Weyl 极限](../work/continuity/charge-weyl.md)。取两个非负荷、总和固定且至多 $L^2$，两荷差的绝对值增大至少 $2\delta L^2$ 时，[热迹比](../work/continuity/charge-thermal.md)在正整数时间 $a=o(\log L)$ 下趋零。先固定 $L$ 送时间趋于无穷则比值趋一。
 * **Ward 恒等式。** [格点平移荷](../work/ward/charge.md)可处理多次嵌套插入。[XY 内部旋转流](../work/ising-iii/current.md)已得单次插入。两者的量词及归一化不同。
 
 ## 尚缺的结论
