@@ -60,6 +60,8 @@
 
 **纵向的下一阶涨落。** 在同一非齐次弱场下，按 $R^{-2}$ 定标纵向和，任意紧子列极限都是[横向 Wick 平方之和乘 $-1/(2m)$ 再加独立余项](work/continuity/next-square.md)。即使无紧性也有方差下界及特征函数模上界。齐次外场下 $\liminf_{h\downarrow0}\sqrt h\,M'(h)\ge (N-1)(A_T/m)^{3/2}/(16\pi)$，若一列达到此下界，沿该列 $R=h^{-1/2}$ 的极限中余项消失。尚未证明普遍取等。
 
+**严格零场的纵向窗。** [紧性与正向指数矩](work/continuity/massless-square.md)将上述独立分解延至 $h_R R^2\to a\ge0$，包括严格零场。对非负紧支测试，紧性蕴含所有正向指数矩一致有界，任一非零测试的聚点都非高斯。无需紧性就有正向 Laplace 变换及方差的下界。若 $M(h)-m=O(\sqrt h)$，则沿全部尺度紧。若首项为 $(N-1)(A_T/m)^{3/2}\sqrt h/(8\pi)$，则全部尺度上纵向场恰趋于横向 Wick 平方之和乘 $-1/(2m)$。这两个上界条件仍待证。
+
 **齐次弱场的全部位移矩。** 对每个固定有序温度和全部有限 $N\ge2$，记 $K_h$ 为单位横向二点，$M(h)$ 为齐次场磁化。则[正场刚度](work/continuity/warm.md) $h^2\sum_x x_1^2K_h(x)/2$ 在 $h\downarrow0$ 时趋于 $\rho=m^2/A_T$，且按概率 $hK_h(x)/M(h)$ 取样的 $\sqrt h\,x$ 连同各阶矩收敛到 Fourier 变换为 $1/(1+(\rho/m)|p|^2)$ 的位移律。[两组背景共用横向探针](work/continuity/probe-field.md)可以把均匀场在远端改为可和场，保留零场的锐常数。
 
 **全部有限 $N\ge2$ 的有序态刚度。** 对每个固定温度和任一磁化 $me$、$m>0$ 的平移遍历态，[零场刚度张量](work/continuity/stiffness.md)在反对称生成元 $T,S$ 上等于 $(m^2/A_T)(Te\cdot Se)$，其中 $A_T$ 是单位横向磁窗的牛顿核系数。角流与全部横向磁窗有联合高斯极限，减去磁场导数后只余独立白噪声。证明将[平面旋转](work/continuity/ordered-current.md)用于倾斜的内部平面，再用[选择格边端点](work/continuity/span.md)及[变半径能量估计](work/continuity/variable.md)处理二维投影半径接近零的位置。
