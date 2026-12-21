@@ -67,6 +67,8 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 
 在真实稀疏钉扎的假设下，取固定整数 $d\ge2$，令 $C=P^{1/2}GP^{1/2}$。当 $(d-1)\|C\|$ 距一有固定的下侧余量时，[角度密度的 $d$ 次幂积分](coupling/power.md)与 $\det(I-(d-1)C)^{-1}\det(I+C)^{1-d}$ 的比值在抽签下平均绝对误差趋零。[相认副本的和与差](coupling/difference.md)给出按密度高次幂加权的条件磁响应。若 $(d-1)\|C\|$ 的下极限至少为一，[扣除二圈后的对数幂积分](coupling/edge.md)必须趋于无穷。还没有在极点上排除这种发散。
 
+对同一份图内的[镜面弱连接](coupling/reflection.md)，将给定真整面的矩表作平方迹，便可回到独立副本。由此得到[给定全部过去的稀疏角密度平方积分](coupling/conditional.md)。记 $M(x,y)=G(x-\vartheta y)$、$L=P^{1/2}MP^{1/2}$，极点移至 $\|C+L\|=1$。在离镜面有固定宏观距离的长方体内取等强度，先放大盒子再接近此极点，[穿面净荷](coupling/flux.md)经缩放后必须趋于双边指数分布。这一读数涉及实际新加的镜像边。
+
 下面的有限图和单尺度补充估计不作为上述归约的前提。
 
 ## 一条普通开迹
