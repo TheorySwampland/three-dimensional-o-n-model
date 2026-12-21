@@ -29,6 +29,8 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 
 [单迹占量](occupation/README.md)提供另一种试验。[有向访问顺序](occupation/order.md)允许把探测半径取到外半径的固定小比例，不要求普通二点和统一下增长。若 $\max_{r\le R}D_r=o(\mathcal B_R)$，[典型单迹](occupation/typical.md)能以趋近一的加权概率取到容量见证，并控制任意固定正比例子集与第二份迹的重叠。还需处理少量点承担大容量的可能。
 
+在有限图上，[带符号的整电荷配对](extension/signed.md)可在普通 Wick 上界里扣除同号端的全部重数。由此得到[临界自由半空间的贴边层](extension/surface.md)二点行和严格大于 $1+1/u$，$u=I_1(\beta_\chi)/I_0(\beta_\chi)$。所以在大盒平面割的正主方向上，按树上一步回返作修正仍达不到收缩。[正源延拓的有限图结论](extension/README.md)另有整体比较的充分条件及逐次投影的反例，尚缺实心盒情形。
+
 ## 在哪些半径检测预测差
 
 [失控区间的尺度选择](spectrum/stationary.md)给出两类可能的质量谱。[荷比传递](spectrum/transfer.md)在四点 Wick 反设下把普通二点和的全尺度下增长等价为荷二二点的单向比较。若没有纯接触协方差子列，[同一列上纪录](spectrum/rank.md)对任意固定有限维正时间磁窗空间都有一致的非线性预测差下界，常数可依赖该空间。
