@@ -54,6 +54,9 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 
 [整表误差](posterior/trace.md)同时控制全部点的后验均值与协方差。[自适应取样](posterior/adaptive.md)可交错读取真角度及高斯报告，保留每点允许的概率上界和总精度限制。给定抽到的集合，[顺序揭示似然](posterior/likelihood.md)及[随机子图](posterior/subgraph.md)给出全部角度律的总变差近似。其二体作用用 $P=\operatorname{diag}(p_i)$ 和全盒核 $(I+GP)^{-1}G$ 在抽中点上的限制，允许非对角系数有两种符号。
 
+* [跨区信息](posterior/mark.md)及[平方泡图过大时的似然涨落](posterior/fluctuation.md)给出相应的熵和分布公式。[辅助高斯场](posterior/latent.md)可同时生成抽中点的角度及[全盒高斯报告](posterior/joint.md)，误差按联合总变差计。极点内还有相对[平方范数逼近](posterior/square.md)。
+* 若同一列有整面预测差，可在更高精度上改用[单点函数的方差比](posterior/reveal.md)检验。沿[整条观测历史](posterior/hazard.md)，达到高响应的概率下界可保留到接近 $R^{-2}$。对[相隔一定距离的逐点揭示](posterior/clock.md)，能先固定典型的抽点时钟。
+
 ## 连接独立样本
 
 沿 $X_s/X_R\lesssim(s/R)^\eta$（$s\le R,\ \eta>1$）的高斯极限列，可以同时在多份样本之间加空间不均匀的弱铁磁边。要求高斯响应距极点有固定余量。
