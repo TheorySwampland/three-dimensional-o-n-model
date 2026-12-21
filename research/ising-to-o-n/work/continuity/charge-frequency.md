@@ -28,7 +28,7 @@ $$
 $$
 忽略无定义的有限个初始项。
 
-在 $\beta_\chi$，若所有方差规范的临界极限均满足四点 Wick 等式，则由[相关体积的超界频率 (1)](volume-frequency.md#结论)，$\sigma\ge4/9$，在 $\beta_{\rm ord}$ 同一假设下有 $\sigma\ge1/3$。因此即使取 $q_L=\lceil\log\log L\rceil$，只要在上密度严格大于 $5/9$（分别 $2/3$）的指标上有某一读数一致远离零，便有非高斯重构子列。这个条件尚未证明。对 $\beta\le\beta_{\rm ord}$、$\liminf q_L/L^{2/3}>0$，(1)、(2) 也容许第三项改成单原子 $W=q$。
+在 $\beta_\chi\le\beta\le\beta_{\rm ord}$，即使取 $q_L=\lceil\log\log L\rceil$，只要在上密度严格大于 $1/3$ 或下密度严格大于 $1/4$ 的指标上有某一读数一致远离零，便有非接触非高斯重构子列，见 (8)。这个条件尚未证明。对 $\beta\le\beta_{\rm ord}$、$\liminf q_L/L^{2/3}>0$，(1)、(2) 也容许第三项改成单原子 $W=q$。
 
 ## 曲率的下跌
 
@@ -96,3 +96,41 @@ $$
           C s^3 T_i\ge sq-\epsilon q^{3/2}-\log2 .
 $$
 这里 $2^{-h-3}\sqrt q\le s\le2^{-h-2}\sqrt q$。取 $\epsilon=2^{-h-5}$ 即得最终 $T_i\ge c4^h$。为避免 (6) 中阈值与平移同时变化，注意 (3) 中 $T_i\le C T_{i-3}$ 并不直接保证一致性。改在 $D_i\le A$ 的部分直接用 (5)，得到 $U_{\lfloor z_k\rfloor+h-h_A}\ge c_A4^h$。对 $U$，区间计数只改变阈值一个与平移无关的常数倍，固定平移不改变渐近长度比例。因此先令 $h\to\infty$，所得下密度下确界至多 $\sigma+C_a/\log A$。再令 $A\to\infty$ 得上界。
+
+## 临界区间上的密度加强
+
+对任意 $\beta_\chi\le\beta\le\beta_{\rm ord}$ 的零场自由 XY 态，写
+$$
+    b_i=\log_2\sum_{|x|_\infty\le 2^i}\langle s_0\cdot s_x\rangle,\qquad
+       p_-=\liminf_i b_i/i,\qquad p_+=\limsup_i b_i/i .
+$$
+在所有方差规范极限均满足四点 Wick 等式的假设下，任取 (1) 中的 $X_k$，每个固定 $\epsilon>0$ 都有
+$$
+ \boxed{\quad
+      \liminf_{n\to\infty}\left[
+           \frac1n\#\{k\le n:X_k<\epsilon\}
+                    -\frac{b_{\lfloor z_n\rfloor}}{2 z_n}
+                           \right]\ge0 .
+       \quad}                                                        \tag{8}
+$$
+特别是 $\sigma\ge p_-/2\ge 2/3$，在 $\beta>\beta_\chi$ 时还有 $\sigma\ge3/4$。所以在整个闭区间，只要在**上密度严格大于 $1/3$** 的指标上有 $X_k\ge\epsilon$，或在**下密度严格大于 $1/4$** 的指标上有 $X_k\ge\epsilon$，就存在非接触的非高斯重构子列。若 $\beta>\beta_\chi$，上密度阈值也可取 $1/4$。这里不要求两个温度端点相等。
+
+证明用[稀疏尺度的非退化论证](../infrared/sharpness/sparse.md#同时保证非退化)。固定 $B$ 和正整数 $l$。所有充分大的 $i$ 一旦 $b_i-b_{i-l}\ge1$，就有 $T_i>B$，否则沿反例列可同时保证非接触和严格四阶亏损。将 $0\le b_i-b_{i-l}\le2l+C$ 求和，给出
+$$
+        l b_m\le m+(2l+C)\#\{i\le m:T_i>B\}+O_{B,l}(1).
+$$
+这项估计保留每个前缀。由 (5) 取 $B$ 足够大，除去 $D_i>A$ 的部分，右侧计数可换成 $U_{i-h_A}>B'$，其中 $B'$ 为任意给定阈值。固定平移只改变有界项。先送 $m\to\infty$，再让 $A,l$ 任意大，得到
+$$
+       \liminf_{m\to\infty}
+       \frac{\#\{i\le m:U_i>B'\}-b_m/2}{m}\ge0 .
+$$
+由 (6) 中区间计数，$m=\lfloor z_n\rfloor$ 时，左侧的频率可换成 $k\le n$ 上 $U_{\lfloor z_k\rfloor+h}$ 超过任意固定阈值的频率。只须预先将 $B'$ 放大一个常数倍。按 (3) 传到 $T$，再用从大曲率到小代价的论证，令被删指标上密度任意小，得 (8)。若排除的仅是非接触非高斯子列，同一证明仍适用，因为反例列产生的正是这种子列。由[反射指数 (7)](../os/reflection.md#指数和纪录的二分)，$p_+\ge3/2,\ p_-\ge4/3$。在 $\beta>\beta_\chi$，用[净流倒数和](../infrared/inverse.md)得 $p_-\ge3/2$。整数列 $\lfloor z_n\rfloor$ 最终间隙有界，故读到同一对上下指数，得证。
+
+### 固定荷的版本
+
+仍在上述 Wick 假设下。对任意 $\eta>0$，有有限 $C_\eta$，使对每个**固定**正整数 $J$，在下密度至少 $p_-/2-\eta$、上密度至少 $p_+/2-\eta$ 的同一组 $k$ 上，两种侧壁同时满足
+$$
+   L\Delta E_L(J)\le C_\eta,\qquad
+   -\log\Pr(|W|\ge J)\le C_\eta J .                                  \tag{9}
+$$
+常数与 $J$ 无关，指标集可以依赖 $J$。直接取 $i=k-4$，此时 $S\le L$。由上述前缀不等式取 $B\ge4J+8$，舍去 $D_i>A$ 的上密度至多 $\eta$，在余下的大曲率指标用 (4)、[拼接 (2)](charge-slow.md#二横向拼接和纪录半径) 得 $L E_L(2J)\le C A J$。再用凸性和[尾部估计 (3)](charge-slow.md#三用尾部本身支付真空热迹)即得。还可在这些指标同时保留 $1\le j\le J$ 的相同结论。
