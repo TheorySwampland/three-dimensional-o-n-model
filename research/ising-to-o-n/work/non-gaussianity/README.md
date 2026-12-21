@@ -93,7 +93,11 @@ $\beta=\lim P(Re_1)/b_R$ 及[二访约束](ratio/second.md)，有 $\alpha\le\bet
 
 在 W、无纯接触及普通上纪录下，有[任意阶相对矩](interiorbox/power.md)、[未动标记的换端](interiorbox/mark.md)和[相隔两窗的占时命中](interiorbox/occupancy.md)。若完整内盒与观测尺度的比值趋于无穷，外端到终点的二点按实际内窗均值归一后记极限为 $h$。则[一访](interior/response.md)在位置 $x$ 和终点 $y$ 上的密度为 $\lambda(x)G(x-y)$。利用[两个多项式](interior/polynomial.md)和[二访的极点](interior/residue.md)，有 $\alpha h/2\le\lambda\le\alpha h$。在[趋向终点的多壳](interior/shell.md)上，得到条件一、二阶矩同为 $\lambda/(\alpha h)$ 的非负读数。
 
-[在终点小胞的入步记录上取条件期望](interior/entrance.md)，这个读数仍被夹在 $1/2$ 与一之间。若首次进入小胞后的外层时间随小胞缩小趋零，则读数恒为一。[相对迟返](interiorbox/late.md)把这个充分条件化到远离终点的小盒实际命中概率具有任意正幂的平均上界。[逐层覆盖](interiorbox/cover.md)给出另一充分条件，只涉及用真终点选胞后多次时钟试验全失败的速度。两项均未从 W 导出。
+[普通根闭迹的截断](interior/root.md)给出完整内盒的纯二荷对极限。由此，[一正一负响应](interior/symmetric.md)确定二访的两个次序之差，未定部分是[闭路对外端的响应损失](interior/loop.md)，对应完全正核。再按相反符号复制标签，用[三枚二荷](interior/third.md)得到[三壳信号](interior/signal.md)，它恰是存在某个有界观测区有正定标时间的指示。
+
+[随机读取普通根闭迹](interior/damping.md)将任意非负时间势对整组开链的指数衰减写成随机削弱图的平均。在这些图上作同号三角，得到[弱外端的等号](interior/equality.md)，即 $\lambda=\alpha h$。特别是上述反设和未动倍率下，即使从任意弱外端进入，在真实终点的每个邻域内也几乎必有正的定标时间。这只对全程有效，尚不能认定在首次进入更小终点胞以前已经有正时间。
+
+[在终点小胞的入步记录上取条件期望](interior/entrance.md)，也给出一条不经过三壳与时间衰减的充分条件，要求首次进入小胞后的外层时间随小胞缩小趋零。[相对迟返](interiorbox/late.md)把这个充分条件化到远离终点的小盒实际命中概率具有任意正幂的平均上界。[逐层覆盖](interiorbox/cover.md)给出另一充分条件，只涉及用真终点选胞后多次时钟试验全失败的速度。两项均未从 W 导出。
 
 从远端到首次触面后再返向访问的时间，等于[三腿同面](arm/README.md)读数的一半。它的上界可用首达权、自由半图及触面根闭迹表示。任意强割上的三腿反射范数比较，已由[等强方格图](arm/failure.md)排除常数一，仍可能有统一常数。
 
