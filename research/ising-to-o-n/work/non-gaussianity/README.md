@@ -52,6 +52,10 @@ $
 $
 纯二荷可以有[额外分量](branch/extra.md)，因此还没有把二荷场本身认成磁场的平方。对更宽的 $3/2<\rho<3$，另有[二荷谱下端](branch/gap.md)、[磁源消去方向](branch/source.md)及[单磁质量](branch/companion.md)的推导。
 
+把 $T_E$ 记成普通桥在放大后集合 $RE$ 中的实际时间除以 $R^3 b_R$。令 $P_E$ 为 $G$ 内积下向 $E$ 内磁窗张成空间的投影。对格点端点分别按 $f,g$ 取权、只除真空配分的桥测度，[命中公式](clock/screen.md#命中的确切代价)给出 $T_E$ 的极限律在正半轴的质量恰为 $\langle P_E f,P_E g\rangle_G$。在[非线性预测差](spectrum/rank.md)的半径上，因而有固定正概率**全程**穿过一条固定宽度的分隔带，所花定标时间为零。若[首次穿越](speed/crossing.md)的混合振幅有界便已矛盾。
+
+[矩阵标记](branch/order.md)和[成对插入](branch/scalar.md)还能区分部分次序。由此有[首个指数标记的分布](branch/first.md)，及[按时间抽点时两侧占据测度的条件独立性](branch/palm.md)。它们只读到付出定标时间的部分。对原格点上可能没有留下定标时间的前缀，[活动端换终点](clock/active.md)和[起点换窗](clock/exit.md)证明，若快速离开起点大盒有正概率，则须有可观的未来时间落在前缀已强烈削弱的稀疏点集上。这要求[带时间标记的迟返](clock/return.md)。仍须控制这种返回，以及两磁端中间的快穿。
+
 ## 高斯反设下的带噪预测
 
 考虑普通二点和的上纪录，要求 $X_s/X_R\lesssim(s/R)^{3/2}$（$s\le R$）。[已知泡图纪录](../large-charge/bubblemean.md)保证这类尺度无界，另有[全尺度的对数增益](../xy-threshold/mirror.md)。若沿一列这样的半径磁场所有极限均高斯，则有以下结论。
