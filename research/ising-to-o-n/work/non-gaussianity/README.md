@@ -41,7 +41,7 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 
 ## 普通桥和二荷链
 
-这里取临界自由 XY 的一个磁场高斯子列，轴值 $g_R=G(Re_1)$、$b_R^2=\langle z_0^2\bar z_{Re_1}^2\rangle$，要求存在 $3/2<\rho<2$ 使 $b_s/b_R\lesssim(R/s)^\rho$（$1\le s\le R$）。在没有纯接触子列的高斯反设下，[同一列上纪录](spectrum/rank.md)满足这个条件。极限中复磁场 $Z$ 与二荷 $U$ 的单位分别为 $\sqrt{g_R}$ 与 $b_R$。以下 $G$ 表定标后的连续磁二点，$G(e_1)=1$。
+这里取临界自由 XY 的一个磁场高斯子列，轴值 $g_R=G(Re_1)$、$b_R^2=\langle z_0^2\bar z_{Re_1}^2\rangle$，要求存在 $3/2<\rho<2$ 使 $b_s/b_R\lesssim(R/s)^\rho$（$1\le s\le R$）。在 W 下，对 $X_r/X_R\lesssim(r/R)^{3/2}$（$1\le r\le R$）的每一列半径均有此条件。由[单臂相对损失](ratio/arm.md)与[自动合格](ratio/record.md)可取任意 $7/4<\rho<2$，这一步允许其它半径有纯接触子列。极限中复磁场 $Z$ 与二荷 $U$ 的单位分别为 $\sqrt{g_R}$ 与 $b_R$。以下 $G$ 表定标后的连续磁二点，$G(e_1)=1$。
 
 * [删链后的全部二荷分离矩](branch/erasure.md)和[带符号的切口](branch/cumulant.md)给出一个限制。联合累积量中只要磁端超过两枚就为零。恰有两枚磁端时，实分量 $X=\sqrt2\Re Z$、$D=\Re U$ 的累积量给普通桥实际时间的矩，每处实际时间除以 $R^3 b_R$。这里使用与原格点普通桥相同的配对。
 * [迭代对易子](branch/bracket.md)生成联合高斯的一粒子空间。[分到两根腿上的洛伦兹推进](branch/boost.md)使用 $\rho<2$，使[新得到的局域场](branch/module.md)仍为标量。[连通核](branch/chain.md)于是按依次经过所有二荷插入的次序求和，中间可有尚未确定的一粒子方向。
@@ -65,6 +65,13 @@ $$
                   +o(t^2)\qquad(t\downarrow0),
 $$
 二次项系数严格正。单质量时该低尾快于任何固定幂。对上述连通核和极限时间的计算，[放宽格点幂界](branch/range.md)允许 $3/2<\rho<3$，只须极限 $G$ 的短距幂上界严格小于二。
+
+## 先把另一磁端送到无穷
+
+设 $P(x)$ 是普通无限单臂的一访概率。二荷合格半径的[单臂形状](ratio/flat.md)与[一条无穷远腿](ratio/tag.md)给出比例
+$\beta=\lim P(Re_1)/b_R$ 及[二访约束](ratio/second.md)，有 $\alpha\le\beta\le2\alpha$。无纯接触时，在[双向选择](ratio/two.md)的正下密度半径上，[真正无限臂](ratio/infinite.md)的有序时钟具有完整磁链极限，$\beta=2\alpha$。
+
+有纯接触列时，[多枚小偶极](ratio/dipole.md)与[单尺度体积估计](ratio/volume.md)仍允许在二荷合格的半径上使用起点无快离，另有[放宽指数](ratio/wide.md)。若 $\limsup \log X_R/\log R>3/2$，[乘积纪录](ratio/product.md)可避免一批半径上仅有单一正质量。若遇到单一正质量，[端点记忆](ratio/memory.md)在起点附近的真实有向重数上区分有限远端及真正无穷端。又有[纯接触区间内的分离判据](ratio/cliff.md)。还未排除全部这些分支。
 
 ## 给出原格点历史以后
 
