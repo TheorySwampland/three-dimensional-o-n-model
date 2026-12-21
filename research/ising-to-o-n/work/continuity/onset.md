@@ -10,7 +10,7 @@ $$
              \quad\Longleftrightarrow\quad \beta>\beta_m .
  \qquad}                                                    \tag{1}
 $$
-$\rho$ 单调不减、右连续，特别在 $\beta_m$ 连续。这里不主张有序区内的左连续性，也没有据此证明 $\beta_\chi=\beta_m$。
+$\rho$ 单调不减、右连续，特别在 $\beta_m$ 连续。[变温极限](thermal-limit.md)也给出有序区内的左连续性。尚未由此证明 $\beta_\chi=\beta_m$。
 
 在 $\beta\le\beta_m$，有
 $$
