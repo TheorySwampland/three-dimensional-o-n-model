@@ -99,6 +99,8 @@ $\beta=\lim P(Re_1)/b_R$ 及[二访约束](ratio/second.md)，有 $\alpha\le\bet
 
 在 W 且无纯接触时，还有全部尺度、未动盒倍率只需大固定常数的[定向试验和幂下尾](shield/cone.md)。边长 $R$ 的终点胞用等权先验，整条外链在该胞内的总时间 $T$ 满足 $\Pr\{T\le u R^3 b_R\}\lesssim u^\gamma$，$\gamma>0$。从真终点出发，步列在任一指定法向的最大正位移至多 $r$ 的概率为 $O((r/R)^\zeta)$，$1\le r\le R$。指数 $\zeta>0$ 尚未达到排除 W 的范围。[远层时间势](shield/cost.md)对内层磁探针及固定二荷探针的一步相对损失只付内外半径比，在[外层试验以后](shield/step.md)仍按每一步的真终点权付费。
 
+若改用一列只在终点法向正侧的时间势，严格首达下界给出[慢下降纪录](shield/record.md)，任一指数 $a>1/2$ 可取。这些纪录上的随机削弱图按实际端点响应取权后，在更小的内盒保留[任意固定组磁端和二荷](shield/word.md)。若这些内尺度同时具有磁链所需的合格性，在[新的内桥上读时间](shield/local.md)仍得到全格的变换。目前这一步不把最初的外端视作内桥上的标签。
+
 [在终点小胞的入步记录上取条件期望](interior/entrance.md)，也给出一条不经过三壳与时间衰减的充分条件，要求首次进入小胞后的外层时间随小胞缩小趋零。[相对迟返](interiorbox/late.md)把这个充分条件化到远离终点的小盒实际命中概率具有任意正幂的平均上界。[逐层覆盖](interiorbox/cover.md)给出另一充分条件，只涉及用真终点选胞后多次时钟试验全失败的速度。两项均未从 W 导出。
 
 对与全格核有下比较的未动内胞，[平滑任意阶矩](interiorbox/envelope.md)、[从远处的普通目标交换](interiorbox/far.md)及[稀疏子集版](interiorbox/sparse.md)无需 W。用[受限实心柱](interiorbox/slab.md)也可控制原始步列对小盒的命中，保留切口处的[局部响应](interiorbox/seam.md)即有对应的端面总量上界。去掉两处权重时，[中段的重叠代价](interiorbox/overlap.md)还须控制。
