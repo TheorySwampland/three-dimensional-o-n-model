@@ -4,6 +4,23 @@
 
 这里的结论是研究推导，待复核。临界非高斯性仍未无条件证明。没有另行编译 Lean。
 
+## 普通二点的主问题
+
+三维临界 XY 自由态已有从非高斯性问题到普通二点的归约。记 $Q_R=[-R,R]^3\cap\mathbb Z^3$，$G(x)=\langle s_0\cdot s_x\rangle$，$X_R=\sum_{Q_R}G$。所需的 [Ising I 平方泡图估计](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/IsingI/Bubble.lean#L25)在 XY 上写成
+$$
+         \mathcal B_R=\sum_{Q_R}G^2\le C X_R^2/R^3 .
+$$
+按[已有推导末段](../large-charge/rootbubble.md#尾概率与全部尺度)，这会给出 $X_r/X_R\lesssim(r/R)^{3/2}$ 及 $\limsup\log X_R/\log R>3/2$。再由[远端传递 (2)–(3)](../large-charge/outerleg.md)即可得到非高斯重构子列。甚至只须在所有临界极限均为高斯的反设下推出上述比较。
+
+Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/support/NonGaussianQFT/Growth.lean)上检验两个平移的帐篷势。反射交叉能量必须大，但若反射连接集占据的盒子够少，便能[修正试探势](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/support/NonGaussianQFT/Energy/Correction.lean#L114)，结合[删点和分隔面](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/support/NonGaussianQFT/Deletion/Surface.lean)以小代价控制这项能量。[命盒证明](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/IsingI/BoxHit/Contradiction.lean#L29)合并各项。XY 的[固定正源](../large-charge/positiveobstacle.md)及[容量二分](../large-charge/criticalcapacity.md)已分别处理逆能量障碍和给定占据上界后的修正。仍需命盒控制与删点方差比较。已有[逐边恢复反例](../large-charge/positivefailure.md)限制了后一项的证明方式。
+
+另一个入口是[整面预测与过去的线性预测之差](../large-charge/predictgap.md)。若全尺度比较失效，必有该文的线性读数 $F_R$，与过去的自旋正交，仍由整个镜面非线性预测。沿相同半径有两种有限窗口见证。
+
+* [镜面窗口](mirror/window.md)只用过去任意薄的固定比例薄层，即使各点独立高斯观测精度低至 $A/R$，仍能读出一致正的相关。
+* [小梯度函数](mirror/gradient.md)可用同样形状的区域，取真自旋或每点加固定小噪声，得到有界光滑见证。各阶导数张量的平均平方和为 $O_m(R^{-2})$，固定一个点后为 $O_m(R^{-5})$。
+
+两条结论的观测精度不同。尚须排除这样的非线性读数。下列有限图和单尺度补充估计不作为上述归约的前提。
+
 ## 一条普通开迹
 
 取零场铁磁 XY，$z_x=e^{\mathrm i\theta_x}$，$G_{xy}=\langle z_x\bar z_y\rangle$ 为点积核。固定同一非负窗 $f$，$V=G_{ff}$，$m_x=G_{xf}$。四阶量取
