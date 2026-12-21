@@ -64,6 +64,8 @@
 
 **正荷背景的低能谱。** 在面积 $A=L^2$ 的周期截面，$N\ge3$，第 $q-1$ 荷、关于指定余轴为奇的[最低能量](../work/continuity/charge-wave.md)在零动量为 $E_q$，第一非零横动量处高出至多 $8\pi^2\beta/q$，适用于 $q\ge8\pi^2\beta$。还给出了降荷生成元的谱权和热迹中的重数。$N\ge4$ 时可在第二平面补上一荷，使总荷保持为 $q$。固定正荷密度 $q/A\to x_0\in(0,1]$、$1\le q\le A$ 时，在这个[总荷扇区](../work/continuity/charge-entropy.md)中，能量不超过 $E_q+v A$ 的本征值数按重数至少为 $\exp(c A\sqrt v)$，先固定充分小的 $v>0$ 再放大截面。进一步，若至少两荷各占正比例，[把每个平面的整数荷分别固定](../work/continuity/charge-split.md)后仍有这个下界。
 
+**临界时的分荷热迹检验。** 取 $N\ge4$。若所有方差规范的临界磁场极限都满足四点 Wick 公式，则在正下密度的二进尺度上，$L^{4/3}\le q\le C_\beta L^{5/3}$ 中必有一个总荷，使两平面各取近半时[扣掉首能量的对数热迹](../work/continuity/charge-window-trace.md)超过任意预定常数乘 $L^{1/3}$。时间长度为 $L$。尚缺能排除此结论的上界。
+
 **体电荷能量。** [固定密度极限](../work/continuity/density-energy.md) $e(x)=\lim_{|B|\to\infty,\ q/|B|\to x} E_B(q)/|B|$ 对全部有限 $N\ge2$ 存在。上述两个临界温度均有 $\liminf_{x\downarrow0}e(x)/x^{3/2}<\infty$，零场化学势增压在正下密度的对数尺度上至少有三次量级。若这个下极限严格正，就有前述相关体积上界。尚缺严格正性。
 
 **同一子列上的所有固定整数荷。** 对 $\beta_\chi\le\beta\le\beta_m$，用[共同正规尺度](../work/embedding/association/harmonic-power.md)及[成对的辅助荷](../work/embedding/association/harmonic-all.md)，各个 $q\ne0$ 的格点谐波按自身轴向二点归一后，分离数据给出同一实时间理论中的非零温和场，具有唯一真空线、共同不变词域、闭前锥谱和类空交换。[有限维转角轨道](../work/embedding/association/harmonic-orbit.md)尚未给出一般高荷的洛伦兹标量性。另在[附加的合格条件](../work/embedding/association/harmonic-complete.md)下，一、二荷有联合标量 Wightman 重构且相应三点非零。可另读[二点的自旋限制](../work/embedding/association/harmonic-spin.md)及[一荷高斯反设的交换关系](../work/embedding/association/harmonic-commutator.md)。这些结论不等于一荷非高斯性。
