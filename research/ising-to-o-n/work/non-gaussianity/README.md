@@ -125,6 +125,8 @@ $\beta=\lim P(Re_1)/b_R$ 及[二访约束](ratio/second.md)，有 $\alpha\le\bet
 
 [固定八倍端距的四段检验](angular/threshold.md)给出一项格点充分条件。在从零到 $8r e_1$ 的一份荷二桥上，从两端分别读两条开链的首次出半径 $r$ 初段，取四段步数的最大值 $H_r$。若 $\Pr\{H_r\le r^3 b_r/u\}\lesssim u^{-2}(1+\log u)^{-\gamma}$ 于所有二进 $r$ 和 $u\ge1$ 成立，某个 $\gamma>8$，就能排除这个分支。这里还缺这项低尾上界。
 
+[荷二根的四段](fourarm/README.md)给出上纪录附近任一初段的低尾幂界，相应的角流谱上界可降至 $1+(A_R^4q_R)^{19/10+\epsilon}$ 的常数倍。联合下尾另可移到一条普通桥的四处实际时间。
+
 ## 高斯反设下的带噪预测
 
 考虑普通二点和的上纪录，要求 $X_s/X_R\lesssim(s/R)^{3/2}$（$s\le R$）。[已知泡图纪录](../large-charge/bubblemean.md)保证这类尺度无界，另有[全尺度的对数增益](../xy-threshold/mirror.md)。若沿一列这样的半径磁场所有极限均高斯，则有以下结论。
