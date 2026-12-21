@@ -136,6 +136,8 @@
 
 **任意有限分量的非高斯判据。** 取 $\beta_{\rm ord}$ 或 $\beta_*$ 的平移不变态。若[正场相关体积](work/continuity/response-volume.md) $hM(h)\xi(h)^3$ 在零附近有界，$\xi$ 为横向二阶矩长度，则任一二点含非接触部分的标度极限在每个非负非零实 Schwartz 窗上都有严格负的四阶累积量，且存在非高斯重构子列。对每个这类窗，$\lim_{t\to\infty}2t^{-2}\log\mathbb E e^{t\Phi(f)}$ 恰为该分量二点的接触原子乘 $\|f\|_2^2$。体积上界仍待证。
 
+**体电荷能量。** [固定密度极限](work/continuity/density-energy.md) $e(x)=\lim_{|B|\to\infty,\ q/|B|\to x} E_B(q)/|B|$ 对全部有限 $N\ge2$ 存在。上述两个临界温度均有 $\liminf_{x\downarrow0}e(x)/x^{3/2}<\infty$，零场化学势增压在正下密度的对数尺度上至少有三次量级。若这个下极限严格正，就有前述相关体积上界。尚缺严格正性。
+
 **三维 XY 的固定点二荷融合。** 对全部 $\beta_\chi\le\beta\le\beta_m$，[二荷融合系数为零](work/xy-threshold/zero.md)。普通单臂访问远点的概率是 $o(G(x))$，并且 $K(x)=o(G(x)^2)$。证明用[无向切口](work/embedding/association/undirected-cut.md)和[两个时刻的切链](work/embedding/association/ordered-time.md)，使正融合反设下的二荷读数在同一批尺度上满足[不相容的两条界](work/xy-threshold/third.md)。因此 $(\beta_\chi-s)\chi(s)\to\infty$ 且 $M_{\beta_\chi}(h)^3/h\to\infty$。固定点融合的消失仍允许荷二二点和有幂次增长。尚未排除所有四点极限均为 Wick 的情形。
 
 在同一闭温带，单源与真空在[一根轴的投影平方](work/xy-threshold/dormant/axis.md)上互奇。只记[带噪的单色半度数](work/xy-threshold/dormant/count.md)也可在任意远区把两者分开。反之，若两阈值严格分离，在开区间内几乎每个温度，充分弱的[有噪点积记录](work/xy-threshold/dormant/equivalence.md)给等价的两律。所用记录不同，还未由此排除中间温区。
