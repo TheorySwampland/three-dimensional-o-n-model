@@ -50,6 +50,8 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 
 若还满足 $X_R/R^{3/2}\to\infty$，可在任意固定倍数盒内以 $p_i\le T/X_R$ 独立抽取各点，给出精确自旋。由[真实稀疏钉扎](posterior/pin.md)，任意归一线性读数的最佳预测与用被抽中自旋作固定系数线性预测之差趋零。推导由[高次谐波矩](posterior/harmonic.md)、[反射平方和](posterior/reflected.md)得到[有角误差的报告](posterior/angle.md)，再以[局部替换](posterior/local.md)去掉角误差。精度或抽样密度的常数 $T$ 均须先固定。
 
+[整表误差](posterior/trace.md)同时控制全部点的后验均值与协方差。[自适应取样](posterior/adaptive.md)可交错读取真角度及高斯报告，保留每点允许的概率上界和总精度限制。给定抽到的集合，[顺序揭示似然](posterior/likelihood.md)及[随机子图](posterior/subgraph.md)给出全部角度律的总变差近似。其二体作用用 $P=\operatorname{diag}(p_i)$ 和全盒核 $(I+GP)^{-1}G$ 在抽中点上的限制，允许非对角系数有两种符号。
+
 ## 连接独立样本
 
 沿 $X_s/X_R\lesssim(s/R)^\eta$（$s\le R,\ \eta>1$）的高斯极限列，可以同时在多份样本之间加空间不均匀的弱铁磁边。要求高斯响应距极点有固定余量。
