@@ -4,6 +4,8 @@
 
 这里的结论是研究推导，待复核。临界非高斯性仍未无条件证明。没有另行编译 Lean。
 
+[按首次入盒和高度分层的推导](height/README.md)将临界自由 XY 的非高斯性收窄到**存在纯接触协方差子列**的情形。若有任意统一正幂 $X_l/X_s\lesssim(l/s)^\lambda$ 于 $l\le s$，则 W 与单侧首越的总质量矛盾。推导尚待复核，使用的是实际普通链及其时间，不要求先证 Ising I 的平方泡图比较。后文保留各条路线发展时的条件及局部缺口。
+
 ## 普通二点的主问题
 
 三维临界 XY 自由态已有从非高斯性问题到普通二点的归约。记 $Q_R=[-R,R]^3\cap\mathbb Z^3$，$G(x)=\langle s_0\cdot s_x\rangle$，$X_R=\sum_{Q_R}G$。所需的 [Ising I 平方泡图估计](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/IsingI/Bubble.lean#L25)在 XY 上写成
