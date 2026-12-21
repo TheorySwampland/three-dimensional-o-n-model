@@ -36,6 +36,7 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 3. [整盒相对熵](posterior/entropy.md)用局部精度导数和随机平移填满层间空隙，任意固定 $\lambda$ 的整盒结论成立。[自适应线性报告](posterior/prediction.md)的后验均值和协方差也有高斯近似。另有[稀疏一次谐波报告](posterior/sparse.md)的线性预测结论。
 4. [分层预测与普通单链](mirror/passage.md)对照[零融合](../xy-threshold/zero.md)，普通单链在整段层带的不同访问点数本来就是 $o(X_R)$（依概率）。所以在这些精度上，普通链存活权已不能反映真实后验协方差的下降。不能靠排除快速穿越来提高预测精度。
 5. 若同一列上还有整面预测差，则[厚壳平均](posterior/shell.md)与[弱场正曲率](posterior/excess.md)要求在比 $1/X_R$ 高的某些精度上，后验协方差的算子范数超过高斯上限。现有下界只保证小概率，尚缺反向估计。
+6. [给定全部真过去](mirror/information.md)时，过去与分离报告的互信息由一次反射的行列式在因子二内控制。若还要求 $X_s/X_R\lesssim(s/R)^\alpha$（$s\ge R$），$\alpha<2$，则[任意长度的柱](mirror/tube.md)内，报告相对匹配高斯的每块熵差趋零，单块磁读数用整条无限柱报告作最佳预测仍渐近线性。
 
 下面的有限图和单尺度补充估计不作为上述归约的前提。
 
