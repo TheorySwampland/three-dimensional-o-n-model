@@ -87,6 +87,8 @@ $\beta=\lim P(Re_1)/b_R$ 及[二访约束](ratio/second.md)，有 $\alpha\le\bet
 
 在 W、无纯接触及普通上纪录下，有[任意阶相对矩](interiorbox/power.md)、[未动标记的换端](interiorbox/mark.md)和[相隔两窗的占时命中](interiorbox/occupancy.md)。若完整内盒与观测尺度的比值趋于无穷，外端到终点的二点按实际内窗均值归一后记极限为 $h$。则[一访](interior/response.md)在位置 $x$ 和终点 $y$ 上的密度为 $\lambda(x)G(x-y)$。利用[两个多项式](interior/polynomial.md)和[二访的极点](interior/residue.md)，有 $\alpha h/2\le\lambda\le\alpha h$。在[趋向终点的多壳](interior/shell.md)上，得到条件一、二阶矩同为 $\lambda/(\alpha h)$ 的非负读数。
 
+[在终点小胞的入步记录上取条件期望](interior/entrance.md)，这个读数仍被夹在 $1/2$ 与一之间。若首次进入小胞后的外层时间随小胞缩小趋零，则读数恒为一。[相对迟返](interiorbox/late.md)把这个充分条件化到远离终点的小盒实际命中概率具有任意正幂的平均上界。[逐层覆盖](interiorbox/cover.md)给出另一充分条件，只涉及用真终点选胞后多次时钟试验全失败的速度。两项均未从 W 导出。
+
 从远端到首次触面后再返向访问的时间，等于[三腿同面](arm/README.md)读数的一半。它的上界可用首达权、自由半图及触面根闭迹表示。任意强割上的三腿反射范数比较，已由[等强方格图](arm/failure.md)排除常数一，仍可能有统一常数。
 
 ## 高斯反设下的带噪预测
