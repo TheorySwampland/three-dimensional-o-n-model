@@ -39,14 +39,14 @@ $\int Y_m(|x-a|)|f(a)|\,da\le C_f/(1+m^2)$ 和磁谱的加权可积性，故在�
 ## 命中的确切代价
 
 再用[磁链闭合 (2)](../branch/identity.md)，则有
-$
+$$
                L_E(f,g)=\langle P_E f,P_E g\rangle_G .
-$
+$$
 此处 $f,g$ 还可以接触或落在 $E$ 中。事实上 $G_E$ 为 $G$ 在 $E$ 的限制，令 $j$ 为从 $L^2(E)$ 到 $\mathcal G$ 的零延拓，则 $j^*j=G_E$，$\overline{\operatorname{ran}j}=P_E\mathcal G$。用[时间矩 (3)](laplace.md)及闭合公式求和，在 $s>0$ 有
-$
+$$
        \lim_R\int(1-e^{-sT_E})\,d\Pi_{fg}
                =\alpha s\langle j^*f,(I+\alpha s G_E)^{-1}j^*g\rangle .
-$
+$$
 先在原点附近用有界算子求和，再用右半平面的全纯性延拓。夹在 $f,g$ 之间的算子为 $\alpha s j j^*(I+\alpha s j j^*)^{-1}$，极限是所述投影。特别只要有一枚端点窗支在 $E$ 内，零时间原子就消失。
 
 ## 两侧磁窗和真实分隔

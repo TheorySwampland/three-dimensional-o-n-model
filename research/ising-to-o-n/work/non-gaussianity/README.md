@@ -46,17 +46,17 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 * [删链后的全部二荷分离矩](branch/erasure.md)和[带符号的切口](branch/cumulant.md)给出一个限制。联合累积量中只要磁端超过两枚就为零。恰有两枚磁端时，实分量 $X=\sqrt2\Re Z$、$D=\Re U$ 的累积量给普通桥实际时间的矩，每处实际时间除以 $R^3 b_R$。这里使用与原格点普通桥相同的配对。
 * [迭代对易子](branch/bracket.md)生成联合高斯的一粒子空间。[分到两根腿上的洛伦兹推进](branch/boost.md)使用 $\rho<2$，使[新得到的局域场](branch/module.md)仍为标量。[连通核](branch/chain.md)于是按依次经过所有二荷插入的次序求和，中间可有尚未确定的一粒子方向。
 * [真实时间的非负性](clock/laplace.md)迫使两侧磁腿仅按 $G$ 接入。[第二次插入](branch/rankone.md)与[磁源的多次一阶微分](branch/identity.md)再消去中间的额外方向。结论是**全部含磁端的分离连通核**与 $U=\alpha{:Z^2:}$ 相同，$\alpha>0$。特别地，
-$
+$$
  \operatorname{cum}(X(a),D(x_1),\ldots,D(x_l),X(b))
      =\alpha^l\sum_{\pi\in\mathfrak S_l}
            \prod_{j=0}^l G(y_{j+1}-y_j),\qquad
  (y_0,\ldots,y_{l+1})=(a,x_{\pi(1)},\ldots,x_{\pi(l)},b).
-$
+$$
 纯二荷可以有[额外分量](branch/extra.md)，因此还没有把二荷场本身认成磁场的平方。对更宽的 $3/2<\rho<3$，另有[二荷谱下端](branch/gap.md)、[磁源消去方向](branch/source.md)及[单磁质量](branch/companion.md)的推导。
 
 把 $T_E$ 记成普通桥在放大后集合 $RE$ 中的实际时间除以 $R^3 b_R$。令 $P_E$ 为 $G$ 内积下向 $E$ 内磁窗张成空间的投影。对格点端点分别按 $f,g$ 取权、只除真空配分的桥测度，[命中公式](clock/screen.md#命中的确切代价)给出 $T_E$ 的极限律在正半轴的质量恰为 $\langle P_E f,P_E g\rangle_G$。在[非线性预测差](spectrum/rank.md)的半径上，因而有固定正概率**全程**穿过一条固定宽度的分隔带，所花定标时间为零。若[首次穿越](speed/crossing.md)的混合振幅有界便已矛盾。
 
-[矩阵标记](branch/order.md)和[成对插入](branch/scalar.md)还能区分部分次序。由此有[首个指数标记的分布](branch/first.md)，及[按时间抽点时两侧占据测度的条件独立性](branch/palm.md)。它们只读到付出定标时间的部分。对原格点上可能没有留下定标时间的前缀，[活动端换终点](clock/active.md)和[起点换窗](clock/exit.md)证明，若快速离开起点大盒有正概率，则须有可观的未来时间落在前缀已强烈削弱的稀疏点集上。这要求[带时间标记的迟返](clock/return.md)。仍须控制这种返回，以及两磁端中间的快穿。
+[矩阵标记](branch/order.md)和[成对插入](branch/scalar.md)还能区分部分次序。由此有[首个指数标记的分布](branch/first.md)，及[按时间抽点时两侧占据测度的条件独立性](branch/palm.md)。它们只读到付出定标时间的部分。对原格点上可能没有留下定标时间的前缀，[活动端换终点](clock/active.md)和[起点换窗](clock/exit.md)证明，若快速离开起点大盒有正概率，则须有可观的未来时间落在前缀已强烈削弱的稀疏点集上。这要求[带时间标记的迟返](clock/return.md)。在 W 且无纯接触的普通上纪录处，[两个未削弱的小偶极](clock/dipole.md)与[小盒命中](transport/box.md)给出[任意停时后的体积界](clock/volume.md)。因此这类稀疏集不能承担后段的自然时间，[每一对磁端都排除起点快离](clock/start.md)，仍须控制两磁端中间的快穿。
 
 ## 高斯反设下的带噪预测
 
