@@ -144,6 +144,8 @@
 
 **二进尺度的频率。** 若每个临界子列都满足四点 Wick 分解，则对每个固定常数 $B$，$Q(2^{-j})>B$ 和 $2^{3i}g(2^{-i})>B$ 的[指标下密度](work/continuity/volume-frequency.md)分别至少为 $1/100$ 和 $1/150$。$N=2,3,4$ 可取 $1/2$ 和 $1/3$，XY 自由磁化率端点可取 $8/13$ 和 $4/9$。任何一项失败都给出无接触的非高斯重构子列。
 
+**增长荷数的检验。** 在同一 Wick 假设下，给定 $4/3\le\alpha<2$、$\epsilon>0$，对至少占上述第二个下密度的二进边长 $L$，[从一荷到 $L^\alpha$ 荷](work/continuity/charge-band.md)的每次边际能量都小于 $\epsilon L^{\alpha/2-1}$，自由或周期截面同时成立。故例如只需周期截面 $E_L(\lceil L^{4/3}\rceil)\gtrsim L$ 就足以给出非高斯子列。
+
 **体电荷能量。** [固定密度极限](work/continuity/density-energy.md) $e(x)=\lim_{|B|\to\infty,\ q/|B|\to x} E_B(q)/|B|$ 对全部有限 $N\ge2$ 存在。上述两个临界温度均有 $\liminf_{x\downarrow0}e(x)/x^{3/2}<\infty$，零场化学势增压在正下密度的对数尺度上至少有三次量级。若这个下极限严格正，就有前述相关体积上界。尚缺严格正性。
 
 **三维 XY 的固定点二荷融合。** 对全部 $\beta_\chi\le\beta\le\beta_m$，[二荷融合系数为零](work/xy-threshold/zero.md)。普通单臂访问远点的概率是 $o(G(x))$，并且 $K(x)=o(G(x)^2)$。证明用[无向切口](work/embedding/association/undirected-cut.md)和[两个时刻的切链](work/embedding/association/ordered-time.md)，使正融合反设下的二荷读数在同一批尺度上满足[不相容的两条界](work/xy-threshold/third.md)。因此 $(\beta_\chi-s)\chi(s)\to\infty$ 且 $M_{\beta_\chi}(h)^3/h\to\infty$。固定点融合的消失仍允许荷二二点和有幂次增长。尚未排除所有四点极限均为 Wick 的情形。
