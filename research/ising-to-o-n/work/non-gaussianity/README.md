@@ -27,6 +27,8 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 
 [逐段修正](thin/README.md)进一步给出 $\mathbb E C_+(F\cap RK)=o(X_R/\log R)$。在 W 下，若 $D_R$ 沿某列至多为固定对数幂，则可在正源障碍的同一转折列使 $A_R\mathbb E C_+(F\cap RK)\lesssim 1/\log R$，去掉了[原孔集分析](hole/README.md)的上指数条件。这时[旧稿 (14)](../large-charge/positiveobstacle.md)的修正已够用，仍缺 (15) 的正源延拓。若只知 $\liminf\log X_R/\log R\le3/2$，可[先除去期望个数为 $o(X_R)$ 的余点](thin/core.md)后使归一容量趋零。余点自身仍可能有较大容量。
 
+[增加折叠试验次数](fold/README.md)后，在[磁窗精度及荷二和的速度条件](fold/cost.md)下，同一正源转折列允许 $D_R$ 超过每个固定对数幂，仍有 $A_R\mathbb E C_+(F\cap RK)\le(\log R)^{-1+o(1)}$。无纯接触时只需检查普通磁窗的精度。该条件尚未从 W 推出。
+
 [单迹占量](occupation/README.md)提供另一种试验。[有向访问顺序](occupation/order.md)允许把探测半径取到外半径的固定小比例，不要求普通二点和统一下增长。若 $\max_{r\le R}D_r=o(\mathcal B_R)$，[典型单迹](occupation/typical.md)能以趋近一的加权概率取到容量见证，并控制任意固定正比例子集与第二份迹的重叠。还需处理少量点承担大容量的可能。
 
 在有限图上，[带符号的整电荷配对](extension/signed.md)可在普通 Wick 上界里扣除同号端的全部重数。由此得到[临界自由半空间的贴边层](extension/surface.md)二点行和严格大于 $1+1/u$，$u=I_1(\beta_\chi)/I_0(\beta_\chi)$。所以在大盒平面割的正主方向上，按树上一步回返作修正仍达不到收缩。[正源延拓的有限图结论](extension/README.md)另有整体比较的充分条件及逐次投影的反例，尚缺实心盒情形。
