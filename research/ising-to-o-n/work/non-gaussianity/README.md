@@ -48,6 +48,8 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 5. 若同一列上还有整面预测差，则[厚壳平均](posterior/shell.md)与[弱场正曲率](posterior/excess.md)要求在比 $1/X_R$ 高的某些精度上，后验协方差的算子范数超过高斯上限。现有下界只保证小概率，尚缺反向估计。
 6. [给定全部真过去](mirror/information.md)时，过去与分离报告的互信息由一次反射的行列式在因子二内控制。若还要求 $X_s/X_R\lesssim(s/R)^\alpha$（$s\ge R$），$\alpha<2$，则[任意长度的柱](mirror/tube.md)内，报告相对匹配高斯的每块熵差趋零，单块磁读数用整条无限柱报告作最佳预测仍渐近线性。
 
+若还满足 $X_R/R^{3/2}\to\infty$，可在任意固定倍数盒内以 $p_i\le T/X_R$ 独立抽取各点，给出精确自旋。由[真实稀疏钉扎](posterior/pin.md)，任意归一线性读数的最佳预测与用被抽中自旋作固定系数线性预测之差趋零。推导由[高次谐波矩](posterior/harmonic.md)、[反射平方和](posterior/reflected.md)得到[有角误差的报告](posterior/angle.md)，再以[局部替换](posterior/local.md)去掉角误差。精度或抽样密度的常数 $T$ 均须先固定。
+
 ## 连接独立样本
 
 沿 $X_s/X_R\lesssim(s/R)^\eta$（$s\le R,\ \eta>1$）的高斯极限列，可以同时在多份样本之间加空间不均匀的弱铁磁边。要求高斯响应距极点有固定余量。
