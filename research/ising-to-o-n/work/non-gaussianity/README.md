@@ -48,6 +48,8 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 5. 若同一列上还有整面预测差，则[厚壳平均](posterior/shell.md)与[弱场正曲率](posterior/excess.md)要求在比 $1/X_R$ 高的某些精度上，后验协方差的算子范数超过高斯上限。现有下界只保证小概率，尚缺反向估计。
 6. [给定全部真过去](mirror/information.md)时，过去与分离报告的互信息由一次反射的行列式在因子二内控制。若还要求 $X_s/X_R\lesssim(s/R)^\alpha$（$s\ge R$），$\alpha<2$，则[任意长度的柱](mirror/tube.md)内，报告相对匹配高斯的每块熵差趋零，单块磁读数用整条无限柱报告作最佳预测仍渐近线性。
 
+[普通链的速度估计](speed/README.md)给出更小尺度上的[首次穿越低尾](speed/repeat.md)和[普通与荷二的环带乘积](speed/annulus.md)。记 $A=2+\max_{s\le R} X_s/s^{3/2}$。带噪分隔穿过宽 $h$ 厚壳时，衰减指数可取 $c t^{2/3}h/A^2$，$t$ 为原始自旋的每实分量精度。若在普通上纪录处 $A=R^{o(1)}$ 且有预测差，[正曲率概率](speed/probability.md)将需检验的精度区间压至 $1\ll tX_R\le H$，其中 $\log(A^4\log^{3/2}R)\ll\log H\ll\log R$。两处远小于均取比值趋零。
+
 若还满足 $X_R/R^{3/2}\to\infty$，可在任意固定倍数盒内以 $p_i\le T/X_R$ 独立抽取各点，给出精确自旋。由[真实稀疏钉扎](posterior/pin.md)，任意归一线性读数的最佳预测与用被抽中自旋作固定系数线性预测之差趋零。推导由[高次谐波矩](posterior/harmonic.md)、[反射平方和](posterior/reflected.md)得到[有角误差的报告](posterior/angle.md)，再以[局部替换](posterior/local.md)去掉角误差。精度或抽样密度的常数 $T$ 均须先固定。
 
 [整表误差](posterior/trace.md)同时控制全部点的后验均值与协方差。[自适应取样](posterior/adaptive.md)可交错读取真角度及高斯报告，保留每点允许的概率上界和总精度限制。给定抽到的集合，[顺序揭示似然](posterior/likelihood.md)及[随机子图](posterior/subgraph.md)给出全部角度律的总变差近似。其二体作用用 $P=\operatorname{diag}(p_i)$ 和全盒核 $(I+GP)^{-1}G$ 在抽中点上的限制，允许非对角系数有两种符号。
