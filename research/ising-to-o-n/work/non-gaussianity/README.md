@@ -85,6 +85,8 @@ $\beta=\lim P(Re_1)/b_R$ 及[二访约束](ratio/second.md)，有 $\alpha\le\bet
 
 对与原图二点有固定比例下界的内点集，允许外部磁腿任意弱。[相对三次矩](interior/moment.md)按真实终点权估计一组内点的总时间，不需要用最强的外部响应作上界。若整个大盒未动、终点先验在其小内盒等权，且内盒半径 $s$ 二荷合格，则以[固定正概率](interior/trial.md)在内盒花费至少 $c s^3 b_s$ 时间。这允许稀少的入盒前缀。[迟返上界](interior/late.md)使成功发生在首次进更小终点盒以前，各尺度间隔只须 $O(\log A)$ 个二进步，$A=2+\max_{l\le R}X_l/l^{3/2}$。在[多次试验](interior/sequence.md)中，每一步都保留给定前缀以后的相对概率。若 $A=R^{o(1)}$，则原盒时间以概率趋一达到 $R^{3/2-\delta}$，可取任意 $\delta>0$。尚未达到 $R^3 b_R$ 上的统一低尾。另有[任意削弱图上的响应均值与行和](interior/mean.md)。
 
+在 W、无纯接触及普通上纪录下，有[任意阶相对矩](interiorbox/power.md)、[未动标记的换端](interiorbox/mark.md)和[相隔两窗的占时命中](interiorbox/occupancy.md)。若完整内盒与观测尺度的比值趋于无穷，外端到终点的二点按实际内窗均值归一后记极限为 $h$。则[一访](interior/response.md)在位置 $x$ 和终点 $y$ 上的密度为 $\lambda(x)G(x-y)$。利用[两个多项式](interior/polynomial.md)和[二访的极点](interior/residue.md)，有 $\alpha h/2\le\lambda\le\alpha h$。在[趋向终点的多壳](interior/shell.md)上，得到条件一、二阶矩同为 $\lambda/(\alpha h)$ 的非负读数。
+
 从远端到首次触面后再返向访问的时间，等于[三腿同面](arm/README.md)读数的一半。它的上界可用首达权、自由半图及触面根闭迹表示。任意强割上的三腿反射范数比较，已由[等强方格图](arm/failure.md)排除常数一，仍可能有统一常数。
 
 ## 高斯反设下的带噪预测
