@@ -33,6 +33,8 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 
 在有限图上，[带符号的整电荷配对](extension/signed.md)可在普通 Wick 上界里扣除同号端的全部重数。由此得到[临界自由半空间的贴边层](extension/surface.md)二点行和严格大于 $1+1/u$，$u=I_1(\beta_\chi)/I_0(\beta_\chi)$。所以在大盒平面割的正主方向上，按树上一步回返作修正仍达不到收缩。[正源延拓的有限图结论](extension/README.md)另有整体比较的充分条件及逐次投影的反例，尚缺实心盒情形。
 
+[正源的随机删圈](potential/README.md)在 W 下给出全尺度平方泡图的下界 $\mathcal B_r\gtrsim(\log r)^{26/21}/(\log\log r)^2$，允许纯接触子列。另有不依赖 W 的[有限尺度二择一](potential/witness.md)，泡图不足时在一段下降纪录上取得固定磁窗的四阶亏损。
+
 ## 在哪些半径检测预测差
 
 [失控区间的尺度选择](spectrum/stationary.md)给出两类可能的质量谱。[荷比传递](spectrum/transfer.md)在四点 Wick 反设下把普通二点和的全尺度下增长等价为荷二二点的单向比较。若没有纯接触协方差子列，[同一列上纪录](spectrum/rank.md)对任意固定有限维正时间磁窗空间都有一致的非线性预测差下界，常数可依赖该空间。
