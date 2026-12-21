@@ -21,7 +21,8 @@ $u$ 与 $x$ 不必分开。若 $k,l\ge0$，$A_x(k)>0$，则置 $r=A_x(l)/A_x(k)$
 $$
  \boxed{\quad
  \begin{aligned}
-   |D_x(l)-r D_x(k)|^2
+   \left|D_x(l)-r D_x(k)
+        -\frac{\ell_x}{A_x(k)}B_x(k,l-rk)\right|^2
       &\le\frac{2\ell_x D_x(k)}{A_x(k)}
                            \big[-B_x(l-rk,l-rk)\big]\\
       &\le\frac{4\ell_x D_x(k)}{A_x(k)}\,r B_x(k,l).
@@ -33,7 +34,7 @@ $$
 $$
                    l-r k,\qquad \delta_u-\ell_x k/A_x(k)
 $$
-作 Cauchy–Schwarz。第二个向量的负二次型至多 $2\ell_x D_x(k)/A_x(k)$，因其余两项非正。这给出 (1) 第一行，另一向量作同样估计给第二行。直接对秩一核与 $B_x$ 的差作 Cauchy–Schwarz 会在活动端留下 $g_R/b_R$ 的因子。(1) 用一访本身支付该项。
+作 Cauchy–Schwarz。第二个向量的负二次型至多 $2\ell_x D_x(k)/A_x(k)$，因其余两项非正。两向量的交叉项正是左侧绝对值中的三项，另一向量的负二次型至多 $2r B_x(k,l)$。这给出 (1)。特别必须保留 $B_x(k,l-rk)$。例如在一条长链上取首尾 $x,u$，$k=\delta_u,l=\delta_x$，两单位均取一，写 $g=F_{xu},K=\langle z_x^2\bar z_u^2\rangle$。略去这项会要求 $(g-K/g)^2/4\le K(1-K/g^2)/2$。小正耦合固定、链长 $n\to\infty$ 时各键角增量独立，$K/g^2=(I_2 I_0/I_1^2)^n\to0$，故该简化不成立。直接对秩一核与 $B_x$ 的差作 Cauchy–Schwarz 会在活动端留下 $g_R/b_R$ 的因子。(1) 用一访本身支付该项。
 
 ## 截止到任一前缀
 
@@ -62,11 +63,11 @@ $$
  \boxed{\quad
   \int_{\mathcal A} D_x(l)
      \le \frac{C'}t\left(\int_{\mathcal A} D_x(k)
-               +\sqrt{\int_{\mathcal A}D_x(k)\int_{\mathcal A}\ell_x}
+               +\int_{\mathcal A}\ell_x
                  \right) .
  \quad}                                                             \tag{3}
 $$
-积分同时用两种测度。直接在 (1) 第二行后取 Cauchy–Schwarz。这个换终点式只要求一份剩余二点下界。$B_x(k,l)$ 只要上界，可把图恢复到全格。
+积分同时用两种测度。在 (1) 取平方根，用 $B_x(k,l-rk)\le B_x(k,l)$ 及两项的算术几何平均。亦可直接在[同号三角式 (3)](../../large-charge/collisionlimit.md#两条格点比较)中取 $u,l,k$。这个换终点式只要求一份剩余二点下界。$B_x(k,l)$ 只要上界，可把图恢复到全格。
 
 ## 高斯列上的定量区别
 
@@ -83,7 +84,7 @@ $$
       Gk,\quad Gl,\quad \alpha(Gk)^2,\quad
                        \alpha(Gk)(Gl),\quad \alpha(Gl)^2
 $$
-在 $x/R$ 处的差都不超过 $\epsilon$，则 $r$ 与 $(Gl)/(Gk)$ 相差 $O(\epsilon)$。这里 $Gk$ 为连续核的卷积，在紧集上有正下界。因二次型在这个比例取零，(1) 第一行给出
+在 $x/R$ 处的差都不超过 $\epsilon$，则 $r$ 与 $(Gl)/(Gk)$ 相差 $O(\epsilon)$。这里 $Gk$ 为连续核的卷积，在紧集上有正下界。因二次型及 $B_x(k,l-rk)$ 在极限比例均为零，(1) 左侧的附加项至多为 $C\epsilon\ell_x$，故 (1) 第一行给出
 $$
       \int_{\mathcal A}
             |D_x(l)-(Gl)(x/R)D_x(k)/(Gk)(x/R)|\lesssim\sqrt\epsilon .
