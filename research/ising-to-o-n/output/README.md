@@ -40,6 +40,8 @@
 
 ## 场论结果
 
+**任意有限分量的非高斯判据。** 取 $\beta_{\rm ord}$ 或 $\beta_*$ 的平移不变态。若[正场相关体积](../work/continuity/response-volume.md) $hM(h)\xi(h)^3$ 在零附近有界，$\xi$ 为横向二阶矩长度，则任一二点含非接触部分的标度极限在每个非负非零实 Schwartz 窗上都有严格负的四阶累积量，且存在非高斯重构子列。对每个这类窗，$\lim_{t\to\infty}2t^{-2}\log\mathbb E e^{t\Phi(f)}$ 恰为该分量二点的接触原子乘 $\|f\|_2^2$。体积上界仍待证。
+
 **同一子列上的所有固定整数荷。** 对 $\beta_\chi\le\beta\le\beta_m$，用[共同正规尺度](../work/embedding/association/harmonic-power.md)及[成对的辅助荷](../work/embedding/association/harmonic-all.md)，各个 $q\ne0$ 的格点谐波按自身轴向二点归一后，分离数据给出同一实时间理论中的非零温和场，具有唯一真空线、共同不变词域、闭前锥谱和类空交换。[有限维转角轨道](../work/embedding/association/harmonic-orbit.md)尚未给出一般高荷的洛伦兹标量性。另在[附加的合格条件](../work/embedding/association/harmonic-complete.md)下，一、二荷有联合标量 Wightman 重构且相应三点非零。可另读[二点的自旋限制](../work/embedding/association/harmonic-spin.md)及[一荷高斯反设的交换关系](../work/embedding/association/harmonic-commutator.md)。这些结论不等于一荷非高斯性。
 
 [欧氏极限与重构](../work/os/field.md)给出沿一条共同子列的非零两分量场、混合矩、OS 性质与非零 Wightman 重构。使用了 [Qiu 的连续场旋转定理](https://arxiv.org/abs/2612.26587)。以 $(n^3X_n)^{-1/2}$ 乘格点自旋和，$n=\lfloor 1/a\rfloor$。每一条格距序列都可再抽出非零弱场极限，每个非零有符号实 Schwartz 测试的方差均为正。二点纯接触的极限会是白噪声，重构退化。排除一切此类子列等价于某个正幂的全尺度磁化率下比界。若其他正标量归一化沿某序列有非零弱极限，则上述规范场在原序列上收敛，归一化之比也收敛到唯一正数。全格距唯一性另待证明。
