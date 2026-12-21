@@ -28,7 +28,9 @@
 
 **有序相的体电荷系数。** 对任意有限 $N\ge2$ 和固定 $m>0$ 的温度，$g(\mu)\sim m^2\mu^2/(2A_T)$，$e(x)\sim A_T x^2/(2m^2)$。证明用[随机反射](../work/continuity/fold-spectrum.md)把均匀偏移分散到体频率，再由[条件方差](../work/continuity/pressure-stiffness.md)控制体压强的二次系数。后一上界也适用于 $m=0$，不依赖增边单调性。
 
-**全温度的零动量公式。** [横截面随机分块](../work/continuity/pressure-reverse.md)给出反向比较。对所有有限 $N\ge2$ 和 $\beta>0$，$\lim_{\mu\to0}2g(\mu)/\mu^2=\inf_{\mu>0}2g(\mu)/\mu^2$，等于各平移遍历态在非零频率趋零时的最大相位曲率，因而随温度上半连续。尚未在一般分量数的零磁化区证明它为零。
+**全温度的零动量公式。** [横截面随机分块](../work/continuity/pressure-reverse.md)给出反向比较。对所有有限 $N\ge2$ 和 $\beta>0$，$\lim_{\mu\to0}2g(\mu)/\mu^2=\inf_{\mu>0}2g(\mu)/\mu^2$，等于各平移遍历态在非零频率趋零时的最大相位曲率，因而随温度上半连续。在 $N=2$ 或 $N\ge4$，零磁化时它为零。
+
+**正交平面的电荷合并。** 任意有限连通截面上，[同时指定各平面荷的首能量](../work/continuity/charge-sum.md)等于只在一个平面指定荷数绝对值之和的首能量。因此当实场垂直所有这些平面时，多化学势增压只读最大的绝对值。结合零磁化时两平面曲率相加，对 $N\ge4$ 得到 $\rho_*>0$ 当且仅当 $m>0$。三个分量仍缺零磁化到零刚度的方向。
 
 **磁场与多个电荷的联合极限。** [方向选择公式](../work/continuity/charge-direction.md)同时取化学势 $t\lambda$、实场 $t^2H$。固定 $m>0$ 时，体增压除以 $t^2$ 趋于 $\max_{|n|=1}[m H\cdot n+\rho |T_\lambda n|^2/2]$。零磁化时则为 $\rho_*\sum_j\lambda_j^2/2$。因此 $N\ge4$ 仅用两个正交旋转平面的零场压强能区分两相，$N\ge3$ 也可用一个平面加正交实场。
 
