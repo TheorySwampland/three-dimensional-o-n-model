@@ -62,6 +62,8 @@
 
 **增长荷数的检验。** 在同一 Wick 假设下，给定 $4/3\le\alpha<2$、$\epsilon>0$，对至少占上述第二个下密度的二进边长 $L$，[从一荷到 $L^\alpha$ 荷](../work/continuity/charge-band.md)的每次边际能量都小于 $\epsilon L^{\alpha/2-1}$，自由或周期截面同时成立。故例如只需周期截面 $E_L(\lceil L^{4/3}\rceil)\gtrsim L$ 就足以给出非高斯子列。
 
+**正荷背景的低能谱。** 在面积 $A=L^2$ 的周期截面，$N\ge3$，第 $q-1$ 荷、关于指定余轴为奇的[最低能量](../work/continuity/charge-wave.md)在零动量为 $E_q$，第一非零横动量处高出至多 $8\pi^2\beta/q$，适用于 $q\ge8\pi^2\beta$。还给出了降荷生成元的谱权和热迹中的重数。$N\ge4$ 时可在第二平面补上一荷，使总荷保持为 $q$。
+
 **体电荷能量。** [固定密度极限](../work/continuity/density-energy.md) $e(x)=\lim_{|B|\to\infty,\ q/|B|\to x} E_B(q)/|B|$ 对全部有限 $N\ge2$ 存在。上述两个临界温度均有 $\liminf_{x\downarrow0}e(x)/x^{3/2}<\infty$，零场化学势增压在正下密度的对数尺度上至少有三次量级。若这个下极限严格正，就有前述相关体积上界。尚缺严格正性。
 
 **同一子列上的所有固定整数荷。** 对 $\beta_\chi\le\beta\le\beta_m$，用[共同正规尺度](../work/embedding/association/harmonic-power.md)及[成对的辅助荷](../work/embedding/association/harmonic-all.md)，各个 $q\ne0$ 的格点谐波按自身轴向二点归一后，分离数据给出同一实时间理论中的非零温和场，具有唯一真空线、共同不变词域、闭前锥谱和类空交换。[有限维转角轨道](../work/embedding/association/harmonic-orbit.md)尚未给出一般高荷的洛伦兹标量性。另在[附加的合格条件](../work/embedding/association/harmonic-complete.md)下，一、二荷有联合标量 Wightman 重构且相应三点非零。可另读[二点的自旋限制](../work/embedding/association/harmonic-spin.md)及[一荷高斯反设的交换关系](../work/embedding/association/harmonic-commutator.md)。这些结论不等于一荷非高斯性。

@@ -156,6 +156,8 @@
 
 **增长荷数的检验。** 在同一 Wick 假设下，给定 $4/3\le\alpha<2$、$\epsilon>0$，对至少占上述第二个下密度的二进边长 $L$，[从一荷到 $L^\alpha$ 荷](work/continuity/charge-band.md)的每次边际能量都小于 $\epsilon L^{\alpha/2-1}$，自由或周期截面同时成立。故例如只需周期截面 $E_L(\lceil L^{4/3}\rceil)\gtrsim L$ 就足以给出非高斯子列。
 
+**正荷背景的低能谱。** 在面积 $A=L^2$ 的周期截面，$N\ge3$，第 $q-1$ 荷、关于指定余轴为奇的[最低能量](work/continuity/charge-wave.md)在零动量为 $E_q$，第一非零横动量处高出至多 $8\pi^2\beta/q$，适用于 $q\ge8\pi^2\beta$。还给出了降荷生成元的谱权和热迹中的重数。$N\ge4$ 时可在第二平面补上一荷，使总荷保持为 $q$。
+
 **体电荷能量。** [固定密度极限](work/continuity/density-energy.md) $e(x)=\lim_{|B|\to\infty,\ q/|B|\to x} E_B(q)/|B|$ 对全部有限 $N\ge2$ 存在。上述两个临界温度均有 $\liminf_{x\downarrow0}e(x)/x^{3/2}<\infty$，零场化学势增压在正下密度的对数尺度上至少有三次量级。若这个下极限严格正，就有前述相关体积上界。尚缺严格正性。
 
 **三维 XY 的固定点二荷融合。** 对全部 $\beta_\chi\le\beta\le\beta_m$，[二荷融合系数为零](work/xy-threshold/zero.md)。普通单臂访问远点的概率是 $o(G(x))$，并且 $K(x)=o(G(x)^2)$。证明用[无向切口](work/embedding/association/undirected-cut.md)和[两个时刻的切链](work/embedding/association/ordered-time.md)，使正融合反设下的二荷读数在同一批尺度上满足[不相容的两条界](work/xy-threshold/third.md)。因此 $(\beta_\chi-s)\chi(s)\to\infty$ 且 $M_{\beta_\chi}(h)^3/h\to\infty$。固定点融合的消失仍允许荷二二点和有幂次增长。尚未排除所有四点极限均为 Wick 的情形。
