@@ -37,6 +37,21 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 
 [有质量分支的有限历史公式](spectrum/static.md)给出静态分量的代价，并与[六阶累积量估计](spectrum/fifth.md)合用限制五次多项式预测。另有[荷二谱中由两个磁粒子贡献的连续部分](spectrum/charge.md)、[三点的角依赖](spectrum/angle.md)和[二次交换](spectrum/commute.md)。这些结论使用各文列出的合格尺度和分离矩极限。
 
+## 普通桥和二荷链
+
+这里取临界自由 XY 的一个磁场高斯子列，轴值 $g_R=G(Re_1)$、$b_R^2=\langle z_0^2\bar z_{Re_1}^2\rangle$，要求存在 $3/2<\rho<2$ 使 $b_s/b_R\lesssim(R/s)^\rho$（$1\le s\le R$）。在没有纯接触子列的高斯反设下，[同一列上纪录](spectrum/rank.md)满足这个条件。极限中复磁场 $Z$ 与二荷 $U$ 的单位分别为 $\sqrt{g_R}$ 与 $b_R$。以下 $G$ 表定标后的连续磁二点，$G(e_1)=1$。
+
+* [删链后的全部二荷分离矩](branch/erasure.md)和[带符号的切口](branch/cumulant.md)给出一个限制。联合累积量中只要磁端超过两枚就为零。恰有两枚磁端时，实分量 $X=\sqrt2\Re Z$、$D=\Re U$ 的累积量给普通桥实际时间的矩，每处实际时间除以 $R^3 b_R$。这里使用与原格点普通桥相同的配对。
+* [迭代对易子](branch/bracket.md)生成联合高斯的一粒子空间。[分到两根腿上的洛伦兹推进](branch/boost.md)使用 $\rho<2$，使[新得到的局域场](branch/module.md)仍为标量。[连通核](branch/chain.md)于是按依次经过所有二荷插入的次序求和，中间可有尚未确定的一粒子方向。
+* [真实时间的非负性](clock/laplace.md)迫使两侧磁腿仅按 $G$ 接入。[第二次插入](branch/rankone.md)与[磁源的多次一阶微分](branch/identity.md)再消去中间的额外方向。结论是**全部含磁端的分离连通核**与 $U=\alpha{:Z^2:}$ 相同，$\alpha>0$。特别地，
+$
+ \operatorname{cum}(X(a),D(x_1),\ldots,D(x_l),X(b))
+     =\alpha^l\sum_{\pi\in\mathfrak S_l}
+           \prod_{j=0}^l G(y_{j+1}-y_j),\qquad
+ (y_0,\ldots,y_{l+1})=(a,x_{\pi(1)},\ldots,x_{\pi(l)},b).
+$
+纯二荷可以有[额外分量](branch/extra.md)，因此还没有把二荷场本身认成磁场的平方。对更宽的 $3/2<\rho<3$，另有[二荷谱下端](branch/gap.md)、[磁源消去方向](branch/source.md)及[单磁质量](branch/companion.md)的推导。
+
 ## 高斯反设下的带噪预测
 
 考虑普通二点和的上纪录，要求 $X_s/X_R\lesssim(s/R)^{3/2}$（$s\le R$）。[已知泡图纪录](../large-charge/bubblemean.md)保证这类尺度无界，另有[全尺度的对数增益](../xy-threshold/mirror.md)。若沿一列这样的半径磁场所有极限均高斯，则有以下结论。
