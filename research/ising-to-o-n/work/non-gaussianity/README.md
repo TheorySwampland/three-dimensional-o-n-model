@@ -92,6 +92,8 @@ $$
 * [跨区信息](posterior/mark.md)及[平方泡图过大时的似然涨落](posterior/fluctuation.md)给出相应的熵和分布公式。[辅助高斯场](posterior/latent.md)可同时生成抽中点的角度及[全盒高斯报告](posterior/joint.md)，误差按联合总变差计。极点内还有相对[平方范数逼近](posterior/square.md)。
 * 若同一列有整面预测差，可在更高精度上改用[单点函数的方差比](posterior/reveal.md)检验。沿[整条观测历史](posterior/hazard.md)，达到高响应的概率下界可保留到接近 $R^{-2}$。对[相隔一定距离的逐点揭示](posterior/clock.md)，能先固定典型的抽点时钟。
 
+[增长精度的曲率](curvature/README.md)加强了上述必要概率，还给出整盒接近失效的范围。记 $\Gamma_R=A^4\log^{3/2}(2+R)$。在相同的普通上纪录处，如果 $H\le R$ 且 $H/\Gamma_R^{10}\to\infty$，每点精度 $H/X_R$ 下的[真实报告与匹配高斯](curvature/power.md)总变差趋于一，不用 W。另一方面，在 W 下，给定非均匀点权且[球质量具有大于二的幂上界](curvature/border.md)，充分小的固定倍率精度仍有高斯比较。整盒能够区分两种输入，与一个固定磁窗能否获得额外预测增益是不同的问题。
+
 ## 连接独立样本
 
 沿 $X_s/X_R\lesssim(s/R)^\eta$（$s\le R,\ \eta>1$）的高斯极限列，可以同时在多份样本之间加空间不均匀的弱铁磁边。要求高斯响应距极点有固定余量。
