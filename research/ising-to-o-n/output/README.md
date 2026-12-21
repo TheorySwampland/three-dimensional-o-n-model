@@ -30,7 +30,7 @@
 
 **磁化球面上的代价。** 固定有序温度、磁化 $mn$ 和垂直于 $n$ 的荷平面，联合压强的[凸对偶](../work/continuity/magnetization-cost.md)满足 $\limsup_{x\downarrow0} I(x,mn)/x^{3/2}\le4\sqrt\pi/(3\sqrt{N-1})$。若按全极限取等，则纵向的下一阶场恰为横向 Wick 平方，尚未证明取等。
 
-**固定中心的增压条件。** 对 $N\ge5$ 的零磁化温度，任意同向场的[两端面相对角曲率](../work/center-plane/tilt-cost.md)已一致为 $o(S/n)$，$S$ 为截面积、$n$ 为端距，要求端距和方形截面边长都趋于无穷。若 $\limsup_{\mu\downarrow0}2g(\mu)\log(1/\mu)/\mu^2<1/16$，普通自由立方盒的原点沿全列收敛。尚缺该对数增益或同稿 (6) 的三点积分。
+**固定中心的增压条件。** 对 $N\ge5$ 的零磁化温度，任意同向场的[两端面相对角曲率](../work/center-plane/tilt-cost.md)已一致为 $o(S/n)$，$S$ 为截面积、$n$ 为端距，要求端距和方形截面边长都趋于无穷。若 $\limsup_{\mu\downarrow0}2g(\mu)\log(1/\mu)/\mu^2<1/16$，普通自由立方盒的原点沿全列收敛。尚缺该对数增益或同稿 (6) 的三点积分。[平滑旋转](../work/continuity/smooth-charge.md)给出 $\lfloor N/2\rfloor F(k)\le (1+\epsilon)2g(\eta)/\eta^2+C_\epsilon(k/\eta)^2$，$F$ 为单平面静态曲率。若反向能在任一 $1/\lfloor N/2\rfloor<\alpha<1$ 上把 $2g(\mu)/\mu^2$ 控制在 $F(\mu^\alpha)+o(1/\log(1/\mu))$ 内，即得所需增益。
 
 **变温的红外极限。** 在正磁化开集内，任意有限 $N\ge2$ 的横向振幅和刚度均连续，允许[温度、实场、频率和观察尺度同时趋于极限](../work/continuity/thermal-limit.md)。$N=2$ 或 $N\ge4$ 的刚度在全部正温度连续。两个临界端点的 $R^{-3/2}$ 角流都是独立于方差规范磁场的高斯白噪声，尚未确定 $R^{-1}$ 尺度。
 
