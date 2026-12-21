@@ -28,6 +28,8 @@
 
 **有序相的体电荷系数。** 对任意有限 $N\ge2$ 和固定 $m>0$ 的温度，$g(\mu)\sim m^2\mu^2/(2A_T)$，$e(x)\sim A_T x^2/(2m^2)$。证明用[随机反射](../work/continuity/fold-spectrum.md)把均匀偏移分散到体频率，再由[条件方差](../work/continuity/pressure-stiffness.md)控制体压强的二次系数。后一上界也适用于 $m=0$，不依赖增边单调性。
 
+**磁化球面上的代价。** 固定有序温度、磁化 $mn$ 和垂直于 $n$ 的荷平面，联合压强的[凸对偶](../work/continuity/magnetization-cost.md)满足 $\limsup_{x\downarrow0} I(x,mn)/x^{3/2}\le4\sqrt\pi/(3\sqrt{N-1})$。若按全极限取等，则纵向的下一阶场恰为横向 Wick 平方，尚未证明取等。
+
 **变温的红外极限。** 在正磁化开集内，任意有限 $N\ge2$ 的横向振幅和刚度均连续，允许[温度、实场、频率和观察尺度同时趋于极限](../work/continuity/thermal-limit.md)。$N=2$ 或 $N\ge4$ 的刚度在全部正温度连续。两个临界端点的 $R^{-3/2}$ 角流都是独立于方差规范磁场的高斯白噪声，尚未确定 $R^{-1}$ 尺度。
 
 **全温度的零动量公式。** [横截面随机分块](../work/continuity/pressure-reverse.md)给出反向比较。对所有有限 $N\ge2$ 和 $\beta>0$，$\lim_{\mu\to0}2g(\mu)/\mu^2=\inf_{\mu>0}2g(\mu)/\mu^2$，等于各平移遍历态在非零频率趋零时的最大相位曲率，因而随温度上半连续。在 $N=2$ 或 $N\ge4$，零磁化时它为零。
