@@ -21,6 +21,12 @@ Ising I 在[低增长区间](https://github.com/TheoryLandscape/three-dimensiona
 
 两条结论的观测精度不同。尚须排除这样的非线性读数。
 
+## 在哪些半径检测预测差
+
+[失控区间的尺度选择](spectrum/stationary.md)给出两类可能的质量谱。[荷比传递](spectrum/transfer.md)在四点 Wick 反设下把普通二点和的全尺度下增长等价为荷二二点的单向比较。若没有纯接触协方差子列，[同一列上纪录](spectrum/rank.md)对任意固定有限维正时间磁窗空间都有一致的非线性预测差下界，常数可依赖该空间。
+
+[正谱混合例子](spectrum/mixture.md)说明，只靠通常的二点条件，无法保证每次需要上纪录时也能取得非局域极限核。允许纯接触子列时，[加宽横向磁窗](spectrum/slab.md)能在同一组上纪录上检测整面条件预测与有限时间厚度内全部线性预测的差。该窗仍有[全阶 Wick 近似](spectrum/rectangle.md)。当横宽与时宽之比无界时，已能控制[局部非线性读数之和](spectrum/anchor.md)及[全窗三次预测](spectrum/cubic.md)。
+
 ## 高斯反设下的带噪预测
 
 考虑普通二点和的上纪录，要求 $X_s/X_R\lesssim(s/R)^{3/2}$（$s\le R$）。[已知泡图纪录](../large-charge/bubblemean.md)保证这类尺度无界，另有[全尺度的对数增益](../xy-threshold/mirror.md)。若沿一列这样的半径磁场所有极限均高斯，则有以下结论。
