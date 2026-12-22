@@ -254,6 +254,10 @@ $$
 
 [一条真实桥造成的横向二点差](longitudinal/current.md)在单一 Yukawa 核上可放大至场强平方。若 $h_i=\mathcal L(pq_i)$，$p=G*f$，$\mathcal L=G^{-1}$，两根 $q_i$ 光滑紧支于 $f>0$，则放大后的差按每条路径在均方意义下等于 $L(\mathcal L(pq_1 q_2)/p)/\alpha$。在二维角图上，源边流方差的下降因此读出一份非负的端窗误差与梯度能量的实际占时。
 
+[整桥真实增场](rotation/analytic.md)处理任意块维数，只要求补块场强至少为本块场强的一个固定正幂。先用[受控终端的误差率](rotation/speed.md)和[配分截断](rotation/clip.md)，再在有限实区间控制对数导数。[少量减场](rotation/decrease.md)允许混号变化，所减比例受该幂次约束。
+
+[条件图的整簇源桥](rotation/poisson.md)在本块场强固定、补块场送大时给出真实的 Poisson 极限。在二维块内，[两份实际源桥](rotation/edge.md)给定合并边数后，仍有[配对的条件高斯涨落](rotation/routing.md)，此项使用单一 Yukawa 核。
+
 ## 牛顿核出现时
 
 在 $G(x)=|x|^{-1}$ 的子列上，[真自旋整盒预测](steep/capacity.md)与[磁多项式预测](polar/box.md)给出高斯的调和投影，并约束[根闭迹的命中](steep/root.md)。相应的[大纵场硬命中](polar/range.md)取等，且在[避开一座盒后](polar/exterior.md)，末图在盒内的全体自旋边缘按总变差恢复。给定前缀时，[辅助桥公式](polar/posterior.md)仍有活动点的响应比值。
