@@ -438,6 +438,8 @@ $$
 
 [随标记密度选取零向量](symmetric/angle.md)另给[相遇量的平方根指数矩](symmetric/exponential.md)。任意固定 $N\ge3$，只要普通轴值有向内上界 $g_l\lesssim(R/l)^\rho g_R$、$1<\rho<3/2$，就可用 $R^3g_R^2$ 作相遇量单位，无需 W。在 $b_R\gtrsim g_R$ 时这也给出整个可积范围内按二荷单位的平方根指数矩。端窗与计时盒可以重叠。
 
+[真实桥与带噪报告](symmetric/channel.md)区分了独立平移和共同余图。若 $b_R\gtrsim g_R$ 且磁四阶亏损趋零，三、四分量时对任意足够小的固定归一剂量 $\tau$，两端染色各自的振幅报告对真实桥时间表的互信息至少为 $c/\tau$。独立加上一条同律桥时，报告律的全变差却至多 $C\sqrt\tau$。
+
 [有界倾斜与实际轴值](discovery/tilt/axis.md)将上述逐面下界加强为 $c(R b_R)^3/\log^4(2R)$。[顺序时钟与切向点对](discovery/tilt/README.md)把时间上指数二的障碍限于切向带内异常放大的振幅协方差。[确定剂量的薄层检验](discovery/slab.md)则在每层只取一个依赖报告的方向。
 
 在同一份逐面报告上，[一根普通腿](discovery/tilt/leg.md)直至读完自己的面，按 $\sqrt{g_R}$ 缩放后的后验变化在所有位置与时刻一致为 $O_{L^p}(\sqrt\tau)$，还有空间 Hölder 界。[两枚普通点](discovery/tilt/product.md)控制切向分离的普通二点和横向四点。因此在[剩余切向带](discovery/tilt/ratio.md)，至少一份振幅协方差必须超过同一后验普通二点平方和的 $K(b_R/g_R)^2 t^{-1/5}$ 倍，$K$ 可以任意固定。这里 $t$ 是法向间距除以盒径，同面取 $1/R$。
