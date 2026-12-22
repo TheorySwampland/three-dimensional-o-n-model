@@ -258,6 +258,8 @@ $$
 
 [条件图的整簇源桥](rotation/poisson.md)在本块场强固定、补块场送大时给出真实的 Poisson 极限。在二维块内，[两份实际源桥](rotation/edge.md)给定合并边数后，仍有[配对的条件高斯涨落](rotation/routing.md)，此项使用单一 Yukawa 核。
 
+[给一批场源开链改色](longitudinal/exchange.md)在两块场强都送大时保持全部纵源时间误差的条件特征函数。将磁窗放到读完源桥的[余图](longitudinal/separate.md)，时间误差加上显式的磁 Wick 平方以后，与受控磁窗在分布上独立，允许再保留原振幅表的有界读数。
+
 ## 牛顿核出现时
 
 在 $G(x)=|x|^{-1}$ 的子列上，[真自旋整盒预测](steep/capacity.md)与[磁多项式预测](polar/box.md)给出高斯的调和投影，并约束[根闭迹的命中](steep/root.md)。相应的[大纵场硬命中](polar/range.md)取等，且在[避开一座盒后](polar/exterior.md)，末图在盒内的全体自旋边缘按总变差恢复。给定前缀时，[辅助桥公式](polar/posterior.md)仍有活动点的响应比值。
