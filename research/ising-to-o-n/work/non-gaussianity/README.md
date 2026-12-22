@@ -16,6 +16,8 @@
 
 [分量数增大时的总变差](component/gram.md)在任意零场有限铁磁图上比较一批固定磁窗和相应的同协方差高斯表。[临界方差单位](component/field.md)下，保留固定多个分量和测试，误差是 $O(1/N)$，分量数与尺度可以按任意相对速度发散。每个共同场聚点都是高斯的，协方差在一般速度下未确定。单窗四点亏损乘 $N+2$ 后，恰等于二减去归一向量长度平方的方差乘 $N$。
 
+[全格 Gram 涨落](component/radial.md)及[磁窗的距离首项](component/coefficient.md)在 $R=o(N^{3/16})$、$R,N\to\infty$ 时给出严格首项。$\beta_*$ 或 $\beta_{\rm ord}$ 的全格态中，任取非零实光滑紧支窗，方差归一单分量 $X$ 满足 $N(1-\mathbb EX^4/3)\to c_f\in(0,2)$。概率律减高斯律再乘 $N$，按变差收敛到 $-c_f H_4\,d\gamma/8$。$c_f$ 由牛顿核的两腿在总动量上的投影计算。这个范围还没让观察半径在固定分量数下趋于无穷。
+
 ## 普通二点的主问题
 
 三维临界 XY 自由态已有从非高斯性问题到普通二点的归约。记 $Q_R=[-R,R]^3\cap\mathbb Z^3$，$G(x)=\langle s_0\cdot s_x\rangle$，$X_R=\sum_{Q_R}G$。所需的 [Ising I 平方泡图估计](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/IsingI/Bubble.lean#L25)在 XY 上写成
