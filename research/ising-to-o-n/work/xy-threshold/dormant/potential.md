@@ -4,7 +4,7 @@
 $$
                    B_R=\sum_{x\in Q_R}G(x)^2\longrightarrow\infty .
 $$
-后一条也由[普通臂的一访平方和](../../embedding/association/arm-square.md#结论)及 $A\le G$ 给出。下文不要求任何临界指数。推导待复核。
+后一条也由[普通臂的一访平方和](../../embedding/association/arm-square.md)及 $A\le G$ 给出。下文不要求任何临界指数。推导待复核。
 
 ## 适用的单源族
 

@@ -6,7 +6,7 @@ $$
      Z_R(x)=z_{[Rx]}/\sqrt{g_R},\qquad
      U_R(x)=z_{[Rx]}^2/\sqrt{k_R}.
 $$
-这里 $z_j=e^{{\rm i}\theta_j}$，$U_R$ 是复二荷。由[磁化率窗口](linkage.md#结论)和[任意阶解析图](harmonic-array.md#解析图)，可同时取全部互异位置上的联合矩极限，记作 $\langle\cdot\rangle$，略去场的 $R$ 下标。写
+这里 $z_j=e^{{\rm i}\theta_j}$，$U_R$ 是复二荷。由[磁化率窗口](linkage.md)和[任意阶解析图](harmonic-array.md#解析图)，可同时取全部互异位置上的联合矩极限，记作 $\langle\cdot\rangle$，略去场的 $R$ 下标。写
 $$
        G_{xy}=\langle Z(x)\overline{Z(y)}\rangle,\quad
        K_{xy}=\langle U(x)\overline{U(y)}\rangle,\quad

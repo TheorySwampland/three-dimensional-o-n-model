@@ -35,7 +35,7 @@ $$
 $C_{M,v}\int\sum_{y\in Q_{R+M}}\nu(y)g_\xi(y)\,d\lambda$。把这项中的求和乘上 $\sum_{|z|\le R}G(z)b(z)$，结果至多是
 $\int\sum_{x\in Q_{3R}}U(x)g_\xi(x)\,d\lambda\le4|Q_{3R}|$。先固定 $M$ 再送 $R$，近部消失。从而 $4 f(v,o)|Q_R|$ 至少是 $f(o,o)|Q_R|-o(R^3)$，得 (2)。
 
-本页可取 $b(v)=c_k A(v)$，其中 $A(v)=a_{2v-o}$ 在本文出现于函数记号时表示普通臂的一访概率。由 $A(v)\le G(v)$ 和[一访平方和发散](../../embedding/association/arm-square.md#结论)，(1) 成立。
+本页可取 $b(v)=c_k A(v)$，其中 $A(v)=a_{2v-o}$ 在本文出现于函数记号时表示普通臂的一访概率。由 $A(v)\le G(v)$ 和[一访平方和发散](../../embedding/association/arm-square.md)，(1) 成立。
 
 ## 归纳与只在一个根处筛选
 

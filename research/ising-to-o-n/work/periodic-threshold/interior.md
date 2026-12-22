@@ -31,7 +31,7 @@ $$
  \langle z_i z_j\bar z_a\overline{z(h)}\rangle
      =4(\langle Y_a Y_i X_j\rangle+\langle Y_a Y_j X_i\rangle).
 $$
-因为同号不能配对，$a$ 须接到 $i,j$ 之一，另一端与抽出的一枚场腿连接。每段的双线性内积是二，指定场腿的选择抵消相应阶乘之差。其余所有场腿和闭环权保持不变。对左边用[四标签的配对上界 (2)](../phase-diagram/slot.md#切平面与重复度)，系数至多二，且
+因为同号不能配对，$a$ 须接到 $i,j$ 之一，另一端与抽出的一枚场腿连接。每段的双线性内积是二，指定场腿的选择抵消相应阶乘之差。其余所有场腿和闭环权保持不变。对左边用[四标签的配对上界 (2)](../phase-diagram/slot.md#二切平面与重复度)，系数至多二，且
 $\langle z_i\bar z_a\rangle=2K_{ai}$，
 $\langle z_i\overline{z(h)}\rangle=2m_i$，即得 (2)。这一上界对所有 $N\ge3$ 成立，$N=3,4$ 时[逐键响应](../phase-diagram/tilt.md)还可去掉二。
 

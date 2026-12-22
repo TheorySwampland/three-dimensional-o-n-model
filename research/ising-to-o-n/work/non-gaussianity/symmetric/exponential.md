@@ -89,7 +89,7 @@ $$
                     \left(\sum_{U\cap I}(X_i^2-Y_i^2)\right)^m
                                                           \right\rangle .
 $$
-如[互异时间界](intersection.md#一访和高次时间)，将每份标记都放在开链上即取到时间项，余图贡献及重复标签的磁矩由平面正 Fourier 展开非负。由[无迹张量指数矩 (1)](../../large-charge/tensorpressure.md#定理)和 Cauchy，右侧至多 $(C m r^3g(R/r)^\rho)^m$，因为盒内普通核平方总和至多 $C r^6 g^2(R/r)^{2\rho}$。又 $r^3 g(R/r)^\rho\gtrsim1$，得到 (6)，一般阶数向上取偶数。
+如[互异时间界](intersection.md#一访和高次时间)，将每份标记都放在开链上即取到时间项，余图贡献及重复标签的磁矩由平面正 Fourier 展开非负。由[无迹张量指数矩 (1)](../../large-charge/tensorpressure.md)和 Cauchy，右侧至多 $(C m r^3g(R/r)^\rho)^m$，因为盒内普通核平方总和至多 $C r^6 g^2(R/r)^{2\rho}$。又 $r^3 g(R/r)^\rho\gtrsim1$，得到 (6)，一般阶数向上取偶数。
 
 半径 $r$ 的全部子盒可由 $O((R/r)^3)$ 个边长 $O(r)$ 的盒覆盖，任一子盒只需取其中有界个。按 (6) 先取 $p\ge6/(3-2\rho-\delta_0)$，各盒最大值只多付 $C(R/r)^{3/p}$。乘 $(R/r)^{\rho+\delta_0}$ 后逐二进壳求和，得到 (5)。较低阶用这一固定阶。
 

@@ -7,7 +7,7 @@ $$
                       \mathcal T_R=(N b_R)^{-1}
                                    \sum_x T_x\delta_{x/R}.
 $$
-由[相对高矩](../interiorbox/power.md#定理)，可取局部弱极限 $(B,\mathcal T)$，局部固定阶矩一致可积。终点密度为 $fh/\int fh$。以下等式都是这个概率空间上的极限等式，记
+由[相对高矩](../interiorbox/power.md)，可取局部弱极限 $(B,\mathcal T)$，局部固定阶矩一致可积。终点密度为 $fh/\int fh$。以下等式都是这个概率空间上的极限等式，记
 $$
           p(b)=\lambda(b)/(\alpha h(b)),\qquad 1/2\le p(b)\le1 .
 $$

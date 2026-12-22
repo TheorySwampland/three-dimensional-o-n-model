@@ -34,7 +34,7 @@ $$
 
 ## 留侧经验核的上界
 
-采用[单侧的纵场](sweep.md)，$l$ 受控。现在 $d=N-1$，$v\ge0$ 支于对侧 $U$，$\Lambda$ 是[经验均值](empirical.md#无条件的经验界)中 $l=w$ 的极限。对任一在 $[0,\infty)$ 非负、$P(0)=1$、次数至多 $N-2$ 的实多项式，令 $\mathbb B_{ll}$ 表未归一的[参考桥](../polar/jordan.md#参考段及其相互奇异)。则
+采用[单侧的纵场](sweep.md)，$l$ 受控。现在 $d=N-1$，$v\ge0$ 支于对侧 $U$，$\Lambda$ 是[经验均值](empirical.md#无条件的经验界)中 $l=w$ 的极限。对任一在 $[0,\infty)$ 非负、$P(0)=1$、次数至多 $N-2$ 的实多项式，令 $\mathbb B_{ll}$ 表未归一的[参考桥](../polar/jordan.md#参考段及相互奇异)。则
 $$
         \boxed{\qquad \Lambda\le\int P(L(v))\,d\mathbb B_{ll}
                                             \quad\text{几乎处处}. \qquad} \tag{3}

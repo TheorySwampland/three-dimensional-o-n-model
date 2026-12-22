@@ -48,7 +48,7 @@ $$
     J_0=\alpha^{-1}D_R^\circ(v)-(1-\lambda)tX_g^\circ,
                          \qquad H_0(r)=\widehat J_0 .
 $$
-这里用“有界”指每个固定阶范数有共同上界，常数可依赖固定的 $s$。它与[两块的误差](drop.md#原图的有界误差)只差 $\lambda s Z_g^\circ$。同理 $V_A$ 有各阶界。由[给定表后的抽取](sample.md#结论)，只须 $t$ 趋于无穷就有
+这里用“有界”指每个固定阶范数有共同上界，常数可依赖固定的 $s$。它与[两块的误差](drop.md#原图的有界误差)只差 $\lambda s Z_g^\circ$。同理 $V_A$ 有各阶界。由[给定表后的抽取](sample.md)，只须 $t$ 趋于无穷就有
 $$
                    \int H_0(r^+)L(v)\,d\mathbb M\to0 .
 $$

@@ -172,7 +172,7 @@ $$
      +\langle Z_iZ_k U_jU_l\rangle+\langle Z_iZ_l U_jU_k\rangle .
 $$
 后两项非负，给定活动坐标后直接展开零场圆周耦合可知。其和为
-$\tfrac14\langle z_i z_j\bar z_k\bar z_l\rangle$，$z=Z+\mathrm i U$。用[配对上界 (2)](../phase-diagram/slot.md#切平面与重复度)得其至多 $2(K_{ik}K_{jl}+K_{il}K_{jk})$。故包括 $J_{kl}=0$ 的情形有
+$\tfrac14\langle z_i z_j\bar z_k\bar z_l\rangle$，$z=Z+\mathrm i U$。用[配对上界 (2)](../phase-diagram/slot.md#二切平面与重复度)得其至多 $2(K_{ik}K_{jl}+K_{il}K_{jk})$。故包括 $J_{kl}=0$ 的情形有
 $$
  |\partial_{J_{kl}}K_{ij}|
      \le C_N\sqrt{K_{ij}\Delta_i\Delta_j}

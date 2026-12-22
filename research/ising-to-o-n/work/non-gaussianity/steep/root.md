@@ -22,7 +22,7 @@ $$
        M_R=\sqrt{2/g_R}\,P_R s_{a_R},\qquad
          Q_R=\frac{1}{b_R}P_R(s_{a_R}s_{a_R}^{\mathsf T}-I/N)
 $$
-表示一阶和二阶预测。$Q_R$ 的每个分量二阶范数有界。确实对任意 $B_R$ 上二阶范数一的读数，用分离镜面反射，原点单枚二荷与镜像的二点为 $O(b_R^2)$，由[固定倍率比较](../twoplane/envelope.md#二荷纪录处的固定倍率比较)及内部旋转即可。$M_R$ 由[整盒的线性逼近 (1)](capacity.md#盒内的全部真自旋)在 $L^2$ 中由 $B^\circ$ 内的平滑磁窗逼近。具体取 $G*k_j\to H_B\delta_a$ 于能量范数，$k_j\in C_c^\infty(B^\circ)$。则相应磁窗向量 $X_R(k_j)$ 满足
+表示一阶和二阶预测。$Q_R$ 的每个分量二阶范数有界。确实对任意 $B_R$ 上二阶范数一的读数，用分离镜面反射，原点单枚二荷与镜像的二点为 $O(b_R^2)$，由[固定倍率比较](../twoplane/envelope.md)及内部旋转即可。$M_R$ 由[整盒的线性逼近 (1)](capacity.md#盒内的全部真自旋)在 $L^2$ 中由 $B^\circ$ 内的平滑磁窗逼近。具体取 $G*k_j\to H_B\delta_a$ 于能量范数，$k_j\in C_c^\infty(B^\circ)$。则相应磁窗向量 $X_R(k_j)$ 满足
 $$
        \lim_j\limsup_R\mathbb E|M_R-X_R(k_j)|^2=0.
 $$

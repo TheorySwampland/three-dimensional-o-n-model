@@ -74,7 +74,7 @@ $$
                 \le C\chi(h)\xi(h)^2/r^3 .
 $$
 
-这是对 $k$ 求和再用二阶矩。取 $C_0$ 充分大，由两个横向分量的[切面不等式 (6)](../../continuity/charge-mass.md#二固定层数的双荷源)，$K_h(x)$ 在 $|x|_\infty>k$ 时至多为
+这是对 $k$ 求和再用二阶矩。取 $C_0$ 充分大，由两个横向分量的[切面不等式 (6)](../../continuity/charge-mass.md#三固定层数的双荷源)，$K_h(x)$ 在 $|x|_\infty>k$ 时至多为
 $\frac12\max_{|y|_\infty\le k+1}K_h(x-y)$。
 迭代到剩余距离不超过 $k$，得 (4) 首式。为保持右侧的真实二阶矩，用[整层谱矩](../boundary/gap.md#由质量控制二阶尾)，
 $C_h(n)=\sum_{y\in\mathbb Z^2}K_h(n,y)$ 满足
