@@ -398,6 +398,8 @@ $$
 
 [多批横色读数](elliptic/layer.md)允许在自适应报告和真实横色上同时作上述分解。[逐点二元实验](elliptic/binary.md)只需有限递推。在每点先算一个预测系数、再读一位，沿实际桥的系数增量平方和受原图亏损控制。每点读两次还能检验该点开始以前的振幅预测，尚未消去横磁化带来的项。
 
+[逐点真实横色的三角方程](elliptic/forecast/triangle.md)可以自适应选择次序。[读前一访的负矩](elliptic/forecast/README.md)用条件电网的显式流和局部绕路估计四点亏损。在足够接近时间指数二的纪录上，给出横色预测必须满足的负矩下界。另有[单轴的温度微分](elliptic/forecast/scalar.md)，适用于任意 $N\ge3$。
+
 [三、四分量任意单弱端](saturation/weak/pair.md)的普通桥，在另一端为固定磁窗的正支撑内，已有一访和有序二访；同时保留弱桥的任意有界筛选时，[额外普通桥的全时钟](saturation/weak/column.md)仍取参考值。长段纪录上，[真实终点](saturation/weak/visible.md)在内区有正时间的部分至少占一半。[四分量的三访](saturation/weak/order.md)和[三分量的外侧取值](saturation/weak/exposed.md)给[时间切口两侧的壳平均](saturation/weak/cut.md)，其[前侧锥势](saturation/weak/cone.md)保留率为 $O(1/k)$，法向可在整条路径读完后选取。尚缺指数保留率和第二根弱外腿的相对控制。另有[全程标量势的归约](saturation/weak/resolvent.md)及任意 $N\ge3$ 的[宽纪录混色分离矩](saturation/weak/mixed.md)。
 
 [真空圈历史](saturation/loop/README.md)在可积纪录上分出全轴删量的条件矩。若二荷余核为零，逐圈占用组成参考 Poisson 圈汤。给定固定表的圈占用后，末图磁场仍是独立高斯。在牛顿平台上还可读取实际圈的时长、实走像及硬盒命中。这里给出的是极限占用资料，单个二访圈的两向首触面以前另外允许保留完整格点前缀。
