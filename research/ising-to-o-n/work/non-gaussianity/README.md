@@ -432,6 +432,8 @@ $$
 
 三、四分量快纪录上的[磁四阶亏损](discovery/square.md)对大盒磁窗至少为 $c R^{3/2}b_R^2$，不带对数。证明用[无序对](discovery/gap.md)的单次重叠，也有[带重数的磁矩](discovery/charge.md)与[两个副本的重叠](discovery/overlap.md)上界。
 
+[有界倾斜与实际轴值](discovery/tilt/axis.md)将上述逐面下界加强为 $c(R b_R)^3/\log^4(2R)$。[顺序时钟与切向点对](discovery/tilt/README.md)把时间上指数二的障碍限于切向带内异常放大的振幅协方差。[确定剂量的薄层检验](discovery/slab.md)则在每层只取一个依赖报告的方向。
+
 [自适应精度](discovery/budget.md)按线性读数的后验方差分配，给出所有函数的方差控制。在 W 下，[平衡大场的分割](discovery/split.md)须由[极多候选](discovery/selection.md)中选择，零场可同时分开[两块磁矩](discovery/table.md)。对同一份信号[独立重复](discovery/parallel.md)对数多次，联合报告须恢复固定正的信息量，单份最大相关平方之和却趋零。未排除这一现象。
 
 [从振幅创新到远点对](discovery/README.md)把三、四分量 W 在零场的必要条件推进到只读振幅的后验三阶累积量。按列限制报告速率，几乎每一列仍须在无穷短时间内相对快纪录初值的自然上界大幅增长。可以先删去由历史选择的少量点对方向。平衡大场给出两份同形的协方差核与位置对的互信息下界。一般格条件和单次报告的最大相关约束允许此类信息增长。
