@@ -310,6 +310,10 @@ $$
 
 [平衡场和弱报告](symmetric/README.md)给三、四分量在 W 下的另一项检验。对两块按维数的平方根配纵场，每点振幅均值保持不变。若二荷上增长指数为二，在一批快纪录上，任意小的固定归一剂量都应能保留纵场参数的正 Fisher 信息，而全部二次多项式获得的信息随剂量消失。实际时间的独立相遇二阶矩上界对任意固定 $N\ge3$ 成立。
 
+三、四分量快纪录上的[磁四阶亏损](discovery/square.md)对大盒磁窗至少为 $c R^{3/2}b_R^2$，不带对数。证明用[无序对](discovery/gap.md)的单次重叠，也有[带重数的磁矩](discovery/charge.md)与[两个副本的重叠](discovery/overlap.md)上界。
+
+[自适应精度](discovery/budget.md)按线性读数的后验方差分配，给出所有函数的方差控制。在 W 下，[平衡大场的分割](discovery/split.md)须由[极多候选](discovery/selection.md)中选择，零场可同时分开[两块磁矩](discovery/table.md)。对同一份信号[独立重复](discovery/parallel.md)对数多次，联合报告须恢复固定正的信息量，单份最大相关平方之和却趋零。未排除这一现象。
+
 ## 温度无关的球面估计
 
 [相对三腿下界](bubble/probe.md)对整数 $N\ge2$、任意非负窗与两个探针给出逐项四点下界及普通单访的严格损失。这里先取单分量核，转到路径时换点积核。[首达与末访](bubble/return.md)把正源方差延拓问题分解成同一份中段有源流上的重数涨落、重访代价和未出界余项。[三、四分量的稀疏删除](bubble/sparse.md)允许删去任意多的低相互作用点。要接[正源障碍](../large-charge/positiveobstacle.md)，仍缺临界大盒整面或相应随机集合上的延拓。
