@@ -296,6 +296,8 @@ $$
 
 单侧大场中，[留侧桥的时长](scalar/lifetime.md)在速率 $h/(\alpha G_D h)$ 下为指数律。[两份横势](scalar/damped.md)给出[一至两枚更新时刻](scalar/renewal.md)。若另有[格点张量小指数矩](scalar/moment.md)，还可恢复[内区全部标量占用](scalar/interior.md)及[内移平面的真实越面律](scalar/visible.md)。这里条件与连续极限的小指数矩有别，$\liminf b_R/g_R>0$ 是已知的一个充分条件。
 
+[横向磁场的条件分解](longitudinal/transverse.md)在同一平面保留纵向误差和平方差读数。扣去条件均值的横向点平方之和，在任一紧支窗上减去系数 $2\alpha$ 的半份 Wick 平方以后，与全体横向磁窗独立。其方差仍包含一份纯二荷余核。
+
 ## 球面普通桥的余图
 
 [温度无关的有限图比较](traceaxis/README.md)对任意 $N\ge2$ 和活动点 $i$，给出同窗磁二点 $V$ 与读完 $i\to f$ 普通桥以后该二点的均值之差 $D_i$。它非负，同时控制当前点的占时及 $q_i|\partial_{q_i} V|$。$N=3,4$ 时有任意阶平衡表的逐项导数和熵等式，不要求一般球面增边单调。
