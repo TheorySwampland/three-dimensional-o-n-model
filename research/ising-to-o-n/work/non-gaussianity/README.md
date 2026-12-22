@@ -16,7 +16,7 @@
 
 [分量数增大时的总变差](component/gram.md)在任意零场有限铁磁图上比较一批固定磁窗和相应的同协方差高斯表。[临界方差单位](component/field.md)下，保留固定多个分量和测试，误差是 $O(1/N)$，分量数与尺度可以按任意相对速度发散。每个共同场聚点都是高斯的，协方差在一般速度下未确定。单窗四点亏损乘 $N+2$ 后，恰等于二减去归一向量长度平方的方差乘 $N$。
 
-[全格 Gram 涨落](component/radial.md)及[磁窗的距离首项](component/coefficient.md)经[局部收缩](component/contraction.md)和[单行积分](component/window.md)先到 $R=o(\sqrt N)$。[局部项消去](component/contact.md)以近邻能量首项抵消行方程中的线性项。[逐次中心化](component/ladder.md)和[两次消项](component/twice.md)可在 $R\le N^\alpha$、固定 $\alpha<2/3$、$R,N\to\infty$ 时给出严格首项。$\beta_*$ 或 $\beta_{\rm ord}$ 的全格态中，任取非零实光滑紧支窗，方差归一单分量 $X$ 满足 $N(1-\mathbb EX^4/3)\to c_f\in(0,2)$。概率律减高斯律再乘 $N$，按变差收敛到 $-c_f H_4\,d\gamma/8$。$c_f$ 由牛顿核的两腿在总动量上的投影计算。这个范围还没让观察半径在固定分量数下趋于无穷。
+[全格 Gram 涨落](component/radial.md)及[磁窗的距离首项](component/coefficient.md)经[局部收缩](component/contraction.md)和[单行积分](component/window.md)先到 $R=o(\sqrt N)$。[局部项消去](component/contact.md)以近邻能量首项抵消行方程中的线性项。[逐次中心化](component/ladder.md)和[两次消项](component/twice.md)给出固定 $\alpha<2/3$ 的结果。[多点窗的纯累积量](component/appell.md)与[磁窗混合累积量](component/connected.md)用同一局部系数逐阶抵消，现可在 $R\le N^\alpha$、固定 $\alpha<3/4$、$R,N\to\infty$ 时给出严格首项。$\beta_*$ 或 $\beta_{\rm ord}$ 的全格态中，任取非零实光滑紧支窗，方差归一单分量 $X$ 满足 $N(1-\mathbb EX^4/3)\to c_f\in(0,2)$。概率律减高斯律再乘 $N$，按变差收敛到 $-c_f H_4\,d\gamma/8$。$c_f$ 由牛顿核的两腿在总动量上的投影计算。这个范围还没让观察半径在固定分量数下趋于无穷。
 
 ## 普通二点的主问题
 
