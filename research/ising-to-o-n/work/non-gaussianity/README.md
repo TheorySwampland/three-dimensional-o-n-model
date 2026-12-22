@@ -286,6 +286,10 @@ $$
 
 [频率与二荷矩](frequency/README.md)给不需要 W 的角流下界 $C_J(R)\gtrsim R^{-4}e^{-C\sqrt{\log(2R)}}$ 及任意接近一的好尺度下密度。在 W 和牛顿平台上，二荷超出磁平方的部分还须贡献额外角响应。另有[逐编号时间公式](frequency/coordinate.md)及[固定批次的总时间](frequency/batch.md)，后者的小剂量对数矩母函数与独立参考只差 $O(|u|^N)$，常数对批次大小一致。
 
+在 W、可积纪录和牛顿核下，接上[二阶矩阵的路径识别](../uniform-phase-diagram/ordering/channel.md)，[有号场的连续性](itinerary/signed.md)及[全程顺序](itinerary/identify.md)给出大纵场下实际时长和一致轨迹的布朗桥律，只要求 $G*f>0$。[条件角图](itinerary/amplitude.md)保留给定的振幅表与先前的桥。纵场窗非负时，[一维块](itinerary/axis.md)也可任取两端。
+
+只给一块加正场时，[下降测度的支撑](itinerary/support.md)和[任意两端的磁化下降](itinerary/loss.md)适用于任意 $N\ge3$ 的一维或二维受场块，补块可以无场。[余图旋转](itinerary/ward.md)把条件图的逐路径换场推到[一维任意增幅](itinerary/increase.md)及[平面的小实增减](itinerary/plane.md)。另有[任意多桥上的有限差分](longitudinal/difference.md)，可从避开测试支撑时的条件矩等式推到全路径上的等式，需要多桥下二阶费用一致。
+
 ## 球面普通桥的余图
 
 [温度无关的有限图比较](traceaxis/README.md)对任意 $N\ge2$ 和活动点 $i$，给出同窗磁二点 $V$ 与读完 $i\to f$ 普通桥以后该二点的均值之差 $D_i$。它非负，同时控制当前点的占时及 $q_i|\partial_{q_i} V|$。$N=3,4$ 时有任意阶平衡表的逐项导数和熵等式，不要求一般球面增边单调。
