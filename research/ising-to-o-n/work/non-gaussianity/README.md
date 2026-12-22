@@ -230,6 +230,8 @@ $$
 
 [有号场的负轴方程](longitudinal/resolvent.md)在任意固定光滑势 $v\ge0$ 上直接旋转两条横轴。给定额外整桥，纵场 $tX_f$ 下新开一条受势桥，终窗 $h=f+\alpha vGf$ 时，质量与 $\langle g,Gf\rangle$ 的绝对误差积分为 $O_{g,v}(1/t)$，常数还可依赖给定桥表。先指定非负 $h$ 再用 $f=h-\alpha vG_vh$ 可得到正的受势桥。这里通常要随势改变纵场。
 
+在[纵场势函数处处为正](longitudinal/positive.md)时，场窗本身允许变号。由[带势正桥的抽取](longitudinal/remove.md)，用两份横色的普通四点控制撤去势时截断的经验均值，恢复无衰减的边缘一致。因此可积纪录上，任何两端、任何额外整桥以后，所有横向换色所给的分段占用也有大纵场极限。
+
 ## 牛顿核出现时
 
 在 $G(x)=|x|^{-1}$ 的子列上，[真自旋整盒预测](steep/capacity.md)与[磁多项式预测](polar/box.md)给出高斯的调和投影，并约束[根闭迹的命中](steep/root.md)。相应的[大纵场硬命中](polar/range.md)取等，且在[避开一座盒后](polar/exterior.md)，末图在盒内的全体自旋边缘按总变差恢复。给定前缀时，[辅助桥公式](polar/posterior.md)仍有活动点的响应比值。
