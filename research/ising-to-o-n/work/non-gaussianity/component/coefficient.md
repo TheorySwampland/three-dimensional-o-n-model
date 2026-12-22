@@ -11,7 +11,7 @@ $$
                                R=o(N^{3/16}).
 $$
 
-[同时加热两行](diagonal.md)及[再取一次响应](second.md)给出 $R=o(N^{9/25}/\sqrt{\log(2N)})$ 的范围。再用[局部收缩](contraction.md)和[单行积分](window.md)，下述结论先到 $R=o(\sqrt N)$。[局部项消去](contact.md#结果)将范围扩大到 $R\le N^\alpha$，其中 $\alpha<29/50$ 固定。
+[同时加热两行](diagonal.md)及[再取一次响应](second.md)给出 $R=o(N^{9/25}/\sqrt{\log(2N)})$ 的范围。再用[局部收缩](contraction.md)和[单行积分](window.md)，下述结论先到 $R=o(\sqrt N)$。[局部项消去](contact.md#结果)和[两次消项](twice.md)将范围扩大到 $R\le N^\alpha$，其中 $\alpha<2/3$ 固定。
 
 ## 结论
 
