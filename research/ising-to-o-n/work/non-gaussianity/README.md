@@ -398,6 +398,8 @@ $$
 
 [多批横色读数](elliptic/layer.md)允许在自适应报告和真实横色上同时作上述分解。[逐点二元实验](elliptic/binary.md)只需有限递推。在每点先算一个预测系数、再读一位，沿实际桥的系数增量平方和受原图亏损控制。每点读两次还能检验该点开始以前的振幅预测，尚未消去横磁化带来的项。
 
+[三、四分量任意单弱端](saturation/weak/pair.md)的普通桥，在另一端为固定磁窗的正支撑内，已有一访和有序二访；同时保留弱桥的任意有界筛选时，[额外普通桥的全时钟](saturation/weak/column.md)仍取参考值。长段纪录上，[真实终点](saturation/weak/visible.md)在内区有正时间的部分至少占一半。[四分量的三访](saturation/weak/order.md)和[三分量的外侧取值](saturation/weak/exposed.md)给[时间切口两侧的壳平均](saturation/weak/cut.md)，其[前侧锥势](saturation/weak/cone.md)保留率为 $O(1/k)$，法向可在整条路径读完后选取。尚缺指数保留率和第二根弱外腿的相对控制。另有[全程标量势的归约](saturation/weak/resolvent.md)及任意 $N\ge3$ 的[宽纪录混色分离矩](saturation/weak/mixed.md)。
+
 ## 球面普通桥的余图
 
 [温度无关的有限图比较](traceaxis/README.md)对任意 $N\ge2$ 和活动点 $i$，给出同窗磁二点 $V$ 与读完 $i\to f$ 普通桥以后该二点的均值之差 $D_i$。它非负，同时控制当前点的占时及 $q_i|\partial_{q_i} V|$。$N=3,4$ 时有任意阶平衡表的逐项导数和熵等式，不要求一般球面增边单调。
