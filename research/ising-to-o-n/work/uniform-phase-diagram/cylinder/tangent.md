@@ -27,7 +27,7 @@ $$
           \liminf_L\mathbb E|P_{n_0}Z_L(1)|^2\ge (N-1)A_T.
 $$
 
-若 $j\to\infty$ 且 $2\le N\le4$，则对于每个 $D<\infty$，
+若 $j\to\infty$，则对于每个 $D<\infty$，
 $$
  \boxed{\quad
  \mathbb E\sup_{|u|\le D}
@@ -35,7 +35,7 @@ $$
            -e^{-A_T |P_{n_0}u|^2/2}\right|^2\longrightarrow0 .
  \quad}                                                              \tag{2}
 $$
-给定 $\mathcal F_0$，$Z_L$ 的律在任意紧时间区间的连续路径空间上，按有界 Lipschitz 距离依概率趋近 $\sqrt{A_T}P_{n_0}B$ 的律，$B$ 为独立的标准 $N$ 维布朗运动。给定第零层，可同时读前后两段，极限用两份独立布朗运动。对 $N\ge5$ 只要沿该列有[热迹条件](frequency.md#热迹条件与结论)也成立。由此在 $1\ll j\ll A$ 无须先固定 $j/A$ 再把它送零，见[前一短时极限](chord.md#结论)。
+给定 $\mathcal F_0$，$Z_L$ 的律在任意紧时间区间的连续路径空间上，按有界 Lipschitz 距离依概率趋近 $\sqrt{A_T}P_{n_0}B$ 的律，$B$ 为独立的标准 $N$ 维布朗运动。给定第零层，可同时读前后两段，极限用两份独立布朗运动。这里用[有序压强幂界](../ordered/thermal.md)在全部分量数验证[热迹条件](frequency.md#热迹条件与结论)。由此在 $1\ll j\ll A$ 无须先固定 $j/A$ 再把它送零，见[前一短时极限](chord.md#结论)。
 
 ## 一　在一张平面上增加角频率
 
