@@ -226,6 +226,8 @@ $$
 
 [角流的双角展开](rotation/current.md)给[条件横向二点](rotation/projection.md)的首阶误差一个精确等式。右端为[逆核中的跳跃积分](rotation/energy.md)。单一 Yukawa 核（包括牛顿核）上它为零，首阶涨落只有纵磁投影。[再放大一次](rotation/rate.md)后仍有有界二阶误差，扣去[磁二次投影](rotation/wick.md)和[源端计数投影](rotation/noise.md)留下[同样的平方等式](rotation/balance.md)，只含未识别项。[源端匹配](rotation/matching.md)给出条件纵向方差和配对概率矩阵平方的有限图关系。
 
+[纵源全部开链的时间误差](longitudinal/latent.md)用同一张振幅表预测由场源接出的总时间。走完这批路再在余图上抽零场自旋，原纵轴也成为可用的高斯磁色。未观察的块若有 $d$ 维，方差下界相应含 $d$ 份 Wick 平方，超过此值的部分仍只由纯张量余核控制。
+
 ## 大纵场下的实际时间
 
 对固定 $N\ge3$ 和上述磁场 Wick 反设，[多桥经验矩](polar/moment.md)在可积纪录上恢复大纵场下的单桥实际占用。[分离标记的抽取](offdiagonal/README.md)放宽至全部宽纪录，不需假设二荷二点在连续对角可积。先在固定纵场 $tX_f$ 取格距极限，再令 $t\to\infty$，任意一根普通端窗可与 $f$ 分离，另一根仍可取[受 $f$ 控制的任意窗](driven/free.md)。[有号时间](polar/jordan.md)用参考过程中切口前后两段占用相互奇异的性质，恢复两臂各自的势。[多个切口](polar/segment.md)在允许的换色次序上给出联合占用。
