@@ -20,7 +20,7 @@ $$
       0\le M(h)-m\le C h^\gamma,\qquad
       0\le h M'(h)\le C h^\gamma.                                    \tag{2}
 $$
-常数对 $m\downarrow0$ 未作统一控制。与[纵向的下界](../../continuity/next-square.md#三齐次场的下界)合看，尚未得到预期的 $\gamma=1/2$。
+常数对 $m\downarrow0$ 未作统一控制。[后续电阻论证](goldstone.md)给出了 $\gamma=1/2$ 的体上界，并进一步[确定首项系数](coefficient.md)。
 
 ## 一　隐去纵向符号
 

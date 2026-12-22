@@ -12,7 +12,7 @@ $$
                               \qquad (0<h\le h_0).
        \qquad}                                                       \tag{1}
 $$
-下界由[纵向的下一阶 (4)](../../continuity/next-square.md#三齐次场的下界)。本页证明上界。它把[第一份正幂次](longitudinal.md)提高到同阶，未确定极限系数。
+下界由[纵向的下一阶 (4)](../../continuity/next-square.md#三齐次场的下界)。本页证明上界。它把[第一份正幂次](longitudinal.md)提高到同阶，极限系数由[扣除块平方](coefficient.md)进一步确定。
 
 长宽比有界的周期长方体 $\Lambda$，体积 $V$，最短边 $L$。固定任意 $0<\delta\le1/2$，若 $hV\ge L^\delta$，则
 $$
@@ -112,4 +112,4 @@ $$
 $$
 这证明 (2)。对任意 $0<a<b\le h_0$，将 (2) 积分再令尺寸趋于无穷，得 $M(b)-M(a)\le C\int_a^b h^{-1/2}\,dh$。取差商及撤场极限即得 (1)。
 
-特别地，在[无质量的下一阶磁窗](../../continuity/massless-square.md)中，严格零场沿 $T$ 的纯态满足该文要求的纵向紧性上界。是否只有横向场的 Wick 平方、是否还存在独立余项，需进一步确定系数。这些有序点估计未提供当 $m\downarrow0$ 时相同的常数。
+特别地，在[无质量的下一阶磁窗](../../continuity/massless-square.md)中，严格零场沿 $T$ 的纯态满足该文要求的纵向紧性上界。[后续联合极限](scale.md)排除了独立余项，并传递了严格零场的全部混合矩。这些有序点估计未提供当 $m\downarrow0$ 时相同的常数。
