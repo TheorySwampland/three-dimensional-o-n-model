@@ -23,7 +23,7 @@ $$
                    \limsup A\gamma_q\le 1/(\beta m^2) .
               \qquad}                                                \tag{2}
 $$
-其中固定荷在 $N\ge3$ 时由[球面本征值的凹性](concavity.md)给出。$\gamma_0=2E_1$，故不在 (2) 内。对 $N=2$，(2) 可扩大到 $0\le q=o(A)$。对 $N=3,4$，任意 $q=o(A)$ 还满足 $\limsup A\gamma_q\le N/(\beta m^2)$。后两项见末节。
+其中固定荷在 $N\ge3$ 时由[球面本征值的凹性](concavity.md)给出。$\gamma_0=2E_1$，故不在 (2) 内。对 $N=2$，(2) 可扩大到 $0\le q=o(A)$。对 $N=3,4$，任意 $q=o(A)$ 还满足 $\limsup A\gamma_q\le N/(\beta m^2)$。后两项见末节。圆周的这一间距上界也可直接由[双副本上界](../../large-charge/quadratic.md#结论) $\gamma_q\le 2 E_1$ 与[固定一荷 (1)](spectrum.md#结论)得到。末节同时涉及偏移后的整层均值。
 
 例如把 $E_q$ 按 $q/L$ 线性插值，在每个有界区间上可取一致收敛的子列，且斜率同时一致趋于一个 Lipschitz 函数。任一极限是偶的凸函数 $e$，满足
 $$
