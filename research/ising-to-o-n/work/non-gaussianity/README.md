@@ -294,7 +294,7 @@ $$
 
 [平面张量的条件律](longitudinal/plane.md)把这种逐路径保持推进到平面平方差减去纵向磁平移后的量，允许与条件中心纵向磁窗合用。只需平面内一个大场。在给定平面振幅的角图中，全部场源链总时间的条件均值在一条指定桥前后的差趋于这条桥的实际时间。
 
-单侧大场中，[留侧桥的时长](scalar/lifetime.md)在速率 $h/(\alpha G_D h)$ 下为指数律。[两份横势](scalar/damped.md)给出[一至两枚更新时刻](scalar/renewal.md)。若另有[格点张量小指数矩](scalar/moment.md)，还可恢复[内区全部标量占用](scalar/interior.md)及[内移平面的真实越面律](scalar/visible.md)。这里条件与连续极限的小指数矩有别，$\liminf b_R/g_R>0$ 是已知的一个充分条件。
+单侧大场中，[留侧桥的时长](scalar/lifetime.md)在速率 $h/(\alpha G_D h)$ 下为指数律。[两份横势](scalar/damped.md)给出[一至两枚更新时刻](scalar/renewal.md)。[两份截断多项式的比较](rotation/switchcut.md)和[面条件的应用](rotation/truncate.md)让[先取格距的正倾斜](scalar/formal.md)恢复内区全部标量占用及[内移平面的真实越面律](scalar/visible.md)。这去掉了[早先论证](scalar/interior.md)所需的格点张量小指数矩假设。
 
 [横向磁场的条件分解](longitudinal/transverse.md)在同一平面保留纵向误差和平方差读数。扣去条件均值的横向点平方之和，在任一紧支窗上减去系数 $2\alpha$ 的半份 Wick 平方以后，与全体横向磁窗独立。其方差仍包含一份纯二荷余核。
 
