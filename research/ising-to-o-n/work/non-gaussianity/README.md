@@ -8,6 +8,8 @@
 
 [无纯接触版本](height/README.md)先给出有统一正幂下增长时的论证。随后[单列的弱端时钟](radius/README.md)、[锥内换端](returnmark/transfer.md)及[两种入盒尺度](growth/budget.md)去掉了这一条件。以下保留各条路线发展时的局部问题及当时适用的假设。主证明不要求先证 Ising I 的全尺度平方泡图比较。
 
+[尺度密度与复返](selection/README.md)加强了上述选择。非高斯四点可在一批具有正下对数密度的尺度上同时检验。还可取一份非高斯子列场，按其二点盒质量归一后，向小尺度和大尺度缩放都频繁返回原场律和全部磁矩。这份连续场没有接触项或无质量原子，二点盒质量在两端均为 $t^{p+o(1)}$，同一个 $1\le p<2$。这不确定原格点全列的指数。
+
 ## 普通二点的主问题
 
 三维临界 XY 自由态已有从非高斯性问题到普通二点的归约。记 $Q_R=[-R,R]^3\cap\mathbb Z^3$，$G(x)=\langle s_0\cdot s_x\rangle$，$X_R=\sum_{Q_R}G$。所需的 [Ising I 平方泡图估计](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/IsingI/Bubble.lean#L25)在 XY 上写成
