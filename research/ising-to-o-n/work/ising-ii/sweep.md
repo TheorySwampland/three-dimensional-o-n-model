@@ -25,7 +25,7 @@ $$
 \end{aligned} \tag{2}
 $$
 
-这些是 [Ising II 的圆盘余项、导数和接触积分](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/SweepIsing.lean) 的较弱版本。式 (1) 不排除稀疏尺度有大峰值。式 (2) 的积分上界尚比所需的单次对数多两个对数因子。
+这些是 [Ising II 的圆盘余项、导数和接触积分](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/fc38d2fad590a89f2e4e4d115aeaa85914555057/research/unique-cft-lean/output/UniqueCFT/Lattice/SweepIsing.lean) 的较弱版本。式 (1) 不排除稀疏尺度有大峰值。式 (2) 的积分上界尚比所需的单次对数多两个对数因子。
 
 ## 等半径圆盘的运动
 

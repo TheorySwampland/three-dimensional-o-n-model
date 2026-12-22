@@ -147,9 +147,9 @@ $$
 
 ## 与 Ising II 的对照
 
-以下均指 [Ising II 固定版本](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/tree/f339630163792719524599b8a05268244be3bf3a/UniqueCFT)。
+除另行注明外，以下均指 [Ising II 固定版本](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/tree/f339630163792719524599b8a05268244be3bf3a/UniqueCFT)。
 
-* [Model/Local](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Model/Local.lean) 的二进判据将收敛、标度协变和每个高偶数阶一个局部时向 Ward 恒等式列为前件。这里把二阶也纳入同一测量，经平移交换子恢复标度律，允许在开始时不知道 $\Delta$。
+* [Model/Local](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/fc38d2fad590a89f2e4e4d115aeaa85914555057/research/unique-cft-lean/output/UniqueCFT/Model/Local.lean)（见开发仓库，未收入上述版本）的二进判据将收敛、标度协变和每个高偶数阶一个局部时向 Ward 恒等式列为前件。这里把二阶也纳入同一测量，经平移交换子恢复标度律，允许在开始时不知道 $\Delta$。
 * [Limit/TwoMesh/Fixed](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Limit/TwoMesh/Fixed.lean) 中二进整列加三倍的固定性已足够。(5) 给出直接的紧区间证明。[Limit/Classification](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Limit/Classification.lean) 中的竞争单位结论只要已有非零全弱极限，维数和 Wightman 分类再用标度律与重构。
 * [Lattice/TwoPoint/Full](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/TwoPoint/Full.lean) 区分逐点比值与渐近振幅。上面得到的局部一致比值、统一对数斜率和额外振幅判据也适用于 Ising。
 * 一般 $O(N)$ 可逐分量词应用 (1)–(6)，需要相同的紧性、解析性与接触控制。XY 只需一种中性荷序的简化依赖 $SO(2)$ 的一维复特征标。对 $N>2$ 不能省去全部其他张量分量。
