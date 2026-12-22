@@ -384,6 +384,8 @@ $$
 
 保留只用各色相同长边时的三个推导。[给定占用的时间次序](saturation/order/README.md)在零余核下处理两段不同势的密度及满轴投影。[最小失配维数的长边演化](unmarked/heat/README.md)在每一阶除去相同的行列式幂后得到升维热方程。[未动小盒](unmarked/extra/local.md)、[穿孔长边](unmarked/extra/hole.md)和[全方向磁化](unmarked/extra/direction.md)分别给出指定配对的检验。上面的单色拼接直接解决了这些检验原来针对的无标记问题。
 
+[任意弱外腿的相对版本](unmarked/extra/weak.md)只要求一个同窗四点亏损 $d$ 足够小，先按外腿的实际响应除过。读完这条桥以及固定条其它受控桥后，受控磁二点的均方误差和末图四点亏损都是 $O_{k,\epsilon}(d^{1/4-\epsilon})$。三、四分量用[首根缺口](spur/lock.md)还可恢复全部前缀。
+
 ## 球面普通桥的余图
 
 [温度无关的有限图比较](traceaxis/README.md)对任意 $N\ge2$ 和活动点 $i$，给出同窗磁二点 $V$ 与读完 $i\to f$ 普通桥以后该二点的均值之差 $D_i$。它非负，同时控制当前点的占时及 $q_i|\partial_{q_i} V|$。$N=3,4$ 时有任意阶平衡表的逐项导数和熵等式，不要求一般球面增边单调。
