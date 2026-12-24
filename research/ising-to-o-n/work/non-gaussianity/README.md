@@ -386,6 +386,8 @@ $$
 
 [固定数目的同号远腿](radiallaw/remote.md)可以同时带进一盒实场。对镜像的两盒[沿相反方向放大荷](radiallaw/pair.md)，还可在同点外二荷上节省 $b_s/g_s$。在磁高斯的假设下，[按真实弱臂质量归一](radiallaw/source.md)的普通磁源只需最低阶系数。
 
+两端均取可积牛顿尺度且磁振幅匹配时，[外侧同一真点的两枚远腿](radiallaw/point.md)还可在原分母中再乘一次外侧一访比 $c_s$。内侧的[另一种留点比较](radiallaw/endpoint.md)不要求标度极限。
+
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
 ## 大纵场下的实际时间
