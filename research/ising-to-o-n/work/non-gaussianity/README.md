@@ -108,7 +108,7 @@
 
 在稀疏标记下，[足迹与删除时间的二阶差](cascade/mark.md)能精确写成余图的二荷核。[单圈各异点上的经验停时](cascade/site.md)在磁极点上趋于 $\operatorname{Beta}(1,N/2)$，也可用于未增边图的磁桥。另有[按角电荷筛选的磁端同点概率](arrival/fourier.md)，区分在同一展开内选两根和独立重抽一次。
 
-在极点，[独立标记的根间图](cascade/sample.md)除去孤点后只见不交圈。[可逆增删根](cascade/birth.md)给出每枚宏观圈上的根数，[原真空上的取点冲突](cascade/alarm.md)给出完整真空表的总变差比较。角电荷的另一个用法是[插入时的正输运](arrival/coupling.md)，在磁端数增大后，[两张输运表](arrival/transport.md)对固定测试集中到同一个未增边二点核。
+在极点，[独立标记的根间图](cascade/sample.md)除去孤点后只见不交圈。[可逆增删根](cascade/birth.md)给出每枚宏观圈上的根数，[原真空上的取点冲突](cascade/alarm.md)给出完整真空表的总变差比较。角电荷的另一个用法是[插入时的正输运](arrival/coupling.md)，在磁端数增大后，[两张输运表](arrival/transport.md)对固定测试集中到同一个未增边二点核。 更一般地可[在一点只删部分回线](cascade/erosion.md)，对角行列式的[积分改权](cascade/flow.md)允许依历史选择步长、位置和删除比例。[多桥的同点接触](cascade/adaptive.md)还控制这种选择对末图高次磁矩的影响。
 
 [一对不同端点外加一枚二荷标记](arrival/extra.md)满足同一方差比较。在 W 和可积二荷纪录下，[加一份正秩一作用](arrival/polemode.md)会让一个磁窗趋于标准高斯向量，同时由真点无迹张量恢复其无迹平方。只要在这类图上把相应比值压到严格小于二，就能排除该分支。
 
@@ -530,7 +530,7 @@ $$
 
 **余向量已在上述缩窗极限中排除。** 任意固定有限 $N\ge3$，[从留侧的删圈历史选出三枚内点](radiallaw/choose.md)后，用[两枚远标签的有限点检验](radiallaw/test.md)排除非零余核。由此可去掉余向量交叉项，即使 $c_s/c_r\to0$ 也成立。在比值趋零时，磁 Wick 平方前的系数是否为一仍未确定。
 
-对[一枚正真点与任意多枚负真点](radiallaw/mask.md)，另有保留两根弱臂实际单位的多项式限制。 [两个内点的可见磁势](radiallaw/visible.md)可继续读出[同臂二访](radiallaw/quadratic.md)并约束一次时间常数。 [异臂的交叉约束](radiallaw/cross.md)保留了一张平移正定核。
+对[一枚正真点与任意多枚负真点](radiallaw/mask.md)，另有保留两根弱臂实际单位的多项式限制。 [两个内点的可见磁势](radiallaw/visible.md)可继续读出[同臂二访](radiallaw/quadratic.md)并约束一次时间常数。 [异臂的交叉约束](radiallaw/cross.md)保留了一张平移正定核。 [任意多枚平面标记](radiallaw/higher.md)借一根实横轴消去了三分量二访的剩余项。
 
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
@@ -834,7 +834,7 @@ $$
 
 [真三荷与二荷的交错根比较](replica/majorization.md)在内端有三荷共同纪录时，把纪录传至任意磁振幅匹配的外端可积牛顿档。按普通磁腿归一的三荷与二荷振幅之比在这段上渐近不增，允许二荷比本身趋零。
 
-在同样的共同纪录假设下，得到更精确的[三次方传递律](replica/cube.md)。记 $c_l=b_l/(\sqrt2 g_l)$、$\tau_l=\sqrt{k_l}/(\sqrt6 g_l^{3/2})$，则 $\tau_s/\tau_r-(c_s/c_r)^3\to0$。证明用[三条真前缀](replica/threeprefix.md)连同末图一根实轴的支配及[单桥上的磁平滑](replica/smoothing.md)。若二荷比趋零，结论中的误差仍是绝对量。另有[双远端的三荷二访](radiallaw/cubic.md)，可跨过按比例稀少的坏档。
+在同样的共同纪录假设下，得到更精确的[三次方传递律](replica/cube.md)。记 $c_l=b_l/(\sqrt2 g_l)$、$\tau_l=\sqrt{k_l}/(\sqrt6 g_l^{3/2})$，则 $\tau_s/\tau_r-(c_s/c_r)^3\to0$。证明用[三条真前缀](replica/threeprefix.md)连同末图一根实轴的支配及[单桥上的磁平滑](replica/smoothing.md)。若二荷比趋零，结论中的误差仍是绝对量。另有[双远端的三荷二访](radiallaw/cubic.md)，可跨过按比例稀少的坏档。 若内端另有近档密度，还能在[任意普通外档](replica/cusp.md)得到一个未优化的多项式下界。
 
 [双前缀的正差](replica/stoplaw.md)只需估计混合近远腿的总变差。改给[任意边集的定向角计数与横色实高斯](replica/reveal.md)时有同类停时结论及密度的强矩界。
 
@@ -1070,7 +1070,7 @@ $$
 
 在[不交格盒上只付一次混合矩](plateau/bundle.md)即可作六阶的报告递归。可改用[割边上的实色计数](plateau/port.md)分隔，第一阶正好是穿壳开链的时间色差。还可在附加报告之前做[有序耦合](reconnect/ordered.md)，参照样本的低尾仍有损失。
 
-高阶报告可以归结为[二阶、三阶混合一次矩](plateau/pairing.md)。[保留无色配对](plateau/matching.md)时，四分量还有开放时间与二次内圈两份表的版本。对振幅报告，另有[先检测再耦合](positive/rising.md)的充分条件，以及[三向反射下的消矩差](positive/highpass.md)给出的[独立两份同面窗内积](positive/overlap.md)的小阶矩增益，尚未换成共用同一份报告的条件样本。 [预给各层无色配对](slow/frame.md)把全部条件换成一次开放时间的空间二范数。以[只改磁链颜色的背景报告](slow/blank.md)为参照时，只需当前盒及其外部，还要控制给定这份弱报告的占用预测。对附加报告还可在[后验均值第一次穿过中间区间](positive/annulus.md)时检验协方差。 还可在去掉磁链的[余图单位方向](slow/unit.md)上作报告。[同端磁链的两条真实前缀](reconnect/forward.md)给出单面一侧的带权二阶预测，并可[保留后方无向配对和两块色标](reconnect/bank.md)。
+高阶报告可以归结为[二阶、三阶混合一次矩](plateau/pairing.md)。[保留无色配对](plateau/matching.md)时，四分量还有开放时间与二次内圈两份表的版本。对振幅报告，另有[先检测再耦合](positive/rising.md)的充分条件，以及[三向反射下的消矩差](positive/highpass.md)给出的[独立两份同面窗内积](positive/overlap.md)的小阶矩增益，尚未换成共用同一份报告的条件样本。 [预给各层无色配对](slow/frame.md)把全部条件换成一次开放时间的空间二范数。以[只改磁链颜色的背景报告](slow/blank.md)为参照时，只需当前盒及其外部，还要控制给定这份弱报告的占用预测。对附加报告还可在[后验均值第一次穿过中间区间](positive/annulus.md)时检验协方差。 还可在去掉磁链的[余图单位方向](slow/unit.md)上作报告。[同端磁链的两条真实前缀](reconnect/forward.md)给出单面一侧的带权二阶预测，并可[保留后方无向配对和两块色标](reconnect/bank.md)。 对自选的一条弧还有[整圈预测](reconnect/strand.md)和[前方小盒中各时刻、位置及弧的最大值](reconnect/peak.md)。
 
 [随机排序三张投影](positive/sorting.md)排除了一直到接近全阵大小的重叠，把[首次穿越的障碍](positive/range.md)推到很大的协方差特征值。[先反射一行再沿面对角逐点分开](arrival/line.md)，可在单份原图上删去小概率例外，继续排除[一直到全阵大小的重叠](arrival/extreme.md)。由此独立先验下的额外报告能同时控制整族稀有事件，不再需要协方差特征值条件。给定同一份较早报告的两个样本仍待处理。
 
