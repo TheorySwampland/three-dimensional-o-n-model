@@ -22,6 +22,8 @@
 
 [递减磁振幅](arrival/radial.md)给出另一份可按当前振幅定标的预算。对 $2^jg_{2^j}$ 作固定几何平滑，得到一个与递减列 $M_j$ 可比的量。普通磁四阶亏损和 Laplace 误差均由该列的下降控制。用[整段的相对估计](arrival/relative.md)可把二荷传递的右侧换成 $C m\log(2+n+1/m)$，$m=1-M_b/M_a$，$n=b-a$，不要求 $M_a$ 有正下界。
 
+[逐级慢变时的速度](summable/logarithm.md)进一步给出，若 $2^j g_{2^j}$ 的相邻比趋一，则对某个 $\epsilon>0$ 有 $Rg_R\lesssim(\log\log R)^{-\epsilon}$。这只排除过慢的衰减，未排除一般的慢变。
+
 若 W 下相对亏损累计量仍占振幅下降的一定比例，[相对尺度平均](arrival/tangent.md)的四次 Laplace 只支撑在两对重合处。由[两对重合的分类](arrival/junction.md)可写成标量和无迹二次型两项。
 
 若起点按内尺度作体积平均，[平移整棵划分树](summable/random.md)可把所有中间尺度的配对亏损同时压到 $C(\sqrt l\,m+l^4m^2)$，$l=\log(2+b)$ 是最大二进下标 $b$ 的对数，$m$ 是此区间内固定可和费用之和。对小亏损的区间可节省一部分对数。
