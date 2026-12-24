@@ -666,6 +666,8 @@ $$
 
 [净一荷的三腿反射](arrival/triple.md)与[单点平移族的极大值](plateau/maximum.md)去掉一个二进步上的加性距离误差。用[二元行列式](plateau/pencil.md)还可将任意区间三腿读数扣除内部收缩以后的远反射平方上界改用固定正源的三阶对数导数。
 
+[高阶净一荷的一阶偏差](arrival/residue.md)用相邻两阶的乘积和一份对数曲率作上界，只是逐记录的代数结论。
+
 这个三阶型有[任意多项式版本](plateau/power.md)，远反射主项由一枚正测度的平方积分控制。用[旋转镜面](reconnect/turn.md)、[一枚中间普通窗](arrival/front.md)和[两枚正根的混合估计](reconnect/mixed.md)，可缩短[整段反端的远反射](reconnect/far.md)中所需的尺度间隔。[保留二阶导数](reconnect/hessian.md)使较短间隔也能利用第三阶型。
 
 [六阶与四阶分别估计](reconnect/fixed.md)后只需固定比例的空间间隔。由此可将[小亏损区间](reconnect/budget.md)的上界进一步改成 $C(m+l^4m^2)$，无附加误差。
