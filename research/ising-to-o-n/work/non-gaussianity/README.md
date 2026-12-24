@@ -106,6 +106,8 @@
 
 另有两类限制。把[两份负势的压力比较](arrival/weiss.md)用于一般铁磁图会遇到临界完全图反例。三、四分量的[弱铁磁增边](arrival/dilute.md)可以配负振幅作用并保持格条件，但逐图使用协方差时，均值的变化抵消了预期的二阶增益。
 
+在三、四分量上，[实际单边的角内积](arrival/reverseedge.md)允许作线性 Poisson 观测而保持振幅的格条件。[弱高斯观测](arrival/angletrace.md)也可用保持格条件的后验逼近，误差只按所测的边数累加。
+
 [两次按下降量计数](summable/record.md)给出三、四分量里**无条件**的 $Rg_R\lesssim(\log\log R)^{-\epsilon}$，也给出盒和的同样改善。第一个计数把不满足宽纪录的次数控制在 $O(1+\log(M_0/M_J))$，第二个把纪录指数降到任意给定的大于一的数。
 
 三、四分量还有[二荷的单对数幂上界](summable/second.md) $Rb_R\lesssim(\log R)^{-\epsilon}$。关键是给混合反端的全部阶数同时选择权重，使[固定高荷的跨距下界](reconnect/polynomial.md)只按 $g_s/g_r$ 的固定次幂付费。积累到任意普通比较尺度，所有固定阶的最小响应均不小于 $Rb_R$ 的某个幂。
