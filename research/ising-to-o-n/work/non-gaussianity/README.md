@@ -488,6 +488,8 @@ $$
 
 [按报告事后选择稀疏集合](cascade/menu.md)也不能解释开关量。法向档 $v\le R^{-\beta}$ 时，还允许[每个时刻重选](cascade/entropy.md)，每面上候选的面积比例至多 $v^\delta$、候选数的对数至多 $C v^{-\delta+\epsilon}$。特别可去掉任意 $v^{-1+\epsilon'}$ 个边长 $vR$ 的格。
 
+[有号和的条件最大值](cascade/maximum.md)及[少数未来方格的总费用](cascade/scatter.md)说明每个测量点的影响必须在未来方向分散。因而[两枚未来点在共同停时的大协方差](cascade/separated.md)还可以要求这两点的切向间距大于 $R v^\theta$，两者距活动面都在 $[vR,2vR]$，所需协方差至少为 $b^2 v^{-1+\epsilon}$。
+
 任意报告选权下，[横向二荷](cascade/transverse.md)有确定权的偶矩上界。在 W 且零余核的可积纪录上，[趋零的确定剂量](cascade/local.md)已经能在任一开集局部恢复磁 Wick 平方。四分量时一份平衡分块报告就能同时恢复两块，三分量时能恢复其中一块。对全部无迹对角分量同时报告，两种维数都能恢复每根磁轴的 Wick 平方。这强迫[解析逼近的所有阶导数](cascade/flat.md)在给定单位内趋零。
 
 [实际换色切口的报告密度](replica/report.md)因此必须出现很大的二阶矩，且恢复函数的增量集中到这类位置。对单轴四次函数，[整圈增量、异圈和同圈交错](replica/chord.md)给出共同旋转能量的非负分解。
