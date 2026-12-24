@@ -1016,6 +1016,8 @@ $$
 
 改给振幅、开关或先前的独立振幅报告，不给整面真自旋，[局部互信息增量](positive/hidden.md)和[带号窗](positive/signed.md)只需先验高矩。对创新平方积分，可用同一笔增量控制[多窗最大值](positive/batch.md)与[多窗之和](positive/vector.md)。后一式给出 $m$ 个正窗平方平均的近 $m^{-1/2}$ 增益，须有归一总量矩。对法向档 $h$，[未来一面](reconnect/array.md)可放 $m\asymp h^{-2}$ 个窗，并有二阶算子范数及三阶以上累积张量的额外幂次改善。把这份改善带进创新平方积分仍有缺口。
 
+[单行总量](reconnect/arrayline.md)及[两份条件副本的 Appell 投影](reconnect/arraygram.md)把 $d$ 阶累积量的平方和推进到临界幂 $(d-1)/2$ 加任意小损失。[一份额外的平滑窗报告](positive/probe.md)给出突破该幂次的充分信息条件，对额外报告后的分布不要求格条件。
+
 [八份同值钉扎](cascade/pin.md)给出有限周期的另一项充分条件。还可以只读[一份弱振幅报告](cascade/diagonal.md)，要求同一实参下镜像两盒报告密度的平方根积分在某个固定小剂量上有界，允许明确的几何损失。由[振幅累积量的生成树界](cascade/tree.md)可估计[任意固定阶 Appell 多项式的预测](cascade/appell.md)和[对角积分的全部固定阶起点导数](cascade/graph.md)。从零到正剂量的一致控制仍缺。
 
 在同一热迹假设下，[两座分离格盒](cascade/pair.md)可以相对于适当的两份乘积参考取得二阶密度矩，代价的对数至多是 $C(1+s/d)^2$，$s$ 为边长上界，$d$ 为间隙。
