@@ -850,6 +850,8 @@ $$
 
 同一份凸恢复在[单磁标记](arrival/oneaxis.md)下的斜率也取端值。满足真三荷单点磁投影条件时，[三种实色各接一腿](arrival/triplearm.md)给三条布朗臂的振幅偏置，[在该标记下的斜率](arrival/triplelabel.md)可以读出平滑核的差别。三分量中，[第一色的正输运](cascade/orthogonal.md)对正交平面固定光滑窗的振幅差可以略去角分布的导数，支持位置的第一色斜率趋一，其余两色各自的斜率趋零。
 
+在[三荷标记的旋转](reconnect/axial.md)里，几种相邻标签之间的正核乘上恢复函数的二阶导数，按此取点可逐段读出斜率的均匀分布。另一方面，[给定一座平面总半径再重抽角度](plateau/circle.md)时，两份条件独立二荷的近处乘积只剩零项，单份自己的平方仍给该平面的磁总平方。直接用[两份正交的实二荷](slow/extension.md)能以任意小的全变差 Lipschitz 常数恢复这个总平方。这使[给出局部无向自旋后的磁二点](slow/ward.md)必须有无界的绝对值放大，尚未控制其中有挫折的条件符号。
+
 三、四分量快纪录上的[磁四阶亏损](discovery/square.md)对大盒磁窗至少为 $c R^{3/2}b_R^2$，不带对数。证明用[无序对](discovery/gap.md)的单次重叠，也有[带重数的磁矩](discovery/charge.md)与[两个副本的重叠](discovery/overlap.md)上界。
 
 任意固定 $N\ge3$ 的独立普通桥，在同窗磁端与计时盒之间有空带时，[两访逐点估计](symmetric/shell.md)将相遇二阶矩推进到 $1<\rho<3/2$ 的全部二荷纪录。用[混色差分](symmetric/chart.md)和[按实际访问次序给三种颜色](symmetric/fusion.md)，$1<\rho<6/5$ 时在同一批纪录上已有[所有固定阶的相遇矩和对角幂尾](symmetric/tree.md)，无需 W。
