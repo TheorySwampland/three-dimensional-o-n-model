@@ -33,14 +33,15 @@ $$
 
 ## 大分量
 
-令 $G_0$ 为三维正格点 Laplace 算子的无质量格林核原点值。对 $\beta\in\mathcal D_N$ 且 $\beta\le NG_0$，得到[多对数窗口](work/large/mass.md)
+令 $G_0$ 为三维正格点 Laplace 算子的无质量格林核原点值。[临界平移](work/large/shift.md)得到一个以收敛积分给出的常数 $\sigma>0$。对 $\beta\in\mathcal D_N$ 且 $\beta\le NG_0$，
 $$
-              NG_0-\beta+\tfrac12\beta m_*^2\le C\log^{30}(2N).
+       \beta m_*^2=\beta-NG_0+\sigma+O(N^{-1/1000}).
 $$
-这同时覆盖 $\beta_*$ 和任一有序边界。两点间的二点读数 $\ge N^{-20}$ 时，还在两端附近将逐点净热响应的正区扩大到半径 $\min(\sqrt N,|a|_\infty)/\log^{30}(2N)$，要求分子至少为 $\log^{31}(2N)$。尚未控制正区以外的总贡献。
+因此 $\beta_*$ 和有序集的**每个边界点**均在 $NG_0-\sigma\pm C N^{-1/1000}$ 之内，特别是 $\beta_c-\beta_*=O(N^{-1/1000})$。原来的 $O(N^{1/4}\log N)$ 窗口现已缩到宽度随 $N$ 趋于零。尚未确定任何固定 $N$ 的温度次序。
 
 * [窗口首根](work/large/window.md)和[有指定远腿的全阶累积量](work/large/cumulant.md)适用于任意有限零场铁磁图。任意 $k$ 个点积的累积量为 $O_k(N^{1-k})$，并可从中另提一个指定标签到其余标签的二点之和。
 * [三标签平均](work/large/average.md)与[响应方程](work/large/response.md)利用反射平移在局部方程中同时控制二、三点积的累积量。[加权迭代](work/large/bootstrap.md)记录只用四阶输入的较弱路线。
+* [多对数窗口](work/large/mass.md)先将二点与无质量格林核的偏差压到 $O(\log^{30}(2N)/N)$。[三点积项的主部抵消](work/large/cancel.md)把响应方程的控制范围推过半径 $\sqrt N$。[比较两个远点](work/large/difference.md)消去共同的局部修正，给出可用于精确平移的误差。
 
 ## 无源记录与数刚性
 

@@ -45,7 +45,7 @@ $$
 $$
 此处使用 $p\ne a$。$p=q$ 时两侧仍相等，因为 $R_{pp}=0$，$W_p^{pp}=0$。
 
-将指数另加 $t N C_{jk}$，$j\ne k$。在 $t=0$ 求一次导数，$R$ 变为 $B^{jk}$，$D$ 变为 $W^{jk}$。$\delta_p=N-6\beta+\beta\sum_{l\sim p}g_{pl}$ 变为 $N\lambda^{jk}_p$。对 $W_p^{pq}$ 求导得到 $b$ 乘六项四点积累积量，各带 $N^3/m$，由全阶估计一致有界。于是
+将指数另加 $t N C_{jk}$，$j\ne k$。在 $t=0$ 求一次导数，$R$ 变为 $B^{jk}$，按本页定义 $D$ 变为 $W^{jk}$。$\delta_p=N-6\beta+\beta\sum_{l\sim p}g_{pl}$ 变为 $N\lambda^{jk}_p$。对 $W_p^{pq}$ 求导得到 $b$ 乘六项四点积累积量，各带 $N^3/m$，由全阶估计一致有界。于是
 $$
  \begin{aligned}
  b\mathcal L_p B^{jk}_{pq}
@@ -55,7 +55,7 @@ $$
  U^l_{pq}={}& R_{lq}-g(p-l)R_{pq}-g(p-q)R_{pl}-N^{-1}B^{pq}_{pl}.
  \end{aligned}                                                        \tag{3}
 $$
-第一行以外的两项 $U$ 来自显式附加边，见前引加权迭代的 $U$。源项的微分为 $N\operatorname{Cov}(C_{aq},C_{jk})/m$ 乘 $\mathbf1_{p=0}$，仍一致有界。若 $j=k$ 则相应的 $B,W$ 为零，以下可略去。
+第一行以外的两项 $U$ 来自显式附加边，见前引加权迭代的 $U$。由于分母固定，微分前在源项保留 $w_q(t)-w_0(t)g_{pq}(t)$，其中 $w_v(t)=g_{av}(t)/m$。除已经计入 $-D_p A^{jk}_{pq}$ 的一项外，显式 $O(\mathbf1_{p=0})$ 为 $\mathbf1_{p=0}(N\operatorname{Cov}(C_{aq},C_{jk})/m-R_{jk}g(p-q))$，仍一致有界。若 $j=k$ 则相应的 $B,W$ 为零，以下可略去。
 
 ## 对角测试的权
 
