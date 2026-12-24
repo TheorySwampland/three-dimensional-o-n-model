@@ -754,6 +754,8 @@ $$
 
 在同一热迹假设下，[两座分离格盒](cascade/pair.md)可以相对于适当的两份乘积参考取得二阶密度矩，代价的对数至多是 $C(1+s/d)^2$，$s$ 为边长上界，$d$ 为间隙。
 
+若能把有限镜像格盒的密度矩指数提高到 $2+\delta$，则[双侧核的二阶比较](cascade/off.md)足以用于三、四分量的立方体开关。另有[两轴周期保持有限倍数的四盒估计](cascade/four.md)及选择乘积参考的相对熵公式，尚需热迹输入。
+
 [两枚无迹张量的联合预测](discovery/tilt/tensor.md)和[一段时钟的对偶估计](discovery/tilt/adjoint.md)给出[振幅点对的时间上界](discovery/tilt/delay.md)。对切向距离 $zR\le t^\theta R$ 的异常对，事先给定任意大 $L$，再把纪录指数选得足够接近一，仍可要求异常放大发生在读到较早一枚点前的最后 $O(t^L R)$ 张面。更远的切向对尚无此限制。
 
 [自适应精度](discovery/budget.md)按线性读数的后验方差分配，给出所有函数的方差控制。在 W 下，[平衡大场的分割](discovery/split.md)须由[极多候选](discovery/selection.md)中选择，零场可同时分开[两块磁矩](discovery/table.md)。对同一份信号[独立重复](discovery/parallel.md)对数多次，联合报告须恢复固定正的信息量，单份最大相关平方之和却趋零。未排除这一现象。
