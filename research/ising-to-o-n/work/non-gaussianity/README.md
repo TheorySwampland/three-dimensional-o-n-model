@@ -398,6 +398,8 @@ $$
 
 两端均取可积牛顿尺度且磁振幅匹配时，[外侧同一真点的两枚远腿](radiallaw/point.md)还可在原分母中再乘一次外侧一访比 $c_s$。内侧的[另一种留点比较](radiallaw/endpoint.md)不要求标度极限。
 
+仍按这个分母，[双接入后的磁矩与被动记录](radiallaw/pin.md)、[同点直返的时间标记](radiallaw/marked.md)及[三分量的余张量恢复](radiallaw/three.md)给出全部固定有限 $N\ge3$ 的带标记直返及两条接入臂的占用极限，强度为 $\lim c_s/c_r$。这里无权硬命中的额外质量还未排除。
+
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
 ## 大纵场下的实际时间
