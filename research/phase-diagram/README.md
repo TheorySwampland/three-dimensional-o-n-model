@@ -31,6 +31,17 @@ $$
 * [部分置换](work/inequality/chain.md)把变温问题放进有相同行和的高斯协方差。相邻系数比沿所需方向的正号已经覆盖一段与矩阵阶数成正比的次数范围，尚未到磁化率对应的末端。[两点差](work/inequality/difference.md)给未归一化系数在全部次数的符号。
 * [横向谱](work/thermal/spectrum.md)与[变温连续模](work/thermal/temperature.md)给每个有序紧区间上的撤场余项。$m_*$ 局部 Hölder 指数可取任意 $\gamma<16/23$，刚度可取任意 $\eta<2/23$。[不变块估计](work/thermal/shell.md)和[零场偏差](work/thermal/bias.md)将两项指数分别提高到任意 $\gamma<8/11$ 和 $\eta<2/11$。常数可能在有序集边界发散。
 
+## 大分量
+
+令 $G_0$ 为三维正格点 Laplace 算子的无质量格林核原点值。对 $\beta\in\mathcal D_N$ 且 $\beta\le NG_0$，得到[多对数窗口](work/large/mass.md)
+$$
+              NG_0-\beta+\tfrac12\beta m_*^2\le C\log^{30}(2N).
+$$
+这同时覆盖 $\beta_*$ 和任一有序边界。两点间的二点读数 $\ge N^{-20}$ 时，还在两端附近将逐点净热响应的正区扩大到半径 $\min(\sqrt N,|a|_\infty)/\log^{30}(2N)$，要求分子至少为 $\log^{31}(2N)$。尚未控制正区以外的总贡献。
+
+* [窗口首根](work/large/window.md)和[有指定远腿的全阶累积量](work/large/cumulant.md)适用于任意有限零场铁磁图。任意 $k$ 个点积的累积量为 $O_k(N^{1-k})$，并可从中另提一个指定标签到其余标签的二点之和。
+* [三标签平均](work/large/average.md)与[响应方程](work/large/response.md)利用反射平移在局部方程中同时控制二、三点积的累积量。[加权迭代](work/large/bootstrap.md)记录只用四阶输入的较弱路线。
+
 ## 无源记录与数刚性
 
 [全格净次数](work/record/rigidity.md)给两个目标提供同一份概率表。每条边把角权写成非负 Fourier 系数的平方和，读平方项标号和各点的净次数。记全格律为 $P$，只平移次数。Hellinger 亲和度满足
