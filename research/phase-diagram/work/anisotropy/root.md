@@ -24,7 +24,7 @@ $$
                   \qquad 0\le a_i\le a_i+\sum_\gamma b_{i\gamma}\le1 .
              \qquad}                                                 \tag{1}
 $$
-$\gamma$ 是从根出发至根停止的一条路。尤其 $\lambda_t$ 随 $t$ 随机增加。对任何递增可测事件 $E$ 和 $p\in[0,1]$，
+$\gamma$ 是从根出发至根停止的一条路。尤其 $\lambda_t$ 随 $t$ 随机增加。对任何递增可测事件 $E$，
 $$
         \Pr_{\lambda_t}(E)\ \text{是各次数递增 Bernstein 多项式的混合}.
 $$
