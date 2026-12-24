@@ -10,6 +10,8 @@
 
 **二荷在红外单位下消失。** 任意固定有限 $N\ge3$，在 $\beta_*$ 的选态，令 $z=s^1+\mathrm i s^2$，$b_R^2=\langle z_0^2\bar z_{Re_1}^2\rangle$，则 [ $R b_R\to0$ ](summable/charge.md)。证明结合[磁四阶累积量的平方可和](summable/four.md)、[实场下的四荷接触界](summable/contact.md)和[同点高荷的正性](positive/mean.md)。不要求预设磁极限为高斯。该研究推导尚待复核。仍允许 $R g_R$ 有正下界且 $b_R/g_R\to0$，也允许 $R b_R$ 比任意负幂衰减得慢。下文在 $R b_R$ 有正下界时的各项条件推导可用在反证中。
 
+若 $\limsup Rg_R>0$，则所有大尺度均为任意 $1<\rho<3$ 的二荷纪录，[平滑一访比的对数相邻差](plateau/drift.md)平方可和。特别有 $R b_R=\exp\{-o(\sqrt{\log R})\}$，这时衰减只能很慢。
+
 **牛顿平台上的新归约。** 在 $\beta_*$、所有磁极限为 Wick 的反设 W 下，若 $1<\rho<3/2$ 的二荷纪录给出普通核 $G(x)=1/|x|$，则任意固定有限 $N\ge3$ 的[二荷余核消失](plateau/selector.md)，$\alpha=1/\sqrt2$，$K=G^2$。证明将[根闭迹硬命中](plateau/hit.md)用于[细柱](plateau/tube.md)，用[分层的非零颜色](plateau/prism.md)及[反射内积](plateau/mirror.md)保留属于磁 Wick 平方的部分。未要求 $b_R/g_R$ 有正下界。以下在这种平台上可使用零余核的条件推论。该归约为研究推导，尚待复核，本身未排除 W。
 
 同一平台下，[有外场的点值预测](plateau/external.md)给出[真空根闭迹的实心盒命中量](plateau/forecast.md)。按 $b_R$ 归一，命中量为 $N\alpha h_B/2$，与任意固定宏观实磁场无关。给定整盒真自旋后的条件余量在一次绝对矩中收敛到磁预测向量的平方模乘 $\alpha/2$。
