@@ -624,6 +624,8 @@ $$
 
 同一前提下，利用[任意固定批旧桥的响应](positive/tower.md)、[两处标记的弱臂数比较](positive/double.md)及[两次换尾](positive/dual.md)，还可按总变差同时恢复[两条臂的联合前缀](positive/joint.md)。这里仍保留两条路径共用的格点余量。
 
+还可通过[直接外桥的余图](positive/direct.md)、[重复的接触](positive/repeat.md)及[跨过标记的两次换尾](positive/straddle.md)，把[两条臂的共同起点](positive/palm.md)取为单个真实格点。这个结论仍需两级的一访比有相同的**正**极限。
+
 [等根情形的多点位势](positive/transfer.md)同时确定远端源与局部磁位势作用在单点群上的生成式，最后移动各点群作微观平均时，还得到任意有限多个点群的多项式公式。
 
 此后还能[在相同的旧表上追加](plateau/append.md)任意固定条新增普通桥和二访真空圈，得到参考乘积的条件积分。另一方面，[多个远离的钉点](positive/pin.md)给出不要求 $R g_R$ 正下界的高荷比较。[两个点源同时缩放](positive/pair.md)则给全部收缩系数的上界。若 $a_m=0$，普通单位下该阶谐波的分离反射范数也为零。
