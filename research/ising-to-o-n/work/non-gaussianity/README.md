@@ -668,6 +668,8 @@ $$
 
 各目标[在所有档共用一条切线](cascade/tangent.md)，所以可把斜率限制到任一正测度的小斜率集。由[斜格面的 Markov 性](cascade/markov.md)，只须让[三个方向的转移](cascade/ritt.md)满足 Ritt 估计。这里尚未证明后一个算子条件。
 
+另一种办法先作[两个坐标反射](cascade/leakage.md)，再用[两份原图](cascade/double.md)，只检验[分离报告间的散度](cascade/band.md)。进一步用[稀疏格盒填充](cascade/packing.md)与[三轴逐级反射](cascade/fold.md)，可将三、四分量的快纪录问题降至[一座格盒的局部信息条件](cascade/cube.md)。只需盒内固定剂量的振幅报告与固定比例外壳真自旋的联合律，相对于某份乘积参考律的正对数密度有某个 $p>6$ 的一致矩界。此条件仍待证明。
+
 [两枚无迹张量的联合预测](discovery/tilt/tensor.md)和[一段时钟的对偶估计](discovery/tilt/adjoint.md)给出[振幅点对的时间上界](discovery/tilt/delay.md)。对切向距离 $zR\le t^\theta R$ 的异常对，事先给定任意大 $L$，再把纪录指数选得足够接近一，仍可要求异常放大发生在读到较早一枚点前的最后 $O(t^L R)$ 张面。更远的切向对尚无此限制。
 
 [自适应精度](discovery/budget.md)按线性读数的后验方差分配，给出所有函数的方差控制。在 W 下，[平衡大场的分割](discovery/split.md)须由[极多候选](discovery/selection.md)中选择，零场可同时分开[两块磁矩](discovery/table.md)。对同一份信号[独立重复](discovery/parallel.md)对数多次，联合报告须恢复固定正的信息量，单份最大相关平方之和却趋零。未排除这一现象。
