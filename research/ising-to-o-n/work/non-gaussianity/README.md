@@ -664,6 +664,10 @@ $$
 
 [反复增加普通对](summable/branch.md)可将混合根的绝对费用推进到任意 $C_\epsilon\gamma^{1-\epsilon}$。每层都对最初的二次读数作插值，再沿越过阈值的根比继续。若 $Q$ 也不光滑，右边只另付 $S_Q(D,D)+S(P,Q;D,D)$。
 
+[把余项保留在小事件上](reconnect/move.md)后，比较可用许多半径的平滑根混合。只需 $K\le L^{1-\delta}$，$e_K\le C L^{-3}$。通过[记录缝后盒内新增桥的单侧比较](plateau/glean.md)，还可将这一要求换成[按剩余二点计权的首段时间下尾](reconnect/hazard.md)，仍有待证明。
+
+另有[三条桥的三角配对](plateau/triangle.md)的一侧估计。把 $P$ 到差窗 $D$ 的两条桥之一从近窗 $q$ 处切开，以两枚独立的 $q$ 作中间端，得到的有号积分在相应单位下至少是 $-\epsilon S_P(D,D)-C_\epsilon\gamma$。这里不加盒缝筛选。
+
 [转移能量](reconnect/energy.md)还可同时估计异侧测试的任意尺度和，不付尺度比或额外对数。要把两份转移能量用于四点，仍须控制插在两者之间的局部二荷。
 
 [紧支 Laplace 插入和单个外点](plateau/border.md)的反射范数平方可按尺度求和。对从内区任意概率出发的单条桥，[首出前缀的未归一 Hellinger 距离平方](reconnect/prefix.md)可按任意内部不交的尺度区间求和。两项都无需 W 或二荷纪录。
