@@ -532,6 +532,8 @@ $$
 
 有限图的[同窗多桥读数](plateau/score.md)把第零条桥的中心标记和其余各桥的接触相联。用[相反平移](plateau/shift.md)及改进的[两个实场的亲和度](plateau/affinity.md)，对任意 $N\ge2$，若 $X_f$ 的方差为一、四阶亏损为 $d$，读完一条普通桥后，剩余图上同窗方差和一的均方差至多 $Cd$。场强 $t$ 下未重归一的单桥边缘与零场桥的 Hellinger 距离平方至多 $t^2d/2$。
 
+任意固定 $N\ge3$，用[带场横向二点的逐行上界](plateau/row.md)及[三种配对质量](plateau/tilted.md)，即使场强增长至 $(\log R)^{1/4}$，中心标记之和的二阶矩仍为 $O(R^2\log R)$。配合亲和度，[两桥接触均值](summable/contact.md)在 $R^{-5/2}$ 磁窗下满足 $(A/R)^2\lesssim D\sqrt{\log(2R)}$，$D$ 为未重定方差的磁四阶亏损。
+
 [有界倾斜与实际轴值](discovery/tilt/axis.md)将上述逐面下界加强为 $c(R b_R)^3/\log^4(2R)$。[顺序时钟与切向点对](discovery/tilt/README.md)把时间上指数二的障碍限于切向带内异常放大的振幅协方差。[确定剂量的薄层检验](discovery/slab.md)则在每层只取一个依赖报告的方向。
 
 在同一份逐面报告上，[一根普通腿](discovery/tilt/leg.md)直至读完自己的面，按 $\sqrt{g_R}$ 缩放后的后验变化在所有位置与时刻一致为 $O_{L^p}(\sqrt\tau)$，还有空间 Hölder 界。[两枚普通点](discovery/tilt/product.md)控制切向分离的普通二点和横向四点。因此在[剩余切向带](discovery/tilt/ratio.md)，至少一份振幅协方差必须超过同一后验普通二点平方和的 $K(b_R/g_R)^2 t^{-1/5}$ 倍，$K$ 可以任意固定。这里 $t$ 是法向间距除以盒径，同面取 $1/R$。
