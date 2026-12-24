@@ -58,6 +58,8 @@
 
 在这个过程中，若 W 和可积牛顿纪录成立，[累计速度](reconnect/motion.md)给出两根实轴的 Wick 平方之间非零的正量交换，同时[二次能量](plateau/energy.md)必须满足 $\frac1n\sum_{j\le n}2^{-j}\mathbb E\int_K(\eta_{2^{-j}}*M)^2\to0$。这里 $M$ 是任何固定时间区间内交换的测度。
 
+两套开边一起运动时，[累计测度的空间点](cascade/activation.md)几乎处处可读出唯一活动时刻，并且[局部维数恰为二](cascade/dimension.md)。取 $l_j=2^{-j}$，在任意 $n$ 个不同尺度上有[累计能量](cascade/clockenergy.md)的和 $\sum_j l_j\mathbb E\int_K(\eta_{l_j}*M)^2\lesssim\sqrt n\log^2(2+n)$。另有[小祖先合并矩](arrival/offspring.md)的发散和[只开一侧时的时间变差](skew/angular.md)。这里所说的维数没有给出临界能量的正下界。
+
 另可[只观察第一轴的开边](positive/supply.md)，将另外两根轴一起作圆周条件平均。由[小质量的幂次下尾](positive/tiny.md)和[同一枚初始团簇的保留](positive/ancestor.md)，在任一固定小时间段内，较晚时刻的交换量及整段累计量都关于初态的交换量绝对连续。初态测试允许扩大磁窗。
 
 这份绝对连续性还给出[间隔固定时间的交量](reconnect/persist.md)下界，按小盒平滑后为 $c/\sqrt l$，允许较早一端另用有底磁窗。
