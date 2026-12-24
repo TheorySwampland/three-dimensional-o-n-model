@@ -21,7 +21,7 @@ $$
 
 令 $z$ 遍历 $1/R$ 到一的二进数，取
 $$
- \kappa=1/200,\qquad \theta=3/16,\qquad
+ \kappa=1/200,\qquad \theta=1/10,\qquad
  h_z=\lfloor c_0 R z^{1+\kappa}\rfloor,\qquad
  l_z=\lfloor c_1 R z^{1+\theta}\rfloor ,
 $$
@@ -120,12 +120,12 @@ $$
 其中 $Z$ 非负，均值不超过初始协方差，二阶范数至多 $C m^2$。将第二因子截到 $M z^{-\eta}$，由 (5) 及中心化后的任意固定高阶估计，尾部用 Cauchy 至多付 $C_\eta M b^2 z^4$。这给出 (6)。把 $j,l$ 全加上，由
 $$
                   u N_0^2 m^2/M^2
-                           =\tau z^{\gamma-2\theta\rho}\le 1
+                           =\tau z^{\gamma-1-2\theta\rho}\le z^{-\omega},\qquad \omega=3\eta+2\theta\rho
 $$
-得上界 $C_\eta M^3 z^{-\eta}$。逐个活跃点以[交换后的 Cauchy (4)](exchange.md#交换量)求和，再沿时间与历史用 Cauchy，有
+得上界 $C_\eta M^3 z^{-\omega}$。逐个活跃点以[交换后的 Cauchy (4)](exchange.md#交换量)求和，再沿时间与历史用 Cauchy，有
 $$
   \mathbb E\int_B\sum_{j\in\mathcal J,k}|K_{T A_j k}|\,ds
-               \lesssim_\eta (N_0 b M^3 z^{-\eta})^{1/2},
+               \lesssim_\eta (N_0 b M^3 z^{-\omega})^{1/2},
                                                                     \tag{7}
 $$
 因 $\mathbb E\int_B\sum_k c_{Tk}\,ds\lesssim N_0 b$。
@@ -144,11 +144,11 @@ $$
       &\lesssim_\eta
          \tau z^4+
          \frac{\tau m b}{Y^2}z^{-2-\eta}
-                         (N_0 b M^3 z^{-\eta})^{1/2}\\
-      &=O_\eta(\tau z^{1/20}).
+                         (N_0 b M^3 z^{-\omega})^{1/2}\\
+      &=O_\eta(\tau z^{1/25}).
  \end{aligned}                                                      \tag{8}
 $$
-这里方块及其后读的兄弟之配对数至多 $C z^{-2}$。第二项的幂为 $11/4-(5/2+\theta)\rho-3\eta/2>1/20$。这就是用两坐标次序得到的余量。
+这里方块及其后读的兄弟之配对数至多 $C z^{-2}$。第二项的幂为 $11/4-(5/2+\theta)\rho-\eta-\omega/2>1/25$。这就是用两坐标次序得到的余量。
 
 ## 只需二阶的替换
 
