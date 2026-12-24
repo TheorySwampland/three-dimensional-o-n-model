@@ -26,6 +26,8 @@
 
 若 W 下相对亏损累计量仍占振幅下降的一定比例，[相对尺度平均](arrival/tangent.md)的四次 Laplace 只支撑在两对重合处。由[两对重合的分类](arrival/junction.md)可写成标量和无迹二次型两项。
 
+在同一假设下，[两项不能同时为零](arrival/nonzero.md)。用两个色指标分别作反对称和标量测试，可以排掉四次 Laplace 未能检出的二点余项。
+
 若起点按内尺度作体积平均，[平移整棵划分树](summable/random.md)可把所有中间尺度的配对亏损同时压到 $C(\sqrt l\,m+l^4m^2)$，$l=\log(2+b)$ 是最大二进下标 $b$ 的对数，$m$ 是此区间内固定可和费用之和。对小亏损的区间可节省一部分对数。
 
 **牛顿平台上的新归约。** 在 $\beta_*$、所有磁极限为 Wick 的反设 W 下，若 $1<\rho<3/2$ 的二荷纪录给出普通核 $G(x)=1/|x|$，则任意固定有限 $N\ge3$ 的[二荷余核消失](plateau/selector.md)，$\alpha=1/\sqrt2$，$K=G^2$。证明将[根闭迹硬命中](plateau/hit.md)用于[细柱](plateau/tube.md)，用[分层的非零颜色](plateau/prism.md)及[反射内积](plateau/mirror.md)保留属于磁 Wick 平方的部分。未要求 $b_R/g_R$ 有正下界。以下在这种平台上可使用零余核的条件推论。该归约为研究推导，尚待复核，本身未排除 W。
