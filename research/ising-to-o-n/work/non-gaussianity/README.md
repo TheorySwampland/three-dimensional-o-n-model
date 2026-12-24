@@ -380,6 +380,8 @@ $$
 
 [固定数目的同号远腿](radiallaw/remote.md)可以同时带进一盒实场。对镜像的两盒[沿相反方向放大荷](radiallaw/pair.md)，还可在同点外二荷上节省 $b_s/g_s$。在磁高斯的假设下，[按真实弱臂质量归一](radiallaw/source.md)的普通磁源只需最低阶系数。
 
+[一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
+
 ## 大纵场下的实际时间
 
 对固定 $N\ge3$ 和上述磁场 Wick 反设，[多桥经验矩](polar/moment.md)在可积纪录上恢复大纵场下的单桥实际占用。[分离标记的抽取](offdiagonal/README.md)放宽至全部宽纪录，不需假设二荷二点在连续对角可积。先在固定纵场 $tX_f$ 取格距极限，再令 $t\to\infty$，任意一根普通端窗可与 $f$ 分离，另一根仍可取[受 $f$ 控制的任意窗](driven/free.md)。[有号时间](polar/jordan.md)用参考过程中切口前后两段占用相互奇异的性质，恢复两臂各自的势。[多个切口](polar/segment.md)在允许的换色次序上给出联合占用。
