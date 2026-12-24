@@ -796,6 +796,8 @@ $$
 
 只读[两份独立样本的逐点和](reconnect/twin.md)即可在报告前定义一对非负的位置标记。若归一磁四阶亏损为 $D$，则在零场同窗设定中，两种标记之间任何保留固定正质量的[欧氏运输](reconnect/latent.md)，一次费用至少为 $c\sqrt{Y_R}D^{-1/4}$。这里需在报告前的真实和上耦合，尚无 $O(\sqrt{Y_R})$ 的反向费用。
 
+[径向散度](reconnect/divergence.md)可配[任意给定的揭示次序](reconnect/prefixmark.md)。对[每个抽中位置只读一位](reconnect/bit.md)的判别，一切[固定次符号多项式](reconnect/expansion.md)都不足以区分两种标记。若把颜色位先混合再逐次[给出归属](reconnect/designation.md)，则可直接控制单输入报告的两组后验梯度的重合量。
+
 三、四分量快纪录上的[磁四阶亏损](discovery/square.md)对大盒磁窗至少为 $c R^{3/2}b_R^2$，不带对数。证明用[无序对](discovery/gap.md)的单次重叠，也有[带重数的磁矩](discovery/charge.md)与[两个副本的重叠](discovery/overlap.md)上界。
 
 任意固定 $N\ge3$ 的独立普通桥，在同窗磁端与计时盒之间有空带时，[两访逐点估计](symmetric/shell.md)将相遇二阶矩推进到 $1<\rho<3/2$ 的全部二荷纪录。用[混色差分](symmetric/chart.md)和[按实际访问次序给三种颜色](symmetric/fusion.md)，$1<\rho<6/5$ 时在同一批纪录上已有[所有固定阶的相遇矩和对角幂尾](symmetric/tree.md)，无需 W。
