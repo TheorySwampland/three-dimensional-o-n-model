@@ -25,3 +25,8 @@ $t$ 在零和一之间时对数均按 $\log(2/t)$ 读取。两温度所在分支
 
 * [多条路到场](open.md)允许只有一根强轴，有单点易轴。指定 $k$ 根外腿全都走到场的配对权关于 $k$ 对数凹，上界为一次均值的 $k$ 次幂。证明把高斯槽上的原点 Hessian 和删一槽递推用大次数齐次化联结起来。
 * [直接边](direct.md)给任意分量的球谐比及二次谐波除以一次谐波平方的直接边单调性。[三角式](triangle.md)、[标量比值](ratio.md)只处理标量双流。另见[高次谐波下界](harmonic.md)及[任意分量的推广](../disorder/average.md)。
+
+## 发散点的空间增长
+
+* [三个零向量](null.md)对 $N\ge4$ 的有限图给 $\langle(X_f X_g-Z_f Z_g)Y_f Y_g\rangle\le \frac92\,m_fm_g K(f,g)$，$K$ 是横向二点。三分量另可用[两个平面的比较](../disorder/stiff.md)。由此已有[全部尺度的对数增益](../disorder/overlap.md)及[可和侧的二次矩](../disorder/extent.md)。
+* [长管场的行损失](loss.md)在[管场与轴向纪录](../disorder/crest.md)中用半圆估计压低误差。对 $N\ge3,\ \beta\in\mathcal D_N$ 的零场盒和得到 $\limsup_R R^{-a} X_R>0$，$a=(27-\sqrt{213})/12=1.033790\ldots$。在 $N=3,4$ 时已有[较大指数](../disorder/stiff.md)。
