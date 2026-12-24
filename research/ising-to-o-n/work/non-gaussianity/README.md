@@ -626,6 +626,8 @@ $$
 
 这个三阶型有[任意多项式版本](plateau/power.md)，远反射主项由一枚正测度的平方积分控制。用[旋转镜面](reconnect/turn.md)、[一枚中间普通窗](arrival/front.md)和[两枚正根的混合估计](reconnect/mixed.md)，可缩短[整段反端的远反射](reconnect/far.md)中所需的尺度间隔。[保留二阶导数](reconnect/hessian.md)使较短间隔也能利用第三阶型。
 
+[六阶与四阶分别估计](reconnect/fixed.md)后只需固定比例的空间间隔。由此可将[小亏损区间](reconnect/budget.md)的上界进一步改成 $C(m+l^4m^2)$，无附加误差。
+
 [转移能量](reconnect/energy.md)还可同时估计异侧测试的任意尺度和，不付尺度比或额外对数。要把两份转移能量用于四点，仍须控制插在两者之间的局部二荷。
 
 [紧支 Laplace 插入和单个外点](plateau/border.md)的反射范数平方可按尺度求和。对从内区任意概率出发的单条桥，[首出前缀的未归一 Hellinger 距离平方](reconnect/prefix.md)可按任意内部不交的尺度区间求和。两项都无需 W 或二荷纪录。
