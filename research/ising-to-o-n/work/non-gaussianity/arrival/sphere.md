@@ -130,12 +130,25 @@ $$
 $$
 这完成有限逼近上的证明，因此取极限给出 (1)。
 
+同一分解还给出
+$$
+        \boxed{\qquad
+        A_{y,xf}-kG_{xf}\le
+                          g\big(G_{yf}-A_{x,yf}\big).
+                    \qquad}                                        \tag{5}
+$$
+的确 $d A_{y,xf}=k_0+r m$，故右减左乘 $d$ 等于
+$$
+               (k-k_0)(1+r m)+r(1-k_0)(g-m)\ge0 .
+$$
+这里 $k-k_0\ge0,\ g-m\ge0$ 分别由 $E,D$ 的符号得到，常数和 $w$ 两项直接取等。右边也可写成钉住 $x$ 后的 $N g\langle Y_fY_y\rangle$。
+
 ## 两标记
 
 对任意 $f\ge0$，实非负 $h$ 支持在 $\{x,y\}$，有
 $$
             (h^{\mathsf T} A_{ff})^2
-                         \le G_{ff}^2\, h^{\mathsf T}K h .           \tag{5}
+                         \le G_{ff}^2\, h^{\mathsf T}K h .           \tag{6}
 $$
 对 $N\ge3$，在固定 $s_x=e_1$ 的余图中各点多出平行外场 $J_{ix}$。由[单侧荷源的对数凹性](../../phase-diagram/charge.md)，在 $p_i=q_i=J_{ix}/2$ 处对 $p$ 的任意实方向取对数二阶导非正。边界用连续性，方向中 $x$ 本身只给常数。于是 $G_{\cdot x}\otimes G_{\cdot x}-A_x$ 半正定。按[两标记的正交投影](minor.md#两标记的秩一式)逐式应用 (1)，可将 $f$ 换成支在 $x,y$ 的非负窗，同时提高两处 $A$ 且不增 $G_{ff}$。再用[树上任意有限分量的比较](tree.md#任意有限分量)，其中单边证明只需基本矩条件 $0\le g,k<1$ 及 Jensen 不等式。$k\ge0$ 可用[完全正性](compound.md#真空表)。
 

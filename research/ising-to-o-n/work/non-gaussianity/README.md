@@ -48,6 +48,8 @@
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
+[一对不同端点外加一枚二荷标记](arrival/extra.md)满足同一方差比较。在 W 和可积二荷纪录下，[加一份正秩一作用](arrival/polemode.md)会让一个磁窗趋于标准高斯向量，同时由真点无迹张量恢复其无迹平方。只要在这类图上把相应比值压到严格小于二，就能排除该分支。
+
 [两次按下降量计数](summable/record.md)给出三、四分量里**无条件**的 $Rg_R\lesssim(\log\log R)^{-\epsilon}$，也给出盒和的同样改善。第一个计数把不满足宽纪录的次数控制在 $O(1+\log(M_0/M_J))$，第二个把纪录指数降到任意给定的大于一的数。
 
 三、四分量还有[二荷的单对数幂上界](summable/second.md) $Rb_R\lesssim(\log R)^{-\epsilon}$。关键是给混合反端的全部阶数同时选择权重，使[固定高荷的跨距下界](reconnect/polynomial.md)只按 $g_s/g_r$ 的固定次幂付费。积累到任意普通比较尺度，所有固定阶的最小响应均不小于 $Rb_R$ 的某个幂。
