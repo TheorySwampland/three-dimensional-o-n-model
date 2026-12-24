@@ -658,6 +658,8 @@ $$
 
 [稀疏选择与折半费用](summable/reset.md)说明为什么要保留四分之三次幂。若长度 $\exp(C\sqrt L)$ 的任一整段二进下标中，至少有一处 $e\lesssim L^{-128}$，则在 $\limsup Rg_R>0$ 分支有 $-\log(R b_R)=o(\log\log R)$。再有两窗角流上界就能排除此分支。两项仍属条件。
 
+[反复增加普通对](summable/branch.md)可将混合根的绝对费用推进到任意 $C_\epsilon\gamma^{1-\epsilon}$。每层都对最初的二次读数作插值，再沿越过阈值的根比继续。若 $Q$ 也不光滑，右边只另付 $S_Q(D,D)+S(P,Q;D,D)$。
+
 [转移能量](reconnect/energy.md)还可同时估计异侧测试的任意尺度和，不付尺度比或额外对数。要把两份转移能量用于四点，仍须控制插在两者之间的局部二荷。
 
 [紧支 Laplace 插入和单个外点](plateau/border.md)的反射范数平方可按尺度求和。对从内区任意概率出发的单条桥，[首出前缀的未归一 Hellinger 距离平方](reconnect/prefix.md)可按任意内部不交的尺度区间求和。两项都无需 W 或二荷纪录。
