@@ -624,6 +624,8 @@ $$
 
 改成[两个坐标递归分块](cascade/corner.md)，另一个坐标整柱同时读，能把三、四分量快纪录的非高斯性归约为[无报告原图上一个固定差分的预测](cascade/difference.md)。若给定 $\{x_1\le-d\}\cup\{x_2\le-d\}$ 的真自旋，原点无迹二次场的四次格点 Laplace 的二阶预测范数只须受 $C d^{-8}$ 乘边长 $d$ 的二荷平均单位控制。对单个半空间成立，对并集尚缺证明。
 
+还可改用[一族严格凸的测量区域](cascade/advance.md)，将两个半空间的并集换成[一个小斜率的半空间](cascade/convex.md)，只须在任意小的固定斜率区间上平均。格点的整面反射不能直接用于一般斜率，所需消矩估计仍待证明。
+
 [两枚无迹张量的联合预测](discovery/tilt/tensor.md)和[一段时钟的对偶估计](discovery/tilt/adjoint.md)给出[振幅点对的时间上界](discovery/tilt/delay.md)。对切向距离 $zR\le t^\theta R$ 的异常对，事先给定任意大 $L$，再把纪录指数选得足够接近一，仍可要求异常放大发生在读到较早一枚点前的最后 $O(t^L R)$ 张面。更远的切向对尚无此限制。
 
 [自适应精度](discovery/budget.md)按线性读数的后验方差分配，给出所有函数的方差控制。在 W 下，[平衡大场的分割](discovery/split.md)须由[极多候选](discovery/selection.md)中选择，零场可同时分开[两块磁矩](discovery/table.md)。对同一份信号[独立重复](discovery/parallel.md)对数多次，联合报告须恢复固定正的信息量，单份最大相关平方之和却趋零。未排除这一现象。
