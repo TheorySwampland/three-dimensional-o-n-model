@@ -30,6 +30,8 @@
 
 [普通二点与一访矩阵的逐项积](reconnect/product.md)在 $N=2,3,4$ 半正定。因而三、四分量中，从宽二荷纪录到任一满足 $X_s\lesssim s^3g_s$ 的外层，都有 $b_s\gtrsim b_r(g_s/g_r)^2$，中间没有条件。
 
+[两次按下降量计数](summable/record.md)给出三、四分量里**无条件**的 $Rg_R\lesssim(\log\log R)^{-\epsilon}$，也给出盒和的同样改善。第一个计数把不满足宽纪录的次数控制在 $O(1+\log(M_0/M_J))$，第二个把纪录指数降到任意给定的大于一的数。
+
 若 W 下相对亏损累计量仍占振幅下降的一定比例，[相对尺度平均](arrival/tangent.md)的四次 Laplace 只支撑在两对重合处。由[两对重合的分类](arrival/junction.md)可写成标量和无迹二次型两项。
 
 在同一假设下，[两项不能同时为零](arrival/nonzero.md)。用两个色指标分别作反对称和标量测试，可以排掉四次 Laplace 未能检出的二点余项。
