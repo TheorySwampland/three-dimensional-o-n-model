@@ -504,6 +504,8 @@ $$
 
 **牛顿平台的同图接触。** [分散一侧的负荷](paint/star.md)后，反射及零余核给头两阶，实根性控制全部高阶，得到任意两处谐波的单线系数 $c_1(x,y;k,h)=kh\,a_k a_h G(x-y)$。于是[给定一条普通桥](plateau/spoke.md)后的接触预测强集中。用[宏观自返的矩界](plateau/seam.md)和[在一枚圈上消去第二次相遇](plateau/return.md)，得到 $H=\vartheta$ 几乎处处，亦即 $M=\vartheta J$。$\zeta>0$ 时 $\vartheta=a_4/a_2^2$，$\zeta=0$ 时 $\vartheta=0$。这个结果还允许同图接触在定标后消失。
 
+若 $a_2>0$ 且 $\limsup R g_R>0$，[先送远腿再平均近腿](positive/mean.md)证明各固定 $a_m>0$，特别 $\vartheta>0$。一般的正接触分支下，[在同一枚圈上平均多条桥](plateau/average.md)，结合[实根式对高阶磁矩的限制](plateau/center.md)，可把磁矩及实指数的强集中推广至[给定任意固定数目的真空圈和普通桥](plateau/table.md)的完整格点历史之后。每枚圈取两访偏置。
+
 [有界倾斜与实际轴值](discovery/tilt/axis.md)将上述逐面下界加强为 $c(R b_R)^3/\log^4(2R)$。[顺序时钟与切向点对](discovery/tilt/README.md)把时间上指数二的障碍限于切向带内异常放大的振幅协方差。[确定剂量的薄层检验](discovery/slab.md)则在每层只取一个依赖报告的方向。
 
 在同一份逐面报告上，[一根普通腿](discovery/tilt/leg.md)直至读完自己的面，按 $\sqrt{g_R}$ 缩放后的后验变化在所有位置与时刻一致为 $O_{L^p}(\sqrt\tau)$，还有空间 Hölder 界。[两枚普通点](discovery/tilt/product.md)控制切向分离的普通二点和横向四点。因此在[剩余切向带](discovery/tilt/ratio.md)，至少一份振幅协方差必须超过同一后验普通二点平方和的 $K(b_R/g_R)^2 t^{-1/5}$ 倍，$K$ 可以任意固定。这里 $t$ 是法向间距除以盒径，同面取 $1/R$。
