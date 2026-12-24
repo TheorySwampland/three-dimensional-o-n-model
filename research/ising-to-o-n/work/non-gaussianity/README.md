@@ -654,6 +654,8 @@ $$
 
 在[最大值与条件 Cauchy 之间再作一次插值](arrival/exact.md)，镜侧两枚真根换成体积窗可以完全没有加性误差。两枚内根都任意时，$B(D,D)$ 的正部费用至多 $C(\gamma^{3/4}+\gamma^{1/4}S_{P+P'}(D,D))$。还要控制负部。
 
+[显式阶数常数](reconnect/moment.md)、[用整层分担总质量](reconnect/slice.md)以及[切开径向窗时的二项式系数](reconnect/half.md)还可把[任意固定阶筛选反射](reconnect/uniform.md)的余项收回到可和量。相应单腿通量的分母只须在近壳权上另加一份总质量可和的正权。
+
 [负部的局部比较](summable/pivot.md)把难点集中到内尺度本身。固定小盒缝，令 $e=\int (A(P,P)-K A(P,Q))_+ B(v_r,v_r)$，$P$ 任意，$Q$ 作固定比例的平滑。任意 $s\ge r$ 都有 $S_P(v_s-v_r,v_s-v_r)\lesssim_K\gamma^{3/4}+e^{1/32}$。尚需压低 $e$。
 
 [稀疏选择与折半费用](summable/reset.md)说明为什么要保留四分之三次幂。若长度 $\exp(C\sqrt L)$ 的任一整段二进下标中，至少有一处 $e\lesssim L^{-128}$，则在 $\limsup Rg_R>0$ 分支有 $-\log(R b_R)=o(\log\log R)$。再有两窗角流上界就能排除此分支。两项仍属条件。
