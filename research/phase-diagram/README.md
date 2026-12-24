@@ -1,0 +1,53 @@
+# 相图研究进展
+
+问题和精确定义见[入口](ENTRY.md)。已形式化的起点和原单元研究稿见[输入](input/README.md)。以下新增结果均为数学研究稿，待复核。**阈值重合、一般分量数无重入及任意临界 Gibbs 态唯一性仍待解决。**
+
+## 磁化率与有序
+
+记 $s_i=(X_i,V_i)$。用三个实参数表示每条边的 $JX_iX_j+K V_i\cdot V_j$ 及每点的 $uX_i^2$，$m_X$ 是平移不变 Gibbs 态中纵向均值的最大值。原问题读 $(J,K,u)=(\beta,\beta,0)$。
+
+**弱易轴判别。** 对 $N=2,3$ 得到
+
+$$
+ \beta\in\mathcal D_N
+ \ \Longleftrightarrow\
+ \liminf_{t\downarrow0}\frac{m_X(\beta+t,\beta,0)}t>0
+ \ \Longleftrightarrow\
+ \liminf_{t\downarrow0}\frac{m_X(\beta,\beta,t)}t>0.
+$$
+
+两个右侧条件均可替换成沿某一列 $t\downarrow0$ 有正磁化。要从这里解出原问题，还需把纵向的严格增益传到各向同性方向。
+
+* [弱易轴有序](work/disorder/axis.md)从二点不可和出发。在振幅与符号 FK 图的联合律上先读端点再读边，用单点平方响应支付两类揭示代价。对 $N\ge4$ 的同一推导需要横向配分关于半径的格条件。
+* [可和区稳定性](work/disorder/stable.md)给任意 $N$ 的逆方向。若 $\beta\notin\mathcal D_N$，所有小的实易轴扰动下均有全分量复场的统一无零邻域及指数关联界。允许非均匀耦合，实参数仍需满足文中的锥约束。
+* [纵横逐键比较](work/axis/comparison.md)在 $N=2,3$ 给出 $J\ge K>0,u\ge0$ 时纵向单项式的正纵向响应和负横向响应。两者大小均与端点平方响应一致可比。若 $\beta\in\mathcal D_N$，则沿 $J=\beta+t,K=\beta+\kappa t,u=0$，$0\le\kappa<1/(N-1)$，有 $m_X\ge c(1-(N-1)\kappa)t$。
+* [弱轴多点界](work/axis/transverse.md)给任意 $N$。把所有外腿路径从弱轴换到强轴，沿路径插入自环。以最小匹配距离控制任意阶弱轴矩及压强。结合前述结果，在 $\beta\in\mathcal D_N$、$N=2,3$ 时精确确定三条坐标切片去掉交点后的纵向有序与无序两侧。
+* [弱场幂次下界](work/disorder/charge.md)给 $N=3,4$ 且 $\beta\in\mathcal D_N$ 时 $M(h)\ge c h^{5/11}$，将 $M(h)/\sqrt h\to\infty$ 提升为严格幂次。
+* [XY 弱轴](work/xy/weak.md)与[易轴增压](work/xy/tilt.md)给假设中间温带中的可积性和 $m_X(\beta,\beta,u)=o(u^{1/4}/\sqrt{\log(1/u)})$。这个上界与线性下界相容。[平面读数](work/xy/plane.md)给仅在一个格平面加易轴项时的增压二阶系数。
+* [XY 自由薄层](work/xy/slab.md)限制 $\beta<\beta_c$ 时增厚薄层的质量。在 $\beta_\chi<\beta_c$ 的假设下，还要把有限截面的限制与无穷体积的不可和相联系。
+
+**重入。** XY 的有序集已知为一个区间。对一般 $N$ 仍须排除有序分支的有限右端，也不能预设 $\mathcal D_N$ 为区间。
+
+* [部分置换](work/inequality/chain.md)把变温问题放进有相同行和的高斯协方差。相邻系数比沿所需方向的正号已经覆盖一段与矩阵阶数成正比的次数范围，尚未到磁化率对应的末端。[两点差](work/inequality/difference.md)给未归一化系数在全部次数的符号。
+* [横向谱](work/thermal/spectrum.md)与[变温连续模](work/thermal/temperature.md)给每个有序紧区间上的撤场余项。$m_*$ 局部 Hölder 指数可取任意 $\gamma<16/23$，刚度可取任意 $\eta<2/23$。[不变块估计](work/thermal/shell.md)和[零场偏差](work/thermal/bias.md)将两项指数分别提高到任意 $\gamma<8/11$ 和 $\eta<2/11$。常数可能在有序集边界发散。
+
+## XY 的无源记录
+
+[全格净次数](work/record/rigidity.md)给两个目标提供同一份概率表。每条边把角权写成非负 Fourier 系数的平方和，读平方项标号和各点的净次数。记全格律为 $P$，只平移次数。Hellinger 亲和度满足
+
+$$
+         G(x)=\mathsf A(P,P+\delta_0-\delta_x),\qquad
+         m_*=\mathsf A(P,P+\delta_0).
+$$
+
+证明反向时在两份赋值上分别按同一个表出发，作逐次可逆荷移动，再用压强的熵下界。另有[全格条件独立](work/record/conditional.md)。在零磁化点，任一有限集的净次数总和几乎必然由全体标号和集合外次数决定。
+
+[开边判据](work/interface/flow.md)使用 Fejér 平方展开。若在零磁化点的平移不变参考态中，将无源整数流的非零流边全开，零流边以 $I_1(\beta)/I_0(\beta)$ 独立打开，所得图无无穷簇，则任意 Gibbs 态相同。数刚性只说明给定全部其余记录后不能以正概率移动净次数，仍须与组合上不存在移荷通路的条件区分。
+
+## 临界边界
+
+自由盒结果与任意 Gibbs 态的结果分列。此处均可在 $m_*(\beta)=0$ 使用，特别包括 $\beta_*$ 与 $\beta_c$。
+
+* **固定中心。** [投影输运](work/center/metric.md)、[保半径方向更新](work/center/window.md)和[低频曲率](work/center/charge.md)把普通自由立方盒全列收敛的无条件范围从 $N\ge852$ 扩展到 $N\ge568$。结合已有 $N\le4$ 的结论，剩余 $5\le N\le567$。
+* **轴向判据。** [内盒与全格同场比较](work/interface/pin.md)对 $N\ge3$ 只需在一列场强上控制相关体积，并只要求所考察的 Gibbs 态具有特定的轴向非负性。未证所有态均满足该条件。
+* **任意态的约束。** [冻结符号的相对熵](work/interface/cut.md)给无穷远任意割上的必要代价。[平面次数表](work/interface/degree.md)允许任意确定性外自旋。若有异于平移不变参考态的纯态，则次数正的诱导图上几乎必然有任意多条顶点不交的无穷路。后一个结论对 XY 不附加假设，$N\ge3$ 需文中的正场条件。
