@@ -406,6 +406,8 @@ $$
 
 [三、四分量任意单弱端](saturation/weak/pair.md)的普通桥，在另一端为固定磁窗的正支撑内，已有一访和有序二访；同时保留弱桥的任意有界筛选时，[额外普通桥的全时钟](saturation/weak/column.md)仍取参考值。长段纪录上，[真实终点](saturation/weak/visible.md)在内区有正时间的部分至少占一半。[四分量的三访](saturation/weak/order.md)和[三分量的外侧取值](saturation/weak/exposed.md)给[时间切口两侧的壳平均](saturation/weak/cut.md)，其[前侧锥势](saturation/weak/cone.md)保留率为 $O(1/k)$，法向可在整条路径读完后选取。尚缺指数保留率和第二根弱外腿的相对控制。另有[全程标量势的归约](saturation/weak/resolvent.md)及任意 $N\ge3$ 的[宽纪录混色分离矩](saturation/weak/mixed.md)。
 
+[单弱端的全部分量版](arrival/transfer.md)适用于原偶周期图、$\beta_*$ 和 W。对每个固定有限 $N\ge3$，[纵场夹逼一访](arrival/mark.md)和[带横场的同号插入](arrival/passive.md)代替两块正关联。在宽二荷纪录上，以实际端点响应作分母，得到弱桥的一访与有序二访，且任意固定批额外普通桥的全时钟仍取参考值。$p=1+\eta$ 纪录上还有带余项的三访、切口两侧的壳平均和 $O(1/k)$ 的锥势上界。此处只允许原图上任意弱起端，另一端仍由固定磁窗控制。
+
 [跨倍率的单点荷比](saturation/dust/metric.md)使三、四分量在 W 下的一访比 $c_r$ 沿 $p=1+\eta$ 的纪录收敛。若外端在另一宽纪录 $s\ge r$ 的固定环带，[终点的无时间份额](saturation/dust/plateau.md)占比至多 $(1-\lim c_s/c_r)/2$。若 $c_r\to0$，还得到[任意方向的单端局部律](saturation/dust/law.md)和[长桥的两端分离](saturation/dust/split.md)。[一访加权的固定末段](saturation/dust/finite.md)有同一极限，未控制随尺度增大的末段。
 
 [真空圈历史](saturation/loop/README.md)在可积纪录上分出全轴删量的条件矩。若二荷余核为零，逐圈占用组成参考 Poisson 圈汤。给定固定表的圈占用后，末图磁场仍是独立高斯。在牛顿平台上还可读取实际圈的时长、实走像及硬盒命中。这里给出的是极限占用资料，单个二访圈的两向首触面以前另外允许保留完整格点前缀。
