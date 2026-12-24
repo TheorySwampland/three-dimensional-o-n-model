@@ -542,6 +542,8 @@ $$
 
 [两窗流的分流项](replica/route.md)给出异常换窗比趋于无穷时，直达项至多对数增长及分流后余图的相对磁矩。
 
+[真镜面的相对算子界](replica/mirror.md)可对任意固定有限批带荷标记插入普通磁窗。对至多 $k$ 枚正负标签乘积的非负线性组合，单个层窗的反射平方至多乘 $\max(1,4k)$ 倍该窗的方差，不损失原读数的反射质量。
+
 若 $R g_R$ 有正下界，可在 $b_R/g_R\to0$ 时用[端点分布的鞅](replica/terminal.md)和[带一访分母的横向预测](replica/score.md)。对任意固定磁单位剂量，除去整程概率趋零的报告后，带权二阶误差趋零。仍须控制所去报告的贡献。
 
 由[一访矩阵的最大特征值](replica/perron.md)，还得到[整段时间一致的相对预测](replica/uniform.md)。误差上确界的某个固定正幂矩趋零，这个幂可依赖剂量上限，尚不能取一次。
@@ -685,6 +687,8 @@ $$
 各目标[在所有档共用一条切线](cascade/tangent.md)，所以可把斜率限制到任一正测度的小斜率集。由[斜格面的 Markov 性](cascade/markov.md)，只须让[三个方向的转移](cascade/ritt.md)满足 Ritt 估计。这里尚未证明后一个算子条件。
 
 另一种办法先作[两个坐标反射](cascade/leakage.md)，再用[两份原图](cascade/double.md)，只检验[分离报告间的散度](cascade/band.md)。进一步用[稀疏格盒填充](cascade/packing.md)与[三轴逐级反射](cascade/fold.md)，可将三、四分量的快纪录问题降至[一座格盒的局部信息条件](cascade/cube.md)。只需盒内固定剂量的振幅报告与固定比例外壳真自旋的联合律，相对于某份乘积参考律的正对数密度有某个 $p>6$ 的一致矩界。此条件仍待证明。
+
+[每段只比较两个端点](cascade/end.md)可把所需阶数进一步降到 $p>3$。
 
 [两枚无迹张量的联合预测](discovery/tilt/tensor.md)和[一段时钟的对偶估计](discovery/tilt/adjoint.md)给出[振幅点对的时间上界](discovery/tilt/delay.md)。对切向距离 $zR\le t^\theta R$ 的异常对，事先给定任意大 $L$，再把纪录指数选得足够接近一，仍可要求异常放大发生在读到较早一枚点前的最后 $O(t^L R)$ 张面。更远的切向对尚无此限制。
 
