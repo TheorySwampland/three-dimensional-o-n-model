@@ -45,6 +45,7 @@ $$
 * [法向损失与近邻三点](work/erosion/normal.md)给 XY 的 $\beta_c<0.477$，另有[净流与三键累积量](work/erosion/matrix.md)及[高荷局部模板](work/xy/local.md)。
 * [任意荷的倍荷不等式](work/harmonic/double.md)在 $\beta_\chi<\gamma\le\beta_c$ 给 XY 的轴向 $q$ 荷二点 $k_q$ 以 $r^{(5q^2+4)/6}k_q(r)\to\infty$ 的限制，$q$ 为二次幂。另有[弱易轴的四次谐波](work/xy/pair.md)、[定向的等号](work/xy/interval.md)和[互补配置](work/xy/witness.md)。
 * [长管的逐行损失](work/anisotropy/loss.md)将所有 $N\ge3$ 的盒和指数改进到 $\limsup R^{-(27-\sqrt{213})/12}X_R>0$。[温度方向的传播](work/disorder/thermal.md)在任意正紧区间上给 $S=\chi/N\gtrsim\operatorname{dist}(\beta,\mathcal D_N)^{-6/11}$，包括两侧靠近 $\mathcal D_N$ 的情形。另有[一个根的回归](work/anisotropy/root.md)与[两个四元数](work/center/quaternion.md)。
+* [零场一阶响应](work/disorder/mixed.md)允许任意有界矩阵耦合方向。[带背景的移荷](work/disorder/move.md)估计给定半径的圆周磁化率。[中点赋值的平方和](work/xy/square.md)、[实记录的反向变化](work/erosion/bridge.md)及[弱壳](work/erosion/barrier.md)继续约束 XY 的假设温带。[三维次数表反例](work/xy/fan.md)说明有限能量和次二次长度可以在同一张简单图中出现。
 
 **重入。** XY 的有序集已知为一个区间。对一般 $N$ 仍须排除有序分支的有限右端，也不能预设 $\mathcal D_N$ 为区间。
 
@@ -67,6 +68,8 @@ $$
 * [三分量定向图](work/thermal/spinor.md)及[宏观分拆](work/thermal/directed.md)给出与单次自旋相联的两向箭头表示，有[高分量投影版](work/thermal/projection.md)。[无限轨迹](work/thermal/trajectory.md)、[两次返回](work/thermal/return.md)、[局部切开](work/thermal/cut.md)得到[沿途占用](work/thermal/clock.md)与[容量](work/thermal/capacity.md)。
 * [单点不同轨迹数](work/thermal/hit.md)及[逼近端点的取根律](work/thermal/palm.md)给出[点时间微分](work/thermal/pore.md)和[逐箭生成式](work/thermal/arrow.md)。[逐边插入](work/thermal/ribbon.md)把三分量定向图的权写成带状图的回路数和亏格。
 * **一般图的一致高温区。** 存在绝对常数 $c>0$，任意有限零场铁磁图满足 $\max_i\sum_j J_{ij}\le cN$ 时，任意两点积的协方差非负。把两条不同非自环测量键加到正边图上，严格性等价于有经过两者的简单圈。[最短共同圈](work/inequality/gate.md)与[反序区间的换路](work/inequality/splice.md)处理任意长的圈和交错障碍，[收敛](work/inequality/uniform.md)与[累积量](work/inequality/cumulant.md)给出常数范围。尚未覆盖三维临界温度。
+* [谱范数版](work/inequality/spectral.md)将该小耦合条件放宽为 $\|J\|_{2\to2}\le cN$。在行和条件下，[任意多小场](work/inequality/magnetic.md)和[任意齐次同向场](work/inequality/field.md)给出沿场磁化的逐键单调性。
+* [能量恒等式](work/thermal/dissipation.md)和[开链的方向响应](work/thermal/contact.md)保留了真实温度导数中的正项。[方向律的一阶近似](work/thermal/tangent.md)可在无磁化发散点留下[局部一致的线性泛函](work/thermal/linear.md)。[两份高温图](work/thermal/urn.md)给逐个位置的颜色换接权。
 
 ## 大分量
 
@@ -80,7 +83,7 @@ $$
     \sup_{\lambda\in\partial\{m_*>0\}}|\lambda-(NG_0-\sigma)|
                                   \le C_\epsilon N^{-1/2+\epsilon}.
 $$
-特别是 $\beta_c-\beta_*\lesssim_\epsilon N^{-1/2+\epsilon}$。尚未排除固定 $N$ 下窗口内有多个阈值。
+[越过原有指数](work/large/beyond.md)进一步把上式右端改为 $C N^{-1/2-\eta}$，其中 $\eta>0$ 是绝对常数。特别是 $\beta_c-\beta_*\lesssim N^{-1/2-\eta}$。目前给出的 $\eta=10^{-13}$ 只说明方法可以越过这个指数。尚未排除固定 $N$ 下窗口内有多个阈值。
 
 取任意固定 $\alpha>0$，$N^{-1/2+\alpha}\le t\le C$。在 $\beta=NG_0-\sigma-t$，无限格点磁化率 $\chi\sim N^2/[G_0(4\pi t)^2]$，轴向指数衰减率 $\tau\sim4\pi t/N$。在 $\beta=NG_0-\sigma+t$，$\beta m_*^2\sim t$。若 $\beta\ge\beta_*$ 后再出现可和点，必须有 $\chi\gtrsim_\epsilon N^{3-\epsilon}$ 和 $\tau\lesssim_\epsilon N^{-3/2+\epsilon}$。以下 $\lesssim_*$ 允许乘固定的 $\log(2N)$ 幂。
 
@@ -90,6 +93,7 @@ $$
 * [光滑远端方程](work/large/smooth.md)和[可和侧定标](work/large/scale.md)不要求发散。[双窗口测试](work/large/weak.md)、[反射抵消](work/large/reflect.md)和[零频定标](work/large/width.md)先至 $N^{-3/20}$。[局部化](work/large/outer.md)及[两圈内部估计](work/large/inner.md)给出[四分之一次幂界](work/large/quarter.md)。[局部修正](work/large/site.md)、[离开原点的响应](work/large/off.md)与[移动内测试](work/large/move.md)将相对误差再压到 $O_*(N^{-8/5})$，也允许有序点，得到[两侧空间二点估计](work/large/bulk.md)。[连续插边](work/large/star.md)、[两个宽窗](work/large/broad.md)和[中间半径](work/large/radius.md)再至 $O_*(N^{-5/3})$。
 
 * 在[三分之一次幂](work/large/third.md)以后，[未归一的两端](work/large/joint.md)和[局部常数相消](work/large/local.md)给局部误差一个额外的距离倒数。[偏移星](work/large/offset.md)、[宽窄两窗](work/large/nested.md)和[反射差的卷积](work/large/extend.md)得到[八分之三窗口](work/large/eighth.md)。最后[归纳输入](work/large/induct.md)、[窄内窗](work/large/tight.md)、[宽内窗](work/large/loose.md)及[归纳闭合](work/large/propagate.md)把测试半径推进到 $N^\lambda$，允许任意固定 $\lambda<1$。
+* 在零磁化发散点，[加宽近区](work/large/reach.md)和[活动窗扣除截距](work/large/gain.md)先处理有标签的平移。[宽插入窗](work/large/cluster.md)、[小插入窗](work/large/disperse.md)与[固定标签](work/large/short.md)提供三个尺度的估计。另用[真实参考边](work/large/reference.md)消去共同局部项，再作[双窗](work/large/excess.md)及[远端比较](work/large/surpass.md)，可达半径 $N^{1+\gamma}$，$\gamma>0$。回到原点还需[平方根半径上的环带估计](work/large/annulus.md)。
 
 **温度响应。** 令 $S_a(z)$ 为每条邻边分半后，位置 $z$ 对 $\log g(a)$ 的对数热响应。不可和点不用分母下限，见[远源范围](work/large/length.md)。[单端正号](work/large/sign.md)用到任意小于一次幂的半径，有序点允许 $a\to\infty$ 读出 $\beta m_*'/m_*$ 的绝对可和分解。[普通边的宽平均](work/large/ordinary.md)、[格点平方](work/large/square.md)与[三点恢复](work/large/triangle.md)给出
 $$
@@ -144,6 +148,7 @@ $$
 * **一个平移周期。** [局部化学势](work/rod/box.md)和[连通集的角曲率](work/rod/path.md)给出[单周期唯一性](work/rod/line.md)。所有 $N$ 的零场有限铁磁图可逼近态，只要在某个非零格向量平移下不变就等于参考态。也允许在外部沿 $N-2$ 个轴加任意实场，另一轴加非负场。更一般地，任意连通 $n$ 点集上，局部偏差超过固定正数的位置数一致为 $o(n)$。这还允许孤立偏差，且没有去掉可逼近性条件。
 * [外部保留一根符号轴](work/interface/free-axis.md)已能得到上述单周期结论，覆盖同一闭半球内的任意外自旋。对**任意**单周期 Gibbs 态 $\eta$ 和每个固定轴，两个相反符号无穷 FK 簇共存的概率等于 $\|\eta-\pi\|_{\rm TV}$。[全自旋熵](work/center/whole.md)与[超平面密度](work/interface/screen.md)还给一轴外图在连通 $n$ 点集上的相对熵 $o(n)$。
 * [连通集上的指数偏差](work/interface/sample.md)允许一轴外图和逐点不同的全自旋局部测试。由此对任意外界得到[异号作用下界](work/interface/signal.md)、[多臂](work/interface/arms.md)及[变轴截口](work/interface/turn.md)必要条件。
+* [穿出簇的指数矩](work/interface/crossing.md)与[单色冲突](work/interface/quadrant.md)把 XY 的一项困难缩至两色同时有正负号时的配分代价。在端点具有共同振幅时已有常数比较。[条件横向谱](work/center/coarse.md)另处理易平面压强估计中的高磁化部分。
 * **轴向判据。** [内盒与全格同场比较](work/interface/pin.md)对 $N\ge3$ 只需在一列场强上控制相关体积，并只要求所考察的 Gibbs 态具有特定的轴向非负性。未证所有态均满足该条件。
 * **任意态的约束。** [冻结符号的相对熵](work/interface/cut.md)给无穷远任意割上的必要代价。[平面次数表](work/interface/degree.md)允许任意确定性外自旋。若有异于平移不变参考态的纯态，则次数正的诱导图上几乎必然有任意多条顶点不交的无穷路。后一个结论对 XY 不附加假设，$N\ge3$ 需文中的正场条件。
 * **自由长短柱。** [合并记录](work/center/merge.md)与[圈抽样](work/center/loop.md)表明某些少量信息已足以辨别两柱。[边次数](work/center/occupation.md)给出条件图，[径向原函数](work/center/primitive.md)与[高斯边观测](work/center/edge.md)允许五分量只读一轴的带噪信号。尚缺相应的熵上界。
