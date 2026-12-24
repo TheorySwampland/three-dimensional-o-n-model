@@ -418,6 +418,8 @@ $$
 
 [弱桥后重抽的张量矩](arrival/integral.md)在可积纪录和零余核下也已恢复。因此在牛顿平台，[弱端全程与切口两侧的时间势](arrival/clock.md)有全部固定阶和 Laplace 变换公式。尚留一份无时间的终点质量，不能以一访直接代替真实终点。
 
+对 $s/r\to\infty$ 的两个牛顿尺度，若 $s g_s/(r g_r)\to1$，则[给定内盒的真实远端预测](arrival/flux.md)在二阶范数中收敛到平衡势。若只有内尺度取可积牛顿纪录，外尺度取宽纪录，则在 W 下，[一远一近的弱桥](arrival/hard.md)给出无限布朗占用与零时间的混合，锥势估计在扣除零时间后达到 $O_\xi(2^{-(1-\xi)k})$。当一访比 $c_s/c_r\to1$、$\liminf s g_s/(r g_r)>0$ 时，真实命中概率也已恢复。
+
 [跨倍率的单点荷比](saturation/dust/metric.md)使三、四分量在 W 下的一访比 $c_r$ 沿 $p=1+\eta$ 的纪录收敛。若外端在另一宽纪录 $s\ge r$ 的固定环带，[终点的无时间份额](saturation/dust/plateau.md)占比至多 $(1-\lim c_s/c_r)/2$。若 $c_r\to0$，还得到[任意方向的单端局部律](saturation/dust/law.md)和[长桥的两端分离](saturation/dust/split.md)。[一访加权的固定末段](saturation/dust/finite.md)有同一极限，未控制随尺度增大的末段。
 
 [真空圈历史](saturation/loop/README.md)在可积纪录上分出全轴删量的条件矩。若二荷余核为零，逐圈占用组成参考 Poisson 圈汤。给定固定表的圈占用后，末图磁场仍是独立高斯。在牛顿平台上还可读取实际圈的时长、实走像及硬盒命中。这里给出的是极限占用资料，单个二访圈的两向首触面以前另外允许保留完整格点前缀。
