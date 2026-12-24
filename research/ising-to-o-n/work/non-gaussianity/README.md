@@ -848,6 +848,8 @@ $$
 
 [向量长度的负矩](cascade/radius.md)适用每个 $0<\delta<(N-1)/2$。[共用终窗的普通桥](cascade/remaining.md)可保留这一范围和只依赖桥数的余图方差下界。同窗有[精确的 Beta 乘子](cascade/beta.md)，[任意固定条桥与任意探针](cascade/inverse.md)的未归一界只收各桥端的标准差乘积。
 
+在同窗端，或各端共有一个正下包络时，[余图上留空一轴的反向比较](cascade/reverse.md)使这份记录在两边互相绝对连续，两个方向的密度有统一的大于一次的矩。允许再读同一报告通道及据其选择停时。
+
 [两枚无迹张量的联合预测](discovery/tilt/tensor.md)和[一段时钟的对偶估计](discovery/tilt/adjoint.md)给出[振幅点对的时间上界](discovery/tilt/delay.md)。对切向距离 $zR\le t^\theta R$ 的异常对，事先给定任意大 $L$，再把纪录指数选得足够接近一，仍可要求异常放大发生在读到较早一枚点前的最后 $O(t^L R)$ 张面。更远的切向对尚无此限制。
 
 [自适应精度](discovery/budget.md)按线性读数的后验方差分配，给出所有函数的方差控制。在 W 下，[平衡大场的分割](discovery/split.md)须由[极多候选](discovery/selection.md)中选择，零场可同时分开[两块磁矩](discovery/table.md)。对同一份信号[独立重复](discovery/parallel.md)对数多次，联合报告须恢复固定正的信息量，单份最大相关平方之和却趋零。未排除这一现象。
