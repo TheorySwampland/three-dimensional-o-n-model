@@ -428,6 +428,8 @@ $$
 
 [多枚同号远腿](arrival/remote.md)在内尺度点与窗的上界中能各付实际远端单位。两端都是牛顿平台、$s g_s/(r g_r)\to1$ 及 $c_s/c_r\to1$ 时，[两个远点的无迹测度](arrival/project.md)在内盒也容许点分裂。[两条跨尺度桥的相对质量](arrival/square.md)由此取等，内端按窗平均，外点在 $s$ 尺度互离。尚不以这个证明处理同一外点。
 
+在同样的可积牛顿两尺度、两振幅比均趋一时，[接入桥拼接](arrival/join.md)和[双远端的混合矩](arrival/mixed.md)给出[命中内盒的完整占用](arrival/capacity.md)。按两个实际远端响应的乘积定标，命中内盒的质量趋于容量，盒内占用来自平衡测度启动的无限布朗运动，独立于重新抽取的余图磁场。[一处真实切口](arrival/switch.md)的两侧占用来自两份独立的无限布朗运动，同窗可直接使用，异窗用方向平均。
+
 [跨倍率的单点荷比](saturation/dust/metric.md)使三、四分量在 W 下的一访比 $c_r$ 沿 $p=1+\eta$ 的纪录收敛。若外端在另一宽纪录 $s\ge r$ 的固定环带，[终点的无时间份额](saturation/dust/plateau.md)占比至多 $(1-\lim c_s/c_r)/2$。若 $c_r\to0$，还得到[任意方向的单端局部律](saturation/dust/law.md)和[长桥的两端分离](saturation/dust/split.md)。[一访加权的固定末段](saturation/dust/finite.md)有同一极限，未控制随尺度增大的末段。
 
 [真空圈历史](saturation/loop/README.md)在可积纪录上分出全轴删量的条件矩。若二荷余核为零，逐圈占用组成参考 Poisson 圈汤。给定固定表的圈占用后，末图磁场仍是独立高斯。在牛顿平台上还可读取实际圈的时长、实走像及硬盒命中。这里给出的是极限占用资料，单个二访圈的两向首触面以前另外允许保留完整格点前缀。
