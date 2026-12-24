@@ -618,6 +618,8 @@ $$
 
 在同一份逐面报告上，[一根普通腿](discovery/tilt/leg.md)直至读完自己的面，按 $\sqrt{g_R}$ 缩放后的后验变化在所有位置与时刻一致为 $O_{L^p}(\sqrt\tau)$，还有空间 Hölder 界。[两枚普通点](discovery/tilt/product.md)控制切向分离的普通二点和横向四点。因此在[剩余切向带](discovery/tilt/ratio.md)，至少一份振幅协方差必须超过同一后验普通二点平方和的 $K(b_R/g_R)^2 t^{-1/5}$ 倍，$K$ 可以任意固定。这里 $t$ 是法向间距除以盒径，同面取 $1/R$。
 
+改成[两个坐标递归分块](cascade/corner.md)，另一个坐标整柱同时读，能把三、四分量快纪录的非高斯性归约为[无报告原图上一个固定差分的预测](cascade/difference.md)。若给定 $\{x_1\le-d\}\cup\{x_2\le-d\}$ 的真自旋，原点无迹二次场的两次格点 Laplace 的二阶预测范数只须受 $C d^{-4}$ 乘边长 $d$ 的二荷平均单位控制。对单个半空间成立，对并集尚缺证明。
+
 [两枚无迹张量的联合预测](discovery/tilt/tensor.md)和[一段时钟的对偶估计](discovery/tilt/adjoint.md)给出[振幅点对的时间上界](discovery/tilt/delay.md)。对切向距离 $zR\le t^\theta R$ 的异常对，事先给定任意大 $L$，再把纪录指数选得足够接近一，仍可要求异常放大发生在读到较早一枚点前的最后 $O(t^L R)$ 张面。更远的切向对尚无此限制。
 
 [自适应精度](discovery/budget.md)按线性读数的后验方差分配，给出所有函数的方差控制。在 W 下，[平衡大场的分割](discovery/split.md)须由[极多候选](discovery/selection.md)中选择，零场可同时分开[两块磁矩](discovery/table.md)。对同一份信号[独立重复](discovery/parallel.md)对数多次，联合报告须恢复固定正的信息量，单份最大相关平方之和却趋零。未排除这一现象。
