@@ -706,6 +706,8 @@ $$
 
 [每段只比较两个端点](cascade/end.md)可把所需阶数进一步降到 $p>3$。 对[多重壳的路径](cascade/link.md)，只需每一步的条件相对熵在外壳的自然分布下有 $p>3$ 的矩，尚未建立一致矩界。
 
+另有[周期条带的 Schur 估计](cascade/thermal.md)。在热迹上界的假设下，两座可分离的真自旋盒相对某乘积参考有严格大于一的密度矩。[逐次折叠一份原图](cascade/face.md)所需的是一座有限盒对无限整层的相应估计，热迹条件及这个推论仍待处理。
+
 [两枚无迹张量的联合预测](discovery/tilt/tensor.md)和[一段时钟的对偶估计](discovery/tilt/adjoint.md)给出[振幅点对的时间上界](discovery/tilt/delay.md)。对切向距离 $zR\le t^\theta R$ 的异常对，事先给定任意大 $L$，再把纪录指数选得足够接近一，仍可要求异常放大发生在读到较早一枚点前的最后 $O(t^L R)$ 张面。更远的切向对尚无此限制。
 
 [自适应精度](discovery/budget.md)按线性读数的后验方差分配，给出所有函数的方差控制。在 W 下，[平衡大场的分割](discovery/split.md)须由[极多候选](discovery/selection.md)中选择，零场可同时分开[两块磁矩](discovery/table.md)。对同一份信号[独立重复](discovery/parallel.md)对数多次，联合报告须恢复固定正的信息量，单份最大相关平方之和却趋零。未排除这一现象。
