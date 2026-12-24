@@ -460,6 +460,10 @@ $$
 
 当 $c_s/c_r\to0$ 时，[一窗二荷加真点二荷](radiallaw/joint.md)仍可共同作分母，而且比 $c_s W_w^2$ 小。在整段普通磁振幅相合时，可取[两荷响应极大](radiallaw/extreme.md)的一处尺度研究接入与直返的比值。
 
+现在可去掉接入质量是否比直返大得多的分支。在 W、$r\ll s$ 为可积二荷牛顿纪录、$sg_s/(rg_r)\to1$ 时，[内窗向真外点接入](radiallaw/bound.md)有 $\langle z_{p_r}^2\bar z_w^2\rangle\asymp b_s^2/b_r$。若上界失败，[多枚同号真点](radiallaw/pick.md)、[两臂一访](radiallaw/linear.md)、[二访及余图](radiallaw/second.md)和[最后标记](radiallaw/last.md)推出一组[有序响应](radiallaw/ordered.md)，与三个分离的二荷标记矛盾。
+
+进而对 $r\le t\le\epsilon_0 s$、中心相距 $s$ 量级的[两头小窗](radiallaw/window.md)，有 $\langle z_{p_r}^2\bar z_{f_t}^2\rangle\asymp b_s^2/(b_r b_t)$，两窗分别按自身普通磁方差的单位取值。这里容许 $c_s/c_r\to0$，还不能确定[直返与接入的精确比例](radiallaw/finite.md)。
+
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
 ## 大纵场下的实际时间
