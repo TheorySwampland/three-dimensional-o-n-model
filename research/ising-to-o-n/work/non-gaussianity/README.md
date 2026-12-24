@@ -98,6 +98,8 @@
 
 任意固定条数的同窗桥可在同一末图上[按子集归还](cascade/incidence.md)。在上述磁极点图列，[各条桥的时长](cascade/dirichlet.md)独立趋于 $\chi^2_2$，还能按给定一块振幅后的比例律分解。对一条桥，按[接触时刻](cascade/contactset.md)看所接入团簇的磁质量，非空接触集是有限 Poisson 点集的正混合。
 
+四分量的[同平面标记与跨平面标记](plateau/rotate.md)由两张非负表给出输运。对任意根据振幅挑选的区域，磁极点给出[三种占比](plateau/portion.md)，并有[输运表的总变差逼近](skew/variation.md)。暂未证明这些占比相等。
+
 另有两类限制。把[两份负势的压力比较](arrival/weiss.md)用于一般铁磁图会遇到临界完全图反例。三、四分量的[弱铁磁增边](arrival/dilute.md)可以配负振幅作用并保持格条件，但逐图使用协方差时，均值的变化抵消了预期的二阶增益。
 
 [两次按下降量计数](summable/record.md)给出三、四分量里**无条件**的 $Rg_R\lesssim(\log\log R)^{-\epsilon}$，也给出盒和的同样改善。第一个计数把不满足宽纪录的次数控制在 $O(1+\log(M_0/M_J))$，第二个把纪录指数降到任意给定的大于一的数。
