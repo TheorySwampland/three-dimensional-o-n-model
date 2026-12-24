@@ -40,7 +40,8 @@ $$
 * [磁化起点的严格幂](work/xy/endpoint.md)将三维 XY 的 $G(x)\le C\langle x\rangle^{-p}$、某个 $p>1$ 从 $\beta_\chi$ 推到 $\beta_c$，即使两点不同。对任意 $b<\beta_c$，在 $0<\beta\le b$ 有 $M(h)\le C_b h^{p/(p+4)}$，加单点易轴 $u$ 时 $m_X\le C_b u^{p/4}$。另有[三次以上谐波增压的二阶系数](work/xy/law.md)及[三份实分量的四阶符号](work/xy/product.md)。
 * [条件定向的自对偶分解](work/xy/dual.md)与[共同拆点](work/xy/slot.md)研究温度响应所用的无向总重数。[闭迹及双流](work/erosion/README.md)给假设中间温带内两温度样本在独立删边后的簇大小限制，以及[实际开迹与单位流的分离](work/erosion/route.md)、[删点代价](work/erosion/price.md)。
 
-* [两转动平面](work/disorder/stiff.md)给 $N=3,4$ 在任一 $\mathcal D_N$ 内的点上 $\limsup X_R/R^{(\sqrt{369}-15)/4}>0$，$X_R$ 为半径 $R$ 立方盒上的二点和。[长管](work/disorder/tube.md)给任意 $N\ge3$ 的 $\limsup X_R/R^{1.01}=\infty$。全尺度上[逐路消去常量](work/disorder/slice.md)与[横向行重叠](work/disorder/overlap.md)给 $X_R\gtrsim R\sqrt{\log R/\log\log R}$，$N=3,4$ 时还可去掉 $\log\log R$。
+* [两转动平面](work/disorder/stiff.md)给 $N=3,4$ 在任一 $\mathcal D_N$ 内的点上 $\limsup X_R/R^{(\sqrt{369}-15)/4}>0$，$X_R$ 为半径 $R$ 立方盒上的二点和。[长管](work/disorder/tube.md)给任意 $N\ge3$ 的 $\limsup X_R/R^{1.01}=\infty$。全尺度上[逐路消去常量](work/disorder/slice.md)与[横向行重叠](work/disorder/overlap.md)给 $X_R\gtrsim R\sqrt{\log R/\log\log R}$，$N=3,4$ 时还可去掉 $\log\log R$。 [轴向纪录](work/disorder/crest.md)把一般 $N\ge3$ 的上极限下界改为 $\limsup R^{(11+\sqrt{23})/8}g(R e_1)>0$。[可和处的长度](work/disorder/extent.md)给正场或零场下横向二次矩长度 $\xi_2\lesssim S_h/\sqrt{\log(2+S_h)}$，其中 $S_h$ 是横向单轴二点的总和。
+* [单流独立抽取](work/xy/half.md)、[随机拆分](work/xy/coin.md)及[单源中点律](work/xy/split.md)用一份物理流的记录。另有[单流偶荷开图](work/erosion/even.md)和[能量方差的下降](work/erosion/entropy.md)。
 * [法向损失与近邻三点](work/erosion/normal.md)给 XY 的 $\beta_c<0.477$，另有[净流与三键累积量](work/erosion/matrix.md)及[高荷局部模板](work/xy/local.md)。
 * [任意荷的倍荷不等式](work/harmonic/double.md)在 $\beta_\chi<\gamma\le\beta_c$ 给 XY 的轴向 $q$ 荷二点 $k_q$ 以 $r^{(5q^2+4)/6}k_q(r)\to\infty$ 的限制，$q$ 为二次幂。另有[弱易轴的四次谐波](work/xy/pair.md)、[定向的等号](work/xy/interval.md)和[互补配置](work/xy/witness.md)。
 
@@ -62,6 +63,7 @@ $$
 * [简单圈分解](work/inequality/circuit.md)给有限多重图的系数正首项。[自避路](work/inequality/polygon.md)将每条路的修正写成同一随机图上的无边概率，其中每对顶点的连边概率恰为二次球谐。
 * [任意有限图的二次球谐](work/inequality/harmonic.md)给 $g^2\le (2\sqrt q+(N-2)q)/N$，$g,q$ 为一次和二次带状球谐的均值。特别 $q\ge g^4$。另有[直接边的谐波比](work/anisotropy/direct.md)及[四点交叉段](work/inequality/corner.md)。
 * [擦圈后的禁配概率](work/inequality/erase.md)、[一个子格的度数表](work/thermal/side.md)和[稀疏随机点集](work/thermal/seed.md)给宏观圈的条件分拆及有限点抽样的极限。另见[弥散抽样](work/thermal/spread.md)和[稠密点集](work/thermal/dense.md)。
+* [三分量定向图](work/thermal/spinor.md)及[宏观分拆](work/thermal/directed.md)给出与单次自旋相联的两向箭头表示，有[高分量投影版](work/thermal/projection.md)。[无限轨迹](work/thermal/trajectory.md)、[两次返回](work/thermal/return.md)、[局部切开](work/thermal/cut.md)得到[沿途占用](work/thermal/clock.md)与[容量](work/thermal/capacity.md)。
 
 ## 大分量
 
@@ -85,6 +87,13 @@ $$
 * [光滑远端方程](work/large/smooth.md)和[可和侧定标](work/large/scale.md)不要求发散。[双窗口测试](work/large/weak.md)、[反射抵消](work/large/reflect.md)和[零频定标](work/large/width.md)先至 $N^{-3/20}$。[局部化](work/large/outer.md)及[两圈内部估计](work/large/inner.md)给出[四分之一次幂界](work/large/quarter.md)。[局部修正](work/large/site.md)、[离开原点的响应](work/large/off.md)与[移动内测试](work/large/move.md)将相对误差再压到 $O_*(N^{-8/5})$，也允许有序点，得到[两侧空间二点估计](work/large/bulk.md)。[连续插边](work/large/star.md)、[两个宽窗](work/large/broad.md)和[中间半径](work/large/radius.md)再至 $O_*(N^{-5/3})$。
 
 * 在[三分之一次幂](work/large/third.md)以后，[未归一的两端](work/large/joint.md)和[局部常数相消](work/large/local.md)给局部误差一个额外的距离倒数。[偏移星](work/large/offset.md)、[宽窄两窗](work/large/nested.md)和[反射差的卷积](work/large/extend.md)得到[八分之三窗口](work/large/eighth.md)。最后[归纳输入](work/large/induct.md)、[窄内窗](work/large/tight.md)、[宽内窗](work/large/loose.md)及[归纳闭合](work/large/propagate.md)把测试半径推进到 $N^\lambda$，允许任意固定 $\lambda<1$。
+
+**温度响应。** 令 $S_a(z)$ 为每条邻边分半后，位置 $z$ 对 $\log g(a)$ 的对数热响应。不可和点不用分母下限，见[远源范围](work/large/length.md)。[单端正号](work/large/sign.md)用到任意小于一次幂的半径，有序点允许 $a\to\infty$ 读出 $\beta m_*'/m_*$ 的绝对可和分解。[普通边的宽平均](work/large/ordinary.md)、[格点平方](work/large/square.md)与[三点恢复](work/large/triangle.md)给出
+$$
+ S_a(z)\asymp\frac{|a|^2}{(1+|z|)^2(1+|z-a|)^2}>0
+ \quad\big(1+\min(|z|,|z-a|)\le N^{-\epsilon}\min(N,N^{1/6}|a|^{5/6})\big).
+$$
+对 $1\ll |a|\le N^{1-\eta}$ 且 $0<\epsilon<\eta/6$，此区域的和为 $(4\pi\beta/N+o(1))|a|$，尚缺外部的符号和大小。原有近端正号区域只到 $N^{1/8}$ 附带对数因子。
 
 **任意边界。** 固定 $|\beta-NG_0|\le C_0$，包括所有候选阈值。写 $M_N=\sqrt N/\log^4(2N)$，$r=\min(R,M_N)$。[拼合小盒](work/large/patch.md)及[连续格林核唯一性](work/large/liouville.md)给半径 $R$ 盒中[任意外自旋的内点估计](work/large/limit.md)，
 $$
@@ -122,7 +131,8 @@ $$
 
 自由盒结果与任意 Gibbs 态的结果分列。此处均可在 $m_*(\beta)=0$ 使用，特别包括 $\beta_*$ 与 $\beta_c$。
 
-* **固定中心。** [易平面增压](work/center/easy.md)结合[两平面交换](work/center/exchange.md)把普通自由立方盒全列收敛扩到 $N\ge16$。结合已有 $N\le4$ 的结论，剩余 $5\le N\le15$。推导要用[两点二次谐波](work/center/product.md)和[逐点撤去记录](work/center/leave.md)。前期[投影输运](work/center/metric.md)、[保半径方向更新](work/center/window.md)结合[部分记录](work/center/sparse.md)、[揭示估计](work/center/reveal.md)、[磁化幂界](work/center/thinning.md)和[低频曲率](work/center/charge.md)，将 $N\ge852$ 扩至 $N\ge374$。另有[条件角增压的导数](work/center/score.md)。
+* [稀疏点集的输运](work/interface/code.md)与[局部收敛和熵密度](work/interface/local.md)及[三、四分量版](work/interface/block.md)可用于不连通的点集。XY 若有异态，则每个单一谐波的全体点位联合律在任意有限窗外都能区分它，见[对称化识别](work/erosion/projection.md)。另有[局部正交向量](work/interface/score.md)。
+* **固定中心。** [易平面增压](work/center/easy.md)结合[两平面交换](work/center/exchange.md)把普通自由立方盒全列收敛扩到 $N\ge16$，[二值探针](work/center/probe.md)和[平方根信息界](work/center/precision.md)再至 $N\ge14$。结合已有 $N\le4$ 的结论，剩余 $5\le N\le13$。推导要用[两点二次谐波](work/center/product.md)和[逐点撤去记录](work/center/leave.md)。前期[投影输运](work/center/metric.md)、[保半径方向更新](work/center/window.md)结合[部分记录](work/center/sparse.md)、[揭示估计](work/center/reveal.md)、[磁化幂界](work/center/thinning.md)和[低频曲率](work/center/charge.md)，将 $N\ge852$ 扩至 $N\ge374$。另有[条件角增压的导数](work/center/score.md)。
 * [普通链的谱条件](work/radial/potential.md)给不同 XY Gibbs 态的两份径向配分比所必需的放大程度。对任意 $N$，[高斯分离层](work/interface/fisher.md)与[正交子空间](work/interface/matrix.md)用相对 Fisher 信息描述非唯一所需的熵变化。
 * [锥内外场](work/inequality/wedge.md)在 $N=3,4$ 时允许外自旋在共同三维空间内，并落入两根一致不共线的轴给出的闭半球之交，得到固定窗总变差收敛。XY 任意角还有[壳层熵](work/interface/layer.md)和[异号截口](work/interface/door.md)的必要条件。
 * **一个平移周期。** [局部化学势](work/rod/box.md)和[连通集的角曲率](work/rod/path.md)给出[单周期唯一性](work/rod/line.md)。所有 $N$ 的零场有限铁磁图可逼近态，只要在某个非零格向量平移下不变就等于参考态。也允许在外部沿 $N-2$ 个轴加任意实场，另一轴加非负场。更一般地，任意连通 $n$ 点集上，局部偏差超过固定正数的位置数一致为 $o(n)$。这还允许孤立偏差，且没有去掉可逼近性条件。
