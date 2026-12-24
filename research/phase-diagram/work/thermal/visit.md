@@ -14,7 +14,7 @@ $$
        \qquad}                                                       \tag{1}
 $$
 
-没有假设有序或磁化下界。[按条件磁化连通分量平均 (1)](../../../ising-to-o-n/work/uniform-phase-diagram/arm/component.md#结论)给出的幂次是 $1/81011$，同时覆盖较一般的观测。本页针对平方改用开链。两次访问之间的一段改成 $Z$ 路，再接上两枚 $Y$ 标签之间的路，得到一条回到起点的横向标记路。因此能用[标记路的长度尾 (1)](../../../ising-to-o-n/work/uniform-phase-diagram/arm/visit.md#结论)。下一页给[不要求有序的变温估计](edge.md)。
+没有假设有序或磁化下界。[按条件磁化连通分量平均 (1)](../../../ising-to-o-n/work/uniform-phase-diagram/arm/component.md#结论)给出的幂次是 $1/81011$，同时覆盖较一般的观测。对确定的平方测试，原单元[横向共同转动](../../../ising-to-o-n/work/uniform-phase-diagram/arm/rotation.md#结论)结合[平方和 (3)](../../../ising-to-o-n/work/uniform-phase-diagram/ordering/bubble.md#一正场周期图上的横向平方和)还给出更大的幂次 $1/18$。本页改用开链，可进一步处理[整张半径表上的非局部读数](radius.md#一次输运)。两次访问之间的一段改成 $Z$ 路，再接上两枚 $Y$ 标签之间的路，得到一条回到起点的横向标记路。因此能用[标记路的长度尾 (1)](../../../ising-to-o-n/work/uniform-phase-diagram/arm/visit.md#结论)。下一页给[不要求有序的变温估计](edge.md)。
 
 ## 条件圆周与每一次访问
 

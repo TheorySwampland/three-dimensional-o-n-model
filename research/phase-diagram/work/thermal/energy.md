@@ -13,7 +13,7 @@ $$
                \quad}                                                \tag{1}
 $$
 
-这里不要求零场磁化下界。此前可用 $CM_\beta(h)/h$，见[能量协方差 (4)](../../../ising-to-o-n/work/os/vector/energy.md#热力学支撑函数)。在 [有序紧集内部](../../../ising-to-o-n/work/uniform-phase-diagram/ordered/invariant.md)已有常数上界。新估计允许逼近任意相界。
+这里不要求零场磁化下界。原单元的[高斯长度变量法 (1)](../../../ising-to-o-n/work/uniform-phase-diagram/arm/thermal.md#结论)已在全温区给出更强的 $Ch^{-2/3}$，相应的零场能量温度指数为 $1/5$，[零磁化点的变温指数](../../../ising-to-o-n/work/uniform-phase-diagram/ordering/bubble.md#结论)为 $3/314$。在[有序紧集内部](../../../ising-to-o-n/work/uniform-phase-diagram/ordered/invariant.md)已有常数上界。此处记录另一种证明，其中单轴近邻估计也用于[可见边减弱](bond.md#减弱可见坐标的边强)。
 
 核心是从单轴横向投影的条件密度恢复每点星形能量的均值。只需次数对数增长的多项式，且在 $[-1,1]$ 上只损失次数的固定幂。横向投影始终留出两根隐轴。
 
