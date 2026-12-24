@@ -412,6 +412,8 @@ $$
 
 利用[纵源极点的总留数](arrival/pole.md)和[真实终点的壳平均](arrival/third.md)，在同一 $p=1+\eta$ 纪录上，终点测试紧支于大窗的正内区时，$N\ge4$ 的有序三访也已取等。$N=3$ 时的误差对三个标记完全对称，在互离位置作为真实终点的有号测度有局部有界密度。
 
+用[混色平滑矩](arrival/smooth.md)和[缩小平滑半径](arrival/point.md)得到任意固定阶混色物理矩的逐位置控制，再作[正交磁腿消去](arrival/general.md)，[任意弱端的有序时间](arrival/order.md)已推到全部 $n<N$ 阶。$n=N$ 时每个排列只差同一个完全对称项。因此该阶对次序求和为零的测试仍取等，未归一总量仍需确定。
+
 [跨倍率的单点荷比](saturation/dust/metric.md)使三、四分量在 W 下的一访比 $c_r$ 沿 $p=1+\eta$ 的纪录收敛。若外端在另一宽纪录 $s\ge r$ 的固定环带，[终点的无时间份额](saturation/dust/plateau.md)占比至多 $(1-\lim c_s/c_r)/2$。若 $c_r\to0$，还得到[任意方向的单端局部律](saturation/dust/law.md)和[长桥的两端分离](saturation/dust/split.md)。[一访加权的固定末段](saturation/dust/finite.md)有同一极限，未控制随尺度增大的末段。
 
 [真空圈历史](saturation/loop/README.md)在可积纪录上分出全轴删量的条件矩。若二荷余核为零，逐圈占用组成参考 Poisson 圈汤。给定固定表的圈占用后，末图磁场仍是独立高斯。在牛顿平台上还可读取实际圈的时长、实走像及硬盒命中。这里给出的是极限占用资料，单个二访圈的两向首触面以前另外允许保留完整格点前缀。
