@@ -104,7 +104,7 @@
 
 在秩一相互作用下，[实能量的全矩阵比较](cascade/radial.md)适用于 $N\ge4$，三分量也有足以用于极点检验的秩一上界。对一般图还可将对角系数换成[顺时擦环路的条件避开率](cascade/erasure.md)。[四次系数的检验](arrival/quartic.md)只留下单圈、双圈的时间矩。在四分量，它能写成[两列 Hopf 映射的方差比较](reconnect/hopf.md)，仍缺相应的列间涨落下界。
 
-对能量与无迹张量的比较，[乘积球面的 Poisson 方程](arrival/bochner.md)把余项化成共同垂向的梯度及 Hessian，[一阶球谐投影](cascade/coercive.md)进一步限制其可能的坏方向。[固定两份和方向](arrival/difference.md)和[逐轴转移](reconnect/axisstep.md)各有一个局部化障碍。对行列式曲率，[两份合图的简单圈](reconnect/fusion.md)在极点消失，[二分图的完美配对](reconnect/dimer.md)还给出部分分量的有限图符号。
+对能量与无迹张量的比较，[乘积球面的 Poisson 方程](arrival/bochner.md)把余项化成共同垂向的梯度及 Hessian，[一阶球谐投影](cascade/coercive.md)进一步限制其可能的坏方向。[固定两份和方向](arrival/difference.md)和[逐轴转移](reconnect/axisstep.md)各有一个局部化障碍。对行列式曲率，[两份合图的简单圈](reconnect/fusion.md)在极点消失，[二分图的完美配对](reconnect/dimer.md)还给出部分分量的有限图符号。 另在三、四分量有[径向削弱的一次命中界](plateau/radial.md)，右侧须使用不同轴耦合的图。
 
 在稀疏标记下，[足迹与删除时间的二阶差](cascade/mark.md)能精确写成余图的二荷核。[单圈各异点上的经验停时](cascade/site.md)在磁极点上趋于 $\operatorname{Beta}(1,N/2)$，也可用于未增边图的磁桥。另有[按角电荷筛选的磁端同点概率](arrival/fourier.md)，区分在同一展开内选两根和独立重抽一次。
 
@@ -528,7 +528,7 @@ $$
 
 **余向量已在上述缩窗极限中排除。** 任意固定有限 $N\ge3$，[从留侧的删圈历史选出三枚内点](radiallaw/choose.md)后，用[两枚远标签的有限点检验](radiallaw/test.md)排除非零余核。由此可去掉余向量交叉项，即使 $c_s/c_r\to0$ 也成立。在比值趋零时，磁 Wick 平方前的系数是否为一仍未确定。
 
-对[一枚正真点与任意多枚负真点](radiallaw/mask.md)，另有保留两根弱臂实际单位的多项式限制。 [两个内点的可见磁势](radiallaw/visible.md)可继续读出[同臂二访](radiallaw/quadratic.md)并约束一次时间常数。
+对[一枚正真点与任意多枚负真点](radiallaw/mask.md)，另有保留两根弱臂实际单位的多项式限制。 [两个内点的可见磁势](radiallaw/visible.md)可继续读出[同臂二访](radiallaw/quadratic.md)并约束一次时间常数。 [异臂的交叉约束](radiallaw/cross.md)保留了一张平移正定核。
 
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
@@ -1066,7 +1066,7 @@ $$
 
 在[不交格盒上只付一次混合矩](plateau/bundle.md)即可作六阶的报告递归。可改用[割边上的实色计数](plateau/port.md)分隔，第一阶正好是穿壳开链的时间色差。还可在附加报告之前做[有序耦合](reconnect/ordered.md)，参照样本的低尾仍有损失。
 
-高阶报告可以归结为[二阶、三阶混合一次矩](plateau/pairing.md)。[保留无色配对](plateau/matching.md)时，四分量还有开放时间与二次内圈两份表的版本。对振幅报告，另有[先检测再耦合](positive/rising.md)的充分条件，以及[三向反射下的消矩差](positive/highpass.md)给出的[独立两份同面窗内积](positive/overlap.md)的小阶矩增益，尚未换成共用同一份报告的条件样本。
+高阶报告可以归结为[二阶、三阶混合一次矩](plateau/pairing.md)。[保留无色配对](plateau/matching.md)时，四分量还有开放时间与二次内圈两份表的版本。对振幅报告，另有[先检测再耦合](positive/rising.md)的充分条件，以及[三向反射下的消矩差](positive/highpass.md)给出的[独立两份同面窗内积](positive/overlap.md)的小阶矩增益，尚未换成共用同一份报告的条件样本。 [预给各层无色配对](slow/frame.md)把全部条件换成一次开放时间的空间二范数。以[只改磁链颜色的背景报告](slow/blank.md)为参照时，只需当前盒及其外部，还要控制给定这份弱报告的占用预测。对附加报告还可在[后验均值第一次穿过中间区间](positive/annulus.md)时检验协方差。
 
 [八份同值钉扎](cascade/pin.md)给出有限周期的另一项充分条件。还可以只读[一份弱振幅报告](cascade/diagonal.md)，要求同一实参下镜像两盒报告密度的平方根积分在某个固定小剂量上有界，允许明确的几何损失。由[振幅累积量的生成树界](cascade/tree.md)可估计[任意固定阶 Appell 多项式的预测](cascade/appell.md)和[对角积分的全部固定阶起点导数](cascade/graph.md)。从零到正剂量的一致控制仍缺。
 
