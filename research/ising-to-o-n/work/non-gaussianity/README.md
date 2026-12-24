@@ -34,6 +34,8 @@
 
 由[相距远的两对的反射增益](summable/pair.md)和[只控制外露点的调和传递](summable/expose.md)，进一步得到[磁四阶核的跨尺度平方和](summable/four.md)。按 $R^{-5/2}$ 归一时，任何固定倍数盒内有界磁窗的四阶累积量，上确界关于二进尺度平方可和。不需 W。如果 $\liminf Rg_R>0$，它给出方差单位下同一结论。没有这个振幅下界时仍须付出相应比值。
 
+**体积磁窗的四阶累积量绝对可和。** 固定有限 $N\ge2$，在同一 $\beta_*$ 的选态，[二进尺度的磁四阶亏损](summable/window.md)在红外单位下可和，允许每一尺度另选有界窗和各腿实色。若发散，则[尺度平均](summable/average.md)给非零的 $-2$ 次齐次四腿分布。用六阶累积量和反射正性证明[两次 Laplace 后只剩同一对角](summable/double.md)，带号测试的正性[排除全部可能的三点核](summable/star.md)。结论不需 W，亦不要求 $R g_R$ 有正下界。仍未取得方差退化时的相对可和。
+
 三维临界 XY 自由态已有从非高斯性问题到普通二点的归约。记 $Q_R=[-R,R]^3\cap\mathbb Z^3$，$G(x)=\langle s_0\cdot s_x\rangle$，$X_R=\sum_{Q_R}G$。所需的 [Ising I 平方泡图估计](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/IsingI/Bubble.lean#L25)在 XY 上写成
 $$
          \mathcal B_R=\sum_{Q_R}G^2\le C X_R^2/R^3 .
