@@ -482,6 +482,8 @@ $$
 
 进而对 $r\le t\le\epsilon_0 s$、中心相距 $s$ 量级的[两头小窗](radiallaw/window.md)，有 $\langle z_{p_r}^2\bar z_{f_t}^2\rangle\asymp b_s^2/(b_r b_t)$，两窗分别按自身普通磁方差的单位取值。这里容许 $c_s/c_r\to0$，还不能确定[直返与接入的精确比例](radiallaw/finite.md)。
 
+在中间尺度看，[收缩的同号磁窗](radiallaw/contract.md)接两枚普通磁腿只有牛顿势的乘积一种形状。同窗出发再回来的普通桥在这一尺度[命中远盒](radiallaw/hit.md)的质量是 $(a/2+o(1))(b_s/b_r) h_B(0)$，$a$ 为上述乘积的系数。若所用的命中矩阵对有号读数半正定，就能比较两个相邻起窗。一般有限图没有这种正性。
+
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
 ## 大纵场下的实际时间
