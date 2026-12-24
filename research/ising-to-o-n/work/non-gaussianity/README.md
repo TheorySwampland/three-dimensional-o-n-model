@@ -12,7 +12,9 @@
 
 若 $\limsup Rg_R>0$，则所有大尺度均为任意 $1<\rho<3$ 的二荷纪录，[平滑一访比的对数相邻差](plateau/drift.md)平方可和。特别有 $R b_R=\exp\{-o(\sqrt{\log R})\}$，这时衰减只能很慢。
 
-进一步，[带间隔的二进求和](summable/interval.md)把双腿传递的长区间费用压到区间内可和量乘二进步数的对数平方。若 $\limsup Rg_R>0$，[每次二荷折半的代价](summable/loss.md)给出 $-\log(R b_R)=o((\log\log R)^2)$。仍未排除以 $\log R$ 的负幂衰减。
+进一步，[带间隔的二进求和](summable/interval.md)把双腿传递的长区间费用压到区间内可和量乘二进步数的对数平方。若 $\limsup Rg_R>0$，[每次二荷折半的代价](summable/loss.md)给出 $-\log(R b_R)=o((\log\log R)^2)$。
+
+**二荷在对数尺度上的下界。** 用[远处三腿的 Hilbert–Schmidt 估计](arrival/hilbert.md)和[跨过同一切口的通量差](summable/triangle.md)，同一长区间的费用只需乘一次对数。若 $\limsup Rg_R>0$，则 $-\log(R b_R)=o(\log\log R)$。所以只需在正上密度的二进指标上将同点四荷响应下界控制为 $(Rb_R)^K$ 的常数倍，任一固定 $K>0$ 都会和[四荷接触的可和性](summable/third.md)矛盾。这个四荷下界尚待证明。
 
 若起点按内尺度作体积平均，[平移整棵划分树](summable/random.md)可把所有中间尺度的配对亏损同时压到 $C(\sqrt l\,m+l^4m^2)$，$l=\log(2+b)$ 是最大二进下标 $b$ 的对数，$m$ 是此区间内固定可和费用之和。对小亏损的区间可节省一部分对数。
 
