@@ -92,7 +92,9 @@
 
 [普通桥的每一段](replica/trace.md)在相应的局部磁块中留下正质量，因而可以在[半空间内辨认整块](replica/outline.md)。另有[磁块的截面密度](replica/slice.md)及[可逐次隔开的多处真自旋读数](replica/peel.md)对局部磁 Laplace 窗的零预测。
 
-在三分量可积牛顿纪录上，给定[一条普通桥和磁块资料](replica/marked.md)，另外两轴的磁场仍是独立高斯场。对同图两桥，若布朗极限轨迹相交，则[同色时必为同一磁块](replica/collision.md)。用[在一根磁块上取零的 Green 核](replica/obstacle.md)，[异色时每一交点](replica/mixed.md)属于两磁块真实格点交量定标极限的支撑。这些结论容许 $b_R/g_R\to0$，未证明格点两条指定路径本身相交。
+在三分量可积牛顿纪录上，给定[一条普通桥和磁块资料](replica/marked.md)，另外两轴的磁场仍是独立高斯场。对同图两桥，若布朗极限轨迹相交，则[同色时必为同一磁块](replica/collision.md)。用[在一根磁块上取零的 Green 核](replica/obstacle.md)，[异色时每一交点](replica/mixed.md)属于两磁块真实格点交量定标极限的支撑。这些结论容许 $b_R/g_R\to0$，本段论证只确定了块的关系。
+
+**两条格路的真接触。** 在 $N=3,4$、W、磁盒和上指数二时，[单层磁源的次数](replica/degree.md)、[四荷矩形反射](replica/rectangle.md)及[同图接触的二访增益](replica/fourvisit.md)给出一批正比例的[四荷纪录](replica/fourth.md)。以各自任意非零非负光滑紧支体积窗为四端，在[远离四端的实心盒](replica/bulk.md)中，两条同图指定桥的真实接触时间以统一正概率达到 $c R^3\sqrt{K_4(R)}\ge R^{1-o(1)}$。中面几何还能在两盒同时命中。这一单位可能远小于 $R^3 b_R^2$，不能直接断定四点亏损有正下界。
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
