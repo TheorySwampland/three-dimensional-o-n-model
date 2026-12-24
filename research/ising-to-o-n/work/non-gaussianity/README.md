@@ -14,6 +14,8 @@
 
 进一步，[带间隔的二进求和](summable/interval.md)把双腿传递的长区间费用压到区间内可和量乘二进步数的对数平方。若 $\limsup Rg_R>0$，[每次二荷折半的代价](summable/loss.md)给出 $-\log(R b_R)=o((\log\log R)^2)$。仍未排除以 $\log R$ 的负幂衰减。
 
+若起点按内尺度作体积平均，[平移整棵划分树](summable/random.md)可把所有中间尺度的配对亏损同时压到 $C(\sqrt l\,m+l^4m^2)$，$l=\log(2+b)$ 是最大二进下标 $b$ 的对数，$m$ 是此区间内固定可和费用之和。对小亏损的区间可节省一部分对数。
+
 **牛顿平台上的新归约。** 在 $\beta_*$、所有磁极限为 Wick 的反设 W 下，若 $1<\rho<3/2$ 的二荷纪录给出普通核 $G(x)=1/|x|$，则任意固定有限 $N\ge3$ 的[二荷余核消失](plateau/selector.md)，$\alpha=1/\sqrt2$，$K=G^2$。证明将[根闭迹硬命中](plateau/hit.md)用于[细柱](plateau/tube.md)，用[分层的非零颜色](plateau/prism.md)及[反射内积](plateau/mirror.md)保留属于磁 Wick 平方的部分。未要求 $b_R/g_R$ 有正下界。以下在这种平台上可使用零余核的条件推论。该归约为研究推导，尚待复核，本身未排除 W。
 
 同一平台下，[有外场的点值预测](plateau/external.md)给出[真空根闭迹的实心盒命中量](plateau/forecast.md)。按 $b_R$ 归一，命中量为 $N\alpha h_B/2$，与任意固定宏观实磁场无关。给定整盒真自旋后的条件余量在一次绝对矩中收敛到磁预测向量的平方模乘 $\alpha/2$。
