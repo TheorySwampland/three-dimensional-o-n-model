@@ -804,6 +804,8 @@ $$
 
 三、四分量沿进一步的共同档，[单处真三荷的全部普通系数](replica/pole.md)和[两侧的时钟](replica/threeclock.md)先给[四臂项的等式](replica/fourarm.md)。[两个分离真点](replica/paired.md)各自至多残留一根未定磁腿。由[两根直臂](replica/twoclock.md)拼回普通桥的相对连续性，[磁二次余项也为零](replica/almost.md)。因此两点同时带普通磁腿时，除完整的 Wick 三次式收缩，只可能剩与磁场无关的一项。
 
+该常数已在这些共同档上排除。[限制实际删除圈留在镜面一侧](replica/stay.md)时，边界密度在二阶范数回到磁泊松预测的高斯二次指数。[把正势送到半空间 Dirichlet 条件](radiallaw/side.md)后，普通两点集中到相应的 Dirichlet 核。[逐份历史的真三荷比较](replica/fusion.md)随镜面移近压掉常数余项，故 $6a^2=1$，分离两点的三荷在自身单位下恰为 $G^3$。这并不估计其自身单位与 $g_R^3$ 的比值。
+
 另一种办法能保留[稀少同号表后的同点双标记](replica/reserve.md)。先以平滑权平均一处位置，再由[空带的解析平移](replica/strip.md)得到任意有限多个分离真点的联合质量。对 $k\le4$ 条起于原点的同向臂，在径向外壳下利用[六个轨道点](positive/orbit.md)，把换端响应由同一位置的实际时间上控。用[同根多臂的条件时间](summable/duration.md)，可把长区间上响应的上界压到只依赖二荷及较低一阶振幅对数的多项式。
 
 [先保留一枚反号二荷](reconnect/relation.md)可以去掉条件时间估计中的对数。在六点轨道条件下，四荷取 $1<\rho<5/4$ 的可积牛顿纪录，外端取宽纪录且 $A_2\gtrsim c_r$ 即可。不要求 $r g_r$ 有正下界。
