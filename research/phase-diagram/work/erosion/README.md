@@ -17,6 +17,7 @@
 
 ## 两份有向流的几何
 
+* [全部法向分量](normal.md)在三维 XY 给出 $\beta_c<0.477$。一方面对两份流的合表排列三个定向数，得到磁化率和前两次近邻谐波的关系。另一方面在切边保留完整的法向投影，将红外常数换成单键整数净流律的平均。有限和用 `uv run --no-project python -B normal.py`。
 * [双份净流](double.md)先在每份抵消相反箭头，再证明重数至少二的边在整个 $\beta\le\beta_c$ 上连通半径有一致的指数尾。有限和见 [transfer.py](transfer.py)。
 * [正偶重边](parity.md)对温度导数实际使用的无向表保留相反箭头，证明正偶重边在同一温区也有指数尾。任何长的占用自避路必须有固定正比例的奇重步。证明另用一个双端点的 Fourier 估计和路边所邻方格，有限和见 [parity.py](parity.py)。两份程序可从本目录分别执行 `uv run --no-project python -B transfer.py` 与 `uv run --no-project python -B parity.py`，仅用标准库。
 * [两个温度的记录](reveal.md)把两温度的 Fourier 矩乘积表示为披露部分编号箭头方向后的亲和度。在假设温带内，两份无源流之并再独立删去固定正比例的边，平均簇大小仍须无穷。
