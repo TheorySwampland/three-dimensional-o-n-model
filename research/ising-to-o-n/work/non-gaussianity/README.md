@@ -610,6 +610,8 @@ $$
 
 **任意内窗的同尺度双 Laplace。** 将[一枚真点与普通窗的混合反射](plateau/spread.md)用于[同侧两枚 Laplace](arrival/side.md)，再按半正定性合并六个方向。任意内区概率 $p$ 包括单个格点，紧支环带的双 Laplace 费用绝对可和。对[带有号反端的三腿](reconnect/remote.md)估计远反射后，还可控制[两个尺度区间的通量交叉项](reconnect/flux.md)。
 
+[净一荷的三腿反射](arrival/triple.md)与[单点平移族的极大值](plateau/maximum.md)去掉一个二进步上的加性距离误差。用[二元行列式](plateau/pencil.md)还可将任意区间三腿读数扣除内部收缩以后的远反射平方上界改用固定正源的三阶对数导数。
+
 [转移能量](reconnect/energy.md)还可同时估计异侧测试的任意尺度和，不付尺度比或额外对数。要把两份转移能量用于四点，仍须控制插在两者之间的局部二荷。
 
 [紧支 Laplace 插入和单个外点](plateau/border.md)的反射范数平方可按尺度求和。对从内区任意概率出发的单条桥，[首出前缀的未归一 Hellinger 距离平方](reconnect/prefix.md)可按任意内部不交的尺度区间求和。两项都无需 W 或二荷纪录。
