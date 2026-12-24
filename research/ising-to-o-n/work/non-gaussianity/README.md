@@ -4,7 +4,9 @@
 
 ## 当前结论
 
-[三维临界自由 XY 的非高斯标度子列](growth/README.md)给出一份**存在性证明稿，待复核**。在自由磁化率阈值 $\beta_\chi$，按方差单位取子列，得到非零、非高斯的欧氏场，其 Wightman 重构的同分量四点不满足 Wick 分解。这里使用本单元的格点、联合场及重构结果，未作独立复核或 Lean 验证。量词是存在一条子列，不是每一条。一般有限 $N$、唯一性和共形性没有由这份推导解决。
+**XY 的存在性已通过 Lean 验收。** [正式定理](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/3d4a9c060eb9c0616d7eec50ee7ea73653be00c3/ONModel3D/QuantumFieldTheory/SpinField/NonGaussian/Result.lean#L17)在自由磁化率阈值 $\beta_\chi$ 给出一条共同的方差归一子列，极限非高斯，Wightman 重构有非零二点及非零截断四点，并有严格的四窗亏损。[形式化路线](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/3d4a9c060eb9c0616d7eec50ee7ea73653be00c3/research/xy-non-gaussian/work/ROUTE.md)在磁链部分使用稳定性、局部时间与反射正性，与[本目录原推导](growth/README.md)有别。这里不主张每一条子列均非高斯、极限唯一或共形。
+
+**一般分量的端点。** 以下固定有限 $N\ge3$ 的二荷纪录与普通桥主要在[偶周期磁化率阈值](../continuity/endpoint.md) $\beta_*$ 的平移不变态上使用。[磁化长度分类](../continuity/sphere.md)给 $\beta_*\le\beta_{\rm ord}$，两个端点的选态及不可和性可分别使用。将某项推导推广到 $\beta_{\rm ord}$ 时还需核对该项的其它临界输入。XY 有 $\beta_*=\beta_\chi$，不能据此识别一般分量的阈值。
 
 [无纯接触版本](height/README.md)先给出有统一正幂下增长时的论证。随后[单列的弱端时钟](radius/README.md)、[锥内换端](returnmark/transfer.md)及[两种入盒尺度](growth/budget.md)去掉了这一条件。以下保留各条路线发展时的局部问题及当时适用的假设。主证明不要求先证 Ising I 的全尺度平方泡图比较。
 
@@ -445,6 +447,8 @@ $$
 沿 W 和 $1<\rho<3/2$ 的纪录，[一点所有同号荷源](symmetric/root.md)在进一步子列上都是同一普通磁方向的一元函数。同一张图与独立样本的接触均值之比趋于一个与端窗、位置无关的常数。若 $b_R/g_R\to0$，同图接触在实际二荷单位下一次均值趋零。若 $b_R/g_R$ 有正下界，常数为零等价于一元极限只有至多三枚根且没有指数项。
 
 [每个格点的严格接触损失](symmetric/loss.md)对任意有限图及 $N\ge2$ 都成立。两条同窗桥共用同一张图时，未归一的同点接触均值至多为独立样本的 $1-1/(N+2)$ 倍。损失的 $1/N$ 阶在全图类中不能改进。因而 W 下即使极限轨迹相互独立，仍须在从宏观交点局部时间回到同一格点时失去固定比例的均值，或在 $b_R/g_R\to0$ 时失去全部。还没有证明这种损失不能发生。
+
+[钉住一个自旋](reconnect/pin.md)把两条桥的同点时间乘积上界改为最优常数 $N(N+2)/[(N+4)(N+6)]$，共同访问的最优常数为 $N/(N+2)$。允许各根外腿用不同非负窗，对任意条指定桥也有相应最优常数。给定共同访问、保留钉点外的配对线系而不读该点的配对，各桥时间和剩余量服从参数 $(1,\ldots,1,N/2)$ 的 Dirichlet 分布。比较均用仅除一次真空配分的指定配对质量。
 
 [有界倾斜与实际轴值](discovery/tilt/axis.md)将上述逐面下界加强为 $c(R b_R)^3/\log^4(2R)$。[顺序时钟与切向点对](discovery/tilt/README.md)把时间上指数二的障碍限于切向带内异常放大的振幅协方差。[确定剂量的薄层检验](discovery/slab.md)则在每层只取一个依赖报告的方向。
 
