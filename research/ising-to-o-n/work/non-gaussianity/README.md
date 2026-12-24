@@ -110,9 +110,9 @@
 
 在稀疏标记下，[足迹与删除时间的二阶差](cascade/mark.md)能精确写成余图的二荷核。[单圈各异点上的经验停时](cascade/site.md)在磁极点上趋于 $\operatorname{Beta}(1,N/2)$，也可用于未增边图的磁桥。另有[按角电荷筛选的磁端同点概率](arrival/fourier.md)，区分在同一展开内选两根和独立重抽一次。
 
-在极点，[独立标记的根间图](cascade/sample.md)除去孤点后只见不交圈。[可逆增删根](cascade/birth.md)给出每枚宏观圈上的根数，[原真空上的取点冲突](cascade/alarm.md)给出完整真空表的总变差比较。角电荷的另一个用法是[插入时的正输运](arrival/coupling.md)，在磁端数增大后，[两张输运表](arrival/transport.md)对固定测试集中到同一个未增边二点核。 更一般地可[在一点只删部分回线](cascade/erosion.md)，对角行列式的[积分改权](cascade/flow.md)允许依历史选择步长、位置和删除比例。[多桥的同点接触](cascade/adaptive.md)还控制这种选择对末图高次磁矩的影响。
+在极点，[独立标记的根间图](cascade/sample.md)除去孤点后只见不交圈。[可逆增删根](cascade/birth.md)给出每枚宏观圈上的根数，[原真空上的取点冲突](cascade/alarm.md)给出完整真空表的总变差比较。角电荷的另一个用法是[插入时的正输运](arrival/coupling.md)，在磁端数增大后，[两张输运表](arrival/transport.md)对固定测试集中到同一个未增边二点核。 更一般地可[在一点只删部分回线](cascade/erosion.md)，对角行列式的[积分改权](cascade/flow.md)允许依历史选择步长、位置和删除比例。[多桥的同点接触](cascade/adaptive.md)还控制这种选择对末图高次磁矩的影响。 [撤去改权](cascade/unweighted.md)后，[完整路径乘积的漂移](cascade/chain.md)给出[预定时段的联合删量](cascade/jump.md)有独立增量，且与末图真实磁窗独立。
 
-[删去磁端后的逆核能量](arrival/resolvent.md)有一个[正平方根模型](skew/markov.md)，单靠这些条件还不会矛盾。[双向强源的角电荷系数](arrival/coherent.md)给出两份独立实高斯场，以及[同向磁场的混合导数](arrival/curvature.md)。[零磁端的逐步位移](skew/switch.md)及[一般磁端的步数和访问](skew/through.md)给出它们与真实路径的联系。
+[删去磁端后的逆核能量](arrival/resolvent.md)有一个[正平方根模型](skew/markov.md)，单靠这些条件还不会矛盾。[双向强源的角电荷系数](arrival/coherent.md)给出两份独立实高斯场，以及[同向磁场的混合导数](arrival/curvature.md)。[零磁端的逐步位移](skew/switch.md)及[一般磁端的步数和访问](skew/through.md)给出它们与真实路径的联系。 对[删除一枚磁端](arrival/deletion.md)和[插入一枚真二荷](arrival/jump.md)，相应的条件均值增量还可保留根点后集中。
 
 [一对不同端点外加一枚二荷标记](arrival/extra.md)满足同一方差比较。在 W 和可积二荷纪录下，[加一份正秩一作用](arrival/polemode.md)会让一个磁窗趋于标准高斯向量，同时由真点无迹张量恢复其无迹平方。只要在这类图上把相应比值压到严格小于二，就能排除该分支。
 
@@ -124,7 +124,7 @@
 
 任意固定条数的同窗桥可在同一末图上[按子集归还](cascade/incidence.md)。在上述磁极点图列，[各条桥的时长](cascade/dirichlet.md)独立趋于 $\chi^2_2$，还能按给定一块振幅后的比例律分解。对一条桥，按[接触时刻](cascade/contactset.md)看所接入团簇的磁质量，非空接触集是有限 Poisson 点集的正混合。
 
-四分量的[同平面标记与跨平面标记](plateau/rotate.md)由两张非负表给出输运。对任意根据振幅挑选的区域，磁极点给出[三种占比](plateau/portion.md)，并有[输运表的总变差逼近](skew/variation.md)。暂未证明这些占比相等。 [按凸恢复的 Hessian 取点](plateau/slopeflow.md)时，两表第一端斜率都均匀，第二端一个与第一端相同，另一个固定在两区间交点。 另有[一条普通桥按中间比例分配](plateau/fraction.md)的必要奇异性，适用于任意有限 $N\ge3$。
+四分量的[同平面标记与跨平面标记](plateau/rotate.md)由两张非负表给出输运。对任意根据振幅挑选的区域，磁极点给出[三种占比](plateau/portion.md)，并有[输运表的总变差逼近](skew/variation.md)。暂未证明这些占比相等。 [按凸恢复的 Hessian 取点](plateau/slopeflow.md)时，两表第一端斜率都均匀，第二端一个与第一端相同，另一个固定在两区间交点。 另有[一条普通桥按中间比例分配](plateau/fraction.md)的必要奇异性，适用于任意有限 $N\ge3$。 [只在整张面上切换](plateau/interface.md)也会产生奇异性，可由两边的小窗相乘检测。
 
 用[两种横向旋转的散度](skew/double.md)，可以在逐点导数由相应振幅权控制的测试上消掉比例差。[两个投影的梯度外积](skew/exterior.md)另给出了对几乎任意两角度的条件矩约束。
 
@@ -1072,7 +1072,7 @@ $$
 
 [沿单轴彼此隔开的 Lipschitz 窗](positive/distant.md)有随窗数增长的显式高矩及浓缩。另一种[按子盒展开的确定精度报告](plateau/appell.md)只须控制前六阶条件 Appell 张量。利用近处分团，已把充分条件减为[一至三枚振幅向同心九倍外壳的预测](plateau/trio.md)。若这些估计成立，三、四分量在所用的快速二荷纪录上直接有常数级磁亏损，不须先取极限或加秩一作用。已知单面预测仍有几何差距。
 
-在[不交格盒上只付一次混合矩](plateau/bundle.md)即可作六阶的报告递归。可改用[割边上的实色计数](plateau/port.md)分隔，第一阶正好是穿壳开链的时间色差。还可在附加报告之前做[有序耦合](reconnect/ordered.md)，参照样本的低尾仍有损失。
+在[不交格盒上只付一次混合矩](plateau/bundle.md)即可作六阶的报告递归。可改用[割边上的实色计数](plateau/port.md)分隔，第一阶正好是穿壳开链的时间色差。还可在附加报告之前做[有序耦合](reconnect/ordered.md)，参照样本的低尾仍有损失。 对确定张量方向，[定次 Appell 高矩](positive/power.md)的常数只需矩阶的固定次幂。
 
 高阶报告可以归结为[二阶、三阶混合一次矩](plateau/pairing.md)。[保留无色配对](plateau/matching.md)时，四分量还有开放时间与二次内圈两份表的版本。对振幅报告，另有[先检测再耦合](positive/rising.md)的充分条件，以及[三向反射下的消矩差](positive/highpass.md)给出的[独立两份同面窗内积](positive/overlap.md)的小阶矩增益，尚未换成共用同一份报告的条件样本。 [预给各层无色配对](slow/frame.md)把全部条件换成一次开放时间的空间二范数。以[只改磁链颜色的背景报告](slow/blank.md)为参照时，只需当前盒及其外部，还要控制给定这份弱报告的占用预测。对附加报告还可在[后验均值第一次穿过中间区间](positive/annulus.md)时检验协方差。 还可在去掉磁链的[余图单位方向](slow/unit.md)上作报告。[同端磁链的两条真实前缀](reconnect/forward.md)给出单面一侧的带权二阶预测，并可[保留后方无向配对和两块色标](reconnect/bank.md)。 对自选的一条弧还有[整圈预测](reconnect/strand.md)和[前方小盒中各时刻、位置及弧的最大值](reconnect/peak.md)。
 

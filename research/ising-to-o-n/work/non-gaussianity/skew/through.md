@@ -110,3 +110,62 @@ $$
 求和包括磁路和闭圈。特别当 $h_{ab}^*=h_a-h_b$ 时每项都是零，这是固定电荷表的守恒式。
 
 若图二部，全部边取从左至右的方向，磁权只支在左侧，则给定 $n$ 后还有一份匹配表示。左顶点各取 $n_i$ 个槽，右顶点各取 $-n_j$ 个槽，右侧另加 $m$ 个有编号的磁端。每份表是加权完美匹配，普通边权为 $P_{ij}r_i r_j$，接任意磁端的权为 $b_i$。确实给定多重边数及磁端位置后，匹配数为各顶点槽数阶乘之积除以普通边各自的阶乘，分子只依赖 $n$。磁端已编号，仅余共同的 $m!$ 因子。两份独立匹配共享普通槽，但把两套磁端分开，即给出本页的路和闭圈，因为同一点两份匹配所用的槽编号独立均匀，等价于均匀配成双射。
+
+## 一枚额外来源的目的地
+
+把 $U_h(n)=\sum_i h_i u_i(n)$ 用于任一可达表。对 $C_{n-e_k}>0$ 或 $C_{n+e_k}>0$，分别记
+$$
+       d_k^-(h)=U_h(n)-U_h(n-e_k),\quad
+       d_k^+(h)=U_h(n+e_k)-U_h(n).
+$$
+均为概率关于 $h$ 的线性式。确实在表 $n$ 内以红磁端有一枚落在 $k$ 作大小偏置，再指定这枚红端。其余红端和边表的条件律即 $C_{n-e_k}$ 的非负展开，蓝表仍为 $C_n$。把这枚红端看成一处固定的额外来源。其它红端发出的整路仍可独立反转，因此所有蓝端权和减其它红端权和的期望，正是额外来源那条路的目的地权重期望。这给出 $d_k^-$，也可由 (3) 读为
+$$
+                 d_k^-(h)=\frac{m\sum_j D_{kj}h_j}{u_k}.
+$$
+后一式只在 $u_k>0$ 时使用。前一证明在 $b_k=0$ 时直接把这枚来源固定也成立。相同结论用于 $n+e_k$ 给出 $d_k^+$，在 $v_k>0$ 时等于 $\sum_j A_{kj}h_j/v_k$。
+
+给普通磁路 $\gamma:i\to j$ 赋权 $H_\gamma=(h_i+h_j)/2$。以 $M_k(h),N_{kl}(h)$ 表计数时依次给每次访问或每次格步乘该路的 $H_\gamma$。于是
+$$
+ \boxed{\begin{aligned}
+   \mathbb E_n\frac{r_k^2 M_k(h)}{d_k+1}
+       &=r_k^2 U_k V_k\,\frac{d_k^-(h)+d_k^+(h)}{2},\\
+   \mathbb E_n N_{kl}(h)
+       &=r_k r_l P_{kl}U_k V_l\,\frac{d_k^-(h)+d_l^+(h)}2\\
+       &\quad + r_k r_l P_{lk}U_l V_k\,\frac{d_l^-(h)+d_k^+(h)}2 .
+ \end{aligned}}                                                      \tag{5}
+$$
+系数为零的项直接置零。事实上按 (1) 的反转双射，原来两端变为两枚指定来源的目的地。两者的权和不读蓝端编号，所以解除接法限制的计数不变。余下整路可分别反转，故目的地权和在两表为 $n-e_k,n+e_l$ 时均值为 $U_h(n+e_l)-U_h(n-e_k)$，其它两种表同理。
+
+## 一个根方差恒等式
+
+在额外来源 $k$ 的抽样中，红、蓝表分别为 $n-e_k,n$。写 $J$ 为额外来源这条路的目的地，$Q_h$ 为其余 $m-1$ 条路的**全部两侧端点**权和。记 $\mathbb V_n(h)$ 为单张 $C_n$ 的展开下端点权和的方差。取[根分布](../arrival/resolvent.md#在删去的磁端处取根)在第 $k$ 位置的二次矩 $q_k(h)$，一次矩即 $d_k^-(h)$。则
+$$
+ \boxed{\begin{aligned}
+    2\big(q_k(h)-d_k^-(h)^2\big)
+      &=-\operatorname{Cov}(h_J,Q_h)\\
+      &=2\mathbb V_{n-e_k}(h)
+       -\mathbb E\sum_{\gamma\ \text{其余磁路}}
+                           (h_{\rm src}-h_{\rm sink})^2 .
+ \end{aligned}}                                                      \tag{6}
+$$
+第一行右侧因而非负，即使 $h$ 有两种符号。这是给定表以后另一条指定磁路与其余端点的比较。
+
+确实按 $b_i\mapsto b_i e^{t h_i}$，在零处求两次对数导数，由根分布的定义得
+$$
+        \mathbb V_n(h)-\mathbb V_{n-e_k}(h)
+              =d_k^-(h^2)-2q_k(h)+d_k^-(h)^2 .
+$$
+用 $b_i(1+t h_i)$ 时没有第一项，换成指数时一阶导数正好补回。另一方面设蓝、红端点权和分别为 $B,R$，则 $B+R=Q_h+h_J$。独立整路反向后 $B-R$ 只剩 $h_J$ 的条件均值贡献，因此
+$$
+ \begin{aligned}
+    \mathbb V_n-\mathbb V_{n-e_k}
+       &=\operatorname{Cov}(B-R,B+R)
+         =\operatorname{Var}(h_J)+\operatorname{Cov}(h_J,Q_h),\\
+    \mathbb V_n+\mathbb V_{n-e_k}
+       &=\operatorname{Var}(B-R)
+         =\operatorname{Var}(h_J)+
+                  \mathbb E\sum_{\gamma\ \text{其余磁路}}
+                                    (h_{\rm src}-h_{\rm sink})^2 .
+ \end{aligned}
+$$
+两式用的都是同一份有额外来源的抽样。代入 $\operatorname{Var}(h_J)=d_k^-(h^2)-d_k^-(h)^2$ 得 (6)。
