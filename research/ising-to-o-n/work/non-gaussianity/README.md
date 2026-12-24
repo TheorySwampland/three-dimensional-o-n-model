@@ -724,6 +724,8 @@ $$
 
 另有[周期条带的 Schur 估计](cascade/thermal.md)。在热迹上界的假设下，两座可分离的真自旋盒相对某乘积参考有严格大于一的密度矩。[逐次折叠一份原图](cascade/face.md)所需的是一座有限盒对无限整层的相应估计，热迹条件及这个推论仍待处理。 在相同热迹假设下，用[稀疏阵列的条件相对熵](cascade/array.md)可以对一座有限盒与整张平面的互信息给出上界，尚未得到正幂矩。
 
+[八份同值钉扎](cascade/pin.md)给出有限周期的另一项充分条件。还可以只读[一份弱振幅报告](cascade/diagonal.md)，要求同一实参下镜像两盒报告密度的平方根积分在某个固定小剂量上有界，允许明确的几何损失。由[振幅累积量的生成树界](cascade/tree.md)可估计[任意固定阶 Appell 多项式的预测](cascade/appell.md)和[对角积分的全部固定阶起点导数](cascade/graph.md)。从零到正剂量的一致控制仍缺。
+
 [两枚无迹张量的联合预测](discovery/tilt/tensor.md)和[一段时钟的对偶估计](discovery/tilt/adjoint.md)给出[振幅点对的时间上界](discovery/tilt/delay.md)。对切向距离 $zR\le t^\theta R$ 的异常对，事先给定任意大 $L$，再把纪录指数选得足够接近一，仍可要求异常放大发生在读到较早一枚点前的最后 $O(t^L R)$ 张面。更远的切向对尚无此限制。
 
 [自适应精度](discovery/budget.md)按线性读数的后验方差分配，给出所有函数的方差控制。在 W 下，[平衡大场的分割](discovery/split.md)须由[极多候选](discovery/selection.md)中选择，零场可同时分开[两块磁矩](discovery/table.md)。对同一份信号[独立重复](discovery/parallel.md)对数多次，联合报告须恢复固定正的信息量，单份最大相关平方之和却趋零。未排除这一现象。
