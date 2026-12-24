@@ -838,6 +838,8 @@ $$
 
 [保留差的多输入报告](arrival/paironly.md)同时要求给定报告未见指定差及格条件时，在所列假设下只能逐对耦合。[凸的分层恢复](arrival/rectify.md)可用于任意固定块维数，[三份位置律](arrival/gradient.md)下的梯度能分开，另有[两路递归](arrival/separate.md)给出指数误差和最小半径的关系。三、四分量的[正 Stein 核](plateau/stein.md)将两块分离的必要条件写成位置权、斜率以及导数的平方费用。尚未据此排除两块分离。
 
+同一份凸恢复在[单磁标记](arrival/oneaxis.md)下的斜率也取端值。满足真三荷单点磁投影条件时，[三种实色各接一腿](arrival/triplearm.md)给三条布朗臂的振幅偏置，[在该标记下的斜率](arrival/triplelabel.md)可以读出平滑核的差别。三分量中，[第一色的正输运](cascade/orthogonal.md)对正交平面固定光滑窗的振幅差可以略去角分布的导数，支持位置的第一色斜率趋一，其余两色各自的斜率趋零。
+
 三、四分量快纪录上的[磁四阶亏损](discovery/square.md)对大盒磁窗至少为 $c R^{3/2}b_R^2$，不带对数。证明用[无序对](discovery/gap.md)的单次重叠，也有[带重数的磁矩](discovery/charge.md)与[两个副本的重叠](discovery/overlap.md)上界。
 
 任意固定 $N\ge3$ 的独立普通桥，在同窗磁端与计时盒之间有空带时，[两访逐点估计](symmetric/shell.md)将相遇二阶矩推进到 $1<\rho<3/2$ 的全部二荷纪录。用[混色差分](symmetric/chart.md)和[按实际访问次序给三种颜色](symmetric/fusion.md)，$1<\rho<6/5$ 时在同一批纪录上已有[所有固定阶的相遇矩和对角幂尾](symmetric/tree.md)，无需 W。
