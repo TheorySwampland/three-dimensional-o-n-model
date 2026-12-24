@@ -31,7 +31,7 @@ $$
           \frac{a_i(t)^2}{I_i^0\iota_i(t)}-c_i(t)^2\right|\to0 .
                                                                     \tag{3}
 $$
-注意 (2) 中的线性项乘**当时的一访**。把它换成另一份随报告变化的磁响应时，需要另估带分母的误差。这里也没有对 $t\to\infty$ 给出可积尾界。
+在[原报告的各阶矩](calibrate.md)中还可把 (2) 的 $\iota_i(t)c_i(t)$ 换成 $\alpha q\,r_i(t)m_i^{\rm lin}(t)$，其中 $q=b/g,\ r_i(t)=\widehat{X_i X_f}$。这里没有对 $t\to\infty$ 给出可积尾界。
 
 ## 低频的中等范围
 
