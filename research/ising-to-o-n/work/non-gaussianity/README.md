@@ -610,6 +610,8 @@ $$
 
 读完一条内桥以后的[远端二点响应](positive/column.md)有二阶强极限。三、四分量中若磁振幅比还有正下界，两条接入桥下[第一条的实际前缀](positive/entrance.md)对相应的一条大内窗普通桥前缀一致绝对连续。
 
+在相同的正一访比条件下，[磁位势的直连项](positive/source.md)及[不同颜色谐波的换腿](positive/rotate.md)允许计算给定旧桥后[追加普通桥](positive/bead.md)和[追加多条弱臂](positive/count.md)的[接触预测](positive/balance.md)。由[出盒以后换尾](positive/gate.md)，任意固定有限 $N\ge3$ 时均可按[总变差比较](positive/local.md)读一条臂的实际出界前缀，不限制磁振幅比。这里仍要求两端一访比趋于同一正数。
+
 [等根情形的多点位势](positive/transfer.md)同时确定远端源与局部磁位势作用在单点群上的生成式，最后移动各点群作微观平均时，还得到任意有限多个点群的多项式公式。
 
 此后还能[在相同的旧表上追加](plateau/append.md)任意固定条新增普通桥和二访真空圈，得到参考乘积的条件积分。另一方面，[多个远离的钉点](positive/pin.md)给出不要求 $R g_R$ 正下界的高荷比较。[两个点源同时缩放](positive/pair.md)则给全部收缩系数的上界。若 $a_m=0$，普通单位下该阶谐波的分离反射范数也为零。
