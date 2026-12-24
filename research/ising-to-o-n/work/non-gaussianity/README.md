@@ -104,6 +104,8 @@
 
 在秩一相互作用下，[实能量的全矩阵比较](cascade/radial.md)适用于 $N\ge4$，三分量也有足以用于极点检验的秩一上界。对一般图还可将对角系数换成[顺时擦环路的条件避开率](cascade/erasure.md)。[四次系数的检验](arrival/quartic.md)只留下单圈、双圈的时间矩。在四分量，它能写成[两列 Hopf 映射的方差比较](reconnect/hopf.md)，仍缺相应的列间涨落下界。
 
+对能量与无迹张量的比较，[乘积球面的 Poisson 方程](arrival/bochner.md)把余项化成共同垂向的梯度及 Hessian，[一阶球谐投影](cascade/coercive.md)进一步限制其可能的坏方向。[固定两份和方向](arrival/difference.md)和[逐轴转移](reconnect/axisstep.md)各有一个局部化障碍。对行列式曲率，[两份合图的简单圈](reconnect/fusion.md)在极点消失，[二分图的完美配对](reconnect/dimer.md)还给出部分分量的有限图符号。
+
 [一对不同端点外加一枚二荷标记](arrival/extra.md)满足同一方差比较。在 W 和可积二荷纪录下，[加一份正秩一作用](arrival/polemode.md)会让一个磁窗趋于标准高斯向量，同时由真点无迹张量恢复其无迹平方。只要在这类图上把相应比值压到严格小于二，就能排除该分支。
 
 在可积牛顿平台上，[大磁窗的平方及其与普通窗的乘积](skew/pole.md)可以在增边放大前的单位下由单轴绝对值恢复。增边后，最大块之外的磁质量平方和是 $o_{\mathbb P}(1-\tau)$。这里 $\tau\uparrow1$ 在格距极限之后。
