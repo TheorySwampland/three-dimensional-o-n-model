@@ -110,6 +110,8 @@
 
 在极点，[独立标记的根间图](cascade/sample.md)除去孤点后只见不交圈。[可逆增删根](cascade/birth.md)给出每枚宏观圈上的根数，[原真空上的取点冲突](cascade/alarm.md)给出完整真空表的总变差比较。角电荷的另一个用法是[插入时的正输运](arrival/coupling.md)，在磁端数增大后，[两张输运表](arrival/transport.md)对固定测试集中到同一个未增边二点核。 更一般地可[在一点只删部分回线](cascade/erosion.md)，对角行列式的[积分改权](cascade/flow.md)允许依历史选择步长、位置和删除比例。[多桥的同点接触](cascade/adaptive.md)还控制这种选择对末图高次磁矩的影响。
 
+[删去磁端后的逆核能量](arrival/resolvent.md)有一个[正平方根模型](skew/markov.md)，单靠这些条件还不会矛盾。[双向强源的角电荷系数](arrival/coherent.md)给出两份独立实高斯场，以及[同向磁场的混合导数](arrival/curvature.md)。[零磁端的逐步位移](skew/switch.md)及[一般磁端的步数和访问](skew/through.md)给出它们与真实路径的联系。
+
 [一对不同端点外加一枚二荷标记](arrival/extra.md)满足同一方差比较。在 W 和可积二荷纪录下，[加一份正秩一作用](arrival/polemode.md)会让一个磁窗趋于标准高斯向量，同时由真点无迹张量恢复其无迹平方。只要在这类图上把相应比值压到严格小于二，就能排除该分支。
 
 在可积牛顿平台上，[大磁窗的平方及其与普通窗的乘积](skew/pole.md)可以在增边放大前的单位下由单轴绝对值恢复。增边后，最大块之外的磁质量平方和是 $o_{\mathbb P}(1-\tau)$。这里 $\tau\uparrow1$ 在格距极限之后。
@@ -120,7 +122,7 @@
 
 任意固定条数的同窗桥可在同一末图上[按子集归还](cascade/incidence.md)。在上述磁极点图列，[各条桥的时长](cascade/dirichlet.md)独立趋于 $\chi^2_2$，还能按给定一块振幅后的比例律分解。对一条桥，按[接触时刻](cascade/contactset.md)看所接入团簇的磁质量，非空接触集是有限 Poisson 点集的正混合。
 
-四分量的[同平面标记与跨平面标记](plateau/rotate.md)由两张非负表给出输运。对任意根据振幅挑选的区域，磁极点给出[三种占比](plateau/portion.md)，并有[输运表的总变差逼近](skew/variation.md)。暂未证明这些占比相等。 [按凸恢复的 Hessian 取点](plateau/slopeflow.md)时，两表第一端斜率都均匀，第二端一个与第一端相同，另一个固定在两区间交点。
+四分量的[同平面标记与跨平面标记](plateau/rotate.md)由两张非负表给出输运。对任意根据振幅挑选的区域，磁极点给出[三种占比](plateau/portion.md)，并有[输运表的总变差逼近](skew/variation.md)。暂未证明这些占比相等。 [按凸恢复的 Hessian 取点](plateau/slopeflow.md)时，两表第一端斜率都均匀，第二端一个与第一端相同，另一个固定在两区间交点。 另有[一条普通桥按中间比例分配](plateau/fraction.md)的必要奇异性，适用于任意有限 $N\ge3$。
 
 用[两种横向旋转的散度](skew/double.md)，可以在逐点导数由相应振幅权控制的测试上消掉比例差。[两个投影的梯度外积](skew/exterior.md)另给出了对几乎任意两角度的条件矩约束。
 
