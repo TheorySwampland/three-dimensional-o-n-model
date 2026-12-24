@@ -506,6 +506,8 @@ $$
 
 [带两个缩窗的普通磁多项式](radiallaw/ordinary.md)确定了一个[实余向量场](radiallaw/vector.md)。它给定全部磁场后的均值为零，二点为确定核，缩窗无迹张量在二阶意义下恰等于磁 Wick 平方项及该余场与磁场的交叉项。逐轴作 FK 展开时，[余场只能由磁质量消失的块提供](radiallaw/dust.md)。还没有证明其二点核为零。
 
+在[两桥的逐色分类](radiallaw/category.md)中，异色时不会两条都在磁质量消失的块上，且在这种块上的那条[全部宏观时间为零](radiallaw/clock.md)。对三、四分量，若 $c_s/c_r$ 有正下界，[两份逐点和的比较](skew/sum.md)也能排除小块，给出了[平面强收敛](radiallaw/align.md)以外的一条证明。仍要处理比值趋零。
+
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
 ## 大纵场下的实际时间
