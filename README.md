@@ -7,3 +7,7 @@ We aim to prove that the critical three-dimensional $O(N)$ lattice model gives r
 * Can one construct the stress tensor from lattice spins, establish its Ward identities and extract CFT data from spin correlations?
 
 As we work on these proofs, we test which arguments from the Ising model survive the passage from two spin values to a continuous circle of directions. Where they fail, we seek new methods and ask what those methods reveal about Ising in turn. Through this comparison we aim to develop a theory of critical phenomena that applies across models.
+
+## Phase diagram
+
+The [zero-field phase diagram](research/phase-diagram/ENTRY.md) asks whether spontaneous magnetization is positive at every inverse temperature above the first divergence of susceptibility. It also asks whether the Gibbs state at the onset of spontaneous magnetization is unique under arbitrary boundary conditions. The [research guide](research/phase-diagram/input/README.md) separates these questions from the [critical spin field](research/ising-to-o-n/ENTRY.md).
