@@ -632,6 +632,8 @@ $$
 
 [四枚外腿同时移近](reconnect/outer.md)配合[任意两根的反射](reconnect/screen.md)允许起点都是格点。在小权重记录上[保留筛选再取最大值](summable/collar.md)，能把镜侧两枚任意根换成体积窗的费用降到 $C\eta_t^2$，也允许固定多枚额外普通腿。这个平方改进只涉及镜侧替换。
 
+任意固定阶的[带权反射递推](reconnect/iterate.md)使上式中的带权估计只损失任意小的固定指数。另有[同侧正窗的 Harnack 比较](plateau/local.md)与[外侧根交错](plateau/ratio.md)。特别将[零和窗的带内算子](arrival/slab.md)再用于[多出一对普通腿](plateau/stair.md)的情形，得到[两级带权通量](arrival/amplify.md)。对盒缝外两枚相同的壳差 $D=v_s-v_r$，若盒内的一枚根 $Q$ 在内尺度作体积平滑，另一枚 $P$ 任意，则 $\int A(P,Q)|B(D,D)|\lesssim\gamma^{3/4}$，$\gamma$ 是单腿通量费用、端点的可和误差与 $S_Q(v_s,v_s)$ 之和。这里绝对值在盒缝积分里面。
+
 [转移能量](reconnect/energy.md)还可同时估计异侧测试的任意尺度和，不付尺度比或额外对数。要把两份转移能量用于四点，仍须控制插在两者之间的局部二荷。
 
 [紧支 Laplace 插入和单个外点](plateau/border.md)的反射范数平方可按尺度求和。对从内区任意概率出发的单条桥，[首出前缀的未归一 Hellinger 距离平方](reconnect/prefix.md)可按任意内部不交的尺度区间求和。两项都无需 W 或二荷纪录。
