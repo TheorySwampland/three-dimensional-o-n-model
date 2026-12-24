@@ -48,6 +48,8 @@
 
 三、四分量有[保持两块 Wick 平方和的振幅流](skew/flow.md)。另对任意固定有限 $N\ge3$，[磁旋转的开边过程](reconnect/rotation.md)使一色的角和开边只增，另一色的绝对值与开边只减。速度在各点按两套实际团簇的相交计，路径反向的密度由两个磁窗的条件二次矩之差给出。
 
+在这个过程中，若 W 和可积牛顿纪录成立，[累计速度](reconnect/motion.md)给出两根实轴的 Wick 平方之间非零的正量交换，同时[二次能量](plateau/energy.md)必须满足 $\frac1n\sum_{j\le n}2^{-j}\mathbb E\int_K(\eta_{2^{-j}}*M)^2\to0$。这里 $M$ 是任何固定时间区间内交换的测度。
+
 [两次逐点变轴](reconnect/torque.md)在同一尺度上要求一项指定三桥读数严格为负。把分量任分成两组，由[同一条桥的正反向预测](plateau/split.md)可得两份受限的空间梯度能量，但同点预测差的占用加权平方和须至少有 $1/(R b_R)$ 的量级。这两项还缺反方向的控制。
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
