@@ -30,6 +30,8 @@
 
 有一项不依赖 W 的跨尺度估计。单实色二点 $C$ 满足[格点 Laplace 插入的反射范数平方可和](summable/laplacian.md)，即 $\sum_{R=2^j} R^5\Delta_{\rm lat}^2 C(R e_1)<\infty$。证明从可能发散的尺度平均得到次数 $-5$ 的齐次核，用斜镜面控制角频率，径向分部积分去掉常数阶，反射正性再排除四阶与六阶。
 
+由[相距远的两对的反射增益](summable/pair.md)和[只控制外露点的调和传递](summable/expose.md)，进一步得到[磁四阶核的跨尺度平方和](summable/four.md)。按 $R^{-5/2}$ 归一时，任何固定倍数盒内有界磁窗的四阶累积量，上确界关于二进尺度平方可和。不需 W。如果 $\liminf Rg_R>0$，它给出方差单位下同一结论。没有这个振幅下界时仍须付出相应比值。
+
 三维临界 XY 自由态已有从非高斯性问题到普通二点的归约。记 $Q_R=[-R,R]^3\cap\mathbb Z^3$，$G(x)=\langle s_0\cdot s_x\rangle$，$X_R=\sum_{Q_R}G$。所需的 [Ising I 平方泡图估计](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/IsingI/Bubble.lean#L25)在 XY 上写成
 $$
          \mathcal B_R=\sum_{Q_R}G^2\le C X_R^2/R^3 .
