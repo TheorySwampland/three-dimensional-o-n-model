@@ -3,12 +3,12 @@
 **研究推导，待复核。** 三维最近邻铁磁单位球面，固定有限整数 $N\ge4$，取[偶周期磁化率端点](../../continuity/endpoint.md) $\beta_*$，也可取任一 $m_\beta=0$ 的正温度参数。对固定实对称无迹矩阵 $D$ 的[相对压强](potential.md#用二维受益块把齐次振幅响应推进到三十二分之一次幂)，有
 $$
          \boxed{\qquad
-             P_D(h)\lesssim_D |h|^{1+5/499},\qquad
-                    |P'_{D,\pm}(h)|\lesssim_D |h|^{5/499}
+             P_D(h)\lesssim_D |h|^{1+2/61},\qquad
+                    |P'_{D,\pm}(h)|\lesssim_D |h|^{2/61}
                               \qquad (|h|\le1).
                 \qquad}                                             \tag{1}
 $$
-三、四分量有[更强的 $1/32$](potential.md)。这里保留第三根受益轴，为给定投影后的横向核支付四阶矩，因此不要求整个振幅分块满足格条件。原来一般分量的[光滑投影压强](../../uniform-phase-diagram/center/pressure.md#结论)结合[状态方程](../../uniform-phase-diagram/ordering/bubble.md#结论)给出 $1/125$。该改进仍不足以推出所需的磁场非高斯性。
+三分量仍可用[二维受益块的 $1/32$](potential.md)。这里保留第三根受益轴，为给定投影后的横向核支付四阶矩，因此不要求整个振幅分块满足格条件。原来一般分量的[光滑投影压强](../../uniform-phase-diagram/center/pressure.md#结论)结合[状态方程](../../uniform-phase-diagram/ordering/bubble.md#结论)给出 $1/125$。该改进仍不足以推出所需的磁场非高斯性。
 
 ## 三根轴与两个参数
 
@@ -28,7 +28,7 @@ $$
      \boxed{\qquad
           0\le\partial_h^2 p_L(h,t)
                \le \frac{C_N}{t}
-                           \left[c^{1/9}+(h/t)^2 m^2\right].
+                           \left[c^{1/9}+(h/t)^2 c\right].
               \qquad}                                               \tag{3}
 $$
 
@@ -60,12 +60,7 @@ $$
                          t\mu\sum_j R_{ij}\le C c^{1/9}.
                                                                     \tag{5}
 $$
-该证明在取条件量的平均时仅用 (4) 和 $t\mu\sum_j K_{ij}/m_j=1$，后式由 $t\sum_j K_{ij}=m_i$ 及平移不变性。还需要
-$$
-             \mu(A_i^2/m_i)\le\mu A_i\le m^2 .                       \tag{6}
-$$
-首式用 $A_i\le m_i^2,\ 0\le m_i\le1$。末式在 $XZ$ 平面用同一[荷源根式](../../continuity/cone-source.md#两个独立荷源及定向作用)，现在 $tX$ 对应两种荷源各取 $t/2$。固定反号源后，同号单点的二阶对数导数非正，故
-$\mu((X_i+\mathrm i Z_i)^2)\le\mu(X_i+\mathrm i Z_i)^2=m^2$。左边正是 $\mu A_i$。
+该证明在取条件量的平均时仅用 (4) 和 $t\mu\sum_j K_{ij}/m_j=1$，后式由 $t\sum_j K_{ij}=m_i$ 及平移不变性。
 
 ## 转动可见轴时的额外一项
 
@@ -84,13 +79,33 @@ $$
             \mu\sum_{ij}H_{ij}\partial_{Y_j} w_i
                 -2h\,\mu\sum_{ij}H_{ij}Y_j w_i .
 $$
-第一项按 $M_{ij}$ 加权 Cauchy，由 (5) 上控为 $C\sqrt{V c^{1/9}/t}\,\|\mathcal L\psi\|_2$。第二项用 $|Y_j|\le1$ 及 $t\sum_j H_{ij}=A_i$ 后，按 $t m_i$ 加权 Cauchy，由 (6) 得到上界 $C h \sqrt{V m^2/t^3}\,\|\mathcal L\psi\|_2$。该算子的[像稠密](../../center-kernel/projection.md#四像的稠密性)，所以得到 $F$ 的方差界。将 $B$ 中各坐标的界加上，使用平方范数三角及 $V\partial_h^2 p_L=\operatorname{Var}_\mu\sum_i |P_Bs_i|^2$，得到 (3)。
+第一项按 $M_{ij}$ 加权 Cauchy，由 (5) 上控为 $C\sqrt{V c^{1/9}/t}\,\|\mathcal L\psi\|_2$。第二项还须保留可见轴的相关性。
+
+给定 $XZ$ 各点的平方振幅 $r_i^2=X_i^2+Z_i^2$。$H,K,m_i$ 都是这份表的函数。其余坐标组成以 $\sqrt{1-r_i^2}$ 为半径、带负二次场 $-h|P_Bs_i|^2$ 的铁磁图。令
+$$
+ C_{jk}=\mu(Z'_j Z'_k\mid r),\qquad
+                 W_i=\sum_j H_{ij}Y_j .
+$$
+$C$ 是逐项非负的半正定矩阵。$Z'$ 没有场，由[实向量场的空轴估计 (1)](../../continuity/real-wick.md#被标记的一条路)，有 $|\mu(Y_jY_k\mid r)|\le C_{jk}$。确实可在该余图的单位球面上先把每条边乘两端半径、负二次场乘本点半径平方，最后再乘回两个读数的半径。结合 $0\le H_{ij}\le m_i K_{ij}$ 得
+$$
+ \begin{aligned}
+ \mu\sum_i\frac{W_i^2}{m_i}
+     &\le \mu\sum_{ijk} m_i K_{ij} K_{ik} C_{jk}
+                  \le \mu\operatorname{Tr}(K^2 C)
+                  \le t^{-1}\mu\operatorname{Tr}(K C)\\
+     &=t^{-1}\sum_{jk}\mu(Z_j Z'_j Z_k Z'_k)
+                  \le V c/t^2 .                                   \tag{6}
+ \end{aligned}
+$$
+第三步因为 $K$ 半正定，行和 $m_i/t\le 1/t$，故 $K^2\preceq K/t$。等式用两块给定振幅后的独立性，末步用 (4)。这里 $K^2$ 是矩阵乘积。
+
+因此在额外项按 $t m_i$ 加权 Cauchy，得上界 $2h\sqrt{V c/t^3}\,\|\mathcal L\psi\|_2$。该算子的[像稠密](../../center-kernel/projection.md#四像的稠密性)，所以得到 $F$ 的方差界。将 $B$ 中各坐标的界加上，使用平方范数三角及 $V\partial_h^2 p_L=\operatorname{Var}_\mu\sum_i |P_Bs_i|^2$，得到 (3)。
 
 ## 选磁场
 
 用 $P(h)=\lim_L p_L(h,0)$、$\alpha=1/125$。固定 $0<h\le1$，置
 $$
-                  t=h^{500/499},\qquad
+                  t=h^{125/122},\qquad
                   M=C t^\alpha+\frac{P(2h)}{2t}.
 $$
 与[双场凸性](field.md#凸性闭合)相同，对于 $0\le u\le h$ 有
@@ -104,16 +119,16 @@ $$
  P(h)\le C\left[
         t^{1+\alpha}+h t^{4\alpha}
          +\frac{h^2}{t}(tM)^{1/18}
-         +\frac{h^4}{t^3}M^2\right].                               \tag{7}
+         +\frac{h^4}{t^3}(tM)^{1/2}\right].                               \tag{7}
 $$
 固定 $h,t$ 送体积后 (2) 的零频率误差消失。
 
-取 $p=1+5/499=504/499$。若 $P(2h)\le K(2h)^p$，则 $M\le C(1+K)h^{4/499}$。直接代入 (7) 只会给出 $K^2$。为避免这点，先把磁场改为 $t=A h^{500/499}$，其中 $A\ge1$ 固定。此时 $M\le C(A^\alpha+K/A) h^{4/499}$，(7) 中四项的 $h$ 次数分别为
+取 $p=1+2/61=126/122$。若 $P(2h)\le K(2h)^p$，则 $M\le C(1+K)h^{1/122}$，(7) 中四项的 $h$ 次数分别为
 $$
-        p,\qquad 1+16/499,\qquad 498/499+28/499,\qquad
-                         496/499+8/499=p .
+        p,\qquad 1+4/122=p,\qquad 119/122+7/122=p,\qquad
+                         113/122+63/122=176/122>p .
 $$
-取 $K=A^2$，各项常数的总和至多为 $C(A^{1+\alpha}+A^{4\alpha}+A^{-1}A^{1/9}+A^{-3}A^2)$，当 $A$ 充分大时不超过 $K$。磁场大于一时相应磁化和局部读数的幂上界仍可由有界性使用。以 $1\le h\le2$ 上的平凡上界为起点，递推得 $P(h)\lesssim h^p$。
+所以 $P(h)\le C'(1+K)^{1/2} h^p$。取 $K$ 充分大，以 $1\le h\le2$ 上的平凡上界为起点，递推得 $P(h)\lesssim h^p$。
 
 最后在固定正交基中用 $Q_a=(s^a)^2-1/N$。对每个 $a$ 有
 $$
