@@ -161,3 +161,47 @@ $$
 因为给定所有 $q$，两项的条件均值正是相应的条件图磁化。一维时用 Griffiths，二维时用同一余弦比较，第一份随本块半径上升，第二份随第一块半径下降。故 (11) 由正关联得出。右侧在 $p=p_{l,z}$ 时的格距上极限有一致常数界。
 
 (11) 的构造只保证总平方比例有序，不保证两套真实开边有相应次序。即使在固定余轴的 (9) 中，单调分位取样也没有给出 (1) 的角速度。反过来，在 (1)–(3) 的运动中，增加 $X$ 开边会提高某些位置的转动速度，减少 $Y$ 开边却会降低它。正关联不能直接从两套开边各自只有单向跳跃推出。
+
+## 单点上已经不能沿用关联
+
+即使采用 (4) 所测的带振幅权读数，(1)–(3) 的实际运动也未必满足 (9)。取一枚孤立点，固定其它坐标使两轴半径为一，$f=1$。下列计算也给出先对半径重标后的一般条件反例。取 $L=\pi/2$，让 $a\downarrow0,\ b\uparrow L$。在 $\lambda\downarrow0$ 时有
+$$
+  \lim_{a\downarrow0,\ b\uparrow L}\mathbb E[A_b(1)B_a(1)]
+       =\lambda^2\left(\frac18+\frac7{12\pi}\right)+O(\lambda^3),
+       \qquad
+  \lim_{a\downarrow0,\ b\uparrow L}\mathbb E A_b(1)\,\mathbb E B_a(1)
+       =\frac{\lambda^2}{4}+O(\lambda^3).
+                                                                    \tag{12}
+$$
+第一式的主系数严格大于 $1/4$。半径为 $r$ 时把 $\lambda$ 换成 $\lambda r$，再在两边乘 $r^2$。因而可取开区间内的固定角度和充分小的正 $\lambda$ 使比较失败。
+
+记初角为 $\theta,\ x=\sin\theta,\ y=\cos\theta$。初始角密度相对均匀律为 $1+O(\lambda^2)$。在极端角 $0$，第一色尚未接入，第二色接入的概率为 $\tanh(\lambda y)$。在第一色外点边打开前，两振幅不变，给定第二色起初接入，留到时间 $s$ 的概率为
+$$
+     \frac{1-e^{-2\lambda y\cos s}}{1-e^{-2\lambda y}}
+                        =\cos s\, (1+O(\lambda)).
+$$
+这是按第一色边尚未开启的运动使用 (3) 的关闭率。第一色开启率是 $\lambda(x\cos s+y\sin s\,H_s)$，其等待因子在全部时间上是 $1+O(\lambda)$。先把末端振幅暂按 $x$ 计算，二次系数为
+$$
+     \mathbb E_\theta xy(xy+y^2/2)
+                               =1/8+1/(4\pi).
+$$
+
+若开启时两色同时连接，到角时间 $u\ge s$ 仍未退出的概率为
+$$
+       \frac{1-e^{-2\lambda\cos(\theta+u-s)\cos u}}
+                 {1-e^{-2\lambda y\cos s}}
+        =\frac{\cos(\theta+u-s)\cos u}{y\cos s}(1+O(\lambda)),
+                        \qquad \theta+u-s<L ,
+$$
+超过该区间则概率为零。确实在同时接入时 $\theta$ 的速度是一，(3) 第二式恰为分子对数导数的负值。实际增量速率为 $\cos(\theta+u-s)$。故振幅增加所给的二次系数为
+$$
+ \begin{aligned}
+   &\frac2\pi\int_0^Ldu\,\cos u\int_0^u ds
+          \int_0^{L-u+s}\sin(\theta+s)\cos^2(\theta+u-s)\,d\theta\\
+    &\qquad=\frac1\pi\iint_{\theta+h\le L}
+       \cos^2(\theta+h)
+           [\cos\theta\cos h+(L-h)\sin(\theta-h)]\,d\theta\,dh
+            =\frac1{3\pi}.
+ \end{aligned}
+$$
+第一步取 $h=u-s$ 并积去 $s$，两角非负。末步互换 $\theta,h$ 取平均，方括号的第二项化为 $(\theta-h)\sin(\theta-h)/2$。在 $\theta+h=v$ 上按 $d\theta$ 积分两项之和为 $\sin v$。这给出 (12) 的左式。右式由单点磁化的一阶项直接得到。所有概率比中的误差对所列开区间一致，通过两端角取限时也可直接以有界性及上述一跳积分作支配。
