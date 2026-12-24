@@ -77,7 +77,7 @@ $$
 $$
            B_{XY}\sum_x(\phi_x-\phi_{x+e})^2
                 -\left\langle\left(\sum_x
-                     (\phi_x-\phi_{x+e})J_x^{XY}\right)^2\rightangle_h .
+                     (\phi_x-\phi_{x+e})J_x^{XY}\right)^2\right\rangle_h .
 $$
 单条角流的均值为零。对余弦及正弦模式相加再除体积和频率乘子，得 (5) 首式。若转动在 $Z,Y$ 平面，原场不受影响，得到次式。
 
