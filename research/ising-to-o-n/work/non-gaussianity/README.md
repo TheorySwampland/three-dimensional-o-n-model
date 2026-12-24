@@ -604,6 +604,8 @@ $$
 
 [紧支 Laplace 插入和单个外点](plateau/border.md)的反射范数平方可按尺度求和。对从内区任意概率出发的单条桥，[首出前缀的未归一 Hellinger 距离平方](reconnect/prefix.md)可按任意内部不交的尺度区间求和。两项都无需 W 或二荷纪录。
 
+对[整张割缝上的非负记录](plateau/edgeplane.md)，具有相同外部格点势的宏观二荷窗也有平方根距离可和的比较。将平面外的内部颜色改用[实高斯横场](plateau/seamfield.md)，每份确定缝资料下各侧的平面荷配分仍有稳定性。
+
 两条桥同时从内区出发时，[相邻层的二次型](reconnect/twoprefix.md)允许任意内窗。若起点用固定小比例的[光滑概率窗](reconnect/annulus.md)，对两条首出前缀的联合测度也得到相邻层未归一 Hellinger 距离平方可和。仍需处理起窗比例趋零。
 
 若 $\limsup R g_R>0$，以[一次访问处的平移平均](reconnect/palm.md)控制多出来的一条普通桥，[同一格点出发的双桥](reconnect/atom.md)也有相对亲和度估计。Hellinger 距离平方的上界还含反射替换误差及四阶亏损的小幂损失，尚未得到一次可和。
