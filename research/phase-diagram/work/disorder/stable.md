@@ -53,7 +53,7 @@ $$
 
 $$
  \begin{aligned}
- B_{ab}&\ge0,\
+ B_{ab}&\ge0,\\
  |D_aD_bD_c\log Z|&\le2R_{ab}R_{ac}R_{bc},                            \tag{4}\\
  |D_aD_bD_cD_d\log Z|&\le C\sum_{\text{四边圈}}R_{ij}R_{jk}R_{kl}R_{li}. \tag{5}
  \end{aligned}
