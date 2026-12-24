@@ -22,6 +22,8 @@
 
 [递减磁振幅](arrival/radial.md)给出另一份可按当前振幅定标的预算。对 $2^jg_{2^j}$ 作固定几何平滑，得到一个与递减列 $M_j$ 可比的量。普通磁四阶亏损和 Laplace 误差均由该列的下降控制。用[整段的相对估计](arrival/relative.md)可把二荷传递的右侧换成 $C m\log(2+n+1/m)$，$m=1-M_b/M_a$，$n=b-a$，不要求 $M_a$ 有正下界。
 
+[普通二点的一次格点 Laplace](plateau/mono.md)绝对可和。紧环带上的牛顿近似误差至多为归一化单步下降量的常数倍，$\sum_j |a_{j+1}-a_j|<\infty$。
+
 [逐级慢变时的速度](summable/logarithm.md)进一步给出，若 $2^j g_{2^j}$ 的相邻比趋一，则对某个 $\epsilon>0$ 有 $Rg_R\lesssim(\log\log R)^{-\epsilon}$。这只排除过慢的衰减，未排除一般的慢变。
 
 [不要求逐级慢变](summable/tower.md)时同一方法给出 $Rg_R\lesssim\exp(-\epsilon\log^*R)$。这里 $\log^*$ 是反复取自然对数至不超过 $e$ 所需的步数。证明在磁振幅总下降很小的长区间内先恢复可积纪录，只对这段上的磁场用 Wick 分解。
@@ -39,6 +41,8 @@
 [恢复四阶修正的全式](arrival/shadow.md)后，三个分对的每一项都是两个牛顿势乘积之间的双线性型，Fourier 乘子为 $-\pi^2|p|$，颜色系数给出同一个非零半正定型。
 
 [一枚 Laplace 磁窗的反射投影](plateau/self.md)给出两个颜色系数的正线性组合按磁振幅对数下降量计的上界。
+
+同一尺度平均中，[分离的同号三荷](plateau/six.md)在六阶自然单位下消失。若无迹系数非零，[两枚 Laplace 窗所选的记录](arrival/palm.md)对反号 Laplace 源只给高斯配对，[符号和实横场的限制](arrival/lateral.md)也同样成立。尚未排除该系数非零。
 
 若起点按内尺度作体积平均，[平移整棵划分树](summable/random.md)可把所有中间尺度的配对亏损同时压到 $C(\sqrt l\,m+l^4m^2)$，$l=\log(2+b)$ 是最大二进下标 $b$ 的对数，$m$ 是此区间内固定可和费用之和。对小亏损的区间可节省一部分对数。
 
