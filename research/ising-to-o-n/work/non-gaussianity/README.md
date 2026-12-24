@@ -512,6 +512,8 @@ $$
 
 在上述归约中，[横向高斯场的判别式](reconnect/window.md)和[多层环平均](reconnect/rest.md)已排除这种线性位移。因此任意固定有限 $N\ge3$，只要同根固定条数的共图臂相对质量有正下界、各固定近窗的终端质量消失，便得到全部固定位置的迟返消失。此处不预设 W，证明在迟返迫使的 $g_L,b_L\asymp L^{-1}$ 情形下用遍历红外涨落推出 W。
 
+对已由[二荷振幅消失](summable/charge.md)排除的 $g_r,b_r\asymp1/r$ 分支，[两条同根臂的中心读数](reconnect/score.md)还会要求加上第二条臂后，第一条臂的极限相对原来有正质量的奇异部分。保留该论证作为多尺度中心标记的应用。
+
 用[独立自旋表的重叠指数矩](reconnect/overlap.md)控制[带一根远腿的切口余图](reconnect/kernel.md)，再作[横向场的 Hermite 比较](reconnect/hermite.md)，可在 W 下恢复固定条同根臂扣完后 $N-2$ 根横轴的全部磁矩。取两个 $p=1+\eta$ 纪录 $L\ll R$，内端另为可积纪录，只需 $b_L/g_L$ 和 $R g_R/(L g_L)$ 有正下界。允许近臂与远臂混合，在路径及余图合并后的测度中使用。
 
 由[零方差方向的有限磁阶](reconnect/degree.md)可去掉上述两个比值限制及内端可积性，只保留首项横向磁矩的结论。用[一条远臂的核](reconnect/trace.md)和[任意条远臂的展开](reconnect/every.md)，内端可积时还得到平均二点在位置平方范数的强收敛。[一弱磁腿与内区谐波](reconnect/response.md)允许用局部位势读出弱端响应。
