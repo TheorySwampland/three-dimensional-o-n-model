@@ -6,6 +6,8 @@
 
 记 $s_i=(X_i,V_i)$。用三个实参数表示每条边的 $JX_iX_j+K V_i\cdot V_j$ 及每点的 $uX_i^2$，$m_X$ 是平移不变 Gibbs 态中纵向均值的最大值。原问题读 $(J,K,u)=(\beta,\beta,0)$。
 
+**改变作用范围的判据。** 任意 $N\ge2$。$\beta\in\mathcal D_N$ 当且仅当对每个 $t>0$，能在原最近邻模型上加平移不变、每点总强度至多 $t$ 的**有限程单轴铁磁键**使纵向有序。见[有限程增键](work/anisotropy/compact.md)与[按每行总强度的稳定性](work/anisotropy/row.md)。作用范围允许依赖 $t$。保留完整 $O(N)$ 对称时可用[三向几何分布的积](work/anisotropy/range.md)，衰减尺度 $R\ge C t^{-8/9}$、总强度 $0<t\le1$ 给出 $m_R(t)\ge c t^{5/6}$。两类都得到固定 $t$、$R\to\infty$ 的磁化极限，正值的充要条件为 $t>a^{-1}$，其中 $a=\lim_{h\downarrow0}M(h)/h$。尚缺把范围缩回最近邻的步骤。
+
 **弱易轴判别。** 对 $N=2,3$ 得到
 
 $$
@@ -47,6 +49,9 @@ $$
 * [长管的逐行损失](work/anisotropy/loss.md)将所有 $N\ge3$ 的盒和指数改进到 $\limsup R^{-(27-\sqrt{213})/12}X_R>0$。[温度方向的传播](work/disorder/thermal.md)在任意正紧区间上给 $S=\chi/N\gtrsim\operatorname{dist}(\beta,\mathcal D_N)^{-6/11}$，包括两侧靠近 $\mathcal D_N$ 的情形。另有[一个根的回归](work/anisotropy/root.md)与[两个四元数](work/center/quaternion.md)。
 * [零场一阶响应](work/disorder/mixed.md)允许任意有界矩阵耦合方向。[带背景的移荷](work/disorder/move.md)估计给定半径的圆周磁化率。[中点赋值的平方和](work/xy/square.md)、[实记录的反向变化](work/erosion/bridge.md)及[弱壳](work/erosion/barrier.md)继续约束 XY 的假设温带。[三维次数表反例](work/xy/fan.md)说明有限能量和次二次长度可以在同一张简单图中出现。
 
+* [弱场带内的转角](work/disorder/gap.md)、[一根空轴](work/anisotropy/single.md)及[三分量正场](work/anisotropy/three.md)给所有 $N\ge3$ 在 $\mathcal D_N$ 上 $X_R\ge cR\sqrt{\log R}$，在 $S_h<\infty$ 时给横向指数长度 $O(S_h/\sqrt{\log(2+S_h)})$。另有[缓变的管场](work/anisotropy/gradual.md)给 $\limsup X_R/R^{(37-\sqrt{203})/22}>0$，[无迹二次扰动](work/disorder/quadratic.md)及[多条开路](work/disorder/tree.md)给高阶矩界。
+* [稀薄记录](work/xy/dust.md)、[无向直线的一荷矩阵](work/xy/strand.md)和[多次标记同圈](work/xy/tag.md)考察假设 XY 温带中的稀疏集。另有[两温度真空的电导](work/xy/window.md)、[多层相加](work/xy/summation.md)及[压低磁窗的弱区](work/erosion/island.md)。
+
 **重入。** XY 的有序集已知为一个区间。对一般 $N$ 仍须排除有序分支的有限右端，也不能预设 $\mathcal D_N$ 为区间。
 
 * **分支内的导数。** 对每个有限 $N\ge2$，在任一有序紧区间，[变温微分](work/thermal/derivative.md)给 $m_*\in C^{1,\gamma}$ 和零场体压强 $p\in C^{2,\eta}$，任意 $\gamma<1/4,\eta<2/3$。[能量谱](work/thermal/kernel.md)给出能量协方差 $O_\epsilon(\langle x\rangle^{-4+\epsilon})$，比热等于实际协方差之和。[定向纯态](work/thermal/local.md)的任意固定窗边缘在总变差下连续可微。证明依赖[累积量](work/thermal/cascade.md)，尚缺 $m_*'/m_*$ 临近候选右端的单侧控制。也可考察[终止与继续的差](work/thermal/stop.md)。
@@ -71,6 +76,9 @@ $$
 * [谱范数版](work/inequality/spectral.md)将该小耦合条件放宽为 $\|J\|_{2\to2}\le cN$。在行和条件下，[任意多小场](work/inequality/magnetic.md)和[任意齐次同向场](work/inequality/field.md)给出沿场磁化的逐键单调性。
 * [能量恒等式](work/thermal/dissipation.md)和[开链的方向响应](work/thermal/contact.md)保留了真实温度导数中的正项。[方向律的一阶近似](work/thermal/tangent.md)可在无磁化发散点留下[局部一致的线性泛函](work/thermal/linear.md)。[两份高温图](work/thermal/urn.md)给逐个位置的颜色换接权。
 
+* [斜轴的二值探针](work/anisotropy/oblique.md)对 $N\ge3$ 在任意正紧逆温区间给 $M_\beta(h)^{23/3}-m_\beta^{23/3}\le C h^{1/3}$、$|m_\beta^{13/3}-m_{\beta'}^{13/3}|\le C|\beta-\beta'|^{13/59}$。[热响应的幂和](work/thermal/entropy.md)给 $p'$ 的 Hölder 指数 $13/59$，并控制有序点 $\log m$ 的逐键导数的 $\ell^{72/13}$ 范数。[非均匀变温](work/thermal/profile.md)允许 $\ell^{72/59}$ 的真实耦合改变。
+* [四分量正交双标架](work/frame/rotation.md)证明逐点正交时任意多条双副本差边的非负性，[四价混合](work/frame/mixture.md)说明把正交与平行标架混用时出现负项。另见[球面图的 Bethe 比较](work/inequality/bethe.md)、[单端响应比](work/inequality/ratio.md)及[逆距离幂图](work/inequality/conformal.md)。
+
 ## 大分量
 
 令 $G_0$ 为三维正格点 Laplace 算子的无质量格林核原点值。[临界平移](work/large/shift.md)得到一个以收敛积分给出的常数 $\sigma>0$。对 $\beta\in\mathcal D_N$ 且 $\beta\le NG_0$，
@@ -85,7 +93,7 @@ $$
 $$
 [越过原有指数](work/large/beyond.md)进一步把上式右端改为 $C N^{-1/2-\eta}$，其中 $\eta>0$ 是绝对常数。特别是 $\beta_c-\beta_*\lesssim N^{-1/2-\eta}$。目前给出的 $\eta=10^{-13}$ 只说明方法可以越过这个指数。尚未排除固定 $N$ 下窗口内有多个阈值。
 
-取任意固定 $\alpha>0$，$N^{-1/2+\alpha}\le t\le C$。在 $\beta=NG_0-\sigma-t$，无限格点磁化率 $\chi\sim N^2/[G_0(4\pi t)^2]$，轴向指数衰减率 $\tau\sim4\pi t/N$。在 $\beta=NG_0-\sigma+t$，$\beta m_*^2\sim t$。若 $\beta\ge\beta_*$ 后再出现可和点，必须有 $\chi\gtrsim_\epsilon N^{3-\epsilon}$ 和 $\tau\lesssim_\epsilon N^{-3/2+\epsilon}$。以下 $\lesssim_*$ 允许乘固定的 $\log(2N)$ 幂。
+[邻域估计](work/large/nearby.md)及[穿过窗口](work/large/crossing.md)给如下推论。取 $t=t_N\le C$，$t N^{1/2+\eta}\to\infty$。在 $\beta=NG_0-\sigma-t$，无限格点磁化率 $\chi\sim N^2/[G_0(4\pi t)^2]$，轴向指数衰减率 $\tau\sim4\pi t/N$。在 $\beta=NG_0-\sigma+t$，$\beta m_*^2\sim t$。若 $\beta\ge\beta_*$ 后再出现可和点，必须有 $\chi\gtrsim N^{3+2\eta}$ 和 $\tau\lesssim N^{-3/2-\eta}$。以下 $\lesssim_*$ 允许乘固定的 $\log(2N)$ 幂。
 
 * [窗口首根](work/large/window.md)和[有指定远腿的全阶累积量](work/large/cumulant.md)适用于任意有限零场铁磁图。任意 $k$ 个点积的累积量为 $O_k(N^{1-k})$，并可从中另提一个指定标签到其余标签的二点之和。
 * [三标签平均](work/large/average.md)与[响应方程](work/large/response.md)利用反射平移在局部方程中同时控制二、三点积的累积量。[加权迭代](work/large/bootstrap.md)记录只用四阶输入的较弱路线。
@@ -100,7 +108,7 @@ $$
  S_a(z)\asymp\frac{|a|^2}{(1+|z|)^2(1+|z-a|)^2}>0
  \quad\big(1+\min(|z|,|z-a|)\le N^{-\epsilon}\min(N,N^{1/6}|a|^{5/6})\big).
 $$
-对 $1\ll |a|\le N^{1-\eta}$ 且 $0<\epsilon<\eta/6$，此区域的和为 $(4\pi\beta/N+o(1))|a|$，尚缺外部的符号和大小。原有近端正号区域只到 $N^{1/8}$ 附带对数因子。
+对 $1\ll |a|\le N^{1-\eta}$ 且 $0<\epsilon<\eta/6$，此区域的和为 $(4\pi\beta/N+o(1))|a|$。在 $|\beta-NG_0+\sigma|\le N^{-2/5}$，[移动位置](work/large/mobile.md)与[更宽的近端正号](work/large/extra.md)将 $|a|\ge N^{1-\gamma/100}$ 的正号半径提高到 $N^{1+\gamma/5}$，其中 $\gamma=10^{-12}$，可和时另要求 $g(a)\ge N^{-14}$ 或文中的指数长度条件。尚缺外部的符号和大小。
 
 **任意边界。** 固定 $|\beta-NG_0|\le C_0$，包括所有候选阈值。写 $M_N=\sqrt N/\log^4(2N)$，$r=\min(R,M_N)$。[拼合小盒](work/large/patch.md)及[连续格林核唯一性](work/large/liouville.md)给半径 $R$ 盒中[任意外自旋的内点估计](work/large/limit.md)，
 $$
@@ -153,3 +161,4 @@ $$
 * **任意态的约束。** [冻结符号的相对熵](work/interface/cut.md)给无穷远任意割上的必要代价。[平面次数表](work/interface/degree.md)允许任意确定性外自旋。若有异于平移不变参考态的纯态，则次数正的诱导图上几乎必然有任意多条顶点不交的无穷路。后一个结论对 XY 不附加假设，$N\ge3$ 需文中的正场条件。
 * **自由长短柱。** [合并记录](work/center/merge.md)与[圈抽样](work/center/loop.md)表明某些少量信息已足以辨别两柱。[边次数](work/center/occupation.md)给出条件图，[径向原函数](work/center/primitive.md)与[高斯边观测](work/center/edge.md)允许五分量只读一轴的带噪信号。尚缺相应的熵上界。
 * **整格识别。** 对 $N\ge5$ 零场可逼近态，[留圈访问次数](work/center/visit.md)与[连续分拆](work/center/clock.md)各自保留它与平移不变参考态之间的[整格总变差](work/center/tail.md)。五分量时可以只读每点一个访问次数。
+* [只读删空连通集后的中性角矩](work/interface/neutral.md)进一步缩小单周期判据。[条件角曲率的指数矩](work/interface/tilted-rod.md)与[薄层角平移](work/interface/surface-gauge.md)允许逐点转角。[两色交比](work/interface/rank.md)另有二元方程表述。
