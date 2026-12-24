@@ -44,6 +44,7 @@ $$
 * [单流独立抽取](work/xy/half.md)、[随机拆分](work/xy/coin.md)及[单源中点律](work/xy/split.md)用一份物理流的记录。另有[单流偶荷开图](work/erosion/even.md)和[能量方差的下降](work/erosion/entropy.md)。
 * [法向损失与近邻三点](work/erosion/normal.md)给 XY 的 $\beta_c<0.477$，另有[净流与三键累积量](work/erosion/matrix.md)及[高荷局部模板](work/xy/local.md)。
 * [任意荷的倍荷不等式](work/harmonic/double.md)在 $\beta_\chi<\gamma\le\beta_c$ 给 XY 的轴向 $q$ 荷二点 $k_q$ 以 $r^{(5q^2+4)/6}k_q(r)\to\infty$ 的限制，$q$ 为二次幂。另有[弱易轴的四次谐波](work/xy/pair.md)、[定向的等号](work/xy/interval.md)和[互补配置](work/xy/witness.md)。
+* [长管的逐行损失](work/anisotropy/loss.md)将所有 $N\ge3$ 的盒和指数改进到 $\limsup R^{-(27-\sqrt{213})/12}X_R>0$。[温度方向的传播](work/disorder/thermal.md)在任意正紧区间上给 $S=\chi/N\gtrsim\operatorname{dist}(\beta,\mathcal D_N)^{-6/11}$，包括两侧靠近 $\mathcal D_N$ 的情形。另有[一个根的回归](work/anisotropy/root.md)与[两个四元数](work/center/quaternion.md)。
 
 **重入。** XY 的有序集已知为一个区间。对一般 $N$ 仍须排除有序分支的有限右端，也不能预设 $\mathcal D_N$ 为区间。
 
@@ -64,6 +65,8 @@ $$
 * [任意有限图的二次球谐](work/inequality/harmonic.md)给 $g^2\le (2\sqrt q+(N-2)q)/N$，$g,q$ 为一次和二次带状球谐的均值。特别 $q\ge g^4$。另有[直接边的谐波比](work/anisotropy/direct.md)及[四点交叉段](work/inequality/corner.md)。
 * [擦圈后的禁配概率](work/inequality/erase.md)、[一个子格的度数表](work/thermal/side.md)和[稀疏随机点集](work/thermal/seed.md)给宏观圈的条件分拆及有限点抽样的极限。另见[弥散抽样](work/thermal/spread.md)和[稠密点集](work/thermal/dense.md)。
 * [三分量定向图](work/thermal/spinor.md)及[宏观分拆](work/thermal/directed.md)给出与单次自旋相联的两向箭头表示，有[高分量投影版](work/thermal/projection.md)。[无限轨迹](work/thermal/trajectory.md)、[两次返回](work/thermal/return.md)、[局部切开](work/thermal/cut.md)得到[沿途占用](work/thermal/clock.md)与[容量](work/thermal/capacity.md)。
+* [单点不同轨迹数](work/thermal/hit.md)及[逼近端点的取根律](work/thermal/palm.md)给出[点时间微分](work/thermal/pore.md)和[逐箭生成式](work/thermal/arrow.md)。[逐边插入](work/thermal/ribbon.md)把三分量定向图的权写成带状图的回路数和亏格。
+* **一般图的一致高温区。** 存在绝对常数 $c>0$，任意有限零场铁磁图满足 $\max_i\sum_j J_{ij}\le cN$ 时，任意两点积的协方差非负。把两条不同非自环测量键加到正边图上，严格性等价于有经过两者的简单圈。[最短共同圈](work/inequality/gate.md)与[反序区间的换路](work/inequality/splice.md)处理任意长的圈和交错障碍，[收敛](work/inequality/uniform.md)与[累积量](work/inequality/cumulant.md)给出常数范围。尚未覆盖三维临界温度。
 
 ## 大分量
 
@@ -125,6 +128,8 @@ $$
 
 [分段热流](work/interface/bridge.md)、[中点流](work/interface/transport.md)及[场重数递减](work/interface/field.md)在次数表上实现随强度变化的预测与流。[两条开迹](work/interface/field-switch.md)读场重数之差。[冻结电网](work/interface/volume.md)在零磁化时即使用似然比作顶点质量仍然常返。[停时测角](work/interface/exit.md)用另一种可调整边强的观测。
 
+[普通流的着色](work/xy/color.md)和[给定中点的条件核](work/xy/kernel.md)在 $\beta_\chi\le\beta\le\beta_c$ 给出 XY 的对称拆分后从固定窗到距离 $r$ 以外的条件混合系数，均值上界 $C r^{-1-\epsilon}$。另有[继续披露](work/xy/phase.md)和[有符号边](work/erosion/signed.md)。
+
 [四轴二部行列式](work/center/determinant.md)、[双平面绕数](work/center/winding.md)及[两槽删除](work/interface/minor.md)保留场角及化学势响应。[辅助方阵](work/interface/reservoir.md)可读一般图上任意有限分量的中性荷。
 
 ## 临界边界
@@ -132,7 +137,8 @@ $$
 自由盒结果与任意 Gibbs 态的结果分列。此处均可在 $m_*(\beta)=0$ 使用，特别包括 $\beta_*$ 与 $\beta_c$。
 
 * [稀疏点集的输运](work/interface/code.md)与[局部收敛和熵密度](work/interface/local.md)及[三、四分量版](work/interface/block.md)可用于不连通的点集。XY 若有异态，则每个单一谐波的全体点位联合律在任意有限窗外都能区分它，见[对称化识别](work/erosion/projection.md)。另有[局部正交向量](work/interface/score.md)。
-* **固定中心。** [易平面增压](work/center/easy.md)结合[两平面交换](work/center/exchange.md)把普通自由立方盒全列收敛扩到 $N\ge16$，[二值探针](work/center/probe.md)和[平方根信息界](work/center/precision.md)再至 $N\ge14$。结合已有 $N\le4$ 的结论，剩余 $5\le N\le13$。推导要用[两点二次谐波](work/center/product.md)和[逐点撤去记录](work/center/leave.md)。前期[投影输运](work/center/metric.md)、[保半径方向更新](work/center/window.md)结合[部分记录](work/center/sparse.md)、[揭示估计](work/center/reveal.md)、[磁化幂界](work/center/thinning.md)和[低频曲率](work/center/charge.md)，将 $N\ge852$ 扩至 $N\ge374$。另有[条件角增压的导数](work/center/score.md)。
+* **固定中心。** [易平面增压](work/center/easy.md)结合[两平面交换](work/center/exchange.md)把普通自由立方盒全列收敛扩到 $N\ge16$，[二值探针](work/center/probe.md)和[平方根信息界](work/center/precision.md)再至 $N\ge14$，[双重方差缺口](work/center/deficit.md)再至 $N\ge12$。结合已有 $N\le4$ 的结论，剩余 $5\le N\le11$。推导要用[两点二次谐波](work/center/product.md)和[逐点撤去记录](work/center/leave.md)。前期[投影输运](work/center/metric.md)、[保半径方向更新](work/center/window.md)结合[部分记录](work/center/sparse.md)、[揭示估计](work/center/reveal.md)、[磁化幂界](work/center/thinning.md)和[低频曲率](work/center/charge.md)，将 $N\ge852$ 扩至 $N\ge374$。另有[条件角增压的导数](work/center/score.md)。
+* **XY 任意边界。** 若存在异态 $\eta$，则[删去整盒的配分比](work/radial/growth.md)满足 $L_\eta(Q_r)/r^{2p}\to\infty$，$p>1$ 与普通二点的严格幂相同。全格参考态中[有方向的补边](work/radial/tilt.md)或[整张指定方向表](work/interface/slope.md)从 $Q_r$ 出发，可达集有限的概率都必须为 $o(r^{-2p})$。还可允许[少量出容量](work/radial/port.md)。直接改成一份普通流的无向簇有[有限图障碍](work/radial/cycle.md)。
 * [普通链的谱条件](work/radial/potential.md)给不同 XY Gibbs 态的两份径向配分比所必需的放大程度。对任意 $N$，[高斯分离层](work/interface/fisher.md)与[正交子空间](work/interface/matrix.md)用相对 Fisher 信息描述非唯一所需的熵变化。
 * [锥内外场](work/inequality/wedge.md)在 $N=3,4$ 时允许外自旋在共同三维空间内，并落入两根一致不共线的轴给出的闭半球之交，得到固定窗总变差收敛。XY 任意角还有[壳层熵](work/interface/layer.md)和[异号截口](work/interface/door.md)的必要条件。
 * **一个平移周期。** [局部化学势](work/rod/box.md)和[连通集的角曲率](work/rod/path.md)给出[单周期唯一性](work/rod/line.md)。所有 $N$ 的零场有限铁磁图可逼近态，只要在某个非零格向量平移下不变就等于参考态。也允许在外部沿 $N-2$ 个轴加任意实场，另一轴加非负场。更一般地，任意连通 $n$ 点集上，局部偏差超过固定正数的位置数一致为 $o(n)$。这还允许孤立偏差，且没有去掉可逼近性条件。
