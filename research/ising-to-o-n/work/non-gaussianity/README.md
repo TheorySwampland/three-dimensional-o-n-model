@@ -502,6 +502,8 @@ $$
 
 若再有 $c_s/c_r\to\lambda>0$，则[平面上的双荷预测](radiallaw/align.md)有二阶强收敛。与根处真二荷比较时要保留归一化因子 $\lambda$，未确定其必为一。
 
+不加正下界仍有[缩窗预测的固定阶矩](radiallaw/patch.md)。当比值趋零，[镜面的横向余项](radiallaw/transverse.md)只剩一个未定的二阶系数。对[整组缩窗](radiallaw/plane.md)该系数形成正半定核，且决定了[两个缩窗与两个普通端的空间公式](radiallaw/space.md)。
+
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
 ## 大纵场下的实际时间
