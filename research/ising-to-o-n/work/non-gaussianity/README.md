@@ -666,6 +666,10 @@ $$
 
 [四枚外腿同时移近](reconnect/outer.md)配合[任意两根的反射](reconnect/screen.md)允许起点都是格点。在小权重记录上[保留筛选再取最大值](summable/collar.md)，能把镜侧两枚任意根换成体积窗的费用降到 $C\eta_t^2$，也允许固定多枚额外普通腿。这个平方改进只涉及镜侧替换。
 
+[给定一块横向自旋](plateau/report.md)也能估计 $R_D=\mathbb E[z_P^2\bar z_D^2\mid\mathcal Y]$ 的正部，允许两枚内根都在同一个真点。权重按 $R_H$ 取高矩，$D=W-U,\ H=W+U$。在 $\limsup Rg_R>0$ 时，[两桥实际时间及余图二次读数](reconnect/transverse.md)给这类权重的一个来源。
+
+对小亏损段，[真点的一次与二次响应](positive/jet.md)和[保留两条外腿之间的一次真实切口](reconnect/onecut.md)把正部费用压到 $m^{3/4}$ 加上涉及两项双腿增量的余项。在上述条件下尚不能去掉同点二荷的相对增量。
+
 任意固定阶的[带权反射递推](reconnect/iterate.md)使上式中的带权估计只损失任意小的固定指数。另有[同侧正窗的 Harnack 比较](plateau/local.md)与[外侧根交错](plateau/ratio.md)。特别将[零和窗的带内算子](arrival/slab.md)再用于[多出一对普通腿](plateau/stair.md)的情形，得到[两级带权通量](arrival/amplify.md)。对盒缝外两枚相同的壳差 $D=v_s-v_r$，若盒内的一枚根 $Q$ 在内尺度作体积平滑，另一枚 $P$ 任意，则 $\int A(P,Q)|B(D,D)|\lesssim\gamma^{3/4}$，$\gamma$ 是单腿通量费用、端点的可和误差与 $S_Q(v_s,v_s)$ 之和。这里绝对值在盒缝积分里面。
 
 在[最大值与条件 Cauchy 之间再作一次插值](arrival/exact.md)，镜侧两枚真根换成体积窗可以完全没有加性误差。两枚内根都任意时，$B(D,D)$ 的正部费用至多 $C(\gamma^{3/4}+\gamma^{1/4}S_{P+P'}(D,D))$。还要控制负部。
