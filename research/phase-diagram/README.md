@@ -22,15 +22,18 @@ $$
 * [可和区稳定性](work/disorder/stable.md)给任意 $N$ 的逆方向。若 $\beta\notin\mathcal D_N$，所有小的实易轴扰动下均有全分量复场的统一无零邻域及指数关联界。允许非均匀耦合，实参数仍需满足文中的锥约束。
 * [纵横逐键比较](work/axis/comparison.md)在 $N=2,3$ 给出 $J\ge K>0,u\ge0$ 时纵向单项式的正纵向响应和负横向响应。两者大小均与端点平方响应一致可比。若 $\beta\in\mathcal D_N$，则沿 $J=\beta+t,K=\beta+\kappa t,u=0$，$0\le\kappa<1/(N-1)$，有 $m_X\ge c(1-(N-1)\kappa)t$。
 * [弱轴多点界](work/axis/transverse.md)给任意 $N$。把所有外腿路径从弱轴换到强轴，沿路径插入自环。以最小匹配距离控制任意阶弱轴矩及压强。结合前述结果，在 $\beta\in\mathcal D_N$、$N=2,3$ 时精确确定三条坐标切片去掉交点后的纵向有序与无序两侧。
-* [弱场幂次下界](work/disorder/charge.md)给 $N=3,4$ 且 $\beta\in\mathcal D_N$ 时 $M(h)\ge c h^{5/11}$，将 $M(h)/\sqrt h\to\infty$ 提升为严格幂次。
+* [弱场幂次下界](work/disorder/charge.md)给 $N=3,4$ 且 $\beta\in\mathcal D_N$ 时 $M(h)\ge c h^{5/11}$，将 $M(h)/\sqrt h\to\infty$ 提升为严格幂次。[高次谐波](work/anisotropy/harmonic.md)另给 $c_2\ge c h^{5/6}M^{1/6}$、$M^2 c_2 c_3 c_4\ge c h^5$，其中 $c_j=\langle(X+\mathrm iY)^j\rangle$。
 * [XY 弱轴](work/xy/weak.md)与[易轴增压](work/xy/tilt.md)给假设中间温带中的可积性和 $m_X(\beta,\beta,u)=o(u^{1/4}/\sqrt{\log(1/u)})$。这个上界与线性下界相容。[平面读数](work/xy/plane.md)给仅在一个格平面加易轴项时的增压二阶系数。
 * [XY 自由薄层](work/xy/slab.md)限制 $\beta<\beta_c$ 时增厚薄层的质量。在 $\beta_\chi<\beta_c$ 的假设下，还要把有限截面的限制与无穷体积的不可和相联系。
 * [XY 横向开迹](work/xy/ray.md)和[旋转恒等式](work/xy/ward.md)在 $\beta_\chi\le\beta\le\beta_c$ 上一致给出 $\chi_Y^{-1}=h/m+o(u+t)$，$t$ 是纵向增键，$u$ 是单点易轴，$m$ 是正场 $h$ 下纵向均值。特别在 $h=0+$，$(u+t)\chi_Y\to\infty$。[两色相交](work/disorder/fusion.md)给出同一读数与截断泡图的上界。
 * [XY 纵向下界](work/disorder/plane.md)用两份原模型的随机删点。[弱高斯记录](work/xy/channel.md)处理一面或两面上的恢复量。[单坐标双流](work/disorder/tangle.md)和[随机障碍](work/disorder/obstacle.md)给任意垂直记录下的标量 GHS 和微分不等式，仍需控制记录律随温度的变化。
 * [弱易轴的矩比较](work/axis/power.md)在 $N=3,4$ 用条件圆周，绕过四分量单轴格条件的一部分。[条件磁化率](work/axis/block.md)给任意 $N$、零磁化时，给定振幅或实际开簇后盒和二阶矩的下尾。
 * [XY 三次谐波](work/disorder/triple.md)给发散点齐次小场下 $C_3\ge c h$、$C_2\ge c\sqrt{hM}$。[二荷剩余图](work/xy/mix.md)和[单臂削弱](work/xy/drain.md)在趋近闭温带的正场和易轴混合极限下给 $C_3=o(mC_2)$、$u+t+hm=o(C_2)$。另有[按二荷盒和选择易轴强度](work/disorder/clock.md)。
-* [XY 有序曲线](work/xy/onset.md)、[时间标记](work/xy/segment.md)从高温侧考察临界易轴强度 $a_c$。[亚弹道界](work/disorder/bend.md)对所有 $\beta\le\beta_c$ 的普通开迹给出线性位移的指数小上界。结合[二、三阶时间矩](work/xy/mark.md)和[位移排序](work/xy/peak.md)，得到 $a_c\sqrt B\to\infty$，$B$ 是按磁化率加权的一阶开迹时间。
+* [XY 有序曲线](work/xy/onset.md)、[时间标记](work/xy/segment.md)从高温侧考察临界易轴强度 $a_c$。[亚弹道界](work/disorder/bend.md)对所有 $\beta\le\beta_c$ 的普通开迹给出线性位移的指数小上界。结合[二、三阶时间矩](work/xy/mark.md)和[位移排序](work/xy/peak.md)，得到 $a_c\sqrt B\to\infty$，$B$ 是按磁化率加权的一阶开迹时间。[任意阶标记](work/xy/duration.md)进一步给 $a_c\ge c_\epsilon \xi^{-\epsilon}\chi/B$，$\xi$ 是轴向指数长度。另见[场下供体](work/xy/donor.md)及[谐波比与微分不等式](work/disorder/ratio.md)。
 * [向上变温](work/interface/raise.md)在假设 XY 中间温带时控制单臂的径向响应。[两份转子的高斯边观测](work/gauge/channel.md)把磁化率写成预测量的和，观测强度与逆温度仍须区分。
+
+* [四分量两圆周](work/anisotropy/replica.md)、[纵横响应](work/anisotropy/response.md)及[横向旋转](work/anisotropy/transverse.md)证明四分量的几种弱扰动有序能相互传递。从 $\mathcal D_4$ 单独推得其中一种有序仍待解决。
+* [四副本分解](work/erosion/hadamard.md)与[零场高斯记录](work/erosion/gaussian.md)保留热响应的平方结构。[两行梯子](work/erosion/ladder.md)排除在一般图上逐键给角流平方界再提磁关联幂，三维全格的总通量问题仍开放。
 
 **重入。** XY 的有序集已知为一个区间。对一般 $N$ 仍须排除有序分支的有限右端，也不能预设 $\mathcal D_N$ 为区间。
 
@@ -38,7 +41,7 @@ $$
 * [横向谱](work/thermal/spectrum.md)与[变温连续模](work/thermal/temperature.md)给每个有序紧区间上的撤场余项。$m_*$ 局部 Hölder 指数可取任意 $\gamma<16/23$，刚度可取任意 $\eta<2/23$。[不变块估计](work/thermal/shell.md)和[零场偏差](work/thermal/bias.md)将两项指数分别提高到任意 $\gamma<8/11$ 和 $\eta<2/11$。[实源熵](work/thermal/source.md)再提高到 $\gamma<3/4$ 和 $\eta<1/4$。常数可能在有序集边界发散。
 * [相邻二阶子式](work/inequality/radial.md)给半径响应的充分条件。[两点高斯幂](work/inequality/two.md)和[树上一般径向权](work/inequality/tree.md)已分别得到相应的有符号比较。[邻点加边](work/inequality/fill.md)在保留球面顶点时给出另一种归约。
 * [共端谐波](work/thermal/terminal.md)、[平方半径](work/thermal/radius.md)及[条件圆周场](work/thermal/probe.md)给 $N\ge3$ 在**任意**正紧温度区间上 $M_\beta(h)-m_\beta\le Ch^\gamma$、$|m_{\beta'}-m_\beta|\le C|\beta'-\beta|^{6\gamma/(5+6\gamma)}$，$N=3,4$ 取 $\gamma=1/5220$，$N\ge5$ 取 $\gamma=1/8510$。见[整盒同点耦合](work/thermal/hamming.md)。若已知一端零磁化，[原单元的端点估计](../ising-to-o-n/work/uniform-phase-diagram/ordering/bubble.md)指数更好。
-* [双副本的球谐次数](work/inequality/weyl.md)、[双线配对](work/inequality/pair.md)和[等长变换](work/inequality/boost.md)给若干串联下的系数正性。任意图的两键比较仍然缺失。
+* [双副本的球谐次数](work/inequality/weyl.md)、[双线配对](work/inequality/pair.md)和[等长变换](work/inequality/boost.md)给若干串联下的系数正性。[三向量并联](work/inequality/channel.md)与[两行插值](work/inequality/grid.md)给[任意串并联图](work/inequality/jack.md)上双副本两键差的逐系数非负性。任意图的两键比较仍然缺失。
 
 ## 大分量
 
@@ -54,13 +57,14 @@ $$
 * [三标签平均](work/large/average.md)与[响应方程](work/large/response.md)利用反射平移在局部方程中同时控制二、三点积的累积量。[加权迭代](work/large/bootstrap.md)记录只用四阶输入的较弱路线。
 * [多对数窗口](work/large/mass.md)先将二点与无质量格林核的偏差压到 $O(\log^{30}(2N)/N)$。[三点积项的主部抵消](work/large/cancel.md)把响应方程的控制范围推过半径 $\sqrt N$。[比较两个远点](work/large/difference.md)消去共同的局部修正，给出可用于精确平移的误差。
 
-[不齐次鞍点](work/large/gram.md)给临界点全格矩阵方程的无对称性唯一解。[任意确定边界](work/large/boundary.md)在半径 $R$ 的盒内给
+**任意边界。** 固定 $|\beta-NG_0|\le C_0$，包括所有候选阈值。写 $M_N=\sqrt N/\log^4(2N)$，$r=\min(R,M_N)$。[拼合小盒](work/large/patch.md)及[连续格林核唯一性](work/large/liouville.md)给半径 $R$ 盒中[任意外自旋的内点估计](work/large/limit.md)，
 $$
- \sup_{i,j\in Q_{R/2}}
  \left|\langle s_i\cdot s_j\rangle-U(i-j)/G_0\right|
-     \le C\left(R^{-1}+N^{-1/3}+|\beta/N-G_0|\right).
+       \le C\min(1/r, |i-j|/r^2),\qquad i,j\in Q_{R/2}.
 $$
-在所有候选阈值，任意两份无限体积 Gibbs 态在固定有限窗的 $W_2$ 距离至多 $C_F N^{-1/6}$，距离采用单位自旋的欧氏乘积度量。这一项允许任意边界，仍有固定 $N$ 余项。
+[整格逐点输运](work/large/transport.md)给任意两个无限体积 Gibbs 态的一个共同耦合，使每个点的均方根距离都至多 $C N^{-1/4}\log^2(2N)$，采用单位自旋的欧氏距离。推导先用[不齐次鞍点](work/large/gram.md)和[任意边界的方差](work/large/boundary.md)达到 $N^{1/3}$，再用[局部能量](work/large/interior.md)和[小盒远点误差](work/large/cell.md)越过这个尺度。
+
+[点积涨落](work/large/fluctuation.md)和[方向差](work/large/direction.md)在固定窗给 $\sqrt N$ 倍的中心化点积及指定有限多个坐标的自旋差的联合高斯极限，总变差误差 $O_F(N^{-1/4}\log^6(2N))$。此处允许任意 Gibbs 态。尚未在放大后的单个方向上控制共同偏移，以上各界也都留有固定 $N$ 余项。
 
 ## 无源记录与数刚性
 
@@ -81,6 +85,8 @@ $$
 
 [两份自由有向流](work/interface/dual.md)给出另一个 XY 充分条件。两份独立无源 Taylor 展开中任一方向有箭头就开边，若并图无无穷簇，则任意 Gibbs 态相同。[有限尺寸试验](work/interface/bond.md)不能判定临界无穷簇。
 
+[分段热流](work/interface/bridge.md)、[中点流](work/interface/transport.md)及[场重数递减](work/interface/field.md)在次数表上实现随强度变化的预测与流。[两条开迹](work/interface/field-switch.md)读场重数之差。[冻结电网](work/interface/volume.md)在零磁化时即使用似然比作顶点质量仍然常返。[停时测角](work/interface/exit.md)用另一种可调整边强的观测。
+
 ## 临界边界
 
 自由盒结果与任意 Gibbs 态的结果分列。此处均可在 $m_*(\beta)=0$ 使用，特别包括 $\beta_*$ 与 $\beta_c$。
@@ -89,3 +95,4 @@ $$
 * **轴向判据。** [内盒与全格同场比较](work/interface/pin.md)对 $N\ge3$ 只需在一列场强上控制相关体积，并只要求所考察的 Gibbs 态具有特定的轴向非负性。未证所有态均满足该条件。
 * **任意态的约束。** [冻结符号的相对熵](work/interface/cut.md)给无穷远任意割上的必要代价。[平面次数表](work/interface/degree.md)允许任意确定性外自旋。若有异于平移不变参考态的纯态，则次数正的诱导图上几乎必然有任意多条顶点不交的无穷路。后一个结论对 XY 不附加假设，$N\ge3$ 需文中的正场条件。
 * **自由长短柱。** [合并记录](work/center/merge.md)与[圈抽样](work/center/loop.md)表明某些少量信息已足以辨别两柱。[边次数](work/center/occupation.md)给出条件图，[径向原函数](work/center/primitive.md)与[高斯边观测](work/center/edge.md)允许五分量只读一轴的带噪信号。尚缺相应的熵上界。
+* **整格识别。** 对 $N\ge5$ 零场可逼近态，[留圈访问次数](work/center/visit.md)与[连续分拆](work/center/clock.md)各自保留它与平移不变参考态之间的[整格总变差](work/center/tail.md)。五分量时可以只读每点一个访问次数。
