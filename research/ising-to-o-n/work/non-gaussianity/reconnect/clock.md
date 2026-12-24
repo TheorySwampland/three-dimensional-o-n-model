@@ -13,7 +13,7 @@ $$
                \int T_i^1T_j^2\,d\Pi&\lesssim b_d^2\,(d/t)^2 .
              \end{aligned}}                                         \tag{1}
 $$
-亲缘的两端可以隔任意多层。第二行保留另一臂与该臂的真实相互作用；第三行在两个标记很接近时比第二行更小。这里不把二臂质量除掉。
+两桥的起点和终点可以隔任意多层。第二行保留另一臂与该臂的真实相互作用。第三行在两个标记很接近时比第二行更小。这里不把二臂质量除掉。
 
 以下取 $P'=\sqrt t\,P,\ U'=U/\sqrt t$，对 $\Pi$ 不造成变化。置 $K=\langle z_i^2\bar z_j^2\rangle$。当 $i\ne j$ 时，$K\asymp b_d^2$，且 $G_{ij}=\langle z_i\bar z_j\rangle\asymp1/d$，由分离核和有限距离下的正性。取
 $$
@@ -31,7 +31,7 @@ $$
            F_j(v)=(-\mathrm i)^j\langle z_i^j e^{-\mathrm i v Z}\rangle,
                            \qquad 0\le j\le2 .
 $$
-给 $\xi$ 方向加非负位置源并连续作两次偏导，属于[共同纵轴上的实稳定逼近](../replica/hit.md#三个共用纵向的零方向)。$F_j$ 在零点的重数恰为 $j$，因 $\xi$ 自乘零，与两种窗方向内积均为一，次数 $j$ 的首项严格正。于是
+给 $\xi$ 方向加非负位置源并连续作两次偏导，属于[共同纵轴上的实稳定逼近](../replica/hit.md#三个共用纵向的零方向)。$F_j$ 在零点的重数恰为 $j$，因 $\xi$ 自乘零，与两种窗方向内积均为一，次数 $j$ 的首项系数符号为 $(-1)^j$ 且非零。于是
 $$
          |[v^4]F_2|\le |[v^2]F_2|\,|[v^2]F_0| .                    \tag{2}
 $$
@@ -60,14 +60,14 @@ $$
 $$
                         d_{4,1}\lesssim K\sqrt{d/t}.                \tag{4}
 $$
-在最高次，把四枚固定标签全改成正荷，两种普通窗改成负荷，只损固定的颜色倍数。对 $P'$ 和 $U'$ 分别用[一枚同号远腿 (1)](../arrival/remote.md#任意固定数目的同号远腿)。它们离 $i$ 的距离分别与 $t,R$ 可比，远端单点的权分别为 $O(\sqrt d/t),O(\sqrt d/R)$。乘总质量 $\sqrt t,O(R/\sqrt t)$ 得 (4)。若距离与 $d$ 的倍率有界，$P'$ 仍允许真点。此时也可直接用[同号对数导数](../plateau/row.md)在固定反号源 $q+\sqrt{t/d}\,H$ 下将两个双荷组分开，
+在最高次，把四枚固定标签全改成正荷，两种普通窗改成负荷，只损固定的颜色倍数。直接用[同号对数导数](../plateau/row.md)在固定反号源 $q+\sqrt{t/d}\,H$ 下将两个双荷组分开，
 $$
       \frac{\langle z_i^2 z_j^2 \bar z_{q+\sqrt{t/d}H}^{\,4}\rangle}{4!}
          \le \prod_{x=i,j}
                \frac{\langle z_x^2\bar z_{q+\sqrt{t/d}H}^{\,2}\rangle}2
                         \lesssim b_d^2 .
 $$
-实际上此式对全部倍率也给 (4)。单个双荷的 $q,q$ 项用[普通窗三点 (3)](../offdiagonal/window.md#把窗当作单腿)，$H,H$ 用一次时间的证明再乘 $t/d$，$q,H$ 项按远端三点 (3) 并对 $q$ 积分。$q$ 取在距 $i,j$ 均与 $d$ 可比处。代入两窗多项式的 (2) 后有 $d_{4,2}\lesssim K d/t$，再由该页 (1) 得 $d_{2,2}\lesssim K d/t$。按[两枚标记多项式 (3)](../replica/hit.md#三个共用纵向的零方向)，这正是 (3) 的一半。
+因此对所有倍率均有 (4)。单个双荷的 $q,q$ 项用[普通窗三点 (3)](../offdiagonal/window.md#把窗当作单腿)，$H,H$ 用一次时间的证明再乘 $t/d$，$q,H$ 项按远端三点 (3) 并对 $q$ 积分。$q$ 取在距 $i,j$ 均与 $d$ 可比处。代入两窗多项式的 (2) 后有 $d_{4,2}\lesssim K d/t$，再由该页 (1) 得 $d_{2,2}\lesssim K d/t$。按[两枚标记多项式 (3)](../replica/hit.md#三个共用纵向的零方向)，这正是 (3) 的一半。
 
 ## 将两种外端的方向只分开一个小角
 
@@ -78,7 +78,7 @@ $$
 $$
 确实该处的四点
 $\langle z_i\bar z_j z_{P'}\bar z_{U'}\rangle\lesssim d^{-1}$
-由普通逐对上界；三点 $H_{jU'}(i), H_{iP'}(j)$ 各至多 $C b_d/\sqrt t$，仍用[不同半径三点](../twoplane/regular.md#结论)。因 $G_{ij}\asymp1/d$，先对窗用 Cauchy 再平方得到 (5)。若用 $Y=\sqrt2 s^3$，$\langle z_i^2\bar z_j^2Y_{P'}Y_{U'}\rangle$ 只保留这两枚普通腿彼此直接接合的项，因而也至多为 $J$。
+由普通逐对上界。三点 $H_{jU'}(i), H_{iP'}(j)$ 各至多 $C b_d/\sqrt t$，仍用[不同半径三点](../twoplane/regular.md#结论)。因 $G_{ij}\asymp1/d$，先对窗用 Cauchy 再平方得到 (5)。若用 $Y=\sqrt2 s^3$，$\langle z_i^2\bar z_j^2Y_{P'}Y_{U'}\rangle$ 只保留这两枚普通腿彼此直接接合的项，因而也至多为 $J$。
 
 取 $\delta=d/(4t)$，置
 $$
@@ -91,7 +91,7 @@ $$
              G(v)=\langle z_i^2\bar z_j^2
                                        e^{-\mathrm i v Z_\delta}\rangle .
 $$
-其常数项为 $K$。$v^2$ 项里两个普通端若互接，只可能分别属于 $P',U'$，此时多出 $\delta$，用 (5)；若各接一枚固定标签，保持位置和指定接法，把两个普通端都换成 $\omega$ 至多损失固定倍数，用 (3)。故 $|[v^2]G|\lesssim K\delta$。由实根性，$K|[v^4]G|\le |[v^2]G|^2/2$，于是
+其常数项为 $K$。$v^2$ 项里两个普通端若互接，只可能分别属于 $P',U'$，此时多出 $\delta$，用 (5)。若各接一枚固定标签，保持位置和指定接法，把两个普通端都换成 $\omega$ 至多损失固定倍数，用 (3)。故 $|[v^2]G|\lesssim K\delta$。由实根性，$K|[v^4]G|\le |[v^2]G|^2/2$，于是
 $$
                             |[v^4]G|\lesssim K\delta^2 .
 $$
@@ -101,3 +101,36 @@ $$
                   +\int T_i^1T_j^2\,d\Pi\lesssim K\delta^2 .
 $$
 这证明 (1)。检验经过切口而成的配对时，各切口的方向因子都是非负内积之积，所以保留指定桥不会破坏上界。
+
+## 一条臂有可观时间时的独立命中
+
+设 $D$ 是 $t\le |i|_\infty\le2t$ 内的格盒，直径至多 $t/100$，以下直径用最大范数。令
+$$
+       L_D=\sum_{i\in D} T_i^1,\qquad m_t=t^3 b_t,\qquad
+       H_D=\sum_{i,j\in D} T_i^1 T_j^1\frac d t b_d^2 ,
+       \qquad d=1\vee|i-j|_\infty .
+$$
+则
+$$
+          \boxed{\qquad
+         \int L_D^2\,d\Pi\lesssim m_t^2,\qquad
+         \int H_D\,d\Pi\lesssim t^6 b_t^4 .
+              \qquad}                                               \tag{6}
+$$
+确实用 (1) 第二行对 $d$ 按二进层求和，第一项至多
+$C t^3\sum_l l^3 (l/t)b_l^2$，第二项至多
+$C t^3\sum_l l^3(l/t)^2 b_l^4$。取 $1<\rho<5/4$，以 $b_l\lesssim(t/l)^\rho b_t$ 代入即得。第一项中若增乘 $(t/d)^\sigma$，任意固定 $0<\sigma<2$ 仍有相同界，只需再取 $\rho<(4-\sigma)/2$。
+
+再抽一条**独立**的[普通外窗桥](../replica/hit.md#结论)，该页取 $R=t,\ C=2$，归一为概率 $\nu$，其时间写作 $T_i'$。令
+$$
+                 I=\sum_{i\in D} T_i^1 T_i' .
+$$
+对任意 $\Pi$ 侧可测事件 $E$，有
+$$
+     \boxed{\quad
+         (\Pi\otimes\nu)(E,\ I>0)
+                    \gtrsim
+                   \left(m_t^{-1}\int_E L_D\,d\Pi\right)^2 .
+            \quad}                                                   \tag{7}
+$$
+在给定第一条臂后，一访给 $\int I\,d\nu\gtrsim b_t L_D$，二访给 $\int I^2\,d\nu\lesssim H_D$。故直接在乘积测度下对 $\mathbf1_E I$ 用 Cauchy 及 (6) 即得。特别当 $L_D\ge a m_t$ 在 $E$ 上成立时，右端可换成 $c a^2\Pi(E)^2$。按固定数目格盒覆盖，亦可用整层代 $D$，只要把命中放在其中一个小盒上。以上含一般事件的陈述可在固定 $t,R$ 后取有限偶周期读数的不等式极限，每一侧取同一子列即可。这里未将独立普通桥改为扣去已读时间以后剩余图上的桥。
