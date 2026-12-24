@@ -168,3 +168,63 @@ $$
                               =\tfrac14\widehat{T_i\bar T_j}.
 $$
 所以 (10) 的绝对值至多为 $C(n_0 b^{4/3})^{1/2}(\mathbb E|\nabla R|^2)^{1/2}$，用 (9) 即可。这一结论先对固定窗口和测试在有限周期图使用，再送热力学极限，不要求在全格上指定条件圆周边界。由 (2) 得余量至多 $C\sqrt{\tau/(m b^{2/3})}$。原振幅协方差矩阵的算子范数是 $O(Y)$，$H$ 的方差为 $O(1)$，也都由二荷行和给出。合用 (2) 的线性项并对所有标准化测试取上确界，即证 (6)。
+
+## 一维块和普通磁平方差
+
+若 $A$ 是一维块，$B$ 至少二维，可改用一份磁窗。置
+$$
+   G(j)=\langle z_j\bar z_0\rangle,\qquad
+   g_*=\frac{1}{n_0}\sum_{j\in Q_{C'R}}G(j),
+                \qquad 0\le f_j\le C/(n_0\sqrt{g_*}).
+$$
+取 $C'$ 固定且充分大，使任两位置的差都在该盒中。$f$ 支在 $Q_{CR}$，允许再作固定倍数的小平移。记 $X$ 为第一块实轴，$Y',Z'$ 为第二块两根实轴，均不加 $\sqrt2$。令
+$$
+          H_f=X_f^2-(Y'_f)^2,\qquad
+          a_3(i)=\langle X_iY'_iZ'_i X_fY'_fZ'_f\rangle .
+$$
+仍取前面的二荷纪录和报告。则
+$$
+   \boxed{\qquad
+      \operatorname{Var}(\mathbb E[H_{f,\Sigma}\mid O])
+          \lesssim\tau\left(1+
+                 \frac{\max_i a_3(i)^{1/3}}{m b^{4/3}}\right)
+          \lesssim\tau\left(1+\frac{g_*^{1/6}}{m b}\right).
+               \qquad}                                              \tag{11}
+$$
+下标 $\Sigma$ 仍是 $m$ 份独立原图读数之和除以 $\sqrt m$。$H_f$ 不必由报告中的 $q$ 确定，(2) 的期望恒等式按条件平均直接成立。$g_*=O(1/R)$ 来自[单点轴值比较](../../continuity/prediction.md#逐点的尺度比较)及普通红外上界。因而 $b=R^{-1+o(1)}$ 时此处的充分复制数是 $R^{5/6+o(1)}$。
+
+给定 $|X|$ 及第二块所取平面以外的真实坐标，余下为一张 Ising 符号图和一张独立圆周图。仍有 $q$ 固定。以下均值用帽号。写
+$$
+      A_i=\widehat{X_i X_f},\quad B_i=\widehat{Y'_i Y'_f},
+       \quad V_X=\widehat{X_f^2},\quad V_Y=\widehat{(Y'_f)^2},
+                \quad S_i=\widehat{Y'_i Z'_i Y'_f Z'_f}.
+$$
+各量非负，$A_i^4\le A_i V_X^{3/2}$。由[两窗双角比较](../reconnect/cluster.md#固定半径的两窗双角比较)还有 $B_i^4\le C S_i V_Y$。因此
+$$
+ \begin{aligned}
+    \mathbb E(A_i B_i)^2
+       &\le C\big(\mathbb E A_i B_i V_X^{3/4}V_Y^{1/2}\big)^{2/3}
+                    (\mathbb E A_i S_i)^{1/3}\\
+       &\lesssim b^{2/3} a_3(i)^{1/3}.
+ \end{aligned}                                                      \tag{12}
+$$
+第二因子内按条件独立即得 $a_3(i)$。第一因子内的两份方差幂分别用 $1+V_X,1+V_Y$ 上控，再用各自条件图的相关不等式，得
+$$
+      \mathbb E A_i B_i V_X^{3/4}V_Y^{1/2}\le
+       \langle X_i Y'_i X_f Y'_f
+                               (1+X_f^2)(1+(Y'_f)^2)\rangle .
+$$
+圆周图中取余弦轴，余弦乘积的相关不等式可由角荷展开及 Ginibre 得到。为证右侧是 $O(b)$，同时平移 $i,f$ 一个 $Q_R$ 中的格点，再将各次平移后的 $f$ 放大到同一固定正盒窗。这里逐项放大允许使用实色配对非负。平均平移后，$X_iY'_i$ 的盒平均二阶范数至多为 $C b$，其余固定阶由[实色矩比较](../../continuity/real-wick.md)及 $g_*$ 的定义有界。故 Cauchy 给出所需估计。
+
+在原图完整配对中，$a_3(i)=\langle z_i^3\bar z_f^3\rangle/48$，因为实色强制三条指定连线，而复色允许 $3!$ 个排列且每条线乘二。故按 (8) 同号源的论证，分成二腿加一腿，
+$$
+    48 a_3(i)\le3\langle z_i^2\bar z_f^2\rangle
+                         \langle z_i\bar z_f\rangle\lesssim b\sqrt{g_*}.
+$$
+二荷项仍按共同平移，一荷项由定义直接求和。最后 $\mathcal R X=Y',\ \mathcal R Y'=-X$ 对 $X_fY'_f R(q)$ 分部，所得
+$$
+         \mathbb E H_f R(q)=2\sum_i\mathbb E A_i B_i\,\partial_iR(q).
+$$
+因而 (12) 与 (2) 同样给出 (11)。若一维块为第二块，交换两块并把报告反号即可。
+
+在[张量无余项](../frequency/residual.md#等式)成立的牛顿平台上，$q$ 的光滑线性窗可以先在固定平滑半径用有限个这样的平方差作二阶逼近，再送平滑半径趋零。具体用各轴磁腿的同一非负核平滑，先对中心积分作有限格和，再对另一块的实轴平均。普通窗与 $g_*$ 需要同一单位，即 $g_*\asymp g_R$，这里在相应普通可积纪录上使用。若 $\tau\to0$ 且 $m\gtrsim g_*^{1/6}/b$，每枚固定平方差的预测方差均趋零，而归一复制和的逼近误差不随份数改变，故光滑线性窗的预测方差也趋零。这里没有给出任意 $m$ 的下界。
