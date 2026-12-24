@@ -34,6 +34,8 @@
 
 更高分量的[条件角图](radiallaw/affinity.md)有同一正性。由此可得含 Hellinger 亲和度四次幂的两尺度下界，仍需控制额外给出余色记录造成的损失。
 
+对任意固定有限 $N\ge3$，将[一色团簇和两角的 Gram 比较](reconnect/cluster.md)合用，能将普通桥的一访传给同一条真实桥的两访。若内端有 $Y_r\lesssim r^3 b_r^2$、外端有 $X_s\lesssim s^3 g_s$，则有[跨距下界](arrival/distant.md) $b_s\gtrsim_\eta b_r(g_s/g_r)^{2+\eta}$，其中 $\eta>0$ 任意固定。无需中间半径的假设。
+
 [两次按下降量计数](summable/record.md)给出三、四分量里**无条件**的 $Rg_R\lesssim(\log\log R)^{-\epsilon}$，也给出盒和的同样改善。第一个计数把不满足宽纪录的次数控制在 $O(1+\log(M_0/M_J))$，第二个把纪录指数降到任意给定的大于一的数。
 
 三、四分量还有[二荷的单对数幂上界](summable/second.md) $Rb_R\lesssim(\log R)^{-\epsilon}$。关键是给混合反端的全部阶数同时选择权重，使[固定高荷的跨距下界](reconnect/polynomial.md)只按 $g_s/g_r$ 的固定次幂付费。积累到任意普通比较尺度，所有固定阶的最小响应均不小于 $Rb_R$ 的某个幂。
