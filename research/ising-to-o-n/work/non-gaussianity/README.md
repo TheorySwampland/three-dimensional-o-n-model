@@ -86,6 +86,10 @@
 
 此时[尚未接入的块](replica/frozen.md)冻结，累计交量[逐点确定转动时间](replica/stamp.md)。三分量一次接入时，[另一轴的平方](replica/attach.md)可用独立参考桥的占用刻画。一般有限分量中，两外点的接入乘积只在[同一内部团簇](replica/internal.md)项可能发散。
 
+[改变两轴的夹角](cascade/cosine.md)把同块项关联到正交处的导数。三分量中，[给定若干未接入的块](replica/balayage.md)可通过在这些块上取零的 Dirichlet 核控制所剩磁场的指数矩。
+
+[普通桥的每一段](replica/trace.md)在相应的局部磁块中留下正质量，因而可以在[半空间内辨认整块](replica/outline.md)。另有[磁块的截面密度](replica/slice.md)及[可逐次隔开的多处真自旋读数](replica/peel.md)对局部磁 Laplace 窗的零预测。
+
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
 [一对不同端点外加一枚二荷标记](arrival/extra.md)满足同一方差比较。在 W 和可积二荷纪录下，[加一份正秩一作用](arrival/polemode.md)会让一个磁窗趋于标准高斯向量，同时由真点无迹张量恢复其无迹平方。只要在这类图上把相应比值压到严格小于二，就能排除该分支。
