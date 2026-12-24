@@ -650,6 +650,8 @@ $$
 
 [负部的局部比较](summable/pivot.md)把难点集中到内尺度本身。固定小盒缝，令 $e=\int (A(P,P)-K A(P,Q))_+ B(v_r,v_r)$，$P$ 任意，$Q$ 作固定比例的平滑。任意 $s\ge r$ 都有 $S_P(v_s-v_r,v_s-v_r)\lesssim_K\gamma^{3/4}+e^{1/32}$。尚需压低 $e$。
 
+[稀疏选择与折半费用](summable/reset.md)说明为什么要保留四分之三次幂。若长度 $\exp(C\sqrt L)$ 的任一整段二进下标中，至少有一处 $e\lesssim L^{-128}$，则在 $\limsup Rg_R>0$ 分支有 $-\log(R b_R)=o(\log\log R)$。再有两窗角流上界就能排除此分支。两项仍属条件。
+
 [转移能量](reconnect/energy.md)还可同时估计异侧测试的任意尺度和，不付尺度比或额外对数。要把两份转移能量用于四点，仍须控制插在两者之间的局部二荷。
 
 [紧支 Laplace 插入和单个外点](plateau/border.md)的反射范数平方可按尺度求和。对从内区任意概率出发的单条桥，[首出前缀的未归一 Hellinger 距离平方](reconnect/prefix.md)可按任意内部不交的尺度区间求和。两项都无需 W 或二荷纪录。
