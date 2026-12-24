@@ -24,6 +24,8 @@
 
 [逐级慢变时的速度](summable/logarithm.md)进一步给出，若 $2^j g_{2^j}$ 的相邻比趋一，则对某个 $\epsilon>0$ 有 $Rg_R\lesssim(\log\log R)^{-\epsilon}$。这只排除过慢的衰减，未排除一般的慢变。
 
+[不要求逐级慢变](summable/tower.md)时同一方法给出 $Rg_R\lesssim\exp(-\epsilon\log^*R)$。这里 $\log^*$ 是反复取自然对数至不超过 $e$ 所需的步数。证明在磁振幅总下降很小的长区间内先恢复可积纪录，只对这段上的磁场用 Wick 分解。
+
 若 W 下相对亏损累计量仍占振幅下降的一定比例，[相对尺度平均](arrival/tangent.md)的四次 Laplace 只支撑在两对重合处。由[两对重合的分类](arrival/junction.md)可写成标量和无迹二次型两项。
 
 在同一假设下，[两项不能同时为零](arrival/nonzero.md)。用两个色指标分别作反对称和标量测试，可以排掉四次 Laplace 未能检出的二点余项。
