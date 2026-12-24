@@ -422,6 +422,8 @@ $$
 
 仍按这个分母，[双接入后的磁矩与被动记录](radiallaw/pin.md)、[同点直返的时间标记](radiallaw/marked.md)及[三分量的余张量恢复](radiallaw/three.md)给出全部固定有限 $N\ge3$ 的带标记直返及两条接入臂的占用极限，强度为 $\lim c_s/c_r$。这里无权硬命中的额外质量还未排除。
 
+当 $c_s/c_r\to0$ 时，[一窗二荷加真点二荷](radiallaw/joint.md)仍可共同作分母，而且比 $c_s W_w^2$ 小。在整段普通磁振幅相合时，可取[两荷响应极大](radiallaw/extreme.md)的一处尺度研究接入与直返的比值。
+
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
 ## 大纵场下的实际时间
