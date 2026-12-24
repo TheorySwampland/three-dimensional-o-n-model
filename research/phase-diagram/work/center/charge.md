@@ -5,7 +5,7 @@ $$
              f(t)=2g(t)/t^2,\qquad
              F(k)=\widehat{\mathcal K}_{11}(0,k,k) .
 $$
-假设同温度齐次正场磁化 $M(h)\le C h^\alpha$，取 $0<\theta=\alpha/(1+\alpha)\le 1/5$。可用[旧单元的统一指数](../../../ising-to-o-n/work/uniform-phase-diagram/ordering/bubble.md) $\theta=1/126$。
+假设同温度齐次正场磁化 $M(h)\le C h^\alpha$，取 $0<\theta=\alpha/(1+\alpha)\le 1/5$。[稀疏揭示给出的新幂界](thinning.md)允许每个 $\theta<1/83$。也可用[旧单元的统一指数](../../../ising-to-o-n/work/uniform-phase-diagram/ordering/bubble.md) $\theta=1/126$。
 
 ## 结论
 
@@ -26,7 +26,7 @@ $$
 $$
 $q_L(B)$ 是[两端自由柱的剩余对数配分](../../../ising-to-o-n/work/ising-ii/center.md)，横截面 $B$ 为两边与长度 $L$ 同阶的矩形。
 
-特别地，**$N\ge568$ 的每个零磁化点上，普通自由立方盒在固定原点沿全部整数半边长局部收敛到唯一平移不变 Gibbs 态**。有界长宽比的居中长方体也成立。这里的范围由 $9/(4\theta)=567/2$ 与 $\lfloor568/2\rfloor=284$ 得到。只涉及这种边界，未证明所有 Gibbs 态相同。旧单元的[同一方法](../../../ising-to-o-n/work/uniform-phase-diagram/center/enlarge.md)给出 $N\ge852$。
+特别地，**$N\ge374$ 的每个零磁化点上，普通自由立方盒在固定原点沿全部整数半边长局部收敛到唯一平移不变 Gibbs 态**。有界长宽比的居中长方体也成立。这里的范围由 $9\cdot83/4=186.75$ 与 $\lfloor374/2\rfloor=187$ 得到，取 $\theta$ 充分接近 $1/83$ 即可。若只用旧磁化指数，本单元的窗口比较也给出 $N\ge568$。只涉及这种边界，未证明所有 Gibbs 态相同。旧单元的[同一方法](../../../ising-to-o-n/work/uniform-phase-diagram/center/enlarge.md)给出 $N\ge852$。
 
 ## 由方向更新放大预测盒
 
