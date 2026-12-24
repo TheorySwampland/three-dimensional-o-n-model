@@ -35,3 +35,25 @@ $$
 按[时间表示](potential.md#结论)分解第一次经过的出盒键 $i\to j$。在 $i$ 出发前的停留结束时切断，先前部分就是由 $x$ 走到 $i$ 且就地终止的一段。跳跃给 $\beta/2$，剩余部分从 $j$ 到 $y$，在已削弱的图上总权至多 $G(j-y)$，由自由图 Ginibre 及两端半径不超过一。先前一段放开首次出盒及不遇 $y$ 的限制，权至多 $G(i-x)$。中间配分比望远镜相消，具体核见[式 (4)–(5)](potential.md)。相加得 (1) 第一式，第二式直接数割边。这个推导也适用于任意含 $x,y$ 的有限 $V$。
 
 若 $\eta\ne\pi$，由[最近邻读数的恢复](../../../ising-to-o-n/work/continuity/state.md)至少某条边的 $d_{xy}>0$。固定该边，用 $x+Q_{\lfloor r/2\rfloor}\subset Q_r$ 于充分大 $r$ 得 (2)。小半径减小常数即可。
+
+## 由反射进一步提高指数
+
+事实上把 $K(u)=\pi(z_0^2\bar z_u^2)$ 记为二次谐波。在 (1) 同一位置有
+$$
+ \boxed{\qquad
+      d_{xy}\ \le\ C\sqrt{L_\eta(x+Q_r)}
+                  \min\{G(2r e_1),\sqrt{K(2r e_1)}\} .
+ \qquad}                                                           \tag{3}
+$$
+这里常数允许平移一格。确实从 $x$ 先离盒而未到 $y$ 的前缀必触及六个坐标面之一。[同一条前缀](../../../ising-to-o-n/work/lee/phase/exterior.md#用自由闭迹作为参考)可在普通开迹中读取，放宽至允许较早经过 $y$。对每个指定面在关于它反射对称的自由盒中应用[单份开迹的混合触面界 (1)](../../../ising-to-o-n/work/embedding/association/probe-mirror.md#混合界)，总质量上界为
+$$
+       \min\big\{G(x-\theta y),
+           \pi(z_x z_y\bar z_{\theta x}\bar z_{\theta y})^{1/2}\big\},
+$$
+$\theta$ 为相应反射。对有限步的前缀先传极限，随后放开步数即可。将 $y$ 及其像各移动一格，由[带荷的三角乘积](../../../ising-to-o-n/work/infrared/charged.md)只付固定倍数。这证明 (3)。
+
+因此 $\eta\ne\pi$ 时
+$$
+                         L_\eta(Q_r)\ \ge\ c_\eta r^{2p}.
+$$
+在 $[\beta_\chi,\beta_c]$ 上由[零融合](../../../ising-to-o-n/work/xy-threshold/zero.md)，还可将右侧常数改成趋于无穷的量。若 $\beta<\beta_\chi$，普通二点已给更强的指数界。因而[可调补开率 (3)](tilt.md#任意确定表)和[少量出容量 (2)](port.md#结论)中的 $4(p-1)$ 都可替换成 $2p$，并用小 $o$。
