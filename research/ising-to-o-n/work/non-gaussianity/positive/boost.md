@@ -56,9 +56,9 @@ $$
  H=t\sum_{j=1}^m D_{T_{a_j}}(V_j),\qquad
                            [P]=\langle P e^H\rangle .
 $$
-虽然 $H$ 可为复数，带此权的平面两荷源仍有实稳定逼近。事实上在[波算子的一条边](../../continuity/cone-source.md#一条边)中，对单点取时间方向 $\cosh a\,e_0+\sinh a\,e_Y$，空间方向取除 $Y=s^2$ 以外的各条横轴。因 $\cosh^2a-\sinh^2a=1$，满足[球条件 (1)](../../continuity/cone-heat.md#陈述)。所插入的二次型为
+虽然 $H$ 可为复数，带此权的平面两荷源仍有实稳定逼近。事实上在[波算子的一条边](../../continuity/cone-source.md#一条边)中，对单点取时间方向 $\cosh a\,e_0-\sinh a\,e_Y$，空间方向取除 $Y=s^2$ 以外的各条横轴。因 $\cosh^2a-\sinh^2a=1$，满足[球条件 (1)](../../continuity/cone-heat.md#陈述)。所插入的二次型为
 $$
-      (\cosh(a)s^1+\mathrm i\sinh(a)s^2)^2
+      (\cosh(a)s^1-\mathrm i\sinh(a)s^2)^2
                        +\sum_{j=3}^N (s^j)^2
                     =1-(u_a\cdot s)^2 .
 $$
