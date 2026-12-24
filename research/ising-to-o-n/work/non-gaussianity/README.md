@@ -1064,6 +1064,8 @@ $$
 
 在[不交格盒上只付一次混合矩](plateau/bundle.md)即可作六阶的报告递归。可改用[割边上的实色计数](plateau/port.md)分隔，第一阶正好是穿壳开链的时间色差。还可在附加报告之前做[有序耦合](reconnect/ordered.md)，参照样本的低尾仍有损失。
 
+高阶报告可以归结为[二阶、三阶混合一次矩](plateau/pairing.md)。[保留无色配对](plateau/matching.md)时，四分量还有开放时间与二次内圈两份表的版本。对振幅报告，另有[先检测再耦合](positive/rising.md)的充分条件，以及[三向反射下的消矩差](positive/highpass.md)给出的[独立两份同面窗内积](positive/overlap.md)的小阶矩增益，尚未换成共用同一份报告的条件样本。
+
 [八份同值钉扎](cascade/pin.md)给出有限周期的另一项充分条件。还可以只读[一份弱振幅报告](cascade/diagonal.md)，要求同一实参下镜像两盒报告密度的平方根积分在某个固定小剂量上有界，允许明确的几何损失。由[振幅累积量的生成树界](cascade/tree.md)可估计[任意固定阶 Appell 多项式的预测](cascade/appell.md)和[对角积分的全部固定阶起点导数](cascade/graph.md)。从零到正剂量的一致控制仍缺。
 
 在同一热迹假设下，[两座分离格盒](cascade/pair.md)可以相对于适当的两份乘积参考取得二阶密度矩，代价的对数至多是 $C(1+s/d)^2$，$s$ 为边长上界，$d$ 为间隙。
