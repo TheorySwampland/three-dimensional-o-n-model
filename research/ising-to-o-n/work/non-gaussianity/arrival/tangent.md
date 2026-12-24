@@ -49,7 +49,7 @@ $$
                          +\delta_{\alpha\delta}\delta_{\beta\gamma}}2
                   -\frac{\delta_{\alpha\beta}\delta_{\gamma\delta}}N\right].
 $$
-这最后一步只需四阶的三种颜色收缩。以下证明到分布的支撑、分离反射正性和传递界，再用[两对重合的分类](junction.md)。未由 (1) 假设证明两常数中有一个严格正。
+这最后一步只需四阶的三种颜色收缩。以下证明到分布的支撑、分离反射正性和传递界，再用[两对重合的分类](junction.md)。由[三个位置的导数](shadow.md)和[剩余项消失](nonzero.md)，还可恢复原来的四阶分布，并得到 $u+v>0$。
 
 ## 取尺度平均
 
