@@ -488,6 +488,8 @@ $$
 
 [接触处的四条臂](paint/arm.md)在同一假设下可检验总数不超过 $N-2$ 的有序时间。[多组接触和余图二次场](paint/field.md)再用[多组平均](paint/total.md)恢复任意阶的占用总和。因此给定交点、四端点及两条路径的总占用，接触密度 $H$ 的条件均值仍为同一个常数 $\vartheta$。同窗时 $\mathbb E[M(dx)J(dy)]=\vartheta\,\mathbb E[J(dx)J(dy)]$，其中 $M=HJ$。这些结论的推导无需先用二荷余核消失。
 
+当 $\zeta=\lim b_R/g_R>0$，$M-\vartheta J$ 的[方差核](paint/noise.md)恰由两处四荷的二重收缩系数与 $72a_4^2 G^2$ 之差给出。格点上也可精确改写为同一枚真空圈与两条不同普通桥各接触一次的交叉矩。
+
 [有界倾斜与实际轴值](discovery/tilt/axis.md)将上述逐面下界加强为 $c(R b_R)^3/\log^4(2R)$。[顺序时钟与切向点对](discovery/tilt/README.md)把时间上指数二的障碍限于切向带内异常放大的振幅协方差。[确定剂量的薄层检验](discovery/slab.md)则在每层只取一个依赖报告的方向。
 
 在同一份逐面报告上，[一根普通腿](discovery/tilt/leg.md)直至读完自己的面，按 $\sqrt{g_R}$ 缩放后的后验变化在所有位置与时刻一致为 $O_{L^p}(\sqrt\tau)$，还有空间 Hölder 界。[两枚普通点](discovery/tilt/product.md)控制切向分离的普通二点和横向四点。因此在[剩余切向带](discovery/tilt/ratio.md)，至少一份振幅协方差必须超过同一后验普通二点平方和的 $K(b_R/g_R)^2 t^{-1/5}$ 倍，$K$ 可以任意固定。这里 $t$ 是法向间距除以盒径，同面取 $1/R$。
