@@ -44,6 +44,8 @@
 
 若外内磁振幅比有正下界，[远端选中的磁团簇](reconnect/join.md)在内盒中也有正质量。另有[三荷中心的逐点比较](reconnect/three.md)和[留一条普通桥的短距增益](reconnect/third.md)，前一项无尘结论不依赖这些额外比较。
 
+因此在极限磁团簇的[自身典型点](reconnect/mass.md)有五半次质量尺度。在[两份同轴绝对值和开边有序](reconnect/merge.md)的耦合中，后来的每个团簇都是原先可数个团簇的测度和，不能由消失的小块另造一份。
+
 [两次逐点变轴](reconnect/torque.md)在同一尺度上要求一项指定三桥读数严格为负。把分量任分成两组，由[同一条桥的正反向预测](plateau/split.md)可得两份受限的空间梯度能量，但同点预测差的占用加权平方和须至少有 $1/(R b_R)$ 的量级。这两项还缺反方向的控制。
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
