@@ -63,3 +63,50 @@ $$
                        {(N+h_o+R_1+R_2)^2}.
 $$
 故仍非正。令参数到边界即得闭域结论。若有多个不交连通分量，则 $P$ 直接相乘。
+
+## 树上是一个确定的行列式
+
+设 $G$ 为树，边强度严格正。按 $N+2$ 维真空取每条边的重数 $n_e$，置 $\mu_e=\mathbb E n_e,\ \sigma_e^2=\operatorname{Var} n_e$。所有边重数独立，由 (3) 证明中的配分分解。令
+$$
+     M_{ii}=N+\sum_{e\ni i}\mu_e,\qquad
+     M_{ij}=
+         \begin{cases}
+             -b_e,\quad b_e=\sqrt{J_e^2-\sigma_e^2},&e=ij,\\
+             0,&i\ne j\text{ 不相邻}.
+         \end{cases}
+$$
+这里 $b_e>0$。确实独边配分为 $U(J_e^2/2)$，$U=f_{N+2}$ 是[秩一页的单点函数](pencil.md#单点的两个函数)，$\log U$ 凹。以 $x=J_e^2/2$，有
+$$
+       \mu_e=2x(\log U)'(x)\le J_e^2/(N+2),\qquad
+       \sigma_e^2=2x\partial_x\mu_e\le2\mu_e .
+$$
+
+则 $M\succ0$，且
+$$
+    \boxed{\quad
+        P_G(h)=\frac{\det(M+\operatorname{diag}h)}{\det M},
+             \qquad N(M^{-1})_{ij}=\prod_{e\in[i,j]}\sqrt{k_e}.
+            \quad}                                                  \tag{4}
+$$
+$[i,j]$ 表树上路径，$k_e$ 是[独边的二荷相关](../arrival/tree.md#任意有限分量)，空积为一。特别 $P_G$ 有实稳定性，在非负正交域对数凹。
+
+为证行列式公式，取 $N+2$ 维真空表。原行列式的非平凡排列圈只能是独边的两向接合，每枚贡献 $-J_e^2$。未用端点的对角项可写成 $M_{ii}+h_i+\sum_{e\ni i}(n_e-\mu_e)$。求均值时，中心项必须成对在一条边两端同时出现，恰好将该边的两向接合权改为 $-J_e^2+\sigma_e^2$。所得就是 $M+\operatorname{diag}h$ 的行列式。公共常数用 $P_G(0)=1$ 归一。原常数为正，故由 (1) 的正性，$M$ 的每个主子式都严格正，得 $M\succ0$。
+
+再看 $M^{-1}$。其条目非负，由对角提取后的非负矩阵几何级数得到，因为对称非负矩阵的谱半径等于最大特征值。对角由 $\partial_{h_i}\log P_G(0)=1/N$ 给出。非对角平方等于 $-\partial_{h_i}\partial_{h_j}\log P_G(0)$，是原 $N$ 维树图的二荷相关除以 $N^2$，见[两枚额外标记](../arrival/hole.md#剩余半径)。该相关沿路径相乘，得 (4)。上半平面内各变量的虚部使矩阵虚部正定，故实稳定性也成立。
+
+## 一枚端窗标记
+
+取非负窗 $f$，写
+$$
+   \mathcal P_J(\operatorname{diag}h+zff^{\mathsf T})
+                         =P_G(h)+zB_f(h).
+$$
+同一棵树上有
+$$
+   \boxed{\quad
+     \frac{B_f(h)}{P_G(h)}
+       =\sum_{i,j} f_i f_j\,(M+\operatorname{diag}h)^{-1}_{ij}
+                             \prod_{e\in[i,j]}J_e/b_e .
+           \quad}                                                    \tag{5}
+$$
+在对角作用上取偏导的所有阶数都符号交替，因逆矩阵微分逐次插入负的单点投影，两端窗和逆矩阵元全非负。原行列式的 $(i,j)$ 伴随元必须取整条 $[i,j]$，每条边给正的 $J_e$，其余只用删去路径以后的主子式。这可在行列式加一枚由 $j$ 到 $i$ 的形式边后取一次项验证。未用点的主子式仍由 (4) 证明的配方给出，沿路的 $J_e$ 则不改变，故与 $M+\operatorname{diag}h$ 的伴随元相比正多出所列乘积。按配分相除即证 (5)。即使 (5) 的比值完全单调，也没有由此断定 $B_f$ 的对数凹性。
