@@ -8,13 +8,17 @@
 
 **一般分量的端点。** 以下固定有限 $N\ge3$ 的二荷纪录与普通桥主要在[偶周期磁化率阈值](../continuity/endpoint.md) $\beta_*$ 的平移不变态上使用。[磁化长度分类](../continuity/sphere.md)给 $\beta_*\le\beta_{\rm ord}$，两个端点的选态及不可和性可分别使用。将某项推导推广到 $\beta_{\rm ord}$ 时还需核对该项的其它临界输入。XY 有 $\beta_*=\beta_\chi$，不能据此识别一般分量的阈值。
 
-**二荷在红外单位下消失。** 任意固定有限 $N\ge3$，在 $\beta_*$ 的选态，令 $z=s^1+\mathrm i s^2$，$b_R^2=\langle z_0^2\bar z_{Re_1}^2\rangle$，则 [ $R b_R\to0$ ](summable/charge.md)。证明结合[磁四阶累积量的平方可和](summable/four.md)、[实场下的四荷接触界](summable/contact.md)和[同点高荷的正性](positive/mean.md)。不要求预设磁极限为高斯。该研究推导尚待复核。仍允许 $R g_R$ 有正下界且 $b_R/g_R\to0$，也允许 $R b_R$ 比任意负幂衰减得慢。下文在 $R b_R$ 有正下界时的各项条件推导可用在反证中。
+**普通二点在红外单位下消失。** 三维最近邻、零场、任意固定有限 $N\ge3$，取上述 $\beta_*$ 的选态，先取热力学极限。令 $z=s^1+\mathrm i s^2$，$g_R=\langle z_0\bar z_{R e_1}\rangle$。新得到 [ $Rg_R\to0$ ](summable/vanish.md)。因此 $R^{-5/2}$ 归一的磁窗趋零。此为研究推导，尚待复核。**按自身方差归一后的非高斯性仍待证明**，还须排除 $Rg_R$ 下降时的高斯极限，特别是下降慢到所有固定倍率上都看不出的情形。
+
+反证的关键是把[两端二荷的传递](summable/triangle.md)和[三荷、四荷的逐阶比较](summable/duration.md)合起来。若 $Rg_R$ 不趋零，二荷每下降一个固定因子都要消耗一份通量。将次数控制到足够小后，[六枚对称真点](positive/orbit.md)和[多点保留](replica/strip.md)给出四荷响应在一批长区间上的下界，违反[四荷接触的可和性](summable/third.md)。下文中假定普通红外振幅有正下界的各结果均为这一反证中的条件结论或其它备选推导。
+
+**二荷在红外单位下消失。** 任意固定有限 $N\ge3$，在 $\beta_*$ 的选态，令 $z=s^1+\mathrm i s^2$，$b_R^2=\langle z_0^2\bar z_{Re_1}^2\rangle$，则 [ $R b_R\to0$ ](summable/charge.md)。证明结合[磁四阶累积量的平方可和](summable/four.md)、[实场下的四荷接触界](summable/contact.md)和[同点高荷的正性](positive/mean.md)。不要求预设磁极限为高斯。该研究推导尚待复核。这一较早的结论也是上述反证的输入。
 
 若 $\limsup Rg_R>0$，则所有大尺度均为任意 $1<\rho<3$ 的二荷纪录，[平滑一访比的对数相邻差](plateau/drift.md)平方可和。特别有 $R b_R=\exp\{-o(\sqrt{\log R})\}$，这时衰减只能很慢。
 
 进一步，[带间隔的二进求和](summable/interval.md)把双腿传递的长区间费用压到区间内可和量乘二进步数的对数平方。若 $\limsup Rg_R>0$，[每次二荷折半的代价](summable/loss.md)给出 $-\log(R b_R)=o((\log\log R)^2)$。
 
-**二荷在对数尺度上的下界。** 用[远处三腿的 Hilbert–Schmidt 估计](arrival/hilbert.md)和[跨过同一切口的通量差](summable/triangle.md)，同一长区间的费用只需乘一次对数。若 $\limsup Rg_R>0$，则 $-\log(R b_R)=o(\log\log R)$。所以只需在正上密度的二进指标上将同点四荷响应下界控制为 $(Rb_R)^K$ 的常数倍，任一固定 $K>0$ 都会和[四荷接触的可和性](summable/third.md)矛盾。这个四荷下界尚待证明。
+**二荷在对数尺度上的下界。** 用[远处三腿的 Hilbert–Schmidt 估计](arrival/hilbert.md)和[跨过同一切口的通量差](summable/triangle.md)，同一长区间的费用只需乘一次对数。若 $\limsup Rg_R>0$，则 $-\log(R b_R)=o(\log\log R)$。更精确的折半次数限制用于[长区间的分割](summable/vanish.md#只在相近的振幅之间跨越)。
 
 若起点按内尺度作体积平均，[平移整棵划分树](summable/random.md)可把所有中间尺度的配对亏损同时压到 $C(\sqrt l\,m+l^4m^2)$，$l=\log(2+b)$ 是最大二进下标 $b$ 的对数，$m$ 是此区间内固定可和费用之和。对小亏损的区间可节省一部分对数。
 
