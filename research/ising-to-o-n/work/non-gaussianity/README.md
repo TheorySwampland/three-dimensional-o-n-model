@@ -106,6 +106,8 @@
 
 对能量与无迹张量的比较，[乘积球面的 Poisson 方程](arrival/bochner.md)把余项化成共同垂向的梯度及 Hessian，[一阶球谐投影](cascade/coercive.md)进一步限制其可能的坏方向。[固定两份和方向](arrival/difference.md)和[逐轴转移](reconnect/axisstep.md)各有一个局部化障碍。对行列式曲率，[两份合图的简单圈](reconnect/fusion.md)在极点消失，[二分图的完美配对](reconnect/dimer.md)还给出部分分量的有限图符号。
 
+在稀疏标记下，[足迹与删除时间的二阶差](cascade/mark.md)能精确写成余图的二荷核。[单圈各异点上的经验停时](cascade/site.md)在磁极点上趋于 $\operatorname{Beta}(1,N/2)$，也可用于未增边图的磁桥。另有[按角电荷筛选的磁端同点概率](arrival/fourier.md)，区分在同一展开内选两根和独立重抽一次。
+
 [一对不同端点外加一枚二荷标记](arrival/extra.md)满足同一方差比较。在 W 和可积二荷纪录下，[加一份正秩一作用](arrival/polemode.md)会让一个磁窗趋于标准高斯向量，同时由真点无迹张量恢复其无迹平方。只要在这类图上把相应比值压到严格小于二，就能排除该分支。
 
 在可积牛顿平台上，[大磁窗的平方及其与普通窗的乘积](skew/pole.md)可以在增边放大前的单位下由单轴绝对值恢复。增边后，最大块之外的磁质量平方和是 $o_{\mathbb P}(1-\tau)$。这里 $\tau\uparrow1$ 在格距极限之后。
