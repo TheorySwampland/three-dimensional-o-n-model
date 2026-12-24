@@ -608,6 +608,8 @@ $$
 
 若 $\limsup R g_R>0$，以[一次访问处的平移平均](reconnect/palm.md)控制多出来的一条普通桥，[同一格点出发的双桥](reconnect/atom.md)也有相对亲和度估计。Hellinger 距离平方的上界还含反射替换误差及四阶亏损的小幂损失，尚未得到一次可和。
 
+[任意多标号的根式交换](reconnect/exchange.md)可取常数一。由此在普通二点与红外单位可比的可积纪录上，[二荷的高阶矩范数](reconnect/power.md)在自身单位下随阶数至多多项式增长，普通桥的总时间有伸指数尾。[余图第三条桥的门槛](reconnect/threshold.md)因而从小幂改为双对数。
+
 任意固定 $N\ge3$，用[带场横向二点的逐行上界](plateau/row.md)及[三种配对质量](plateau/tilted.md)，即使场强增长至 $(\log R)^{1/4}$，中心标记之和的二阶矩仍为 $O(R^2\log R)$。配合亲和度，[两桥接触均值](summable/contact.md)在 $R^{-5/2}$ 磁窗下满足 $(A/R)^2\lesssim D\sqrt{\log(2R)}$，$D$ 为未重定方差的磁四阶亏损。
 
 [有界倾斜与实际轴值](discovery/tilt/axis.md)将上述逐面下界加强为 $c(R b_R)^3/\log^4(2R)$。[顺序时钟与切向点对](discovery/tilt/README.md)把时间上指数二的障碍限于切向带内异常放大的振幅协方差。[确定剂量的薄层检验](discovery/slab.md)则在每层只取一个依赖报告的方向。
