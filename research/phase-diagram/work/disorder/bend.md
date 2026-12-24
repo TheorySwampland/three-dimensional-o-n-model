@@ -7,7 +7,7 @@ $$
 $$
 长度 $|\gamma|$ 是总步数，允许重复访问，端点位移取最大范数。只看单份物理展开，不用两流合并后另作的配对。
 
-**定理。** 固定 $\beta_\chi\le\beta\le\beta_c$。对每个 $v>0$，存在 $c_v>0,C_v<\infty$，使
+**定理。** 固定 $0<\beta_-<\beta_c$。对每个 $v>0$，存在 $c_v>0,C_v<\infty$，使所有 $\beta\in[\beta_-,\beta_c]$ 一致满足
 $$
           \boxed{\quad
             \sum_{|x|_\infty\ge vn}\,
@@ -17,11 +17,11 @@ $$
 $$
 这沿用[自回避游走的亚弹道问题](https://arxiv.org/abs/1205.0401)中通过改变行进方向得到矛盾的想法。此处不同段会互相作用，且可以在同一点出现多次。证明先由变长度的正权得到时间平稳的极限，再在这个极限的长段上插入分隔步、改变一段的方向。每次改动只须花 $o(\log L)$ 的平均对数权，其中 $L$ 是稀疏改动的间距尺度。位置的选择给出 $\log L$ 阶的熵增。
 
-本页使用[零融合](../../../ising-to-o-n/work/xy-threshold/zero.md#定理)的研究稿。在 $\beta<\beta_c$ 时可以不用零融合，只用[温度积分](../../../ising-to-o-n/work/os/temperature.md#结论)及通常的四点上界得到本文所需的两个小量。易轴上的推论见[末节](#易轴上的推论)。
+本页使用[零融合](../../../ising-to-o-n/work/xy-threshold/zero.md#定理)的研究稿。在 $\beta<\beta_c$ 时可以不用零融合，只用[温度积分](../../../ising-to-o-n/work/os/temperature.md#结论)及通常的四点上界得到本文所需的两个小量，统一版本可把上端取成任意小于 $\beta_c$ 的固定逆温。易轴上的推论见[末节](#易轴上的推论)。
 
 ## 零场的两个小量
 
-用 $z_i=e^{\mathrm i\theta_i}$，$c(P)=\langle z^P\rangle$，位置也表示单位荷。写 $E_{ab}=\cos(\theta_a-\theta_b)$，距离均取最大范数。若 $p_i\in[0,1]$，在近邻上把边强换成 $\beta p_i p_j$，读数以下标 $p$ 表示。以下两条在任意这种削弱及任意有限自由子图上一致。
+用 $z_i=e^{\mathrm i\theta_i}$，$c(P)=\langle z^P\rangle$，位置也表示单位荷。写 $E_{ab}=\cos(\theta_a-\theta_b)$，距离均取最大范数。若 $p_i\in[0,1]$，在近邻上把边强换成 $\beta p_i p_j$，读数以下标 $p$ 表示。以下两条在任意这种削弱、任意有限自由子图及所取闭温区上一致。两处上界均可按余弦 Ginibre 将普通耦合全部升到 $\beta_c$，只需在此上端使用零融合。
 
 * 普通边 $e,f$ 有
   $$
@@ -72,7 +72,7 @@ $$
        \int W_n\,d\lambda^n\le 3\beta(2n+1)^3.                       \tag{6}
 $$
 
-把 $F$ 按时序展开为每次在当前位置多耗时 $t_j$ 的对数配分比之和。一次增量位于 $[-6\beta,0]$，写成 $\ell(T^-,t)$，其中 $T^-$ 是加上当前时间以前的耗时表，按当前点平移。此函数在 $T^-\in[0,1]^{\mathbb Z^3},\ 0\le t\le1-T^-_0$ 上按乘积拓扑可定义成连续函数。确实用[确定的不均匀削弱](../../../ising-to-o-n/work/xy-threshold/remaining.md#确定的不均匀削弱)，逐点收敛的削弱下全部固定局部余弦矩都趋于极限图的自由态读数，单次配分比只改变触及原点的六边。允许 $p_i=0$ 时同一证明成立，零边仍是铁磁的，齐向边界的一点上界仍是全强度的齐向边界磁化，有限处再加正边仍是有界局部密度变换。紧性给出一致连续性。$F$ 还满足下列切段界。
+把 $F$ 按时序展开为每次在当前位置多耗时 $t_j$ 的对数配分比之和。一次增量位于 $[-6\beta,0]$，写成 $\ell(T^-,t)$，其中 $T^-$ 是加上当前时间以前的耗时表，按当前点平移。此函数在 $T^-\in[0,1]^{\mathbb Z^3},\ 0\le t\le1-T^-_0$ 上按乘积拓扑可定义成连续函数。确实用[确定的不均匀削弱](../../../ising-to-o-n/work/xy-threshold/remaining.md#确定的不均匀削弱)，逐点收敛的削弱下全部固定局部余弦矩都趋于极限图的自由态读数，单次配分比只改变触及原点的六边。允许 $p_i=0$ 时同一证明成立，零边仍是铁磁的，齐向边界的一点上界仍是全强度的齐向边界磁化，有限处再加正边仍是有界局部密度变换。同一论证对 $\beta$ 一起取极限也成立。若极限逆温为 $\beta_0$，直接把 $\beta p_i p_j$ 视为 $\beta_c$ 的削弱，改用半径 $\sqrt{\beta/\beta_c}\,p_i$，即可用同一夹逼；有限处配分比改变的是极限图中实际的六条边。因此 $\ell$ 对历史、时间、逆温联合一致连续。$F$ 还满足下列切段界。
 
 令 $T=T^{(1)}+\cdots+T^{(m)}\le1$ 为有限个非负表之和，$S_b$ 为各自支撑。当各支撑不交时
 $$
@@ -88,7 +88,7 @@ $$
 
 ## 从快速路径取时间平稳极限
 
-反设 (1) 不成立。由立方对称、位移至多总步数以及 (6)，有固定 $a>0$ 和一列 $N\to\infty$，长 $N$ 的字在 $x_N\cdot e_1\ge aN$ 上的 $W_N$ 质量至少 $e^{-o(N)}$。这里已把多出的一步计入，必要时减小 $a$。取 $\delta=\delta_N\downarrow0$，使 $\delta N$ 相对上式的小量及 $\log N$ 都趋于无穷倍。对任意长 $n\ge1$，乘
+反设 (1) 不成立。由立方对称、位移至多总步数以及 (6)，有固定 $a>0$ 和一列 $N\to\infty$，逆温 $\beta_N\to\beta_0\in[\beta_-,\beta_c]$，在其各自逆温度下，长 $N$ 的字在 $x_N\cdot e_1\ge aN$ 上的 $W_N$ 质量至少 $e^{-o(N)}$。这里已把多出的一步计入，必要时减小 $a$。取 $\delta=\delta_N\downarrow0$，使 $\delta N$ 相对上式的小量及 $\log N$ 都趋于无穷倍。对任意长 $n\ge1$，乘
 $$
        B_N=\exp\{\delta x_n\cdot e_1-2\delta(n-N)_+\},
        \qquad Z_N=\sum_{n\ge1}\int B_N W_n\,d\lambda^n .
@@ -128,13 +128,15 @@ $$
 
 ### 每个字母的熵与配分比
 
+从此处起，极限字上的 $\beta,F,\ell,W$ 按 $\beta_0$ 读取，$\mathbb E_N$ 中仍按 $\beta_N$ 读取。
+
 对概率 $P$ 记 $H_m(P)$ 为其前 $m$ 枚字母相对于 $\lambda^m$ 的熵，即密度 $f$ 存在时为 $-\int f\log f\,d\lambda^m$，有奇异部分时取 $-\infty$。它至多 $m\log6$，对弱收敛上半连续。平稳律 $P$ 的熵率为 $s(P)=\inf_m H_m(P)/m=\lim_m H_m(P)/m$，由次可加性即得。用 $\ell$ 表示当前位置的增量，其中历史取全部过去。任一平稳的可行路径律都满足
 $$
                   s(P)+\log(\beta/2)+P(\ell)\le0.                   \tag{10}
 $$
 确实，对一段长 $n$ 的边缘，用 (6) 及相对熵非负；该段 $F$ 的均值除以 $n$ 趋于 $P(\ell)$，由时序求和、连续性及有界收敛得到。
 
-上面构造的 $\nu$ 在 (10) 取等。先看能量项。只取根前 $L$ 步的增量是固定有限字母的连续函数，可在不可行输入上先把耗时截到一、当前时间截至余量。由乘积空间上的一致连续性，只需使此前更早的访问都离根超过一个固定 $D$，误差就能任意小。这由 (9) 保证，开头 $L$ 个根的贡献也可忽略。因此 $\mathbb E_N F/l_N\to\nu(\ell)$。
+上面构造的 $\nu$ 在 (10) 取等。先看能量项。只取根前 $L$ 步的增量是固定有限字母的连续函数，可在不可行输入上先把耗时截到一、当前时间截至余量。由乘积空间上的一致连续性，只需使此前更早的访问都离根超过一个固定 $D$，误差就能任意小。这由 (9) 保证，开头 $L$ 个根的贡献也可忽略。余下的固定有限历史也可将 $\beta_N$ 换成 $\beta_0$，因此 $\mathbb E_N F/l_N\to\nu(\ell)$。
 
 长度本身的离散熵为 $O(\log(l_N+1))$，与同均值的几何分布比较即得。给定长 $n$ 的字的熵记为 $h_N(n)$。对任一固定 $m$，
 $$
@@ -242,12 +244,12 @@ $$
 
 ## 易轴上的推论
 
-保留普通边 $\beta$，在有限自由图上加
+先取 $\beta_\chi\le\beta\le\beta_c$。保留普通边 $\beta$，在有限自由图上加
 $$
         t\sum_{ij} X_i X_j+u\sum_i X_i^2+h\sum_i X_i,
         \qquad t,u,h\in[0,1].
 $$
-记 $Y_i=\sin\theta_i$，$T_{t,u,h}(x)=\langle Y_oY_x\rangle$ 取全格自由极限，也允许先取 $h\downarrow0$ 的右极限。令 $s=t+u+h^2$。对任意固定 $A>0$，有 $s_A>0$ 及 $C_A<\infty$ 使
+记 $Y_i=\sin\theta_i$，$T_{t,u,h}(x)=\langle Y_oY_x\rangle$ 取全格自由极限，也允许先取 $h\downarrow0$ 的右极限。令 $s=t+u+h^2$。对任意固定 $A>0$，有 $s_A>0$ 及 $C_A<\infty$ 使此闭温带上一致有
 $$
         \boxed{\qquad
      T_{t,u,h}(x)\le C_A G(x) e^{-A s|x|_\infty}
@@ -284,6 +286,23 @@ $$
 $$
           2T_{t,u,h}(x)\le G(x)e^{-Asr}+C_A e^{-c_A r}.
 $$
-令 $R=\lceil1/s\rceil$。对任意固定 $0<\epsilon<1$，先在 $r\le\epsilon R$ 用 $X_{\lfloor\epsilon R\rfloor}\le\epsilon^\eta\widetilde X_R$，再在其外按 $R$ 分壳。大盒用[位置比较](../../../ising-to-o-n/work/embedding/association/harmonic-array.md#全部谐波的同侧比较)给 $X_{kR}\le C k^3 X_R$。先送 $s\to0$，再令 $A\to\infty$、$\epsilon\to0$ 即得。第二式只须用 $G(x)\le C/(1+r)$，使几何级数的上界为 $C/(As)+C_A$。
+令 $R=\lceil1/s\rceil$。对任意固定 $0<\epsilon<1$，先在 $r\le\epsilon R$ 用 $X_{\lfloor\epsilon R\rfloor}\le\epsilon^\eta\widetilde X_R$，再在其外按 $R$ 分壳。大盒用[位置比较](../../../ising-to-o-n/work/embedding/association/harmonic-array.md#全部谐波的同侧比较)给 $X_{kR}\le C k^3 X_R$。先送 $s\to0$，再令 $A\to\infty$、$\epsilon\to0$ 即得。第二式只须用 $G(x)\le C/(1+r)$，使几何级数的上界为 $C/(As)+C_A$。在更高温度 $\beta\in[\beta_-,\beta_\chi)$ 时，含两项的 $2T_{t,u,h}(x)$ 上界仍然统一，只不能直接用临界下界把第二项并入第一项。
 
 对于易轴有序与原模型有序之间的缺口，(19) 只改进横向衰减率。尚未得到同步提高两轴键强时的纵向响应下界。
+
+## 高温侧的一阶时间矩
+
+沿 $\beta\uparrow\beta_\chi$，用[易轴有序起点](../xy/segment.md)的记号
+$$
+    \chi=\sum_y G(y),\qquad B=\tfrac12\sum_{v,y}c(2v-o-y).
+$$
+令 $R$ 为最小的满足 $\sum_{|y|\le R}G(y)\ge\chi/2$ 的非负整数。则
+$$
+                 B/\chi\gg R\gtrsim\sqrt{\chi}\gtrsim\sum_y G(y)^2.
+                                                                    \tag{21}
+$$
+这里 $\gg$ 表示比值趋向无穷大。后两步只用 $G(y)\le C/(1+|y|)$，在末步将和式切在 $\sqrt\chi$。第一步用 [时间的一阶矩](../xy/segment.md#任意余图上的时间矩) 将 $B$ 写为所有普通开迹的总时间积分。固定 $L>1$，终点距离至少 $R$ 而长度不超过 $LR$ 的总质量由 (1) 至多为 $C_L e^{-c_L R}$。对余下长度，总时间低于 $a LR$ 的质量也是指数小量，由上节单纯形体积估计。故
+$$
+             B\ge a LR\big(\chi/2-C'_L e^{-c'_L R}\big).
+$$
+先送 $\beta\uparrow\beta_\chi$ 再令 $L\to\infty$ 即得，因 $\chi\to\infty$。这里不要求 $\beta_\chi<\beta_c$。
