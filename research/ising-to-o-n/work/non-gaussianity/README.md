@@ -310,6 +310,8 @@ $$
 
 [两组真点的有序二访](replica/crossing.md)及[两枚点标记的比较](replica/pivot.md)给出[宽纪录上的全部固定阶时间矩](replica/wide.md)。在有幂次间隙的旧桥筛选后，对任意新端窗保留原桥质量的完整因子。
 
+对[跨盒旧桥的一个前缀](replica/continuation.md)，在首次进入距离内盒 $L$ 的半空间前，可在余图任择新起点到局部磁窗。只要 $r\ll L$，新桥有 $m_r$ 级时长的固定概率及所有固定高矩，按原桥计的[例外概率](replica/retention.md)至多 $C_\epsilon(r/L)^{1-\epsilon}$。对[带势切口](replica/screen.md)也能保留这个检验，但目前 $L/r$ 仍发散。
+
 [单轴末图读数](positive/axis.md)和[在途的普通桥](positive/crossing.md)可以免去对随机到达点的枚举。对[终点在内盒的原桥](positive/landing.md)，在首达邻近的平面以前，盒内真实时间的条件均值以高概率全程有 $c m_r$ 的下界。内端用可积纪录，外端用宽纪录，不要求 W。
 
 [任意较小尺度的窗界](replica/collar.md)配合[未闭端的空间估计](replica/oblique.md)允许只在跨盒桥的外半径取宽纪录。在给定停止规则后，仍可同时在未动侧的全部位置上比较一组或两组磁标签。
