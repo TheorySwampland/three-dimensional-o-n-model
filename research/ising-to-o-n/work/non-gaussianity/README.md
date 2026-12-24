@@ -818,6 +818,8 @@ $$
 
 [径向散度](reconnect/divergence.md)可配[任意给定的揭示次序](reconnect/prefixmark.md)。对[每个抽中位置只读一位](reconnect/bit.md)的判别，一切[固定次符号多项式](reconnect/expansion.md)都不足以区分两种标记。若把颜色位先混合再逐次[给出归属](reconnect/designation.md)，则可直接控制单输入报告的两组后验梯度的重合量。
 
+[多份输入的平均报告](plateau/aggregate.md)将任意测试对一份输入的非线性余量压入中心梯度。要在任意慢增长的副本数下使用，仍有振幅幂次的损失。[聚合报告的反例](arrival/replicafield.md)说明三份以上输入时，即使报告精度乘信号协方差算子范数很小，单份后验也未必保留原来的正关联。
+
 三、四分量快纪录上的[磁四阶亏损](discovery/square.md)对大盒磁窗至少为 $c R^{3/2}b_R^2$，不带对数。证明用[无序对](discovery/gap.md)的单次重叠，也有[带重数的磁矩](discovery/charge.md)与[两个副本的重叠](discovery/overlap.md)上界。
 
 任意固定 $N\ge3$ 的独立普通桥，在同窗磁端与计时盒之间有空带时，[两访逐点估计](symmetric/shell.md)将相遇二阶矩推进到 $1<\rho<3/2$ 的全部二荷纪录。用[混色差分](symmetric/chart.md)和[按实际访问次序给三种颜色](symmetric/fusion.md)，$1<\rho<6/5$ 时在同一批纪录上已有[所有固定阶的相遇矩和对角幂尾](symmetric/tree.md)，无需 W。
