@@ -29,5 +29,7 @@ $t$ 在零和一之间时对数均按 $\log(2/t)$ 读取。两温度所在分支
 
 ## 发散点的空间增长
 
+* [只余一根空轴](single.md)在两组非负实场下估计两次标记的开路。结合[闭路的处理](three.md)，将[弱场带的指数长度](../disorder/gap.md)推进到三分量正场。现在 $N\ge3$ 全部有限 $S_h$ 的横向长度上界均可用 $S_h/\sqrt{\log(2+S_h)}$。
+
 * [三个零向量](null.md)对 $N\ge4$ 的有限图给 $\langle(X_f X_g-Z_f Z_g)Y_f Y_g\rangle\le \frac92\,m_fm_g K(f,g)$，$K$ 是横向二点。三分量另可用[两个平面的比较](../disorder/stiff.md)。由此已有[全部尺度的对数增益](../disorder/overlap.md)及[可和侧的二次矩](../disorder/extent.md)。
-* [长管场的行损失](loss.md)在[管场与轴向纪录](../disorder/crest.md)中用半圆估计压低误差。对 $N\ge3,\ \beta\in\mathcal D_N$ 的零场盒和得到 $\limsup_R R^{-a} X_R>0$，$a=(27-\sqrt{213})/12=1.033790\ldots$。在 $N=3,4$ 时已有[较大指数](../disorder/stiff.md)。
+* [长管场的行损失](loss.md)在[管场与轴向纪录](../disorder/crest.md)中用半圆估计压低误差。对 $N\ge3,\ \beta\in\mathcal D_N$ 的零场盒和得到 $\limsup_R R^{-a} X_R>0$，$a=(27-\sqrt{213})/12=1.033790\ldots$。[小窗与平方误差](slack.md)、[长管上各层增压](string.md)和[横向缓变的管场](gradual.md)再将 $a$ 提高到 $(37-\sqrt{203})/22=1.034190\ldots$。在 $N=3,4$ 时已有[较大指数](../disorder/stiff.md)。
