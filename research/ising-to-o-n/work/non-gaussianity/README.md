@@ -127,6 +127,8 @@ $$
 
 在相同的圈表耦合中，[块内圈的补偿占用](skew/inside.md)由块支撑确定。结合 Cai–Ding 定理，得到各处都要[额外合并无穷多个直接相交簇](skew/glue.md)。这种合并同样出现在度量图高斯场，尚未排除。给定[有限批布朗桥](arrival/fusion.md)，两条轨迹若相交，已会有一枚原磁块同时碰到两者。另有[沿已知桥的稀疏符号检验](plateau/signal.md)，该检验在放回桥时保留桥上的强制开边。[局部磁量下界](arrival/extent.md)同时适用于所有穿出相应尺度的块。对底表，两分离球半径 $r,s$、距离 $d$ 时，[有块连接的概率](arrival/reach.md)为 $\sqrt{rs}/d$ 的量级，还有相应的多块上界。对所有固定有限 $N\ge3$，[原图的两球连接与单臂概率](arrival/halo.md)也有相同阶数，单臂从 $r$ 到 $R$ 的概率为 $\sqrt{r/R}$ 的量级。另有[给定振幅后的磁核矩下界](arrival/hardy.md)。
 
+同一牛顿前提下，保留上表振幅但把符号[独立重抽](plateau/listen.md)，仍可用 $o(1/g_R)$ 个符号[几乎无误地检出扣量](arrival/audible.md)。只给[粗起点](plateau/origin.md)也足够，用[斜向符号](plateau/needle.md)还能估出被偏置的无向实轴。[固定两枚真格点作端点](arrival/nail.md)时，可在抽路径前排定抽样。若两张 FK 图共享振幅且开边有序，[同一上块内的下块支撑分界](arrival/shard.md)的 Hausdorff 维数至多 $3/2$，有两层密度矩条件。
+
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
 [转动实外场时的两枚外点](plateau/ghost.md)给出另一种单向开边过程，每个位置只有一个可能活动的时间区间。对开边流及上述带号运动，[累计能量的逐尺度消失](plateau/single.md)还可去掉二进层平均。
