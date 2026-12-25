@@ -128,6 +128,8 @@
 
 四分量的[同平面标记与跨平面标记](plateau/rotate.md)由两张非负表给出输运。对任意根据振幅挑选的区域，磁极点给出[三种占比](plateau/portion.md)，并有[输运表的总变差逼近](skew/variation.md)。暂未证明这些占比相等。 [按凸恢复的 Hessian 取点](plateau/slopeflow.md)时，两表第一端斜率都均匀，第二端一个与第一端相同，另一个固定在两区间交点。 另有[一条普通桥按中间比例分配](plateau/fraction.md)的必要奇异性，适用于任意有限 $N\ge3$。 [只在整张面上切换](plateau/interface.md)也会产生奇异性，可由两边的小窗相乘检测。
 
+[平面两侧线性振幅的差](plateau/contrast.md)可直接检测换色。用[连续变轴](plateau/moving.md)时，条件 Ising 图的直连质量必须集中在稀有事件上；[多处独立变轴](plateau/mosaic.md)给出指数高矩下界。交替[两种不对易的平方读数](reconnect/amplify.md)也会迫使混色投影放大。
+
 用[两种横向旋转的散度](skew/double.md)，可以在逐点导数由相应振幅权控制的测试上消掉比例差。[两个投影的梯度外积](skew/exterior.md)另给出了对几乎任意两角度的条件矩约束。
 
 另有两类限制。把[两份负势的压力比较](arrival/weiss.md)用于一般铁磁图会遇到临界完全图反例。三、四分量的[弱铁磁增边](arrival/dilute.md)可以配负振幅作用并保持格条件，但逐图使用协方差时，均值的变化抵消了预期的二阶增益。
