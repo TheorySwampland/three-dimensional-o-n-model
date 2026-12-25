@@ -1088,6 +1088,8 @@ $$
 
 [逐次多项式回归](positive/regression.md)把合并报告时的中间距离问题改成次数逐步上升的能量估计。给原信号加独立高斯后，[两种乘法费用](arrival/gram.md)都可由原信号各次 Appell 矩阵的上界控制，不用 Gram 矩阵逆的界。所需上界要对增长的次数及短段的条件律成立。 [用较大异常集内的不放回抽样](positive/sample.md)，只需一种指定大小的线性乘积，省去对每枚窗口截幅。 在两端各留一段确定距离后，由[投影约束秩](positive/rankgraph.md)、[逐层合并](positive/branching.md)及[镜像上的稀疏乘积](positive/orthogonal.md)得到回归初值。未给历史时还可控制[增长次数下的方向矩](positive/degreebound.md)。 [零场薄层的高阶平方和](positive/bulk.md)可以接到[同时观测的递推](positive/flow.md)或[按面依次观测的递推](positive/march.md)。在后者中，[稀疏乘积的预测](positive/predict.md)不再另外要求最高一次输入，振幅自身仍需给出最高次积分及早期报告后的初始界。
 
+给定前侧历史后，[一枚高频标签](positive/frequency.md)或[多枚高频标签](slow/multiband.md)可逐个取得频率衰减，据此能用[低一次的方向矩](slow/spectral.md)预估下一次。在[间隙足够宽](positive/remote.md)时得到初始累积量的控制。
+
 [八份同值钉扎](cascade/pin.md)给出有限周期的另一项充分条件。还可以只读[一份弱振幅报告](cascade/diagonal.md)，要求同一实参下镜像两盒报告密度的平方根积分在某个固定小剂量上有界，允许明确的几何损失。由[振幅累积量的生成树界](cascade/tree.md)可估计[任意固定阶 Appell 多项式的预测](cascade/appell.md)和[对角积分的全部固定阶起点导数](cascade/graph.md)。从零到正剂量的一致控制仍缺。
 
 在同一热迹假设下，[两座分离格盒](cascade/pair.md)可以相对于适当的两份乘积参考取得二阶密度矩，代价的对数至多是 $C(1+s/d)^2$，$s$ 为边长上界，$d$ 为间隙。
