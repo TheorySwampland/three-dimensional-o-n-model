@@ -88,7 +88,7 @@
 
 还可[只守恒一根轴的带噪平方和](arrival/conserve.md)。[停在磁窗自相关减半处的梯度](arrival/weightedflow.md)必须集中在小概率事件上。[扩充状态后的可逆链](cascade/liftchain.md)保留了条件符号核及其高次导数限制。另有[按未用边耗尽的逐点转角](plateau/exhaust.md)和[其终点的普通磁窗比较](plateau/ending.md)，以及[实指数扭转产生的负方向](replica/twist.md)。
 
-在此可逆链中，[两端环境的磁窗](cascade/mehler.md)对绝对值有均匀混合的 Mehler 公式。[细尺度环境的二端相关](cascade/localdata.md)有一项来自同一绝对值表的正下界。[磁极点的环境](cascade/instant.md)对主磁窗则瞬时混匀。[只放大一轴](cascade/onepole.md)时只需在最大块读另一轴，加[确定性大场](cascade/ghost.md)可将恢复的均方误差压至场强的逆四次。
+在此可逆链中，[两端环境的磁窗](cascade/mehler.md)对绝对值有均匀混合的 Mehler 公式。[细尺度环境的二端相关](cascade/localdata.md)有一项来自同一绝对值表的正下界。[磁极点的环境](cascade/instant.md)对主磁窗则瞬时混匀。[只放大一轴](cascade/onepole.md)时只需在最大块读另一轴，加[确定性大场](cascade/ghost.md)可将恢复的均方误差压至场强的逆四次。 [冻结一个磁二点的逐点读数](cascade/tangentline.md)可把每点的自由方向减到一条直线，[只留一根轴](cascade/oneaxis.md)时三分量也可用。[中心真腿的振幅误差](cascade/contacterror.md)限制了按平滑磁平方直接代换的做法。[在振幅上作复转角](plateau/hopf.md)得到一项同解积分判据，[临界完全图](plateau/curie.md)排除了任意图上的相应点态判据。
 
 [切口转色的微分](plateau/pivot.md)在极限中给出沿布朗桥的微积分公式。把[两种转角作括号](plateau/bracket.md)，两份切口之间还有保持全部符号、逐点单向转移平方振幅的运动。用大场的[外点演化](cascade/convexflow.md)，一块首次接入的时刻可以从最终接入子集和初始块表读出。
 
