@@ -8,6 +8,13 @@
 
 **一般分量的端点。** 以下固定有限 $N\ge3$ 的二荷纪录与普通桥主要在[偶周期磁化率阈值](../continuity/endpoint.md) $\beta_*$ 的平移不变态上使用。[磁化长度分类](../continuity/sphere.md)给 $\beta_*\le\beta_{\rm ord}$，两个端点的选态及不可和性可分别使用。将某项推导推广到 $\beta_{\rm ord}$ 时还需核对该项的其它临界输入。XY 有 $\beta_*=\beta_\chi$，不能据此识别一般分量的阈值。
 
+**三、四分量在快速增长纪录上的常数下界。** 取 $\beta_*$ 的上述选态，先送热力学极限。对某个充分小的固定 $\eta>0$，在 $b_l\le C_0 b_R(R/l)^{1+\eta}$、$1\le l\le R$ 的二进半径上，任意固定非负非零光滑紧支体积磁窗 $M_R$ 都满足
+$$
+     \liminf_R\left(1-\frac{\mathbb E M_R^4}
+                                     {3(\mathbb E M_R^2)^2}\right)>0 .
+$$
+这里 $M_R$ 取一个实分量，$b_R^2=\langle z_0^2\bar z_{R e_1}^2\rangle$。详见[逐层观测的证明及直接依赖](positive/finish.md)。这是研究推导，尚待复核。只沿满足前述条件的半径谈下极限，尚未证明有无穷多这样的半径。该证明用两块振幅的格条件，目前不含 $N\ge5$。
+
 **普通二点在红外单位下消失。** 三维最近邻、零场、任意固定有限 $N\ge3$，取上述 $\beta_*$ 的选态，先取热力学极限。令 $z=s^1+\mathrm i s^2$，$g_R=\langle z_0\bar z_{R e_1}\rangle$。新得到 [ $Rg_R\to0$ ](summable/vanish.md)。因此 $R^{-5/2}$ 归一的磁窗趋零。此为研究推导，尚待复核。**按自身方差归一后的非高斯性仍待证明**，还须排除 $Rg_R$ 下降时的高斯极限，特别是下降慢到所有固定倍率上都看不出的情形。
 
 **高斯反设的固定概率检验。** 任意固定有限 $N\ge3$，取 $\beta_*$ 选态。假设所有磁标度极限为高斯，在可积二荷纪录出现牛顿核时，从任意远的宽纪录外端接入内窗的真实普通桥，在内尺度看到[完整的布朗占用](summable/outer.md)，没有零时间成分。新输入是[格点小实剂量](radiallaw/charge.md)、[分离的多层](radiallaw/shell.md)及[一枚远腿的交换](plateau/relay.md)。仍需在高斯反设下导出矛盾。
@@ -1153,6 +1160,8 @@ $$
 只扣除前三阶累积量的递进可用于[同时报告](positive/transport.md)和[逐面报告](positive/phase.md)，还可[按标签间隙调整最高阶](positive/ladder.md)并[撤去一枚活动指标](positive/seam.md)。[按深度取细格](slow/stratum.md)、[三阶校正](slow/third.md)与[有号的时段截断](slow/triangle.md)处理相应的矩阵条件。[镜像分量分开计数](slow/doublet.md)使单层的细格费用降到 $j^{j/4}$，另有[允许一枚未投影的槽](slow/stitch.md)的终止界。仍需处理多层与混合粗细位置。
 
 对[镜像中的标量外推](positive/polynomial.md)配[共同平移校正](slow/exchange.md)和[频带限制](slow/subspace.md)，可做粗细标签混用。将[筛选](positive/prune.md)保留到真面，[回到原空间](slow/fold.md)，再取[一个法向标记](slow/translate.md)，得到[有间隙时的终止界](slow/junction.md)。[在整条轨迹上条件化](positive/change.md)会给创新增加一项，尚待处理。[适应地删除样本](positive/dominance.md)时还可使用只在未来槽上成立的矩阵序。另有[按时间区间分开的四次和](positive/pinch.md)及[给矩阵的一侧添加低阶张量](positive/creation.md)的界。利用[递减的筛选权](positive/companion.md)可作双侧校正，另有[一侧在空带的矩阵估计](slow/far.md)。[双侧的矩阵递进](positive/controller.md)将[低阶插入](positive/insert.md)与[有空带时的一侧支配](slow/cap.md)分开。另有[远离已知真面的起点](slow/start.md)估计。[单份与双份同时停止](positive/single.md)得到带较宽初始空带的薄层估计。现在能按[真面预测落入的格胞](positive/cell.md)来筛选并[合并各格胞的停止读数](slow/pool.md)。
+
+把[低次检验的筛选改用正权](slow/soft.md)，让全部法向档共用一次停止。每一短段以[截幅读数和频率分解](slow/micro.md)启动，对[单一指示的矩阵](positive/subset.md)和[附加读数的响应](positive/response.md)分别递进。由[互异位置的高阶矩](positive/retake.md)回到额外报告，再把停止落在该档的概率按目标面平均，[合并到开关试验](positive/finish.md)，得到本页开头的常数下界。此前关于终段和中间距离的缺口描述均是相应阶段的情况。
 
 [八份同值钉扎](cascade/pin.md)给出有限周期的另一项充分条件。还可以只读[一份弱振幅报告](cascade/diagonal.md)，要求同一实参下镜像两盒报告密度的平方根积分在某个固定小剂量上有界，允许明确的几何损失。由[振幅累积量的生成树界](cascade/tree.md)可估计[任意固定阶 Appell 多项式的预测](cascade/appell.md)和[对角积分的全部固定阶起点导数](cascade/graph.md)。从零到正剂量的一致控制仍缺。
 
