@@ -100,6 +100,8 @@
 
 [在中间态按原耦合开边](arrival/attachment.md)可夹在削弱表与原有的同块条件表之间，其[平方和](arrival/physical.md)只取得相应的一段时间。[局部重抽](arrival/discount.md)给出严格比例，[耗尽步列的时间](arrival/exposure.md)和[单块分散](arrival/row.md)将其提升为[逐样本限制](arrival/strict.md)。磁极点上[每个符号至多有一枚大块](plateau/seed.md)。在共同底层放回[多枚长圈](arrival/union.md)，各自吸收的块可以按并集耦合。按磁质量计，[接入的段数](arrival/segment.md)的生成函数为 $1-\sqrt{1-z}$。
 
+磁极点切开以后，[单段投影](arrival/first.md)给出真实布朗占用，[两段投影](arrival/second.md)给出相交局部时。后者还有[异色版本](plateau/walsh.md)和[单段附近的排除](plateau/solo.md)。[不交分色仍留下的自由度](plateau/blind.md)说明还需用到底表，[给定其它轴后的接入](plateau/raise.md)有同时单调性。
+
 [按交量抽取的秩跨度](skew/rank.md)严格超过平方根尺度。利用[布朗割点与格盒重访](skew/arc.md)，[截点随秩几乎处处本质连续](skew/range.md)。[活跃区间](skew/span.md)把同一位置的占用限制到唯一的一段秩，且[其间不变的交量](skew/interval.md)正是两份占用的共同部分。在[削弱块的各类符号](skew/sheet.md)下，两枚秩均落在活跃区间端点。
 
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
