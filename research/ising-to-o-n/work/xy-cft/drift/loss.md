@@ -4,7 +4,7 @@
 
 ## 同一温度的格点判据
 
-取格距 $a=1/R$，$R\ge2$ 可为实数，采用[方差单位](../normalization.md)。非负光滑紧支测试 $f,g$ 对应权
+取格距 $a=1/R$，$R\ge2$ 可为实数，采用[方差单位](../normalization.md)，探针固定为标准高斯密度。非负光滑紧支测试 $f,g$ 对应权
 $$
       f_R(x)=a^3 f(ax)/b(a),\qquad g_R(x)=a^3 g(ax)/b(a).
 $$
@@ -24,9 +24,9 @@ $$
 $$
 更强地，对每个 $B<\infty$ 有 $c,C>0$，若某一位移 $|w|_\infty\le BR$ 有 $\lambda_1(f_R,\tau_w g_R)\ge\epsilon$，$0<\epsilon\le1$，则
 $$
-                 J_{m,R}\ge c\exp(-C\epsilon^{-16}) .                \tag{3}
+                 J_{m,R}\ge c\exp(-C\epsilon^{-4}) .                \tag{3}
 $$
-常数允许依赖 $B,m,s,f,g$。若将 (1) 中的两份平移概率改成在每处均至少为 $c_0 R^{-3}(1+|x|_\infty/R)^{-q}$ 的对称概率，$q>3$，则 (3) 的下界可换为 $c\epsilon^{15+16q}$，对所有 $R\ge2$ 成立。此时 (1) 最后一项的平移平均也相应改动。(2) 的反向在位移除以 $R$ 一致紧时仍成立。
+常数允许依赖 $B,m,s,f,g$。若将 (1) 中的两份平移概率改成在每处均至少为 $c_0 R^{-3}(1+|x|_\infty/R)^{-q}$ 的对称概率，$q>3$，则 (3) 的下界可换为 $c\epsilon^{6+4q}$，对所有 $R\ge2$ 成立。此时 (1) 最后一项的平移平均也相应改动。(2) 的反向在位移除以 $R$ 一致紧时仍成立。
 
 由[四点亏损的正下密度](../../non-gaussianity/selection/density.md)，有同一批正下密度的二进指标 $j$，对每个固定 $m,s,f,g$，
 $$
@@ -42,31 +42,35 @@ $$
 * 将任一端另移 $z$，$|z|_\infty\le R$，$U_m$ 改变至多 $C|z|_\infty/R$，因为绝对值窗的变化有此加权上界。该式也适用于两端各自独立作任意平移平均后再平移。
 * 若在四枚带号磁窗中使用至少两个不同的平移中心，且不同中心两两相距 $L R$ 以上，四阶连通矩的绝对值至多为 $C/L$。把其中一个中心的腿分成一组，其余为另一组。普通矩减两组乘积使用[跨组配对](../../os/cluster.md)，余下二点乘积全部含跨组边。换回复荷只是固定次线性组合。
 
-选 $n$ 个中心 $v_i$，沿一轴以 $\lceil LR\rceil$ 格距排列，首个中心为零，$F_i=\tau_{v_i}F$、$H_i=\tau_{v_i}H$。考察两个独立均匀指标的 Jensen 损失。首项
+写 $u_*=U_m(F,H)\ge\epsilon$。选 $n$ 个中心 $v_i$，在边长 $\lceil n^{1/3}\rceil$ 的立方网格上互异，步长为 $\lceil L R\rceil$ 格。令 $F_i=\tau_{v_i}F$、$H_i=\tau_{v_i}H$，另允许每个中心的两窗分别取半径 $\delta R$ 以内任意平移混合，$\delta=c_1\epsilon$。由 (1) 的差分界，取 $c_1$ 充分小则
 $$
-          n^{-2}\sum_{i,j}U_m(F_i,H_j)\ge \epsilon/n .
+     3u_*/4\le U_m(F_i,H_i)\le 5u_*/4.
 $$
-令 $F_* =\sum_i F_i$、$H_*=\sum_i H_i$。由[两荷源的二次幂和](../source.md#格点量)及上述四阶估计，
+独立均匀选两个指标时，$n^{-2}\sum_{i,j}U_m(F_i,H_j)\ge 3u_*/(4n)$。令 $F_* =\sum_i F_i$、$H_*=\sum_i H_i$，有
 $$
- U_m(F_*,H_*)^2\le m\sum_j\lambda_j(F_*,H_*)^2
-     =-\tfrac m2\operatorname{cum}(Z(F_*),Z(F_*),\bar Z(H_*),\bar Z(H_*))
-     \le C m(n+n^4/L) .
+ \begin{aligned}
+ U_m(F_*,H_*)^2&\le m\sum_j\lambda_j(F_*,H_*)^2\\
+     &=-\tfrac m2\operatorname{cum}(Z(F_*),Z(F_*),\bar Z(H_*),\bar Z(H_*))\\
+     &\le C m(n u_*+n^{5/3}/L+n^{10/3}/L^2).
+ \end{aligned}
 $$
-这里 $Z(F)=\sum_x F(x)z_x$。取 $n=\lceil C_1 m\epsilon^{-2}\rceil$、$L=C_2 n^3$，常数依次充分大并增大 $C_2$ 使第一条的距离限制成立。于是
+这里 $Z(F)=\sum_x F(x)z_x$。具体地，四腿在同一中心的部分用 $\sum_j\lambda_j^2\le U_m V$。三个在同中心，另一个在不同中心时必含一根跨边。所有别的图上，四阶累积量都可用两根跨边的乘积控制。当四个中心互异时直接用 Wick 上界。有一对在同中心时，把这对与另两腿分组用协方差界，正好扣除唯一可能含内部配边的项。如此只需对
 $$
-          U_m(F_*/n,H_*/n)\le \epsilon/(4n).
+       \sum_{i\ne j}\frac{R}{|v_i-v_j|_\infty}\le C n^{5/3}/L
 $$
-由第二条，两个均匀指标各自再叠加位移，模至多 $\delta R$，$\delta=c_1\epsilon/n$，损失仍至少为 $\epsilon/(2n)$。这些小位移可依赖各自的指标，两个试验之间独立。
+取一次和二次幂，所列估计即得。
+
+取 $n=\lceil C_1 m/u_*\rceil$、$L=C_2 n^{5/3}$，常数依次充分大，并增大 $C_2$ 使第一条的距离限制成立。于是 $U_m(F_*/n,H_*/n)\le u_*/(4n)$，故独立平移平均的损失至少为 $u_*/(2n)$。
 
 ## 嵌回热平移
 
 在以 $v_i$ 为中心、半径 $\lfloor\delta R\rfloor$ 的每个格盒上，从第一份热核等量抽出概率质量。第二份以 $v_i+w$ 为中心。每个格盒上可抽出
 $$
-              p\ge c\delta^3\exp[-C(1+nL)^2] .                      \tag{4}
+              p\ge c\delta^3\exp[-C(1+n^{1/3}L)^2] .                      \tag{4}
 $$
-具体地，$p_{s R^2}(x)\ge c_s R^{-3}\exp(-C_s |x|^2/R^2)$ 在全部 $x$ 上成立。沿每个坐标写成两份均值为 $sR^2$ 的独立 Poisson 数之差。较小一份取在从 $\lceil sR^2\rceil$ 开始、长度 $\lceil\sqrt s R\rceil$ 的区间，较大一份增加指定差值。由 Stirling 上界和 $(1+t)\log(1+t)-t\le t^2$，各项联合质量至少 $c_s R^{-2} e^{-C_s |x_i|^2/R^2}$，求和并相乘即可。若 $\delta R<1$，单点已足够。对幂尾平移核，(4) 的指数改为 $(1+nL)^{-q}$。
+具体地，$p_{s R^2}(x)\ge c_s R^{-3}\exp(-C_s |x|^2/R^2)$ 在全部 $x$ 上成立。沿每个坐标写成两份均值为 $sR^2$ 的独立 Poisson 数之差。较小一份取在从 $\lceil sR^2\rceil$ 开始、长度 $\lceil\sqrt s R\rceil$ 的区间，较大一份增加指定差值。由 Stirling 上界和 $(1+t)\log(1+t)-t\le t^2$，各项联合质量至少 $c_s R^{-2} e^{-C_s |x_i|^2/R^2}$，求和并相乘即可。若 $\delta R<1$，单点已足够。对幂尾平移核，(4) 的指数改为 $(1+n^{1/3}L)^{-q}$。
 
-每份平移律写成上述各盒混合与剩余律的两项凸组合。给定两次选择的类别，原损失等于每个类别对的条件损失平均，再加两类平均值之间的一次非负 Jensen 损失。故 (1) 至少为 $(np)^2\epsilon/(2n)$。代入 $n,L,\delta$，得到 (3)。幂尾版本可用 $(np)^2\epsilon/(2n)\gtrsim\epsilon^{15+16q}$。
+每份平移律写成上述各盒混合与剩余律的两项凸组合。给定两次选择的类别，原损失等于每个类别对的条件损失平均，再加两类平均值之间的一次非负 Jensen 损失。故 (1) 至少为 $(np)^2u_*/(2n)$。代入 $nu_*\ge C_1 m$、$n^{1/3}L\lesssim_m \epsilon^{-2}$ 和 $\delta=c_1\epsilon$，得到 (3)。幂尾版本可用 $(np)^2u_*/(2n)\gtrsim\epsilon^{6+4q}$。
 
 ## 从首参数到磁场
 
