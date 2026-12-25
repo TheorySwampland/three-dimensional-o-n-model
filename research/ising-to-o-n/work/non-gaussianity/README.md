@@ -1,6 +1,6 @@
 # 从 Ising I 到球面自旋的非高斯性
 
-[研究问题](../../ENTRY.md) · [全局进展](../../output/status.md) · [Ising I 原证明入口](../../input/README.md) · [此前的迁移分析](../ising-i/transfer.md)
+[研究问题](../../ENTRY.md) · [全局进展](../../output/status.md) · [Ising I 原证明入口](../../input/README.md) · [此前的迁移分析](../ising-i/transfer.md) · [一般有限分量的接续与未证步骤](HANDOFF.md)
 
 ## 当前结论
 
@@ -17,7 +17,7 @@ $$
 
 **三、四分量的普通磁二点有严格的幂次增益。** 结合上述常数下界、普通磁振幅的递减性和跨距比较，不须假定存在无穷多处快纪录，已有某个 $\epsilon>0$ 使 [ $g_R\lesssim R^{-1-\epsilon}$、$X_R\lesssim R^{2-\epsilon}$ ](summable/strict.md)。因此这两种分量数下，即使不预设 W，实际时间 $m_R=R^3b_R$ 和普通盒和 $X_R$ 的上增长指数都严格小于二。证明仍是研究推导，尚待复核。
 
-[辅助观测的速率分配](positive/pilot.md)只需粗格协方差的算子范数。[等厚区域的增量界](positive/stripe.md)还未接上全部逆速率要求。任意分量下有[旋转和凸筛选](slow/trim.md)，[只给过去带噪读数](slow/compressed.md)即可检验，过去也是分层粗格时成立。另有[无色圈的生灭变分式](reconnect/birth.md)研究能量方差，逐态正性有障碍。[四轴角荷](slow/harmonic.md)给逐阶公式；[两副本欧拉回路](slow/euler.md)说明单回路可能反号。另有[全轴混合四阶的两侧界](skew/triple.md)、[保两项条件均值的投影](skew/lock.md)、[立方体极点](skew/cube.md)和[可选择的边报告](skew/edgecost.md)，尚缺有正下界的有效观测。
+[辅助观测的速率分配](positive/pilot.md)只需粗格协方差的算子范数。[等厚区域的增量界](positive/stripe.md)还未接上全部逆速率要求。任意分量下有[旋转和凸筛选](slow/trim.md)，[只给过去带噪读数](slow/compressed.md)即可检验，过去也是分层粗格时成立。另有[无色圈的生灭变分式](reconnect/birth.md)研究能量方差，逐态正性有障碍。[四轴角荷](slow/harmonic.md)给逐阶公式，[两副本欧拉回路](slow/euler.md)说明单回路可能反号。另有[全轴混合四阶的两侧界](skew/triple.md)、[保两项条件均值的投影](skew/lock.md)、[立方体极点](skew/cube.md)和[可选择的边报告](skew/edgecost.md)，尚缺有正下界的有效观测。
 
 这一条有直接的有限图用途。对三、四分量，若 $Q_L$ 内连同相接键都是原格点作用，外面任意零场铁磁图，利用[同一八分体中的一访下界](larger/octant.md)和[正边界的磁化估计](larger/bulk.md)，在 $Q_{L/2}$ 内任一边长 $s\le L^\delta$ 的宽纪录格胞上，对任意弱端到该胞的真实桥都有常数级占时概率。还有[相邻格胞响应互比](larger/harnack.md)，不需对旧筛选的概率另付代价。这里 $\delta>0$ 很小，尚未取得逐层重用所需的固定半径比。若固定同一张余图及分面，还有[多胞共用一份终窗的一访下界](larger/counter.md)，不需要二荷平方在近点可积。一侧未动且可排除多项式小的例外时，由[分离荷表的整组平移](larger/translate.md)可将[任意弱腿的指定格胞试验](larger/side.md)推至任意 $s\le L/R^a$，$a>0$ 固定，$R$ 是计算筛选费用的尺度。八分体构造也见[原有的落点估计](positive/landing.md)。
 

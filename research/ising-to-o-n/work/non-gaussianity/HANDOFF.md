@@ -1,0 +1,54 @@
+# 三维最近邻球面模型的非高斯性接续
+
+**结论尚未闭合。** 本页接续本目录在 `972564b` 时的 [README](README.md)。以下 $N\ge3$ 的新结论为研究推导，待独立复核，未经 Lean 验收。目标为每个固定有限 $N$ 取得一条非零、非高斯的磁场标度子列。阈值的等价性、不同边界条件下的选态等价性不在本次论证中使用。
+
+## 入口
+
+* [Ising I 的迁移分析](../ising-i/transfer.md)说明随机流切换如何把有效接触概率直接换成四阶亏损。球面桥在同点可以有多种接合，仅有时间交叠还不够。
+* XY 已在自由磁化率阈值 $\beta_\chi$ 给出[正式定理](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/3d4a9c060eb9c0616d7eec50ee7ea73653be00c3/ONModel3D/QuantumFieldTheory/SpinField/NonGaussian/Result.lean#L17)。[形式化路线](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/3d4a9c060eb9c0616d7eec50ee7ea73653be00c3/research/xy-non-gaussian/work/ROUTE.md)和[原研究稿](growth/README.md)可对照阅读。与一般球面最直接的分歧在[首越下界](height/record.md#由首越得到底层质量)，XY 的角关联单调性使已走过的路径不会增加剩余终端响应。
+* 一般 $N$ 使用[偶周期磁化率端点](../continuity/endpoint.md) $\beta_*=\inf\{\beta>0:\sup_{L\ {\rm even},\,L\ge4}\chi_L(\beta)=\infty\}$ 及该文所取平移不变态。先取热力学极限再缩格距。W 表示方差定标后每一条磁场极限的四点都取 Wick 值，包含可能的接触极限。
+
+取 $z=s^1+\mathrm i s^2$，$G(i,j)=\langle z_i\bar z_j\rangle$，$g_R=G(0,Re_1)$，$X_R=\sum_{j\in Q_R}G(0,j)$，$b_R^2=\langle z_0^2\bar z_{Re_1}^2\rangle$。写 $m_R=R^3 b_R$，$p=\limsup\log_R m_R$，$x=\limsup\log_R X_R$。二荷纪录指沿所取半径对全部 $1\le l\le R$ 有 $b_l\le C_0(R/l)^\rho b_R$，常数不随 $R$ 变。$G_q$ 表将实际桥前段各处时间从单位平方半径中扣除，得到表 $q$ 后的普通磁二点，端腿含实际半径。
+
+## 已有的强结论
+
+| 范围 | 本轮可用结论 | 还不能推出什么 |
+| --- | --- | --- |
+| 固定有限 $N\ge3$ | [红外单位下消失](summable/vanish.md)给 $Rg_R\to0$，不需要 W | 按自身方差定标后仍须检测四点 |
+| $N=3,4$ | [常数下界短证](positive/active.md)及[原证](positive/finish.md)在 $\rho\le1+\eta_*$ 的快纪录上给任意固定非负非零光滑体积磁窗的四阶亏损正下限 | 未知这类纪录是否有无穷多个 |
+| $N=3,4$ | [跨尺度合并](summable/strict.md)给 $X_R\lesssim R^{2-\epsilon}$，$g_R\lesssim R^{-1-\epsilon}$，故 $1\le p\le x<2$。不需要 W，也不需要快纪录无穷多 | 该结论排除了上指数二，不能再靠假定上指数二来找快纪录 |
+| 固定有限 $N\ge3$ | [分离高荷](armmass/commonthird.md)、[任意荷的末图算子](stair/terminal.md)、[两胞总质量](arrival/rectangle.md)允许高概率同时选取固定数目的时段 | 对每次选取，整张矩阵仍用同一张余图 |
+
+四阶亏损的规范是 $1-\mathbb E M_R^4/[3(\mathbb E M_R^2)^2]$，$M_R$ 取一根实轴。若快纪录可用，取该列的共同矩极限即可保留亏损。若假设 W，则这类纪录只能有限多。不能用任意 $\rho>2$ 的[宽纪录存在性](twoplane/current.md)替代快纪录的假设。
+
+## 最后一次尝试
+
+设桥从 $w$ 走到远端窗 $f$，$\mathcal F_t$ 为已读资料，当前格点 $i=I_t$，$h_t=G_{q_t}(i,f)$。候选首达点是 $y$。把 $|i-y|_\infty\in[L,2L)$ 且此前最高层一直低于 $y_1-d$ 的时刻记作 $J_y(d,L)$，$f$ 支在 $x_1\ge y_1+d$。对三、四分量，[首达前的加权变差 (1)](arrival/frontcost.md#在真点检验)给
+$$
+ \mathbb E\max_y\int_{J_y(d,L)}
+     \frac{q_t(i)}{h_t}\left|\frac{d}{dt}G_{q_t}(y,f)\right|dt
+       \lesssim_\epsilon R^\epsilon L^{3(p-1)/2}d^{(x-3)/2}.
+$$
+精确的盒内截断和端窗规范见原文。这里的最大值允许到达以后才选真点。推导先在真平面前对 $y$ 作[格点局部平均](stair/local.md)，再以[选择概率的鞅](stair/adaptive.md)传到同一张末图，最后用分离格胞的一侧占时和另一侧计数。
+
+* 当 $L\asymp d$ 且 $3p+x<6$ 时，已有负的距离幂。仍须处理 $h_t/q_t(i)$ 这个因子。
+* 真正失败在 $L\gg d$。此前已到离目标面很近的位置，当前步可以又离目标很远。取 $d=1$ 时，右侧随 $L$ 没有衰减。[指数扰动](arrival/backcone.md)可以把先前近高点限制在首越附近，但这个高度没有真平面的反射性。它还不保证此前曾经到达近高点的路径之后不会走远。
+* 另一条路是直接控制[跨切口的密度比 (5)](armmass/middle.md)。若在有足够质量的首越上能把对数密度比正部压到 $o(\log R)$，则可排除任意固定正幂的后段响应放大。按[两外段先读](stair/outer.md)或中段先读，二次积分里每对时刻给出不同的 $q(t,s)$。即使 [二荷算子](stair/terminal.md) 在 $p\le3/2$ 时对每一个区间同时只付 $R^\epsilon$，也不能逐项换区间，且 $R^\epsilon$ 本身不足以作为对数费用。
+
+## 接手时优先判断的命题
+
+1. **在 W 下反驳首达点附近的时间消失。** [真实前缀换端](replica/witness.md)及[首达比较 (3)](replica/faceprobe.md)能保证前方概率小窗的响应不低于固定倍数的远窗响应，误差按未除筛选质量的原测度计。令 $\Phi(r)$ 为[参考过程的时间尺度](replica/hazardwall.md)，$y$ 为首达面上的定标点，$\pi_{r,y}$ 为其正侧半径 $r$ 的概率小窗，$g$ 为固定前方终窗。[近场上界 (2)](replica/earlyrow.md)把
+   $$
+       \limsup_R\mathbb E_{w,g}
+       \left[\mathbf1_{\{y\in K\}}
+          \frac{V_q(Ry,\pi_{r,y})}{V_q(Ry,g)}\frac{r^3}{\Phi(r)}\right]
+   $$
+   控到 $C_\delta r^{1-\delta}/\sqrt{\Phi(r)}$。若某一列 $\Phi(r)\gtrsim r^\nu$，$\nu<2$，此值趋零。在同一列证出正下限即可矛盾。[真面投影](positive/port.md)还没有给出所需的 $\Phi(r)/r^3$ 增益。格点上指数 $p$ 与这里的 $\nu$ 不可直接等同。
+2. **若走高度筛选，须同时说明起点和每段的代价。** [实际时间切口](twoplane/cut.md)和[对数预算](twoplane/budget.md)已经给出要超过的总量。还需逐段保留率，含任意弱外腿和前段筛选。[一侧指定格胞](larger/side.md)已允许任意小的固定幂次间隙。固定倍率的[移动镜面](arrival/mirror.md)和[二荷一访](larger/wall.md)仍带向外条件、荷比或整带谱条件。
+3. **更高分量需要独立的快速增长论证。** [确定剂量归约](slow/leaner.md)列出零场矩、粗格交叠和终时条件协方差的输入。[实锥下的混合四阶](skew/triple.md)和[两项约束](skew/lock.md)缩小了终时比较的缺口，尚未同时取得正的磁预测方差并付清两项误差。只在[纯牛顿平台](plateau/selector.md)成立的方向合并、熵和稀疏观测不能直接用于一般的 Yukawa 混合。
+
+## 提交定位
+
+* 常数下界、短证和严格幂分别见 `d12c2c92`、`06ca6caa`、`67f0640a`。
+* 首达条件时间、近场上界和移动镜面见 `b3a80251`、`eeb110c3`、`b4b024ae`。分离格胞的幂次间隙见 `f9613d02`。
+* 最新的首越几何、全分量多荷估计、首达变差、条件观测和强场分支依次见 `ed8ae3f0`、`170eb6a1`、`3d89ae62`、`0ccc22b0`、`58b8ad9e`。更细的路线与失败记录见 [README](README.md)。
