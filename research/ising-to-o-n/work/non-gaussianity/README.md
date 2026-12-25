@@ -136,7 +136,7 @@
 
 [近胞二次](reconnect/cell.md)与[条件角图的接触预测](reconnect/angular.md)，配合[互离三次](reconnect/threecell.md)及[改接两根近端](replica/retreat.md)，排除[指定参考臂的外逃](replica/escape.md)。在该处条件下有 $B_4(h_r,h_t,h_s^2)/\sigma_r\le M_3(r,t)q_{ts}+o(1)$。 [一根空轴的指定接法](reconnect/emptyaxis.md)在读出其余所有轴以后仍可作密度停止。[实轴双前缀](replica/seampath.md)保留同侧闭合项，得到[单根外腿的相对替换](reconnect/returnmark.md)。[四分量的两枚外腿](replica/fourcolor.md)在所列三尺度及相合条件下可同时取等。
 
-在同样的三尺度条件下，[只给一根轴的平方](replica/squaredaxis.md)可先作两端密度比较。三分量的[双弱端二阶界](replica/crossweak.md)与[同一小胞](reconnect/duo.md)给出[一根真实横轴的预测](replica/oneaxis.md)。改用[只扣两前缀的振幅](reconnect/virtual.md)，再在[符号二次式的下尾](reconnect/clip.md)取事件，得到与四分量相同的 $B_4(h_r,h_t,h_s^2)/\sigma_r=M_3(r,t)q_{ts}+o(1)$。另有[真三荷的相对传递](radiallaw/ratio.md)，容许 $c_s/c_r\to0$。 [留一近端的三次方律](reconnect/cubicratio.md)可在[最远端两次放大](reconnect/twopole.md)后给出零比下的相对式，并可保留[两个不同的内窗](reconnect/thirdwindow.md)。[直接系数的偏离](radiallaw/deviation.md)要求各中间档都仍有一项混合响应。在三、四分量上也有[三条同号臂出远盒后的内窗磁矩](radiallaw/prefix.md)。其[后段返回占时](radiallaw/return.md)在指定的归一化下也趋零。
+在同样的三尺度条件下，[只给一根轴的平方](replica/squaredaxis.md)可先作两端密度比较。三分量的[双弱端二阶界](replica/crossweak.md)与[同一小胞](reconnect/duo.md)给出[一根真实横轴的预测](replica/oneaxis.md)。改用[只扣两前缀的振幅](reconnect/virtual.md)，再在[符号二次式的下尾](reconnect/clip.md)取事件，得到与四分量相同的 $B_4(h_r,h_t,h_s^2)/\sigma_r=M_3(r,t)q_{ts}+o(1)$。另有[真三荷的相对传递](radiallaw/ratio.md)，容许 $c_s/c_r\to0$。 [留一近端的三次方律](reconnect/cubicratio.md)可在[最远端两次放大](reconnect/twopole.md)后给出零比下的相对式，并可保留[两个不同的内窗](reconnect/thirdwindow.md)。[直接系数的偏离](radiallaw/deviation.md)要求各中间档都仍有一项混合响应。在三、四分量上也有[三条同号臂出远盒后的内窗磁矩](radiallaw/prefix.md)。其[后段返回占时](radiallaw/return.md)在指定的归一化下也趋零。给定三个前缀，[两色的无迹张量](radiallaw/twocolor.md)配合三荷内向条件，可分离出[双访处另开一桥的前两阶占用](radiallaw/sine.md)。
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
@@ -774,7 +774,7 @@ $$
 
 [三、四分量任意单弱端](saturation/weak/pair.md)的普通桥，在另一端为固定磁窗的正支撑内，已有一访和有序二访；同时保留弱桥的任意有界筛选时，[额外普通桥的全时钟](saturation/weak/column.md)仍取参考值。长段纪录上，[真实终点](saturation/weak/visible.md)在内区有正时间的部分至少占一半。[四分量的三访](saturation/weak/order.md)和[三分量的外侧取值](saturation/weak/exposed.md)给[时间切口两侧的壳平均](saturation/weak/cut.md)，其[前侧锥势](saturation/weak/cone.md)保留率为 $O(1/k)$，法向可在整条路径读完后选取。尚缺指数保留率和第二根弱外腿的相对控制。另有[全程标量势的归约](saturation/weak/resolvent.md)及任意 $N\ge3$ 的[宽纪录混色分离矩](saturation/weak/mixed.md)。
 
-[单弱端的全部分量版](arrival/transfer.md)适用于原偶周期图、$\beta_*$ 和 W。对每个固定有限 $N\ge3$，[纵场夹逼一访](arrival/mark.md)和[带横场的同号插入](arrival/passive.md)代替两块正关联。在宽二荷纪录上，以实际端点响应作分母，得到弱桥的一访与有序二访，且任意固定批额外普通桥的全时钟仍取参考值。$p=1+\eta$ 纪录上还有带余项的三访、切口两侧的壳平均和 $O(1/k)$ 的锥势上界。此处只允许原图上任意弱起端，另一端仍由固定磁窗控制。
+[单弱端的全部分量版](arrival/transfer.md)适用于原偶周期图、$\beta_*$ 和 W。对每个固定有限 $N\ge3$，[纵场夹逼一访](arrival/mark.md)和[带横场的同号插入](arrival/passive.md)代替两块正关联。在宽二荷纪录上，以实际端点响应作分母，得到弱桥的一访与有序二访，且任意固定批额外普通桥的全时钟仍取参考值。$p=1+\eta$ 纪录上还有带余项的三访、切口两侧的壳平均和 $O(1/k)$ 的锥势上界。此处只允许原图上任意弱起端，另一端仍由固定磁窗控制。在宽纪录指数 $\rho<2$ 时，实际的[单层格点平面占时](replica/membrane.md)可用趋薄的体层代替，同时控制所有前缀，并允许指定真终点。
 
 利用[纵源极点的总留数](arrival/pole.md)和[真实终点的壳平均](arrival/third.md)，在同一 $p=1+\eta$ 纪录上，终点测试紧支于大窗的正内区时，$N\ge4$ 的有序三访也已取等。$N=3$ 时的误差对三个标记完全对称，在互离位置作为真实终点的有号测度有局部有界密度。
 
@@ -1112,7 +1112,7 @@ $$
 
 [改以两张正交面](skew/wedge.md)作反射后，只须控制楔形区域的一份条件信息。还可允许[由较早报告挑出的稀疏位置](skew/early.md)，必要的放大只能发生在最后一段张面内。
 
-各目标[在所有档共用一条切线](cascade/tangent.md)，所以可把斜率限制到任一正测度的小斜率集。由[斜格面的 Markov 性](cascade/markov.md)，只须让[三个方向的转移](cascade/ritt.md)满足 Ritt 估计。这里尚未证明后一个算子条件。 允许取固定子格时，[远距离不能接近完全反号](positive/oscillation.md)就能推出所需的算子估计，仍需证明反号间隙。对于直径固定的局部函数之和，[矩阵谱](reconnect/frequency.md)已能排除[近反号](reconnect/oblique.md)，并有[任意外域上的线性预测界](reconnect/localword.md)。
+各目标[在所有档共用一条切线](cascade/tangent.md)，所以可把斜率限制到任一正测度的小斜率集。由[斜格面的 Markov 性](cascade/markov.md)，只须让[三个方向的转移](cascade/ritt.md)满足 Ritt 估计。这里尚未证明后一个算子条件。 允许取固定子格时，[远距离不能接近完全反号](positive/oscillation.md)就能推出所需的算子估计，仍需证明反号间隙。对于直径固定的局部函数之和，[矩阵谱](reconnect/frequency.md)已能排除[近反号](reconnect/oblique.md)，并有[任意外域上的线性预测界](reconnect/localword.md)。若有[按格盒的分解](reconnect/bandspectrum.md)可放宽直径限制。允许任意读取[每根格柱](reconnect/columnword.md)直至[每个完整的台阶](reconnect/stair.md)再相加，仍有反号间隙。尚缺横跨多个台阶的任意联合函数。
 
 另一种办法先作[两个坐标反射](cascade/leakage.md)，再用[两份原图](cascade/double.md)，只检验[分离报告间的散度](cascade/band.md)。进一步用[稀疏格盒填充](cascade/packing.md)与[三轴逐级反射](cascade/fold.md)，可将三、四分量的快纪录问题降至[一座格盒的局部信息条件](cascade/cube.md)。只需盒内固定剂量的振幅报告与固定比例外壳真自旋的联合律，相对于某份乘积参考律的正对数密度有某个 $p>6$ 的一致矩界。此条件仍待证明。
 
@@ -1150,7 +1150,7 @@ $$
 
 只扣除前三阶累积量的递进可用于[同时报告](positive/transport.md)和[逐面报告](positive/phase.md)，还可[按标签间隙调整最高阶](positive/ladder.md)并[撤去一枚活动指标](positive/seam.md)。[按深度取细格](slow/stratum.md)、[三阶校正](slow/third.md)与[有号的时段截断](slow/triangle.md)处理相应的矩阵条件。[镜像分量分开计数](slow/doublet.md)使单层的细格费用降到 $j^{j/4}$，另有[允许一枚未投影的槽](slow/stitch.md)的终止界。仍需处理多层与混合粗细位置。
 
-对[镜像中的标量外推](positive/polynomial.md)配[共同平移校正](slow/exchange.md)和[频带限制](slow/subspace.md)，可做粗细标签混用。将[筛选](positive/prune.md)保留到真面，[回到原空间](slow/fold.md)，再取[一个法向标记](slow/translate.md)，得到[有间隙时的终止界](slow/junction.md)。[在整条轨迹上条件化](positive/change.md)会给创新增加一项，尚待处理。[适应地删除样本](positive/dominance.md)时还可使用只在未来槽上成立的矩阵序。另有[按时间区间分开的四次和](positive/pinch.md)及[给矩阵的一侧添加低阶张量](positive/creation.md)的界。利用[递减的筛选权](positive/companion.md)可作双侧校正，另有[一侧在空带的矩阵估计](slow/far.md)。[双侧的矩阵递进](positive/controller.md)将[低阶插入](positive/insert.md)与[有空带时的一侧支配](slow/cap.md)分开。另有[远离已知真面的起点](slow/start.md)估计。[单份与双份同时停止](positive/single.md)得到带较宽初始空带的薄层估计。
+对[镜像中的标量外推](positive/polynomial.md)配[共同平移校正](slow/exchange.md)和[频带限制](slow/subspace.md)，可做粗细标签混用。将[筛选](positive/prune.md)保留到真面，[回到原空间](slow/fold.md)，再取[一个法向标记](slow/translate.md)，得到[有间隙时的终止界](slow/junction.md)。[在整条轨迹上条件化](positive/change.md)会给创新增加一项，尚待处理。[适应地删除样本](positive/dominance.md)时还可使用只在未来槽上成立的矩阵序。另有[按时间区间分开的四次和](positive/pinch.md)及[给矩阵的一侧添加低阶张量](positive/creation.md)的界。利用[递减的筛选权](positive/companion.md)可作双侧校正，另有[一侧在空带的矩阵估计](slow/far.md)。[双侧的矩阵递进](positive/controller.md)将[低阶插入](positive/insert.md)与[有空带时的一侧支配](slow/cap.md)分开。另有[远离已知真面的起点](slow/start.md)估计。[单份与双份同时停止](positive/single.md)得到带较宽初始空带的薄层估计。现在能按[真面预测落入的格胞](positive/cell.md)来筛选并[合并各格胞的停止读数](slow/pool.md)。
 
 [八份同值钉扎](cascade/pin.md)给出有限周期的另一项充分条件。还可以只读[一份弱振幅报告](cascade/diagonal.md)，要求同一实参下镜像两盒报告密度的平方根积分在某个固定小剂量上有界，允许明确的几何损失。由[振幅累积量的生成树界](cascade/tree.md)可估计[任意固定阶 Appell 多项式的预测](cascade/appell.md)和[对角积分的全部固定阶起点导数](cascade/graph.md)。从零到正剂量的一致控制仍缺。
 
