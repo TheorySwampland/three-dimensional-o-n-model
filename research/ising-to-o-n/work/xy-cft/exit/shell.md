@@ -52,7 +52,7 @@ $$
   \qquad I(A_R:S_R\mid U_R)<\epsilon .                            \tag{2}
 $$
 
-因此 $\mathbb E\|\mathcal L(A_R\mid S_R)-\mathcal L(A_R\mid U_R)\|_{\rm TV}$ 可任意小。与[高斯有噪外壳](../pressure/box.md)的区别在于本页报告是原格点上的完整真角度。这里没有得到 $\Delta=3/4$ 时的整体角度版。
+因此 $\mathbb E\|\mathcal L(A_R\mid S_R)-\mathcal L(A_R\mid U_R)\|_{\rm TV}$ 可任意小。与[高斯有噪外壳](../pressure/box.md)的区别在于本页报告是原格点上的完整真角度。在 $\Delta=3/4$ 时，见[补偿后的预测界](endpoint.md)，它保留了后验及条件互信息的结论。
 
 **证明。** 用前段的向外分法，取小于[单带界](strip.md)的固定带宽。各中间切面可在预定小区间内独立均匀移动，取初盒稍大于内盒且与 $D$ 不交。将整个 $D$ 中距任一切面小于 $\delta$ 的读数删去。带数至多 $m$，固定地不随 $\delta$ 变化，每个候选点被删概率至多 $C\delta$。在每一带与过去之间有同一轴向的间隙，允许新带只占相应层的一部分。
 
