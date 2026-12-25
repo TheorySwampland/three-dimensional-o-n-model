@@ -96,7 +96,7 @@
 
 **两条格路的真接触。** 在 $N=3,4$、W、磁盒和上指数二时，[单层磁源的次数](replica/degree.md)、[四荷矩形反射](replica/rectangle.md)及[同图接触的二访增益](replica/fourvisit.md)给出一批正比例的[四荷纪录](replica/fourth.md)。以各自任意非零非负光滑紧支体积窗为四端，在[远离四端的实心盒](replica/bulk.md)中，两条同图指定桥的真实接触时间以统一正概率达到 $c R^3\sqrt{K_4(R)}\ge R^{1-o(1)}$。中面几何还能在两盒同时命中。这一单位可能远小于 $R^3 b_R^2$，不能直接断定四点亏损有正下界。
 
-进一步取回归子列，在同一端窗的指定几何和一个内盒中，用[四枚前缀](replica/fourprefix.md)得到[接触密度](replica/density.md)，再由[共用一条桥的二阶幂尾](replica/armtail.md)、[两枚四荷与普通腿](replica/fourword.md)、[单极展开](replica/quarticpole.md)及[接触处的四臂时间](replica/fourtime.md)，把按 $R^3\sqrt{K_4(R)}$ 归一的[同图格点接触测度](replica/contact.md)定为这两条极限布朗桥交点局部时间的严格正倍数。不同于下文按 $R^3 b_R^2$ 归一的接触量，此处允许 $b_R/g_R\to0$ 且仍保留正倍数。
+进一步取回归子列，在同一端窗的指定几何和一个内盒中，用[四枚前缀](replica/fourprefix.md)得到[接触密度](replica/density.md)，再由[共用一条桥的二阶幂尾](replica/armtail.md)、[两枚四荷与普通腿](replica/fourword.md)、[单极展开](replica/quarticpole.md)及[接触处的四臂时间](replica/fourtime.md)，把按 $R^3\sqrt{K_4(R)}$ 归一的[同图格点接触测度](replica/contact.md)定为这两条极限布朗桥交点局部时间的严格正倍数。不同于下文按 $R^3 b_R^2$ 归一的接触量，此处允许 $b_R/g_R\to0$ 且仍保留正倍数。 [多枚分离四荷](replica/completion.md)及[两次同点双标签交换](replica/doublefusion.md)进一步确定该比例为 $1/\sqrt6$，四荷在自身单位下完全投影到磁场的 Wick 四次式。[沿同一列降一阶](replica/descent.md)，三荷也完全投影。
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
@@ -1084,9 +1084,9 @@ $$
 
 **给定同一份实际历史的进展。** 在辅助试验中把振幅逐点读完，所有有界方向的预测共用[一份二次变差上界](arrival/bracket.md)。它给出额外报告前后同时选择稀有事件的界及[两个实际端点间的对数似然](arrival/likelihood.md)。由[开关后验胜算的两端凸性](positive/endpoint.md)，当未来窗的半径在到过去的距离上多缩一个正幂时，额外报告的开关增益也衰减。把这个幂损失带回未归一的创新时尚未闭合。
 
-**排除末档。** 将最后一段的全部逐点报告与额外报告[合并成一次报告](arrival/terminal.md)，可使开关预测增益在 $1\le hR\le R^{1/1001}$ 上一致衰减，允许窗径与间隙同阶。因而三、四分量在相应二荷纪录上，[这一段的全部切向位置](arrival/band.md)的创新平方积分归一后按档求和趋零；尚未覆盖 $R^{1/1001}<hR\ll R$。另一种[匹配高斯的比较](slow/compare.md)只要在辅助揭示下控制二次变差矩阵的行和平方和，可由[切向逐带揭示](slow/side.md)归结为给定实际历史及切向远处振幅后，对一枚窗口的预测。
+**排除末档。** 将最后一段的全部逐点报告与额外报告[合并成一次报告](arrival/terminal.md)，可使开关预测增益在 $1\le hR\le R^{1/1001}$ 上一致衰减，允许窗径与间隙同阶。因而三、四分量在相应二荷纪录上，[这一段的全部切向位置](arrival/band.md)的创新平方积分归一后按档求和趋零；尚未覆盖 $R^{1/1001}<hR\ll R$。另一种[匹配高斯的比较](slow/compare.md)只要在辅助揭示下控制二次变差矩阵的行和平方和，可由[切向逐带揭示](slow/side.md)归结为给定实际历史及切向远处振幅后，对一枚窗口的预测。 在给定隐藏振幅后，[按高斯创新的次数分解](slow/noise.md)可控制直到对数阶的部分。
 
-[逐次多项式回归](positive/regression.md)把合并报告时的中间距离问题改成次数逐步上升的能量估计。给原信号加独立高斯后，[两种乘法费用](arrival/gram.md)都可由原信号各次 Appell 矩阵的上界控制，不用 Gram 矩阵逆的界。所需上界要对增长的次数及短段的条件律成立。
+[逐次多项式回归](positive/regression.md)把合并报告时的中间距离问题改成次数逐步上升的能量估计。给原信号加独立高斯后，[两种乘法费用](arrival/gram.md)都可由原信号各次 Appell 矩阵的上界控制，不用 Gram 矩阵逆的界。所需上界要对增长的次数及短段的条件律成立。 [用较大异常集内的不放回抽样](positive/sample.md)，只需一种指定大小的线性乘积，省去对每枚窗口截幅。
 
 [八份同值钉扎](cascade/pin.md)给出有限周期的另一项充分条件。还可以只读[一份弱振幅报告](cascade/diagonal.md)，要求同一实参下镜像两盒报告密度的平方根积分在某个固定小剂量上有界，允许明确的几何损失。由[振幅累积量的生成树界](cascade/tree.md)可估计[任意固定阶 Appell 多项式的预测](cascade/appell.md)和[对角积分的全部固定阶起点导数](cascade/graph.md)。从零到正剂量的一致控制仍缺。
 
