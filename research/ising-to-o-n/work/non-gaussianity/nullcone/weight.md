@@ -46,6 +46,38 @@ $$
 $$
 在 (3) 把平方展开，除 $\gamma$ 外的圈或者有一枚取四次时间，或者有两枚各取两次。$\gamma$ 的两点 $x,y$ 仍以 $G^2$ 上控。对其它圈各次序，全部四点在 $B(x,Cr)$ 中，按 $r$ 缩放，体积 $r^{12}$，四条边 $r^{-4}$，与四个局部核的 $r^{-8}$ 相消。缩放后的每个圈积分都是有限的，由牛顿核的局部平方可积或 Hilbert–Schmidt 范数即得。至此 (3) 也成立。
 
+## 单圈的柱矩
+
+同一估计也给出[细柱时间 (3)](../plateau/tube.md#两个不等式)所需的阶数增长。令 $v,w$ 为非负光滑紧支窗，允许 $w=v^\vartheta$ 为对侧反射窗，写
+$$
+        \int U\,d\Lambda
+          = \mathbb E\sum_\gamma L_\gamma(w)
+                      \int v(x) U(L_\gamma,x)L_\gamma(dx) .
+$$
+取 $0<\delta_i<1$，$\ell_i=\sqrt{\delta_i}$，$a_i=\log(\ell_i/\delta_i)\ge1$。将横截面边长 $\delta_i$、纵长 $\ell_i$、中心 $z$ 的开柱 $B_z^i$ 的指标乘 $\delta_i^{-2}$，记为 $b_z^i$。对任意整数 $p\ge1$，有
+$$
+ \begin{aligned}
+     T_i[t^p](L,x)&=\frac1{\ell_i}\int b_z^i(x)
+                     \left(\frac{L(b_z^i)}{2\alpha a_i}\right)^p dz,\\
+      \limsup_{R\to\infty}\int T_i[t^p]\,d\Lambda_R
+                     &\le B^{p+1}(p!)^2 .
+ \end{aligned}                                                       \tag{8}
+$$
+这里 $\Lambda_R$ 用同一公式，取[定标圈表](../coloring/limit.md)的格点占用，先取热力学极限。$B$ 与 $i,p$ 无关。先固定 $p,i$ 和柱宽作格距极限。连续圈表上也有相同的界。
+
+确实，同圈上有 $p+2$ 枚标记，记对侧一枚为 $y$。固定循环起点 $x$ 后，对每个有向循环次序只取一份[编号配对](../permutation/vacuum.md#圈的测度)，乘 $N/2$。标记可按次序固定入、出腿编号，已不另数每点交换。由[逐图上界 (1)](diagram.md#指定配对)，取 $l=n=p+2$，每种次序的密度至多是自己的牛顿边积乘
+$$
+          \frac N2\,C_N^{p+2}\alpha^{p+2}(2p+3)!!
+                       \le C^{p+1}p! .
+$$
+按 $w(y)\,dy$ 积去 $y$ 与其两条边，代价由 $G$ 的局部平方可积性一致控制。余下是以 $x$ 为根、有 $p$ 条边的链。每次从叶积分，费用至多
+$$
+      \sup_{X\in B_z^i}
+        \int \frac{G(X-u)b_z^i(u)}{2\alpha a_i}\,du
+         \le \frac{2a_i+C}{2\alpha a_i}\le C' .
+$$
+纵距小于 $\delta_i$ 时在半径 $2\delta_i$ 的球内积分，其余用纵距倒数。最后 $\int b_z^i(x)\,dz/\ell_i=1$，有向次序总共 $(p+1)!$ 个。因此总费用至多 $C^{p+1}p!(p+1)!\le B^{p+1}(p!)^2$。固定 $i,p$ 时对 $z$ 积分后的柱权是各位置的有界连续函数，由[固定阶同圈矩收敛](../coloring/limit.md#给定颜色)和去对角可沿任一共同聚点使用密度界。不需要随 $R$ 变薄的柱，也无需不同层之间的尺度分离。
+
 ## 随点的权
 
 取任意无色表可测函数 $w_\gamma(x)$，要求它在每个 $\lambda_*$ 下有各阶有限矩。则
