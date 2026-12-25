@@ -7,9 +7,9 @@
 格距 $1/R$，采用[高斯方差单位](../source.md)。令 $Z_R(x)=z_{[Rx]}/b(1/R)$，方括号为最近格点，$z$ 是单位复自旋。对 $m\ge2$，令
 $$
  \begin{split}
-  L_m&=4+m^3,\
-  x_0&=0,\
-  x_1,\ldots,x_{m-1}&\in U_m=B(L_m e_1,1/10),\
+  L_m&=4+m^3,\\
+  x_0&=0,\\
+  x_1,\ldots,x_{m-1}&\in U_m=B(L_m e_1,1/10),\\
   y_1,\ldots,y_m&\in V=B(-e_1,1/10).
  \end{split}
 $$
@@ -17,7 +17,7 @@ $$
 $$
  \begin{aligned}
  P_R(w;D)&=\mathbb E\prod_{i=0}^{m-1}(1+t Z_R(x_i))
-                            \prod_{j=1}^{m}(1+t\bar Z_R(y_j)),\
+                            \prod_{j=1}^{m}(1+t\bar Z_R(y_j)),\\
  &\hspace{40mm} w=t^2 .
  \end{aligned}                                                       \tag{1}
 $$
