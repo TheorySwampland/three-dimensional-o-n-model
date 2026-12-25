@@ -96,6 +96,8 @@
 
 **两条格路的真接触。** 在 $N=3,4$、W、磁盒和上指数二时，[单层磁源的次数](replica/degree.md)、[四荷矩形反射](replica/rectangle.md)及[同图接触的二访增益](replica/fourvisit.md)给出一批正比例的[四荷纪录](replica/fourth.md)。以各自任意非零非负光滑紧支体积窗为四端，在[远离四端的实心盒](replica/bulk.md)中，两条同图指定桥的真实接触时间以统一正概率达到 $c R^3\sqrt{K_4(R)}\ge R^{1-o(1)}$。中面几何还能在两盒同时命中。这一单位可能远小于 $R^3 b_R^2$，不能直接断定四点亏损有正下界。
 
+进一步取回归子列，在同一端窗的指定几何和一个内盒中，用[四枚前缀](replica/fourprefix.md)得到[接触密度](replica/density.md)，再由[共用一条桥的二阶幂尾](replica/armtail.md)、[两枚四荷与普通腿](replica/fourword.md)、[单极展开](replica/quarticpole.md)及[接触处的四臂时间](replica/fourtime.md)，把按 $R^3\sqrt{K_4(R)}$ 归一的[同图格点接触测度](replica/contact.md)定为这两条极限布朗桥交点局部时间的严格正倍数。不同于下文按 $R^3 b_R^2$ 归一的接触量，此处允许 $b_R/g_R\to0$ 且仍保留正倍数。
+
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
 [分量数加二的真空图](arrival/wedge.md)给出实能量方差比较的另一种等价形式，即平均行列式的对数二次项非正。相关的两个较强猜想在单边图上都失败。
