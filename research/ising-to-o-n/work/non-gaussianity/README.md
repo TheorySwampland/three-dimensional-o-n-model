@@ -82,6 +82,8 @@
 
 [两次逐点变轴](reconnect/torque.md)在同一尺度上要求一项指定三桥读数严格为负。把分量任分成两组，由[同一条桥的正反向预测](plateau/split.md)可得两份受限的空间梯度能量，但同点预测差的占用加权平方和须至少有 $1/(R b_R)$ 的量级。这两项还缺反方向的控制。 由[第三轴平方的一次读数](arrival/torque.md)，光滑乘子的一次导数可从一列磁范数趋零的随机权中取出，而且三桥式中相减的两项都须发散。[迭代至任意阶](plateau/derivative.md)还能得到每个符号团簇上的相应公式及条件二点逆矩阵的能量发散。 [两区转角的混合响应](plateau/scorepair.md)在一次绝对矩下也发散。另有[整层转移的慢方向](arrival/layer.md)、[Ising 三次投影的逆核符号判据](cascade/precision.md)以及[条件符号图在扩散时间内冻结](cascade/glauber.md)。 [每个固定荷数](arrival/multipole.md)的两区响应都须有无界正负部，且能用各区一份有界单轴测试选出。[整层热浴](cascade/layerfreeze.md)也满足同样的冻结结论。 还可[只守恒一根轴的带噪平方和](arrival/conserve.md)。[停在磁窗自相关减半处的梯度](arrival/weightedflow.md)必须集中在小概率事件上。[扩充状态后的可逆链](cascade/liftchain.md)保留了条件符号核及其高次导数限制。另有[按未用边耗尽的逐点转角](plateau/exhaust.md)和[其终点的普通磁窗比较](plateau/ending.md)，以及[实指数扭转产生的负方向](replica/twist.md)。
 
+在此可逆链中，[两端环境的磁窗](cascade/mehler.md)对绝对值有均匀混合的 Mehler 公式。另一方面，[给定 FK 图的有序翻号](plateau/permutation.md)把普通布朗桥占用写成同一团簇两段的交量。
+
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
 [转动实外场时的两枚外点](plateau/ghost.md)给出另一种单向开边过程，每个位置只有一个可能活动的时间区间。对开边流及上述带号运动，[累计能量的逐尺度消失](plateau/single.md)还可去掉二进层平均。
@@ -128,7 +130,7 @@
 
 四分量的[同平面标记与跨平面标记](plateau/rotate.md)由两张非负表给出输运。对任意根据振幅挑选的区域，磁极点给出[三种占比](plateau/portion.md)，并有[输运表的总变差逼近](skew/variation.md)。暂未证明这些占比相等。 [按凸恢复的 Hessian 取点](plateau/slopeflow.md)时，两表第一端斜率都均匀，第二端一个与第一端相同，另一个固定在两区间交点。 另有[一条普通桥按中间比例分配](plateau/fraction.md)的必要奇异性，适用于任意有限 $N\ge3$。 [只在整张面上切换](plateau/interface.md)也会产生奇异性，可由两边的小窗相乘检测。
 
-[平面两侧线性振幅的差](plateau/contrast.md)可直接检测换色。用[连续变轴](plateau/moving.md)时，条件 Ising 图的直连质量必须集中在稀有事件上；[多处独立变轴](plateau/mosaic.md)给出指数高矩下界。交替[两种不对易的平方读数](reconnect/amplify.md)也会迫使混色投影放大。 即使斜率固定任意小，[只看变轴](plateau/vision.md)也能恢复沿其导数的磁腿。对任意固定有限 $N\ge3$，[一根沿单一坐标变化的轴](arrival/frame.md)就能给出全部磁场。
+[平面两侧线性振幅的差](plateau/contrast.md)可直接检测换色。用[连续变轴](plateau/moving.md)时，条件 Ising 图的直连质量必须集中在稀有事件上；[多处独立变轴](plateau/mosaic.md)给出指数高矩下界。交替[两种不对易的平方读数](reconnect/amplify.md)也会迫使混色投影放大。 即使斜率固定任意小，[只看变轴](plateau/vision.md)也能恢复沿其导数的磁腿。对任意固定有限 $N\ge3$，[一根沿单一坐标变化的轴](arrival/frame.md)就能给出全部磁场。[旋转标架中的条件图](replica/development.md)还可以在总变差中化成有外场的各向同性铁磁图。
 
 用[两种横向旋转的散度](skew/double.md)，可以在逐点导数由相应振幅权控制的测试上消掉比例差。[两个投影的梯度外积](skew/exterior.md)另给出了对几乎任意两角度的条件矩约束。
 
