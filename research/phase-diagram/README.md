@@ -8,6 +8,8 @@
 
 **改变作用范围的判据。** 任意 $N\ge2$。$\beta\in\mathcal D_N$ 当且仅当对每个 $t>0$，能在原最近邻模型上加平移不变、每点总强度至多 $t$ 的**有限程单轴铁磁键**使纵向有序。见[有限程增键](work/anisotropy/compact.md)与[按每行总强度的稳定性](work/anisotropy/row.md)。作用范围允许依赖 $t$。保留完整 $O(N)$ 对称时可用[三向几何分布的积](work/anisotropy/range.md)，衰减尺度 $R\ge C t^{-8/9}$、总强度 $0<t\le1$ 给出 $m_R(t)\ge c t^{5/6}$。两类都得到固定 $t$、$R\to\infty$ 的磁化极限，正值的充要条件为 $t>a^{-1}$，其中 $a=\lim_{h\downarrow0}M(h)/h$。尚缺把范围缩回最近邻的步骤。
 
+[只沿一条坐标轴](work/range/line.md)已可保持任意固定内部投影，包括各向同性。$\beta\in\mathcal D_N$ 时，线上平移不变的几何核或沿线的周期有限程图，在 $R\ge C t^{-5/3}\log(2/t)$ 均给 $m_R\ge c t^{5/6}$。相反，$\beta\notin\mathcal D_N$ 时，[任意复矩阵键](work/anisotropy/matrix.md)与复场在统一小行和范围内仍有无零性。另见[联合复邻域](work/disorder/analytic.md)、[逐根速度](work/disorder/velocity.md)、[局部变动](work/disorder/local.md)、[两张荷源表](work/disorder/profile.md)及[非均匀变温的算子界](work/disorder/operator.md)。
+
 **弱易轴判别。** 对 $N=2,3$ 得到
 
 $$
@@ -44,13 +46,14 @@ $$
 
 * [两转动平面](work/disorder/stiff.md)给 $N=3,4$ 在任一 $\mathcal D_N$ 内的点上 $\limsup X_R/R^{(\sqrt{369}-15)/4}>0$，$X_R$ 为半径 $R$ 立方盒上的二点和。[长管](work/disorder/tube.md)给任意 $N\ge3$ 的 $\limsup X_R/R^{1.01}=\infty$。全尺度上[逐路消去常量](work/disorder/slice.md)与[横向行重叠](work/disorder/overlap.md)给 $X_R\gtrsim R\sqrt{\log R/\log\log R}$，$N=3,4$ 时还可去掉 $\log\log R$。 [轴向纪录](work/disorder/crest.md)把一般 $N\ge3$ 的上极限下界改为 $\limsup R^{(11+\sqrt{23})/8}g(R e_1)>0$。[可和处的长度](work/disorder/extent.md)给正场或零场下横向二次矩长度 $\xi_2\lesssim S_h/\sqrt{\log(2+S_h)}$，其中 $S_h$ 是横向单轴二点的总和。
 * [单流独立抽取](work/xy/half.md)、[随机拆分](work/xy/coin.md)及[单源中点律](work/xy/split.md)用一份物理流的记录。另有[单流偶荷开图](work/erosion/even.md)和[能量方差的下降](work/erosion/entropy.md)。
-* [法向损失与近邻三点](work/erosion/normal.md)给 XY 的 $\beta_c<0.477$，另有[净流与三键累积量](work/erosion/matrix.md)及[高荷局部模板](work/xy/local.md)。
+* [法向损失与近邻三点](work/erosion/normal.md)给 XY 的 $\beta_c<0.477$，[球形上界](work/erosion/spherical.md)与[六邻点](work/erosion/star.md)将其改进至 $\beta_c<0.474$。另有[净流与三键累积量](work/erosion/matrix.md)、[高荷局部模板](work/xy/local.md)及[能量和动量的关系](work/erosion/cone.md)。
 * [任意荷的倍荷不等式](work/harmonic/double.md)在 $\beta_\chi<\gamma\le\beta_c$ 给 XY 的轴向 $q$ 荷二点 $k_q$ 以 $r^{(5q^2+4)/6}k_q(r)\to\infty$ 的限制，$q$ 为二次幂。另有[弱易轴的四次谐波](work/xy/pair.md)、[定向的等号](work/xy/interval.md)和[互补配置](work/xy/witness.md)。
 * [长管的逐行损失](work/anisotropy/loss.md)将所有 $N\ge3$ 的盒和指数改进到 $\limsup R^{-(27-\sqrt{213})/12}X_R>0$。[温度方向的传播](work/disorder/thermal.md)在任意正紧区间上给 $S=\chi/N\gtrsim\operatorname{dist}(\beta,\mathcal D_N)^{-6/11}$，包括两侧靠近 $\mathcal D_N$ 的情形。另有[一个根的回归](work/anisotropy/root.md)与[两个四元数](work/center/quaternion.md)。
 * [零场一阶响应](work/disorder/mixed.md)允许任意有界矩阵耦合方向。[带背景的移荷](work/disorder/move.md)估计给定半径的圆周磁化率。[中点赋值的平方和](work/xy/square.md)、[实记录的反向变化](work/erosion/bridge.md)及[弱壳](work/erosion/barrier.md)继续约束 XY 的假设温带。[三维次数表反例](work/xy/fan.md)说明有限能量和次二次长度可以在同一张简单图中出现。
 
 * [弱场带内的转角](work/disorder/gap.md)、[一根空轴](work/anisotropy/single.md)及[三分量正场](work/anisotropy/three.md)给所有 $N\ge3$ 在 $\mathcal D_N$ 上 $X_R\ge cR\sqrt{\log R}$，在 $S_h<\infty$ 时给横向指数长度 $O(S_h/\sqrt{\log(2+S_h)})$。另有[缓变的管场](work/anisotropy/gradual.md)给 $\limsup X_R/R^{(37-\sqrt{203})/22}>0$，[无迹二次扰动](work/disorder/quadratic.md)及[多条开路](work/disorder/tree.md)给高阶矩界。
 * [稀薄记录](work/xy/dust.md)、[无向直线的一荷矩阵](work/xy/strand.md)和[多次标记同圈](work/xy/tag.md)考察假设 XY 温带中的稀疏集。另有[两温度真空的电导](work/xy/window.md)、[多层相加](work/xy/summation.md)及[压低磁窗的弱区](work/erosion/island.md)。
+* [整条电缆的半径](work/xy/cable.md)将 XY 化成随机角时间下的条件 Villain 图。[条件荷矩](work/xy/clockpower.md)允许用略增的逆温度支付高于一次的矩，[几乎处处无指数质量](work/xy/quenched.md)适用于磁化率起点以上。另有[割面的连续观测](work/xy/slice.md)。
 
 **重入。** XY 的有序集已知为一个区间。对一般 $N$ 仍须排除有序分支的有限右端，也不能预设 $\mathcal D_N$ 为区间。
 
@@ -78,6 +81,14 @@ $$
 
 * [斜轴的二值探针](work/anisotropy/oblique.md)对 $N\ge3$ 在任意正紧逆温区间给 $M_\beta(h)^{23/3}-m_\beta^{23/3}\le C h^{1/3}$、$|m_\beta^{13/3}-m_{\beta'}^{13/3}|\le C|\beta-\beta'|^{13/59}$。[热响应的幂和](work/thermal/entropy.md)给 $p'$ 的 Hölder 指数 $13/59$，并控制有序点 $\log m$ 的逐键导数的 $\ell^{72/13}$ 范数。[非均匀变温](work/thermal/profile.md)允许 $\ell^{72/59}$ 的真实耦合改变。
 * [四分量正交双标架](work/frame/rotation.md)证明逐点正交时任意多条双副本差边的非负性，[四价混合](work/frame/mixture.md)说明把正交与平行标架混用时出现负项。另见[球面图的 Bethe 比较](work/inequality/bethe.md)、[单端响应比](work/inequality/ratio.md)及[逆距离幂图](work/inequality/conformal.md)。
+* [整盒模长](work/thermal/round.md)和[小场穿过有限尺寸尺度](work/thermal/finite.md)在有序紧区间、二次幂边长 $L$ 给[周期压强常数项](work/thermal/casimir.md)。零场 $\log Z_L-L^3p$ 中的对数项为 $\frac{N-1}2\log(\rho L)$，$\rho$ 是体刚度。另见[前列根的速度](work/thermal/nodal.md)。
+* [稀疏记录后的横向谱](work/anisotropy/spectral.md)、[局部增量](work/anisotropy/increment.md)及[三分量的算子上界](work/inequality/coupling.md)进一步限制可能的端点行为。
+
+**标记高斯与两键比较。** 设 $A$ 为 $n$ 阶逆 $M$ 矩阵，$p_S=\operatorname{per}_\alpha(A_{S,S})$。对一般有向图，[两条路径](work/permanent/bridge.md)和[固定阶首项](work/permanent/scale.md)给出 $\alpha\ge n+13$ 时 $p_S$ 对数超模，回答了 [Sra 第 4 节问题 (c)](https://hexagonmath.org/pdf/2610.00727v1#page=6)。通过[条件核](work/permanent/kernel.md)、[路径次序](work/permanent/order.md)和[多次相交](work/permanent/excess.md)，在充分大的 $\alpha$ 时得到精确充要条件
+$$
+         n-2\le\frac{\log(1+1/\alpha)}{-\log(1-1/(\alpha+1)^2)}.
+$$
+对称情形则有[中心化的复扰动](work/permanent/tilt.md)、[远距离误差](work/permanent/distance.md)与[两键响应](work/permanent/symmetric.md)。任给固定 $K$，当 $\alpha$ 充分大且标记数不超过 $K\alpha$，两条任意对称边有非负响应，对鞍点的相对误差为 $O_K(1/\alpha)$，包括任意弱联系及重复标记。要由[等价定理](../ising-to-o-n/work/continuity/permanent.md#等价定理)得到球面两键比较以排除重入，仍需固定 $\alpha=N/2$ 后放开标记数。
 
 ## 大分量
 
@@ -162,3 +173,4 @@ $$
 * **自由长短柱。** [合并记录](work/center/merge.md)与[圈抽样](work/center/loop.md)表明某些少量信息已足以辨别两柱。[边次数](work/center/occupation.md)给出条件图，[径向原函数](work/center/primitive.md)与[高斯边观测](work/center/edge.md)允许五分量只读一轴的带噪信号。尚缺相应的熵上界。
 * **整格识别。** 对 $N\ge5$ 零场可逼近态，[留圈访问次数](work/center/visit.md)与[连续分拆](work/center/clock.md)各自保留它与平移不变参考态之间的[整格总变差](work/center/tail.md)。五分量时可以只读每点一个访问次数。
 * [只读删空连通集后的中性角矩](work/interface/neutral.md)进一步缩小单周期判据。[条件角曲率的指数矩](work/interface/tilted-rod.md)与[薄层角平移](work/interface/surface-gauge.md)允许逐点转角。[两色交比](work/interface/rank.md)另有二元方程表述。
+* [只在薄层一面随机揭示](work/interface/probe.md)与[逐层反演](work/interface/unfold.md)给定条件律的极端性和有限厚度版本。[两平面边缘约束](work/center/marginal.md)考察普通自由中心。对 XY，[正场刚度](work/interface/stiffness.md)在全部 $0<\beta\le\beta_c$ 给 $\rho(h)\le C h^{2\delta^2/(4-\delta+\delta^2)}$，其中 $G(x)\le C(1+|x|)^{-1-\delta}$。
