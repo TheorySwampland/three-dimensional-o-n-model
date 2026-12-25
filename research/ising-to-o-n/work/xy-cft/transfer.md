@@ -31,7 +31,7 @@ $$
 $$
 4. 任取正格距列 $a_j\to0$、确定性正函数 $w$，仅假设同一自由态下 $w(a_j)S_{a_j}$ 弱收敛到非零律 $\eta$。则原列 $w(a_j)/z(a_j)\to c\in(0,\infty)$。对每个 $b>0$，$\eta$ 是 $b\Phi$ 的律当且仅当 $b=c$。对每个实 $\delta$，$\eta$ 有维数 $\delta$ 的伸缩律当且仅当 $\delta=\Delta$。$\eta$ 有 Wightman 重构，而且**每个**这样的重构 $T$ 都满足 $T_{\mathbf i}=c^n W_{\mathbf i}$，等式在全部联合 Schwartz 测试上成立。
 
-因而在所有非零弱子列中，要求分量二点系数为一时，场律、维数和重构分布族这一三元组唯一。格距函数 $z$ 本身可以乘任何趋于一的正函数。由已有格点幂界还得 $1/2<\Delta\le3/4$。排除右端是额外问题，见[同号两腿](endpoint/fusion.md)。[Ising 的严格维数界](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Lattice/TwoPoint/Full.lean#L50)用到了更强的格点估计。
+因而在所有非零弱子列中，要求分量二点系数为一时，场律、维数和重构分布族这一三元组唯一。格距函数 $z$ 本身可以乘任何趋于一的正函数。由[同号两腿与互补正端](endpoint/strict.md)还得 $1/2<\Delta<3/4$，这一步只用非零全极限及 XY 格点输入。[Ising 的严格维数界](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Lattice/TwoPoint/Full.lean#L50)也在唯一性结论以外另取格点估计。
 
 ## 证明
 

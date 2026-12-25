@@ -1,22 +1,21 @@
 # 三维自由 XY 的唯一性与共形性
 
-固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**全格距收敛、无条件共形及应力非零性仍未证明。**
+固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**全格距唯一性、无条件共形和无条件应力构造仍待证明。**
 
-## 条件共形
+## 先取条件共形场
 
-* **从同一非高斯场出发。** [远推进副本](recurrent/mean.md)把未来锥内几何伸缩导数的逐次数有限下界变成精确尺度律，若下界的损失随次数次线性则还得共形。也可在[固定磁窗的能量邻域](recurrent/boost.md)检验特殊共形导数。另一条路用[两段真实平面磁化差](axis/duration.md)定出纯幂二点，再用[一个固定倍率的磁词投影](modular/causal.md)。见[复返](recurrent/README.md)和[模理论](modular/README.md)。导数符号及投影比较仍待从模型取得。
-* **已有尺度律。** [固定球外小窗](fractional.md)上，以[预测算子的绝对值](coboundary/polar.md)作内积，伸缩导数的反对称部分有界等价于共形。证明用[嵌套预测](prediction.md)、[径向放大](virial/blowup.md)和[张量幂消去](virial/tensor.md)，无需真场 Markov。另有[原格单枚球谐](surface/lattice.md)、[有限阶矩阵](mirror/gram.md)、[局部图](coboundary/README.md)及[报告集中](concentration/report.md)四类检验。
-* **同时求应力。** 在尺度律上加标准柱曲率界和[原格单环的平均方差收缩](screen/variance.md)，经[逐格相似变形](separated/laplace.md)、[原格外幂](smoothing/visible.md)与[齐次观测](screen/README.md)得到共形和非零应力。[单样本匹配](separated/matched.md)另须[一项纯迹系数](stress/scalar.md)为零，也能给[应力非零](stress/matched.md)。[等概率事件](shell.md)可替代[真场方案](bridge.md)的分隔及紧性输入。
+* **不先取尺度律。** [双倍阶的有号平均](average.md)允许每个磁阶取不同的二进格距前缀。平均的 $4m$ 点核反演协变使每份组成场分别协变至 $2m$ 阶。也可用[单枚切向频率](surface/recurrent.md)、[角帽曲率与真格平面迹范数](virial/lattice.md)、[远推进副本](recurrent/mean.md)或[一枚轴窗的实投影](modular/causal.md)。[原格磁楔](action/half.md)不用热迹假设。
+* **已有尺度律。** 任一[固定球外小窗](fractional.md)上以[预测算子绝对值](coboundary/polar.md)作内积，伸缩导数的反对称部分有界恰等价于共形。用[嵌套预测](prediction.md)、[同步有限层](layer.md)和[短步放大](virial/threshold.md)，无需真场 Markov。另见[两倍磁阶的有限矩阵](surface/matrix.md)、[径向单键](mirror/radial.md)、[实空间导数](coboundary/README.md)。
+* **从格点同时取应力。** 在尺度律上加标准柱曲率的删边比较和[齐次匹配单环检验](smoothing/average.md)，即得[共形之前的非零带迹应力](separated/tensor.md)、[多槽分离核](stress/trace.md)与[重叠磁窗的单应力 Ward 等式](stress/affine.md)。共形缺损是[迹的一阶矩](separated/moment.md)，全磁共形等价于[一个非负镜像读数](stress/scalar.md) $A=0$。另可用[两份真实样本的单环条件](screen/README.md)同时给共形及应力非零。
 
 ## 全格距与竞争单位
 
-[条件唯一共形极限](transfer.md)按 Ising II 的量词分类竞争极限。[正单位下的非零全极限](normalization.md)给伸缩律、实解析分离核、单层原格磁迹和 $1/2<\Delta\le3/4$。它等价于[双源首根负倒数逐窗收敛](pole/direct.md)，加[反演比较](pole/inversion.md)等价于全部磁阶共形。两项可合成[单球内的单侧首根比较](pole/ball.md)、[固定有限点的一次因子检验](kelvin/marked.md)或[单次抽窗零一律](kelvin/single.md)。另见[首根检验索引](kelvin/README.md)。各检验仍须跨格距比较。见[等式场附近的尺度漂移](isolation/README.md)。
+[条件唯一共形极限](transfer.md)按 Ising II 的量词分类所有正竞争单位。[非零全格距弱极限](normalization.md)已给伸缩律、实解析分离核、单层原格磁迹。再由[互补高荷端](endpoint/strict.md)得 **$1/2<\Delta<3/4$**、二点局部平方收敛和全部高荷同号点裂消失，不用共形。
 
-## 格点缺口
+唯一性等价于[两个非负荷源的首根逐窗收敛](pole/direct.md)。加[反演比较](pole/inversion.md)等价于全部共形。可合成[单球内的单侧比较](pole/ball.md)或[固定有限点的一次因子](kelvin/marked.md)。另见[首根](kelvin/README.md)、[首出与进入](exit/README.md)、[等式场的尺度漂移](isolation/README.md)。只问二点可用[一对平面增量窗](axis/README.md)。
 
-* [周期热迹的真实切口](winding/read.md)、[双面逐点删前缀](winding/slit.md)与[压强超额的二进平均](entropy/mean.md)接[条带、圆环及角域](entropy/README.md)。若全列非零而曲率无界，已有[严格次二次增压](arm/README.md)及[端标记在弱观测后仍有慢模式](pressure/lock.md)。
-* [预测与有号屏蔽](pressure/README.md)、[符号交比超鞅](channel/odds.md)、[短游走揭露](risk/walk.md)及[稀疏真角](exit/README.md)处理连续自旋的条件化。[同号点裂](endpoint/degree.md)在有限荷 $d$ 后截断，[三半端点](endpoint/fusion.md)要求 $d\ge2$，另见[三边等幂](drift/path.md)。
+## 格点缺口与模板
 
-## 应力
-
-[六对面对角自旋](stress/diagonal.md)在四磁腿读数 $B>0$ 时给 $C_T=9\Delta^2/(64\pi^2 B)$，允许格步半径趋于无穷、物理宽度趋零。[柱曲率及共形](stress/volume.md)给径向有限能带维数上界，接[任意多应力分离核](stress/multiple.md)和[一个活动应力的接触及 Ward 等式](stress/remove.md)。见[应力索引](stress/README.md)和[局部转移能量](energy/reveal.md)。
+* [柱曲率](charge/README.md)、[周期热迹的真报告检验](winding/read.md)、[条带及圆盘熵](entropy/README.md)尚待实际界。另用[大场增压及真路径](arm/README.md)和[隐藏端角模式](pressure/README.md)作反证。
+* [匹配单环](smoothing/letter.md)可压到两道切口的逐点二值询问。另见[符号交比](channel/odds.md)、[二值格点分隔](risk/binary.md)及[等概率事件](shell.md)。[交替分色的负相关](risk/opposition.md)限制了直接迁移 Ising 正关联的范围。
+* 磁场共形且四磁腿读数 $B>0$ 时，[六对面对角自旋](stress/diagonal.md)给 $C_T=9\Delta^2/(64\pi^2B)$，允许格步半径增长。见[应力索引](stress/README.md)、[固定格步所需估计](stress/fixed.md)、[局部转移能量](energy/reveal.md)。

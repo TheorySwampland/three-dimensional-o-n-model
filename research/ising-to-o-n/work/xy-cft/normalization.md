@@ -43,7 +43,7 @@ $$
  X_R=R^{3-2\Delta+o(1)},\qquad
  \boxed{\quad 1/2<\Delta\le3/4.\quad}                                 \tag{3}
 $$
-严格上幂给 $2\Delta\ge1+\varepsilon$，$\limsup R^{-3/2} X_R=\infty$ 只排除 $\Delta>3/4$。这里后两项使用所链研究推导。若等号成立，轴向的 $R^{3/2}G(\lfloor R\rfloor e_1)$ 必是上极限无穷的缓变因子。
+严格上幂给 $2\Delta\ge1+\varepsilon$，$\limsup R^{-3/2} X_R=\infty$ 只排除 $\Delta>3/4$。到此仅用所链的格点幂界，先保留右端等号，以下 (4) 不用严格上界。
 
 平移、旋转和伸缩给出分量协方差 $\delta_{ij}C_p |x-y|^{-2\Delta}$，其中
 $$
@@ -55,6 +55,15 @@ $$
  \frac{X_{\lfloor tR\rfloor}}{X_{\lfloor R\rfloor}}\longrightarrow t^{3-2\Delta}.        \tag{4}
 $$
 第二式用二点位移测度，立方边界质量为零。用 $1/(\sqrt{C_p}b(a))$ 乘 $S_a$ 即得单分量二点系数为一。由 (4)，纯幂非零有限振幅另需且只需 $\int_0^{a_0}(d(a)-\Delta)\,da/a$ 有有限值，见[格距微分](../ising-ii/mesh.md)。
+
+## 全列给出的严格改进
+
+在同一非零全格距弱极限假设下，(3) 可由[互补正端的比较](endpoint/strict.md)加强成
+$$
+                 1/2<\Delta<3/4,\qquad
+                 3/2<3-2\Delta<2 .
+$$
+这一步依赖 XY 同号点裂及两副本的有色展开，未用反演律。先用 (3)–(4) 及[同号融合](endpoint/fusion.md)证明等号将迫使两枚同号腿点裂非零。再由[有限最高荷](endpoint/degree.md)、[互补端的整除](kelvin/exclusion.md)及[临界重叠估计](endpoint/closing.md)排除。因而 (4) 第一式的分片常数式还在局部 $L^2$ 收敛，左端可在固定球上由 $C(1+|x|^{-q})$ 支配，取 $2\Delta<q<3/2$。所有二阶以上同号点裂的反射态均为零。这里先取连续极限再碰撞，没有把同一格点的高次谐波直接等同于点裂。
 
 ## 由格点直接取低维磁迹
 
