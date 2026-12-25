@@ -204,6 +204,8 @@ $$
 
 自由盒结果与任意 Gibbs 态的结果分列。此处均可在 $m_*(\beta)=0$ 使用，特别包括 $\beta_*$ 与 $\beta_c$。
 
+**任意外界。** 对每个固定有限 $N\ge2$，在 $m_*=0$ 时，[稀疏输运](work/sampling/sparse.md)和[带权采样](work/sampling/surface.md)给出某个 $\sigma>0$，可统一取 $1/39689$。任意两份 $Q_{4R}$ 的 Gibbs 核混合在 $Q_{2R}$ 的相对熵至多为 $C R^{2-\sigma}$。在 $Q_R$ 内任取远多于 $R^{2-\sigma}$ 个中心，固定窗总变差的平均以及[给定投影后的正号磁化和实际长臂概率](work/sampling/cluster.md)均趋零。没有排除孤立异常。另有[无无穷开簇的投影方向是线性子空间](work/sign/subspace.md)与[三、四分量下的平方投影亏量及四分量的三轴判据](work/sign/plane.md)。
+
 任意外角的后续结果汇于[固定中心与任意边界](work/center/status.md)及[界面分析](work/interface/README.md)，包括[无限稀疏点的真实角度](work/center/holes.md)、[薄层的条件尾平凡](work/interface/wall.md)和[相位改权](work/center/phase.md)。
 
 * [稀疏点集的输运](work/interface/code.md)与[局部收敛和熵密度](work/interface/local.md)及[三、四分量版](work/interface/block.md)可用于不连通的点集。XY 若有异态，则每个单一谐波的全体点位联合律在任意有限窗外都能区分它，见[对称化识别](work/erosion/projection.md)。另有[局部正交向量](work/interface/score.md)。
