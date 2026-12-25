@@ -1,6 +1,7 @@
 # 相图研究进展
 
 问题和精确定义见[入口](ENTRY.md)。已形式化的起点和原单元研究稿见[输入](input/README.md)。以下新增结果均为数学研究稿，待复核。**阈值重合、一般分量数无重入及任意临界 Gibbs 态唯一性仍待解决。**
+[本轮交接](HANDOFF.md)按主目标列出最短的未证步骤。固定分量数的直接尝试可先看[三维 XY 的稀疏匹配判据](work/fidelity/matching.md)和[一般分量数的真实温度导数](work/disorder/seam.md)。
 
 ## 磁化率与有序
 
@@ -62,7 +63,13 @@ $$
 * [保留二次矩](work/erosion/gain.md)、[相邻大荷](work/erosion/large.md)与[严格球形界](work/erosion/strict.md)在所有有限 $N$ 的零磁化点给最近邻点积严格上界 $1-1/(6G_0)$，$G_0$ 为格点格林核的原点值，另有[热核证明](work/erosion/heat.md)。[整层减弱](work/erosion/grid.md)只需整张割上的响应控制，[匹配边例子](work/erosion/gate.md)说明一般图上的困难。
 * 在 $\beta_c$ 及其以下，[周期稀薄弱区](work/erosion/screen.md)用每个 $R$ 周期中至多 $R^{2-c}$ 个弱化点使 XY 全格自由二点以至少 $a\log R/R$ 的速率指数衰减。弱区内的参数可取趋近 $\beta_\chi$。这也允许 $\beta_\chi=\beta_c$。
 
+* 若有 XY 开温带，[有限盒的同时降键](work/fidelity/screen.md)会产生对数级的负二阶项。[两组平行键](work/fidelity/matching.md)把检验改为混合导数，键强全程至少 $1/20$，测试键之间的平方点积行和趋零。[平行链](work/fidelity/parallel.md)排除了忘掉三维几何的直接比较。另有[试验键长度](work/erosion/reach.md)、[两次换层](work/erosion/lift.md)与[折叠后格条件的限制](work/erosion/fold.md)。
+* [沿单臂的负曲率](work/erosion/ray.md)可改为只检验[加权最高点](work/erosion/relay.md)，需避开[长弧反例](work/xy/arch.md)。[振幅观测](work/xy/observe.md)、[整面带噪记录](work/xy/sparse.md)及[精确稀疏记录](work/xy/thin-axis.md)控制单源记录的密度，仍须转到真正削弱耦合的图。
+* [首达面](work/xy/aperture.md)、[擦圈](work/xy/erased.md)、[截面分格](work/xy/tiling.md)与[净流的周长律](work/xy/perimeter.md)给出[局部正态近似](work/xy/local-limit.md)、[余数](work/xy/residue.md)及[同时指定多处整数通量](work/xy/prescribe.md)。另见[双向读箭熵](work/xy/backward.md)。净通量不指定实际开迹的经过位置。
+
 **重入。** XY 的有序集已知为一个区间。对一般 $N$ 仍须排除有序分支的有限右端，也不能预设 $\mathcal D_N$ 为区间。
+
+[周期能量差](work/thermal/excess.md)把刚度的对数导数归到同一键在周期盒倍增前后的变化。[两张切面](work/disorder/seam.md)分离绕数温度导数中的正项，仍有两份协方差。[半格记录](work/inequality/half.md)给所有 $N\ge3$ 在保留部分旧记录时的严格增益，尚须[转换边缘](work/inequality/mobility.md)。见[有序分支与首根](work/thermal/README.md)及[群上正定核的限制](work/inequality/orbit.md)。
 
 * 任意 $N\ge2$，[沿变场的均值](work/thermal/motion.md)、[平滑频带](work/thermal/packet.md)和[一枚真实近邻能量插入](work/thermal/velocity.md)给出[刚度的温度导数](work/thermal/slope.md)。在有序集内的任意紧区间，$m_*,\rho,m_*^2/\rho$ 均为 $C^{1,\gamma}$，$0<\gamma<2/3$。这仍未限制导数在分支端点附近的符号。
 
@@ -194,6 +201,8 @@ $$
 ## 临界边界
 
 自由盒结果与任意 Gibbs 态的结果分列。此处均可在 $m_*(\beta)=0$ 使用，特别包括 $\beta_*$ 与 $\beta_c$。
+
+任意外角的后续结果汇于[固定中心与任意边界](work/center/status.md)及[界面分析](work/interface/README.md)，包括[无限稀疏点的真实角度](work/center/holes.md)、[薄层的条件尾平凡](work/interface/wall.md)和[相位改权](work/center/phase.md)。
 
 * [稀疏点集的输运](work/interface/code.md)与[局部收敛和熵密度](work/interface/local.md)及[三、四分量版](work/interface/block.md)可用于不连通的点集。XY 若有异态，则每个单一谐波的全体点位联合律在任意有限窗外都能区分它，见[对称化识别](work/erosion/projection.md)。另有[局部正交向量](work/interface/score.md)。
 * **固定中心。** [易平面增压](work/center/easy.md)结合[两平面交换](work/center/exchange.md)把普通自由立方盒全列收敛扩到 $N\ge16$，[二值探针](work/center/probe.md)和[平方根信息界](work/center/precision.md)再至 $N\ge14$，[双重方差缺口](work/center/deficit.md)再至 $N\ge12$。结合已有 $N\le4$ 的结论，剩余 $5\le N\le11$。推导要用[两点二次谐波](work/center/product.md)和[逐点撤去记录](work/center/leave.md)。前期[投影输运](work/center/metric.md)、[保半径方向更新](work/center/window.md)结合[部分记录](work/center/sparse.md)、[揭示估计](work/center/reveal.md)、[磁化幂界](work/center/thinning.md)和[低频曲率](work/center/charge.md)，将 $N\ge852$ 扩至 $N\ge374$。另有[条件角增压的导数](work/center/score.md)。
