@@ -16,7 +16,7 @@ $$
      \le [C_p\log(2m)]^n\prod_C n_C!\,l_C^{3n_C/2}.
        \quad}                                                       \tag{1}
 $$
-右侧每格的长度因子就是 $l_C^{3n_C/2}$。变量在各自格内按体积积分。$C_p$ 可依赖几何常数、(A) 和 $p$，不依赖任何格长、格数和磁阶。以下在未变换的坐标计算，与真实核之间的固定倍误差只进入 $C_p$。
+变量在各自格内按体积积分。$C_p$ 可依赖几何常数、(A) 和 $p$，不依赖任何格长、格数和磁阶。以下在未变换的坐标计算，与真实核之间的固定倍误差只进入 $C_p$。
 
 ## 同时有利的条件差
 
@@ -34,12 +34,12 @@ $$
        \prod_e r_e^{-2\alpha}(r_e/D_e)^{4\alpha/(3p)} .            \tag{2}
 $$
 $C$ 为绝对有限常数。为证此式只需考虑异号对，同号时有 $|U_e|\le C D_e^{-\alpha}$。对异号对取
-$\gamma_e=g_e+C_0D_e^{-\alpha}$
-使 $|U_e|\le\gamma_e$；对每个固定点列这在充分小格距成立，由正边界比较和 (A) 得到。因而
+$\gamma_e=g_e+2C_0D_e^{-\alpha}$
+使 $|U_e|\le g_e+C_0D_e^{-\alpha}$，对每个固定点列这在充分小格距成立，由正边界比较和 (A) 得到。因而
 $$
  |U_e-g_e|^2\le C r_e^{-\alpha}(\gamma_e-\operatorname{Re}U_e).
 $$
-确实先围绕 $\gamma_e$ 作差时右端由圆盘界控制。若 $\operatorname{Re}U_e$ 正好接近 $\gamma_e$，还须加上 $2(\gamma_e-g_e)^2$。为避免这个例外，以下把右边的 $\gamma_e$ 增大为 $g_e+2C_0D_e^{-\alpha}$，此时上式直接由三角不等式成立。
+确实 $|U_e-\gamma_e|^2\le 2\gamma_e(\gamma_e-\operatorname{Re}U_e)$，且 $\gamma_e-\operatorname{Re}U_e\ge (\gamma_e-g_e)/2$，故由三角不等式成立。
 
 各对处于不同的小盒。由格点 DLR，所有条件差右端的乘积在**取真均值**时可以把 $U_e$ 同时换回原双腿。把 $\gamma_e-\operatorname{Re}U_e$ 拆成定值 $\gamma_e-g_e$ 和中心化差。对后一部分的集合 $J$，每个实部按两种方向展开，使用[中心化偶极的双副本消去](../../non-gaussianity/curvature/matching.md#从两份差回到中心化乘积)。其证明给出匹配展开上界，匹配和递推的总项数至多 $(C(1+h))^{Ch}$。这里要保留递推的一项选择。
 
