@@ -29,8 +29,8 @@ $$
 对未断言收敛的量取任一共同聚点。每条远负腿付 $O(G(R))$，故按配对有界。以下只选各正点可与 $l,p_R$ 用平面分开的构形。由 (1)，[最高次的实根整除 (2)–(4)](../kelvin/top.md#远端最高次的整除)逐字给出
 $$
  \begin{aligned}
-     K(i,j;l)&=K(j,i;l),\
-     D(i_1,\ldots,i_{d+1};l)&=\frac1d\sum_{r<s}K(i_r,i_s;l),\
+     K(i,j;l)&=K(j,i;l),\\
+     D(i_1,\ldots,i_{d+1};l)&=\frac1d\sum_{r<s}K(i_r,i_s;l),\\
      |K(i,j;l)-bG_{jl}|&\le C_d G_{il} .
  \end{aligned}                                                       \tag{2}
 $$
