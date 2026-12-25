@@ -112,9 +112,9 @@
 
 在稀疏标记下，[足迹与删除时间的二阶差](cascade/mark.md)能精确写成余图的二荷核。[单圈各异点上的经验停时](cascade/site.md)在磁极点上趋于 $\operatorname{Beta}(1,N/2)$，也可用于未增边图的磁桥。另有[按角电荷筛选的磁端同点概率](arrival/fourier.md)，区分在同一展开内选两根和独立重抽一次。
 
-在极点，[独立标记的根间图](cascade/sample.md)除去孤点后只见不交圈。[可逆增删根](cascade/birth.md)给出每枚宏观圈上的根数，[原真空上的取点冲突](cascade/alarm.md)给出完整真空表的总变差比较。角电荷的另一个用法是[插入时的正输运](arrival/coupling.md)，在磁端数增大后，[两张输运表](arrival/transport.md)对固定测试集中到同一个未增边二点核。 更一般地可[在一点只删部分回线](cascade/erosion.md)，对角行列式的[积分改权](cascade/flow.md)允许依历史选择步长、位置和删除比例。[多桥的同点接触](cascade/adaptive.md)还控制这种选择对末图高次磁矩的影响。 [撤去改权](cascade/unweighted.md)后，[完整路径乘积的漂移](cascade/chain.md)给出[预定时段的联合删量](cascade/jump.md)有独立增量，且与末图真实磁窗独立。
+在极点，[独立标记的根间图](cascade/sample.md)除去孤点后只见不交圈。[可逆增删根](cascade/birth.md)给出每枚宏观圈上的根数，[原真空上的取点冲突](cascade/alarm.md)给出完整真空表的总变差比较。角电荷的另一个用法是[插入时的正输运](arrival/coupling.md)，在磁端数增大后，[两张输运表](arrival/transport.md)对固定测试集中到同一个未增边二点核。 更一般地可[在一点只删部分回线](cascade/erosion.md)，对角行列式的[积分改权](cascade/flow.md)允许依历史选择步长、位置和删除比例。[多桥的同点接触](cascade/adaptive.md)还控制这种选择对末图高次磁矩的影响。 [撤去改权](cascade/unweighted.md)后，[完整路径乘积的漂移](cascade/chain.md)给出[预定时段的联合删量](cascade/jump.md)有独立增量，且与末图真实磁窗独立。 由[Ewens 配对](cascade/ewens.md)同次数的路径读数在给定全部删除历史后仍一致，[精确的余新增边数](cascade/tag.md)可确定未来删量的条件跳跃率，还有[单轴增量任意子集的同时可加性](cascade/ledger.md)。
 
-[删去磁端后的逆核能量](arrival/resolvent.md)有一个[正平方根模型](skew/markov.md)，单靠这些条件还不会矛盾。[双向强源的角电荷系数](arrival/coherent.md)给出两份独立实高斯场，以及[同向磁场的混合导数](arrival/curvature.md)。[零磁端的逐步位移](skew/switch.md)及[一般磁端的步数和访问](skew/through.md)给出它们与真实路径的联系。 对[删除一枚磁端](arrival/deletion.md)和[插入一枚真二荷](arrival/jump.md)，相应的条件均值增量还可保留根点后集中。
+[删去磁端后的逆核能量](arrival/resolvent.md)有一个[正平方根模型](skew/markov.md)，单靠这些条件还不会矛盾。[双向强源的角电荷系数](arrival/coherent.md)给出两份独立实高斯场，以及[同向磁场的混合导数](arrival/curvature.md)。[零磁端的逐步位移](skew/switch.md)及[一般磁端的步数和访问](skew/through.md)给出它们与真实路径的联系。 对[删除一枚磁端](arrival/deletion.md)和[插入一枚真二荷](arrival/jump.md)，相应的条件均值增量还可保留根点后集中。 [反向增量](arrival/reverse.md)在一阶绝对均值中也确定。另有[连续时间角电荷转移](arrival/dynamics.md)的 Ornstein–Uhlenbeck 极限及[随机散度与端点匹配](arrival/divergence.md)的有限图公式。
 
 [一对不同端点外加一枚二荷标记](arrival/extra.md)满足同一方差比较。在 W 和可积二荷纪录下，[加一份正秩一作用](arrival/polemode.md)会让一个磁窗趋于标准高斯向量，同时由真点无迹张量恢复其无迹平方。只要在这类图上把相应比值压到严格小于二，就能排除该分支。
 
@@ -536,7 +536,7 @@ $$
 
 **余向量已在上述缩窗极限中排除。** 任意固定有限 $N\ge3$，[从留侧的删圈历史选出三枚内点](radiallaw/choose.md)后，用[两枚远标签的有限点检验](radiallaw/test.md)排除非零余核。由此可去掉余向量交叉项，即使 $c_s/c_r\to0$ 也成立。在比值趋零时，磁 Wick 平方前的系数是否为一仍未确定。
 
-对[一枚正真点与任意多枚负真点](radiallaw/mask.md)，另有保留两根弱臂实际单位的多项式限制。 [两个内点的可见磁势](radiallaw/visible.md)可继续读出[同臂二访](radiallaw/quadratic.md)并约束一次时间常数。 [异臂的交叉约束](radiallaw/cross.md)保留了一张平移正定核。 [任意多枚平面标记](radiallaw/higher.md)借一根实横轴消去了三分量二访的剩余项。
+对[一枚正真点与任意多枚负真点](radiallaw/mask.md)，另有保留两根弱臂实际单位的多项式限制。 [两个内点的可见磁势](radiallaw/visible.md)可继续读出[同臂二访](radiallaw/quadratic.md)并约束一次时间常数。 [异臂的交叉约束](radiallaw/cross.md)保留了一张平移正定核。 [任意多枚平面标记](radiallaw/higher.md)借一根实横轴消去了三分量二访的剩余项。 [一端再送远的三访](radiallaw/third.md)把尚存的异常局限到零时间原子。
 
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
@@ -844,7 +844,7 @@ $$
 
 [双前缀的正差](replica/stoplaw.md)只需估计混合近远腿的总变差。改给[任意边集的定向角计数与横色实高斯](replica/reveal.md)时有同类停时结论及密度的强矩界。
 
-在 W 和可积二荷牛顿纪录上，两座相距宏观、半径低阶的小盒的缝边资料，在[一端各一枚普通荷](skew/mixing.md)时，对任意两份各自筛选都渐近独立。[一端的多壳平均](arrival/count.md)把结论推广到真二荷、有共同纪录的真三荷及磁振幅匹配的缩窗二荷，并给出到远镜面的二阶强逼近。没有除以稀有筛选的质量。 [增长的一荷权](skew/weighted.md)给出四阶量相对于磁单位的绝对小量，仍缺换成真实横向读数的相对精度。 [一荷三腿的实横轴形式](skew/spectator.md)与原词之差必须送出三根穿透线。
+在 W 和可积二荷牛顿纪录上，两座相距宏观、半径低阶的小盒的缝边资料，在[一端各一枚普通荷](skew/mixing.md)时，对任意两份各自筛选都渐近独立。[一端的多壳平均](arrival/count.md)把结论推广到真二荷、有共同纪录的真三荷及磁振幅匹配的缩窗二荷，并给出到远镜面的二阶强逼近。没有除以稀有筛选的质量。 [增长的一荷权](skew/weighted.md)给出四阶量相对于磁单位的绝对小量，仍缺换成真实横向读数的相对精度。 [一荷三腿的实横轴形式](skew/spectator.md)与原词之差必须送出三根穿透线。 [多壳的定量检验](skew/resonance.md)还需未筛选桥上的壳时间下尾。
 
 另一种办法能保留[稀少同号表后的同点双标记](replica/reserve.md)。先以平滑权平均一处位置，再由[空带的解析平移](replica/strip.md)得到任意有限多个分离真点的联合质量。对 $k\le4$ 条起于原点的同向臂，在径向外壳下利用[六个轨道点](positive/orbit.md)，把换端响应由同一位置的实际时间上控。用[同根多臂的条件时间](summable/duration.md)，可把长区间上响应的上界压到只依赖二荷及较低一阶振幅对数的多项式。
 
