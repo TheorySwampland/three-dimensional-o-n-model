@@ -13,7 +13,7 @@ $$
      \liminf_R\left(1-\frac{\mathbb E M_R^4}
                                      {3(\mathbb E M_R^2)^2}\right)>0 .
 $$
-这里 $M_R$ 取一个实分量，$b_R^2=\langle z_0^2\bar z_{R e_1}^2\rangle$。详见[逐层观测的证明及直接依赖](positive/finish.md)。这是研究推导，尚待复核。只沿满足前述条件的半径谈下极限，尚未证明有无穷多这样的半径。该证明用两块振幅的格条件，目前不含 $N\ge5$。还有[在每处真正激活时使用伴随估计的短证](positive/active.md)，同一份长段即已足够。只用[确定剂量和末端比较](slow/leaner.md)时，向更高分量推广要补充零场矩、粗格交叠和终时条件协方差三个输入。
+这里 $M_R$ 取一个实分量，$b_R^2=\langle z_0^2\bar z_{R e_1}^2\rangle$。详见[逐层观测的证明及直接依赖](positive/finish.md)。这是研究推导，尚待复核。只沿满足前述条件的半径谈下极限，尚未证明有无穷多这样的半径。该证明用两块振幅的格条件，目前不含 $N\ge5$。还有[在每处真正激活时使用伴随估计的短证](positive/active.md)，同一份长段即已足够。只用[确定剂量和末端比较](slow/leaner.md)时，向更高分量推广要补充零场矩、粗格交叠和终时条件协方差三个输入。其中线性矩可用[任意分量的薄层界](slow/axisbound.md)，终时条件还可[直接读磁窗平方](skew/terminal.md)。[旁色重数](skew/basin.md)或[强纵场](skew/longfield.md)能恢复部分后验符号，但还须处理剩余预测项。另有[模拟一份确定剂量](positive/replay.md)对各阶矩的控制。
 
 **三、四分量的普通磁二点有严格的幂次增益。** 结合上述常数下界、普通磁振幅的递减性和跨距比较，不须假定存在无穷多处快纪录，已有某个 $\epsilon>0$ 使 [ $g_R\lesssim R^{-1-\epsilon}$、$X_R\lesssim R^{2-\epsilon}$ ](summable/strict.md)。因此这两种分量数下，即使不预设 W，实际时间 $m_R=R^3b_R$ 和普通盒和 $X_R$ 的上增长指数都严格小于二。证明仍是研究推导，尚待复核。
 
@@ -49,7 +49,7 @@ $$
 
 更高分量的[条件角图](radiallaw/affinity.md)有同一正性。由此可得含 Hellinger 亲和度四次幂的两尺度下界，仍需控制额外给出余色记录造成的损失。
 
-对任意固定有限 $N\ge3$，将[一色团簇和两角的 Gram 比较](reconnect/cluster.md)合用，能将普通桥的一访传给同一条真实桥的两访。若内端有 $Y_r\lesssim r^3 b_r^2$、外端有 $X_s\lesssim s^3 g_s$，则有[跨距下界](arrival/distant.md) $b_s\gtrsim_\eta b_r(g_s/g_r)^{2+\eta}$，其中 $\eta>0$ 任意固定。无需中间半径的假设。[在同一距离档内保留两次访问](arrival/apart.md)后，内端可以改为任意 $\rho<2$ 的二荷纪录。即使平方不可积也能用这一跨距比较。
+对任意固定有限 $N\ge3$，将[一色团簇和两角的 Gram 比较](reconnect/cluster.md)合用，能将普通桥的一访传给同一条真实桥的两访。若内端有 $Y_r\lesssim r^3 b_r^2$、外端有 $X_s\lesssim s^3 g_s$，则有[跨距下界](arrival/distant.md) $b_s\gtrsim_\eta b_r(g_s/g_r)^{2+\eta}$，其中 $\eta>0$ 任意固定。无需中间半径的假设。[在同一距离档内保留两次访问](arrival/apart.md)后，内端可以改为任意 $\rho<2$ 的二荷纪录。即使平方不可积也能用这一跨距比较。另有[两个条件角图的联合上界](arrival/planes.md)，在 $N\ge4$ 时近对角一直可控到 $\rho<3$，远处多出两桥分别带标记的项。
 
 在 W 和零余核的可积牛顿纪录上，[按磁色选取的 Ising 团簇](reconnect/sign.md)不能仅靠趋零的小块给出磁场。两根不同色上各有宏观块，其真正同点交量以正概率达到 $m_R$ 单位的正常数。同色的不同块在点分裂后则有平方和趋零的结论。
 
@@ -149,7 +149,7 @@ $$
 
 [近胞二次](reconnect/cell.md)与[条件角图的接触预测](reconnect/angular.md)，配合[互离三次](reconnect/threecell.md)及[改接两根近端](replica/retreat.md)，排除[指定参考臂的外逃](replica/escape.md)。在该处条件下有 $B_4(h_r,h_t,h_s^2)/\sigma_r\le M_3(r,t)q_{ts}+o(1)$。 [一根空轴的指定接法](reconnect/emptyaxis.md)在读出其余所有轴以后仍可作密度停止。[实轴双前缀](replica/seampath.md)保留同侧闭合项，得到[单根外腿的相对替换](reconnect/returnmark.md)。[四分量的两枚外腿](replica/fourcolor.md)在所列三尺度及相合条件下可同时取等。
 
-在同样的三尺度条件下，[只给一根轴的平方](replica/squaredaxis.md)可先作两端密度比较。三分量的[双弱端二阶界](replica/crossweak.md)与[同一小胞](reconnect/duo.md)给出[一根真实横轴的预测](replica/oneaxis.md)。改用[只扣两前缀的振幅](reconnect/virtual.md)，再在[符号二次式的下尾](reconnect/clip.md)取事件，得到与四分量相同的 $B_4(h_r,h_t,h_s^2)/\sigma_r=M_3(r,t)q_{ts}+o(1)$。另有[真三荷的相对传递](radiallaw/ratio.md)，容许 $c_s/c_r\to0$。 [留一近端的三次方律](reconnect/cubicratio.md)可在[最远端两次放大](reconnect/twopole.md)后给出零比下的相对式，并可保留[两个不同的内窗](reconnect/thirdwindow.md)。[直接系数的偏离](radiallaw/deviation.md)要求各中间档都仍有一项混合响应。在三、四分量上也有[三条同号臂出远盒后的内窗磁矩](radiallaw/prefix.md)。其[后段返回占时](radiallaw/return.md)在指定的归一化下也趋零。给定三个前缀，[两色的无迹张量](radiallaw/twocolor.md)配合三荷内向条件，可分离出[双访处另开一桥的前两阶占用](radiallaw/sine.md)。三分量在[局部交量](radiallaw/touch.md)的假设下，还有[由近二荷和近一荷传出的上界](radiallaw/mixedthird.md)，两个尺度的二荷相对振幅比为 $x$ 时是 $O_\epsilon(x^{3-\epsilon})$。这个上界还可用于[隔离单根外腿](radiallaw/isolation.md)以及[三次混合词的远处反射](radiallaw/reflection.md)。
+在同样的三尺度条件下，[只给一根轴的平方](replica/squaredaxis.md)可先作两端密度比较。三分量的[双弱端二阶界](replica/crossweak.md)与[同一小胞](reconnect/duo.md)给出[一根真实横轴的预测](replica/oneaxis.md)。改用[只扣两前缀的振幅](reconnect/virtual.md)，再在[符号二次式的下尾](reconnect/clip.md)取事件，得到与四分量相同的 $B_4(h_r,h_t,h_s^2)/\sigma_r=M_3(r,t)q_{ts}+o(1)$。另有[真三荷的相对传递](radiallaw/ratio.md)，容许 $c_s/c_r\to0$。 [留一近端的三次方律](reconnect/cubicratio.md)可在[最远端两次放大](reconnect/twopole.md)后给出零比下的相对式，并可保留[两个不同的内窗](reconnect/thirdwindow.md)。[直接系数的偏离](radiallaw/deviation.md)要求各中间档都仍有一项混合响应。在三、四分量上也有[三条同号臂出远盒后的内窗磁矩](radiallaw/prefix.md)。其[后段返回占时](radiallaw/return.md)在指定的归一化下也趋零。给定三个前缀，[两色的无迹张量](radiallaw/twocolor.md)配合三荷内向条件，可分离出[双访处另开一桥的前两阶占用](radiallaw/sine.md)。三分量在[局部交量](radiallaw/touch.md)的假设下，还有[由近二荷和近一荷传出的上界](radiallaw/mixedthird.md)，两个尺度的二荷相对振幅比为 $x$ 时是 $O_\epsilon(x^{3-\epsilon})$。这个上界还可用于[隔离单根外腿](radiallaw/isolation.md)以及[三次混合词的远处反射](radiallaw/reflection.md)。[两根弱腿下的二访](radiallaw/dark.md)在真 $S$ 桥上保留一份混色权。
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
@@ -709,7 +709,7 @@ $$
 
 在同一余核消失的牛顿平台，[连续振幅本身的局部平方](thickness/recovery.md)已经恢复两块 Wick 平方和。任意两份典型振幅若相差局部有限有号测度，这份差必须集中在维数严格小于三的集合。振幅场的律与其任意固定非零局部有限测度平移互相奇异。
 
-三、四分量可[保持任一严格正权振幅和的条件均值](skew/line.md)，把终局后验限制到一条正向直线。若在两个三等分点也保留典型性，[四份共线样本](thickness/line.md)逐块恢复后仍然共线，两端的测度差 $M$ 必须满足 $\mathbb E\int v(\eta_r*M)^2=o(r^{-1/2})$，有任意 $q<5/2$ 的局部有限能量。尚未排除直线后验在标度极限中只剩两点。
+三、四分量可[保持任一严格正权振幅和的条件均值](skew/line.md)，把终局后验限制到一条正向直线。若在两个三等分点也保留典型性，[四份共线样本](thickness/line.md)逐块恢复后仍然共线，两端的测度差 $M$ 必须满足 $\mathbb E\int v(\eta_r*M)^2=o(r^{-1/2})$，有任意 $q<5/2$ 的局部有限能量。尚未排除直线后验在标度极限中只剩两点。给定总 Wick 平方，[同一根场的典型值不能有三个共线](cascade/secant.md)。[另加一根标量布朗噪声](cascade/auxiliary.md)可将恢复检验化为正鞅的集中问题。
 
 改为保持两项的有号差，[终局至多剩两条方向](plateau/bipolar.md)。在 W 和可积二荷牛顿纪录下，三、四分量的磁极点试验可以抽到有正质量的四角样本，四角各自受原律支配。两份改动逐点不交，原图对数密度的混合差和报告精度带来的费用均须趋零。[用两项的阈值选角](plateau/corner.md)以后，在同一个混色标记处，两种角二点响应却同时有大幅改变。
 
