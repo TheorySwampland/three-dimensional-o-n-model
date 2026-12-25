@@ -55,6 +55,9 @@ $$
 * [稀薄记录](work/xy/dust.md)、[无向直线的一荷矩阵](work/xy/strand.md)和[多次标记同圈](work/xy/tag.md)考察假设 XY 温带中的稀疏集。另有[两温度真空的电导](work/xy/window.md)、[多层相加](work/xy/summation.md)及[压低磁窗的弱区](work/erosion/island.md)。
 * [整条电缆的半径](work/xy/cable.md)将 XY 化成随机角时间下的条件 Villain 图。[条件荷矩](work/xy/clockpower.md)允许用略增的逆温度支付高于一次的矩，[几乎处处无指数质量](work/xy/quenched.md)适用于磁化率起点以上。另有[割面的连续观测](work/xy/slice.md)。
 
+* [条件高矩](work/xy/envelope.md)、[全方向估计](work/xy/direction.md)和[逐根起点](work/xy/root.md)给出 XY 随机角时间图上几乎处处的条件磁化率发散起点等于 $\beta_\chi$，包括所有正阶矩的起点，临界值处的逐图结论尚缺。若有中间温带，则其中几乎每个温度有[单源律与无源律等价](work/xy/equivalent.md)和[条件二点的两端分解](work/xy/factor.md)。另见[正场的有限记录](work/xy/fieldclock.md)、[只用一个中点的障碍](work/fidelity/root.md)及[齐次正场的角差](work/erosion/rotation.md)。
+* 在 $\beta_c$ 及其以下，[周期稀薄弱区](work/erosion/screen.md)用每个 $R$ 周期中至多 $R^{2-c}$ 个弱化点使 XY 全格自由二点以至少 $a\log R/R$ 的速率指数衰减。弱区内的参数可取趋近 $\beta_\chi$。这也允许 $\beta_\chi=\beta_c$。
+
 **重入。** XY 的有序集已知为一个区间。对一般 $N$ 仍须排除有序分支的有限右端，也不能预设 $\mathcal D_N$ 为区间。
 
 * **分支内的导数。** 对每个有限 $N\ge2$，在任一有序紧区间，[变温微分](work/thermal/derivative.md)给 $m_*\in C^{1,\gamma}$ 和零场体压强 $p\in C^{2,\eta}$，任意 $\gamma<1/4,\eta<2/3$。[能量谱](work/thermal/kernel.md)给出能量协方差 $O_\epsilon(\langle x\rangle^{-4+\epsilon})$，比热等于实际协方差之和。[定向纯态](work/thermal/local.md)的任意固定窗边缘在总变差下连续可微。证明依赖[累积量](work/thermal/cascade.md)，尚缺 $m_*'/m_*$ 临近候选右端的单侧控制。也可考察[终止与继续的差](work/thermal/stop.md)。
@@ -84,11 +87,17 @@ $$
 * [整盒模长](work/thermal/round.md)和[小场穿过有限尺寸尺度](work/thermal/finite.md)在有序紧区间、二次幂边长 $L$ 给[周期压强常数项](work/thermal/casimir.md)。零场 $\log Z_L-L^3p$ 中的对数项为 $\frac{N-1}2\log(\rho L)$，$\rho$ 是体刚度。另见[前列根的速度](work/thermal/nodal.md)。
 * [稀疏记录后的横向谱](work/anisotropy/spectral.md)、[局部增量](work/anisotropy/increment.md)及[三分量的算子上界](work/inequality/coupling.md)进一步限制可能的端点行为。
 
+* [有序半直线](work/disorder/halfline.md)给所有 $N\ge3$ 在 $\beta\ge (N-0.112)G_0$ 时 $m_*>0$，$G_0$ 为单位正 Laplace 的格林核原点值。另有[逆谱的严格余量](work/disorder/massive.md)。
+* [稀疏诱导子图](work/disorder/comb.md)与[周期图上的重入](work/disorder/reentry.md)给出等价判据。对 $N\ge3$，任意有限铁磁图两键非负，等价于所有最大度至多为三、保留键强度相同的连通周期立方格诱导子图都无磁化重入。若两键非负失效，也能取[密度趋一的周期图](work/disorder/dense.md)，在两个任意接近的相对温度上从有序变为指数混合，再回到有序。还不能推到实心立方格。
+* [真键上添中点](work/disorder/contact.md)和[同圈真键的增量](work/disorder/bridge.md)研究零协方差的传播。[三分量半移幂权](work/anisotropy/projective.md)与[混合边势](work/anisotropy/power-temperature.md)覆盖固定图上 $N\ge3$ 的一类低温两键比较，圆周有反例，幂权与本题指数键不同。
+* [任意阶同号荷的两份行列式](work/inequality/frame.md)、[任一点的降阶](work/inequality/compress.md)与[关联矩阵](work/inequality/incidence.md)给任意图上的表示。[开迹调和延拓](work/thermal/route.md)和[额外闭圈](work/thermal/diagonal.md)把正场刚度与随机有向图上的[调和函数差](work/thermal/bridge.md)联系起来。
+* [列估计](work/center/pair.md)、[终点两种记录](work/anisotropy/combine.md)和[延后揭示](work/center/defer.md)给 $N\ge3$、$m_*=0$ 时 $M(h)\le C h^{1/d_0}$ 及 $A(h)\le C h^{4/(d_0+1)}$，其中 $d_0=19-5\cdot10^{-7}$，$A$ 为沿场与横向分量的二次矩差。
+
 **标记高斯与两键比较。** 设 $A$ 为 $n$ 阶逆 $M$ 矩阵，$p_S=\operatorname{per}_\alpha(A_{S,S})$。对一般有向图，[两条路径](work/permanent/bridge.md)和[固定阶首项](work/permanent/scale.md)给出 $\alpha\ge n+13$ 时 $p_S$ 对数超模，回答了 [Sra 第 4 节问题 (c)](https://hexagonmath.org/pdf/2610.00727v1#page=6)。通过[条件核](work/permanent/kernel.md)、[路径次序](work/permanent/order.md)和[多次相交](work/permanent/excess.md)，在充分大的 $\alpha$ 时得到精确充要条件
 $$
          n-2\le\frac{\log(1+1/\alpha)}{-\log(1-1/(\alpha+1)^2)}.
 $$
-对称情形则有[中心化的复扰动](work/permanent/tilt.md)、[远距离误差](work/permanent/distance.md)与[两键响应](work/permanent/symmetric.md)。任给固定 $K$，当 $\alpha$ 充分大且标记数不超过 $K\alpha$，两条任意对称边有非负响应，对鞍点的相对误差为 $O_K(1/\alpha)$，包括任意弱联系及重复标记。要由[等价定理](../ising-to-o-n/work/continuity/permanent.md#等价定理)得到球面两键比较以排除重入，仍需固定 $\alpha=N/2$ 后放开标记数。
+对称情形则有[中心化的复扰动](work/permanent/tilt.md)、[远距离误差](work/permanent/distance.md)与[两键响应](work/permanent/symmetric.md)。任给固定 $K$，当 $\alpha$ 充分大且标记数不超过 $K\alpha$ 时，两条任意对称边有非负响应，对鞍点的相对误差为 $O_K(1/\alpha)$，包括任意弱联系及重复标记。[粗界](work/permanent/rough.md)和[指定导数的递推](work/permanent/moment.md)将对称逆 $M$ 矩阵的对数超模充分条件改进至 $\alpha\ge Cn/\log(2+n)$。要由[等价定理](../ising-to-o-n/work/continuity/permanent.md#等价定理)得到球面两键比较以排除重入，仍需固定 $\alpha=N/2$ 后放开标记数。
 
 ## 大分量
 
@@ -120,6 +129,8 @@ $$
  \quad\big(1+\min(|z|,|z-a|)\le N^{-\epsilon}\min(N,N^{1/6}|a|^{5/6})\big).
 $$
 对 $1\ll |a|\le N^{1-\eta}$ 且 $0<\epsilon<\eta/6$，此区域的和为 $(4\pi\beta/N+o(1))|a|$。在 $|\beta-NG_0+\sigma|\le N^{-2/5}$，[移动位置](work/large/mobile.md)与[更宽的近端正号](work/large/extra.md)将 $|a|\ge N^{1-\gamma/100}$ 的正号半径提高到 $N^{1+\gamma/5}$，其中 $\gamma=10^{-12}$，可和时另要求 $g(a)\ge N^{-14}$ 或文中的指数长度条件。尚缺外部的符号和大小。
+
+**周期盒的变温。** [真实平均矩阵上的方差](work/large/variance.md)和[零频响应](work/large/zero.md)在 $N\ge C L^3$ 时给出 $\chi_L$ 在整个温区的逐键严格正响应。[分成两组的累积量](work/large/bipartition.md)和[水平穿越](work/large/level.md)将齐次变温的结论推至 $N\ge C_a L^2$ 且 $aL^2\le\chi_L\le c_a N$，其中 $a>0$ 任给，$c_a>0$ 充分小。此范围内介于 $1,L^3$ 的水平都只从下往上穿过一次。当 $\chi_L\asymp L^2$ 且 $N\ge C L^2$，有[任意单边响应](work/large/periodic.md) $\partial_{ij}\chi_L\asymp (1+|i-j|)/N$，$i\ne j$。固定 $N$ 后的极限仍开放。
 
 **任意边界。** 固定 $|\beta-NG_0|\le C_0$，包括所有候选阈值。写 $M_N=\sqrt N/\log^4(2N)$，$r=\min(R,M_N)$。[拼合小盒](work/large/patch.md)及[连续格林核唯一性](work/large/liouville.md)给半径 $R$ 盒中[任意外自旋的内点估计](work/large/limit.md)，
 $$
@@ -174,3 +185,4 @@ $$
 * **整格识别。** 对 $N\ge5$ 零场可逼近态，[留圈访问次数](work/center/visit.md)与[连续分拆](work/center/clock.md)各自保留它与平移不变参考态之间的[整格总变差](work/center/tail.md)。五分量时可以只读每点一个访问次数。
 * [只读删空连通集后的中性角矩](work/interface/neutral.md)进一步缩小单周期判据。[条件角曲率的指数矩](work/interface/tilted-rod.md)与[薄层角平移](work/interface/surface-gauge.md)允许逐点转角。[两色交比](work/interface/rank.md)另有二元方程表述。
 * [只在薄层一面随机揭示](work/interface/probe.md)与[逐层反演](work/interface/unfold.md)给定条件律的极端性和有限厚度版本。[两平面边缘约束](work/center/marginal.md)考察普通自由中心。对 XY，[正场刚度](work/interface/stiffness.md)在全部 $0<\beta\le\beta_c$ 给 $\rho(h)\le C h^{2\delta^2/(4-\delta+\delta^2)}$，其中 $G(x)\le C(1+|x|)^{-1-\delta}$。
+* [漏掉整层](work/interface/sheet.md)在 XY 的 $\beta\le\beta_c$ 给出固定其余全部自旋后的单层一致指数混合。[零温投影](work/interface/projection-round.md)、[保留空轴](work/interface/spare.md)、[转向导数](work/interface/turn-source.md)和[反号接触点](work/interface/terminal.md)比较一轴及两轴反号的配分损失。还有[环带选取](work/interface/surface-power.md)和[反射两端差分](work/interface/longitudinal.md)。
