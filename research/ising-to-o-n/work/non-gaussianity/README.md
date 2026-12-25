@@ -17,7 +17,7 @@ $$
 
 **三、四分量的普通磁二点有严格的幂次增益。** 结合上述常数下界、普通磁振幅的递减性和跨距比较，不须假定存在无穷多处快纪录，已有某个 $\epsilon>0$ 使 [ $g_R\lesssim R^{-1-\epsilon}$、$X_R\lesssim R^{2-\epsilon}$ ](summable/strict.md)。因此这两种分量数下，即使不预设 W，实际时间 $m_R=R^3b_R$ 和普通盒和 $X_R$ 的上增长指数都严格小于二。证明仍是研究推导，尚待复核。
 
-这一条有直接的有限图用途。对三、四分量，若 $Q_L$ 内连同相接键都是原格点作用，外面任意零场铁磁图，利用[同一八分体中的一访下界](larger/octant.md)和[正边界的磁化估计](larger/bulk.md)，在 $Q_{L/2}$ 内任一边长 $s\le L^\delta$ 的宽纪录格胞上，对任意弱端到该胞的真实桥都有常数级占时概率。还有[相邻格胞响应互比](larger/harnack.md)，不需对旧筛选的概率另付代价。这里 $\delta>0$ 很小，尚未取得逐层重用所需的固定半径比。若固定同一张余图及分面，还有[多胞共用一份终窗的一访下界](larger/counter.md)，不需要二荷平方在近点可积。
+这一条有直接的有限图用途。对三、四分量，若 $Q_L$ 内连同相接键都是原格点作用，外面任意零场铁磁图，利用[同一八分体中的一访下界](larger/octant.md)和[正边界的磁化估计](larger/bulk.md)，在 $Q_{L/2}$ 内任一边长 $s\le L^\delta$ 的宽纪录格胞上，对任意弱端到该胞的真实桥都有常数级占时概率。还有[相邻格胞响应互比](larger/harnack.md)，不需对旧筛选的概率另付代价。这里 $\delta>0$ 很小，尚未取得逐层重用所需的固定半径比。若固定同一张余图及分面，还有[多胞共用一份终窗的一访下界](larger/counter.md)，不需要二荷平方在近点可积。一侧未动且可排除多项式小的例外时，由[分离荷表的整组平移](larger/translate.md)可将[任意弱腿的指定格胞试验](larger/side.md)推至任意 $s\le L/R^a$，$a>0$ 固定，$R$ 是计算筛选费用的尺度。八分体构造也见[原有的落点估计](positive/landing.md)。
 
 **普通二点在红外单位下消失。** 三维最近邻、零场、任意固定有限 $N\ge3$，取上述 $\beta_*$ 的选态，先取热力学极限。令 $z=s^1+\mathrm i s^2$，$g_R=\langle z_0\bar z_{R e_1}\rangle$。新得到 [ $Rg_R\to0$ ](summable/vanish.md)。因此 $R^{-5/2}$ 归一的磁窗趋零。此为研究推导，尚待复核。**按自身方差归一后的非高斯性仍待证明**，还须排除 $Rg_R$ 下降时的高斯极限，特别是下降慢到所有固定倍率上都看不出的情形。
 
@@ -127,7 +127,7 @@ $$
 
 在相同的圈表耦合中，[块内圈的补偿占用](skew/inside.md)由块支撑确定。结合 Cai–Ding 定理，得到各处都要[额外合并无穷多个直接相交簇](skew/glue.md)。这种合并同样出现在度量图高斯场，尚未排除。给定[有限批布朗桥](arrival/fusion.md)，两条轨迹若相交，已会有一枚原磁块同时碰到两者。另有[沿已知桥的稀疏符号检验](plateau/signal.md)，该检验在放回桥时保留桥上的强制开边。[局部磁量下界](arrival/extent.md)同时适用于所有穿出相应尺度的块。对底表，两分离球半径 $r,s$、距离 $d$ 时，[有块连接的概率](arrival/reach.md)为 $\sqrt{rs}/d$ 的量级，还有相应的多块上界。对所有固定有限 $N\ge3$，[原图的两球连接与单臂概率](arrival/halo.md)也有相同阶数，单臂从 $r$ 到 $R$ 的概率为 $\sqrt{r/R}$ 的量级。另有[给定振幅后的磁核矩下界](arrival/hardy.md)。
 
-同一牛顿前提下，保留上表振幅但把符号[独立重抽](plateau/listen.md)，仍可用 $o(1/g_R)$ 个符号[几乎无误地检出扣量](arrival/audible.md)。只给[粗起点](plateau/origin.md)也足够，用[斜向符号](plateau/needle.md)还能估出被偏置的无向实轴。[固定两枚真格点作端点](arrival/nail.md)时，可在抽路径前排定抽样。若两张 FK 图共享振幅且开边有序，[同一上块内的下块支撑分界](arrival/shard.md)的 Hausdorff 维数至多 $3/2$，有两层密度矩条件。
+同一牛顿前提下，保留上表振幅但把符号[独立重抽](plateau/listen.md)，仍可用 $o(1/g_R)$ 个符号[几乎无误地检出扣量](arrival/audible.md)。只给[粗起点](plateau/origin.md)也足够，用[斜向符号](plateau/needle.md)还能估出被偏置的无向实轴。[固定两枚真格点作端点](arrival/nail.md)时，可在抽路径前排定抽样。若两张 FK 图共享振幅且开边有序，[同一上块内的下块支撑分界](arrival/shard.md)的 Hausdorff 维数至多 $3/2$，有两层密度矩条件。若把时间归还到整个平面，[固定两枚真格点的方向矩阵](arrival/compass.md)趋于该平面的正交投影除以二。
 
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
@@ -213,7 +213,7 @@ $$
 
 若起点按内尺度作体积平均，[平移整棵划分树](summable/random.md)可把所有中间尺度的配对亏损同时压到 $C(\sqrt l\,m+l^4m^2)$，$l=\log(2+b)$ 是最大二进下标 $b$ 的对数，$m$ 是此区间内固定可和费用之和。对小亏损的区间可节省一部分对数。
 
-**牛顿平台上的新归约。** 在 $\beta_*$、所有磁极限为 Wick 的反设 W 下，若 $1<\rho<3/2$ 的二荷纪录给出普通核 $G(x)=1/|x|$，则任意固定有限 $N\ge3$ 的[二荷余核消失](plateau/selector.md)，$\alpha=1/\sqrt2$，$K=G^2$。证明将[根闭迹硬命中](plateau/hit.md)用于[细柱](plateau/tube.md)，用[分层的非零颜色](plateau/prism.md)及[反射内积](plateau/mirror.md)保留属于磁 Wick 平方的部分。未要求 $b_R/g_R$ 有正下界。以下在这种平台上可使用零余核的条件推论。该归约为研究推导，尚待复核，本身未排除 W。另有[保留横轴的大纵场响应](plateau/stiff.md)，纵轴条件方差按 $t^{-2}$ 衰减，首项可用横向 Wick 平方算出。
+**牛顿平台上的新归约。** 在 $\beta_*$、所有磁极限为 Wick 的反设 W 下，若 $1<\rho<3/2$ 的二荷纪录给出普通核 $G(x)=1/|x|$，则任意固定有限 $N\ge3$ 的[二荷余核消失](plateau/selector.md)，$\alpha=1/\sqrt2$，$K=G^2$。证明将[根闭迹硬命中](plateau/hit.md)用于[细柱](plateau/tube.md)，用[分层的非零颜色](plateau/prism.md)及[反射内积](plateau/mirror.md)保留属于磁 Wick 平方的部分。未要求 $b_R/g_R$ 有正下界。以下在这种平台上可使用零余核的条件推论。该归约为研究推导，尚待复核，本身未排除 W。另有[保留横轴的大纵场响应](plateau/stiff.md)，纵轴条件方差按 $t^{-2}$ 衰减，首项可用横向 Wick 平方算出。[按原场抽好半径后调节另一正场](plateau/turn.md)，横向极限受 Schrödinger 核控制。[多向场下所抽半径的零场重抽](plateau/align.md)在大场单位上给出一个全局方向。
 
 同一平台下，[有外场的点值预测](plateau/external.md)给出[真空根闭迹的实心盒命中量](plateau/forecast.md)。按 $b_R$ 归一，命中量为 $N\alpha h_B/2$，与任意固定宏观实磁场无关。给定整盒真自旋后的条件余量在一次绝对矩中收敛到磁预测向量的平方模乘 $\alpha/2$。
 
@@ -591,7 +591,7 @@ $$
 
 现在可去掉接入质量是否比直返大得多的分支。在 W、$r\ll s$ 为可积二荷牛顿纪录、$sg_s/(rg_r)\to1$ 时，[内窗向真外点接入](radiallaw/bound.md)有 $\langle z_{p_r}^2\bar z_w^2\rangle\asymp b_s^2/b_r$。若上界失败，[多枚同号真点](radiallaw/pick.md)、[两臂一访](radiallaw/linear.md)、[二访及余图](radiallaw/second.md)和[最后标记](radiallaw/last.md)推出一组[有序响应](radiallaw/ordered.md)，与三个分离的二荷标记矛盾。
 
-进而对 $r\le t\le\epsilon_0 s$、中心相距 $s$ 量级的[两头小窗](radiallaw/window.md)，有 $\langle z_{p_r}^2\bar z_{f_t}^2\rangle\asymp b_s^2/(b_r b_t)$，两窗分别按自身普通磁方差的单位取值。这里容许 $c_s/c_r\to0$，还不能确定[直返与接入的精确比例](radiallaw/finite.md)。用[混合三荷的反射上界](radiallaw/moving.md)，在比值趋零时也可把一根远腿外移，误差按预先规定的尺度计。[三个不同尺度的反端](radiallaw/nested.md)则可按两个较近尺度的二荷比之积归一。
+进而对 $r\le t\le\epsilon_0 s$、中心相距 $s$ 量级的[两头小窗](radiallaw/window.md)，有 $\langle z_{p_r}^2\bar z_{f_t}^2\rangle\asymp b_s^2/(b_r b_t)$，两窗分别按自身普通磁方差的单位取值。这里容许 $c_s/c_r\to0$，还不能确定[直返与接入的精确比例](radiallaw/finite.md)。用[混合三荷的反射上界](radiallaw/moving.md)，在比值趋零时也可把一根远腿外移，误差按预先规定的尺度计。[三个不同尺度的反端](radiallaw/nested.md)则可按两个较近尺度的二荷比之积归一。[尺度表的半正定条件](radiallaw/geometry.md)还限制了外档比值消失的分支。
 
 在中间尺度看，[收缩的同号磁窗](radiallaw/contract.md)接两枚普通磁腿只有牛顿势的乘积一种形状。同窗出发再回来的普通桥在这一尺度[命中远盒](radiallaw/hit.md)的质量是 $(a/2+o(1))(b_s/b_r) h_B(0)$，$a$ 为上述乘积的系数。若所用的命中矩阵对有号读数半正定，就能比较两个相邻起窗。一般有限图没有这种正性。
 
@@ -713,7 +713,7 @@ $$
 
 在同一余核消失的牛顿平台，[连续振幅本身的局部平方](thickness/recovery.md)已经恢复两块 Wick 平方和。任意两份典型振幅若相差局部有限有号测度，这份差必须集中在维数严格小于三的集合。振幅场的律与其任意固定非零局部有限测度平移互相奇异。
 
-三、四分量可[保持任一严格正权振幅和的条件均值](skew/line.md)，把终局后验限制到一条正向直线。若在两个三等分点也保留典型性，[四份共线样本](thickness/line.md)逐块恢复后仍然共线，两端的测度差 $M$ 必须满足 $\mathbb E\int v(\eta_r*M)^2=o(r^{-1/2})$，有任意 $q<5/2$ 的局部有限能量。尚未排除直线后验在标度极限中只剩两点。给定总 Wick 平方，[同一根场的典型值不能有三个共线](cascade/secant.md)。[另加一根标量布朗噪声](cascade/auxiliary.md)可将恢复检验化为正鞅的集中问题。
+三、四分量可[保持任一严格正权振幅和的条件均值](skew/line.md)，把终局后验限制到一条正向直线。若在两个三等分点也保留典型性，[四份共线样本](thickness/line.md)逐块恢复后仍然共线，两端的测度差 $M$ 必须满足 $\mathbb E\int v(\eta_r*M)^2=o(r^{-1/2})$，有任意 $q<5/2$ 的局部有限能量。尚未排除直线后验在标度极限中只剩两点。给定总 Wick 平方，[同一根场的典型值不能有三个共线](cascade/secant.md)。[另加一根标量布朗噪声](cascade/auxiliary.md)可将恢复检验化为正鞅的集中问题。现有[固定非线性单调目标的版本](cascade/chord.md)，可直接在原振幅上读出终局弦内的密度和额外曲率。
 
 改为保持两项的有号差，[终局至多剩两条方向](plateau/bipolar.md)。在 W 和可积二荷牛顿纪录下，三、四分量的磁极点试验可以抽到有正质量的四角样本，四角各自受原律支配。两份改动逐点不交，原图对数密度的混合差和报告精度带来的费用均须趋零。[用两项的阈值选角](plateau/corner.md)以后，在同一个混色标记处，两种角二点响应却同时有大幅改变。
 
