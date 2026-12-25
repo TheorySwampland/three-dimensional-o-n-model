@@ -4,7 +4,7 @@
 
 ## 先取条件共形场
 
-* **不先取尺度律。** [双倍阶的有号平均](average.md)允许每个磁阶取不同的二进格距前缀。平均的 $4m$ 点核反演协变使每份组成场分别协变至 $2m$ 阶。也可用[单枚切向频率](surface/recurrent.md)、[角帽曲率与真格平面迹范数](virial/lattice.md)、[远推进副本](recurrent/mean.md)或[一枚轴窗的实投影](modular/causal.md)。[原格磁楔](action/half.md)不用热迹假设。
+* **不先取尺度律。** [双倍阶的有号平均](average.md)允许每个磁阶取不同的二进格距前缀。平均的 $4m$ 点核反演协变使每份组成场分别协变至 $2m$ 阶，并可选[严格维数与同号点裂](prefix.md)同时成立的非高斯子列。也可用[单枚切向频率](surface/recurrent.md)、[角帽曲率与真格平面迹范数](virial/lattice.md)、[远推进副本](recurrent/mean.md)或[一枚轴窗的实投影](modular/causal.md)。[原格磁楔](action/half.md)不用热迹假设。
 * **已有尺度律。** 任一[固定球外小窗](fractional.md)上以[预测算子绝对值](coboundary/polar.md)作内积，伸缩导数的反对称部分有界恰等价于共形。用[嵌套预测](prediction.md)、[同步有限层](layer.md)和[短步放大](virial/threshold.md)，无需真场 Markov。另见[两倍磁阶的有限矩阵](surface/matrix.md)、[径向单键](mirror/radial.md)、[实空间导数](coboundary/README.md)。
 * **从格点同时取应力。** 在尺度律上加标准柱曲率的删边比较和[齐次匹配单环检验](smoothing/average.md)，即得[共形之前的非零带迹应力](separated/tensor.md)、[多槽分离核](stress/trace.md)与[重叠磁窗的单应力 Ward 等式](stress/affine.md)。共形缺损是[迹的一阶矩](separated/moment.md)，全磁共形等价于[一个非负镜像读数](stress/scalar.md) $A=0$。另可用[两份真实样本的单环条件](screen/README.md)同时给共形及应力非零。
 
