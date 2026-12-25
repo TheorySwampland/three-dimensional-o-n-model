@@ -4,7 +4,7 @@
 
 ## 测试与低谱
 
-取实磁窗词的复线性张成 $\mathcal P$。每个单项式 $F_k=\prod_{j=1}^k\Phi(f_j)$ 的实向量窗光滑紧支，且在这个单项式内支撑两两分离。下标 $k$ 表磁腿数。记
+取实磁窗词的形式复线性张成 $\mathcal P$。每个单项式 $F_k=\prod_{j=1}^k\Phi(f_j)$ 的实向量窗光滑紧支，且在这个单项式内支撑两两分离。下标 $k$ 表磁腿数。记
 $$
       N(F)=\sum_k k\langle F_k\rangle,\qquad
       D_t f(x)=e^{(\Delta-3)t} f(e^{-t}x).
