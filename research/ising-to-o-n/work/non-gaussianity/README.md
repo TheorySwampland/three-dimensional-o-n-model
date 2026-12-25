@@ -134,7 +134,7 @@
 
 [近胞二次](reconnect/cell.md)与[条件角图的接触预测](reconnect/angular.md)，配合[互离三次](reconnect/threecell.md)及[改接两根近端](replica/retreat.md)，排除[指定参考臂的外逃](replica/escape.md)。在该处条件下有 $B_4(h_r,h_t,h_s^2)/\sigma_r\le M_3(r,t)q_{ts}+o(1)$。 [一根空轴的指定接法](reconnect/emptyaxis.md)在读出其余所有轴以后仍可作密度停止。[实轴双前缀](replica/seampath.md)保留同侧闭合项，得到[单根外腿的相对替换](reconnect/returnmark.md)。[四分量的两枚外腿](replica/fourcolor.md)在所列三尺度及相合条件下可同时取等。
 
-在同样的三尺度条件下，[只给一根轴的平方](replica/squaredaxis.md)可先作两端密度比较。三分量的[双弱端二阶界](replica/crossweak.md)与[同一小胞](reconnect/duo.md)给出[一根真实横轴的预测](replica/oneaxis.md)。改用[只扣两前缀的振幅](reconnect/virtual.md)，再在[符号二次式的下尾](reconnect/clip.md)取事件，得到与四分量相同的 $B_4(h_r,h_t,h_s^2)/\sigma_r=M_3(r,t)q_{ts}+o(1)$。另有[真三荷的相对传递](radiallaw/ratio.md)，容许 $c_s/c_r\to0$。 [留一近端的三次方律](reconnect/cubicratio.md)可在[最远端两次放大](reconnect/twopole.md)后给出零比下的相对式，并可保留[两个不同的内窗](reconnect/thirdwindow.md)。[直接系数的偏离](radiallaw/deviation.md)要求各中间档都仍有一项混合响应。
+在同样的三尺度条件下，[只给一根轴的平方](replica/squaredaxis.md)可先作两端密度比较。三分量的[双弱端二阶界](replica/crossweak.md)与[同一小胞](reconnect/duo.md)给出[一根真实横轴的预测](replica/oneaxis.md)。改用[只扣两前缀的振幅](reconnect/virtual.md)，再在[符号二次式的下尾](reconnect/clip.md)取事件，得到与四分量相同的 $B_4(h_r,h_t,h_s^2)/\sigma_r=M_3(r,t)q_{ts}+o(1)$。另有[真三荷的相对传递](radiallaw/ratio.md)，容许 $c_s/c_r\to0$。 [留一近端的三次方律](reconnect/cubicratio.md)可在[最远端两次放大](reconnect/twopole.md)后给出零比下的相对式，并可保留[两个不同的内窗](reconnect/thirdwindow.md)。[直接系数的偏离](radiallaw/deviation.md)要求各中间档都仍有一项混合响应。在三、四分量上也有[三条同号臂出远盒后的内窗磁矩](radiallaw/prefix.md)。
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
@@ -206,7 +206,7 @@
 
 [回到真实单层](rigidity/README.md)用四个分离的线性磁窗在同一格点平面上检出非高斯性，同样有正下对数密度。有限片自旋对体窗的条件预测也有严格四阶亏损。若改用单层自身的方差单位检验一个线性窗，可能出现独立的短程白噪声。该文区分其在联合极限中的各种比例，尚未排除白噪声占满方差。
 
-**一般有限分量的零场路径。** 设所有磁标度子列均高斯，$N\ge3$。[拼接](unmarked/extra/join.md)及[末图磁场集中](saturation/center.md)消去了固定实场与零场之间的路径总变差。因此，[宽纪录上的零场时钟](saturation/zero.md)已有全部空间占用和切口两侧的参考公式。在可积二荷纪录的牛顿平台上得到零场的整条布朗轨迹，真实越面取等。允许事先给定任意固定条宏观桥，误差按绝对值积分。不要求纯二荷余核为零。下文关于固定端窗的时间势缺口描述保留了各条路线出现时的条件。眼下仍须处理弱外腿的相对检验和时间上增长指数二。
+**一般有限分量的零场路径。** 设所有磁标度子列均高斯，$N\ge3$。[拼接](unmarked/extra/join.md)及[末图磁场集中](saturation/center.md)消去了固定实场与零场之间的路径总变差。因此，[宽纪录上的零场时钟](saturation/zero.md)已有全部空间占用和切口两侧的参考公式。在可积二荷纪录的牛顿平台上得到零场的整条布朗轨迹，真实越面取等。允许事先给定任意固定条宏观桥，误差按绝对值积分。不要求纯二荷余核为零。下文关于固定端窗的时间势缺口描述保留了各条路线出现时的条件。眼下仍须处理弱外腿的相对检验和时间上增长指数二。还可用到达时间的下尾排除[宽纪录上的线性时间](replica/speedlimit.md)，即 $R^2 b_R\to\infty$。
 
 [分量数增大时的总变差](component/gram.md)在任意零场有限铁磁图上比较一批固定磁窗和相应的同协方差高斯表。[临界方差单位](component/field.md)下，保留固定多个分量和测试，误差是 $O(1/N)$，分量数与尺度可以按任意相对速度发散。每个共同场聚点都是高斯的，协方差在一般速度下未确定。单窗四点亏损乘 $N+2$ 后，恰等于二减去归一向量长度平方的方差乘 $N$。
 
@@ -1106,7 +1106,7 @@ $$
 
 [改以两张正交面](skew/wedge.md)作反射后，只须控制楔形区域的一份条件信息。还可允许[由较早报告挑出的稀疏位置](skew/early.md)，必要的放大只能发生在最后一段张面内。
 
-各目标[在所有档共用一条切线](cascade/tangent.md)，所以可把斜率限制到任一正测度的小斜率集。由[斜格面的 Markov 性](cascade/markov.md)，只须让[三个方向的转移](cascade/ritt.md)满足 Ritt 估计。这里尚未证明后一个算子条件。 允许取固定子格时，[远距离不能接近完全反号](positive/oscillation.md)就能推出所需的算子估计，仍需证明反号间隙。
+各目标[在所有档共用一条切线](cascade/tangent.md)，所以可把斜率限制到任一正测度的小斜率集。由[斜格面的 Markov 性](cascade/markov.md)，只须让[三个方向的转移](cascade/ritt.md)满足 Ritt 估计。这里尚未证明后一个算子条件。 允许取固定子格时，[远距离不能接近完全反号](positive/oscillation.md)就能推出所需的算子估计，仍需证明反号间隙。对于直径固定的局部函数之和，[矩阵谱](reconnect/frequency.md)已能排除[近反号](reconnect/oblique.md)，并有[任意外域上的线性预测界](reconnect/localword.md)。
 
 另一种办法先作[两个坐标反射](cascade/leakage.md)，再用[两份原图](cascade/double.md)，只检验[分离报告间的散度](cascade/band.md)。进一步用[稀疏格盒填充](cascade/packing.md)与[三轴逐级反射](cascade/fold.md)，可将三、四分量的快纪录问题降至[一座格盒的局部信息条件](cascade/cube.md)。只需盒内固定剂量的振幅报告与固定比例外壳真自旋的联合律，相对于某份乘积参考律的正对数密度有某个 $p>6$ 的一致矩界。此条件仍待证明。
 
