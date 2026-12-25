@@ -11,6 +11,8 @@
 
 [只沿一条坐标轴](work/range/line.md)已可保持任意固定内部投影，包括各向同性。$\beta\in\mathcal D_N$ 时，线上平移不变的几何核或沿线的周期有限程图，在 $R\ge C t^{-5/3}\log(2/t)$ 均给 $m_R\ge c t^{5/6}$。相反，$\beta\notin\mathcal D_N$ 时，[任意复矩阵键](work/anisotropy/matrix.md)与复场在统一小行和范围内仍有无零性。另见[联合复邻域](work/disorder/analytic.md)、[逐根速度](work/disorder/velocity.md)、[局部变动](work/disorder/local.md)、[两张荷源表](work/disorder/profile.md)及[非均匀变温的算子界](work/disorder/operator.md)。
 
+[稀疏点集增键](work/contraction/mask.md)允许任意固定有限 $N$，保留各向同性和严格有限程。在 $\beta\in\mathcal D_N$，令 $R=q^3$、$q$ 为大奇数，每 $R$ 个点只选一个活动点。每个活动点增加总强度 $C R^{-1/8}$ 的邻块键，有同一块平移不变态，活动点和全点的两种平均磁化均至少 $c R^{-15/16}$。尚未缩回最近邻。
+
 **弱易轴判别。** 对 $N=2,3$ 得到
 
 $$
