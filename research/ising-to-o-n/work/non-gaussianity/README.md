@@ -110,7 +110,7 @@
 
 在三分量原图的磁块极限中，[给定若干块后的高斯混合](arrival/mixture.md)有[逐点的吸收上界](arrival/taboo.md)。[再给出未接入的桥](skew/probe.md)，得到确定的条件高斯协方差和[相应预解式的上界](skew/killed.md)。[所有真实轴同时保留](skew/nest.md)允许在任意固定有限 $N$ 的删桥平均极限上使用。三分量还有[保留旧接入标记后的布朗实验](plateau/witness.md)。在[隐去越来越多条普通桥](arrival/blind.md)时，可以给出其余所有轴的实际格点坐标。
 
-原图上的[磁块支撑](skew/support.md)和[普通桥的接入](plateau/locality.md)可用布朗命中来检验。[删桥后的支撑](plateau/rooted.md)和[新桥每段的本地磁质量](skew/local.md)给出[支撑外的精确狄利克雷核](skew/exterior.md)，适用于任意固定有限 $N\ge3$ 的全空间删桥平均极限，以及三分量的原图单轴。匿名桥还允许识别[端点经验测度的条件中心及涨落](arrival/cloud.md)。
+原图上的[磁块支撑](skew/support.md)和[普通桥的接入](plateau/locality.md)可用布朗命中来检验。[删桥后的支撑](plateau/rooted.md)和[新桥每段的本地磁质量](skew/local.md)给出[支撑外的精确狄利克雷核](skew/exterior.md)，适用于任意固定有限 $N\ge3$ 的全空间删桥平均极限，以及三分量的原图单轴。匿名桥还允许识别[端点经验测度的条件中心及涨落](arrival/cloud.md)。[每个支撑点的球质量](skew/dimension.md)给出维数 $5/2$，[闭支撑唯一确定块上的测度](skew/shape.md)。[公布所有接入选中块的桥](arrival/censor.md)后，无须再对桥数取平均。
 
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
@@ -786,7 +786,7 @@ $$
 
 [从两个实场亲和度到任意指定配对](arrival/linear.md)，全普通端的指定配对质量与相应二点积的误差至多为 $C_k d$。保留一枚任意弱端时，上界为该端普通响应乘 $C_k\sqrt d$。这里 $d$ 是共同大窗在方差单位下的四阶亏损。
 
-仅用级间极限配对和实稳定性不能迫使二荷完整传递。[实稳定的多级乘子](reconnect/layers.md)允许每个间隙中二荷独立衰减，并可用[一列有限铁磁球面图](reconnect/chain.md)实现，同时匹配[可见层内的牛顿核与多色高斯场](reconnect/newton.md)。这些图没有三维齐次格点几何。
+仅用级间极限配对和实稳定性不能迫使二荷完整传递。[实稳定的多级乘子](reconnect/layers.md)允许每个间隙中二荷独立衰减，并可用[一列有限铁磁球面图](reconnect/chain.md)实现，同时匹配[可见层内的牛顿核与多色高斯场](reconnect/newton.md)。这些图没有三维齐次格点几何。更一般的[分支图列](reconnect/tree.md)允许保留任意一张预先指定的对称镜面和任意正反方向的首项。
 
 用[有号背景的局部传递](arrival/propagate.md)，可对[两组固定格移的同号点](arrival/bundle.md)给出相同的单线公式。由此[一根远腿和两枚错位切口](arrival/offset.md)有两壳间距再趋大时的二阶公式。
 
