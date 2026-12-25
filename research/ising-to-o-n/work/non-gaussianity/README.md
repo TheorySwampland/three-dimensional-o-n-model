@@ -102,7 +102,7 @@
 
 [在中间态按原耦合开边](arrival/attachment.md)可夹在削弱表与原有的同块条件表之间，其[平方和](arrival/physical.md)只取得相应的一段时间。[局部重抽](arrival/discount.md)给出严格比例，[耗尽步列的时间](arrival/exposure.md)和[单块分散](arrival/row.md)将其提升为[逐样本限制](arrival/strict.md)。磁极点上[每个符号至多有一枚大块](plateau/seed.md)。在共同底层放回[多枚长圈](arrival/union.md)，各自吸收的块可以按并集耦合。按磁质量计，[接入的段数](arrival/segment.md)的生成函数为 $1-\sqrt{1-z}$。
 
-磁极点切开以后，[单段投影](arrival/first.md)给出真实布朗占用，[两段投影](arrival/second.md)给出相交局部时。后者还有[异色版本](plateau/walsh.md)和[单段附近的排除](plateau/solo.md)。[不交分色仍留下的自由度](plateau/blind.md)说明还需用到底表，[给定其它轴后的接入](plateau/raise.md)有同时单调性。
+磁极点切开以后，[单段投影](arrival/first.md)给出真实布朗占用，[两段投影](arrival/second.md)给出相交局部时。后者还有[异色版本](plateau/walsh.md)和[单段附近的排除](plateau/solo.md)。[不交分色仍留下的自由度](plateau/blind.md)说明还需用到底表，[给定其它轴后的接入](plateau/raise.md)有同时单调性。共同使用一条普通桥作两色接入时，[真实同点交量](plateau/echo.md)在[轨迹的每个邻域](plateau/revisit.md)都无穷，三分量可直接用一桥原图，其余在多探针余图上使用。
 
 [按交量抽取的秩跨度](skew/rank.md)严格超过平方根尺度。利用[布朗割点与格盒重访](skew/arc.md)，[截点随秩几乎处处本质连续](skew/range.md)。[活跃区间](skew/span.md)把同一位置的占用限制到唯一的一段秩，且[其间不变的交量](skew/interval.md)正是两份占用的共同部分。在[削弱块的各类符号](skew/sheet.md)下，两枚秩均落在活跃区间端点。
 
@@ -110,7 +110,7 @@
 
 在三分量原图的磁块极限中，[给定若干块后的高斯混合](arrival/mixture.md)有[逐点的吸收上界](arrival/taboo.md)。[再给出未接入的桥](skew/probe.md)，得到确定的条件高斯协方差和[相应预解式的上界](skew/killed.md)。[所有真实轴同时保留](skew/nest.md)允许在任意固定有限 $N$ 的删桥平均极限上使用。三分量还有[保留旧接入标记后的布朗实验](plateau/witness.md)。在[隐去越来越多条普通桥](arrival/blind.md)时，可以给出其余所有轴的实际格点坐标。
 
-原图上的[磁块支撑](skew/support.md)和[普通桥的接入](plateau/locality.md)可用布朗命中来检验。[删桥后的支撑](plateau/rooted.md)和[新桥每段的本地磁质量](skew/local.md)给出[支撑外的精确狄利克雷核](skew/exterior.md)，适用于任意固定有限 $N\ge3$ 的全空间删桥平均极限，以及三分量的原图单轴。匿名桥还允许识别[端点经验测度的条件中心及涨落](arrival/cloud.md)。[每个支撑点的球质量](skew/dimension.md)给出维数 $5/2$，[闭支撑唯一确定块上的测度](skew/shape.md)。[公布所有接入选中块的桥](arrival/censor.md)后，无须再对桥数取平均。对[扣量前后的稀疏符号](cascade/signentropy.md)，需有[熵与磁平方的发散协方差](cascade/entropycharge.md)。
+原图上的[磁块支撑](skew/support.md)和[普通桥的接入](plateau/locality.md)可用布朗命中来检验。[删桥后的支撑](plateau/rooted.md)和[新桥每段的本地磁质量](skew/local.md)给出[支撑外的精确狄利克雷核](skew/exterior.md)，适用于任意固定有限 $N\ge3$ 的全空间删桥平均极限，以及三分量的原图单轴。匿名桥还允许识别[端点经验测度的条件中心及涨落](arrival/cloud.md)。[每个支撑点的球质量](skew/dimension.md)给出维数 $5/2$，[闭支撑唯一确定块上的测度](skew/shape.md)。[公布所有接入选中块的桥](arrival/censor.md)后，无须再对桥数取平均。对[扣量前后的稀疏符号](cascade/signentropy.md)，需有[熵与磁平方的发散协方差](cascade/entropycharge.md)。[沿连通小盒读稀疏符号](cascade/scan.md)后，双向熵下界对抽签参数为线性。
 
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
