@@ -52,6 +52,13 @@ $$
 
 ## 一次合并两项输入
 
+在反演保持的固定球 $D=B(5e_1/4,3/4)$ 内，任取对候选维数 $\delta$ 加权反演不变的光滑非负紧支双窗 $A_0$。给所有同球内充分小的光滑非负加窗 $B$，记 $C=A_0+B$，$C^{I,\delta}(x)=|x|^{2\delta-6} C(x/|x|^2)$。只比较
+$$
+       \lim_{\ell,\ell'\downarrow0}
+              [\lambda_{\ell,1}(C)-\lambda_{\ell',1}(C^{I,\delta})]_+=0 .
+$$
+由[单球内的首根判据](pole/ball.md)这等价于四项结论且 $\Delta=\delta$。证明用[根簇共振](pole/resonance.md)和[将增量从小球延拓到半空间](pole/bounded.md)。两个格距独立变化，固定同一格距比较不在该结论内。
+
 固定候选维数 $0<\delta<3/2$，把球面源乘 $W_\delta$。用 $\Lambda_\ell(a)$ 记双源 $a$ 在格距 $\ell$ 的首参数，$J$ 是球面第四坐标反号。对[明确给出的确定序列](kelvin/curve.md#确定曲线) $a_n$，只需
 $$
        \limsup_{\ell,\ell'\downarrow0}
@@ -64,6 +71,11 @@ $$
 
 ## 可以替换反演输入的方法
 
+* 在已有尺度律的场上，记 $K$ 为单位球外到球内的条件期望，$Q(u,v)=\langle u,|K|v\rangle$。取球外任一固定小开球中的实磁多项式，点号表无穷小伸缩。有
+$$
+       |Q(u,\dot v)-Q(\dot u,v)|\le C\sqrt{Q(u,u)Q(v,v)}
+$$
+即得共形，反向共形时可取 $C=0$。用[绝对值与反射内积](coboundary/polar.md)及[分数预测的小球生成](fractional.md)。测量时可取递增有限磁矩表，用交叉矩阵的右绝对值计算，先固定表取格距极限。
 * [固定球外小窗的预测](prediction.md)只要求一个最小二乘型在伸缩下的一阶反对称部分有界。另有[逐阶有限矩阵](mirror/gram.md)和[原格球谐判据](surface/lattice.md)，均无需真场开环带分隔。
 
 * [变形观测](separated/laplace.md)沿用 Ising II 的局部相似换元和镜奇抵消，在整个 $1/2<\Delta<1$ 内以每格一枚平滑窗加二维噪声代替原始白噪声。只需[真开环带分隔和宽隙偶转移紧性](mirror/transfer.md)加[固定比例单环的定性收缩](screen/laplace.md)。后一个条件用错配填格的真实输入分布，与[只在匹配模型下的条件总变差](screen/variation.md)有区别。两项先验等价于[两个等概率事件的比较](shell.md)，也可和单环比较一起从[有限格点检验](bridge.md)取得，由同一假设还得非零应力和[含固定应力点的 Ward 恒等式](stress/contact.md)。
