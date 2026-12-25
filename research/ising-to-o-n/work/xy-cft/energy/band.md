@@ -59,3 +59,53 @@ $$
  \left[(\partial_u+x\partial_x)E_u(x)\right]_{x=e^{u-b_1}}du
 $$
 直接在带辅助空间的算子上估计，积分中左、右分别为谱投影和中间乘子，二者之间为 $W$。另一种次序左右对换。由此得 (2)。取极小时刻的导数也用同一论证。取 Gevrey 截断还可沿[伸缩指数估计](../../ising-iii/band.md#任意严格小于一的伸缩指数)以 $C\exp(-c'n^\nu)$ 替换，$\nu$ 为任意预定的 $(0,1)$ 内常数。
+
+## 只在输入端限制能量的实现
+
+固定 $0<\alpha<1$，取实偶 $\chi\in C_c^\infty(-1,1)$，在零点附近为一。写 $\chi(u)=\int k(v)e^{iuv}\,dv$，$k_n(s)=n^{-\alpha}k(s/n^\alpha)$。令
+$$
+ X_0=\int k_n(s)e^{i(t+s)H} W e^{-i(t+s)H}\,ds,\qquad |t|\le cn/2.
+$$
+存在固定 $\lambda>0$，与下式中的精度无关。对任意固定 $M>\|k\|_1$，有只支在 $S$ 的算子 $Z$，$\|Z\|\le M$，使得
+$$
+ \boxed{\quad \|(Z-X_0)P_\lambda\|
+              +\|(Z^*-X_0^*)P_\lambda\|=O_j(n^{-j})
+                 \quad(j\ge1). \quad}                                \tag{3}
+$$
+对任给 $\epsilon>0$ 可以预取 $\chi$ 使 $M\le1+\epsilon$。取实偶光滑小支函数的归一自相关 $\chi_0$，其 Fourier 反变换非负，积分为一。用 $\eta(u/r)(1-\chi_0(u))$ 修正在零点附近的值，$\eta$ 为恒一于原点邻域的实偶光滑紧支窗。按 $u=rv$ 缩放后，修正项至二阶导数均为 $O(r^2)$，故 Fourier 反变换的 $L^1$ 范数亦为 $O(r^2)$。若 $W$ 自伴，可取 $Z$ 自伴。
+
+**证明。** 令 $X=X_0/M$。它和伴随只转移至多 $n^{-\alpha}$ 的原始能量，因为矩阵元的乘子含 $\chi(n^\alpha(a-b_1))$。对 $P_\Lambda$ 输入或输出，$H$ 换成 $D_0$ 后积分不变。故 (2) 与 $\int_{|s|>cn/2}|k_n(s)|ds=O_j(n^{-j})$ 给 $X,X^*$ 的双端压缩交换，保留原来的辅助维数。把 $X$ 嵌入酉
+$$
+ U=\begin{pmatrix}
+ X &(1-XX^*)^{1/2}\\
+ (1-X^*X)^{1/2}&-X^*
+ \end{pmatrix}
+$$
+的左上角，新增二元标号置于内侧。两根号均可按幂展开，因 $\|X\|$ 严格小于一，截至总字长 $\lfloor\Lambda n^\alpha/8\rfloor$ 后的误差为 $O_j(n^{-j})$，系数绝对和一致有界。由此对于 $v\le\Lambda/2$，
+$$
+            \|(1-P_{v+\Lambda/8})U^{\pm1}P_v\|=O_j(n^{-j}).
+$$
+并且把 $U^*YU-Y$ 写成 $U^*[Y,U]$，展开乘积交换子，每个剩余的 $X$ 或 $X^*$ 都只将左右外投影扩张 $n^{-\alpha}$，任意一个 $[Y,X]$ 或 $[Y,X^*]$ 两端因而均在 $P_\Lambda$ 中。故
+$$
+ \|(P_v\otimes I)(U^*YU-Y)(P_v\otimes I)\|=O_j(n^{-j})                 \tag{4}
+$$
+仍允许原辅助维数。此处未对 $Y$ 加任何能量转移限制。
+
+取固定 $v>0$ 比 $\Lambda/4,\delta/2$ 小。在有限周期横截面，
+$$
+         2\operatorname{rank} P_v\le 2e^{nv}\operatorname{Tr}A^n
+                               \le e^{\delta n}
+$$
+对大 $n$ 成立。任意 $P_v\otimes I_2$ 内的密度矩阵均可用 (4) 的外部辅助标号纯化。原纯化与经 $U$ 变换后的纯化在外部连同辅助标号上的约化之迹范数差为 $O_j(n^{-j})$。按[纯化重叠](../action/recovery.md#同时搬动一组向量)，有内侧收缩 $C$ 使 $\operatorname{Re}\operatorname{Tr}(\sigma U^*C)\ge1-O_j(n^{-j})$，其中 $\sigma$ 是所取输入密度矩阵。对 $C$ 的单位球和 $\sigma$ 的有限维紧凸集作双线性极小极大交换，得一份同时适合所有输入的 $C$。具体地，将内侧收缩在输入子空间上给出的 $\operatorname{Re}(U^*C)$ 压缩成厄米矩阵，其集合为紧凸集，紧性用弱算子拓扑。若该集合与 $(1-\varepsilon)I$ 加正锥不交，则分离泛函是某个正矩阵，可归一成 $\sigma$，矛盾。因而
+$$
+                        \|(C-U)P_v\|=O_j(n^{-j}).
+$$
+所选 $C$ 可按最大化最小本征值一次选定。要控制伴随，将上面字长阈值改取 $\lfloor v n^\alpha/4\rfloor$，则 $\|(1-P_v)U^*P_{v/2}\|=O_j(n^{-j})$。对单位向量 $\xi\in P_{v/2}$，
+$$
+ \|(C^*-U^*)\xi\|^2
+ \le 2\operatorname{Re}\langle \xi,(U-C)U^*\xi\rangle
+ =O_j(n^{-j}).
+$$
+取 $\lambda=v/2$，$Z=MC_{11}$ 即证。
+
+(3) 保留所有固定物理能带间的真实时间矩阵元，因为在原始宽度 $O(1/n)$ 内滤波恒为一。这里得到的是单条带的实现，未从两份互相垂直的实现直接推出交集的实现。有限周期横截面的宽度仍与传播距离成固定比例。
