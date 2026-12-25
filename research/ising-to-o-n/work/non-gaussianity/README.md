@@ -112,7 +112,7 @@
 
 原图上的[磁块支撑](skew/support.md)和[普通桥的接入](plateau/locality.md)可用布朗命中来检验。[删桥后的支撑](plateau/rooted.md)和[新桥每段的本地磁质量](skew/local.md)给出[支撑外的精确狄利克雷核](skew/exterior.md)，适用于任意固定有限 $N\ge3$ 的全空间删桥平均极限，以及三分量的原图单轴。匿名桥还允许识别[端点经验测度的条件中心及涨落](arrival/cloud.md)。[每个支撑点的球质量](skew/dimension.md)给出维数 $5/2$，[闭支撑唯一确定块上的测度](skew/shape.md)。[公布所有接入选中块的桥](arrival/censor.md)后，无须再对桥数取平均。对[扣量前后的稀疏符号](cascade/signentropy.md)，需有[熵与磁平方的发散协方差](cascade/entropycharge.md)。[沿连通小盒读稀疏符号](cascade/scan.md)后，双向熵下界对抽签参数为线性。给定[若干真空圈](skew/soup.md)后的余表仍有[支撑外的布朗圈汤](skew/loop.md)；[同块两端的取样](arrival/graft.md)等价于用一条独立布朗桥合并撞到的磁块。[高斯符号观测](cascade/gaussian.md)也有同样的检验。只给一根轴的绝对值，[体积比例趋零的选区](cascade/mask.md)仍承载其余轴的磁场。
 
-在相同的圈表耦合中，[块内圈的补偿占用](skew/inside.md)由块支撑确定。结合 Cai–Ding 定理，得到各处都要[额外合并无穷多个直接相交簇](skew/glue.md)。这种合并同样出现在度量图高斯场，尚未排除。
+在相同的圈表耦合中，[块内圈的补偿占用](skew/inside.md)由块支撑确定。结合 Cai–Ding 定理，得到各处都要[额外合并无穷多个直接相交簇](skew/glue.md)。这种合并同样出现在度量图高斯场，尚未排除。给定[有限批布朗桥](arrival/fusion.md)，两条轨迹若相交，已会有一枚原磁块同时碰到两者。另有[沿已知桥的稀疏符号检验](plateau/signal.md)，该检验在放回桥时保留桥上的强制开边。
 
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
@@ -136,7 +136,7 @@
 
 [近胞二次](reconnect/cell.md)与[条件角图的接触预测](reconnect/angular.md)，配合[互离三次](reconnect/threecell.md)及[改接两根近端](replica/retreat.md)，排除[指定参考臂的外逃](replica/escape.md)。在该处条件下有 $B_4(h_r,h_t,h_s^2)/\sigma_r\le M_3(r,t)q_{ts}+o(1)$。 [一根空轴的指定接法](reconnect/emptyaxis.md)在读出其余所有轴以后仍可作密度停止。[实轴双前缀](replica/seampath.md)保留同侧闭合项，得到[单根外腿的相对替换](reconnect/returnmark.md)。[四分量的两枚外腿](replica/fourcolor.md)在所列三尺度及相合条件下可同时取等。
 
-在同样的三尺度条件下，[只给一根轴的平方](replica/squaredaxis.md)可先作两端密度比较。三分量的[双弱端二阶界](replica/crossweak.md)与[同一小胞](reconnect/duo.md)给出[一根真实横轴的预测](replica/oneaxis.md)。改用[只扣两前缀的振幅](reconnect/virtual.md)，再在[符号二次式的下尾](reconnect/clip.md)取事件，得到与四分量相同的 $B_4(h_r,h_t,h_s^2)/\sigma_r=M_3(r,t)q_{ts}+o(1)$。另有[真三荷的相对传递](radiallaw/ratio.md)，容许 $c_s/c_r\to0$。 [留一近端的三次方律](reconnect/cubicratio.md)可在[最远端两次放大](reconnect/twopole.md)后给出零比下的相对式，并可保留[两个不同的内窗](reconnect/thirdwindow.md)。[直接系数的偏离](radiallaw/deviation.md)要求各中间档都仍有一项混合响应。在三、四分量上也有[三条同号臂出远盒后的内窗磁矩](radiallaw/prefix.md)。
+在同样的三尺度条件下，[只给一根轴的平方](replica/squaredaxis.md)可先作两端密度比较。三分量的[双弱端二阶界](replica/crossweak.md)与[同一小胞](reconnect/duo.md)给出[一根真实横轴的预测](replica/oneaxis.md)。改用[只扣两前缀的振幅](reconnect/virtual.md)，再在[符号二次式的下尾](reconnect/clip.md)取事件，得到与四分量相同的 $B_4(h_r,h_t,h_s^2)/\sigma_r=M_3(r,t)q_{ts}+o(1)$。另有[真三荷的相对传递](radiallaw/ratio.md)，容许 $c_s/c_r\to0$。 [留一近端的三次方律](reconnect/cubicratio.md)可在[最远端两次放大](reconnect/twopole.md)后给出零比下的相对式，并可保留[两个不同的内窗](reconnect/thirdwindow.md)。[直接系数的偏离](radiallaw/deviation.md)要求各中间档都仍有一项混合响应。在三、四分量上也有[三条同号臂出远盒后的内窗磁矩](radiallaw/prefix.md)。其[后段返回占时](radiallaw/return.md)在指定的归一化下也趋零。
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
@@ -1148,7 +1148,7 @@ $$
 
 只扣除前三阶累积量的递进可用于[同时报告](positive/transport.md)和[逐面报告](positive/phase.md)，还可[按标签间隙调整最高阶](positive/ladder.md)并[撤去一枚活动指标](positive/seam.md)。[按深度取细格](slow/stratum.md)、[三阶校正](slow/third.md)与[有号的时段截断](slow/triangle.md)处理相应的矩阵条件。[镜像分量分开计数](slow/doublet.md)使单层的细格费用降到 $j^{j/4}$，另有[允许一枚未投影的槽](slow/stitch.md)的终止界。仍需处理多层与混合粗细位置。
 
-对[镜像中的标量外推](positive/polynomial.md)配[共同平移校正](slow/exchange.md)和[频带限制](slow/subspace.md)，可做粗细标签混用。将[筛选](positive/prune.md)保留到真面，[回到原空间](slow/fold.md)，再取[一个法向标记](slow/translate.md)，得到[有间隙时的终止界](slow/junction.md)。[在整条轨迹上条件化](positive/change.md)会给创新增加一项，尚待处理。[适应地删除样本](positive/dominance.md)时还可使用只在未来槽上成立的矩阵序。另有[按时间区间分开的四次和](positive/pinch.md)及[给矩阵的一侧添加低阶张量](positive/creation.md)的界。利用[递减的筛选权](positive/companion.md)可作双侧校正，另有[一侧在空带的矩阵估计](slow/far.md)。[双侧的矩阵递进](positive/controller.md)将[低阶插入](positive/insert.md)与[有空带时的一侧支配](slow/cap.md)分开。另有[远离已知真面的起点](slow/start.md)估计。
+对[镜像中的标量外推](positive/polynomial.md)配[共同平移校正](slow/exchange.md)和[频带限制](slow/subspace.md)，可做粗细标签混用。将[筛选](positive/prune.md)保留到真面，[回到原空间](slow/fold.md)，再取[一个法向标记](slow/translate.md)，得到[有间隙时的终止界](slow/junction.md)。[在整条轨迹上条件化](positive/change.md)会给创新增加一项，尚待处理。[适应地删除样本](positive/dominance.md)时还可使用只在未来槽上成立的矩阵序。另有[按时间区间分开的四次和](positive/pinch.md)及[给矩阵的一侧添加低阶张量](positive/creation.md)的界。利用[递减的筛选权](positive/companion.md)可作双侧校正，另有[一侧在空带的矩阵估计](slow/far.md)。[双侧的矩阵递进](positive/controller.md)将[低阶插入](positive/insert.md)与[有空带时的一侧支配](slow/cap.md)分开。另有[远离已知真面的起点](slow/start.md)估计。[单份与双份同时停止](positive/single.md)得到带较宽初始空带的薄层估计。
 
 [八份同值钉扎](cascade/pin.md)给出有限周期的另一项充分条件。还可以只读[一份弱振幅报告](cascade/diagonal.md)，要求同一实参下镜像两盒报告密度的平方根积分在某个固定小剂量上有界，允许明确的几何损失。由[振幅累积量的生成树界](cascade/tree.md)可估计[任意固定阶 Appell 多项式的预测](cascade/appell.md)和[对角积分的全部固定阶起点导数](cascade/graph.md)。从零到正剂量的一致控制仍缺。
 
