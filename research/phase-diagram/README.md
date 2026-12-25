@@ -130,7 +130,11 @@ $$
 $$
 对 $1\ll |a|\le N^{1-\eta}$ 且 $0<\epsilon<\eta/6$，此区域的和为 $(4\pi\beta/N+o(1))|a|$。在 $|\beta-NG_0+\sigma|\le N^{-2/5}$，[移动位置](work/large/mobile.md)与[更宽的近端正号](work/large/extra.md)将 $|a|\ge N^{1-\gamma/100}$ 的正号半径提高到 $N^{1+\gamma/5}$，其中 $\gamma=10^{-12}$，可和时另要求 $g(a)\ge N^{-14}$ 或文中的指数长度条件。尚缺外部的符号和大小。
 
-**周期盒的变温。** [真实平均矩阵上的方差](work/large/variance.md)和[零频响应](work/large/zero.md)在 $N\ge C L^3$ 时给出 $\chi_L$ 在整个温区的逐键严格正响应。[分成两组的累积量](work/large/bipartition.md)和[水平穿越](work/large/level.md)将齐次变温的结论推至 $N\ge C_a L^2$ 且 $aL^2\le\chi_L\le c_a N$，其中 $a>0$ 任给，$c_a>0$ 充分小。此范围内介于 $1,L^3$ 的水平都只从下往上穿过一次。当 $\chi_L\asymp L^2$ 且 $N\ge C L^2$，有[任意单边响应](work/large/periodic.md) $\partial_{ij}\chi_L\asymp (1+|i-j|)/N$，$i\ne j$。固定 $N$ 后的极限仍开放。
+**周期盒的变温。** [真实平均矩阵上的方差](work/large/variance.md)和[零频响应](work/large/zero.md)在 $N\ge C L^3$ 时给出 $\chi_L$ 在整个温区的逐键严格正响应。[分组累积量](work/large/bipartition.md)、[水平穿越](work/large/level.md)和[较低水平](work/large/periodic.md)先推至边长平方附近的分量数。对充分大的 $L,N$，若 $L$ 为偶数，$L\le N^{1+10^{-6}}$，则任给 $A\ge1$，在 $A^{-1}L^2\le\chi_L\le A L^2$ 有
+$$
+        \partial_{ij}\chi_L\asymp_A (1+|i-j|)/N>0\quad(i\ne j).
+$$
+[这个范围内的每个水平](work/large/over.md)均只从下往上命中一次。[过渡曲线](work/large/profile.md)还给出磁化率、温度斜率与磁化平方的极限分布。推导先用[常数模探针](work/large/torus.md)、[移动插入](work/large/recenter.md)与[校准](work/large/calibrate.md)达到[线性乘对数幂](work/large/linear.md)。再用[三标签主项](work/large/wide.md)、[远端比较](work/large/compare.md)、[固定两端](work/large/sweep.md)和[误差的变化](work/large/slope.md)。这里还不能固定 $N$ 后放大 $L$。
 
 **任意边界。** 固定 $|\beta-NG_0|\le C_0$，包括所有候选阈值。写 $M_N=\sqrt N/\log^4(2N)$，$r=\min(R,M_N)$。[拼合小盒](work/large/patch.md)及[连续格林核唯一性](work/large/liouville.md)给半径 $R$ 盒中[任意外自旋的内点估计](work/large/limit.md)，
 $$
