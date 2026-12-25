@@ -1110,6 +1110,8 @@ $$
 
 给定前侧历史后，[一枚高频标签](positive/frequency.md)或[多枚高频标签](slow/multiband.md)可逐个取得频率衰减，据此能用[低一次的方向矩](slow/spectral.md)预估下一次。在[间隙足够宽](positive/remote.md)时得到初始累积量的控制。
 
+[附加一次粗格读数](slow/information.md)给出最高阶创新的时间积分上界。所需的 Appell 二阶矩可用[多副本重排](positive/shuffle.md)及[逐次抽出低阶项](slow/greedy.md)得到，前提是有低次条件及[粗格上的交叠估计](positive/coarse.md)。仍需接合更细格胞。
+
 [八份同值钉扎](cascade/pin.md)给出有限周期的另一项充分条件。还可以只读[一份弱振幅报告](cascade/diagonal.md)，要求同一实参下镜像两盒报告密度的平方根积分在某个固定小剂量上有界，允许明确的几何损失。由[振幅累积量的生成树界](cascade/tree.md)可估计[任意固定阶 Appell 多项式的预测](cascade/appell.md)和[对角积分的全部固定阶起点导数](cascade/graph.md)。从零到正剂量的一致控制仍缺。
 
 在同一热迹假设下，[两座分离格盒](cascade/pair.md)可以相对于适当的两份乘积参考取得二阶密度矩，代价的对数至多是 $C(1+s/d)^2$，$s$ 为边长上界，$d$ 为间隙。
