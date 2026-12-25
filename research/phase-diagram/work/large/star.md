@@ -26,7 +26,7 @@ $$
 $$
 第三行每个端点分开计。$\delta=N-6\beta(1-g(e_1))$。这是[两次求导](response.md#两次求导)的全阶写法。先在有限环面加入 $\sum t_e N C_e$，[局部方程](../../../ising-to-o-n/work/phase-diagram/leg.md#二允许插入长边的局部方程)右端除接触边项外为
 $$
- \mathbf1_{x=y}+\frac{1-N+6\beta-\beta\sum_{l\sim x}g_t(x,l)}N
+ (1-1/N)\mathbf1_{x=y}+\frac{1-N+6\beta-\beta\sum_{l\sim x}g_t(x,l)}N
                   g_t(x,y)-\frac1N H_{(x,y),t}(x).
 $$
 每个接触项为 $t_e$ 乘 $g_t(v,y)-g_t(x,v)g_t(x,y)-N^{-1}F_{e,t}(x,y)$。各求一次导数，置 $t=0$，取周期极限，便得 (1)。自环的接触括号恒为零。
