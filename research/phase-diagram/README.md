@@ -58,13 +58,22 @@ $$
 * [条件高矩](work/xy/envelope.md)、[全方向估计](work/xy/direction.md)和[逐根起点](work/xy/root.md)给出 XY 随机角时间图上几乎处处的条件磁化率发散起点等于 $\beta_\chi$，包括所有正阶矩的起点，临界值处的逐图结论尚缺。若有中间温带，则其中几乎每个温度有[单源律与无源律等价](work/xy/equivalent.md)和[条件二点的两端分解](work/xy/factor.md)。另见[正场的有限记录](work/xy/fieldclock.md)、[只用一个中点的障碍](work/fidelity/root.md)及[齐次正场的角差](work/erosion/rotation.md)。
 * 若有 XY 中间温带，在其中几乎每个逆温度，[同一张时间表上的两个极限](work/xy/frozenclock.md)表明以普通量归一后，逐根盒磁化率及给冻结图加场的逐根磁化几乎必然趋于同一严格正的单源密度。[双向相对熵](work/xy/entropy.md)给场下和零场半径记录在至多 $h^\epsilon/(hM(h)^3)$ 条边上的一致总变差收敛，场取二进。另有[普通开迹上的振幅过程](work/erosion/shuttle.md)、[旋转测试](work/erosion/rotate.md)及[两色冻结后的指数差异](work/xy/diamond.md)。
 * [镜面净荷的和差矩阵](work/fidelity/cut.md)为正半定。[正子算子判据](work/fidelity/dominate.md)用能被某一位置反射保持的部分下估一荷能隙的热响应。直接的一侧首达不保持正性，另有[双流首达正核](work/erosion/pairkernel.md)。
+* [普通开迹首先到达镜面](work/fidelity/polar.md)后，交换两份真空恰给和差矩阵的算子绝对值。若有 XY 中间温带，[首先到达斜面](work/fidelity/front.md)后，仅余图真空在未走过的前方边上就须有常数量级的总响应损失。另见[首达前的访问](work/interface/approach.md)、[球冠](work/interface/cap.md)、[删点](work/interface/prune.md)与[独立真空闭迹的代价](work/interface/winding.md)。有关的平面读数有[余图分部积分](work/xy/stein.md)、[双倍移荷](work/xy/corrector.md)、[给定记录的协方差](work/xy/posterior.md)、[加回开迹](work/interface/insert.md)和[中点熵的二阶导数](work/interface/acceleration.md)。
+* [保留二次矩](work/erosion/gain.md)、[相邻大荷](work/erosion/large.md)与[严格球形界](work/erosion/strict.md)在所有有限 $N$ 的零磁化点给最近邻点积严格上界 $1-1/(6G_0)$，$G_0$ 为格点格林核的原点值，另有[热核证明](work/erosion/heat.md)。[整层减弱](work/erosion/grid.md)只需整张割上的响应控制，[匹配边例子](work/erosion/gate.md)说明一般图上的困难。
 * 在 $\beta_c$ 及其以下，[周期稀薄弱区](work/erosion/screen.md)用每个 $R$ 周期中至多 $R^{2-c}$ 个弱化点使 XY 全格自由二点以至少 $a\log R/R$ 的速率指数衰减。弱区内的参数可取趋近 $\beta_\chi$。这也允许 $\beta_\chi=\beta_c$。
 
 **重入。** XY 的有序集已知为一个区间。对一般 $N$ 仍须排除有序分支的有限右端，也不能预设 $\mathcal D_N$ 为区间。
 
 * 任意 $N\ge2$，[沿变场的均值](work/thermal/motion.md)、[平滑频带](work/thermal/packet.md)和[一枚真实近邻能量插入](work/thermal/velocity.md)给出[刚度的温度导数](work/thermal/slope.md)。在有序集内的任意紧区间，$m_*,\rho,m_*^2/\rho$ 均为 $C^{1,\gamma}$，$0<\gamma<2/3$。这仍未限制导数在分支端点附近的符号。
 
-* **分支内的导数。** 对每个有限 $N\ge2$，在任一有序紧区间，[变温微分](work/thermal/derivative.md)给 $m_*\in C^{1,\gamma}$ 和零场体压强 $p\in C^{2,\eta}$，任意 $\gamma<1/4,\eta<2/3$。[能量谱](work/thermal/kernel.md)给出能量协方差 $O_\epsilon(\langle x\rangle^{-4+\epsilon})$，比热等于实际协方差之和。[定向纯态](work/thermal/local.md)的任意固定窗边缘在总变差下连续可微。证明依赖[累积量](work/thermal/cascade.md)，尚缺 $m_*'/m_*$ 临近候选右端的单侧控制。也可考察[终止与继续的差](work/thermal/stop.md)。
+* **分支内的导数。** 对每个有限 $N\ge2$，在任一有序紧区间，[变温微分](work/thermal/derivative.md)、[累积量](work/thermal/cascade.md)和[任意阶变温](work/thermal/smoothness.md)给出 $m=m_*$、零场体压强 $p$、刚度 $\rho$ 和 $A=m^2/\rho$ 都是 $C^\infty$。[能量谱](work/thermal/kernel.md)给出能量协方差 $O_\epsilon(\langle x\rangle^{-4+\epsilon})$，比热等于实际协方差之和。[定向纯态](work/thermal/local.md)的[任意固定窗](work/thermal/restriction.md)也在总变差下 $C^\infty$。尚缺 $m_*'/m_*$ 临近候选右端的单侧控制。也可考察[终止与继续的差](work/thermal/stop.md)及[开链终点](work/thermal/endpoint.md)。
+* [单腿](work/thermal/reading.md)、[两窗](work/thermal/pair.md)、[慢变场的变分式](work/thermal/texture.md)及[短尺度读数](work/thermal/short.md)进一步给出[小场首项](work/thermal/correction.md)。令 $\lambda=m/\rho$。以下两式在有序紧区间内可对 $\beta$ 求任意固定阶导数，保持余项幂次，$\epsilon>0$ 任意。
+  $$
+  M(\beta,h)=m+\frac{N-1}{8\pi}\lambda^{3/2}\sqrt h+O_\epsilon(h^{5/8-\epsilon}),
+  \qquad
+  \rho(h)=\rho+\frac{N-2}{4\pi}\sqrt{\lambda h}+O_\epsilon(h^{5/8-\epsilon}).
+  $$
+  另有[任意阶场波](work/thermal/fluctuation.md)和[总角流](work/thermal/sum.md)的估计。
 * [两枚角流及局部读数](work/thermal/triple.md)、[一个远点的继续与终止](work/thermal/point.md)及[单点半径的变化](work/thermal/radial.md)给导数的其它表示。[局部读数的绝对求和](work/thermal/mixed.md)给任意固定窗有界读数和一条键能的协方差上界 $O_\epsilon(\langle x\rangle^{-7/2+\epsilon})$，将 $m_*'$ 也写成零场绝对可和的热响应。
 * [稀疏观测的熵估计](work/anisotropy/modulus.md)及[斜轴记录](work/anisotropy/refine.md)对 $N\ge3$ 的任意正紧温区给出 $M(h)-m_*\le C(h\log^2(2/h))^{1/29}$，$m_*$ 的温度 Hölder 指数可取任意小于 $3/74$ 的正数。另有[任意间距的横向投影](work/anisotropy/projection.md)。
 * [酉伸缩](work/center/dilate.md)、[单点高次](work/anisotropy/gradient.md)及[两种分层切口](work/radial/gradient.md)对任意 $\beta>0$ 下单点或一条真键上任意多项式的各向梯度给高斯支配，包括键能沿自身方向的差。[四点交错](work/inequality/quartic.md)得到了全次数正性，还有[两端核的对齐](work/inequality/cap.md)。
@@ -94,6 +103,9 @@ $$
 * [有序半直线](work/disorder/halfline.md)给所有 $N\ge3$ 在 $\beta\ge (N-0.112)G_0$ 时 $m_*>0$，$G_0$ 为单位正 Laplace 的格林核原点值。另有[逆谱的严格余量](work/disorder/massive.md)。
 * [稀疏诱导子图](work/disorder/comb.md)与[周期图上的重入](work/disorder/reentry.md)给出等价判据。对 $N\ge3$，任意有限铁磁图两键非负，等价于所有最大度至多为三、保留键强度相同的连通周期立方格诱导子图都无磁化重入。若两键非负失效，也能取[密度趋一的周期图](work/disorder/dense.md)，在两个任意接近的相对温度上从有序变为指数混合，再回到有序。还不能推到实心立方格。
 * [真键上添中点](work/disorder/contact.md)和[同圈真键的增量](work/disorder/bridge.md)研究零协方差的传播。[三分量半移幂权](work/anisotropy/projective.md)与[混合边势](work/anisotropy/power-temperature.md)覆盖固定图上 $N\ge3$ 的一类低温两键比较，圆周有反例，幂权与本题指数键不同。
+* [零场稀疏方阵](work/disorder/resonance.md)给 $N\ge3$ 的场响应和磁化率判别。若有序，任意固定 $j$ 的第 $j$ 个加权逆矩阵奇异值至少为 $c m_* V/j$ 的概率下极限至少为 $c j^{1-N/2}$，见[体积尺度](work/disorder/singular.md)与[空间平均](work/disorder/extended.md)。[加场矩阵](work/disorder/chiral.md)和[两份行列式](work/disorder/split.md)给出[平稳零向量](work/disorder/kernel.md)以及[撤场后同一个矩阵的解](work/disorder/nullspace.md)。另有[扭转](work/disorder/plucker.md)、[同一行的协方差](work/disorder/spinor.md)和[添一行一列](work/disorder/adjoin.md)。
+* [共端点](work/anisotropy/hinge.md)及[条件圆周高矩](work/anisotropy/clock.md)研究易轴响应。[分场三点](work/anisotropy/split-field.md)表明在纵场 $h=a+b$、$a,b\ge0$ 时，任一纵坐标与两份横向读数 $Y_aY_b$ 的协方差非正。见[同号腿删根](work/anisotropy/activated.md)与[所有原零点](work/anisotropy/exhaustion.md)。
+* 对[两个负号](work/inequality/regular.md)，若已展开的平面多重图最大度数至多六，两标记共面，且 $N$ 是二的幂，[实 Pauli 展开](work/angle/face.md)给非负号。其它受限图见[圈电流](work/inequality/flux.md)和[四端路由](work/inequality/transfer.md)。
 * [任意阶同号荷的两份行列式](work/inequality/frame.md)、[任一点的降阶](work/inequality/compress.md)与[关联矩阵](work/inequality/incidence.md)给任意图上的表示。[开迹调和延拓](work/thermal/route.md)和[额外闭圈](work/thermal/diagonal.md)把正场刚度与随机有向图上的[调和函数差](work/thermal/bridge.md)联系起来。
 * [列估计](work/center/pair.md)、[终点两种记录](work/anisotropy/combine.md)和[延后揭示](work/center/defer.md)给 $N\ge3$、$m_*=0$ 时 $M(h)\le C h^{1/d_0}$ 及 $A(h)\le C h^{4/(d_0+1)}$，其中 $d_0=19-5\cdot10^{-7}$，$A$ 为沿场与横向分量的二次矩差。
 
@@ -185,6 +197,7 @@ $$
 
 * [稀疏点集的输运](work/interface/code.md)与[局部收敛和熵密度](work/interface/local.md)及[三、四分量版](work/interface/block.md)可用于不连通的点集。XY 若有异态，则每个单一谐波的全体点位联合律在任意有限窗外都能区分它，见[对称化识别](work/erosion/projection.md)。另有[局部正交向量](work/interface/score.md)。
 * **固定中心。** [易平面增压](work/center/easy.md)结合[两平面交换](work/center/exchange.md)把普通自由立方盒全列收敛扩到 $N\ge16$，[二值探针](work/center/probe.md)和[平方根信息界](work/center/precision.md)再至 $N\ge14$，[双重方差缺口](work/center/deficit.md)再至 $N\ge12$。结合已有 $N\le4$ 的结论，剩余 $5\le N\le11$。推导要用[两点二次谐波](work/center/product.md)和[逐点撤去记录](work/center/leave.md)。前期[投影输运](work/center/metric.md)、[保半径方向更新](work/center/window.md)结合[部分记录](work/center/sparse.md)、[揭示估计](work/center/reveal.md)、[磁化幂界](work/center/thinning.md)和[低频曲率](work/center/charge.md)，将 $N\ge852$ 扩至 $N\ge374$。另有[条件角增压的导数](work/center/score.md)。
+* [保留一根轴](work/center/boost.md)、[奇数分量](work/center/odd.md)、[实场转向](work/center/turn.md)及[单向输运](work/center/oneway.md)考察固定中心估计中未用尽的半径。亦可[移走偏移圈](work/center/erase.md)再读剩余零场图。
 * [二次谐波各阶矩](work/center/cycle.md)、[逐点分母](work/center/site.md)和[多次扫描](work/center/sequence.md)在 $N\ge4$ 为易平面增压估计给出 $Q>104/5$，尚不足以再降一档分量数。[正交端的虚轴极点](work/center/pole.md)只需跟踪向原点移动的部分。
 * **XY 任意边界。** 若存在异态 $\eta$，则[删去整盒的配分比](work/radial/growth.md)满足 $L_\eta(Q_r)/r^{2p}\to\infty$，$p>1$ 与普通二点的严格幂相同。全格参考态中[有方向的补边](work/radial/tilt.md)或[整张指定方向表](work/interface/slope.md)从 $Q_r$ 出发，可达集有限的概率都必须为 $o(r^{-2p})$。还可允许[少量出容量](work/radial/port.md)。直接改成一份普通流的无向簇有[有限图障碍](work/radial/cycle.md)。
 * [普通链的谱条件](work/radial/potential.md)给不同 XY Gibbs 态的两份径向配分比所必需的放大程度。对任意 $N$，[高斯分离层](work/interface/fisher.md)与[正交子空间](work/interface/matrix.md)用相对 Fisher 信息描述非唯一所需的熵变化。
@@ -201,4 +214,5 @@ $$
 * [只在薄层一面随机揭示](work/interface/probe.md)与[逐层反演](work/interface/unfold.md)给定条件律的极端性和有限厚度版本。[两平面边缘约束](work/center/marginal.md)考察普通自由中心。对 XY，[正场刚度](work/interface/stiffness.md)在全部 $0<\beta\le\beta_c$ 给 $\rho(h)\le C h^{2\delta^2/(4-\delta+\delta^2)}$，其中 $G(x)\le C(1+|x|)^{-1-\delta}$。
 * [漏掉整层](work/interface/sheet.md)在 XY 的 $\beta\le\beta_c$ 给出固定其余全部自旋后的单层一致指数混合。[零温投影](work/interface/projection-round.md)、[保留空轴](work/interface/spare.md)、[转向导数](work/interface/turn-source.md)和[反号接触点](work/interface/terminal.md)比较一轴及两轴反号的配分损失。还有[环带选取](work/interface/surface-power.md)和[反射两端差分](work/interface/longitudinal.md)。
 * [单色反号的混合响应](work/angle/mixed.md)对任意 $N\ge2$ 的球面锥源图给出无对数的两组混合累积量界。在普通圆周图，[两组同转的第一余弦系数](work/angle/quarter.md)与联合损失只差一个对数，按全正图协方差估计时还多出异色项。已有[逐点变场](work/interface/resilient.md)、[半平面自同构](work/interface/mobius.md)与[正交组有足够接触](work/interface/cone-source.md)时的上界。
+* [四组场逐点放大](work/interface/amplify.md)限制单色反号代价很小、两色反号代价很大的图在转角直角附近的响应。
 * 若有 XY 异态，[从两点亏损生成的无穷路](work/interface/escape.md)沿途必须有可和的逆配分比，[带符号的访问](work/interface/signed-clock.md)进一步只看点积负的位置。参考图的另一种[正核](work/interface/vacancy.md)保留了零次项。更多见[任意边界索引](work/interface/README.md)。
