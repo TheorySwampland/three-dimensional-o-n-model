@@ -90,6 +90,8 @@
 
 在此可逆链中，[两端环境的磁窗](cascade/mehler.md)对绝对值有均匀混合的 Mehler 公式。[细尺度环境的二端相关](cascade/localdata.md)有一项来自同一绝对值表的正下界。[磁极点的环境](cascade/instant.md)对主磁窗则瞬时混匀。[只放大一轴](cascade/onepole.md)时只需在最大块读另一轴，加[确定性大场](cascade/ghost.md)可将恢复的均方误差压至场强的逆四次。 [冻结一个磁二点的逐点读数](cascade/tangentline.md)可把每点的自由方向减到一条直线，[只留一根轴](cascade/oneaxis.md)时三分量也可用。[中心真腿的振幅误差](cascade/contacterror.md)限制了按平滑磁平方直接代换的做法。[在振幅上作复转角](plateau/hopf.md)得到一项同解积分判据，[临界完全图](plateau/curie.md)排除了任意图上的相应点态判据。
 
+在原图上也可直接取[旋转分部的核](cascade/metric.md)作加权 Poincaré 检验。若 W 且有可积牛顿纪录，则用 $k$ 个尺度的局部二次型，能在保持非零极限方差时让[梯度代价](cascade/arc.md)降至 $O(1/k)$。这份方差在无色圈表上由同圈项承担。对[树图](cascade/forest.md)已有独立于树大小的二次型方差界。一般图只须在单一小尺度 $s$ 上投掉全部线性项后，用两对二点的迹乘 $o(1/s)$ 控制余项，尚未得到。
+
 [打开普通桥后的直线报告](cascade/depletion.md)保持大尺度资料，使用[单轴的同窗拼接](cascade/slot.md)，仍可保留已有的全部实际路径。[每根横轴的平方](cascade/share.md)在经过处有同一份平均扣量。
 
 [把每点剩下的方向接成同一根铁磁轴](arrival/saturate.md)在有限图上保持一个指定读数的后验均值。用一对点的观测将未读标量的边强推到原值，换号后全部铁磁，另有实场和非正二次项。[磁极点的共同必要条件](arrival/remaining.md)把任意固定有限 $N\ge3$ 的可积二荷分支归到两根空轴及一根带场实轴。同一窗中同号二次项的系数为一，径向系数为 $1-2/N$。还须排除这两个系数共存。
