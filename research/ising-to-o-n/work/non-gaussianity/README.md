@@ -94,6 +94,8 @@
 
 [给定 FK 图的有序翻号](plateau/permutation.md)把普通布朗桥占用写成同一团簇两段的交量。[不同截点](arrival/root.md)共用根附近的放大极限。在截点处仅看[一根斜轴的平方](plateau/oblique.md)就能区分中间态和原态，轴角满足文中的额外条件。[根附近的两份磁测度](arrival/germ.md)仍给出同一布朗占用，[交换两端](arrival/reciprocal.md)在极限不改变中间态及两段磁测度的律。
 
+[在中间态按原耦合开边](arrival/attachment.md)可夹在削弱表与原有的同块条件表之间，其[平方和](arrival/physical.md)只取得相应的一段时间。[局部重抽](arrival/discount.md)给出严格比例，[耗尽步列的时间](arrival/exposure.md)和[单块分散](arrival/row.md)将其提升为[逐样本限制](arrival/strict.md)。磁极点上[每个符号至多有一枚大块](plateau/seed.md)。在共同底层放回[多枚长圈](arrival/union.md)，各自吸收的块可以按并集耦合。按磁质量计，[接入的段数](arrival/segment.md)的生成函数为 $1-\sqrt{1-z}$。
+
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
 [转动实外场时的两枚外点](plateau/ghost.md)给出另一种单向开边过程，每个位置只有一个可能活动的时间区间。对开边流及上述带号运动，[累计能量的逐尺度消失](plateau/single.md)还可去掉二进层平均。
