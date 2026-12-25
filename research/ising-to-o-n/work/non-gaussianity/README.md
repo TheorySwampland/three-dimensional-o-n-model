@@ -47,7 +47,7 @@ $$
 
 更高分量的[条件角图](radiallaw/affinity.md)有同一正性。由此可得含 Hellinger 亲和度四次幂的两尺度下界，仍需控制额外给出余色记录造成的损失。
 
-对任意固定有限 $N\ge3$，将[一色团簇和两角的 Gram 比较](reconnect/cluster.md)合用，能将普通桥的一访传给同一条真实桥的两访。若内端有 $Y_r\lesssim r^3 b_r^2$、外端有 $X_s\lesssim s^3 g_s$，则有[跨距下界](arrival/distant.md) $b_s\gtrsim_\eta b_r(g_s/g_r)^{2+\eta}$，其中 $\eta>0$ 任意固定。无需中间半径的假设。
+对任意固定有限 $N\ge3$，将[一色团簇和两角的 Gram 比较](reconnect/cluster.md)合用，能将普通桥的一访传给同一条真实桥的两访。若内端有 $Y_r\lesssim r^3 b_r^2$、外端有 $X_s\lesssim s^3 g_s$，则有[跨距下界](arrival/distant.md) $b_s\gtrsim_\eta b_r(g_s/g_r)^{2+\eta}$，其中 $\eta>0$ 任意固定。无需中间半径的假设。[在同一距离档内保留两次访问](arrival/apart.md)后，内端可以改为任意 $\rho<2$ 的二荷纪录。即使平方不可积也能用这一跨距比较。
 
 在 W 和零余核的可积牛顿纪录上，[按磁色选取的 Ising 团簇](reconnect/sign.md)不能仅靠趋零的小块给出磁场。两根不同色上各有宏观块，其真正同点交量以正概率达到 $m_R$ 单位的正常数。同色的不同块在点分裂后则有平方和趋零的结论。
 
