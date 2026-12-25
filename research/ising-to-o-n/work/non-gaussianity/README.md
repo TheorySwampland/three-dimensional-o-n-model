@@ -448,7 +448,7 @@ $$
 
 已有一个不需要振幅格条件的版本。[横向实场下的增长](larger/ward.md)和[一条路的三访](armmass/cycle.md)经[少量额外磁源](armmass/extension.md)合并，得到[任意有限分量的弱端概率下界](armmass/uniform.md)。只要求初图 $H(v)^2=\sum v_i v_j G_{ij}^2$ 有界和原窗近高斯。计时只用选中的点集，允许在任一预先指定的集合中选择。对 $v$ 处于二荷自然单位而 $b_R/g_R\to0$ 的尺度，$H(v)$ 仍可能发散。也可完全去掉近高斯假定。$G(F,F)=1$ 时，在任意指定计时集上的[一访正下界](armmass/project.md)和 $H(v)$ 上界已能用[三个零向量](armmass/triangle.md)重选终窗并同时照顾所有弱端。若想只用二荷费用，[终窗交换](larger/endpoint.md)给出另一种二访估计，其中的额外矩条件可由[非负物理量的磁源比较](armmass/imaginary.md)去掉。另见[三枚零向量的极化](armmass/polar.md)。仍需相应的选窗条件。
 
-直接用两图行列式可大幅减弱假设。[任意平面角图](arrival/finite.md)上只需普通自配桥有固定比例的有界损失。[三、四分量物理图](armmass/physical.md)只需二荷有界和自配一访有正底。两者均不要求高斯性，可把原磁窗 $F$ 限制为一枚自配磁能量仍有正底的窗 $p$，使任意 $w\ge0$ 连到 $p$ 的普通桥均以固定概率花足自然时间。平面版给出更一般的逐行式，可直接用于[所有分量的条件角图](slow/visit.md)。计时区域为整份原速率。[按最后一次铃响逆向续桥](replica/renewal.md)把指定终点的损失写成整段正项乘积，所有层共同使用同一条真实路径。[随机平移高度层](replica/floor.md)保留一个中心，参考过程中的逆向增量有平方根下界。[逐点逆扫](armmass/sweep.md)则把条件转为余图中后续磁行的低尾。还可[逐层变更切口权](replica/gauge.md)。加同高度势后总预算有常数上界，缺口转移到重访较低高度的切口。
+直接用两图行列式可大幅减弱假设。[任意平面角图](arrival/finite.md)上只需普通自配桥有固定比例的有界损失。[三、四分量物理图](armmass/physical.md)只需二荷有界和自配一访有正底。两者均不要求高斯性，可把原磁窗 $F$ 限制为一枚自配磁能量仍有正底的窗 $p$，使任意 $w\ge0$ 连到 $p$ 的普通桥均以固定概率花足自然时间。平面版给出更一般的逐行式，可直接用于[所有分量的条件角图](slow/visit.md)。计时区域为整份原速率。[按最后一次铃响逆向续桥](replica/renewal.md)把指定终点的损失写成整段正项乘积，所有层共同使用同一条真实路径。[随机平移高度层](replica/floor.md)保留一个中心，参考过程中的逆向增量有平方根下界。[逐点逆扫](armmass/sweep.md)则把条件转为余图中后续磁行的低尾。还可[逐层变更切口权](replica/gauge.md)。加同高度势后总预算有常数上界，缺口转移到重访较低高度的切口。在[真实穿越的带算子](replica/passage.md)中按只经过一次的高度数加权，得到跨全部带高的可和界。
 
 对确定的 XY 图，[一枚圈的三次切口](slow/circuit.md)还可为这个非线性映射给出本征值下界，分母是检测区普通二点矩阵的平方迹。
 
@@ -516,7 +516,7 @@ $$
 
 另一项常数级检验来自[小占用真空圈](cascade/tiny.md)。若 W 且出现可积牛顿纪录，小圈总占用的方差仍趋向正数，同圈平方和却趋零。相应的[正谱和独立分色](cascade/spectrum.md)与[逐圈揭示的鞅](cascade/thinning.md)量化了必须由不同圈共同承担的涨落。
 
-对远处的磁矩，[扣去整枚圈时的响应](skew/drift.md)在极限中全部来自小圈，[只补入同色振幅再重抽符号时的响应](skew/quenched.md)却在小圈上消失。若能在加权平均下用后一项控制前一项，即可排除这里的高斯反设。
+对远处的磁矩，[扣去整枚圈时的响应](skew/drift.md)在极限中全部来自小圈，[只补入同色振幅再重抽符号时的响应](skew/quenched.md)却在小圈上消失。若能在加权平均下用后一项控制前一项，即可排除这里的高斯反设。[按每枚圈独立选色](skew/selector.md)可将比较改成开桥的可识别性。对[单轴振幅给定后的符号图](skew/edge.md)，在自然时间的倒数这一量级略微削弱边强，磁矩趋于不变。另有[未读位置的键预测](plateau/unread.md)。
 
 若两处内端的一访比趋零且相互匹配，[同一弱桥上的两次计时](positive/nested.md)给出二访的极限。两种尺度上是否完全没有可见占时的指示几乎处处相等。
 
@@ -1114,7 +1114,7 @@ $$
 
 [改以两张正交面](skew/wedge.md)作反射后，只须控制楔形区域的一份条件信息。还可允许[由较早报告挑出的稀疏位置](skew/early.md)，必要的放大只能发生在最后一段张面内。
 
-各目标[在所有档共用一条切线](cascade/tangent.md)，所以可把斜率限制到任一正测度的小斜率集。由[斜格面的 Markov 性](cascade/markov.md)，只须让[三个方向的转移](cascade/ritt.md)满足 Ritt 估计。这里尚未证明后一个算子条件。 允许取固定子格时，[远距离不能接近完全反号](positive/oscillation.md)就能推出所需的算子估计，仍需证明反号间隙。对于直径固定的局部函数之和，[矩阵谱](reconnect/frequency.md)已能排除[近反号](reconnect/oblique.md)，并有[任意外域上的线性预测界](reconnect/localword.md)。若有[按格盒的分解](reconnect/bandspectrum.md)可放宽直径限制。允许任意读取[每根格柱](reconnect/columnword.md)直至[每个完整的台阶](reconnect/stair.md)再相加，仍有反号间隙。尚缺横跨多个台阶的任意联合函数。
+各目标[在所有档共用一条切线](cascade/tangent.md)，所以可把斜率限制到任一正测度的小斜率集。由[斜格面的 Markov 性](cascade/markov.md)，只须让[三个方向的转移](cascade/ritt.md)满足 Ritt 估计。这里尚未证明后一个算子条件。 允许取固定子格时，[远距离不能接近完全反号](positive/oscillation.md)就能推出所需的算子估计，仍需证明反号间隙。对于直径固定的局部函数之和，[矩阵谱](reconnect/frequency.md)已能排除[近反号](reconnect/oblique.md)，并有[任意外域上的线性预测界](reconnect/localword.md)。若有[按格盒的分解](reconnect/bandspectrum.md)可放宽直径限制。允许任意读取[每根格柱](reconnect/columnword.md)直至[每个完整的台阶](reconnect/stair.md)再相加，仍有反号间隙。尚缺横跨多个台阶的任意联合函数。进一步用[两层投影余项](stair/residual.md)，可让每项读取[两相邻切面及其间的全部自旋](reconnect/doublestep.md)，允许两项共享一张整面。[面对角方向](stair/axis.md)可归到两条格轴。
 
 另一种办法先作[两个坐标反射](cascade/leakage.md)，再用[两份原图](cascade/double.md)，只检验[分离报告间的散度](cascade/band.md)。进一步用[稀疏格盒填充](cascade/packing.md)与[三轴逐级反射](cascade/fold.md)，可将三、四分量的快纪录问题降至[一座格盒的局部信息条件](cascade/cube.md)。只需盒内固定剂量的振幅报告与固定比例外壳真自旋的联合律，相对于某份乘积参考律的正对数密度有某个 $p>6$ 的一致矩界。此条件仍待证明。
 
