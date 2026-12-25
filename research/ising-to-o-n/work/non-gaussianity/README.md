@@ -1142,6 +1142,8 @@ $$
 
 只扣除前三阶累积量的递进可用于[同时报告](positive/transport.md)和[逐面报告](positive/phase.md)，还可[按标签间隙调整最高阶](positive/ladder.md)并[撤去一枚活动指标](positive/seam.md)。[按深度取细格](slow/stratum.md)、[三阶校正](slow/third.md)与[有号的时段截断](slow/triangle.md)处理相应的矩阵条件。[镜像分量分开计数](slow/doublet.md)使单层的细格费用降到 $j^{j/4}$，另有[允许一枚未投影的槽](slow/stitch.md)的终止界。仍需处理多层与混合粗细位置。
 
+对[镜像中的标量外推](positive/polynomial.md)配[共同平移校正](slow/exchange.md)和[频带限制](slow/subspace.md)，可做粗细标签混用。将[筛选](positive/prune.md)保留到真面，[回到原空间](slow/fold.md)，再取[一个法向标记](slow/translate.md)，得到[有间隙时的终止界](slow/junction.md)。[在整条轨迹上条件化](positive/change.md)会给创新增加一项，尚待处理。
+
 [八份同值钉扎](cascade/pin.md)给出有限周期的另一项充分条件。还可以只读[一份弱振幅报告](cascade/diagonal.md)，要求同一实参下镜像两盒报告密度的平方根积分在某个固定小剂量上有界，允许明确的几何损失。由[振幅累积量的生成树界](cascade/tree.md)可估计[任意固定阶 Appell 多项式的预测](cascade/appell.md)和[对角积分的全部固定阶起点导数](cascade/graph.md)。从零到正剂量的一致控制仍缺。
 
 在同一热迹假设下，[两座分离格盒](cascade/pair.md)可以相对于适当的两份乘积参考取得二阶密度矩，代价的对数至多是 $C(1+s/d)^2$，$s$ 为边长上界，$d$ 为间隙。
