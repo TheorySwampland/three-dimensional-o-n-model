@@ -13,7 +13,7 @@ $$
      \liminf_R\left(1-\frac{\mathbb E M_R^4}
                                      {3(\mathbb E M_R^2)^2}\right)>0 .
 $$
-这里 $M_R$ 取一个实分量，$b_R^2=\langle z_0^2\bar z_{R e_1}^2\rangle$。详见[逐层观测的证明及直接依赖](positive/finish.md)。这是研究推导，尚待复核。只沿满足前述条件的半径谈下极限，尚未证明有无穷多这样的半径。该证明用两块振幅的格条件，目前不含 $N\ge5$。还有[在每处真正激活时使用伴随估计的短证](positive/active.md)，同一份长段即已足够。只用[确定剂量和末端比较](slow/leaner.md)时，向更高分量推广要补充零场矩、粗格交叠和终时条件协方差三个输入。其中线性矩可用[任意分量的薄层界](slow/axisbound.md)，终时条件还可[直接读磁窗平方](skew/terminal.md)。[旁色重数](skew/basin.md)或[强纵场](skew/longfield.md)能恢复部分后验符号，但还须处理剩余预测项。另有[模拟一份确定剂量](positive/replay.md)对各阶矩的控制。
+这里 $M_R$ 取一个实分量，$b_R^2=\langle z_0^2\bar z_{R e_1}^2\rangle$。详见[逐层观测的证明及直接依赖](positive/finish.md)。这是研究推导，尚待复核。只沿满足前述条件的半径谈下极限，尚未证明有无穷多这样的半径。该证明用两块振幅的格条件，目前不含 $N\ge5$。还有[在每处真正激活时使用伴随估计的短证](positive/active.md)，同一份长段即已足够。只用[确定剂量和末端比较](slow/leaner.md)时，向更高分量推广要补充零场矩、粗格交叠和终时条件协方差三个输入。其中线性矩可用[任意分量的薄层界](slow/axisbound.md)，终时条件还可[直接读磁窗平方](skew/terminal.md)。[旁色重数](skew/basin.md)或[强纵场](skew/longfield.md)能恢复部分后验符号，但还须处理剩余预测项。另有[模拟一份确定剂量](positive/replay.md)对各阶矩的控制。[保持同一实锥的报告](skew/rigid.md)若各横轴一次矩为零，就保留同窗向量的整个转动对称性。
 
 **三、四分量的普通磁二点有严格的幂次增益。** 结合上述常数下界、普通磁振幅的递减性和跨距比较，不须假定存在无穷多处快纪录，已有某个 $\epsilon>0$ 使 [ $g_R\lesssim R^{-1-\epsilon}$、$X_R\lesssim R^{2-\epsilon}$ ](summable/strict.md)。因此这两种分量数下，即使不预设 W，实际时间 $m_R=R^3b_R$ 和普通盒和 $X_R$ 的上增长指数都严格小于二。证明仍是研究推导，尚待复核。
 
@@ -213,7 +213,7 @@ $$
 
 若起点按内尺度作体积平均，[平移整棵划分树](summable/random.md)可把所有中间尺度的配对亏损同时压到 $C(\sqrt l\,m+l^4m^2)$，$l=\log(2+b)$ 是最大二进下标 $b$ 的对数，$m$ 是此区间内固定可和费用之和。对小亏损的区间可节省一部分对数。
 
-**牛顿平台上的新归约。** 在 $\beta_*$、所有磁极限为 Wick 的反设 W 下，若 $1<\rho<3/2$ 的二荷纪录给出普通核 $G(x)=1/|x|$，则任意固定有限 $N\ge3$ 的[二荷余核消失](plateau/selector.md)，$\alpha=1/\sqrt2$，$K=G^2$。证明将[根闭迹硬命中](plateau/hit.md)用于[细柱](plateau/tube.md)，用[分层的非零颜色](plateau/prism.md)及[反射内积](plateau/mirror.md)保留属于磁 Wick 平方的部分。未要求 $b_R/g_R$ 有正下界。以下在这种平台上可使用零余核的条件推论。该归约为研究推导，尚待复核，本身未排除 W。
+**牛顿平台上的新归约。** 在 $\beta_*$、所有磁极限为 Wick 的反设 W 下，若 $1<\rho<3/2$ 的二荷纪录给出普通核 $G(x)=1/|x|$，则任意固定有限 $N\ge3$ 的[二荷余核消失](plateau/selector.md)，$\alpha=1/\sqrt2$，$K=G^2$。证明将[根闭迹硬命中](plateau/hit.md)用于[细柱](plateau/tube.md)，用[分层的非零颜色](plateau/prism.md)及[反射内积](plateau/mirror.md)保留属于磁 Wick 平方的部分。未要求 $b_R/g_R$ 有正下界。以下在这种平台上可使用零余核的条件推论。该归约为研究推导，尚待复核，本身未排除 W。另有[保留横轴的大纵场响应](plateau/stiff.md)，纵轴条件方差按 $t^{-2}$ 衰减，首项可用横向 Wick 平方算出。
 
 同一平台下，[有外场的点值预测](plateau/external.md)给出[真空根闭迹的实心盒命中量](plateau/forecast.md)。按 $b_R$ 归一，命中量为 $N\alpha h_B/2$，与任意固定宏观实磁场无关。给定整盒真自旋后的条件余量在一次绝对矩中收敛到磁预测向量的平方模乘 $\alpha/2$。
 
@@ -461,7 +461,7 @@ $$
 
 已有一个不需要振幅格条件的版本。[横向实场下的增长](larger/ward.md)和[一条路的三访](armmass/cycle.md)经[少量额外磁源](armmass/extension.md)合并，得到[任意有限分量的弱端概率下界](armmass/uniform.md)。只要求初图 $H(v)^2=\sum v_i v_j G_{ij}^2$ 有界和原窗近高斯。计时只用选中的点集，允许在任一预先指定的集合中选择。对 $v$ 处于二荷自然单位而 $b_R/g_R\to0$ 的尺度，$H(v)$ 仍可能发散。也可完全去掉近高斯假定。$G(F,F)=1$ 时，在任意指定计时集上的[一访正下界](armmass/project.md)和 $H(v)$ 上界已能用[三个零向量](armmass/triangle.md)重选终窗并同时照顾所有弱端。若想只用二荷费用，[终窗交换](larger/endpoint.md)给出另一种二访估计，其中的额外矩条件可由[非负物理量的磁源比较](armmass/imaginary.md)去掉。另见[三枚零向量的极化](armmass/polar.md)。仍需相应的选窗条件。[大实场下的二次增长](armmass/quadratic.md)在高斯窗上可定位到[一访乘积的奇异点对](larger/pair.md)。这些点对仍受[初图二荷核](armmass/transverse.md)控制，因而有一致绝对连续性时可排除这种增长。
 
-直接用两图行列式可大幅减弱假设。[任意平面角图](arrival/finite.md)上只需普通自配桥有固定比例的有界损失。[三、四分量物理图](armmass/physical.md)只需二荷有界和自配一访有正底。两者均不要求高斯性，可把原磁窗 $F$ 限制为一枚自配磁能量仍有正底的窗 $p$，使任意 $w\ge0$ 连到 $p$ 的普通桥均以固定概率花足自然时间。平面版给出更一般的逐行式，可直接用于[所有分量的条件角图](slow/visit.md)。计时区域为整份原速率。[按最后一次铃响逆向续桥](replica/renewal.md)把指定终点的损失写成整段正项乘积，所有层共同使用同一条真实路径。[随机平移高度层](replica/floor.md)保留一个中心，参考过程中的逆向增量有平方根下界。[逐点逆扫](armmass/sweep.md)则把条件转为余图中后续磁行的低尾。还可[逐层变更切口权](replica/gauge.md)。加同高度势后总预算有常数上界，缺口转移到重访较低高度的切口。在[真实穿越的带算子](replica/passage.md)中按只经过一次的高度数加权，得到跨全部带高的可和界。
+直接用两图行列式可大幅减弱假设。[任意平面角图](arrival/finite.md)上只需普通自配桥有固定比例的有界损失。[三、四分量物理图](armmass/physical.md)只需二荷有界和自配一访有正底。两者均不要求高斯性，可把原磁窗 $F$ 限制为一枚自配磁能量仍有正底的窗 $p$，使任意 $w\ge0$ 连到 $p$ 的普通桥均以固定概率花足自然时间。平面版给出更一般的逐行式，可直接用于[所有分量的条件角图](slow/visit.md)。计时区域为整份原速率。[按最后一次铃响逆向续桥](replica/renewal.md)把指定终点的损失写成整段正项乘积，所有层共同使用同一条真实路径。[随机平移高度层](replica/floor.md)保留一个中心，参考过程中的逆向增量有平方根下界。[逐点逆扫](armmass/sweep.md)则把条件转为余图中后续磁行的低尾。还可[逐层变更切口权](replica/gauge.md)。加同高度势后总预算有常数上界，缺口转移到重访较低高度的切口。在[真实穿越的带算子](replica/passage.md)中按只经过一次的高度数加权，得到跨全部带高的可和界。[锁住局部格胞的纵向磁化](armmass/fence.md)可用外邻的普通响应上控，外部半径导数由实际余图的二荷一访控制。
 
 对确定的 XY 图，[一枚圈的三次切口](slow/circuit.md)还可为这个非线性映射给出本征值下界，分母是检测区普通二点矩阵的平方迹。
 
@@ -591,7 +591,7 @@ $$
 
 现在可去掉接入质量是否比直返大得多的分支。在 W、$r\ll s$ 为可积二荷牛顿纪录、$sg_s/(rg_r)\to1$ 时，[内窗向真外点接入](radiallaw/bound.md)有 $\langle z_{p_r}^2\bar z_w^2\rangle\asymp b_s^2/b_r$。若上界失败，[多枚同号真点](radiallaw/pick.md)、[两臂一访](radiallaw/linear.md)、[二访及余图](radiallaw/second.md)和[最后标记](radiallaw/last.md)推出一组[有序响应](radiallaw/ordered.md)，与三个分离的二荷标记矛盾。
 
-进而对 $r\le t\le\epsilon_0 s$、中心相距 $s$ 量级的[两头小窗](radiallaw/window.md)，有 $\langle z_{p_r}^2\bar z_{f_t}^2\rangle\asymp b_s^2/(b_r b_t)$，两窗分别按自身普通磁方差的单位取值。这里容许 $c_s/c_r\to0$，还不能确定[直返与接入的精确比例](radiallaw/finite.md)。用[混合三荷的反射上界](radiallaw/moving.md)，在比值趋零时也可把一根远腿外移，误差按预先规定的尺度计。
+进而对 $r\le t\le\epsilon_0 s$、中心相距 $s$ 量级的[两头小窗](radiallaw/window.md)，有 $\langle z_{p_r}^2\bar z_{f_t}^2\rangle\asymp b_s^2/(b_r b_t)$，两窗分别按自身普通磁方差的单位取值。这里容许 $c_s/c_r\to0$，还不能确定[直返与接入的精确比例](radiallaw/finite.md)。用[混合三荷的反射上界](radiallaw/moving.md)，在比值趋零时也可把一根远腿外移，误差按预先规定的尺度计。[三个不同尺度的反端](radiallaw/nested.md)则可按两个较近尺度的二荷比之积归一。
 
 在中间尺度看，[收缩的同号磁窗](radiallaw/contract.md)接两枚普通磁腿只有牛顿势的乘积一种形状。同窗出发再回来的普通桥在这一尺度[命中远盒](radiallaw/hit.md)的质量是 $(a/2+o(1))(b_s/b_r) h_B(0)$，$a$ 为上述乘积的系数。若所用的命中矩阵对有号读数半正定，就能比较两个相邻起窗。一般有限图没有这种正性。
 
@@ -793,7 +793,7 @@ $$
 
 [单弱端的全部分量版](arrival/transfer.md)适用于原偶周期图、$\beta_*$ 和 W。对每个固定有限 $N\ge3$，[纵场夹逼一访](arrival/mark.md)和[带横场的同号插入](arrival/passive.md)代替两块正关联。在宽二荷纪录上，以实际端点响应作分母，得到弱桥的一访与有序二访，且任意固定批额外普通桥的全时钟仍取参考值。$p=1+\eta$ 纪录上还有带余项的三访、切口两侧的壳平均和 $O(1/k)$ 的锥势上界。此处只允许原图上任意弱起端，另一端仍由固定磁窗控制。在宽纪录指数 $\rho<2$ 时，实际的[单层格点平面占时](replica/membrane.md)可用趋薄的体层代替，同时控制所有前缀，并允许指定真终点。还可把[两枚磁端都放在真格面](replica/flat.md)或[随机转动格面](replica/slant.md)，最终[按实际端点分小胞](replica/roughend.md)允许任意固定批磁端都是维数 $D>\rho$ 的薄窗。
 
-任意固定有限 $N\ge3$，W 及宽二荷纪录下，[在真实前缀上作任意有界筛选](replica/witness.md)后，未动半空间内每处时间标记都可按次序换端，适用于少于 $N$ 次标记。[给定真正的首达位置](replica/faceprobe.md)后，取终窗 $g$ 在前方，按 $g/(\alpha Gg)$ 计时已有条件均值一、二阶矩二和固定概率下界。$\rho<2$ 时还可取真面。这些换端误差是未除筛选质量的绝对误差。另有[额外零点出现后的中心选择](replica/posthit.md)、[单点磁插入](stair/point.md)及[空带后的余图二点上界](stair/separated.md)。也可[同时筛选两条桥的前缀](replica/jointarm.md)，三色时二阶需保留接法之和。[整层间的插入](reconnect/smooth.md)在 $L^q\to L^p$，$p<q$，可由同尺度空间平均控制。[点插入的二阶算子范数](stair/regular.md)另付 $\sum_{j\ge1}g_{jd}$ 的代价。
+任意固定有限 $N\ge3$，W 及宽二荷纪录下，[在真实前缀上作任意有界筛选](replica/witness.md)后，未动半空间内每处时间标记都可按次序换端，适用于少于 $N$ 次标记。[给定真正的首达位置](replica/faceprobe.md)后，取终窗 $g$ 在前方，按 $g/(\alpha Gg)$ 计时已有条件均值一、二阶矩二和固定概率下界。$\rho<2$ 时还可取真面。这些换端误差是未除筛选质量的绝对误差。另有[额外零点出现后的中心选择](replica/posthit.md)、[单点磁插入](stair/point.md)及[空带后的余图二点上界](stair/separated.md)。也可[同时筛选两条桥的前缀](replica/jointarm.md)，三色时二阶需保留接法之和。[整层间的插入](reconnect/smooth.md)在 $L^q\to L^p$，$p<q$，可由同尺度空间平均控制。[点插入的二阶算子范数](stair/regular.md)另付 $\sum_{j\ge1}g_{jd}$ 的代价。用[随高度递减的势](replica/hazardwall.md)进一步得到[首达点前方的真实近场上界](replica/earlyrow.md)。若 $\Phi(r)\gtrsim r^p$ 且 $p<2$，前方自然时间占比按幂消失。
 
 利用[纵源极点的总留数](arrival/pole.md)和[真实终点的壳平均](arrival/third.md)，在同一 $p=1+\eta$ 纪录上，终点测试紧支于大窗的正内区时，$N\ge4$ 的有序三访也已取等。$N=3$ 时的误差对三个标记完全对称，在互离位置作为真实终点的有号测度有局部有界密度。
 
