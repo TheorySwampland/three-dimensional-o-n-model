@@ -17,7 +17,7 @@ $$
 
 **三、四分量的普通磁二点有严格的幂次增益。** 结合上述常数下界、普通磁振幅的递减性和跨距比较，不须假定存在无穷多处快纪录，已有某个 $\epsilon>0$ 使 [ $g_R\lesssim R^{-1-\epsilon}$、$X_R\lesssim R^{2-\epsilon}$ ](summable/strict.md)。因此这两种分量数下，即使不预设 W，实际时间 $m_R=R^3b_R$ 和普通盒和 $X_R$ 的上增长指数都严格小于二。证明仍是研究推导，尚待复核。
 
-这一条有直接的有限图用途。对三、四分量，若 $Q_L$ 内连同相接键都是原格点作用，外面任意零场铁磁图，利用[同一八分体中的一访下界](larger/octant.md)和[正边界的磁化估计](larger/bulk.md)，在 $Q_{L/2}$ 内任一边长 $s\le L^\delta$ 的宽纪录格胞上，对任意弱端到该胞的真实桥都有常数级占时概率。还有[相邻格胞响应互比](larger/harnack.md)，不需对旧筛选的概率另付代价。这里 $\delta>0$ 很小，尚未取得逐层重用所需的固定半径比。
+这一条有直接的有限图用途。对三、四分量，若 $Q_L$ 内连同相接键都是原格点作用，外面任意零场铁磁图，利用[同一八分体中的一访下界](larger/octant.md)和[正边界的磁化估计](larger/bulk.md)，在 $Q_{L/2}$ 内任一边长 $s\le L^\delta$ 的宽纪录格胞上，对任意弱端到该胞的真实桥都有常数级占时概率。还有[相邻格胞响应互比](larger/harnack.md)，不需对旧筛选的概率另付代价。这里 $\delta>0$ 很小，尚未取得逐层重用所需的固定半径比。若固定同一张余图及分面，还有[多胞共用一份终窗的一访下界](larger/counter.md)，不需要二荷平方在近点可积。
 
 **普通二点在红外单位下消失。** 三维最近邻、零场、任意固定有限 $N\ge3$，取上述 $\beta_*$ 的选态，先取热力学极限。令 $z=s^1+\mathrm i s^2$，$g_R=\langle z_0\bar z_{R e_1}\rangle$。新得到 [ $Rg_R\to0$ ](summable/vanish.md)。因此 $R^{-5/2}$ 归一的磁窗趋零。此为研究推导，尚待复核。**按自身方差归一后的非高斯性仍待证明**，还须排除 $Rg_R$ 下降时的高斯极限，特别是下降慢到所有固定倍率上都看不出的情形。
 
@@ -591,7 +591,7 @@ $$
 
 现在可去掉接入质量是否比直返大得多的分支。在 W、$r\ll s$ 为可积二荷牛顿纪录、$sg_s/(rg_r)\to1$ 时，[内窗向真外点接入](radiallaw/bound.md)有 $\langle z_{p_r}^2\bar z_w^2\rangle\asymp b_s^2/b_r$。若上界失败，[多枚同号真点](radiallaw/pick.md)、[两臂一访](radiallaw/linear.md)、[二访及余图](radiallaw/second.md)和[最后标记](radiallaw/last.md)推出一组[有序响应](radiallaw/ordered.md)，与三个分离的二荷标记矛盾。
 
-进而对 $r\le t\le\epsilon_0 s$、中心相距 $s$ 量级的[两头小窗](radiallaw/window.md)，有 $\langle z_{p_r}^2\bar z_{f_t}^2\rangle\asymp b_s^2/(b_r b_t)$，两窗分别按自身普通磁方差的单位取值。这里容许 $c_s/c_r\to0$，还不能确定[直返与接入的精确比例](radiallaw/finite.md)。
+进而对 $r\le t\le\epsilon_0 s$、中心相距 $s$ 量级的[两头小窗](radiallaw/window.md)，有 $\langle z_{p_r}^2\bar z_{f_t}^2\rangle\asymp b_s^2/(b_r b_t)$，两窗分别按自身普通磁方差的单位取值。这里容许 $c_s/c_r\to0$，还不能确定[直返与接入的精确比例](radiallaw/finite.md)。用[混合三荷的反射上界](radiallaw/moving.md)，在比值趋零时也可把一根远腿外移，误差按预先规定的尺度计。
 
 在中间尺度看，[收缩的同号磁窗](radiallaw/contract.md)接两枚普通磁腿只有牛顿势的乘积一种形状。同窗出发再回来的普通桥在这一尺度[命中远盒](radiallaw/hit.md)的质量是 $(a/2+o(1))(b_s/b_r) h_B(0)$，$a$ 为上述乘积的系数。若所用的命中矩阵对有号读数半正定，就能比较两个相邻起窗。一般有限图没有这种正性。
 
