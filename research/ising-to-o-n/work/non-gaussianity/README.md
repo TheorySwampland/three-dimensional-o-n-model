@@ -108,6 +108,8 @@
 
 [截点磁场限制到布朗占用](skew/restriction.md)只用接触步列的削弱块，[这些块的交量](skew/interior.md)还有正比例下界。切开的每段，[恰好接它一段的块](skew/single.md)承担该段的平方交量。[单段](skew/marginal.md)与[两段](skew/pair.md)的磁质量可以在随段数缩小的空间窗上读出。
 
+在三分量原图的磁块极限中，[给定若干块后的高斯混合](arrival/mixture.md)有[逐点的吸收上界](arrival/taboo.md)。[再给出未接入的桥](skew/probe.md)，得到确定的条件高斯协方差和[相应预解式的上界](skew/killed.md)。[所有真实轴同时保留](skew/nest.md)允许在任意固定有限 $N$ 的删桥平均极限上使用。三分量还有[保留旧接入标记后的布朗实验](plateau/witness.md)。在[隐去越来越多条普通桥](arrival/blind.md)时，可以给出其余所有轴的实际格点坐标。
+
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
 [转动实外场时的两枚外点](plateau/ghost.md)给出另一种单向开边过程，每个位置只有一个可能活动的时间区间。对开边流及上述带号运动，[累计能量的逐尺度消失](plateau/single.md)还可去掉二进层平均。
