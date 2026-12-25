@@ -123,7 +123,7 @@ $$
 
 原图上的[磁块支撑](skew/support.md)和[普通桥的接入](plateau/locality.md)可用布朗命中来检验。[删桥后的支撑](plateau/rooted.md)和[新桥每段的本地磁质量](skew/local.md)给出[支撑外的精确狄利克雷核](skew/exterior.md)，适用于任意固定有限 $N\ge3$ 的全空间删桥平均极限，以及三分量的原图单轴。匿名桥还允许识别[端点经验测度的条件中心及涨落](arrival/cloud.md)。[每个支撑点的球质量](skew/dimension.md)给出维数 $5/2$，[闭支撑唯一确定块上的测度](skew/shape.md)。[公布所有接入选中块的桥](arrival/censor.md)后，无须再对桥数取平均。对[扣量前后的稀疏符号](cascade/signentropy.md)，需有[熵与磁平方的发散协方差](cascade/entropycharge.md)。[沿连通小盒读稀疏符号](cascade/scan.md)后，双向熵下界对抽签参数为线性。给定[若干真空圈](skew/soup.md)后的余表仍有[支撑外的布朗圈汤](skew/loop.md)；[同块两端的取样](arrival/graft.md)等价于用一条独立布朗桥合并撞到的磁块。[高斯符号观测](cascade/gaussian.md)也有同样的检验。只给一根轴的绝对值，[体积比例趋零的选区](cascade/mask.md)仍承载其余轴的磁场。
 
-在相同的圈表耦合中，[块内圈的补偿占用](skew/inside.md)由块支撑确定。结合 Cai–Ding 定理，得到各处都要[额外合并无穷多个直接相交簇](skew/glue.md)。这种合并同样出现在度量图高斯场，尚未排除。给定[有限批布朗桥](arrival/fusion.md)，两条轨迹若相交，已会有一枚原磁块同时碰到两者。另有[沿已知桥的稀疏符号检验](plateau/signal.md)，该检验在放回桥时保留桥上的强制开边。[局部磁量下界](arrival/extent.md)同时适用于所有穿出相应尺度的块。对底表，两分离球半径 $r,s$、距离 $d$ 时，[有块连接的概率](arrival/reach.md)为 $\sqrt{rs}/d$ 的量级，还有相应的多块上界。
+在相同的圈表耦合中，[块内圈的补偿占用](skew/inside.md)由块支撑确定。结合 Cai–Ding 定理，得到各处都要[额外合并无穷多个直接相交簇](skew/glue.md)。这种合并同样出现在度量图高斯场，尚未排除。给定[有限批布朗桥](arrival/fusion.md)，两条轨迹若相交，已会有一枚原磁块同时碰到两者。另有[沿已知桥的稀疏符号检验](plateau/signal.md)，该检验在放回桥时保留桥上的强制开边。[局部磁量下界](arrival/extent.md)同时适用于所有穿出相应尺度的块。对底表，两分离球半径 $r,s$、距离 $d$ 时，[有块连接的概率](arrival/reach.md)为 $\sqrt{rs}/d$ 的量级，还有相应的多块上界。对所有固定有限 $N\ge3$，[原图的两球连接与单臂概率](arrival/halo.md)也有相同阶数，单臂从 $r$ 到 $R$ 的概率为 $\sqrt{r/R}$ 的量级。另有[给定振幅后的磁核矩下界](arrival/hardy.md)。
 
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
@@ -147,7 +147,7 @@ $$
 
 [近胞二次](reconnect/cell.md)与[条件角图的接触预测](reconnect/angular.md)，配合[互离三次](reconnect/threecell.md)及[改接两根近端](replica/retreat.md)，排除[指定参考臂的外逃](replica/escape.md)。在该处条件下有 $B_4(h_r,h_t,h_s^2)/\sigma_r\le M_3(r,t)q_{ts}+o(1)$。 [一根空轴的指定接法](reconnect/emptyaxis.md)在读出其余所有轴以后仍可作密度停止。[实轴双前缀](replica/seampath.md)保留同侧闭合项，得到[单根外腿的相对替换](reconnect/returnmark.md)。[四分量的两枚外腿](replica/fourcolor.md)在所列三尺度及相合条件下可同时取等。
 
-在同样的三尺度条件下，[只给一根轴的平方](replica/squaredaxis.md)可先作两端密度比较。三分量的[双弱端二阶界](replica/crossweak.md)与[同一小胞](reconnect/duo.md)给出[一根真实横轴的预测](replica/oneaxis.md)。改用[只扣两前缀的振幅](reconnect/virtual.md)，再在[符号二次式的下尾](reconnect/clip.md)取事件，得到与四分量相同的 $B_4(h_r,h_t,h_s^2)/\sigma_r=M_3(r,t)q_{ts}+o(1)$。另有[真三荷的相对传递](radiallaw/ratio.md)，容许 $c_s/c_r\to0$。 [留一近端的三次方律](reconnect/cubicratio.md)可在[最远端两次放大](reconnect/twopole.md)后给出零比下的相对式，并可保留[两个不同的内窗](reconnect/thirdwindow.md)。[直接系数的偏离](radiallaw/deviation.md)要求各中间档都仍有一项混合响应。在三、四分量上也有[三条同号臂出远盒后的内窗磁矩](radiallaw/prefix.md)。其[后段返回占时](radiallaw/return.md)在指定的归一化下也趋零。给定三个前缀，[两色的无迹张量](radiallaw/twocolor.md)配合三荷内向条件，可分离出[双访处另开一桥的前两阶占用](radiallaw/sine.md)。三分量在[局部交量](radiallaw/touch.md)的假设下，还有[由近二荷和近一荷传出的上界](radiallaw/mixedthird.md)，两个尺度的二荷相对振幅比为 $x$ 时是 $O_\epsilon(x^{3-\epsilon})$。
+在同样的三尺度条件下，[只给一根轴的平方](replica/squaredaxis.md)可先作两端密度比较。三分量的[双弱端二阶界](replica/crossweak.md)与[同一小胞](reconnect/duo.md)给出[一根真实横轴的预测](replica/oneaxis.md)。改用[只扣两前缀的振幅](reconnect/virtual.md)，再在[符号二次式的下尾](reconnect/clip.md)取事件，得到与四分量相同的 $B_4(h_r,h_t,h_s^2)/\sigma_r=M_3(r,t)q_{ts}+o(1)$。另有[真三荷的相对传递](radiallaw/ratio.md)，容许 $c_s/c_r\to0$。 [留一近端的三次方律](reconnect/cubicratio.md)可在[最远端两次放大](reconnect/twopole.md)后给出零比下的相对式，并可保留[两个不同的内窗](reconnect/thirdwindow.md)。[直接系数的偏离](radiallaw/deviation.md)要求各中间档都仍有一项混合响应。在三、四分量上也有[三条同号臂出远盒后的内窗磁矩](radiallaw/prefix.md)。其[后段返回占时](radiallaw/return.md)在指定的归一化下也趋零。给定三个前缀，[两色的无迹张量](radiallaw/twocolor.md)配合三荷内向条件，可分离出[双访处另开一桥的前两阶占用](radiallaw/sine.md)。三分量在[局部交量](radiallaw/touch.md)的假设下，还有[由近二荷和近一荷传出的上界](radiallaw/mixedthird.md)，两个尺度的二荷相对振幅比为 $x$ 时是 $O_\epsilon(x^{3-\epsilon})$。这个上界还可用于[隔离单根外腿](radiallaw/isolation.md)以及[三次混合词的远处反射](radiallaw/reflection.md)。
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
@@ -785,7 +785,7 @@ $$
 
 [三、四分量任意单弱端](saturation/weak/pair.md)的普通桥，在另一端为固定磁窗的正支撑内，已有一访和有序二访；同时保留弱桥的任意有界筛选时，[额外普通桥的全时钟](saturation/weak/column.md)仍取参考值。长段纪录上，[真实终点](saturation/weak/visible.md)在内区有正时间的部分至少占一半。[四分量的三访](saturation/weak/order.md)和[三分量的外侧取值](saturation/weak/exposed.md)给[时间切口两侧的壳平均](saturation/weak/cut.md)，其[前侧锥势](saturation/weak/cone.md)保留率为 $O(1/k)$，法向可在整条路径读完后选取。尚缺指数保留率和第二根弱外腿的相对控制。另有[全程标量势的归约](saturation/weak/resolvent.md)及任意 $N\ge3$ 的[宽纪录混色分离矩](saturation/weak/mixed.md)。
 
-[单弱端的全部分量版](arrival/transfer.md)适用于原偶周期图、$\beta_*$ 和 W。对每个固定有限 $N\ge3$，[纵场夹逼一访](arrival/mark.md)和[带横场的同号插入](arrival/passive.md)代替两块正关联。在宽二荷纪录上，以实际端点响应作分母，得到弱桥的一访与有序二访，且任意固定批额外普通桥的全时钟仍取参考值。$p=1+\eta$ 纪录上还有带余项的三访、切口两侧的壳平均和 $O(1/k)$ 的锥势上界。此处只允许原图上任意弱起端，另一端仍由固定磁窗控制。在宽纪录指数 $\rho<2$ 时，实际的[单层格点平面占时](replica/membrane.md)可用趋薄的体层代替，同时控制所有前缀，并允许指定真终点。
+[单弱端的全部分量版](arrival/transfer.md)适用于原偶周期图、$\beta_*$ 和 W。对每个固定有限 $N\ge3$，[纵场夹逼一访](arrival/mark.md)和[带横场的同号插入](arrival/passive.md)代替两块正关联。在宽二荷纪录上，以实际端点响应作分母，得到弱桥的一访与有序二访，且任意固定批额外普通桥的全时钟仍取参考值。$p=1+\eta$ 纪录上还有带余项的三访、切口两侧的壳平均和 $O(1/k)$ 的锥势上界。此处只允许原图上任意弱起端，另一端仍由固定磁窗控制。在宽纪录指数 $\rho<2$ 时，实际的[单层格点平面占时](replica/membrane.md)可用趋薄的体层代替，同时控制所有前缀，并允许指定真终点。还可把[两枚磁端都放在真格面](replica/flat.md)或[随机转动格面](replica/slant.md)，最终[按实际端点分小胞](replica/roughend.md)允许任意固定批磁端都是维数 $D>\rho$ 的薄窗。
 
 利用[纵源极点的总留数](arrival/pole.md)和[真实终点的壳平均](arrival/third.md)，在同一 $p=1+\eta$ 纪录上，终点测试紧支于大窗的正内区时，$N\ge4$ 的有序三访也已取等。$N=3$ 时的误差对三个标记完全对称，在互离位置作为真实终点的有号测度有局部有界密度。
 
@@ -1123,7 +1123,7 @@ $$
 
 [改以两张正交面](skew/wedge.md)作反射后，只须控制楔形区域的一份条件信息。还可允许[由较早报告挑出的稀疏位置](skew/early.md)，必要的放大只能发生在最后一段张面内。
 
-各目标[在所有档共用一条切线](cascade/tangent.md)，所以可把斜率限制到任一正测度的小斜率集。由[斜格面的 Markov 性](cascade/markov.md)，只须让[三个方向的转移](cascade/ritt.md)满足 Ritt 估计。这里尚未证明后一个算子条件。 允许取固定子格时，[远距离不能接近完全反号](positive/oscillation.md)就能推出所需的算子估计，仍需证明反号间隙。对于直径固定的局部函数之和，[矩阵谱](reconnect/frequency.md)已能排除[近反号](reconnect/oblique.md)，并有[任意外域上的线性预测界](reconnect/localword.md)。若有[按格盒的分解](reconnect/bandspectrum.md)可放宽直径限制。允许任意读取[每根格柱](reconnect/columnword.md)直至[每个完整的台阶](reconnect/stair.md)再相加，仍有反号间隙。尚缺横跨多个台阶的任意联合函数。进一步用[两层投影余项](stair/residual.md)，可让每项读取[两相邻切面及其间的全部自旋](reconnect/doublestep.md)，允许两项共享一张整面。[面对角方向](stair/axis.md)可归到两条格轴。
+各目标[在所有档共用一条切线](cascade/tangent.md)，所以可把斜率限制到任一正测度的小斜率集。由[斜格面的 Markov 性](cascade/markov.md)，只须让[三个方向的转移](cascade/ritt.md)满足 Ritt 估计。这里尚未证明后一个算子条件。 允许取固定子格时，[远距离不能接近完全反号](positive/oscillation.md)就能推出所需的算子估计，仍需证明反号间隙。对于直径固定的局部函数之和，[矩阵谱](reconnect/frequency.md)已能排除[近反号](reconnect/oblique.md)，并有[任意外域上的线性预测界](reconnect/localword.md)。若有[按格盒的分解](reconnect/bandspectrum.md)可放宽直径限制。允许任意读取[每根格柱](reconnect/columnword.md)直至[每个完整的台阶](reconnect/stair.md)再相加，仍有反号间隙。尚缺横跨多个台阶的任意联合函数。进一步用[两层投影余项](stair/residual.md)，可让每项读取[两相邻切面及其间的全部自旋](reconnect/doublestep.md)，允许两项共享一张整面。[面对角方向](stair/axis.md)可归到两条格轴。另有[相互分开、固定秩的斜带联合读数](reconnect/productgap.md)的反号间隙。
 
 另一种办法先作[两个坐标反射](cascade/leakage.md)，再用[两份原图](cascade/double.md)，只检验[分离报告间的散度](cascade/band.md)。进一步用[稀疏格盒填充](cascade/packing.md)与[三轴逐级反射](cascade/fold.md)，可将三、四分量的快纪录问题降至[一座格盒的局部信息条件](cascade/cube.md)。只需盒内固定剂量的振幅报告与固定比例外壳真自旋的联合律，相对于某份乘积参考律的正对数密度有某个 $p>6$ 的一致矩界。此条件仍待证明。
 
