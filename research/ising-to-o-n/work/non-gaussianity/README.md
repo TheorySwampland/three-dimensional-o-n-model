@@ -215,7 +215,7 @@ $$
 
 若起点按内尺度作体积平均，[平移整棵划分树](summable/random.md)可把所有中间尺度的配对亏损同时压到 $C(\sqrt l\,m+l^4m^2)$，$l=\log(2+b)$ 是最大二进下标 $b$ 的对数，$m$ 是此区间内固定可和费用之和。对小亏损的区间可节省一部分对数。
 
-**牛顿平台上的新归约。** 在 $\beta_*$、所有磁极限为 Wick 的反设 W 下，若 $1<\rho<3/2$ 的二荷纪录给出普通核 $G(x)=1/|x|$，则任意固定有限 $N\ge3$ 的[二荷余核消失](plateau/selector.md)，$\alpha=1/\sqrt2$，$K=G^2$。证明将[根闭迹硬命中](plateau/hit.md)用于[细柱](plateau/tube.md)，用[分层的非零颜色](plateau/prism.md)及[反射内积](plateau/mirror.md)保留属于磁 Wick 平方的部分。未要求 $b_R/g_R$ 有正下界。以下在这种平台上可使用零余核的条件推论。该归约为研究推导，尚待复核，本身未排除 W。另有[保留横轴的大纵场响应](plateau/stiff.md)，纵轴条件方差按 $t^{-2}$ 衰减，首项可用横向 Wick 平方算出。[按原场抽好半径后调节另一正场](plateau/turn.md)，横向极限受 Schrödinger 核控制。[多向场下所抽半径的零场重抽](plateau/align.md)在大场单位上给出一个全局方向。
+**牛顿平台上的新归约。** 在 $\beta_*$、所有磁极限为 Wick 的反设 W 下，若 $1<\rho<3/2$ 的二荷纪录给出普通核 $G(x)=1/|x|$，则任意固定有限 $N\ge3$ 的[二荷余核消失](plateau/selector.md)，$\alpha=1/\sqrt2$，$K=G^2$。证明将[根闭迹硬命中](plateau/hit.md)用于[细柱](plateau/tube.md)，用[分层的非零颜色](plateau/prism.md)及[反射内积](plateau/mirror.md)保留属于磁 Wick 平方的部分。未要求 $b_R/g_R$ 有正下界。以下在这种平台上可使用零余核的条件推论。该归约为研究推导，尚待复核，本身未排除 W。另有[保留横轴的大纵场响应](plateau/stiff.md)，纵轴条件方差按 $t^{-2}$ 衰减，首项可用横向 Wick 平方算出。[按原场抽好半径后调节另一正场](plateau/turn.md)，横向极限受 Schrödinger 核控制。[多向场下所抽半径的零场重抽](plateau/align.md)在大场单位上给出一个全局方向。[平面相位的代价](plateau/torsion.md)可迭代为[任意真子块合并方向的熵主项](plateau/gather.md)。逆向的[平面推导](arrival/phasecost.md)给出角度变分，[闭半球版本](arrival/latitude.md)及[高维方向逼近](arrival/bearing.md)保留不同的方向限制。[环带的负质量抑制](plateau/trench.md)尚未推广到单轴翻号所需的条件律。
 
 同一平台下，[有外场的点值预测](plateau/external.md)给出[真空根闭迹的实心盒命中量](plateau/forecast.md)。按 $b_R$ 归一，命中量为 $N\alpha h_B/2$，与任意固定宏观实磁场无关。给定整盒真自旋后的条件余量在一次绝对矩中收敛到磁预测向量的平方模乘 $\alpha/2$。
 
@@ -603,7 +603,7 @@ $$
 
 现在可去掉接入质量是否比直返大得多的分支。在 W、$r\ll s$ 为可积二荷牛顿纪录、$sg_s/(rg_r)\to1$ 时，[内窗向真外点接入](radiallaw/bound.md)有 $\langle z_{p_r}^2\bar z_w^2\rangle\asymp b_s^2/b_r$。若上界失败，[多枚同号真点](radiallaw/pick.md)、[两臂一访](radiallaw/linear.md)、[二访及余图](radiallaw/second.md)和[最后标记](radiallaw/last.md)推出一组[有序响应](radiallaw/ordered.md)，与三个分离的二荷标记矛盾。
 
-进而对 $r\le t\le\epsilon_0 s$、中心相距 $s$ 量级的[两头小窗](radiallaw/window.md)，有 $\langle z_{p_r}^2\bar z_{f_t}^2\rangle\asymp b_s^2/(b_r b_t)$，两窗分别按自身普通磁方差的单位取值。这里容许 $c_s/c_r\to0$，还不能确定[直返与接入的精确比例](radiallaw/finite.md)。用[混合三荷的反射上界](radiallaw/moving.md)，在比值趋零时也可把一根远腿外移，误差按预先规定的尺度计。[三个不同尺度的反端](radiallaw/nested.md)则可按两个较近尺度的二荷比之积归一。[尺度表的半正定条件](radiallaw/geometry.md)还限制了外档比值消失的分支。
+进而对 $r\le t\le\epsilon_0 s$、中心相距 $s$ 量级的[两头小窗](radiallaw/window.md)，有 $\langle z_{p_r}^2\bar z_{f_t}^2\rangle\asymp b_s^2/(b_r b_t)$，两窗分别按自身普通磁方差的单位取值。这里容许 $c_s/c_r\to0$，还不能确定[直返与接入的精确比例](radiallaw/finite.md)。用[混合三荷的反射上界](radiallaw/moving.md)，在比值趋零时也可把一根远腿外移，误差按预先规定的尺度计。[三个不同尺度的反端](radiallaw/nested.md)则可按两个较近尺度的二荷比之积归一。[尺度表的半正定条件](radiallaw/geometry.md)还限制了外档比值消失的分支。[混合三荷的反射方向](radiallaw/compression.md)以及三分量的[额外标签](radiallaw/spectator.md)和[空间积分](radiallaw/integrate.md)合用后，[中间壳的两臂时间](radiallaw/dualtime.md)还留下一条远臂可见而另一条远臂时间趋零的接法。
 
 在中间尺度看，[收缩的同号磁窗](radiallaw/contract.md)接两枚普通磁腿只有牛顿势的乘积一种形状。同窗出发再回来的普通桥在这一尺度[命中远盒](radiallaw/hit.md)的质量是 $(a/2+o(1))(b_s/b_r) h_B(0)$，$a$ 为上述乘积的系数。若所用的命中矩阵对有号读数半正定，就能比较两个相邻起窗。一般有限图没有这种正性。
 
