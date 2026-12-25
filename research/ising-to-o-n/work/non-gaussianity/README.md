@@ -118,7 +118,7 @@
 
 [接入桥的两份时间](replica/turn.md)与[两条接入桥的接触](replica/outward.md)还给出[四荷相对振幅按二荷比的六次方传递](replica/sixth.md)，允许磁振幅匹配的外端未预先作四荷筛选。 [三、四荷纪录的同步计数](replica/frequent.md)使这些内端在一列对数区间上占满比例。[三枚远端的交错估计](reconnect/interlace.md)保留三荷传递比的一份固定比例。[三层端点的相对估计](reconnect/tower.md)允许把一根反端继续送远。把[同点四荷的一根反端留近](reconnect/clusterword.md)，外层的分离读数约化成三荷。
 
-[近胞二次](reconnect/cell.md)与[条件角图的接触预测](reconnect/angular.md)，配合[互离三次](reconnect/threecell.md)及[改接两根近端](replica/retreat.md)，排除[指定参考臂的外逃](replica/escape.md)。在该处条件下有 $B_4(h_r,h_t,h_s^2)/\sigma_r\le M_3(r,t)q_{ts}+o(1)$。
+[近胞二次](reconnect/cell.md)与[条件角图的接触预测](reconnect/angular.md)，配合[互离三次](reconnect/threecell.md)及[改接两根近端](replica/retreat.md)，排除[指定参考臂的外逃](replica/escape.md)。在该处条件下有 $B_4(h_r,h_t,h_s^2)/\sigma_r\le M_3(r,t)q_{ts}+o(1)$。 [一根空轴的指定接法](reconnect/emptyaxis.md)在读出其余所有轴以后仍可作密度停止。[实轴双前缀](replica/seampath.md)保留同侧闭合项，得到[单根外腿的相对替换](reconnect/returnmark.md)。[四分量的两枚外腿](replica/fourcolor.md)在所列三尺度及相合条件下可同时取等。
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
@@ -570,7 +570,7 @@ $$
 
 对[一枚正真点与任意多枚负真点](radiallaw/mask.md)，另有保留两根弱臂实际单位的多项式限制。 [两个内点的可见磁势](radiallaw/visible.md)可继续读出[同臂二访](radiallaw/quadratic.md)并约束一次时间常数。 [异臂的交叉约束](radiallaw/cross.md)保留了一张平移正定核。 [任意多枚平面标记](radiallaw/higher.md)借一根实横轴消去了三分量二访的剩余项。 [一端再送远的三访](radiallaw/third.md)把尚存的异常局限到零时间原子。 [一端送远后的整份占用](radiallaw/alive.md)只有无限布朗占用及零测度两种可能。[两端的零时间事件互斥](radiallaw/either.md)，再以[两根弱臂下的磁源系数](radiallaw/difference.md)读两臂占用之差，得[整份联合占用](radiallaw/jointtime.md)。在秩一假设下，若两臂均有时间，其占用条件独立。 [共纵轴的任意多类真点](radiallaw/color.md)也有[多方向磁源公式](radiallaw/copy.md)。 [矩阵势](radiallaw/matrix.md)与[高斯均值配平](radiallaw/magnet.md)进一步给出两根接入臂的联合可见次序，包括三分量。
 
-[冻结重复远标签](radiallaw/relay.md)允许在辅助反端估计中保留真实的接入单位。若有一部分弱臂消失，[同一删圈历史下真点位置的两种分配](radiallaw/screen.md)必须渐近分离。 进一步，[双弱桥的实指数传递](radiallaw/double.md)和[分壳锥场](radiallaw/live.md)在可积牛顿纪录、磁振幅匹配及秩一式下给出 $\ell=c=1$。在真实接入单位下两臂均有全部布朗标记次序，允许内外二荷比趋零。
+[冻结重复远标签](radiallaw/relay.md)允许在辅助反端估计中保留真实的接入单位。若有一部分弱臂消失，[同一删圈历史下真点位置的两种分配](radiallaw/screen.md)必须渐近分离。 进一步，[双弱桥的实指数传递](radiallaw/double.md)和[分壳锥场](radiallaw/live.md)在可积牛顿纪录、磁振幅匹配及秩一式下给出 $\ell=c=1$。在真实接入单位下两臂均有全部布朗标记次序，允许内外二荷比趋零。 [补回实色开边后的平方](radiallaw/upper.md)和[异块的涨落](radiallaw/tube.md)给出真弱臂上的限制。[保留三荷](radiallaw/retain.md)在所列共同纪录上给出固定正概率的非零吸收质量。
 
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
