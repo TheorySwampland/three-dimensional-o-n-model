@@ -80,9 +80,17 @@
 
 [独立格点高斯场的对照](reconnect/comparison.md)表明，单向开边过程、局部磁块质量下尾、三色真交和短时间混合下界都能与完全高斯的磁窗共存。该对照中逐点总半径随机，不能把只依赖开边运动的界直接当成球面模型的反证。
 
-[两次逐点变轴](reconnect/torque.md)在同一尺度上要求一项指定三桥读数严格为负。把分量任分成两组，由[同一条桥的正反向预测](plateau/split.md)可得两份受限的空间梯度能量，但同点预测差的占用加权平方和须至少有 $1/(R b_R)$ 的量级。这两项还缺反方向的控制。 由[第三轴平方的一次读数](arrival/torque.md)，光滑乘子的一次导数可从一列磁范数趋零的随机权中取出，而且三桥式中相减的两项都须发散。[迭代至任意阶](plateau/derivative.md)还能得到每个符号团簇上的相应公式及条件二点逆矩阵的能量发散。 [两区转角的混合响应](plateau/scorepair.md)在一次绝对矩下也发散。另有[整层转移的慢方向](arrival/layer.md)、[Ising 三次投影的逆核符号判据](cascade/precision.md)以及[条件符号图在扩散时间内冻结](cascade/glauber.md)。 [每个固定荷数](arrival/multipole.md)的两区响应都须有无界正负部，且能用各区一份有界单轴测试选出。[整层热浴](cascade/layerfreeze.md)也满足同样的冻结结论。 还可[只守恒一根轴的带噪平方和](arrival/conserve.md)。[停在磁窗自相关减半处的梯度](arrival/weightedflow.md)必须集中在小概率事件上。[扩充状态后的可逆链](cascade/liftchain.md)保留了条件符号核及其高次导数限制。另有[按未用边耗尽的逐点转角](plateau/exhaust.md)和[其终点的普通磁窗比较](plateau/ending.md)，以及[实指数扭转产生的负方向](replica/twist.md)。
+[两次逐点变轴](reconnect/torque.md)在同一尺度上要求一项指定三桥读数严格为负。把分量任分成两组，由[同一条桥的正反向预测](plateau/split.md)可得两份受限的空间梯度能量，但同点预测差的占用加权平方和须至少有 $1/(R b_R)$ 的量级。这两项还缺反方向的控制。
 
-在此可逆链中，[两端环境的磁窗](cascade/mehler.md)对绝对值有均匀混合的 Mehler 公式。另一方面，[给定 FK 图的有序翻号](plateau/permutation.md)把普通布朗桥占用写成同一团簇两段的交量。[细尺度环境的二端相关](cascade/localdata.md)有一项来自同一绝对值表的正下界。[磁极点的环境](cascade/instant.md)对主磁窗则瞬时混匀。[只放大一轴](cascade/onepole.md)时只需在最大块读另一轴，加[确定性大场](cascade/ghost.md)可将恢复的均方误差压至场强的逆四次。
+由[第三轴平方的一次读数](arrival/torque.md)，光滑乘子的一次导数可从一列磁范数趋零的随机权中取出，而且三桥式中相减的两项都须发散。[迭代至任意阶](plateau/derivative.md)还能得到每个符号团簇上的相应公式及条件二点逆矩阵的能量发散。
+
+[两区转角的混合响应](plateau/scorepair.md)在一次绝对矩下也发散。另有[整层转移的慢方向](arrival/layer.md)、[Ising 三次投影的逆核符号判据](cascade/precision.md)以及[条件符号图在扩散时间内冻结](cascade/glauber.md)。 [每个固定荷数](arrival/multipole.md)的两区响应都须有无界正负部，且能用各区一份有界单轴测试选出。[整层热浴](cascade/layerfreeze.md)也满足同样的冻结结论。
+
+还可[只守恒一根轴的带噪平方和](arrival/conserve.md)。[停在磁窗自相关减半处的梯度](arrival/weightedflow.md)必须集中在小概率事件上。[扩充状态后的可逆链](cascade/liftchain.md)保留了条件符号核及其高次导数限制。另有[按未用边耗尽的逐点转角](plateau/exhaust.md)和[其终点的普通磁窗比较](plateau/ending.md)，以及[实指数扭转产生的负方向](replica/twist.md)。
+
+在此可逆链中，[两端环境的磁窗](cascade/mehler.md)对绝对值有均匀混合的 Mehler 公式。[细尺度环境的二端相关](cascade/localdata.md)有一项来自同一绝对值表的正下界。[磁极点的环境](cascade/instant.md)对主磁窗则瞬时混匀。[只放大一轴](cascade/onepole.md)时只需在最大块读另一轴，加[确定性大场](cascade/ghost.md)可将恢复的均方误差压至场强的逆四次。
+
+[给定 FK 图的有序翻号](plateau/permutation.md)把普通布朗桥占用写成同一团簇两段的交量。[不同截点](arrival/root.md)共用根附近的放大极限。在截点处仅看[一根斜轴的平方](plateau/oblique.md)就能区分中间态和原态，轴角满足文中的额外条件。
 
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
@@ -98,7 +106,11 @@
 
 **两条格路的真接触。** 在 $N=3,4$、W、磁盒和上指数二时，[单层磁源的次数](replica/degree.md)、[四荷矩形反射](replica/rectangle.md)及[同图接触的二访增益](replica/fourvisit.md)给出一批正比例的[四荷纪录](replica/fourth.md)。以各自任意非零非负光滑紧支体积窗为四端，在[远离四端的实心盒](replica/bulk.md)中，两条同图指定桥的真实接触时间以统一正概率达到 $c R^3\sqrt{K_4(R)}\ge R^{1-o(1)}$。中面几何还能在两盒同时命中。这一单位可能远小于 $R^3 b_R^2$，不能直接断定四点亏损有正下界。
 
-进一步取回归子列，在同一端窗的指定几何和一个内盒中，用[四枚前缀](replica/fourprefix.md)得到[接触密度](replica/density.md)，再由[共用一条桥的二阶幂尾](replica/armtail.md)、[两枚四荷与普通腿](replica/fourword.md)、[单极展开](replica/quarticpole.md)及[接触处的四臂时间](replica/fourtime.md)，把按 $R^3\sqrt{K_4(R)}$ 归一的[同图格点接触测度](replica/contact.md)定为这两条极限布朗桥交点局部时间的严格正倍数。不同于下文按 $R^3 b_R^2$ 归一的接触量，此处允许 $b_R/g_R\to0$ 且仍保留正倍数。 [多枚分离四荷](replica/completion.md)及[两次同点双标签交换](replica/doublefusion.md)进一步确定该比例为 $1/\sqrt6$，四荷在自身单位下完全投影到磁场的 Wick 四次式。[沿同一列降一阶](replica/descent.md)，三荷也完全投影。 [接入桥的两份时间](replica/turn.md)与[两条接入桥的接触](replica/outward.md)还给出[四荷相对振幅按二荷比的六次方传递](replica/sixth.md)，允许磁振幅匹配的外端未预先作四荷筛选。 [三、四荷纪录的同步计数](replica/frequent.md)使这些内端在一列对数区间上占满比例。[三枚远端的交错估计](reconnect/interlace.md)保留三荷传递比的一份固定比例。[三层端点的相对估计](reconnect/tower.md)允许把一根反端继续送远。
+进一步取回归子列，在同一端窗的指定几何和一个内盒中，用[四枚前缀](replica/fourprefix.md)得到[接触密度](replica/density.md)，再由[共用一条桥的二阶幂尾](replica/armtail.md)、[两枚四荷与普通腿](replica/fourword.md)、[单极展开](replica/quarticpole.md)及[接触处的四臂时间](replica/fourtime.md)，把按 $R^3\sqrt{K_4(R)}$ 归一的[同图格点接触测度](replica/contact.md)定为这两条极限布朗桥交点局部时间的严格正倍数。不同于下文按 $R^3 b_R^2$ 归一的接触量，此处允许 $b_R/g_R\to0$ 且仍保留正倍数。
+
+[多枚分离四荷](replica/completion.md)及[两次同点双标签交换](replica/doublefusion.md)进一步确定该比例为 $1/\sqrt6$，四荷在自身单位下完全投影到磁场的 Wick 四次式。[沿同一列降一阶](replica/descent.md)，三荷也完全投影。
+
+[接入桥的两份时间](replica/turn.md)与[两条接入桥的接触](replica/outward.md)还给出[四荷相对振幅按二荷比的六次方传递](replica/sixth.md)，允许磁振幅匹配的外端未预先作四荷筛选。 [三、四荷纪录的同步计数](replica/frequent.md)使这些内端在一列对数区间上占满比例。[三枚远端的交错估计](reconnect/interlace.md)保留三荷传递比的一份固定比例。[三层端点的相对估计](reconnect/tower.md)允许把一根反端继续送远。把[同点四荷的一根反端留近](reconnect/clusterword.md)，外层的分离读数约化成三荷。
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
