@@ -114,6 +114,8 @@
 
 [接入桥的两份时间](replica/turn.md)与[两条接入桥的接触](replica/outward.md)还给出[四荷相对振幅按二荷比的六次方传递](replica/sixth.md)，允许磁振幅匹配的外端未预先作四荷筛选。 [三、四荷纪录的同步计数](replica/frequent.md)使这些内端在一列对数区间上占满比例。[三枚远端的交错估计](reconnect/interlace.md)保留三荷传递比的一份固定比例。[三层端点的相对估计](reconnect/tower.md)允许把一根反端继续送远。把[同点四荷的一根反端留近](reconnect/clusterword.md)，外层的分离读数约化成三荷。
 
+[近胞二次](reconnect/cell.md)与[条件角图的接触预测](reconnect/angular.md)，配合[互离三次](reconnect/threecell.md)及[改接两根近端](replica/retreat.md)，排除[指定参考臂的外逃](replica/escape.md)。在该处条件下有 $B_4(h_r,h_t,h_s^2)/\sigma_r\le M_3(r,t)q_{ts}+o(1)$。
+
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
 [分量数加二的真空图](arrival/wedge.md)给出实能量方差比较的另一种等价形式，即平均行列式的对数二次项非正。相关的两个较强猜想在单边图上都失败。
@@ -868,7 +870,7 @@ $$
 
 在 W 和可积二荷牛顿纪录上，两座相距宏观、半径低阶的小盒的缝边资料，在[一端各一枚普通荷](skew/mixing.md)时，对任意两份各自筛选都渐近独立。[一端的多壳平均](arrival/count.md)把结论推广到真二荷、有共同纪录的真三荷及磁振幅匹配的缩窗二荷，并给出到远镜面的二阶强逼近。没有除以稀有筛选的质量。 [增长的一荷权](skew/weighted.md)给出四阶量相对于磁单位的绝对小量，仍缺换成真实横向读数的相对精度。 [一荷三腿的实横轴形式](skew/spectator.md)与原词之差必须送出三根穿透线。 [多壳的定量检验](skew/resonance.md)还需未筛选桥上的壳时间下尾。 对 [Laplace 磁窗的整面预测](skew/trace.md)，不假设 W，按相对磁振幅的损失计，高矩有固定幂增益。 另有[二维磁窗的四阶亏损](skew/surface.md)的相对幂估计。 [在面预测中插入任意固定阶普通磁窗](skew/product.md)可以保留原来的二阶量级。 [镜面磁多项式](skew/mirror.md)可由体积读数检验。[真点的相对上界](skew/sharp.md)与[分离增益](skew/separated.md)还去掉了二维磁窗的幂损失。[真点四阶的解析插值](skew/chart.md)可在同一单位下保留物理差分。
 
-[两种空间奇性的衰减](skew/parity.md)对近面平方范数分别给出三次与五次幂。[两枚真点对同侧远窗的角差](skew/orbit.md)能保留缩短距离时的增益。
+[两种空间奇性的衰减](skew/parity.md)对近面平方范数分别给出三次与五次幂。[两枚真点对同侧远窗的角差](skew/orbit.md)能保留缩短距离时的增益。 [多枚离点的 Laplace 插入](skew/peel.md)通过逐次反射另有相对幂增益，能把同侧互离远窗下的[宏观对角跳跃](skew/collar.md)限制到更小的近距。
 
 另一种办法能保留[稀少同号表后的同点双标记](replica/reserve.md)。先以平滑权平均一处位置，再由[空带的解析平移](replica/strip.md)得到任意有限多个分离真点的联合质量。对 $k\le4$ 条起于原点的同向臂，在径向外壳下利用[六个轨道点](positive/orbit.md)，把换端响应由同一位置的实际时间上控。用[同根多臂的条件时间](summable/duration.md)，可把长区间上响应的上界压到只依赖二荷及较低一阶振幅对数的多项式。
 
