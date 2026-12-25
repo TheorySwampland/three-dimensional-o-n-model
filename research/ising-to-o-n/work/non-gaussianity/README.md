@@ -112,7 +112,7 @@
 
 原图上的[磁块支撑](skew/support.md)和[普通桥的接入](plateau/locality.md)可用布朗命中来检验。[删桥后的支撑](plateau/rooted.md)和[新桥每段的本地磁质量](skew/local.md)给出[支撑外的精确狄利克雷核](skew/exterior.md)，适用于任意固定有限 $N\ge3$ 的全空间删桥平均极限，以及三分量的原图单轴。匿名桥还允许识别[端点经验测度的条件中心及涨落](arrival/cloud.md)。[每个支撑点的球质量](skew/dimension.md)给出维数 $5/2$，[闭支撑唯一确定块上的测度](skew/shape.md)。[公布所有接入选中块的桥](arrival/censor.md)后，无须再对桥数取平均。对[扣量前后的稀疏符号](cascade/signentropy.md)，需有[熵与磁平方的发散协方差](cascade/entropycharge.md)。[沿连通小盒读稀疏符号](cascade/scan.md)后，双向熵下界对抽签参数为线性。给定[若干真空圈](skew/soup.md)后的余表仍有[支撑外的布朗圈汤](skew/loop.md)；[同块两端的取样](arrival/graft.md)等价于用一条独立布朗桥合并撞到的磁块。[高斯符号观测](cascade/gaussian.md)也有同样的检验。只给一根轴的绝对值，[体积比例趋零的选区](cascade/mask.md)仍承载其余轴的磁场。
 
-在相同的圈表耦合中，[块内圈的补偿占用](skew/inside.md)由块支撑确定。结合 Cai–Ding 定理，得到各处都要[额外合并无穷多个直接相交簇](skew/glue.md)。这种合并同样出现在度量图高斯场，尚未排除。给定[有限批布朗桥](arrival/fusion.md)，两条轨迹若相交，已会有一枚原磁块同时碰到两者。另有[沿已知桥的稀疏符号检验](plateau/signal.md)，该检验在放回桥时保留桥上的强制开边。
+在相同的圈表耦合中，[块内圈的补偿占用](skew/inside.md)由块支撑确定。结合 Cai–Ding 定理，得到各处都要[额外合并无穷多个直接相交簇](skew/glue.md)。这种合并同样出现在度量图高斯场，尚未排除。给定[有限批布朗桥](arrival/fusion.md)，两条轨迹若相交，已会有一枚原磁块同时碰到两者。另有[沿已知桥的稀疏符号检验](plateau/signal.md)，该检验在放回桥时保留桥上的强制开边。[局部磁量下界](arrival/extent.md)同时适用于所有穿出相应尺度的块。对底表，两分离球半径 $r,s$、距离 $d$ 时，[有块连接的概率](arrival/reach.md)为 $\sqrt{rs}/d$ 的量级，还有相应的多块上界。
 
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
