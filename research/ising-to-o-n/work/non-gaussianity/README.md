@@ -535,7 +535,7 @@ $$
 
 [镜像前缀的双侧测试](slow/factor.md)允许 Hilbert 单位球的内积，且选较宽的对面终窗时，对换端密度本身得到 $O(s/L)$ 的二阶矩。
 
-在 $N=3,4$，[磁窗标准差沿真实桥的总变差](slow/variation.md)可用同点三荷和端点项控制。若实际时钟增长上指数 $p<3/2$，则宽纪录处一条跨盒桥全程对充分小内窗的费用趋零。允许从任意侧进入内窗。
+在 $N=3,4$，[磁窗标准差沿真实桥的总变差](slow/variation.md)可用同点三荷和端点项控制。若实际时钟增长上指数 $p<3/2$，则宽纪录处一条跨盒桥全程对充分小内窗的费用趋零。允许从任意侧进入内窗。在[同一条桥的末图磁能量](stair/energy.md)中，两枚时间标记再接一条普通桥可按二荷二点付费。[读完后再选探针](stair/adaptive.md)至多付对数幂。
 
 同一分量范围的[局部振幅边缘](slow/marginal.md)沿真实桥的变差在 $p<7/4$ 时对充分稀少的固定格点集趋零。[两枚真实键的比较](slow/edge.md)还可用一枚端点二荷二点上控能量协方差绝对值。
 
@@ -793,7 +793,7 @@ $$
 
 [单弱端的全部分量版](arrival/transfer.md)适用于原偶周期图、$\beta_*$ 和 W。对每个固定有限 $N\ge3$，[纵场夹逼一访](arrival/mark.md)和[带横场的同号插入](arrival/passive.md)代替两块正关联。在宽二荷纪录上，以实际端点响应作分母，得到弱桥的一访与有序二访，且任意固定批额外普通桥的全时钟仍取参考值。$p=1+\eta$ 纪录上还有带余项的三访、切口两侧的壳平均和 $O(1/k)$ 的锥势上界。此处只允许原图上任意弱起端，另一端仍由固定磁窗控制。在宽纪录指数 $\rho<2$ 时，实际的[单层格点平面占时](replica/membrane.md)可用趋薄的体层代替，同时控制所有前缀，并允许指定真终点。还可把[两枚磁端都放在真格面](replica/flat.md)或[随机转动格面](replica/slant.md)，最终[按实际端点分小胞](replica/roughend.md)允许任意固定批磁端都是维数 $D>\rho$ 的薄窗。
 
-任意固定有限 $N\ge3$，W 及宽二荷纪录下，[在真实前缀上作任意有界筛选](replica/witness.md)后，未动半空间内每处时间标记都可按次序换端，适用于少于 $N$ 次标记。[给定真正的首达位置](replica/faceprobe.md)后，取终窗 $g$ 在前方，按 $g/(\alpha Gg)$ 计时已有条件均值一、二阶矩二和固定概率下界。$\rho<2$ 时还可取真面。这些换端误差是未除筛选质量的绝对误差。另有[额外零点出现后的中心选择](replica/posthit.md)、[单点磁插入](stair/point.md)及[空带后的余图二点上界](stair/separated.md)。也可[同时筛选两条桥的前缀](replica/jointarm.md)，三色时二阶需保留接法之和。[整层间的插入](reconnect/smooth.md)在 $L^q\to L^p$，$p<q$，可由同尺度空间平均控制。[点插入的二阶算子范数](stair/regular.md)另付 $\sum_{j\ge1}g_{jd}$ 的代价。用[随高度递减的势](replica/hazardwall.md)进一步得到[首达点前方的真实近场上界](replica/earlyrow.md)。若 $\Phi(r)\gtrsim r^p$ 且 $p<2$，前方自然时间占比按幂消失。
+任意固定有限 $N\ge3$，W 及宽二荷纪录下，[在真实前缀上作任意有界筛选](replica/witness.md)后，未动半空间内每处时间标记都可按次序换端，适用于少于 $N$ 次标记。[给定真正的首达位置](replica/faceprobe.md)后，取终窗 $g$ 在前方，按 $g/(\alpha Gg)$ 计时已有条件均值一、二阶矩二和固定概率下界。$\rho<2$ 时还可取真面。这些换端误差是未除筛选质量的绝对误差。另有[额外零点出现后的中心选择](replica/posthit.md)、[单点磁插入](stair/point.md)及[空带后的余图二点上界](stair/separated.md)。也可[同时筛选两条桥的前缀](replica/jointarm.md)，三色时二阶需保留接法之和。[整层间的插入](reconnect/smooth.md)在 $L^q\to L^p$，$p<q$，可由同尺度空间平均控制。[点插入的二阶算子范数](stair/regular.md)另付 $\sum_{j\ge1}g_{jd}$ 的代价。用[随高度递减的势](replica/hazardwall.md)进一步得到[首达点前方的真实近场上界](replica/earlyrow.md)。若 $\Phi(r)\gtrsim r^p$ 且 $p<2$，前方自然时间占比按幂消失。[整面片的真实时间高矩](replica/recordtime.md)还限制了首达前贴近该层的一段。在同一张旧图上，[从未来每层任意选一点](stair/line.md)可以同时控制这些点的磁核行和，另有[旧端到未动点的局部均值上界](stair/local.md)。
 
 利用[纵源极点的总留数](arrival/pole.md)和[真实终点的壳平均](arrival/third.md)，在同一 $p=1+\eta$ 纪录上，终点测试紧支于大窗的正内区时，$N\ge4$ 的有序三访也已取等。$N=3$ 时的误差对三个标记完全对称，在互离位置作为真实终点的有号测度有局部有界密度。
 
