@@ -82,7 +82,7 @@
 
 [两次逐点变轴](reconnect/torque.md)在同一尺度上要求一项指定三桥读数严格为负。把分量任分成两组，由[同一条桥的正反向预测](plateau/split.md)可得两份受限的空间梯度能量，但同点预测差的占用加权平方和须至少有 $1/(R b_R)$ 的量级。这两项还缺反方向的控制。 由[第三轴平方的一次读数](arrival/torque.md)，光滑乘子的一次导数可从一列磁范数趋零的随机权中取出，而且三桥式中相减的两项都须发散。[迭代至任意阶](plateau/derivative.md)还能得到每个符号团簇上的相应公式及条件二点逆矩阵的能量发散。 [两区转角的混合响应](plateau/scorepair.md)在一次绝对矩下也发散。另有[整层转移的慢方向](arrival/layer.md)、[Ising 三次投影的逆核符号判据](cascade/precision.md)以及[条件符号图在扩散时间内冻结](cascade/glauber.md)。 [每个固定荷数](arrival/multipole.md)的两区响应都须有无界正负部，且能用各区一份有界单轴测试选出。[整层热浴](cascade/layerfreeze.md)也满足同样的冻结结论。 还可[只守恒一根轴的带噪平方和](arrival/conserve.md)。[停在磁窗自相关减半处的梯度](arrival/weightedflow.md)必须集中在小概率事件上。[扩充状态后的可逆链](cascade/liftchain.md)保留了条件符号核及其高次导数限制。另有[按未用边耗尽的逐点转角](plateau/exhaust.md)和[其终点的普通磁窗比较](plateau/ending.md)，以及[实指数扭转产生的负方向](replica/twist.md)。
 
-在此可逆链中，[两端环境的磁窗](cascade/mehler.md)对绝对值有均匀混合的 Mehler 公式。另一方面，[给定 FK 图的有序翻号](plateau/permutation.md)把普通布朗桥占用写成同一团簇两段的交量。
+在此可逆链中，[两端环境的磁窗](cascade/mehler.md)对绝对值有均匀混合的 Mehler 公式。另一方面，[给定 FK 图的有序翻号](plateau/permutation.md)把普通布朗桥占用写成同一团簇两段的交量。[细尺度环境的二端相关](cascade/localdata.md)有一项来自同一绝对值表的正下界。[磁极点的环境](cascade/instant.md)对主磁窗则瞬时混匀。[只放大一轴](cascade/onepole.md)时只需在最大块读另一轴，加[确定性大场](cascade/ghost.md)可将恢复的均方误差压至场强的逆四次。
 
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
