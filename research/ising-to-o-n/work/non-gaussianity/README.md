@@ -110,7 +110,7 @@
 
 在三分量原图的磁块极限中，[给定若干块后的高斯混合](arrival/mixture.md)有[逐点的吸收上界](arrival/taboo.md)。[再给出未接入的桥](skew/probe.md)，得到确定的条件高斯协方差和[相应预解式的上界](skew/killed.md)。[所有真实轴同时保留](skew/nest.md)允许在任意固定有限 $N$ 的删桥平均极限上使用。三分量还有[保留旧接入标记后的布朗实验](plateau/witness.md)。在[隐去越来越多条普通桥](arrival/blind.md)时，可以给出其余所有轴的实际格点坐标。
 
-原图上的[磁块支撑](skew/support.md)和[普通桥的接入](plateau/locality.md)可用布朗命中来检验。[删桥后的支撑](plateau/rooted.md)和[新桥每段的本地磁质量](skew/local.md)给出[支撑外的精确狄利克雷核](skew/exterior.md)，适用于任意固定有限 $N\ge3$ 的全空间删桥平均极限，以及三分量的原图单轴。匿名桥还允许识别[端点经验测度的条件中心及涨落](arrival/cloud.md)。[每个支撑点的球质量](skew/dimension.md)给出维数 $5/2$，[闭支撑唯一确定块上的测度](skew/shape.md)。[公布所有接入选中块的桥](arrival/censor.md)后，无须再对桥数取平均。对[扣量前后的稀疏符号](cascade/signentropy.md)，需有[熵与磁平方的发散协方差](cascade/entropycharge.md)。[沿连通小盒读稀疏符号](cascade/scan.md)后，双向熵下界对抽签参数为线性。给定[若干真空圈](skew/soup.md)后的余表仍有[支撑外的布朗圈汤](skew/loop.md)；[同块两端的取样](arrival/graft.md)等价于用一条独立布朗桥合并撞到的磁块。
+原图上的[磁块支撑](skew/support.md)和[普通桥的接入](plateau/locality.md)可用布朗命中来检验。[删桥后的支撑](plateau/rooted.md)和[新桥每段的本地磁质量](skew/local.md)给出[支撑外的精确狄利克雷核](skew/exterior.md)，适用于任意固定有限 $N\ge3$ 的全空间删桥平均极限，以及三分量的原图单轴。匿名桥还允许识别[端点经验测度的条件中心及涨落](arrival/cloud.md)。[每个支撑点的球质量](skew/dimension.md)给出维数 $5/2$，[闭支撑唯一确定块上的测度](skew/shape.md)。[公布所有接入选中块的桥](arrival/censor.md)后，无须再对桥数取平均。对[扣量前后的稀疏符号](cascade/signentropy.md)，需有[熵与磁平方的发散协方差](cascade/entropycharge.md)。[沿连通小盒读稀疏符号](cascade/scan.md)后，双向熵下界对抽签参数为线性。给定[若干真空圈](skew/soup.md)后的余表仍有[支撑外的布朗圈汤](skew/loop.md)；[同块两端的取样](arrival/graft.md)等价于用一条独立布朗桥合并撞到的磁块。[高斯符号观测](cascade/gaussian.md)也有同样的检验。只给一根轴的绝对值，[体积比例趋零的选区](cascade/mask.md)仍承载其余轴的磁场。
 
 在相同的圈表耦合中，[块内圈的补偿占用](skew/inside.md)由块支撑确定。结合 Cai–Ding 定理，得到各处都要[额外合并无穷多个直接相交簇](skew/glue.md)。这种合并同样出现在度量图高斯场，尚未排除。
 
@@ -1148,7 +1148,7 @@ $$
 
 只扣除前三阶累积量的递进可用于[同时报告](positive/transport.md)和[逐面报告](positive/phase.md)，还可[按标签间隙调整最高阶](positive/ladder.md)并[撤去一枚活动指标](positive/seam.md)。[按深度取细格](slow/stratum.md)、[三阶校正](slow/third.md)与[有号的时段截断](slow/triangle.md)处理相应的矩阵条件。[镜像分量分开计数](slow/doublet.md)使单层的细格费用降到 $j^{j/4}$，另有[允许一枚未投影的槽](slow/stitch.md)的终止界。仍需处理多层与混合粗细位置。
 
-对[镜像中的标量外推](positive/polynomial.md)配[共同平移校正](slow/exchange.md)和[频带限制](slow/subspace.md)，可做粗细标签混用。将[筛选](positive/prune.md)保留到真面，[回到原空间](slow/fold.md)，再取[一个法向标记](slow/translate.md)，得到[有间隙时的终止界](slow/junction.md)。[在整条轨迹上条件化](positive/change.md)会给创新增加一项，尚待处理。[适应地删除样本](positive/dominance.md)时还可使用只在未来槽上成立的矩阵序。另有[按时间区间分开的四次和](positive/pinch.md)及[给矩阵的一侧添加低阶张量](positive/creation.md)的界。利用[递减的筛选权](positive/companion.md)可作双侧校正，另有[一侧在空带的矩阵估计](slow/far.md)。
+对[镜像中的标量外推](positive/polynomial.md)配[共同平移校正](slow/exchange.md)和[频带限制](slow/subspace.md)，可做粗细标签混用。将[筛选](positive/prune.md)保留到真面，[回到原空间](slow/fold.md)，再取[一个法向标记](slow/translate.md)，得到[有间隙时的终止界](slow/junction.md)。[在整条轨迹上条件化](positive/change.md)会给创新增加一项，尚待处理。[适应地删除样本](positive/dominance.md)时还可使用只在未来槽上成立的矩阵序。另有[按时间区间分开的四次和](positive/pinch.md)及[给矩阵的一侧添加低阶张量](positive/creation.md)的界。利用[递减的筛选权](positive/companion.md)可作双侧校正，另有[一侧在空带的矩阵估计](slow/far.md)。[双侧的矩阵递进](positive/controller.md)将[低阶插入](positive/insert.md)与[有空带时的一侧支配](slow/cap.md)分开。另有[远离已知真面的起点](slow/start.md)估计。
 
 [八份同值钉扎](cascade/pin.md)给出有限周期的另一项充分条件。还可以只读[一份弱振幅报告](cascade/diagonal.md)，要求同一实参下镜像两盒报告密度的平方根积分在某个固定小剂量上有界，允许明确的几何损失。由[振幅累积量的生成树界](cascade/tree.md)可估计[任意固定阶 Appell 多项式的预测](cascade/appell.md)和[对角积分的全部固定阶起点导数](cascade/graph.md)。从零到正剂量的一致控制仍缺。
 
