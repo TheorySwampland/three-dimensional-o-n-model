@@ -556,7 +556,7 @@ $$
 
 对[一枚正真点与任意多枚负真点](radiallaw/mask.md)，另有保留两根弱臂实际单位的多项式限制。 [两个内点的可见磁势](radiallaw/visible.md)可继续读出[同臂二访](radiallaw/quadratic.md)并约束一次时间常数。 [异臂的交叉约束](radiallaw/cross.md)保留了一张平移正定核。 [任意多枚平面标记](radiallaw/higher.md)借一根实横轴消去了三分量二访的剩余项。 [一端再送远的三访](radiallaw/third.md)把尚存的异常局限到零时间原子。 [一端送远后的整份占用](radiallaw/alive.md)只有无限布朗占用及零测度两种可能。[两端的零时间事件互斥](radiallaw/either.md)，再以[两根弱臂下的磁源系数](radiallaw/difference.md)读两臂占用之差，得[整份联合占用](radiallaw/jointtime.md)。在秩一假设下，若两臂均有时间，其占用条件独立。 [共纵轴的任意多类真点](radiallaw/color.md)也有[多方向磁源公式](radiallaw/copy.md)。 [矩阵势](radiallaw/matrix.md)与[高斯均值配平](radiallaw/magnet.md)进一步给出两根接入臂的联合可见次序，包括三分量。
 
-[冻结重复远标签](radiallaw/relay.md)允许在辅助反端估计中保留真实的接入单位。若有一部分弱臂消失，[同一删圈历史下真点位置的两种分配](radiallaw/screen.md)必须渐近分离。
+[冻结重复远标签](radiallaw/relay.md)允许在辅助反端估计中保留真实的接入单位。若有一部分弱臂消失，[同一删圈历史下真点位置的两种分配](radiallaw/screen.md)必须渐近分离。 进一步，[双弱桥的实指数传递](radiallaw/double.md)和[分壳锥场](radiallaw/live.md)在可积牛顿纪录、磁振幅匹配及秩一式下给出 $\ell=c=1$。在真实接入单位下两臂均有全部布朗标记次序，允许内外二荷比趋零。
 
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
@@ -865,6 +865,8 @@ $$
 [双前缀的正差](replica/stoplaw.md)只需估计混合近远腿的总变差。改给[任意边集的定向角计数与横色实高斯](replica/reveal.md)时有同类停时结论及密度的强矩界。
 
 在 W 和可积二荷牛顿纪录上，两座相距宏观、半径低阶的小盒的缝边资料，在[一端各一枚普通荷](skew/mixing.md)时，对任意两份各自筛选都渐近独立。[一端的多壳平均](arrival/count.md)把结论推广到真二荷、有共同纪录的真三荷及磁振幅匹配的缩窗二荷，并给出到远镜面的二阶强逼近。没有除以稀有筛选的质量。 [增长的一荷权](skew/weighted.md)给出四阶量相对于磁单位的绝对小量，仍缺换成真实横向读数的相对精度。 [一荷三腿的实横轴形式](skew/spectator.md)与原词之差必须送出三根穿透线。 [多壳的定量检验](skew/resonance.md)还需未筛选桥上的壳时间下尾。 对 [Laplace 磁窗的整面预测](skew/trace.md)，不假设 W，按相对磁振幅的损失计，高矩有固定幂增益。 另有[二维磁窗的四阶亏损](skew/surface.md)的相对幂估计。 [在面预测中插入任意固定阶普通磁窗](skew/product.md)可以保留原来的二阶量级。 [镜面磁多项式](skew/mirror.md)可由体积读数检验。[真点的相对上界](skew/sharp.md)与[分离增益](skew/separated.md)还去掉了二维磁窗的幂损失。[真点四阶的解析插值](skew/chart.md)可在同一单位下保留物理差分。
+
+[两种空间奇性的衰减](skew/parity.md)对近面平方范数分别给出三次与五次幂。[两枚真点对同侧远窗的角差](skew/orbit.md)能保留缩短距离时的增益。
 
 另一种办法能保留[稀少同号表后的同点双标记](replica/reserve.md)。先以平滑权平均一处位置，再由[空带的解析平移](replica/strip.md)得到任意有限多个分离真点的联合质量。对 $k\le4$ 条起于原点的同向臂，在径向外壳下利用[六个轨道点](positive/orbit.md)，把换端响应由同一位置的实际时间上控。用[同根多臂的条件时间](summable/duration.md)，可把长区间上响应的上界压到只依赖二荷及较低一阶振幅对数的多项式。
 
