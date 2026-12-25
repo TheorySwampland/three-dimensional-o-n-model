@@ -77,8 +77,7 @@ $$
 $$
  F(P,Q)\ge (\operatorname{Tr} r)^2/\sqrt{K_P K_Q}.
 $$
-又由 (3) 有 $\operatorname{Tr}P'\le K_P(\operatorname{Tr}r)^2$，另一项同理。合并即证。一般有限维中把 $P,Q$ 各与 $\epsilon I/m^2$ 相加，$m=\dim U$。为避免在零谱槽上付 $1/\epsilon$，可直接改用比较矩阵
-$p_\epsilon=p+\epsilon I$、$q_\epsilon=q+\epsilon I$，在 (3) 的两份联合密度中分别只加 $\epsilon^2 I$。此时右侧的常数仍可取原值，因为取迹知 $K_P,K_Q\ge1$。应用 (2) 时须注意 (1) 的第零项原为 $p,q$。以下给出能保留第零项的逼近。
+又由 (3) 有 $\operatorname{Tr}P'\le K_P(\operatorname{Tr}r)^2$，另一项同理。合并即证。有限维有核时取 $p_\epsilon=p+\epsilon I$ 和 $q_\epsilon=q+\epsilon I$，同时调整联合矩阵。
 
 将 $P$ 写为 $p\otimes\bar p+L_1$，$\mathscr R L_1\ge0$。用
 $$
