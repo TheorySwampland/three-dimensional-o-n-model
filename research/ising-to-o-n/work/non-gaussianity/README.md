@@ -90,7 +90,9 @@
 
 在此可逆链中，[两端环境的磁窗](cascade/mehler.md)对绝对值有均匀混合的 Mehler 公式。[细尺度环境的二端相关](cascade/localdata.md)有一项来自同一绝对值表的正下界。[磁极点的环境](cascade/instant.md)对主磁窗则瞬时混匀。[只放大一轴](cascade/onepole.md)时只需在最大块读另一轴，加[确定性大场](cascade/ghost.md)可将恢复的均方误差压至场强的逆四次。
 
-[给定 FK 图的有序翻号](plateau/permutation.md)把普通布朗桥占用写成同一团簇两段的交量。[不同截点](arrival/root.md)共用根附近的放大极限。在截点处仅看[一根斜轴的平方](plateau/oblique.md)就能区分中间态和原态，轴角满足文中的额外条件。
+[切口转色的微分](plateau/pivot.md)在极限中给出沿布朗桥的微积分公式。把[两种转角作括号](plateau/bracket.md)，两份切口之间还有保持全部符号、逐点单向转移平方振幅的运动。用大场的[外点演化](cascade/convexflow.md)，一块首次接入的时刻可以从最终接入子集和初始块表读出。
+
+[给定 FK 图的有序翻号](plateau/permutation.md)把普通布朗桥占用写成同一团簇两段的交量。[不同截点](arrival/root.md)共用根附近的放大极限。在截点处仅看[一根斜轴的平方](plateau/oblique.md)就能区分中间态和原态，轴角满足文中的额外条件。[根附近的两份磁测度](arrival/germ.md)仍给出同一布朗占用，[交换两端](arrival/reciprocal.md)在极限不改变中间态及两段磁测度的律。
 
 用[平稳的带号振幅流](plateau/circulation.md)，同点两种预测的差实际上占去整个占用加权平方和的固定比例。仅用梯度能量不能让两份预测相合。
 
