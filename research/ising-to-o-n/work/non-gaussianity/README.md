@@ -96,7 +96,7 @@
 
 **两条格路的真接触。** 在 $N=3,4$、W、磁盒和上指数二时，[单层磁源的次数](replica/degree.md)、[四荷矩形反射](replica/rectangle.md)及[同图接触的二访增益](replica/fourvisit.md)给出一批正比例的[四荷纪录](replica/fourth.md)。以各自任意非零非负光滑紧支体积窗为四端，在[远离四端的实心盒](replica/bulk.md)中，两条同图指定桥的真实接触时间以统一正概率达到 $c R^3\sqrt{K_4(R)}\ge R^{1-o(1)}$。中面几何还能在两盒同时命中。这一单位可能远小于 $R^3 b_R^2$，不能直接断定四点亏损有正下界。
 
-进一步取回归子列，在同一端窗的指定几何和一个内盒中，用[四枚前缀](replica/fourprefix.md)得到[接触密度](replica/density.md)，再由[共用一条桥的二阶幂尾](replica/armtail.md)、[两枚四荷与普通腿](replica/fourword.md)、[单极展开](replica/quarticpole.md)及[接触处的四臂时间](replica/fourtime.md)，把按 $R^3\sqrt{K_4(R)}$ 归一的[同图格点接触测度](replica/contact.md)定为这两条极限布朗桥交点局部时间的严格正倍数。不同于下文按 $R^3 b_R^2$ 归一的接触量，此处允许 $b_R/g_R\to0$ 且仍保留正倍数。 [多枚分离四荷](replica/completion.md)及[两次同点双标签交换](replica/doublefusion.md)进一步确定该比例为 $1/\sqrt6$，四荷在自身单位下完全投影到磁场的 Wick 四次式。[沿同一列降一阶](replica/descent.md)，三荷也完全投影。
+进一步取回归子列，在同一端窗的指定几何和一个内盒中，用[四枚前缀](replica/fourprefix.md)得到[接触密度](replica/density.md)，再由[共用一条桥的二阶幂尾](replica/armtail.md)、[两枚四荷与普通腿](replica/fourword.md)、[单极展开](replica/quarticpole.md)及[接触处的四臂时间](replica/fourtime.md)，把按 $R^3\sqrt{K_4(R)}$ 归一的[同图格点接触测度](replica/contact.md)定为这两条极限布朗桥交点局部时间的严格正倍数。不同于下文按 $R^3 b_R^2$ 归一的接触量，此处允许 $b_R/g_R\to0$ 且仍保留正倍数。 [多枚分离四荷](replica/completion.md)及[两次同点双标签交换](replica/doublefusion.md)进一步确定该比例为 $1/\sqrt6$，四荷在自身单位下完全投影到磁场的 Wick 四次式。[沿同一列降一阶](replica/descent.md)，三荷也完全投影。 [接入桥的两份时间](replica/turn.md)与[两条接入桥的接触](replica/outward.md)还给出[四荷相对振幅按二荷比的六次方传递](replica/sixth.md)，允许磁振幅匹配的外端未预先作四荷筛选。
 
 与此相关，[树图上的实能量方差](arrival/tree.md)由同号二荷二阶矩控制。对有圈图，[真二荷矩阵](arrival/compound.md)及[同一边数的两套配对](cascade/pairing.md)还各有一个缺口。[两标记的三阶子式](arrival/minor.md)处理 XY 的一部分，固定两端后的[一维球面矩](arrival/sphere.md)把两点比较推进到所有分量。
 
@@ -538,7 +538,7 @@ $$
 
 **余向量已在上述缩窗极限中排除。** 任意固定有限 $N\ge3$，[从留侧的删圈历史选出三枚内点](radiallaw/choose.md)后，用[两枚远标签的有限点检验](radiallaw/test.md)排除非零余核。由此可去掉余向量交叉项，即使 $c_s/c_r\to0$ 也成立。在比值趋零时，磁 Wick 平方前的系数是否为一仍未确定。
 
-对[一枚正真点与任意多枚负真点](radiallaw/mask.md)，另有保留两根弱臂实际单位的多项式限制。 [两个内点的可见磁势](radiallaw/visible.md)可继续读出[同臂二访](radiallaw/quadratic.md)并约束一次时间常数。 [异臂的交叉约束](radiallaw/cross.md)保留了一张平移正定核。 [任意多枚平面标记](radiallaw/higher.md)借一根实横轴消去了三分量二访的剩余项。 [一端再送远的三访](radiallaw/third.md)把尚存的异常局限到零时间原子。 [一端送远后的整份占用](radiallaw/alive.md)只有无限布朗占用及零测度两种可能。[两端的零时间事件互斥](radiallaw/either.md)，再以[两根弱臂下的磁源系数](radiallaw/difference.md)读两臂占用之差，得[整份联合占用](radiallaw/jointtime.md)。在秩一假设下，若两臂均有时间，其占用条件独立。
+对[一枚正真点与任意多枚负真点](radiallaw/mask.md)，另有保留两根弱臂实际单位的多项式限制。 [两个内点的可见磁势](radiallaw/visible.md)可继续读出[同臂二访](radiallaw/quadratic.md)并约束一次时间常数。 [异臂的交叉约束](radiallaw/cross.md)保留了一张平移正定核。 [任意多枚平面标记](radiallaw/higher.md)借一根实横轴消去了三分量二访的剩余项。 [一端再送远的三访](radiallaw/third.md)把尚存的异常局限到零时间原子。 [一端送远后的整份占用](radiallaw/alive.md)只有无限布朗占用及零测度两种可能。[两端的零时间事件互斥](radiallaw/either.md)，再以[两根弱臂下的磁源系数](radiallaw/difference.md)读两臂占用之差，得[整份联合占用](radiallaw/jointtime.md)。在秩一假设下，若两臂均有时间，其占用条件独立。 [共纵轴的任意多类真点](radiallaw/color.md)也有[多方向磁源公式](radiallaw/copy.md)。
 
 [一次换色的多仿检验](plateau/twist.md)可用带号内窗消去常数磁势。在内端 $b_S/g_S\to0$ 的牛顿纪录上，[固定位置的三枚腿](plateau/constant.md)表明该检验正好重现普通反号远腿的 Rayleigh 式。须另外利用多次换色或混合符号的信息。
 
@@ -846,7 +846,7 @@ $$
 
 [双前缀的正差](replica/stoplaw.md)只需估计混合近远腿的总变差。改给[任意边集的定向角计数与横色实高斯](replica/reveal.md)时有同类停时结论及密度的强矩界。
 
-在 W 和可积二荷牛顿纪录上，两座相距宏观、半径低阶的小盒的缝边资料，在[一端各一枚普通荷](skew/mixing.md)时，对任意两份各自筛选都渐近独立。[一端的多壳平均](arrival/count.md)把结论推广到真二荷、有共同纪录的真三荷及磁振幅匹配的缩窗二荷，并给出到远镜面的二阶强逼近。没有除以稀有筛选的质量。 [增长的一荷权](skew/weighted.md)给出四阶量相对于磁单位的绝对小量，仍缺换成真实横向读数的相对精度。 [一荷三腿的实横轴形式](skew/spectator.md)与原词之差必须送出三根穿透线。 [多壳的定量检验](skew/resonance.md)还需未筛选桥上的壳时间下尾。
+在 W 和可积二荷牛顿纪录上，两座相距宏观、半径低阶的小盒的缝边资料，在[一端各一枚普通荷](skew/mixing.md)时，对任意两份各自筛选都渐近独立。[一端的多壳平均](arrival/count.md)把结论推广到真二荷、有共同纪录的真三荷及磁振幅匹配的缩窗二荷，并给出到远镜面的二阶强逼近。没有除以稀有筛选的质量。 [增长的一荷权](skew/weighted.md)给出四阶量相对于磁单位的绝对小量，仍缺换成真实横向读数的相对精度。 [一荷三腿的实横轴形式](skew/spectator.md)与原词之差必须送出三根穿透线。 [多壳的定量检验](skew/resonance.md)还需未筛选桥上的壳时间下尾。 对 [Laplace 磁窗的整面预测](skew/trace.md)，不假设 W，按相对磁振幅的损失计，高矩有固定幂增益。
 
 另一种办法能保留[稀少同号表后的同点双标记](replica/reserve.md)。先以平滑权平均一处位置，再由[空带的解析平移](replica/strip.md)得到任意有限多个分离真点的联合质量。对 $k\le4$ 条起于原点的同向臂，在径向外壳下利用[六个轨道点](positive/orbit.md)，把换端响应由同一位置的实际时间上控。用[同根多臂的条件时间](summable/duration.md)，可把长区间上响应的上界压到只依赖二荷及较低一阶振幅对数的多项式。
 
