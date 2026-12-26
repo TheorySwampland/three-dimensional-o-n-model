@@ -63,10 +63,10 @@ $$
 
 * [G61](../work/current/floor.md) 给全频横向方差正下界的阈值 $t_{{\rm C},N}$ 一个有限的物理质量上界。[L63](../work/current/ordered.md) 用固定大小的[单极核心](../work/diagonal/core.md)和[绕孔的联络](../work/current/frame.md)把裸单极长程序也推进到固定物理质量。存在有限 $t_0$，对所有充分细层有
     $$
-                 t_{N,{\rm H}}\le t_{{\rm C},N}
+                 t_{N,{\rm H}}\le t_{{\rm M},N}\le t_{{\rm C},N}
                        \le t_{{\rm mon},N}\le t_0 .
     $$
-    左端是[已控制的有隙参考层](../work/gauge/coulomb.md#正响应的阈值)，有有限的校准极限。对 $t\ge t_0$，固定 $N$ 及端点先沿所有正方偶环面送体积，再对端距取下确界，单位反荷二点下界 $b_N>0$ **允许依赖层数**。
+    其中新增的中间界用 [G93](../work/current/modulus.md) 从零动量留数控制恒磁源压强的强凸性，$t_{{\rm M},N}$ 是正宽度平台消失的门槛。左端是[已控制的有隙参考层](../work/gauge/coulomb.md#正响应的阈值)，有有限的校准极限。对 $t\ge t_0$，固定 $N$ 及端点先沿所有正方偶环面送体积，再对端距取下确界，单位反荷二点下界 $b_N>0$ **允许依赖层数**。
 * [D44](../work/diagonal/penetration.md) 对充分大且固定的 $t$，在每层沿共同容许的周期边长给贯穿磁通配分比的离散高斯上下界。单位周期代价线性增长、逆边长衰减及恒磁源平台三个阈值也在有界物理质量段。此项保留原文的容许边长条件。[D45](../work/diagonal/magnet.md) 在固定参数下另给指定三向磁密度的凸自由能。
 * 这些界未证明各阈值聚并或各自唯一收敛。即使固定格距上已有长程序，也不能从 $b_N$ 推出去格距后有非零点状单极。[L53–L55](../work/lattice/sector.md) 在带荷谱底有物理上界后构造连续磁通表示，在有隙真空的额外条件下由[无穷远磁通](../work/lattice/infinity.md)区分整数荷。带荷态的[短距定位代价](../work/lattice/recovery.md)与[时间零磁通双交换子](../work/lattice/commutator.md)已有计算，仍需把局域带荷场和单位荷的 XY 磁场对应起来。
 
@@ -97,6 +97,23 @@ $$
 
 [大正质量的谱重](../work/convex/residue.md)给 $1-w_{t\pm}\sim e^2/(24\pi\sqrt t)$，并给全部动量的首项。热场与整数物质流的[联合短距律](../work/gauge/joint.md)共用一份布朗回路集，在短距 $r\downarrow0$ 与 $r\sqrt t\to m$ 的[有质量窗口](../work/gauge/crossover.md)中出现相应质量因子。[单极背景](../work/gauge/monopole.md)给出短距相对读数，未取代固定物理间隔的带荷极限。
 
+## 恒磁源和真实磁通的大偏差
+
+取物理边长 $R$ 和三向整数周期 $K$。以 $R^{-3}\log E\exp(R H\cdot K)$ 的极限定义 $G(t,H)$。先送体积再去格距。[G110](../work/convex/constant.md) 给出实质量和三向磁源紧集上的唯一极限及磁密度 $K/R^2$ 的凸共轭代价 $A(t,B)$。关键的[高层修复](../work/convex/descent.md)保留全部三个周期。
+
+[G124](../work/current/large.md) 在全空间给 $L^{-3}J(F(\cdot/L))$ 以 $L^3$ 为速度的好大偏差，率为散度零平方可积场上的 $\int A(t,v(x))\,dx$，其它场为无穷。允许与去格距同时按任意速度取极限，也可先取连续真空或先在每层取长波。$G,A$ 均有完整旋转不变性。任一非零的光滑紧支圆环切向窗 $F=u(r,z)e_\theta$ 有
+$$
+   \lim_{L\to\infty} L^{-3}\log E e^{sJ(F(\cdot/L))}
+         =2\pi\int r\,G(t,su(r,z)e_0)\,dr\,dz .
+$$
+
+[G107](../work/current/fugacity.md) 和 [G122](../work/current/width.md) 给出 $G(t,\cdot)$ 的零集恰是半径
+$$
+             h_*(t)=\lim_{b\to\infty}m_b(t)/b
+                         =\inf_{b\ge1}m_b(t)/b
+$$
+的闭球，其中 $m_b$ 是先去格距后的磁荷谱底。两份热端点给同一半径。圆环的剂量半宽正是 $h_*/\|u\|_\infty$，可与 XY 的 I41 直接比较。尚未认定半径等于 $m_1$。此外 [G128](../work/guard/physical.md) 给出的零源 Hessian 为 $c_e^2 W(t)$ 倍单位矩阵，已知 $\limsup_N U_{N,t_N+}\le w_{t+}\le W(t)$。大偏差的次序可交换，零动量留数尚不能据此交换。
+
 ## 磁荷质量和线性磁通隙
 
 * **先送距离。** 固定 GG 层，$h_{*,N}$ 为时间向恒源的格步压强平台半宽，$M_{b,N}$ 为格步点单极质量。[G87](../work/current/chemical.md) 用[开口长柱](../work/insertion/prism.md)与[恒源平台的局部律](../work/current/tilted.md)，对每个质量、每份正方偶周期聚点给
@@ -111,12 +128,13 @@ $$
         \limsup_N\epsilon^{-1}M_{b,N}\le m_b .
     $$
     两项都还缺反向界。
-* **同一长度单位的比较。** [M64](../work/mass/flux.md) 给线性真磁通的谱底 $m_J\le2\inf_{b\ne0}m_b$，删任意有限枚正质量后依然成立。[M66](../work/mass/tension.md) 与 [M67](../work/mass/boundary.md) 在 $t\le t_+<4\kappa$、充分弱电荷的深 Higgs 窗给出严格分离。设 $i=\max(0,\lceil\log_5\sqrt{1-t/(4\kappa)}\rceil)$，$d_i=d5^{-i}$，$\ell_i=-\log(e\sqrt{d_i})$，则
+* **同一长度单位的比较。** [M64](../work/mass/flux.md) 给线性真磁通的谱底 $m_J\le2\inf_{b\ne0}m_b$，删任意有限枚正质量后依然成立。[M72–M74](../work/mass/corridor.md) 将有正二倍质量等式的匹配限制在一个校准后的窄区间。固定允许的 $\kappa,d$，物理电荷 $e$ 充分小。取[校准中心](../work/diagonal/calibration.md#单位磁通和质量坐标) $t_e^\diamond$，令 $s=t_e^\diamond-t$。在 $s\ge A_- e^4$ 时有
     $$
-        m_J\asymp 1/d_i,\qquad
-        m_b\ge c\ell_i^5|b|/(e d_i^{3/2}).
+          m_J\asymp\sqrt s,\qquad m_b\asymp s|b|/e^2,\qquad
+                    m_J<2\inf_{b\ne0}m_b.
     $$
-    故该窗无法按同一长度比同时匹配一份具有两倍质量等式的无序 XY 磁场和单流。若只知 M16，要另认同缩放磁质量与可见磁质量，方可使用这项排除。
+    在 $s\le -A_+ e^4$ 时，两种质量都为零，单位荷有正平台。因此若以同一长度比匹配一份满足两倍质量等式的无序 XY 磁场和单流，必要条件为 $|s|\le C e^4$。若只知 M16，还须认同缩放磁质量与可见磁质量，方可使用这项排除。
+* **经典涡旋的主项。** [M80](../work/mass/vortex.md) 在 $t=0$ 先取指定的连续族再令 $e\downarrow0$，得到 $\sup_{b\ge1}|e^2m_b-E_b|/b\to0$，$E_b$ 是[二维经典涡旋能量](../work/mass/classical.md#连续的变分数)。$0<\kappa\le1/8$ 时，$e^2h_*(0)\to2\pi\sqrt{2\kappa}$。这个主项没有给出有限电荷下的精确公式。
 
 **匹配的必要条件。** 在观察长度 $L_l$ 下，设带单位荷的局部单极可按所述端点整饰，支持缩为一点，匹配同一 XY 列的分离二、四点，并有正距磁见证。由 [L20](../work/lattice/scale.md)，
 $$
