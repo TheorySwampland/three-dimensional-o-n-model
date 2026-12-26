@@ -522,6 +522,8 @@
 | T36 | [径向空带之间的热系数](work/crossover/ring.md)、[一热一磁的任意阶消去](work/crossover/jet.md)及[实际升温态的空环传播](work/crossover/buffer.md) | T32、T31、T14–T15、T34、T18、T7、XY 径向谱与磁模板 | 同 T32，临界圆环两端有正宽空带，减除热指数的每个固定阶系数给有界径向转移。先去格距再按二幂缩距 $\rho$，对任意固定 $A>0$，一热一磁自旋一窗减磁导数窗后用有限组缩距消去，实际正剂量紧段内与另一互离磁点及可选一枚远热标的配对为 $O(\rho^A)$。不含远热标时亦及所列一阶分布导数，未得整份热指数的有界径向转移 |
 | T37 | [正剂量处的真实磁导数](work/crossover/sum.md)及[有限磁词的远热尾](work/crossover/word.md) | T32、T35–T36、R20、T34、R15、T18、M105、R19 | 同 T32 的单盒条件，每个正剂量及固定有限中性单位磁词，$-\partial_t G_t(X)/3=\int_{\mathbb R^3}U_t(Y_t(z)F_X)\,dz$。正紧剂量段及互离磁点紧集上被积函数远尾为 $O(\lvert z\rvert^{-3-\eta})$，某 $\eta>0$。普通磁窗可重叠，原格远尾在剂量积分后趋零，未得无隙时逐点导数收敛 |
 | T38 | [固定腿数的磁场逼近热态流](work/crossover/push.md)及[真净流方差的全空间温度导数](work/crossover/flow.md) | T32、T34–T37、R15–R16、R20、M41、T18 | 同 T37。两枚互离真实欧氏角流，可另加一枚互离热标，用最高磁腿数固定的磁包同时替换，误差为任意预给的缩距幂。实际净流协方差在正紧剂量段满足 $-\partial_t K_t(A,B)/3=\mathscr L_t(\chi_L;A,B)+O(L^{-\eta})$，保留重叠及同键接触。有旋窗方差的负导数严格正，无需正质量 |
+| T39 | [零质量支的粗幂下界](work/crossover/infrared.md)及[真实热态局部磁词的宽度外推](work/crossover/extrapolation.md) | T32、T36、M41、T38、M17、M22、R16、T16、R20、XY 径向能带和磁模板 | T32 单盒条件，$t$ 在非负紧段，$r\ge1$、$\mathfrak m(t)r\le C$ 时 $G_t(r)\gtrsim_{\epsilon,C}r^{-2-\epsilon}$。另对宽 $\rho$ 的局部磁团及间距至少 $C_0\rho^{1/4}$ 的外词，按任意固定最高腿数可用有限二进递推将误差降为 $O_A(\rho^A(bc)^{-K})$，内部及外部相对分离度的损失幂 $K$ 与精度 $A$ 无关 |
+| T40 | [正热预算下的中性磁词](work/crossover/interior.md)及[零质量时的三半次幂下界](work/crossover/half.md) | T39、T32–T33、T35、T37–T38、I80、T12、XY 双角平方和定向数 | 同 T32，固定 $t>0$，先取格距极限。若连续远距列上 $G_t(R)\ge R^{-3}$ 且磁对归一后全空间热响应有界，则远离两端且最小间距至少 $R^{-D}$ 的固定局部中性磁词，其归一响应至多 $C_{\epsilon,D,n} R^{-3+\epsilon}\prod_i d_i^{-\Delta}$。若 $\mathfrak m(t)=0$，则 $G_t(R)\gtrsim_{\epsilon,t}R^{-3/2-\epsilon}$ 对全部 $R\ge1$ 成立。未排除零质量支 |
 
 ## R 径向识别
 
