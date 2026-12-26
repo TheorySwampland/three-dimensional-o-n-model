@@ -62,3 +62,70 @@ $$
         |(p_1-p)/e+(1-2( e-2)/e)p_2|\lesssim p\sqrt\eta ,
 $$
 其中 $e=\exp(1)$。$1-2(e-2)/e-4/(3e)=(8/3-e)/e\ne0$，故结合均值差可解出第一式。最后一项用[钉点全访 (2)、(3)](../reconnect/pin.md#不读根点的配对)，在 $j$ 钉住方向并把 $i,k$ 四枚实际外腿取同号。每条桥用复二点单位，指定配对两条全访的质量为该钉点矩的一半，除以 $C_2/2$ 即得。特别若二臂的共同到访在其到访总量中有正比例，(4) 已给所需的有标记五次比较。仍可能二臂只由一条到访，且总占时律与单臂近似相同。
+
+## 从二臂中先读有标记的那一臂
+
+在 $\mathbb P_2$ 上按总占时 $X_v/m_2$ 偏置，再以两条臂各自的占时比例选一条先读，记为 $P$。置
+$$
+        b=q-T(P),\qquad F'=C_1(b),\qquad K'=C_2(b),\qquad
+           e_* = \frac{d_3(v)}{F^5 d_2(v)},\qquad
+           \tau=m_2/m_1 .
+$$
+这份先读的概率律记为 $\nu$。若 $e_*\le1$ 则
+$$
+  \boxed{\begin{aligned}
+       e_*&\ge \frac9{256}\tau^3\,\frac{C_2^3}{F^8},\\
+       \mathbb E_\nu \frac{\sqrt{K'}}{F'}
+          &\le \frac43\sqrt{\frac{e_*}{\tau}}\,\frac{F^3}{\sqrt{C_2}}
+                 \le\frac43\sqrt{\frac{e_*}{\tau}}\, F,\\
+       \mathbb E_\nu \frac1{F'}&=\frac4\tau\frac F{C_2},
+       \qquad
+       \mathbb E_\nu (F')^3\le\frac49 e_* F^5 .
+  \end{aligned}}                                                    \tag{5}
+$$
+特别，若有标记五次比较亏一幂，则 $C_2$ 必须比 $F^{8/3}$ 还小一个幂。先读有标记臂以后，二荷平方根除以一荷的比值也须比原来的一荷小一个幂。原来该比值至少为 $F$。若 $v=\delta_j$，按一枚时间标记把 $P$ 切开，$\nu$ 正是三角形 $ij,jk,ki$ 共表按质量归一后，先读前两条指定边的分布。
+
+确实记 $d\mu$ 为未归一 $i\to k$ 角桥。保留各条臂编号，由同表密度及臂的对称性，
+$$
+         d_n(v)=n^2\int X_v(P) C_{n-1}(q-T(P))\,d\mu(P),
+                \qquad
+         d\nu(P)=\frac{4 X_v(P)F'}{d_2(v)}\,d\mu(P) .
+$$
+在该单桥上，$F'>0$ 几乎处处，因停留后所有原正半径仍正。于是
+$$
+               \mathbb E_\nu\frac{K'}{F'}=\frac{4d_3(v)}{9d_2(v)},
+            \qquad
+               \mathbb E_\nu\frac1{F'}=\frac{4d_1(v)}{d_2(v)}.
+$$
+用 Cauchy 处理两项的平方根乘积得 (5) 第二行。用 $K'\ge(F')^4$ 得末行，再用 $x\mapsto x^{-3}$ 的凸性得首行。以上推导没有使用额外的删后单调性。
+
+相应地，只需在上述三角形上对某个固定 $0<\delta<1$ 证明
+$$
+              \nu\{\sqrt{K'}/F'\ge R^{-\delta}F\}
+                                              \ge R^{-\delta}
+$$
+就有 $e_*\gtrsim R^{-4\delta}$。若对任意固定 $\delta>0$ 及充分大的 $R$ 成立，就满足[三臂条件 (1)](ratio.md#加入一条平行臂)。现有推导没有得到这种低尾排除。
+
+## 在标记点闭合后再扣量
+
+还可以从另一方向读下降量。令
+$$
+     d\omega(P)=\frac1{d_1(v)}
+                \sum_j v_j\,[F-F(b)]\,d\mu^q_{jj}(P),
+                      \qquad b=q-T(P).
+$$
+这是按一荷下降偏置的根闭迹概率。其下仍以 $F',K'$ 记删后读数，则
+$$
+   \boxed{\qquad
+       \mathbb E_\omega
+           \left|\frac{1-K'/C_2}{1-F'/F}-1\right|^2
+                  \le \eta\tau .
+         \qquad}                                                    \tag{6}
+$$
+只在分母正处定义。由 (1) 证明中的逐份平方差，约去一份 $F-F'$ 后对闭迹积分即可，右侧为 $d_3(v)/(C_2^2 d_1(v))$。同样，由 $C_3\ge F C_2^2$ 得
+$$
+     \mathbb E_\omega
+                  \frac{1-C_3(b)/C_3}{1-F'/F}
+                    \le \frac{F d_3(v)}{C_3 d_1(v)}\le\eta\tau .
+$$
+这里根闭迹是从 $j$ 回到 $j$ 的整条路，(5) 是从 $i$ 经过 $j$ 到 $k$ 的开路。不能直接把两份删后比值相等来使用。
