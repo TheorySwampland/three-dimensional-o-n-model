@@ -9,7 +9,7 @@ $$
       p_h(z)=h^{-3}p(z/h),\quad d_h=\int G(z)p_h(z)\,dz,
        \qquad a_h=|B_h|^{-1}\int_{B_h} G .
 $$
-沿 $h\to0$ 的某列，假设 $a_h\lesssim d_h$。例如可在[正规半径](boundary.md#分解及尺度)上取支撑在固定环带的 $p$。$G$ 径向非增，分离处连续而严格正，$a_h\to\infty$。比如近点的下界 $G(r)\gtrsim 1/r$ 由正质量混合得出。在固定紧区，
+沿 $h\to0$ 的某列，假设 $a_h\lesssim d_h$。**允许 $p$ 沿此列改变**，只须各自支撑在原点外的一座共同紧盒内，有统一的密度上界，且每个 $p$ 各自离开原点一段正距离，可以趋于零。例如可在[正规半径](boundary.md#分解及尺度)上取支撑在固定环带的 $p$。$G$ 径向非增，分离处连续而严格正，$a_h\to\infty$。比如近点的下界 $G(r)\gtrsim 1/r$ 由正质量混合得出。在固定紧区，
 $$
      A\{|u-v|\le l\}\lesssim l^3 a_l .
                                                                     \tag{1}
@@ -60,24 +60,35 @@ $$
 
 固定两中心 $x,y$，在一座紧盒上取 $|x-y|\ge l>0$，下列估计对这样的中心一致。给定 $0<\eta<1/10$，在 (2) 的列上取 $n$ 个半径 $h_1>\cdots>h_n$。记
 $$
-   p_i=p_{h_i},\quad d_i=d_{h_i},\qquad
-          q_i(z)=\frac{G(z)/d_i+\eta}{1+\eta}\,p_i(z).
+   p_i=p_{h_i},\quad d_i=d_{h_i},\qquad \omega_i=p_i/d_i .
 $$
-两种窗都是概率密度，以右上标 $x,y$ 表平移。先固定 $n$，把所有半径送到零，相邻半径之比 $h_{i+1}/h_i$、$d_i/d_{i+1}$ 均趋零。可以按 $h_n$ 最先、$h_1$ 最后的次序取迭代极限。每个中心的各环支撑互不相交。
+以右上标 $x,y$ 表平移。每个 $p_i$ 的支撑在离零至少 $r_i>0$、至多 $C h_i$ 的环上。先固定 $n$，把所有半径送到零，下一个半径比前一个环的内径充分小，$d_i/d_{i+1}$ 和 $G(r_i/2)/d_{i+1}$ 也趋零。按 $h_n$ 最先、$h_1$ 最后的次序取迭代极限。每个中心的各环支撑互不相交。
 
-以下列出当 $u$ 在任一第 $i$ 环时的估计，暂把该中心移到零。记 $D$ 为 $G_+$ 或 $G_-$。
+下面准备随环形状变化的概率窗，参数 $s>0$ 足够小。记
+$$
+   Q_i=(1-(1+\eta)s\omega_i G)^{-1}
+                [\omega_i(G(\cdot)+\eta d_i)],\quad
+   m_i=\int Q_i,\quad q_i=Q_i/m_i .
+$$
+方括号中的 $G(\cdot)$ 是以零点为源的函数。由于 $p_i\lesssim h_i^{-3}$，$\|G p_i\|_\infty\lesssim a_{h_i}\lesssim d_i$，故 $\omega_i G$ 在一范数下范数至多一个与环内径无关的 $C$，用几何级数即可得
+$$
+           1+\eta\le m_i\le(1+\eta)/(1-(1+\eta)s C).
+$$
+在 $\omega_i$ 非零处以 $\omega_i$ 作分母的一致范数下同样有收敛的几何级数；初始输入的相应范数至多 $G(r_i)+\eta d_i$。因此每个 $q_i$ 各自为连续有界的概率窗，不要求统一的密度上界。
+
+以下列出当 $u$ 在第 $i$ 环时的估计，暂把该中心移到零。记 $D$ 为 $G_+$ 或 $G_-$。
 $$
  \begin{array}{lll}
- j<i:& Dp_j(u)=d_j(1+o(1)),& Dq_j(u)\le C d_j,\\
- j=i:& Dp_i(u)\le C d_i,& Dq_i(u)\le C d_i,\\
- j>i:& Dp_j(u)\le C d_i,& Dq_j(u)=G(u)+o(d_i).
+ j<i:& Dp_j(u)=d_j(1+o(1)),& Dq_j(u)=o(d_i),\\
+ j=i:& Dp_i(u)\le C d_i,& Dq_i(u)\le (1+\eta)Gq_i(u),\\
+ j>i:& Dp_j(u)=o(d_j),& Dq_j(u)\le (1+\eta)G(u)+o(d_i).
  \end{array}                                                        \tag{6}
 $$
-具体地，$p_i,q_i$ 在环上均至多 $C h_i^{-3}$，因为 $G(u)\lesssim a_{h_i}\lesssim d_i$，中心所在固定环带可改变常数。用 (5) 和局部体积比较即得各上界。当两环分开时，对外层环上的 $G$ 先以固定半径的连续性去掉更小位置的平移，再将 (5) 的修正除以对应 $d_i$ 或 $d_j$，误差趋零。不同中心的所有传递都收敛至对应的分离核值。
+在共同的缩小区域中核 $D$ 逐点介于 $(1\pm o(1))G$ 之间，由 (5) 和 $G(z)\gtrsim 1/|z|$ 得到。对先固定的外层环，利用 $G$ 在其上的一致连续性去掉更小的位移；对固定的 $q_j$，卷积 $Gq_j$ 有界。结合 $G(r_i/2)/d_{i+1}\to0$ 即得各式。不同中心的所有传递都收敛至对应的分离核值。
 
-取足够小的 $s>0$，置
+进一步减小 $s$ 后置
 $$
-   \lambda=(1+3\eta)s,\qquad \beta=(1-3\eta)s,\quad
+   \lambda=(1+4\eta)s,\qquad \beta=(1-3\eta)s,\quad
    a_i'=\frac{\lambda(1-\lambda)^{i-1}}{1-(1-\lambda)^n},\quad
    b_i'=\beta(1-\beta)^{i-1},
 $$
@@ -87,7 +98,7 @@ $$
    V_x=\sum_{i=1}^n b_i' p_i^x/d_i,\quad
    v=s\sum_{i=1}^n(p_i^x-p_i^y)/d_i .
 $$
-$U_y,V_y$ 类同。$v$ 占用的算子半径至多 $C s$，常数与 $n$ 无关。事实上 $\sqrt{|v|}G\sqrt{|v|}$ 在每一环内部的压缩范数至多 $Cs$，用 $\sqrt{p_i}$ 作 Schur 权。两环间的范数至多 $Cs\sqrt{d_i/d_j}$，$i<j$，用核上界 $Cd_i$。异中心另付 $Cs/\sqrt{d_i d_j}$。故在任意固定 $n$ 的上述极限内有此界。由 $\|\sqrt{|w+v|}G\sqrt{|w+v|}\|\le\|G^{1/2}|w|G^{1/2}\|+\|G^{1/2}|v|G^{1/2}\|$，可使用相反势 $w+v$。
+$U_y,V_y$ 类同。$v$ 占用的算子半径至多 $C s$，常数与 $n$ 无关。事实上 $\sqrt{|v|}G\sqrt{|v|}$ 在每一环内部的压缩范数至多 $Cs$，用 $\sqrt{p_i}$ 作 Schur 权。两环间的范数至多 $sG(r_i/2)/\sqrt{d_i d_j}$，$i<j$，对固定 $i$ 先让 $h_j$ 趋零即可。异中心另付 $Cs/\sqrt{d_i d_j}$。故在任意固定 $n$ 的上述极限内有此界。由 $\|\sqrt{|w+v|}G\sqrt{|w+v|}\|\le\|G^{1/2}|w|G^{1/2}\|+\|G^{1/2}|v|G^{1/2}\|$，可使用相反势 $w+v$。
 
 取 $0\le m_\pm\le (G_\pm(x,y)-\eta)_+$，定义
 $$
@@ -99,10 +110,11 @@ $$
 $$
 证明第一式。$x$ 侧第 $i$ 环只需
 $$
-  a_i'\frac{G(u)/d_i+\eta}{1+\eta}
-       \ge s\left[\frac{G(u)}{d_i}\sum_{j>i} a_j'+C a_i'+o(1)\right].
+  a_i' q_i(u)\ge s\omega_i(u)\left[(1+\eta) G(u)\sum_{j>i} a_j'
+                          +(1+\eta)a_i'G q_i(u)+o(d_i)\right].
 $$
-这里已舍去对侧负项。因 $a_i'\ge\lambda\sum_{j>i} a_j'$，取 $s$ 足够小使 $Cs<\eta/(2+2\eta)$ 即可。$y$ 侧当 $m_+>0$ 时，除去 $m_+ p_i^y/d_i$，只需
+这里已舍去对侧负项。按 $Q_i$ 的定义，左边减去自环项正好是
+$a_i'\omega_i(u)(G(u)+\eta d_i)/m_i$。因 $a_i'\ge\lambda\sum_{j>i} a_j'$，可取 $s$ 小到 $\lambda/m_i\ge s(1+\eta)$，余下的 $\eta d_i$ 吸收误差。$y$ 侧当 $m_+>0$ 时，除去 $m_+ p_i^y/d_i$，只需
 $$
            b_i'\le s\left[1-\sum_{j<i} b_j'-C b_i'-o(1)\right],
 $$
@@ -120,7 +132,7 @@ $$
           \sum_{i=1}^n b_i' \sum_{j>i} a_j'
       \xrightarrow[n\to\infty]{} \frac{\beta(1-\lambda)}
                                  {\lambda+\beta-\lambda\beta}
-      \xrightarrow[s\downarrow0]{} \frac{1-3\eta}{2} .
+      \xrightarrow[s\downarrow0]{} \frac{1-3\eta}{2+\eta} .
 $$
 送 $\eta\downarrow0$ 再送 $l\downarrow0$，得
 $$
