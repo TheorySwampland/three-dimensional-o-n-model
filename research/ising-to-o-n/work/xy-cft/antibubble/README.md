@@ -12,3 +12,4 @@
 | B6 | [普通横腿与额外纵腿](extra.md)把 B5 推到固定数目的额外纵腿，含两处有向普通标记的差 | B5、[短偶极](../amplitude/external.md) | 条件同 B5。四处接合式 (4) 有访问次序的符号 |
 | B7 | [四条分支与删圈记录](affinity.md)把交点四臂计时的负指数估计化到两个二荷背景的 Hellinger 亲和度，补配后的续段只付磁化平方 | [不同开迹](../../large-charge/ghost.md)、[双份删圈](../separated/erasure.md) | 有限图。W 用于末节。尚缺反号背景的区分及第二长分支 |
 | B8 | [整层同号二点的双向比较](split.md)给出 $H(x,y)\asymp U/d_r$，保留实际同点值。背景为一荷的场端开迹在环带有自然一阶与二阶时间 | [净荷](../pressure/net.md)、[小目标占据](../pressure/visit.md)、[背景开迹](../../switch/background.md) | W，弱磁化整层或齐次场。未得[三条与一条](../conductance/contrast.md)的时间差下界 |
+| B9 | [同号二荷与普通腿的分离平均](mixed.md)在磁化半径的任意固定间隙内有 $Um$ 级下界，允许任意横向偏移 | B4、[整层定标](../arm/calibrate.md)、反射正性 | W，齐次场 $m\asymp a_s$。未得间隙缩小时的速率 |
