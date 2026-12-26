@@ -21,6 +21,11 @@
 | R2 | [跨切面角得分检验 $B_J>0$](work/radial/score.md) | R1 | 有限报告表的增益条件，尚未在原格证明 |
 | I1 | [无源流矩到任意磁词的带源矩](work/insertion/fold.md) | S3、反射、双定向配对 | 各小尺度矩的幂损失 $\delta<1$，允许流窗触及磁源 |
 | I2 | [一个周期横向正弦模给体积窗指数矩](work/insertion/torus.md) | 带限指数矩、增边比较 | 二进周期立方体条件 (S)，可在 I1 取 $\delta=0$ |
+| M2 | [零横动量层谱原子，磁质量的双边微分界及唯一调温](work/mass/inversion.md) | M1 中的磁质量定义、一访与能量比较 | $m:(0,\beta_\chi)\to(0,\infty)$ 连续严格递减 |
+| T1 | [小幅升温保留整格磁矩的定量窗](work/thermal/window.md) | 临界双荷幂降、开迹 | $u_R=\tau X_R R^{-\epsilon}\to0$ 时原极限不变，$u_R=O(1)$ 时分离磁窗保正 |
+| T2 | [实际单流配对的升温连续性](work/thermal/transport.md) | S1、T1、三次合图 | 非零分离磁窗，误差含临界测试方差。在该方差有界时整段可同列取极限 |
+| B1 | [同列非高斯磁场和非零两流质量谱](work/bound/selection.md) | S1、原格谱分解、复返 | 判据 (1) 或充分条件 (4)，另选子列，不默认是 S0 的子列 |
+| B2 | [调温的二点谱、隙和小动量系数](work/bound/heating.md) | M1、S3、临界谱上界、Rayleigh 单调性 | 在 B1 列上有分离热磁见证即保留非零二点和短距幂次 |
 
 ## 交接
 
