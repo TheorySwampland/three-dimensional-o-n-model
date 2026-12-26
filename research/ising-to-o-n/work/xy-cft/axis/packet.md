@@ -41,7 +41,7 @@ $$
 $$
 因而可用两种范围不同的输入。
 
-1. 取任一 $s_j\to\infty$，$R_j$ 为 $\sinh s_j$ 取整。若 $B(s_j)\to0$，则沿这批 $R_j$ 的每一份盒归一极限，其二点是纯幂，允许纯接触端点。反之，若极限二点是纯幂且沿该列唯一，则 $B(s_j)\to0$。特别地，可以只在[已有非高斯严格指数列](../../non-gaussianity/recurrence/strict.md)上用这条比较。又若同列 $T'(s_j)\le o(1)$，由 (2) 可只要求 $P(s_j)\ge(2/\pi)\sin m(s_j)-o(1)$ 就得上述正向结论。
+1. 取任一 $s_j\to\infty$，$R_j$ 为 $\sinh s_j$ 取整。若 $B(s_j)\to0$，则沿这批 $R_j$ 的每一份盒归一极限，其二点是纯幂，允许纯接触端点。反之，若极限二点是纯幂且沿该列唯一，则 $B(s_j)\to0$。特别地，可以只在[已有非高斯严格指数列](../../non-gaussianity/recurrence/strict.md)上用这条比较。又若同列 $T'(s_j)\ge-o(1)$，由 (2) 可只要求 $P(s_j)\ge(2/\pi)\sin m(s_j)-o(1)$ 就得上述正向结论。
 2. 若沿某列 $S\to\infty$ 有
 $$
                   \int_0^S\left[\frac2\pi\sin m(s)-P(s)\right]ds
