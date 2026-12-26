@@ -243,3 +243,5 @@
 [全阶盒单位旋转](vertical.md)用[复角截断](rotation.md)、[树边剪切](shear.md)和[两枚中间点](../../os/angular.md)去掉 $np/2<4$。关键是对所有实角图的水平线先取 Fourier，再以 $x\mapsto x+zt$ 的固定复剪切带处理反射词。全部固定磁阶、全部整数半径都有旋转幂误差。因而[四点累加的任意共同位移](transversal.md)也去掉左端纪录与维数窄区间的要求。
 
 [过去锥角差的质量乘子](multiplier.md)在[图正差](../equality/mean.md)的两个槽上作 Fourier 变换，用[锥模流](../modular/cone.md)和[类时相位](../modular/phase.md)。只有二点假设精确幂律。锥尖任意平移下，全部一次复向量的角差都是同一个非负质量乘子。若磁场非共形，乘子几乎处处大于等于 $cm/(1+m^2)$。
+
+[有限双锥的谱下界](packing.md)以[锥质量下界](multiplier.md)、[类空排放](../modular/copy.md)和[一次角平均](../equality/mean.md)为输入。纯幂二点而非共形时，只需同一对有限磁词的不同推进像，远端距离 $a$ 下有 $\gtrsim a^{1/3}$ 个方向各超出单向角上界 $\gtrsim a^{-2/3}$。常数无需高阶尺度律，扣掉的是完整一次项。
