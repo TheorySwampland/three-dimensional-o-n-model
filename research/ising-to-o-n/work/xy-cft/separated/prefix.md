@@ -105,12 +105,12 @@ $$
 $$
           L_t=K_{zw}(t),\quad T=\text{读完末段的时刻},\quad
           M=G_{ab},\quad g=G_{zw},\qquad
-          q=\frac{G_{az}G_{bw}+G_{aw}G_{bz}}{M}.
+          q=\frac{G_{aw}G_{bz}}{M}.
 $$
 $L_t$ 自始至终为非负上鞅，且对任意 $h>0$，
 $$
  \boxed{\begin{aligned}
-    E_{ab}(L_T-g)^2 &\le 4gq,\\
+    E_{ab}(L_T-g)^2 &\le 3gq,\\
     \Pr_{ab}\{\sup_{t\le T}|L_t-g|>h\}
                         &\le Cq\,(g/h^2+1/h),\\
     E_{ab}|L_\tau-g| &\le 2\sqrt{gq}+2q
@@ -121,11 +121,12 @@ $$
 
 在某一状态 $(y,p,P)$，取两份源 $P+y-b,-P+w-z$，端头给齐四个振幅。总质量 $K_{yb}K_{zw}$。沿 $y$ 正端继续读，若它直接接到新增的 $z$ 负端就舍去，否则读过一步，或在这一次接到 $b$。余下权依次为通常后缀权或终止权乘 $K'_{zw}$，因没有被选走的外端在绝对时间积分后获得新半径。故 $L_t$ 是上鞅。到终点只留指定 $a\to b$ 的连接型，另一路连接 $w\to z$，由[两组连接](multi.md#任意两组的缺损)知
 $$
-     0\le M(g-E_{ab}L_T)\le
-        G_{ab}G_{wz}+G_{az}G_{wb}-C(a+w-b-z)\le 2G_{az}G_{wb}.
+     0\le M(g-E_{ab}L_T)=
+       \tfrac12\big(G_{ab}G_{zw}+G_{aw}G_{zb}-C(a+z-b-w)\big)
+                    \le G_{aw}G_{zb}.
 $$
-$C$ 为初始角荷矩，末步由
-$C(a+w-b-z)+C(a+z-b-w)\ge2G_{ab}G_{zw}$
+$C$ 为初始角荷矩。具体地，把指定的 $w\to z$ 反向，完整四腿的荷为 $a+z-b-w$。补事件 $a\to z,w\to b$ 在第二条路反向后变为源 $a-w,b-z$ 下的 $a\to z,b\to w$，恰为另一项的补事件，故两份补事件质量相同。末步由
+$C(a+z-b-w)+C(a+w-b-z)\ge2G_{ab}G_{zw}$
 和第二项的 Wick 上界。
 
 另一方面
