@@ -1153,6 +1153,7 @@
 | L167 | [单极平台与整数磁荷表示等价](work/lattice/invariant.md) | P35、P34 的中性等式、P16、P32、M65、M63、L166 | 单侧 GG，假设局部换荷和所列中性等式。以 $\mathcal P=\{d:\lim_{r\to\infty}S_d(r)>0\}$ 记单极平台子群。已构造的点词扇区对中性网的表示不可约，$\pi_b\simeq\pi_c$ 当且仅当 $b-c\in\mathcal P$，等价时可同时交织平移。总荷相位属于全局中性代数当且仅当该特征标在 $\mathcal P$ 上平凡，未分类一般扇区 |
 | L168 | [弱四次势下的径向块指数矩](work/uniform/radial.md)及[消角后的整窗比较](work/uniform/weak.md) | L149、L142、L165 | 普通规则格 $v,\lambda v^2$ 足够大，任意站集 $S$ 上真空及真空归一带荷积分有 $[q;\exp(a\lambda\sum_{i\in S}(r_i^2-v^2)^2)]\le e^{C\lvert S\rvert}$。同 L165 的其余参数及半径条件，只取 $\lambda v^2\ge L_0$ 即保留整盒舍入流的普通磁窗加权总变差估计，无需 $\lambda\ge a_0/R$ |
 | L169 | [和差正核的实阶矩控制](work/uniform/moment.md)、[带荷整数窗的温度总变差](work/uniform/window.md)及[单个冻结温度下的复源传递](work/uniform/source.md) | L147、L149、L163–L165、L1、M98 | 和差正核给上下端任意正实阶绝对矩比较。冻结 Villain 在 $RM$ 正紧段，固定阶磁窗加权的整盒总变差随 $0\le c'-c\le aM^2$ 至多增加 $C_j(c'-c)M^{-2}$。真实模型取 $c=b-\delta$，$\delta$ 为指定 $v^{-2}$ 量级，$v/R\to\infty$、$\lambda v^2\ge L_0$。若目标冻结端 $b$ 有所列双倍实源的至多 $4j$ 腿矩界，则实源、复源的加权误差分别为 $O((R/v)^2),O(R/v)$ |
+| L170 | [给定荷表与实源的能量块](work/uniform/block.md)、[按块长比较归一整窗](work/uniform/relative.md)及[单表配分的对数导数](work/uniform/logarithm.md) | L162、L165、L148、L163–L164、L168–L169、L147 | 同 L162，$p=\log(2+R)+\lVert t\rVert^2$、$L=\lceil Ap/M\rceil$。按 $D$ 取足够大 $A$，只需 $v/L\to\infty$，带荷配分相对误差与自身归一舍入窗全变差之和至多 $C_D(L/v)^2+e^{-Dp}$。另在 $Q_{C/M}$ 内任意有限中性表，取 $p'=1+\lVert t\rVert^2+\log(1/z_c(q))$，若 $v\ge C_1p'/M$ 则实配分对数差至多 $C'(p'/(Mv))^2$ |
 
 ## P 两侧比较
 
