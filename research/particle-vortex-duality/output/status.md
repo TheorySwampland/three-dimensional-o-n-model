@@ -21,6 +21,7 @@ $$
 ## 临界流能做到哪一步
 
 * **单次 Ward**　[S2](../work/current/start.md) 直接在已有非高斯磁列再抽。可任意重叠的磁窗上有单位荷 Ward，分离两窗给非零性。[S6](../work/current/port.md) 另给任意固定外荷表的逐面控制。单次配对尚未定义流的反射范数。
+* **单列上的分离下界**　[B24](../work/current/band.md) 仅用一对正距磁见证，就在同一列给某个固定距离带上的两种流严格下界。允许逆温随格距改变，允许磁二点另含原点接触。证明依次使用[镜面闭迹的条件尾界](../work/current/loop.md)、[带额外荷的端口](../work/current/extra.md)、[双端同时反射](../work/current/wedge.md)及[八点置换轨道](../work/bound/orbit.md)。严格分离的镜像窗已能检测非零下极限。还须另证该窗有有限上界。
 * **无附加假设的分离下界**　取 $N(l)=-\langle j_0(0)j_0(le_0)\rangle$、$U(l)=\langle j_1(0)j_1(le_0)\rangle$。[B17](../work/current/coverage.md) 给某个 $c>0$，使满足
     $$
              \inf_{2^j\le l\le2^{j+1}}
@@ -56,7 +57,7 @@ $$
          e_l^2L_l\longrightarrow\infty,\qquad
                    \limsup_l M_lL_l\le 2 M_{\rm vis}.
 $$
-第二项假设相应中性局部反射空间有隙下界 $M_l$。只比较真空流时，[完整四流](../work/match/scale.md)及[附条件的分离两流](../work/match/pair.md)有独立的尺度检验。固定深 Higgs 选数给不出所需尺度分离。这保留了向临界调质量后再取红外极限的可能。长波二阶归一后仍可比较[有隙 XY 四阶旋度系数](../work/insertion/susceptibility.md)和[深 Higgs 的系数](../work/gauge/coefficient.md)，尚无两者相等的论证。
+第二项假设相应中性局部反射空间有隙下界 $M_l$。只比较真空流时，[完整四流](../work/match/scale.md)及[附条件的分离两流](../work/match/pair.md)有独立的尺度检验。固定深 Higgs 选数给不出所需尺度分离。若只要求严格分离的二点匹配，已有正距磁见证，则 [B24](../work/current/band.md#同一条磁列上的读法) 单独给出 $M_l L_l=O(1)$。这保留了向临界调质量后再取红外极限的可能。长波二阶归一后仍可比较[有隙 XY 四阶旋度系数](../work/insertion/susceptibility.md)和[深 Higgs 的系数](../work/gauge/coefficient.md)，尚无两者相等的论证。
 
 ## 可实现的格点对应
 
