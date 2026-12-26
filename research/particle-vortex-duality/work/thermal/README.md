@@ -10,10 +10,18 @@
 | --- | --- |
 | 原格质量由什么测出 | [有限横截面](strip.md)及[接线片的谱端矩](extreme.md)给 $0\le E_1(r)-m\le C\log^2(2+rm)/[r(1+rm)]$。[化学势](chemical.md)给任意缩放增压聚点的零区恰为真实缩放质量区间。[横向倍增](lateral.md)和[有源双盖](../mass/cover.md)给周期截面一荷能量的双侧指数误差 |
 | 单流谱底在取极限后是否可见 | 若 $Rm_{\rm ax}(b_R)\to\mu<\infty$，则[分离单流阈值](edge.md)恰为 $2\mu$。用[点流能带](band.md)、[带荷平面片](plate.md)及[因果交换子的频谱引理](commutator.md)。不以原格磁窗谱权不逃逸为前提 |
-| 有限距离和频率 | [全距离界](rate.md)给两类轴值及阈值附近谱权的下界。[固定平面片](single.md)和[定量传播](propagate.md)进一步给[两类流的阈值谱权](weight.md)，先取格距极限后，宽 $\delta$ 的下界为 $c\exp[-C\delta^{-2}\log^2(e/\delta)]$。[全频率乘子](symbol.md)与 $\lvert d\rvert^2(\lvert d\rvert+m)^{-1}\Pi(d)$ 一致可比，$d_i=2\sin(p_i/2)$ |
+| 有限距离和频率 | [全距离界](rate.md)给两类轴值及阈值附近谱权的下界。[固定平面片](single.md)和[定量传播](propagate.md)进一步给[两类流的阈值谱权](weight.md)。用[带质量的谱锥](cone.md)加强后，先取格距极限再取宽 $\delta$，有[下界](sharpen.md) $c\exp[-C\delta^{-1}\log(e/\delta)]$。[全频率乘子](symbol.md)与 $\lvert d\rvert^2(\lvert d\rvert+m)^{-1}\Pi(d)$ 一致可比，$d_i=2\sin(p_i/2)$ |
 | 柱曲率只在一列有控制 | [小幂包络](weighted.md)给选中列的同样阈值和化学势零区，未在所有格距取得同一常数 |
 
 磁记录自己的谱下端 $M$ 仍可能大于 $\mu$。参见[真实质量的反演与磁判据](../mass/README.md)、[磁双腿投影](../current/threshold.md)及[保留磁原子的一项充分条件](visibility.md)。辅助带荷片在更大的格点能带空间使用，不预设其为磁场的函数。
+
+## 原格有限能带与局域读数
+
+设 $Rm_{\rm ax}(b_R)\to\mu<\infty$。在临界标准柱界下，[固定带荷片](orbit.md)见到整张 $E^2=\mu^2+|\mathbf p|^2$ 正能壳。以下结果不要求柱界。
+
+* [带质量的原格谱锥](cone.md)与[多荷运动谱](dispersion.md)给有限能带联合支撑。荷 $\lvert q\rvert\ge2$ 是 $E\ge\sqrt{q^2\mu^2+|\mathbf p|^2}$，中性去真空的两种内部奇偶均为 $E\ge\sqrt{4\mu^2+|\mathbf p|^2}$。一荷含完整的质量壳与三倍质量以上部分，未排除中间还含其它谱。
+* 单点磁腿在整张一荷壳上每一固定开窗至少有 $R^{-C}$ 的原格谱权，见[正质量](moving.md)、[两种轴读数](axes.md)及[零质量](light.md)。[允许时间厚度的磁词](packet.md)在零质量时给各荷与两种中性奇偶的光壳。
+* [局域滤波](local.md)将正质量时上述已知支撑及零质量时的光壳读数放回半径 $O(\sqrt R\log^2R)$ 的格点盒，归一化系数总量至多 $e^{O(\sqrt R\log^2R)}$。另由[相对时间的两端估计](relative.md)和[横轴反射](interior.md)得到零质量中性偶部的单轴类时开窗。选窗向量允许依赖格距，不直接给固定磁场极限的谱权。
 
 ## 选择温度单位
 
@@ -39,7 +47,9 @@ $$
 7. [相关长度处换基温](length.md)给 $h_b(l)\le C(s/l)^{2\gamma}h_b(s)$，$\gamma>1/2$ 为小接线幂。取 $1<\alpha<\min(2\gamma,3/2)$，$y=3-\alpha$，[全段响应](regularity.md)使零场压强首导、固定磁流词一致 $\alpha/y$-Hölder，并给高阶界随质量趋零的幂次。
 8. [一荷算符变分](bend.md)及[周期谱端比较](extreme.md)先给[近 Lipschitz 模](almost.md)。再用[有源双盖](../mass/cover.md)，[质量导数](lipschitz.md)给出更强的全紧温段结论。$m_R(t)=Rm_{\rm ax}(\beta_c-t/T_R)$，$y=3-2\gamma<2$，则 $m_R^y$ 一致 Lipschitz，$m_R\to\mathfrak m$ 强收敛于 $W^{1,p}$，$1\le p<y/(y-1)$。正质量段内左右导数都存在，仅允许向下跳。
 9. [远热预测的平方积分](budget.md)在全紧温段给出当温壳预测的可和性。对几乎每个 $t$，$\sum_{s=2^j,\ j\ge0}s^3(\limsup_R h_{b_R(t)}(sR)/p_R)^2<\infty$。还给更慢衰减时的例外集维数上界。
-10. [稀疏半径](sparse.md)和[带权磁流](sparse-flow.md)把共同选列、所有紧支形变、整空间升温及实际质量收敛推广到足够小的柱曲率坏步尾部下密度。热单位改从选定半径构造。此版本不包含前面列举的全部双侧结论。
+10. [比热的全距离分解](capacity.md)和[反向 Hölder 控制](reverse.md)给零场归一压强在全紧温段强收敛于 $W^{2,p}$，某个 $p>1$。一阶导数处处可导至扩展实值，二阶导由有限的近对反项和所有正远距热核给出。
+11. [热信号](signal.md)在全部有限剂量和正倍率间同时出现或消失，等价于 $P''(0)>0$。若有热信号并另知热核和压强全格距收敛，[尺度变换](scale.md)强迫温标正则变化，且给压强的幂项或对数项。
+12. [稀疏半径](sparse.md)和[带权磁流](sparse-flow.md)把共同选列、所有紧支形变、整空间升温及实际质量收敛推广到足够小的柱曲率坏步尾部下密度。热单位改从选定半径构造。此版本不包含前面列举的全部双侧结论。
 
 在不使用柱界时，另有[基于普通开迹的磁稳定窗](window.md)及[一次流输运](transport.md)。[一枚流的直接插入](insertion.md)、[Ward 减除](subtraction.md)与[单流的整空间截断](global.md)可在分离输入和预测假设下独立使用，便于识别各接触项。
 
