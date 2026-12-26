@@ -52,54 +52,29 @@ $$
 
 ## 有共同背景的内积
 
-写 $P=H A^m,\ Q=H B^m$，两向量间内积及范数都按上述镜面计算。则
+对 $0\le b<b+m\le j$，记 $T_b=A^{j-b}B^b$。由[逐腿换宽 (1)](../twoleg/width.md#一根内腿)，
 $$
- \boxed{\qquad
- \frac{E[P\vartheta_h\bar Q]}{\|P\|_{\vartheta_h}\|Q\|_{\vartheta_h}}
-                  \ \ge\ M^{-mv-2p_m(\alpha+\beta)+o(1)} .
-         \qquad}                                                    \tag{3}
+     E[T_{b+m}\vartheta_h\bar T_b]
+                       \ge c_j E[T_b\vartheta_h\bar T_b] .
 $$
-$p_m$ 是[同号团磁极限主幂](../multiplication/exponent.md)。若 $m=1$，只损失 $v+2\Delta(\alpha+\beta)$，不含 $j$。以下省去 $\vartheta_h$ 的下标，窗标签仍按每次出现独立取位。
+事实上所有正腿原已在 $Q_D$ 内，镜像侧全部负腿都在 $\vartheta_h Q_D$ 内。把 $m$ 枚窄窗正腿逐根换成 $Q_D$ 平均只需固定常数。更一般可以是 $Q_D$ 内任一占比有固定下界的子集。若 $b,b+m$ 在 $v$ 处均活跃，则
+$$
+ \boxed{\quad
+   \frac{E[T_{b+m}\vartheta_h\bar T_b]}
+        {\|T_{b+m}\|_{\vartheta_h}\|T_b\|_{\vartheta_h}}
+            \ge c_j\frac{\|T_b\|_{\vartheta_h}}
+                           {\|T_{b+m}\|_{\vartheta_h}}
+            = M^{-m v+o(1)} .
+        \quad}                                                      \tag{3}
+$$
+所以同一折点上，相邻活跃下标的角度损失只计一份 $v$。上面的逐腿论证只要求两窗共用这样的宽盒。
 
-先对背景和新增腿逐个取定位置。在[双份 Ginibre 乘积下界](../../infrared/charged.md#证明)中，背景为 $H-\vartheta H$ 的标签表，增量为 $mA-m\vartheta B$ 的标签表。把位置全取平均，用 Cauchy 将两个增减后的矩的乘积移至外面，得到
+对任意 $v_1<v_2$，取 $b_1,b_2$ 为 $e_j$ 在这两点的任一活跃下标，$b_1\ge b_2$。依次经过的所有折点 $v$ 按斜率降幅 $m_v$ 计重，初末的降幅只计从 $b_1$ 开始至 $b_2$ 为止的部分。用首尾两项的范数比直接得到
 $$
- E[P\vartheta\bar Q]\ E[H\bar A^m\vartheta(\bar H B^m)]
-              \ge \|H\|^4\big(E[A^m\vartheta\bar B^m]\big)^2 .       \tag{4}
+  -\limsup_{\text{子列}}\log_M
+    \frac{\|T_{b_2}\|_{\vartheta_h}}{\|T_{b_1}\|_{\vartheta_h}}
+                  =\sum_{v_1\le v\le v_2}m_v v .
 $$
-这里 $H$ 中的常数在两侧次数相同。背景标签的两边也独立取位。
+确实每个折点两侧的主项在该处同时活跃，故相邻范数比的对数极限为 $-m_v v$，只有有限项。还可选择性计费。若某处相邻向量归一化后在反射空间中趋于同一方向，可在仅需常数级下界时用三角不等式略过这一步。若其余步骤只剩幂次小的内积，略过的范数误差也须按同一幂次估计。不能对任意三个单位向量将两个内积下界直接相乘。
 
-反向那项的两个反射范数满足
-$$
- \begin{aligned}
-    \|H\bar A^m\|
-        &\le C_j\sum_{l=0}^{m\wedge(j-m)}
-                       a_h^{m-l} a_d^{2l} n_{j-m-l},\\
-    \|H\bar B^m\|
-        &\le C_j\sum_{l=0}^{m\wedge(j-m)}
-                       a_h^{m-l} a_D^{2l} n_{j-m-l}.               \tag{5}
- \end{aligned}
-$$
-在平方中按[真实配偶分组](../stress/ring.md#保留真实配对)。新增反号腿有 $m-l$ 枚直达镜像新增腿，每对付 $C a_h^2$。其余在各自一侧接 $H$ 的 $l$ 枚腿。第一行每对至多付 $C a_d^2$，第二行每对至多付 $C a_D^2$，由新增腿的盒二点行和，另一端位置任意。剩余 $H$ 腿仍按原窗独立求和，所余常数至多为这些腿在 $V$ 展开所带的常数，因为 $M^{-v}\le1$。故剩余配对最多付 $n_{j-m-l}^2$ 的固定倍，开方即得 (5)。
-
-用 $0\le z_l\le z_{l+1}$ 有
-$$
-         n_{j-m-l} n_j\le a_h^{m-l} n_{j-m}^2 M^{o(1)}
-                              \qquad(0\le l\le m\wedge(j-m)).
-$$
-将 (5) 两行相乘，对 (4) 的第二因子作反射 Cauchy，并用 $\|P\|\|Q\|=M^{mv+o(1)} n_j^2$，得
-$$
-     \frac{E[P\vartheta\bar Q]}{\|P\|\|Q\|}
-       \ge M^{-mv+o(1)}
-           \frac{(E[A^m\vartheta\bar B^m])^2}{(a_d a_D)^{2m}} .     \tag{6}
-$$
-这里已用 (2) 消去背景。因为 $a_d,a_D\gtrsim a_h$，(5) 的各项都可用最大 $l$ 的费用或放宽至 $l=m$ 的费用计算。
-
-最后在两窗之间放一座半径 $\eta h$ 的中介窗 $T$，中心在镜面，$\eta$ 是充分小的固定数。按[原格一侧的乘积下界 (2)](../multiplication/lower.md#原格一侧的乘积下界)所用的 Gram 证明，
-$$
-     E[A^m\vartheta\bar B^m]
-          \gtrsim a_h^{-2m}
-                      E[A^m\bar T^m]\,E[T^m\vartheta\bar B^m].
-$$
-两端都可以比中介窄。确实给定两端各自的 $m$ 枚位置，对中介中每个分离点表，两个磁矩各自至少为本身中介平均的固定倍，所有点表又有相应上界。两者均用[同号团远模板 (2)](../winding/template.md#不用正场检验的任意同号内团与远磁模板比较)。两份独立中介表重分组后仍有上界，故定向数的 Gram 及真实配偶分组照用，分母代价为 $C a_h^{2m}$。再独立平均两个窄窗位置即得上式。各单端的[原格下界 (1)](../multiplication/lower.md#一枚中介窗给全部同号团的统一下界)分别给 $(d/h)^{p_m+\epsilon}$ 与 $(D/h)^{p_m+\epsilon}$，已除各自的 $(a_d a_h)^m,(a_D a_h)^m$，对每个固定 $\epsilon>0$ 成立。送 $\epsilon\downarrow0$，(6) 给出 (3)。
-
-(3) 没有保证角度趋零。多个折点间也不能把归一化内积直接相乘。若一块切换同时改变很多枚腿，$p_m$ 随 $m$ 超线性增长，尚不足以排除[局部计时](../twoleg/local.md)所要求的宽度损失。
+(3) 使用的是特定两端的逐腿换宽，并未把同阶的归一化内积证明为一致正数。多个主项同时切换时仍可能出现多倍损失，尚不足以排除[局部计时](../twoleg/local.md)所允许的情形。

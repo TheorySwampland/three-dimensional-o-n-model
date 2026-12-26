@@ -11,5 +11,8 @@
 | Ap5 | [一座命中盒加入多荷](multiple.md)。U 失效时每个 $j\ge0,b\ge2$ 有 $\lambda_{j+b}\le p_j+\lambda_1+(2-\lambda_1)(b-1)^2$，故 $D$ 至少二次增长 | W、H、Ap3 的有限图损失、Ap4、[缩点的反向两荷](../screening/charge.md)、[双份 Ginibre](../../infrared/charged.md)、[磁团留盒](../twoleg/shell.md) |
 | Ap6 | [任意条数的短场路](short.md)。U 失效时每个固定 $b$ 都有从同一缩点到实际场的 $b$ 条路，在指定厚环的合计归一时间有零点原子，质量下界是半径比的幂 | W、H、[一荷纪录](../screening/half.md)、[场路预删](../pruning/field.md)、[真实命中](../report/gate.md)、Ap5 的单荷估计 |
 | Ap7 | [三半覆盖与弱端行和](cover.md)。U 失效时 $\lambda_{j+1}\le p_j+3/2-\Delta$，且 $\lambda_{j+b}\le p_j+\Delta+(3/2-\Delta)(b-1)^2$ 于 $b\ge2$ | W、H、Ap5、[独立平移给出的覆盖下界](../screening/translate.md)。两荷版另见[三半门槛](../screening/area.md) |
+| Ap8 | [混合表的单腿夹角](angle.md)。共用任意同心窗背景，单腿变宽的归一镜像内积至少是 $c_k a_D/a_d$。多腿版用两侧交叉差，另有宽度增量的一阶上盖 | W、[混合反射](../twoleg/reflection.md)、[任意整数背景](../winding/quorum.md)、[双份 Ginibre](../../infrared/charged.md)。对数轮廓结论还用[一枚中介](../twoleg/mediate.md)和[两窗混合](../twoleg/mixture.md) |
+
+将 Ap7 的选盒用到 Ap6 可以把[时间零原子的下界 (7)](short.md#用三半覆盖和原图行和改善幂)加强为 $c_b K^{-(3/2-\Delta)b^2}$。
 
 在 W、H 下，[普通桥命中常数一致有界](../screening/layer.md)等价于 U。Ap4、Ap5 排除了只有有限个额外斜率的失效情形。Ap6 和 Ap7 对新增荷数的费用仍是二次，尚未从两项假设排除无限多个额外斜率或时间零原子。

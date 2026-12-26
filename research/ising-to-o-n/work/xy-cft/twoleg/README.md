@@ -1,0 +1,40 @@
+# 同号磁团的两枚额外正腿
+
+三维最近邻零场自由 XY，$\beta_\chi$。W 指[非零全格距磁极限](../normalization.md)，H 指[标准柱曲率上界](../../os/vector/twist.md)。以下推导待复核。目标是从 W、H 推出[普通桥命中常数](../wire/hard.md) $\Lambda_L$ 一致有界。该结论与[固定剂量正场检验](../screening/single.md#单根条件)等价。下列结果给出单阶充分条件及失效时的联合退化要求，尚未证明 W、H 排除这种退化。
+
+## 读数和判据
+
+设 $U_t$ 为 $Q_t$ 上复自旋的均匀概率平均，$\vartheta_h$ 为第一坐标 $h$ 处的整面反射，$a_h^2=G_\infty(0,h e_1)$。记
+$$
+ N_j(h,t)=\left(E[U_t^j\vartheta_h\bar U_t^j]\right)^{1/2},
+       \qquad R_j(h,t)=a_h N_{j-1}(h,t)/N_j(h,t).
+$$
+$N_0=1$。$\lambda_j$ 是[内外硬端的最优一致幂](../smoothing/ladder.md)，$\lambda_j/j\to\infty$。$p_j$ 是[先送格距后的同号团主幂](../multiplication/exponent.md)。
+
+* 若对一个固定 $j$ 有 $\lambda_j/j-\Delta>100$，且 $R_{j+1}/R_j$ 在联合极限 $t\to\infty,\ h/t\to\infty$ 中增长快于 $\log(h/t)$，则有 $\sup_s\Lambda_L(s)<\infty$。见[纪录轮廓末节](profile.md#每个大阶都要遇到接触)。只需在其中的多对数倍率上验证。
+* 若 $\Lambda_L$ 无界，可在同一纪录列和同一镜距上对每个高阶找到临界增量附近的夹角损失。[双窗混合](mixture.md#变更主项与接触)将必要的判别点降到至多 $j$ 个仿射主项折点。另见[折点没有缺项](../operator/corner.md)和[不同宽度的单腿夹角](../aperture/angle.md)。
+* [局部计时](local.md)保留镜距与命中半径的可变比例。镜距缩小到 $h=sM^{-\sigma+o(1)}$ 时，外部只付 $M^{(2-D_2)\sigma+o(1)}$，留盒允许归一化内积按小于 $2\gamma\sigma$ 的幂退化。这里 $M=\Lambda_{\le s}=\Lambda_L(s)$，$\gamma>1/2$ 为[小接线](../smoothing/pin.md)的指数。
+
+## 依赖
+
+| 编号 | 结论 | 前提与上游 |
+| --- | --- | --- |
+| T1 | [两团分离预测](shell.md)。两枚弱腿付同一份全正响应，有限图分母的删边误差保留两份一阶壳预测 | H、[分离盒](../screen/period.md)、[加权删边](../stress/door.md)。联合弱腿换成 $\Lambda$ 另用 W、[同场两路](../tilt/mixed.md) |
+| T2 | [异宽双窗插入](balance.md)。给出真路和附加磁路的选盒、损失及换序，保留可随格距增长的分盒数 | W、H、T1、[同向插入](../marked/packet.md)、[分层保护](../marked/layers.md)、[同号双窗](../wire/pair.md) |
+| T3 | [同号团逐腿换宽](width.md)。任意窄的两团允许位置指定及共同碰撞，单端宽度有倍增性 | W、[单腿反射](../pole/signal.md)、[任意背景的大集合](../winding/quorum.md) |
+| T4 | [选择共同镜距](height.md)。在同一处控制有限清单及各窗内任意同号词的真实内核 | W、H、T3、[单镜到壳](../screen/crossbox.md) |
+| T5 | [两腿插入判据](insert.md)。同一小盒两腿不需两次体积比，未定量只剩全格镜面数据 | W、H、T1–T4 |
+| T6 | [传递夹角](angle.md)。若所有固定阶原格相邻比有联合主幂，则 $\Lambda_L$ 一致有界 | W、H、T5、[差荷行列式](../surface/determinant.md)。联合主幂为额外条件 |
+| T7 | [坏纪录轮廓](profile.md)。所有高阶都出现增量接触，单阶对数以上间隙足以闭合 | W、H、T5–T6。轮廓上界另用[原格中介窗](../multiplication/lower.md) |
+| T8 | [非负窗相邻比保序](order.md)。有限图两组权任意逐点增加 | [多元稳定逼近](../../large-charge/uniformtilt.md) |
+| T9 | [局部计时](local.md)。用两级入口放宽保护盒半径约束，允许相对留盒误差随纪录衰减 | W、H、T1–T5、[两级分层](../screening/charge.md) |
+| T10 | [同号窗混合](mixture.md)。宽度轮廓单调，接触与主项变更必须同时发生 | W、H、T5–T9 |
+| T11 | [部分标签缩宽](mediate.md)。保留整张对面表，移动一枚内标签只付常数，多枚另有按本荷主幂的下界 | 单枚用 W、T3、[定向数 Gram](../pole/gram.md)。多枚主幂另用 H、[原格单端](../multiplication/lower.md) |
+| T12 | [保留其它宽窗的反射](reflection.md)。允许任意固定个同心宽度，逐个指定标签可换回自身窗 | W、T3、[任意背景的大集合](../winding/quorum.md) |
+| T13 | [局部场相对费用](external.md)。固定对面同号团，局部加场对原磁矩的放大至多为总剂量的多项式 | W、T3、T11、[真实配偶分组](../stress/ring.md) |
+
+## 余项
+
+若两窗同宽，T5 此时的坏项含 $R_j^2$，好项含 $1/(R_{j+1}R_{j+2})$。只按一次极大值选阶时，两个幂可以抵消。扩大反射侧的窗能使第一项只在一端使用窄窗费用，但必须保住归一化内积。T7、T10 给出了内积不能保住时的约束。T11、T12 允许一次改变较少的腿，跨多个不同主项时仅有相邻内积的幂下界不能直接相乘。
+
+另一个尝试是先用一对外层同宽团保护许多内盒，再在每座内盒放第二对同宽团。内层亏损可保留外层的两腿增益。但同时保留两层的主项时，靠近外层正端的一团还包含内层的负标签。虽净荷增加二，T3、T12 只对纯同号词适用，未证明可将两层反射增益相乘。

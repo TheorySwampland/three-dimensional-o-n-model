@@ -669,3 +669,13 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X254 | [双板阶梯的扫描](membrane/front.md)将有框两板得分与单板得分半和之差分解成正反两组鞅差 | X164、X215、[增读](paths/increment.md) | W、U。相反的两处缺口须有切向余量。X253 还未控制增量乘一侧预测变化的有号总和 |
 | X255 | [高低两权相位](pairsector/phase.md)和[两条割线](pairsector/cut.md)将碰撞的高角频率写成相位加权和。[物理螺旋度](pairball/helicity.md)与[多种步长](pairball/mesh.md)给高低权块上混合系数平方和的 $N/M$ 增益，$M\ge N$ | X218–219、[双腿平面空间](pairsector/plane.md) | W、H、(P) 及四点共形。未在一般高阶磁词上使用共形作用 |
 | X256 | [旋度核](pairball/curl.md)提升高低权增益。[原函数的两段常值](pairball/period.md)在 $B=0$ 分支给[单条割线的通量必要式](pairsector/angle.md)，加权虚部极限为 $-q/16$ | X218–219、X255 | 同 X255。$B$ 是四磁腿自旋二信号。尚未排除该非零积分 |
+
+## 一只均匀正场和两点接线
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X257 | [自由环与横向质量](operator/mass.md)给 U 等价于 $\liminf_r r m_T(h_r)>0$。有正上 Banach 密度的好档时，同一串半径上的任意固定倍率可得自由环检验 | X118、[横向奇谱](pole/field.md)、[正场混合压强](../lee/phase/angle.md) | W、H，$h_r=1/(r^3a_r)$。$m_T$ 是指数衰减率。X206 没有控制这一质量，固定倍率尚未覆盖逐层回推的全部深度 |
+| X258 | [同时缩片的行和](pruning/row.md)与[接线端的加权和](comparison/weight.md)只在非对角项支付两片单独接线的读数，另付最大权平方。星形图表明一般不能改成最大行和乘常数 | [普通桥停时](pressure/ghost.md)、[逐片串联](separated/plate.md)、[实际配对](stress/ring.md) | 有限铁磁图。加权和的根为单点或根对全体片的接线响应足够小 |
+| X259 | [稀疏图上的端荷](pruning/current.md)可与任一份平移图外的全部净流渐近独立 | X234、[全对齐比较](../ising-ii/annulus/twist.md) | W、H 且 U 失效。对多份补图分别独立，未得同时独立 |
+| X260 | [多种宽度的同号窗](twoleg/reflection.md)可逐腿换位置。[局部加场的相对费用](twoleg/external.md)对总剂量只付多项式。[共同磁腿的夹角](aperture/angle.md)使一枚改宽的归一反射内积至少为一荷单位之比乘常数 | X162、X233、X240 的窗比较、[折点内积](operator/corner.md) | 磁窗比较用 W。仍须在多处方向变化时保留总配对 |
+| X261 | [短时余图的多尺度磁矩](hitting/chain.md)允许路后选择中心，给[实际场路的小盒时间最大值](hitting/maximum.md)相对于弱根撤场响应的 $K^{-(3-D_2)+\epsilon}$ 上界，低于 $u$ 的归一时间一阶积分至多 $C_\epsilon u^{1-\epsilon}$ 乘同一响应 | X197–198、X240、[时间标记](wire/loss.md) | W、H。后两式先固定倍率 $K$ 或阈值 $u$ 再送格距。未在命中时排除零时间原子 |

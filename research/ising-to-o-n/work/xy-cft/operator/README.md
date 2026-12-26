@@ -18,4 +18,5 @@
 | O12 | [两张原格真壁之间逐荷的秩一逼近](wall.md)在同一删边权空间有 Hilbert–Schmidt 误差。首荷按真磁腿归一后，余项严格复合且在多对数倍率有幂降 | H、[硬端模板](../report/wire.md)、[两刀权](../smoothing/collar.md)。首荷归一另需 W，固定剂量检验成立时取任意倍率 |
 | O13 | [硬端与磁窗的二阶子式](minor.md)给 $\lambda_j<p_j\Rightarrow\lambda_2+\lambda_{2j}\le2(\lambda_j+p_j)$，另给同图弱根和正交表的子式平方和 | O12、[单镜到壳](../screen/crossbox.md)、[磁主幂](../multiplication/lower.md)。不需正场检验 |
 | O14 | [磁二点倾斜下多壳判别](detect.md)将 O3 的漏失均方误差降为 $\exp(-c\log N/\log\log N)$，若有固定剂量检验则为严格负幂 | O3、O12。两组位置的原密度均保留严格负幂 |
-| O15 | [两窗折点无缺项](corner.md)，相隔 $m$ 个活跃下标的归一反射内积至少 $M^{-mv-2p_m(\alpha+\beta)+o(1)}$ | [混合窗](../twoleg/mixture.md)、[原格单端磁下界](../multiplication/lower.md)、双定向与双份 Ginibre。未给跨多个折点的统一角度 |
+| O15 | [两窗折点无缺项](corner.md)，相隔 $m$ 个活跃下标的归一反射内积至少 $M^{-mv+o(1)}$ | [混合窗](../twoleg/mixture.md)、[逐腿换宽](../twoleg/width.md)、双定向。跨折点可付首尾范数比 |
+| O16 | [自由环的正场检验 U](mass.md)等价于齐次横向指数质量 $m_T(H_r)\gtrsim1/r$。正上 Banach 密度的好档给同一条半径列的任意固定倍率检验 | W、H、[奇谱](../pole/field.md)与[逐层正场](../screening/layer.md)。质量的自然下界未证 |

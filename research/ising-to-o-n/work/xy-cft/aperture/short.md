@@ -88,3 +88,20 @@ $$
              E^* C^{p^*,*}_h(bo)=\int e^{-v\cdot T}\,d\nu_b .
 $$
 此处 $T$ 为 $b$ 条路的合计时间，得到 (1)。因 $\nu_b(1)=C_h^*(bo)\le1$，对固定 $u>0$，右侧至多 $\nu_b\{T_D\le u\Gamma_s\}+e^{-zu}$。先送 $s$，再送 $z$ 和 $u$ 即得 (2)。
+
+## 用三半覆盖和原图行和改善幂
+
+在[独立平移的覆盖下界](../screening/translate.md#结论)下，(1)、(2) 右边还可换为
+$$
+                           c_b K^{-(3/2-\Delta)b^2}.                 \tag{7}
+$$
+此处调整见证盒的选择。用步长 $r$、半径 $r$ 的格盒覆盖 $Q_{5s}\setminus Q_{3s}$，可以只取接触 $Q_{\lfloor9s/2\rfloor}\setminus Q_{\lfloor7s/2\rfloor}$ 的中心，以保留 $D$ 位于原来的带内。照[三半覆盖 (3)](cover.md#由整条路选出许多覆盖盒)在最初固定多座八倍盒内计数，有
+$$
+      \sum_J \pi\{\text{命中 }J\}\gtrsim K^{3/2}m.
+$$
+置 $B_J=K^{-\Delta}+A(s)\sum_{i\in10J}G(x,i)/(m r^3 a_r)$，由[弱端行和 (5)](cover.md#按原图的一行给小盒加权)有 $\sum_J B_J\lesssim K^{3-\Delta}$ 且 $m_J(x)\le m B_J$。故可固定一座 $J$ 满足
+$$
+                 \pi\{\text{命中 }J\}
+                     \ge c B_J K^{-(3/2-\Delta)}m .
+$$
+在 (3) 中使用这个下界，(4) 的末式改成 $C m B_J m_h^{p,*}(o)$。对固定 $K,z$，(3) 的误差由 $B_J\ge K^{-\Delta}$ 仍可吸收。因此 (5) 的幂改为 $3/2-\Delta$，其余相同。这个版本中 $c$ 离 $\partial Q_{4s}$ 可达 $s/2+O(r)$，仍可取在 $s/4$ 以内，因为前引八倍盒距该面至多 $9\lfloor s/200\rfloor$。不要求在原版同一座 $J$ 上取得较大的质量。
