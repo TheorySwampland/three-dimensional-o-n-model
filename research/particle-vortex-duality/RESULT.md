@@ -1232,6 +1232,8 @@
 | L181 | [有界局部换荷排除纯二次接触](work/realpacket/response.md)与[实楔中的单极可分辨性](work/realpacket/detect.md) | G22、G188、P29、L177–L178、M63、P35、L166、P32 | 原齐次 GG 先连续，放大后固定双锥的非零定荷收缩有一致正成功率、有限一致能量及覆盖荷和类空交换，则 $\lambda^2 F_R(1)-F_R(\lambda)\ge c_\lambda>0$ 对每个固定 $\lambda>1$ 成立。另在质量紧段、L177 二点幂比和局部中性归属下，能与缩放单极态保持正重叠的局部换荷存在，当且仅当右楔热磁代数中该态与真空的态距离上极限小于二 |
 | L182 | [中性荷团的反号奇核](work/lattice/lineodd.md)、[有序单侧的共同横向方向](work/lattice/transverse.md)及[横向系数的质量序](work/lattice/phaseorder.md) | L93、D57、R50、M63、L126、L151、G31、L87、L97、D5、G82、L176、P16、L37、D69、L171、R49、L82 | GG 有隙配平处方，$t\ge0$ 的任意连续单侧。互离中性整数荷团的反号奇部分二点为 $o(1/r)$。有序时对总外荷 $-b,-c$、$b,c$ 在平台子群内的整团去中心相位，奇核乘 $4\pi r$ 趋于 $\lambda b c\,a(p)a(q)$。$\lambda\ge1/(c_e^2w)$ 随实质量不增，从下方趋于左真空值。未消去纵向首项 |
 | L183 | [中点探针分离纵横留数](work/lattice/midpoint.md) | L182、L171、L176 | 同 L182 的有序真空，$b,c$ 为任意非零平台荷。间距 $s$ 的中性 $b$ 点对居中后，二阶球谐差除以 $ca_c$ 与 $c$ 无关，再除以 $s$ 趋于 $-ba_b^2(\lambda-1/(c_e^2w))/5$。零阶球谐 $l_{c,b}(s)$ 则趋于 $2a_b\Gamma(\mathcal L_c,\mathcal L_b)$，均先送探测距离再送 $s$ |
+| L184 | [正链角展开](work/uniform/mark.md)、[未动边的指定配对](work/uniform/pairing.md)、[奇根双路](work/uniform/route.md)及[逐分量求和](work/uniform/chain.md) | L149、L2、L168、L41、L148、XY 有标号删路比较 | 普通软标量立方格，$g=2\pi\sqrt c$、$c_0\le c<c_\chi$、站势 $\lambda(r^2-v^2)^2$，$v,\lambda v^2$ 充分大。定支撑、由固定次整数多项式控制的两份局部反号奇读数，按 $e^{2\alpha d_t}$ 加权的二点绝对值至多 $C\sum_{j\ge0}(C'\Phi_c(\alpha)/v^2)^j$，$0\le\alpha<M(c)$，偶周期充分大。两路不共标签配对，允许几何相交 |
+| L185 | [冻结无序区的真实磁通谱底](work/uniform/gap.md)与[局部反号奇空间](work/uniform/odd.md) | L184、L149、M98、L148、L154、L9、L147、L163、L54 | 同 L184，任一正方偶周期聚点，$v^2\ge C\Phi_c(\alpha)$ 则真实单面磁通二点至多 $C e^{-2\alpha\lvert x-y\rvert_\infty}$。$m=\min(1,M(c))$、$v\ge C/m$ 时，全部有界局部反号奇磁通函数合并谱底满足 $2M-C'/(mv^2)\le\Delta_X^-\le2M_{1,v}\le2M$。未证单一线性面总能达到该底 |
 
 ## P 两侧比较
 
