@@ -870,3 +870,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X347 | [轴上导数](pairsector/slope.md)及[球面上的波动式](pairsector/wave.md)把旋度势的端点条件改写为七维球平均。[轴上的非切向极限](pairball/axis.md)可对固定自旋取绝对收敛 | X302–303、[首项归一化](pairball/polar.md) | 球面式只在给定开片使用。没有把逐家族导数直接与端点极限交换 |
 | X348 | [相邻自旋的双余弦式](pairball/diamond.md)和[双角原点](pairsector/origin.md)给 $-q/\pi=\sum_{d,j}\alpha_{dj}P_{d-2}'(0)P_j''(0)$，绝对尾为 $o(L^{q-2})$。[Beta 权](pairball/beta.md)可改测类时相位 | X347、X303 | 和式有号。若全部 $d-q$ 为偶整数则排除该分支。一般情况还缺相位抵消 |
 | X349 | [抽象自旋二例子](pairsector/example.md)用快降有号系数同时满足上述开片及端点通量 | X348 | 只限制由谱上盖及局部等式推导的路线。没有实现四点交叉或真实共同应力 |
+
+## 中面给定后的真角比较和法向交换子
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X350 | [扣除闭面各自的得分](mask/interaction.md)有强极限。[多张平面上的任意紧片](mask/patch.md)有联合芽得分，各紧子片投影相容，其 $L^p$ 界为 $C_{p,\epsilon}\sqrt n\,s^{-\epsilon}$ | X338–340、[整层取交](mask/cantor.md#取交) | W。平面取法向，$s$ 为最小层距，$n$ 为层数。闭面没有假设单面的得分极限 |
+| X351 | [等时磁多项式](membrane/equal.md)上有 $B_s=sD_{\rm mag}+O(s^{1+\gamma})$，$\gamma<2-2\Delta$，双交换子为零。[外部磁词的混合交换子](membrane/mixed.md)在四阶起均为 $o(s)$ | X340–341、[单层差](mask/current.md) | W。等时磁迹未必生成整面芽。外部词的三阶直接估计要求 $2\Delta<4/3$ |
+| X352 | [贴面磁词](mask/entry.md)的条件协方差平均绝对值至多 $CR^{-2}\log^M R$。[双白环](mask/buffer.md)允许两端改为任意真盒读数，衰减为 $R^{-2\Delta+\epsilon}$，可共同使用已知真角 | X334、[真面条件协方差](mask/covariance.md)、[真角旁的多段分隔](transmission/ramp.md) | W。后者给有限个真角长方体后使用，控制固定高矩。在夹层内加真盖还有任意快降 |
+| X353 | [给定完整中面和邻片](comparison/cap.md)后，邻面整层预测截到半径 $R$ 的一阶误差为 $O(\sqrt s R^{-1-\alpha})$。[双面投影后再读盖](comparison/cap.md#投影以后再读盖)亦得同阶界 | X352、[远白报告](mask/far.md)、[夹层串联](membrane/slab.md) | W。$R\ge s^{-\eta}$，$\eta>0$ 固定。条件于局部片后用 Hellinger 及稀疏二进表。先固定几何取原格上极限 |
