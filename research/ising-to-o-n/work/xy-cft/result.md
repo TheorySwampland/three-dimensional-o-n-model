@@ -860,3 +860,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X344 | [热轨道的两个余弦](modulus/wave.md)或[固定一个余弦](modulus/ray.md)给振子谱底检验。[一枚质量窗](modulus/tail.md)也足够，只需检验该文低温尾的指数及系数 | X301、[质量嵌入](atlas/causal.md)、[质量局域](weakform/local.md) | 余弦差是有界乘子，曲率仍用形式读取。几种热尾均未由 W 给出 |
 | X345 | [高次负增长](modulus/amplification.md)表明若一次曲率有严格正下界且不共形，高次比值下确界必指数趋于负无穷。[精确指数](modulus/transfer.md)等于对数能量耦合宽度的一半 | X301、[光向复制](copy/pair.md) | 精确等式另用一次曲率双向界。尚未取得所需一次下界或耦合宽度 |
 | X346 | [逐段移动的恢复代价](copy/loss.md)上盖两整楔的联合响应。[平稳极限](copy/stationary.md)迫使单向能量收缩群有非真空固定分量。[指定剖面的交织](copy/implement.md)使整楔的 Bures 距离平方至多 $Cwm/(b\sqrt{ab})$ | X174 的压强条件、X333、[光面测度](action/moment.md)、[局部核性](equality/phase.md) | 位移长 $w$、高 $m\le b/8$，两楔间距 $a,b$。平稳极限需保真空、保右楔及光面位移，收缩假设未证。交织可为收缩 |
+
+## 四腿条件的平移通量
+
+下表取 W、分离四点共形和 $B=0$ 分支。所用 H、(P) 由 X334。$q=2\Delta$，$d$ 为初级维数，$j$ 为自旋。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X347 | [轴上导数](pairsector/slope.md)及[球面上的波动式](pairsector/wave.md)把旋度势的端点条件改写为七维球平均。[轴上的非切向极限](pairball/axis.md)可对固定自旋取绝对收敛 | X302–303、[首项归一化](pairball/polar.md) | 球面式只在给定开片使用。没有把逐家族导数直接与端点极限交换 |
+| X348 | [相邻自旋的双余弦式](pairball/diamond.md)和[双角原点](pairsector/origin.md)给 $-q/\pi=\sum_{d,j}\alpha_{dj}P_{d-2}'(0)P_j''(0)$，绝对尾为 $o(L^{q-2})$。[Beta 权](pairball/beta.md)可改测类时相位 | X347、X303 | 和式有号。若全部 $d-q$ 为偶整数则排除该分支。一般情况还缺相位抵消 |
+| X349 | [抽象自旋二例子](pairsector/example.md)用快降有号系数同时满足上述开片及端点通量 | X348 | 只限制由谱上盖及局部等式推导的路线。没有实现四点交叉或真实共同应力 |
