@@ -354,6 +354,12 @@
 | G59 | [任意格点电荷的实面提升与单侧混合](work/current/layer.md) | G26 的紧角模长部分、G21、G31 的正核、G33 的不变权重、D11、L39 的谱锥、任意块最大相关界 | 每个固定格距，任意 $g>0$、严格正四次系数。除至多可数质量外全部角与分支有周期局部总变差极限。可微点及单侧端点的模长实面联合律唯一、混合且有尺度一致的块相关界 |
 | G60 | [零动量乘子与全频下界](work/current/zone.md) | G59、L39 的反射序、D3、G22–G23、G44 | 固定层单侧真空有确定 Maxwell 长波律，方差为 $U$ 乘横向投影。全频下界 $W$ 满足 $cU\le W\le U$，若 $g^2\mathbb E\rho_0^2\to0$ 则 $W-U\to0$ |
 | G61 | [固定层全频响应阈值的有限物理质量上界](work/current/floor.md) | G59–G60、G54、G56、G24、G31、D21 | GG 同一冻结中心。$t_{{\rm C},N}$ 一致有界，固定大 $t$ 有 $1-Ce^2/\sqrt t\le\liminf_N w_N(t)\le\limsup_N w_N(t)\le w_{t+}<1$。未交换长波与连续极限 |
+| G62 | [由模长与实面恢复全部开角字符](work/current/fiber.md) | G59、L2 的角系数 | 固定格距，任意 $g>0$。全部单侧端点和每个压强可微点有完整局部总变差极限及混合。通过对有限键平移取 Fourier 系数，反演联合概率律 |
+| G63 | [长柱的可逆链](work/guard/chain.md)与[只需有限横向系数的中心极限](work/guard/normal.md) | G22、G8、G26、G31、G33、长柱形状比较与块最大相关界 | 任一连续单侧真空有 $\chi<\infty$ 即得 $L^{-1/2}J(h(\cdot/L))\Rightarrow\sqrt\chi\,W(\operatorname{curl}h)$，含联合二阶矩。无需谱隙，允许从左趋近有限系数端 |
+| G64 | [非齐次正质量表的局部短距律](work/gauge/profile.md) | G48、G57–G58、G21 | $t=r^{-2}v_r$，重标坐标上 $0\le v_r\le C$ 且局部一阶范数趋于 $v$。热场和物质流有共同回路律，强度乘 $e^{-O_v/2}$。含总表可降至零的紧支改权 |
+| G65 | [正频率与长波的比较](work/convex/twist.md)、[软钉核](work/convex/wave.md)及[真实变分试探](work/convex/trial.md) | G51–G54、G56–G58 | G54 选数。用三维逆算子迹控制正频率向零外推的二次差，以单盒线性试探给局部角响应的首项上界 |
+| G66 | [局部低频观测](work/gauge/auxiliary.md)、[积分标量的角导数](work/gauge/score.md)、[撤去观测](work/gauge/observation.md)及[局部响应与真实磁通](work/gauge/defect.md) | G51–G54、G56–G58、G65 的正频率记号 | G54 选数。局部测试的非 Maxwell 角 Hessian 有重标上界，由有质量极化和 $O(1/B)$ 误差给出，供 G67 的替代证明使用 |
+| G67 | [大正质量下 Maxwell 零原子首项](work/convex/residue.md) | G54、G56–G58、G65，替代路线可用 G66 | 两份单侧真空均有 $1-w_t\sim e^2/(24\pi\sqrt t)$，正质量谱乘 $\sqrt t/e^2$ 按 $M/\sqrt t$ 推前后在闭半轴弱收敛，乘子首项全频一致。未证明固定质量下有严格的正质量谱下界 |
 
 ## D 反项与连续极限
 

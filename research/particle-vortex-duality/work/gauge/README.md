@@ -55,12 +55,20 @@
 * [自由转移](transport.md)与[逐层多项式比较](step.md)给[质量差收缩](reduction.md)，从[热均值](mean.md)识别唯一保留的标量二次方向。对[两次粗键角变化](probe.md)用[纯角 Hessian](../current/hessian.md)和[两个高斯系数的消元](vertex.md)，再按[折回消除](ultraviolet.md#在一根轴上解掉折回)给出逐点结论。
 * [完整物质流律](connection.md)给短距归一 $r^{-1}b(\cdot/r)$ 上的特征泛函及全部联合矩，适用任意 Schwartz 联络。用[宽窗](window.md)在固定反项上控制[任意阶键方向](jet.md)，再作[行列式极限](determinant.md)和[逐层粗键分解](refinement.md)。极限是一个自由复标量的行列式净流，每个非梯度窗都有[指数阶概率尾](circuit.md)，与具备三次增压的 XY 净流可区分。
 * [实联络的回路公式](loop.md)给连续特征泛函的闭桥积分。[平滑弦的相对读数](string.md)先取短距极限、再缩管宽、再移走反荷，以原连续 $K$ 的特征函数比读出全部中性单极的布朗有限部分和任意外加光滑联络的相对响应。没有得到固定物理间隔上的局域带磁荷场。
+* [共同短距律](joint.md)将热场和物质流同时表示为[同一份布朗回路集](soup.md)的补偿占时和线积分，证明用[互离热槽](retain.md)与[带钉高斯系数](pin.md)。[单极背景的相对热插入](monopole.md)给协变 Wick 平方和单荷处的显式 $1/|x|$ 系数。
 * [容许质量零的谱](spectrum.md)给零原子权与二次响应的单调性，以及临界流二点所需的谱密度判据。[零质量缩放的全阶分类](maxwell.md)说明 $L^{-3/2}Y(h(\cdot/L))$ 的每个聚点都是 Maxwell 方差混合，混合方差均值为零原子权。[带孔正积分和角平移](../current/patch.md)进一步在[固定有限物理质量的半轴](../current/coulomb.md)给出严格正的零原子，临界二点匹配只能在两个有限边界之间。
 
-## 高质量与固定格距的响应
+## 大正质量的连续真空
+
+* [活动标签的有限传播](tower.md)及[真实密度的导数误差](smooth.md)允许远处移除，给出局部一阶与两站二阶误差的高次幂和距离指数界。
+* [条件标量协方差](massive.md)在实虚分量的总迹中消去角的一阶项，给[热均值与压强](asymptotic.md) $q_t\sim-e\sqrt t/(2\pi)$ 和 $P(t)\sim t^{3/2}/(6\pi)$。
+* [有质量窗口](crossover.md)在 $r\downarrow0$、$r\sqrt t\to m$ 时将共同回路强度乘 $e^{-m^2u/2}$，$u$ 为时长。[极化与磁通展开](screening.md)给全部固定阶的首个非高斯项、任意热插入及 $M/\sqrt t$ 在正半轴上的磁通谱密度极限。$\liminf \sqrt t(1-w_t)/e^2\ge 1/(24\pi)$，结合[迹上界](../convex/trace.md)及[正频率外推](../convex/residue.md)，极限为 $1/(24\pi)$。
+* [非齐次质量表](profile.md)只需重标坐标下的非负有界质量平方在局部 $L^1$ 收敛到 $v$，即可将回路强度乘 $e^{-O_v/2}$。容许紧区间内的增量变号并使总表局部到达零。
+
+[固定格距的单侧联合律](../current/layer.md)与[紧角反演](../current/fiber.md)允许任意正格点电荷。连续律中，单侧真空的[三半次长波极限](../current/boost.md)具有确定的 Maxwell 方差。若[逆质量平方矩有限](../guard/normal.md)，则半次长波归一给白噪声旋度，无须额外正隙。\n\n## 高质量与固定格距的响应
 
 * [高质量比较](coulomb.md)定义每层横向磁通有一致正下界的阈值 $t_{{\rm C},N}$。只用未耦合标量回路可先得 $t_{{\rm C},N}\le4\kappa+O(e^2/\epsilon)$。
-* [有限程的规范自能](bridge.md)、[标记回路的占时](occupation.md)与[符号链求和](chain.md)将阈值压到 $o(e^2/\epsilon)$。更精确地，令 $g=e\sqrt\epsilon$。当总裸质量平方不小于 $-2[(8\kappa+1)G_*-\eta]g^2$，$\eta>0$ 固定，横向协方差至少为纯 Maxwell 的 $(1+C_\eta g)^{-1}$ 倍。故固定物理电荷下这整个区域去格距给纯 Maxwell 律。阈值在总裸质量中的首项与[中心反项](../diagonal/counterterm.md)相同，尚无有限物理质量上界。
+* [有限程的规范自能](bridge.md)、[标记回路的占时](occupation.md)与[符号链求和](chain.md)将阈值压到 $o(e^2/\epsilon)$。更精确地，令 $g=e\sqrt\epsilon$。当总裸质量平方不小于 $-2[(8\kappa+1)G_*-\eta]g^2$，$\eta>0$ 固定，横向协方差至少为纯 Maxwell 的 $(1+C_\eta g)^{-1}$ 倍。故固定物理电荷下这整个区域去格距给纯 Maxwell 律。阈值在总裸质量中的首项与[中心反项](../diagonal/counterterm.md)相同。[零频率与全频比较](../current/zone.md)接[带孔积分](../current/patch.md)，进一步给出[有限物理质量上界](../current/floor.md)。
 * [首阶余项的幂界](rate.md)可将该条件中的 $\eta$ 缩到 $g^{1/120}$，代价是方差的相对误差为 $O(g^{11/24})$。因此 $t_{{\rm C},N}\le4\kappa+C(e^2/\epsilon)g^{1/120}$。
 * [长波四阶首项](uniform.md)对 $L\to\infty$、$e\to0$ 任意联动成立。[更高阶系数](series.md)按先长波再弱耦合的顺序给出至二十点的主项，特别是 $a_6 a_2/a_4^2\to10$，不依赖长度和流的整体换算。
 
