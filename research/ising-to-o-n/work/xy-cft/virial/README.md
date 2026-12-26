@@ -4,19 +4,22 @@
 
 ## 实际格点
 
+[相遇打包](../endpoint/power.md)已用[两对前缀](palm.md)和[反向配偶标记](couple.md)得到充分大半径的 $Y_R\ge R^\eta$。由[二荷增长纪录](../winding/record.md)可在同一列取得非高斯及普通历史严格超三半。下列涉及 $Y_R=R^{o(1)}$ 的推导保留作中间估计。
+
 * [内段](interval.md)、[短弦](return.md)及[任意时间矩形](rectangle.md)控制两条独立普通桥的近接分布。[固定座数远盒](island.md)排除全部相遇都落在有限个相互远离的幂小盒中。
-* [变长删除](variable.md)得全半径 $Y_T\ge\exp(c(\log T)^{1/3})$。主要输入为[多偶极误差](size.md)、[管道占据](length.md)、[定量跨段](../axis/tally.md)及[有序稀疏叶](../leaf.md)。[窄窗外推](../drift/root.md)已将指数提高到 $1/2$，还缺正的上增长幂。
+* [变长删除](variable.md)得全半径 $Y_T\ge\exp(c(\log T)^{1/3})$。主要输入为[多偶极误差](size.md)、[管道占据](length.md)、[定量跨段](../axis/tally.md)及[有序稀疏叶](../leaf.md)。[窄窗外推](../drift/root.md)已将指数提高到 $1/2$。
 * [两路次序](radial.md)及[端点位置和](position.md)在稀疏叶上消去全局排列费用。[真时间标记](clock.md)和[局部选标](mouth.md)给标记费用的分拆。
 * [定向荷比](ratio.md)、[两侧四腿](signal.md)及[真实偶极](local.md)保留原格端点的荷比。[径向偶极](tower.md)通过[去掉外层](crossing.md)及[切口比较](factor.md)得到两向传递因子。
 * [穿层四腿](span.md)和[重合端](active.md)导出[径向任意阶荷表](source.md)。[固定密度](density.md)允许同壳多枚，[有效荷比](effective.md)给[任意半径](general.md)，[局部费用](price.md)进一步允许[任意重合型](unrestricted.md)。
 * [延拓真二荷纪录](chain.md)与[较短辅助端](strong.md)导出[任意阶强倾斜估计](cost.md)。外层自由根已得严格负幂。
-* [纪录倍增计数](tick.md)、[两路径向费用](balance.md)和[重复端点](reuse.md)给[全部真切口的加权期望](choice.md)。在 $Y_R=R^{o(1)}$ 的分支，稀疏叶上 $\max_o K_o/\Pi_o$ 的积分幂小。还须取得真实标记数对 $\Pi_o$ 的下界。
+* [纪录倍增计数](tick.md)、[两路径向费用](balance.md)和[重复端点](reuse.md)给[全部真切口的加权期望](choice.md)。在 $Y_R=R^{o(1)}$ 的分支，稀疏叶上 $\max_o K_o/\Pi_o$ 的积分幂小。此途径仍缺实际标记数对 $\Pi_o$ 的下界。
 * [两对前缀](palm.md)用[反向配偶标记](couple.md)保留同图双臂。[分数阶占据](portion.md)与[迟返及单侧首达](latency.md)给[每个内交点的环带](annulus.md)。同一分支的一批正下密度母尺度上，除幂小质量，每个宏观内交点在任意给定 $[R^{1-\delta},R^{1-\sigma}]$ 中有至少 $\nu\log R$ 个不同交点，其中 $\sigma$ 是 $\delta$ 的充分小倍数。尚缺远小于母尺度的内层版本。
+* [裂腿小值集](scarce.md)及[真中介同壳范数](meridian.md)给[两臂的近端记录](barycenter.md)的真二荷终点混合。用[前缀后自选稀疏集](shade.md)可[把真二荷终点换成两枚分开的磁腿](opening.md)。
 * [两侧裂腿](envelope.md)、[四荷生成树](forest.md)和[各标记完整增益](long.md)给[单侧删除的历史乘积](gap.md)。先前[任意间距有限盒](cluster.md)已由[稀疏二访](../drift/short.md)闭合。[真相遇点双侧总停留](residence.md)和[第三真切口](thirdcut.md)给有历史增长的区间上另一条直接推导。
 * [三次幂比较](critical.md)、[稀疏窗](thin.md)、[独立质量](resolvent.md)及[正分解](subtract.md)只需 $X$ 有严格超三半的全部过去界。结合[同组接触的消除](../recurrent/chain.md)，高斯聚点仍满足[四阶亏损的尺度放大](spread.md)。
 
 * [同一批非高斯纪录](record.md)在正下对数密度上同时给出四阶亏损与 $X_l/X_R\lesssim(l/R)^{1+\eta}$ 对全部 $l\le R$，故原格单层磁迹可随体场收敛到同一份非高斯双向复返极限。关键是[同号短偶极](dipole.md)保留坏点与一访的联合费用，[自选小集](adaptive.md)可删去首越长段所需的单臂历史。
-* [末尺度二荷费用](charge.md)给出全阶 Wick 误差 $O_k(R^3 B_\rho(R)^2)$。[荷比幂降](slope.md)在同一批非高斯纪录上给出全部过去的平滑荷比幂界。要提高普通历史到三半以上，还须处理二荷和快于对数而慢于任意正幂的情形。
+* [末尺度二荷费用](charge.md)给出全阶 Wick 误差 $O_k(R^3 B_\rho(R)^2)$。[荷比幂降](slope.md)在同一批非高斯纪录上给出全部过去的平滑荷比幂界。
 * [四窗乘积](four.md)给有限图上全部偶阶混合累积量的逐窗四次根界。[近距尾](near.md)在正下密度的一批尺度上对按同窗亏损除的四点核，每一对另得严格超过二次的近碰撞幂。
 * [三荷反射](third.md)无需三荷倍增，给出三枚任意方向负腿以及一反号近腿的反射范数上界。[裂一枚正腿](split.md)把反号三点接入[两壳中介](../pole/bridge.md)，使用[另一端的一访](../endpoint/shell.md)保留三荷比的平方。
 * [整面高斯重叠](vertical.md)和[加噪条件期望](noise.md)适用于一般球面自旋，给出一步真实时间的上界。[单层三次复原](plane.md)在 XY 原格把真实一步均方变化压低一个对数因子，同时保留宏观磁窗。
