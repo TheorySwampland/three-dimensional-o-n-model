@@ -22,6 +22,7 @@
 | A12 | [长柱各荷首能量](../ising-to-o-n/work/uniform-phase-diagram/cylinder/coefficient.md)、[周期压强修正](work/thermal/casimir.md)和[整盒首根](../ising-to-o-n/work/phase-diagram/first.md) | A1，A7 |
 | A13 | [径向分部](../ising-to-o-n/work/uniform-phase-diagram/arm/radial.md)、[真实场下的中心化压强](../ising-to-o-n/work/walsh/finite/pencil.md)及[混合场供体](../ising-to-o-n/work/xy-threshold/donor.md)用于 XY | 旧稿 |
 | A14 | [各向同性的终点幂](work/anisotropy/combine.md)在 $N\ge3$、$m=0$ 时给 $M(h)\lesssim h^{1/d}$，任意 $d>135/7$ | A9 |
+| A15 | [临界 XY 逐点下界](../ising-to-o-n/work/xy-cft/axis/strict.md)在 $\beta_\chi$ 给 $G(x)\gtrsim (1+\lvert x\rvert)^{-3/2+\delta}$，由 Ginibre 传至 $\beta_c$，无须先认定两个端点相等 | A8 |
 
 ## 真实格点上的阈值和重入
 
@@ -104,6 +105,7 @@
 | B75 | [稀疏荷源](work/response/thinning.md)在随机启用整层时将总凹度控制到均匀实场的凹度与同段内纵横差之和 | A5，B15，B62 |
 | B76 | [异号分层](work/response/opposite.md)在 $m=0$ 的发散点，若 $a=R^3g(1/R)\le1/2$，则 $G(8Le_1)\lesssim R^{-3}C(R)a^{17/13}\sqrt{\log R}$，$L=\lceil40R\log R\rceil$。全尺度化学势下幂可取任意大于 $64/17$ | A9，B60，B63，B75 |
 | B77 | [正场远端的平方根微分](work/response/return.md)多出 $\xi^2/d^2$ 因子。代回异号分层使 B76 中的幂增至 $3/2$ 并付 $\log^3 R$，发散集上 $g(\mu)\gtrsim\lvert\mu\rvert^{11/3}\log^{-10/3}(1/\lvert\mu\rvert)$ | B15，B60，B75，B76 |
+| B78 | [正场刚度下界](work/response/scale.md)在 $N\ge3$ 的发散点给 $\rho(h)\gtrsim\sqrt h$。结合一荷柱估计，发散集上任意 $N$ 有 $g(\mu)\gtrsim\lvert\mu\rvert^{10/3}$ | A1，A4，A5，B60 |
 
 ## 改动模型和条件记录
 
@@ -137,7 +139,7 @@
 | D14 | [淬火二点的对数](work/solid/bubble.md)有三次幂下尾界，每个固定根的平方泡图发散 | D12，D13 |
 | D15 | [整面振幅](work/solid/relay.md)在两端点间给条件下的移根与二点下界，允许读任意平面子集 | A8 |
 | D16 | [保留三步绕路](work/response/detour.md)对任意 $s<\beta$ 以 $C/((\beta-s) M_s(h)^2)$ 控制真实格点的比热，$\beta>\beta_\chi$ 时可改进 $h^{-2/3}$ | A13，D8，D10 |
-| D17 | [按后验二荷截断](work/response/cut.md)将 XY 在 $\beta_c$ 的弱场上界幂提高到 $3/67+\epsilon$，若两阈值分开则可取 $3/49+\epsilon$ | D7，D8，D9，D16 |
+| D17 | [按后验二荷截断](work/response/cut.md)将 XY 在 $\beta_c$ 的弱场上界幂提高到 $3/61+\epsilon$，若两阈值分开则可取 $3/49+\epsilon$ | A15，D7，D8，D9，D16 |
 | D18 | [任意有限平面片](work/solid/patch.md)上两轴单臂振幅律与真空两两相对熵至多随片点数对数增长 | D15 |
 | D19 | [端点小盒以外的时间](work/solid/exterior.md)在假设温带几乎处处给两点密度下尾和上尾，允许自适应读取 | A8，D12，D13 |
 | D20 | [任意角时间子表](work/solid/arm.md)在同一假设下局部化单、双端密度，误差一致于端距 | A8，D19 |
@@ -150,7 +152,7 @@
 | 编号 | 结果 | 依赖 |
 | --- | --- | --- |
 | E1 | [稀疏输运](work/sampling/sparse.md)以任意点集的相对熵控制整根自旋不等的最少期望数 | A6，A9，A14，D17 |
-| E2 | [迭代选层](work/sampling/surface.md)将内盒熵和固定偏差异常点数压到 $O(R^{2-9/12241})$ | E1 |
+| E2 | [迭代选层](work/sampling/surface.md)将内盒熵和固定偏差异常点数压到 $O(R^{2-9/10231})$ | E1 |
 | E3 | [长符号臂](work/sampling/cluster.md)控制低于面积阶的稀疏平均，各中心可预选不同轴。仍非固定中心 | E1，E2 |
 | F1 | [单腿配对](work/sign/subspace.md)给实际无无穷开簇方向的线性子空间 | A3 |
 | F2 | [平面投影](work/sign/plane.md)给三、四分量在所列符号条件下的长度序与平方亏量传播 | A1，A2，F1 |

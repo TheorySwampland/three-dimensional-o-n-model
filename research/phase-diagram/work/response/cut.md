@@ -22,12 +22,12 @@ $$
 由 $T\le M^{1/3}$，[二点下界的适用范围](radius.md)和 $p>1$，可取某个 $\epsilon>0$ 使
 $$
  \boxed{\qquad
-       M_{\beta_c}(h)\le C h^{3/67+\epsilon},\qquad
+       M_{\beta_c}(h)\le C h^{3/61+\epsilon},\qquad
        \beta_\chi<\beta_c\ \Longrightarrow\
           M_{\beta_c}(h)\le C h^{3/49+\epsilon}.
         \qquad}                                                     \tag{3}
 $$
-前者在 (1) 取 $q=2$，后者在 (2) 取 $s\in(\beta_\chi,\beta_c)$、$q=3/2$。两式均针对磁化起点本身，常数可依赖固定温差。具体应用 (1)、(2) 时可对 $T$ 换用任何上界。
+前者在 (1) 取 $q=3/2$，此处包括 $\beta_\chi=\beta_c$，调用[临界自由 XY 的逐点下界](../../../ising-to-o-n/work/xy-cft/axis/strict.md)。移走右端的 $M^{2/3}$ 后左端幂为 $1/3+20/p<61/3$。若仅用较早的 $q=2$，仍有 $3/67+\epsilon$。后者在 (2) 取 $s\in(\beta_\chi,\beta_c)$、$q=3/2$。两式均针对磁化起点本身，常数可依赖固定温差。具体应用 (1)、(2) 时可对 $T$ 换用任何上界。
 
 ## 后验下尾
 

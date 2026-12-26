@@ -5,7 +5,7 @@ $$
        G(x)\le C(1+|x|)^{-p},\qquad
        G(x)\ge c(1+|x|)^{-q}.
 $$
-可在整个闭区间取 $q=2$，见[首次越界](../../../ising-to-o-n/work/infrared/scale.md#结论与临界点)。在 $\beta>\beta_\chi$ 可取 $q=3/2$，由[净流倒数和](../../../ising-to-o-n/work/infrared/inverse.md#结论)，此时允许常数依赖于 $\beta-\beta_\chi$。记正场体磁化为 $M=M_\beta(h)$，$\ell=\log(2/h)$，$R=\lceil (A_0\ell/M^2)^{1/p}\rceil$，$A_0$ 为充分大的固定数。偶周期立方盒体积为 $V$，先固定 $h$ 再送体积。以下 $o_V(1)$ 对读数位置及所取分组一致。
+在整个闭区间可以统一取某个 $q=3/2-\delta<3/2$。在左端用[临界自由态逐点下界](../../../ising-to-o-n/work/xy-cft/axis/strict.md)，其后用 Ginibre。适当减小 $\delta$ 可要求 $p<q$。若只用[首次越界](../../../ising-to-o-n/work/infrared/scale.md#结论与临界点)，则用 $q=2$。记正场体磁化为 $M=M_\beta(h)$，$\ell=\log(2/h)$，$R=\lceil (A_0\ell/M^2)^{1/p}\rceil$，$A_0$ 为充分大的固定数。偶周期立方盒体积为 $V$，先固定 $h$ 再送体积。以下 $o_V(1)$ 对读数位置及所取分组一致。
 
 ## 结论
 

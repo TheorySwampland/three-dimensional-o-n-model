@@ -7,7 +7,7 @@
 
 记 $s_i=(X_i,V_i)$。用三个实参数表示每条边的 $JX_iX_j+K V_i\cdot V_j$ 及每点的 $uX_i^2$，$m_X$ 是平移不变 Gibbs 态中纵向均值的最大值。原问题读 $(J,K,u)=(\beta,\beta,0)$。
 
-**发散集上的化学势。** 令 $g$ 为单平面沿一根格轴的化学势体增压。对每个 $\beta\in\mathcal D_N$，[实场磁化率比较](work/neutrality/plateau.md)与[可和性](work/neutrality/sum.md)给 $g(\mu)/|\mu|^{34/9}\to\infty$，共轭定荷能 $e(v)=o(|v|^{34/25})$。$R^3g(1/R)$ 小的区段必须满足[实场壳层](work/neutrality/slab.md)与[撤场后逐向界](work/neutrality/shoulder.md)。[随机启用整层](work/response/thinning.md)并[错开两种荷源](work/response/opposite.md)，再由[实场距离微分](work/response/return.md)回代，得到 $g(\mu)\gtrsim|\mu|^{11/3}\log^{-10/3}(1/|\mu|)$。这些限制尚不足以推出正刚度。
+**发散集上的化学势。** 令 $g$ 为单平面沿一根格轴的化学势体增压。对每个 $\beta\in\mathcal D_N$，[实场磁化率比较](work/neutrality/plateau.md)与[可和性](work/neutrality/sum.md)给 $g(\mu)/|\mu|^{34/9}\to\infty$，共轭定荷能 $e(v)=o(|v|^{34/25})$。$R^3g(1/R)$ 小的区段必须满足[实场壳层](work/neutrality/slab.md)与[撤场后逐向界](work/neutrality/shoulder.md)。[随机启用整层](work/response/thinning.md)并[错开两种荷源](work/response/opposite.md)，再由[实场距离微分](work/response/return.md)回代，得到 $g(\mu)\gtrsim|\mu|^{11/3}\log^{-10/3}(1/|\mu|)$。更短的[正场刚度比较](work/response/scale.md)在 $N\ge3$ 给 $\rho(h)\gtrsim\sqrt h$，在全部发散点得到 $g(\mu)\gtrsim|\mu|^{10/3}$，$e(v)\lesssim |v|^{10/7}$。正场下界仍允许零场刚度为零。
 
 **改变作用范围的判据。** 任意 $N\ge2$。$\beta\in\mathcal D_N$ 当且仅当对每个 $t>0$，能在原最近邻模型上加平移不变、每点总强度至多 $t$ 的**有限程单轴铁磁键**使纵向有序。见[有限程增键](work/anisotropy/compact.md)与[按每行总强度的稳定性](work/anisotropy/row.md)。作用范围允许依赖 $t$。保留完整 $O(N)$ 对称时可用[三向几何分布的积](work/anisotropy/range.md)，衰减尺度 $R\ge C t^{-8/9}$、总强度 $0<t\le1$ 给出 $m_R(t)\ge c t^{5/6}$。两类都得到固定 $t$、$R\to\infty$ 的磁化极限，正值的充要条件为 $t>a^{-1}$，其中 $a=\lim_{h\downarrow0}M(h)/h$。尚缺把范围缩回最近邻的步骤。
 
@@ -74,7 +74,7 @@ $$
 * [沿单臂的负曲率](work/erosion/ray.md)可改为只检验[加权最高点](work/erosion/relay.md)，需避开[长弧反例](work/xy/arch.md)。[振幅观测](work/xy/observe.md)、[整面带噪记录](work/xy/sparse.md)及[精确稀疏记录](work/xy/thin-axis.md)控制单源记录的密度，仍须转到真正削弱耦合的图。
 * [首达面](work/xy/aperture.md)、[擦圈](work/xy/erased.md)、[截面分格](work/xy/tiling.md)与[净流的周长律](work/xy/perimeter.md)给出[局部正态近似](work/xy/local-limit.md)、[余数](work/xy/residue.md)及[同时指定多处整数通量](work/xy/prescribe.md)。另见[双向读箭熵](work/xy/backward.md)。净通量不指定实际开迹的经过位置。
 
-**端点和首根。** [稀疏匹配上的条件磁化](work/response/radius.md)给[XY 磁化起点的场上界](work/response/planar.md)，[按同号二荷截断](work/response/cut.md)后可取严格高于 $3/67$ 的幂。[三步绕路](work/response/detour.md)另给跨温度比热上界。[发散点的首根](work/rootwave/scale.md)、[长键的移根](work/rootwave/bond.md)与[无序时的低频下降](work/rootwave/window.md)分别控制温度未定、已在分支内及小场时的响应。
+**端点和首根。** [稀疏匹配上的条件磁化](work/response/radius.md)给[XY 磁化起点的场上界](work/response/planar.md)，[按同号二荷截断](work/response/cut.md)后可取严格高于 $3/61$ 的幂。[三步绕路](work/response/detour.md)另给跨温度比热上界。[发散点的首根](work/rootwave/scale.md)、[长键的移根](work/rootwave/bond.md)与[无序时的低频下降](work/rootwave/window.md)分别控制温度未定、已在分支内及小场时的响应。
 
 **温度积分。** 取增压 $P$，$R\asymp P^{-1/3}$，$Y$ 是距离 $[R,2R]$ 上各点积增量的最小值，$d$ 是最近邻增量。[有序区的连通谱](work/response/band.md)给出[所有长键的小场首项](work/response/distance.md)，$Y\sim(N-1)m^3 hR/(8\pi\rho^2)$。若 $m=0$ 则 $Y\ge M^2/2$。[两种失败的区别](work/response/criterion.md)在同一尺度上只读 $Y>0$ 的温度。重入要求 $[-d]_+/P$ 的温度积分无界。若该积分在正紧区间上一致有界而阈值分开，则在两阈值之间任一内紧区间上，$R[d]_+/Y$ 的温度积分为 $O(h^{2/33})$。
 
@@ -215,7 +215,7 @@ $$
 
 [XY 中性荷的统一间隙](work/neutrality/marked.md)允许荷量无上界。[定量空间旋转](work/neutrality/rotation.md)适用于全部 $N$ 的零场无磁化周期极限。[空间差分](work/neutrality/difference.md)将 XY 异态中一处删星代价的下界传到其它位置，按距离至多损失八次幂。
 
-**任意外界。** 对每个固定有限 $N\ge2$，在 $m_*=0$ 时，[稀疏输运](work/sampling/sparse.md)和[带权采样](work/sampling/surface.md)给出某个 $\sigma>0$，可统一取 $9/12241$。任意两份 $Q_{4R}$ 的 Gibbs 核混合在 $Q_{2R}$ 的相对熵至多为 $C R^{2-\sigma}$。在 $Q_R$ 内任取远多于 $R^{2-\sigma}$ 个中心，固定窗总变差的平均以及[给定投影后的正号磁化和实际长臂概率](work/sampling/cluster.md)均趋零。没有排除孤立异常。
+**任意外界。** 对每个固定有限 $N\ge2$，在 $m_*=0$ 时，[稀疏输运](work/sampling/sparse.md)和[带权采样](work/sampling/surface.md)给出某个 $\sigma>0$，可统一取 $9/10231$。任意两份 $Q_{4R}$ 的 Gibbs 核混合在 $Q_{2R}$ 的相对熵至多为 $C R^{2-\sigma}$。在 $Q_R$ 内任取远多于 $R^{2-\sigma}$ 个中心，固定窗总变差的平均以及[给定投影后的正号磁化和实际长臂概率](work/sampling/cluster.md)均趋零。没有排除孤立异常。
 **符号簇。** [无无穷开簇的投影方向](work/sign/subspace.md)构成线性子空间。[平方投影亏量](work/sign/plane.md)与[有限标记核](work/sign/sweep.md)给[三分量的一根轴判据](work/sign/hemisphere.md)。实际符号图一根轴没有异号无穷簇共存就能识别任意态。一个闭半球内的外自旋可随盒变化，中心固定窗仍一致收敛。[四分量](work/sign/partial.md)可用一根无无穷簇的轴加另一根不平行的无共存轴。[中性删点](work/sign/neutral.md)也能识别三、四分量，四分量外界可在某三维子空间中取一个闭半球。另见[逐点削弱的均值张成空间](work/sign/mean.md)。缺口是没有轴假设的任意态。
 
 任意外角的后续结果汇于[固定中心与任意边界](work/center/status.md)及[界面分析](work/interface/README.md)，包括[无限稀疏点的真实角度](work/center/holes.md)、[薄层的条件尾平凡](work/interface/wall.md)和[相位改权](work/center/phase.md)。
