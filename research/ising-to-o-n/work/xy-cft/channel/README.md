@@ -89,3 +89,4 @@
 
 * 在标准柱曲率界下，[单格交换](cell.md)与[固定次分色重抽](update.md)给无迹改强的[压强三阶以上余项](remainder.md)。对 $O(n^{-1+\epsilon})$ 的逐点无迹改强及 $O(n^{-2+2\epsilon})$ 的半周偶作用，$\epsilon>0$ 充分小，[有限表](amplify.md)与[整格 Gibbs 态](global.md)的真角可用半径 $O(n^{1-2\epsilon})$ 的局部核重抽，保留原图同一尺度磁窗。
 * 对真实近邻改强，[薄层夹逼](stretch.md)把两端移位宽度压到 $O(n^{1-2\epsilon})$，原环带曲率在两半径平均后有幂次误差。
+* 进一步用[逐次数高矩](lifting.md)、[单格均值](tolerance.md)和[奇偶格表](array.md)，对小接线幂 $\gamma>1/2$、任意 $p\in(3/2-\gamma,1)$，[无迹作用压强](window.md)的余项为 $O(|u|^{3/p})$。幅度 $u=O(n^{-p})$ 时，[有限表](switch.md)与[整格 Gibbs 态](stationary.md)保留整份磁窗极限和局部重抽近似。[多组硬钉或任意强度场](terminal.md)允许在距端点幂次薄层之外改动全部系数，端角配分和远记录仅有幂次误差。
