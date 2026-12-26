@@ -105,6 +105,12 @@
 | H1 | [正场外壳的整数流指数矩](work/shell/wire.md)与[任意整壳角的复相位比较](work/shell/gram.md) | I1–I2、I8、幽灵开迹 | 复相位比较为有限图恒等框架。光滑窗指数估计用柱曲率有界 |
 | T10 | [温度单位](work/thermal/unit.md)、[匹配报告的自由盒判据](work/thermal/report.md)与[自由盒单胞检验](work/thermal/island.md) | T7–T8、二荷幂降、自由盒反射 | 分开给定一阶检验与质量检验，所需定量比较尚未证明 |
 | T11 | [低能带上的点流及真空能量测度](work/thermal/band.md) | I2 或 A2 的流板、M1，真空另可用 P5 | 全低能态与真空单腿的估计各用不同输入，适用实际热图 |
+| B7 | [分离二点与双对数无集中](work/bound/concentration.md) | B4–B5、S5 的磁见证 | 比 P6 的平坦镜像更弱的小半径充分条件，仍缺纯正距判据 |
+| B8 | [散度与第八谐波](work/current/angular.md)及[两动量的二次项消元](work/current/difference.md) | 反射谱锥、轴向 Stieltjes、双镜面 | 原格各实际温度，离点核按两动量差及格点四次误差控制，不要求方差界 |
+| B9 | [四阶加权绝对和与角平均](work/current/sum.md) | B8、整层转移 | 消去壳求和的对数。若 $Rd(R)$ 有界，四次接触也无各向异性 |
+| M11 | [质量倍增区间的一项局部热差](work/mass/spread.md) | M2、M4、A3 的选尺度 | 另假设 (S) 的临界盒归一增量上界。在所选列所有固定正质量有非退化热极限，区别于周期正弦模条件 |
+| I12 | [单周期的错位复制](work/insertion/single.md)与[磁空间的一枚流板](work/insertion/single-field.md) | I2、I5、I7、I9 的方法 | 只需孤立的 $m=2^j$ 上 $\mathcal T_{m/32}+D_j$ 有界及同列非零磁输入。只认定单流，未认定压缩保多流 |
+| R10 | [磁投影下的整条质量轴](work/radial/spectrum.md) | R3 的三点和反射正性、B2 质量表示，或 R8 | 同列共形磁模板下谱测度支配常数乘 Lebesgue 测度。再用 D4 比较要求实际规范流隙乘长度趋零 |
 
 ## 交接
 
