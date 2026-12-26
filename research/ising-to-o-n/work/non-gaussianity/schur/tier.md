@@ -17,14 +17,11 @@
 $$
  \begin{aligned}
  & t_{i+1}\ge e^H t_i,\qquad u_i(E_i),\,v_i(F_i)\ge\tau,\\
- & r_x\ge e^H L_i^3 t_i\sqrt{b_i}\quad(x\in E_i),\qquad
-   r_y\le e^{-H}L_i^{-3}t_i\sqrt{b_i}\quad(y\in F_i),\\
- & \inf_{x\in E_{i+1}}\frac{r_x}{\sqrt{b_{i+1} L_{i+1}}}
-      \ \ge\ e^H\sup_{x\in E_i}\frac{r_x}{\sqrt{b_i L_i}}
-                              \qquad(1\le i<k).
+ & r_x\ge e^H L_i^{1/2} t_i\sqrt{b_i}\quad(x\in E_i),\qquad
+   r_y\le e^{-H}L_i^{-3/2}t_i\sqrt{b_i}\quad(y\in F_i).
  \end{aligned}                                                       \tag{1}
 $$
-允许 $u_i=v_i$。与无荷版本相比，最后一行要求高点所在的响应档也分开。低点不要求有任何下界。$w$、重排、阈值和集合均可在看完记录后选择。把 $r_x$ 换成 $A(x,w)$ 也成立，只须交换角方向。
+允许 $u_i=v_i$。只分开门槛，允许所有高点响应相同，也允许所有低点响应相同。$w$、重排、阈值和集合均可在看完记录后选择。把 $r_x$ 换成 $A(x,w)$ 也成立，只须交换角方向。
 
 ## 一份多腿上界
 
@@ -97,21 +94,21 @@ $$
 
 令 $c_i=\sqrt{b_i L_i}$，取 $H_i=U_i\mathbf1_{E_i}$、$D_i=V_i\mathbf1_{F_i}$ 及
 $$
-   \alpha_i=\inf_{x\in E_i} r_x/c_i,\qquad
-   \beta_i=\sup_{x\in E_i} r_x/c_i,\qquad
-   T=4 e^\lambda/\tau .
+   \xi_i(x)=\frac{r_x}{c_i e^H t_i}\quad (x\in E_i),\qquad
+   T=4 e^\lambda/\tau,\qquad
+         W_i=H_i/\xi_i .
 $$
-可在各自的窗支撑内取下确界及上确界。为避免使用有向自配的概率解释，选取 $P_i=H_i\eta_i$，其中 $0\le\eta_i\le1$，使
+这里只在 $H_i$ 的支撑上取商，外面补零。由 (1)，$0\le W_i\le H_i$。将 $\xi_i$ 在正腿的截取条件中乘进去，在负腿上除去，就能放宽高点条件。为避免使用有向自配的概率解释，选取 $P_i=H_i\eta_i$，其中 $0\le\eta_i\le1$，使
 $$
  \begin{aligned}
-       A(P_i,x)&\le T c_i &&(\eta_i(x)>0),\\
-       A(P_i,x)&\ge T c_i &&(\eta_i(x)<1)
+       A(P_i,x)&\le T c_i\xi_i(x) &&(\eta_i(x)>0),\\
+       A(P_i,x)&\ge T c_i\xi_i(x) &&(\eta_i(x)<1)
  \end{aligned}                                                      \tag{5}
 $$
 在 $H_i$ 的支撑上成立。这个选择总能做到。用有限维单位立方体到自身的连续映射
 $$
       \eta(x)\mapsto
-        \min(1,\max(0,\eta(x)+T c_i-A(H_i\eta,x)))
+        \min(1,\max(0,\eta(x)+T c_i\xi_i(x)-A(H_i\eta,x)))
 $$
 的 Brouwer 不动点即可，两种不等式都在同一个子窗上使用。
 
@@ -119,39 +116,39 @@ $$
 $$
           \sum_{x:P_i(x)>0}\frac{P_i(x)}{r_x}
                            A(P_i,x) A(x,g)
-                     \le \frac{T}{\alpha_i}A(P_i,g).
+                     \le \frac{T e^{-H}}{t_i}A(P_i,g).
 $$
 若同一个点同时在数张窗的支撑上，此处只在第 $i$ 张窗内计算。于是
 $$
  \begin{aligned}
-       A(P_i,H_j)&\le C T e^{-H(i-j)} &&(i>j),\\
-       A(P_i,D_j)&\le C T e^{-2H}(L_i L_j)^{-5/2}\, t_j/t_i
+       A(P_i,W_j)&\le C T e^{-H(i-j)} &&(i>j),\\
+       A(P_i,D_j)&\le C T e^{-2H} L_j^{-2}\, t_j/t_i
                                       &&(\text{所有 }i,j).
  \end{aligned}                                                       \tag{6}
 $$
-首式用 $A(w,H_j)\le\beta_j\le e^{-H(i-j)}\alpha_i$，次式用 $A(w,D_j)\le e^{-H}L_j^{-7/2}t_j$ 和 $\alpha_i\ge e^H L_i^{5/2}t_i$。零项也满足两式。
+首式用 $A(w,W_j)\le e^H t_j$，次式用 $A(w,D_j)\le e^{-H}L_j^{-2}t_j$。零项也满足两式。
 
 ## 从留下的窗中抽点
 
 对 (6) 的两张矩阵分别应用 (4)，第二张的下三角界用 $t_{i+1}\ge e^H t_i$。取 $M_0$ 只依赖 $\tau$。$\lambda$ 充分大，至少留下 $k/2$ 枚共同编号 $I$。第一张的对角于是有
 $$
-       e^\lambda\ge A(P_i,H_i)
+       e^\lambda\ge A(P_i,W_i)
            \ge T\sum_{x\in E_i} (1-\eta_i(x))u_i(x),
                        \qquad i\in I ,
 $$
-其中用 (5) 第二行和 $H_i=u_i\mathbf1_{E_i}/c_i$。所以 $c_i P_i$ 的总质量至少为 $\tau/2$。第二张在 $i\le j$ 时用 (4) 的四分之三次幂乘 (6) 的四分之一次幂，在 $i>j$ 时只用 (6)。由 $t_i/t_j\le e^{-H(j-i)}$ 于 $i\le j$，得到
+其中用 (5) 第二行和 $W_i=u_i\mathbf1_{E_i}/(c_i\xi_i)$。所以 $c_i P_i$ 的总质量至少为 $\tau/2$。第二张在 $i\le j$ 时用 (4) 与 (6) 的几何平均，在 $i>j$ 时只用 (6)。由 $t_i/t_j\le e^{-H(j-i)}$ 于 $i\le j$，得到
 $$
-      \sqrt{L_i L_j}\,(t_i/t_j)^{1/2} A(P_i,D_j)
+      L_j\,(t_i/t_j)^{3/4} A(P_i,D_j)
               \le C_\tau e^{-\lambda}e^{-\lambda|i-j|/4}
                            \qquad(i,j\in I).                        \tag{7}
 $$
-例如 $i\le j$ 时，距离项至多为 $e^{3\lambda(j-i)/4} e^{-H(j-i)/4}$，而 $L_i L_j$ 的幂为 $1/2-5/8<0$。
+例如 $i\le j$ 时，距离项至多为 $e^{\lambda(j-i)/2}e^{-H(j-i)/4}$，而 $L_j$ 的幂为零。
 
-在 $i\in I$ 中，独立从 $P_i,D_i$ 的归一化抽取 $x_i,y_i$，置 $g_i=G_\pi(x_i,y_i)$。由于 $g_i\ge b_i$，用 Jensen 和 (7) 得到
+在 $i\in I$ 中，独立从 $P_i,D_i$ 的归一化抽取 $x_i,y_i$，置 $g_i=G_\pi(x_i,y_i)$。取 $a_i=t_i^{3/4}/\sqrt{L_i}$。由于 $g_i\ge b_i$ 且 $\sqrt{L_iL_j}a_i/a_j=L_j(t_i/t_j)^{3/4}$，用 Jensen 和 (7) 得到
 $$
        \mathbb E\sum_{i,j\in I}
-           \left(\frac{\sqrt{t_i}\,A(x_i,y_j)}
-                        {\sqrt{t_j}\sqrt{g_i g_j}}\right)^{1/2}
+           \left(\frac{a_i A(x_i,y_j)}
+                        {a_j\sqrt{g_i g_j}}\right)^{1/2}
                 \le C_\tau e^{-\lambda/2}|I|.
 $$
 故取 $\lambda$ 充分大，有至少一半概率使总和小于[逐对缩放 (2)](scale.md#结论)的 $\eta_0 |I|$。要在原先固定的各窗 $u_i,v_i$ 上独立抽点，只需将这个成功概率下调到 $\tfrac12(\tau^2/2)^k$，因为 $c_iP_i\le u_i,\ c_i D_i\le v_i$，相应的质量至少为 $\tau/2,\tau$。其余编号任取原分布。
