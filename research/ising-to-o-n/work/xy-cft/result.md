@@ -270,3 +270,27 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | R18 | [闭合立方壳](entropy/close.md)。一对镜像真盒的 (P) 已等价于任意闭合壳的完整有号屏蔽 (S) | T18、[连续磁分隔](entropy/domain.md)、[内侧转移](screen/inside.md) | W、H。尚未证明 (P) |
 | R19 | [稀疏真角](concentration/screen.md)替代高斯表，给 R18 中 (S) 积分后的后验乘积 | R14、R15、P8 | 只需 W，未把绝对值放进报告积分内 |
 | R20 | [定量短方臂](concentration/wall.md)和[整盒差商](concentration/wall-motion.md)。完整真盒给定远处全部真外部的条件律有任意阶格步位置差分的 $L^p$ 总变差界 $O_{k,p}(R^{-k})$ | T18、R15 的逐位置处理 | H，无需 W、真磁报告或加噪 |
+
+## 磁场唯一性与共形性的原格比较
+
+此处将直接影响两个目标的原格输入放在一起。各表中的磁场单位以链接内定义为准，特别是有些二阶估计用 $\sqrt{a_R}$ 作单点磁单位。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1 | [任意两端并联或逐段增强](deficit/terminal.md)及[有旁路的内桥](current/bridge.md)使逐点四阶亏损不减。[三副本标边](current/marker.md)给一般导数，[四副本的标边块](deficit/bundle.md)允许任意多条内部不交的并行路上带标号 | [定向计数](../switch/identity.md)、[相对转角](../lee/phase/angle.md) | 有限零场铁磁图。逐编号图的块限制不可当作原图限制。任意内边的比较仍缺 |
+| X2 | [首越](endpoint/landing.md)与[两次换端](endpoint/bridge.md)的行和比较推出[全区间超三半增长和一致非高斯](endpoint/uniform.md)。相遇步骤可换为[真角预测](endpoint/projection.md) | [长段的真余图](endpoint/band.md)、[指定环](endpoint/annular.md)、[不变表](kelvin/orbit.md) | 三处实际行和比较仍缺。预测版同样需首越输入 |
+| X3 | [整层预测振幅区间](arm/prediction.md)容纳全部相对增长指数的正弦像 | [白化层差](axis/current.md)、[残差](axis/plane.md) | 无 |
+| X4 | [二荷纪录](winding/prefix.md)给正下密度原格尺度上的面、体磁窗严格次二次增压。[真半空间的预测](winding/mirror.md)和[单层真实边缘](winding/second.md)给带噪磁报告密度二阶及全部负矩 | P36、[面窗折扣](arm/fold.md)、[双层匹配](winding/rung.md) | 无 W、H。W 时适用全部大尺度 |
+| X5 | [体积报告](winding/gram.md)及[单层报告](winding/layer.md)的反射预测算子在给定磁收敛列后有迹范数及熵收敛。单层允许共同角度的指数权 | X4、[单层混沌](winding/mask.md) | 上述半径、固定噪声精度 |
+| X6 | [整层上逐点函数的和](winding/additive.md)的预测谱及[一荷的撤噪声误差](winding/resolve.md)。真实线性预测迹差 $\lesssim t^{-1/3}\log^2(2+t)$ | [整层差](kelvin/yukawa.md)、[平面预测](../continuity/prediction.md) | 全部半径，无 W、H。只限逐点函数和 |
+| X7 | [真实复热隙磁词](stress/heat.md)与[实磁窗酉的局部实现](stress/unitary.md)。[局部角矩阵转置](arm/transpose.md)、[整片改接](arm/seam.md)给远端磁测试下的奇部小量 | [原格单位速度](energy/radius.md)、[逐处揭露](arm/reveal.md)、[镜奇散点](arm/scatter.md) | 原格无需假定 W、H。指数的磁空间强收敛仍用连续二点双端幂 |
+| X8 | [两臂起步](action/start.md)、[平行端互补](modular/complement.md)、[圆角变分](modular/fillet.md)与[双半径角输运](modular/angle.md)，按实际压强计费。[多边形比较](action/polygon.md)控制短臂损失 | [平带均值](modular/mean.md)、[角力平衡](modular/force.md)、[有号代价](modular/variation.md)、[顶弧](action/crown.md) | 转动和格胞平均。无条件有限前缀版不要求 H，尚缺闭合伸缩选择的下界 |
+| X9 | [完美族上的三点穿越](isolation/passage.md)及[实际峰的横向条件](isolation/transverse.md)削弱等式场孤立性要求 | [伸缩流](isolation/flow.md)、[晚期访问](isolation/visit.md) | 等式、平静窗口、峰处展开等输入按各文，原格上未闭合 |
+| X10 | [整条后验协方差与创新](isolation/trajectory.md)由原格逐点高斯实验传到极限。扣掉匹配高斯后取 Hilbert–Schmidt 范数 | [匹配白化](pressure/matched.md) | 同一磁收敛列及所列二点上盖，允许平方核发散 |
+| X11 | [连续分歧段](isolation/excursion.md)、[首入回溯](entropy/arrival.md)与[先选外角](entropy/prior.md)给[一张固定满表的磁共形判据](entropy/full.md) | [消边](entropy/port.md)、[块壁权](entropy/taper.md)、[三盒](entropy/inner.md) | 无接触伸缩列，$1<q<2$。截断版无需 W、H，满表的固定盒小量仍缺 |
+| X12 | [折线表](coboundary/facet.md)及[稀疏横截面](coboundary/cantor.md)上，非共形必有一档实际未变形的梯度增益。[单轴后验](coboundary/transverse.md)给[逐数据响应](coboundary/dose.md) | [曲面延拓](coboundary/terrace.md)、[矩形](coboundary/patch.md)、[单轴](risk/axis.md) | 梯度判据用无接触伸缩列，$1<q<2$。未取得反向上界 |
+| X13 | [交替实轴](coboundary/stripe.md)恢复两色报告。[真镜像曲面](coboundary/curved.md)共同变形的[反演差](coboundary/variation.md)有固定阶导数，可用有限两侧事件检出非共形 | X5、X12 的曲面及非解析性 | 曲面用 S、$1<q<3/2$、原格二点上盖幂 $p<3/2$，W 足够。无 H。格距和变形量的极限有次序 |
+| X14 | [任意混色的两侧热隙镜奇增益](kelvin/sandwich.md)给[非共形白噪声报告重合上界](kelvin/overlap.md)，负对数有严格超过 $3/5$ 的幂 | [镜奇形状](kelvin/shape.md)、[条件压力](kelvin/pressure.md)、[高度熵](kelvin/height.md) | 无接触伸缩列，$1<q<2$，仍缺重合下界 |
+| X15 | [四点正积分](stress/regge.md)的端点质量精确给出 $256 B/9$，可由[原格两种磁点次序](stress/timelike.md)的平方差读取 | X7、[四分之一圆和式](stress/contour.md) | 无接触纯幂二点、$1<q<2$ 及分离四点共形。一般情形未推出 $B>0$ |
+| X16 | [单侧伸缩与薄壳](separated/sensor-face.md)将迹改写成[三个平面扇区的交错量](separated/sensor-cycle.md) | T26、[条件协方差的流](separated/sensor-flux.md)、[分块外微分](exit/stokes.md) | W、H、单盒 (P)。必须保留局部截断 |
+| X17 | [固定伸缩系数的弱矩界](hodge/band.md)及[三形式到四形式的谱隙](hodge/cycle.md)。若不共形，在一批概率有幂下界的稀疏表上，整个振幅区间的谱隙都小于预定负幂。[后验导数](hodge/slope.md)只看最低的一对奇向量 | X16、[真场谱](separated/spectrum.md)、[小盒替换](screen/channel.md) | X16 的前提。窗族可依赖所选幂，所需谱隙下界仍缺 |

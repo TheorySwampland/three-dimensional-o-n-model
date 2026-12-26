@@ -12,6 +12,14 @@
 
 **从单盒接到应力。** 已有非零全格距极限时，[标准柱曲率界](../os/vector/twist.md)与[单盒磁恢复 (P)](entropy/grid.md)给[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。此时共形只缺一枚迹二点为零。若成立，自动有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
 
+## 从原格比较接两项目标
+
+[比较及依赖 X1–X17](result.md#磁场唯一性与共形性的原格比较)把已取得的估计与条件检验分开。
+
+* 全格距选择需要控制长区间的增长和等式情形。[真余图行和](endpoint/uniform.md)将一致非高斯及普通超三半增长归到首越和两次换端，后两项可改用[球中预测](endpoint/projection.md)。沿 Ising II 的角熵方法已有[平带起步](action/start.md)、[圆角变分](modular/fillet.md)、[角输运](modular/angle.md)与[多边形估计](action/polygon.md)。它们按真实压强计费。尚须取得等式场并闭合[晚期访问的限制](isolation/passage.md)。
+* 在正下密度的[二荷纪录尺度](winding/prefix.md)，[面上带噪磁报告](winding/layer.md)与整张真半空间之间的预测谱可随磁场列收敛，不要求标准柱曲率。[无噪声的逐点函数和](winding/additive.md)还可用全部半径。两项都没有取得真层全部读数的恢复。
+* 给定伸缩协变场，可用[满表匹配](entropy/full.md)或[稀疏曲面](coboundary/cantor.md)检验共形，仍缺实际小量。在 W、H、单盒 (P) 下，[平面三扇区](separated/sensor-cycle.md)把去迹降到[一个外微分谱隙](hodge/cycle.md)。这一条件只问真实磁窗加独立高斯时的三形式。
+
 ## 先取条件共形场
 
 见[一条解析曲线上的翻号概率](coboundary/binary.md)和[两个固定小窗的一轴平移](locality/signal.md)。只在一只小球内测[反演差乘总磁化的符号](coboundary/imbalance.md)，一向平均判据已可在经验支撑上逐份给出全阶共形。另由[二进环倒序相对熵](arrow.md)次线性可取非高斯共形子列，不预设指数。另见[两层正耦合的一阶响应](coboundary/coupling.md)，可同时问全列。
