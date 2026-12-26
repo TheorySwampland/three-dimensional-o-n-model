@@ -811,6 +811,8 @@
 | D85 | [全动量的相对比较](work/diagonal/broad.md) | D84、L49、D79、D81、D9 | 同 D84，任意 $t_N\to\infty$，允许超过格点截止。$\sigma=\epsilon^2 t_N/2$，物质流协方差与自由复标量角 Hessian $K^{(\sigma)}$、磁通亏损与 $g^2R K^{(\sigma)} R^*/\Lambda^2$ 各有 $1\pm o(1)$ 半正定型界，全部非零动量本质一致。单侧 $1-U\sim g^2\Xi(\sigma)$，固定层单极远距系数另需 D79 的裸质量条件 |
 | D86 | [负裸质量的占时方程](work/diagonal/clamp.md)、[六步回路配对](work/diagonal/vein.md)与[具有指数尾的实面作用](work/diagonal/bellman.md) | D79、D81、G24–G25 | 固定层，$0<\eta<8G_*$、$\lambda>0$ 充分小、$\nu\ge-(8G_*-\eta)\lambda$。充分大偶周期 $n$ 上，标量对数配分扣除常数后为 $-V_n(X)+O_\lambda(n^3\exp(-c\lambda n))$，对全部键及实际面表一致。$V_n$ 在任意实面表上逐面周期一，Hessian 的指数加权绝对行和至多 $C_\eta\lambda^{-9/16}$ |
 | D87 | [刚度等式延至一段负裸质量](work/diagonal/gain.md) | D86、D79–D80、D85、D9 | 同 D86，另取 $0<g^2<C_\eta\lambda^{9/16}$。保留全部周期扇区，定层先热力学再远距，D79 的唯一性、正裸平台及方向一致的距离倒数首项和 D80 多团公式成立，$c_e^2w\lambda_{\epsilon,t}=1$。冻结 GG 中心时，若 $\liminf_N t_N\epsilon/(2e^2)>G_*$，则充分细层均满足条件，未及固定物理质量 |
+| D88 | [标量排斥与磁树公式](work/diagonal/forest.md)、[主树标记](work/diagonal/spine.md)、[相位配对](work/diagonal/mist.md)和[短叶求和](work/diagonal/leaf.md) | D79、D86、G25 | 偶环面 GG，固定 $\kappa,\eta>0$、$\lambda=\kappa g^2$、$\nu\ge-[(8\kappa+1)G_*-\eta]g^2$。先选取有限程规范协方差，再取充分小 $g$。仅对磁相互作用作树展开，得到保留标量总占时排斥的精确方程。按指定配对后取绝对值，对至多三份外部标号先求和短叶，保留主树规范自能 |
+| D89 | [主树自能和闭桥回返](work/diagonal/trunk.md)、[磁树压缩与实面作用](work/diagonal/canopy.md)及[含规范首阶反项的刚度等式](work/diagonal/alloy.md) | D88、D86–D87、D68、D79–D80、D82、D85、D9、G25、G60 | 同 D88，有限程涨落积分后的实面作用 Hessian 指数加权绝对行和至多 $Cg^{-5/4}$。恢复真实磁通和全部整数周期，先取定层热力学再取远距，有 D79 的唯一性、正裸平台、方向一致的距离倒数首项及 $\alpha_N=1$。冻结 GG 中心时只需 $\liminf_N t_N\epsilon/e^2>0$ 即在充分细层成立，未及固定物理质量 |
 
 ## L 格点对偶
 
