@@ -1,0 +1,10 @@
+# 真实后验中的标记路与活动方向
+
+三维最近邻零场自由 XY 取 $\beta_\chi$，不识别磁化阈值。目标为非零全格距磁场极限 W 下的屏蔽，再沿 [Ising II 的单带放大](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/ExternalField/BandAmplify.lean) 推共形。以下为研究推导，待复核。
+
+| 编号 | 结论 | 依赖和范围 |
+|---|---|---|
+| M1 | [逐路降到有场铁磁符号](line.md)保持一项任意条件均值，并为全部指定路保留投影强度和有向变边的二次费用 | [实场 Wick](../../continuity/real-wick.md)、[固定变轴](../../non-gaussianity/plateau/moving.md)、[铁磁直线](../../non-gaussianity/arrival/saturate.md)的两点报告。有限图，任意向量场 |
+| M2 | [多带转向](turn.md)。在指定格步上反复转向给指数折扣，大段端点转向付倒长度。允许真实噪声输入、报告后选定的两端方向及多条标记路 | M1、[真实消元](../../continuity/noisy-path.md)。有限图，非零边强有下界，每点边强和有上界 |
+
+[单片两向弱报告](../tilt/shell.md)已有一次严格折扣。尚缺均匀传给多片的证明，特别是方向平缓的带场符号部分。
