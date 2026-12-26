@@ -640,3 +640,13 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X240 | [典型中介窗](hitting/median.md)允许任意删弱图中的同号团作乘积下界。[两窗间的中介](twoleg/mediate.md)给折点两侧的夹角费用上界 | X198、X233、[整数背景](winding/quorum.md) | 前者仅需中介窗的二点及行和条件。后者未给跨过所有折点的内积下界 |
 | X241 | U 失效时，[任意强的标度场柱](multiplication/cylinder.md)仍有横向响应下界 $c\exp(-Cn/R)$，同一列半宽 $6R$，全部 $n\ge4R-1$。[多段同时拉长](multiplication/stretch.md)可一次支付全部接缝 | X118、[背景纵场](risk/background.md)、[同向压强](../lee/phase/angle.md) | 拉长只用 H 及切口两侧的平直对称条件。宽度列随场值选择 |
 | X242 | [同时反转末段](column/suffix.md)给带标号的平稳贯穿迹联合落点上界及中段长度几何平均的指数上尾 | X195、X206、[边副本](../large-charge/trajectory.md) | W、假定无界柱曲率纪录。不是 H 下的断言 |
+
+## 零角、平带和单柱检验
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X243 | [跑道横向变分](secant/stadium.md)将删角成本的主比率改为截角除以相对臂长。[同侧薄带及异侧分离](selection/same.md)给出的条件信息在长前缀平均中是相对厚度的小量 | X126、X179、X222、[水平力](modular/force.md) | 原格平均。第二项用压强前缀均值下极限有限，按该文共同选取末端 |
+| X244 | [拉开两个相反折点](selection/straight.md)消去近展开角的右导数 $\alpha$，因此 $j_0=p_*=0$，剩下 $x-f(0+)=x-y=n_*$。可简化[单核负部检验](selection/window.md) | X150–151、X179、X222、X243 | 同一批有界均值前缀。方环闭口的增长率 $n_*$ 仍开。尚未转成全部晚期窗口的下界 |
+| X245 | [重复一段配平脉冲](armmotion/period.md)用端点的次线性费用替代大、小横宽的可和条件。[平带下界](armmotion/line.md)可只在一列宽 $D$ 长 $D^2$ 的两磁矩形上检验 | X181、X223–224、[Ising 平带](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Entropy/Pulse/Short/Line.lean#L19) | 各保留该文直臂及局部性条件。平带还需同列费用和磁侧信息下界 |
+| X246 | [半轴的实投影](fixed/projection.md)及[非幂二点的外因子](fixed/outer.md)将二点谱形状和全词共形识别合并为一枚轴窗的无增益及非饱和条件。[原格的一根正时间柱](fixed/resolvent.md)给有限 Gram 版本 | G1、X182–183、[过去锥相位](modular/causal.md) | 先取格距再精化。距离条件本身未证，只决定分离数据。要取伸缩场还需处理接触质量 |
+| X247 | [高斯报告的相对熵密度](relative/gaussian.md#稀疏格上的相对熵密度)严格区分不同伸缩场，至少有一个方向为正。也可只比较[两份实际历史的得分](relative/gaussian.md#只比较两份实际历史上的得分)。实际强规格可自行给出远壳上界 | X227、[有限盒增边](stress/hole.md) | 熵法只需 H 或同列远壳磁化条件，得分法保留该文的维数界。实际强规格的条件尚未得到，不能从有限盒高斯积分的解析性直接外推 |

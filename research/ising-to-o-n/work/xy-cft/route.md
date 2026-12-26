@@ -49,6 +49,10 @@ flowchart TD
 
 两项检验尚缺。[全列选择](fixed/order.md)允许平静段内存在单向过渡。另两项输入只在伸缩不动场上检验，即[同场端点差](selection/endpoint.md)和[局部访问](isolation/passage.md)。其中端点差要用实际随动角，直接改用固定开角还需证明两者的联系。
 
+若能直接比较[一根正欧氏时间柱](fixed/resolvent.md)，还有更短的取等检验。先只用过去时间轴的实窗逼近该柱，再逐个加读过去锥内自伴的总荷 $\pm1$ 磁词。要求第一次的平方距离为正，且第二次不再降低。这个条件给出所有分离磁矩的共形律。要辨认整份场还须控制接触项，应用时可用[平静集的局部二点质量条件](fixed/README.md)。
+
+只在压强前缀均值下极限有限的分支，[相反折点](selection/straight.md)已消去平均零角质量。平均条带率与有限割线极限之差还剩方环闭口条件信息的增长率。由平均到全部时间窗还须排除局部起伏。
+
 ## 两个无需再建的终点
 
 * 一旦 W 成立，[全列推论](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Result.lean#L23)给所有确定性正标量单位下的非零子列分类、伸缩律及非高斯重构。[碰撞定理](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Collision/Result.lean#L18)又给 $1/2<\Delta<3/4$。纯幂单位的绝对振幅仍可受慢变因子影响。
