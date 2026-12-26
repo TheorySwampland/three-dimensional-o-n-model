@@ -37,3 +37,4 @@
 * [分段插值](ramp.md)、[整段移动](slide.md)给出[真实方窗内的酉实现](local.md)。[逐步改动](incremental.md)与[配分代价](cost.md)将其适用范围提至 $M=O(R^\theta)$，任意 $\theta<\eta$。[同层相遇](contact-band.md)与[生成元外部交换](derivative.md)不需要改动幅度小，后者只在原图求导。
 * [一道真实交界面](interface.md)给真空酉在原低带上的标量重叠和复时间交织。每步变化量绝对和 $M$ 有界时，[单切口围道](join.md)将改动后整份量子外部的变化控制在 $C M R^{-\eta}$，局部酉误差取其平方根。
 * [小重叠的相对交织](relative.md)与[导数的圆周平均](growing.md)去掉总变化量有界的限制。任意多改弱柱下，整份量子外部变化至多 $C_u M R^{-\eta}$，对 $M=o(R^\eta)$ 的全部范围给局部酉及低能热时间对应。
+* [改动背景上的同层估计](interior.md)让新图自身的低能小量原样传给整份量子外部，允许 $M=O(R^\theta)$，固定 $\theta<\eta$。
