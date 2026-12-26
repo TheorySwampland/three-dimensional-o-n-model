@@ -20,8 +20,7 @@ $$
 说明[排序符号与真矩版](../../xy-cft/endpoint/angle.md#不损失外腿的真矩版)在这里的用法。对两份独立样本，在每点先给定两份平面半径的无序对。两份的有序半径写作 $c_x(1+u_x\tau_x),c_x(1-u_x\tau_x)$，$0\le u_x\le1$，$\tau_x$ 是先验独立的等概符号。两角按半径次序取 $\alpha-\delta,\alpha+\delta$，指数展开后，每项的平面角因子是 $R(\alpha)R(\delta)$，其中 $R$ 为实函数。交换两份余块次序，积分掉余块后的系数都是符号单项式的非负组合，详见[两份振幅的计算](../../xy-cft/endpoint/angle.md#将两份振幅排序)。这里只在余块维数为一或二时用该符号。
 
 给标号 $l$ 记其位置为 $x_l$，取 $v_l=(p_l,q_l,r_l)^{\mathsf T}$。取相位
-$\exp(\mathrm i\sum_l i_l\alpha_{x_l}-\mathrm i\sum_l j_l\delta_{x_l})$
-，则第一份带 $(i+j)/2$，第二份带 $(i-j)/2$。每枚标号还须逐元乘入
+$\exp(\mathrm i\sum_l i_l\alpha_{x_l}-\mathrm i\sum_l j_l\delta_{x_l})$，则第一份带 $(i+j)/2$，第二份带 $(i-j)/2$。每枚标号还须逐元乘入
 $$
                c_{x_l}\big(\mathbf1\mathbf1^{\mathsf T}
                          +u_{x_l}\tau_{x_l}v_lv_l^{\mathsf T}\big).
@@ -49,6 +48,18 @@ $$
         \le \|e_p\|^2 .
 $$
 于是 $|(e_p,e_q-e_r)|\le H_{ab|cd}$，即 (1)。这里用的是互换分组的差，只在同一份二次型内相减。对更高分量，(2) 的证明及 (3) 的协方差符号均未在这里取得。
+
+对 $N>4$，给定前四轴以外的所有分量，令 $T_{ac}$ 为此时有实际半径的条件 $G_{ac}$。条件四分量图仍为零场铁磁，故有
+$$
+ \begin{aligned}
+   \mathbb E|T_{ac}T_{bd}-T_{ad}T_{bc}|&\le H_{ab|cd},\\
+   |G_{ac}G_{bd}-G_{ad}G_{bc}|
+     &\le H_{ab|cd}+
+        |\operatorname{Cov}(T_{ac},T_{bd})-
+                     \operatorname{Cov}(T_{ad},T_{bc})| .
+ \end{aligned}
+$$
+第二行只对第一行去掉绝对值再拆均值。因而若要推广，足以把两份振幅协方差的**差**控到 $O(H_{ab|cd})$，不需各自有符号。固定半径时的行列式界本身没有控制这个差。
 
 ## 跨距
 

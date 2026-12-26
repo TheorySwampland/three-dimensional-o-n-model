@@ -17,8 +17,11 @@
 | N11 | N10、[普通磁链](../tensor/apply.md)、[上升量回归](../onset/recurrent.md) | [两种选列](tangent.md)在 W 下分别给回归指数 $\beta\ge x$ 和对全部 $t>0$ 成立的 $G(t)\le t^{x-3}$ |
 | N12 | N10、[分离薄端](../replica/roughend.md)、[单层投影](../onset/gap.md) | [硬触面下界](plane.md)在 W 与普通磁指数大于一的纪录上收回对侧半空间预测，多质量时严格大于单层预测 |
 | N13 | N12、[增长判据](../continuation/ising/growth.md)、[区间荷比](../continuation/scales/interval.md) | [预测误差与磁幂](iteration.md)在 W 下将镜像误差 $e\le1/2$ 转成全区间 $2-Ce$ 的磁增长下界，允许任意小幂损失 |
+| N14 | [两份真实角腿](../../xy-cft/endpoint/angle.md)、[两块的格条件](../../../../phase-diagram/work/disorder/charge.md)、N8、N9 | [三种分组](minor.md)在 $N=3,4$ 的有限图给 $\lvert G_{ac}G_{bd}-G_{ad}G_{bc}\rvert\le H_{ab\mid cd}$，长步只损一次。W 下有 $p\ge3x/2-1$ |
+| N15 | N9 至 N11、N14、[质量谱](../continuation/ising/plane.md) | [按纯接触频率计费](gap.md)在 W 下给 $x-p\le\gamma m\le\gamma(1-x/\lambda)$，其中 $\gamma$ 在三、四分量为一，其余为二，$\lambda$ 为长区间最高增长幂。给出回归指数的提升及极端等号时的连续牛顿纪录 |
+| N16 | N5 的整块比较、[牛顿次取样](../schur/remainder.md)、[真实桥负矩](../schur/inverse.md) | [一段普通尺度](corridor.md)在 W 下只要求 $[r,d]$ 内的普通磁条件，给距割足够深的两盒之间所有真点的相对下界，允许在 N15 的长段上使用 |
 
 ## 目前可用的接口
 
 * **任意固定有限分量，无须 W。** 由[两向合腿](../onset/fuse.md)和[同窗三次比较](../returnpath/cube.md)，[无损跨距](../onset/ratio.md)已在 N1 的全部范围得到 $v\gtrsim u^2$，替代 N2、N7 的数值下界。N3 至 N5 在 $v=o(u^{2+\eta})$ 下的格点分支因此被排除，有限图的条件估计仍可单独用。另在磁振幅下降很慢的区间用 N9 的 $q_s/q_r\gtrsim_\epsilon(r/s)^\epsilon(k_s/k_r)^{C_\epsilon}$，其中 $q=b/g,\ k_R\asymp X_R/R^2$。
-* **W 下。** 从 N8 至 N10 获得距离增益与纪录转换。N11 的两种选列无须排除其它半径的纯接触。N12 至 N13 尚缺镜像误差的上界。若只用 N10，$x>7/4$ 保证可积二荷纪录，未覆盖所有可能的磁上指数。
+* **W 下。** N10、N14 在 $x>7/4$ 时保证可积二荷纪录，三、四分量只须 $x>5/3$。N15 在更低指数也可用接触指标总数检验，N11 与 N15 的回归选列允许其它半径有纯接触。N12 至 N13 尚缺镜像误差的上界。N16 尚未把区间比较推到首层。
