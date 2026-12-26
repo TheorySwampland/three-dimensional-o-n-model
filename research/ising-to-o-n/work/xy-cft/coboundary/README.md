@@ -189,3 +189,5 @@
 [错配白噪声变形](patch.md)用[固定幂增压](power.md)、[局部增剂](../arm/report.md)与[无条件复变形](../separated/path.md)去掉正边界输入。在非高斯伸缩子列 $1<q<3/2$ 上取得任意固定阶的多项式代价，对远端半径只付一次幂及对数。原格上极限另用[二点平方紧性](../concentration/overlap.md)。
 
 [单层弯曲表](terrace.md)以[真实矩形梯度](../mirror/rectangle.md)在一张固定光滑剪切表上的版本为唯一附加条件。上下半表和全表的探针响应相同，矩形展开仅余面积项，用[普通偶 Hessian 比较](../concentration/hessian.md)即可。从一枚非解析的光滑图恢复[所有分离位置](../../ward/flux/chart.md)的 Ward 式，无需柱曲率或镜奇混合。
+
+[分片平直的单层](facet.md)把上述判据的空间幂降到 $k>2+6/q$，梯度用任一固定 $b>q/(q-1)$ 阶真实矩。由[逐级矩形半圈](../concentration/rotation.md)和过折线的远块配对，只检验靠切口的有号余梯度，允许按各根加权平均。
