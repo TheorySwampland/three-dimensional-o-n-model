@@ -685,6 +685,9 @@
 | G177 | [多列点表的横向切口](work/gauge/tunnel.md)与[共线各段的谱底](work/gauge/collinear.md) | G174–G175、M62–M63、M65、L85、L92–L93 | 连续 GG 任一单侧，固定非零整数荷列横距按 $D$ 放大，先送 $D$ 再缩总荷底部能窗，谱权负对数除以 $D$ 的下极限至少为各切口分荷超额质量按横距的积分 $J_*$。中性共线点表轴向间距 $\ell_i R$ 时，$-\log F(R)/R$ 的下极限为 $\sum_i\ell_i m_{q_i}$，$q_i$ 是前缀荷，另有线性尺度平均收敛，未得逐距极限 |
 | G178 | [两种单位点表与磁平台](work/gauge/word.md)及[热改权零点与四个门槛](work/gauge/zero.md) | G177、G175、G79、G95–G96、G110、G116、G122、G139、G147、P16、D39 | 同 G177，先长距后增点。交替符号与正负成块的 $2k$ 点表分别给 $Z_k=km_1$ 和 $L_k=2\sum_{j<k}m_j+m_k$，$h_*=\inf_k L_k/k^2$。若 $t>t_{\rm M}$ 各点有单位隙实现列满足局部复增量 $\mathcal E_U=O(R)$、相对零点费用 $\mathcal C_U=o(R)$，则 $t_{1,0}=t_{\rm M}$。指定整数周期列横跨 $t_{\rm C}$ 的盘上两费之和除以 $VB^2$ 发散，四门槛相等仍有条件 |
 | G179 | [等时直线阵列的重叠与松弛](work/gauge/alignment.md) | R72 的点核旋转、G174、L85 | 连续 GG 任一单侧，固定 $k\ge2$ 列非零整数荷，等时等距 $Dw$，只平均 $1\le w\le2$。总荷底 $l$ 上方固定正宽能窗的谱权负对数平均至多 $C_\epsilon D$。依次送 $D,A\to\infty$ 及 $\delta\downarrow0$，能量方差在 $[\delta D,AD]$ 的积分按平均绝对误差趋于 $\sum_j m_{b_j}-l$ |
+| G180 | [局部闭面变化与振荡](work/convex/oscillation.md)、[恒源下的修复成本](work/convex/dyadic.md)及[任意幂精度的恒磁源窗口](work/convex/precision.md) | G108–G110、G40、G45、D19、D22 | 原 GG 保留全部整数周期，实质量和恒磁源在紧集内。给定 $M>0$ 重选锐窗，充分高 $h$、任意 $N>h$ 的充分大容许环面有 $\mathbb P_H(E_h^+)\ge\exp(-C_M V a_h^M)$。恒源压强及指定密度的极限代价有同阶变分误差，未得单个指定整数周期的窗口概率下界 |
+| G181 | [一般局部扰动与同密度切态](work/convex/generic.md) | G136–G137、G143、G170 | 固定实质量和允许作用，对局部决定族加独立、绝对连续且振幅上界可和的任意小随机扰动。几乎必然，指定磁密度切态唯一，例外限于两侧均可微且互为梯度的 $\mathcal H^1$ 零集。在该例外源集外，包括全部压强折点，恒源切态由磁密度唯一确定，至多四个遍历相，未及零扰动 |
+| G182 | [旋转不变作用的遍历相轨道](work/convex/rotated.md) | G181、G144、G136–G137、G143、G170 | 旋转不变基准作用及 G181 的旋转平均扰动，几乎每份系数同时适用于全部质量和恒源。按 $SO(3)$ 轨道计，非零源至多三相，零源至多两相。除质量的 $\mathcal H^{1/2}$ 零集外分别至多两相及一相，每个指定磁密度的切态旋转平均唯一且连续，未断言各遍历相轴对称 |
 
 ## D 反项与连续极限
 
@@ -772,6 +775,9 @@
 | D80 | [正裸质量下各荷角团的共同留数](work/diagonal/signed.md) | D79、D58、D63、D70、D72、L40、G59 | D79 整个开区间，去不变角后任意固定多个远隔角团除以各自振幅，距离倒数首项按团总荷两两相乘，虚部留数矩阵为 $q_iq_j/(cw)$。全段 $\alpha_N=c_e^2w\lambda_{\epsilon,t}=1$，保留 D70 的全部混合矩，未推广到固定物理质量的连续次序 |
 | D81 | [长闭桥的停留和自能](work/diagonal/walk.md)、[一枚标记闭桥的有效 Hessian](work/diagonal/marked.md)与[全频极化及角留数](work/diagonal/polarization.md) | D79、G24、G60、G67、D9 | 定层先热力学，$\nu\downarrow0$，$0<\lambda\le c_0\nu$，$0<g^2\le C_0\nu$。以 $\mu^2=2(\nu+(8\lambda+g^2)G_*)$ 计，动能单位磁通协方差相对无散投影的亏损乘 $\mu/g^2$ 后全频一致由自由标量极化给出，$1-w\sim g^2/(24\pi\mu)$。未将 $\mu$ 认作粒子谱底 |
 | D82 | [试加闭桥的方差下界](work/diagonal/birth.md)、[有限程磁涨落的反向界](work/diagonal/noise.md)及[大正物理质量的全频首项](work/diagonal/rising.md) | D79、D81、D8–D9、D11、G1、G25、G30、G60–G61、G67 | 冻结 GG 中心，固定 $e,d,\kappa$，各层先送体积。若 $\liminf t_N\epsilon/e^2>0$ 且 $t_N\epsilon^2\to0$，任一热力学聚点的全频极化在本质上确界下有 D81 的首项，取 $\mu_N=\epsilon\sqrt{t_N}$，单侧 $1-U_N\sim e^2/(24\pi\sqrt{t_N})$。允许总裸质量平方为负，未把 D79 的刚度等式推到这一扩大范围 |
+| D83 | [宽包络试探的剩余方差](work/diagonal/remainder.md)与[磁通方差和角响应](work/diagonal/bell.md) | G65–G66、G44–G46、G51、G54、G56–G57、D12、D81 | GG 取 $a=d5^{-h}$、$g=e\sqrt a$、$m=\sqrt{2B}g$、$t_h=2Be^2/a$，$B$ 在充分大固定紧段。逐层先热力学再送 $h$，额外冻结盒外标量估计角 Hessian。真实细面协方差亏损在宽平面波 $mq$ 上归一后，按离零紧支光滑权积分，与自由横向极化的误差为 $O(B^{-1})+o_B(1)$，对全部 $N>h$ 一致 |
+| D84 | [物质流的相对频率紧性](work/diagonal/symbol.md)及[任意缓慢趋大的物理质量](work/diagonal/slow.md) | D82–D83、D81、D11–D12、L48、G21、G52、G59–G61、G65–G67、P3、B8 | 同 D82，只需 $t_N\to\infty$、$\mu_N=\epsilon\sqrt{t_N}\to0$。每层任一周期聚点有 D82 的本质一致全频首项，单侧律可用普通上确界，且 $1-U_{N,t_N\pm}\sim1-W_{N,t_N\pm}\sim1-w_N(t_N)\sim e^2/(24\pi\sqrt{t_N})$。未把 $t_N$ 固定为有限值 |
+| D85 | [全动量的相对比较](work/diagonal/broad.md) | D84、L49、D79、D81、D9 | 同 D84，任意 $t_N\to\infty$，允许超过格点截止。$\sigma=\epsilon^2 t_N/2$，物质流协方差与自由复标量角 Hessian $K^{(\sigma)}$、磁通亏损与 $g^2R K^{(\sigma)} R^*/\Lambda^2$ 各有 $1\pm o(1)$ 半正定型界，全部非零动量本质一致。单侧 $1-U\sim g^2\Xi(\sigma)$，固定层单极远距系数另需 D79 的裸质量条件 |
 
 ## L 格点对偶
 
