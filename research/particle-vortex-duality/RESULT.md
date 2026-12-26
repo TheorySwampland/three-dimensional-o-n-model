@@ -44,6 +44,11 @@
 | I6 | [共同的 Wightman 重构](work/insertion/reconstruction.md)和[局部电荷交换子](work/insertion/charge.md) | I5、I3、OS 重构 | 条件 (S) 下磁场与流相互局域。未断言流作用于仅由磁场生成的空间 |
 | R3 | [楔形四分之一转动](work/radial/quarter.md)和[法向流的磁投影](work/radial/normal.md) | R1、三点解析与两点幂界如 I2–I4 | 再加磁对的角范数检验，给规范三点和法向二点下界 |
 | R4 | [饱和时的全部互离槽识别](work/radial/equality.md) | R3、联合反射正与解析核 | 一处法向二点达到下界，强于只定电荷 |
+| T3 | [紧支温度微扰和标量收缩](work/thermal/volume.md) | Ising 配对法、XY 规格与比较 | 尺度、表中四种临界外预测及分离热插入，热标量与二荷严格分开 |
+| T4 | [整空间升温和小窗稳定](work/thermal/hot.md) | T3、磁开迹截断 | 一致有界非正剖面，非平凡形变另检验一阶导数 |
+| T5 | [流与热键接触](work/thermal/insertion.md)和[整空间实际单流](work/thermal/global.md) | T3、T4、S3 | 另需流的预测、混合近对增益、互离极限。整空间还需临界源方差界 |
+| L5 | [正高斯卷积面权的整数扇区](work/lattice/convolution.md) | L1、L2、弱场幂界 | 只改面权，无链角和半径截断。先热力学，含端点，裸单极与取整磁通误差指数小 |
+| L6 | [实际磁通及余项的渐近分解](work/lattice/separation.md) | L5、离散 Hodge 截断 | $g^2/a$ 有界时单流一致。趋零时已有各阶同列一致，固定正电荷时完整磁通另有余项 |
 
 ## 交接
 
