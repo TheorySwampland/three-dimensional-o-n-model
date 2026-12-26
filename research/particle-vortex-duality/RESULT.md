@@ -301,6 +301,9 @@
 | M81 | [弱电荷和去格距同时进行的经典斜率](work/mass/uniform.md) | M78–M80、M73–M74、M76、D9、D18、D20、L2、L72 | 零质量增量，各层先取热力学极限，$e\downarrow0$ 与 $N\to\infty$ 任意共同速度下 $\sup_{b\ge1}\lvert e^2m_{b,N}(0)-E_b\rvert/b\to0$。在校准值以下按有限层 $\lambda_{*,N}$ 重标，需 $\lambda_{*,N}/e^2\to\infty$ 且 $\lambda_{*,N}\epsilon\to0$ |
 | M82 | [经典涡旋的每荷代价与严格结合](work/mass/binding.md) | M78、M80、M76 | $b\ge1$。当 $0<\kappa<1/8$，$E_b-2\pi\sqrt{2\kappa}\,b\asymp_\kappa\sqrt b$，弱电荷下可有任意多种荷严格低于非零荷两簇阈值，未推出孤立原子。$\kappa=1/8$ 时 $E_b=\pi b$，$\kappa>1/8$ 时 $\inf_b E_b/b>\pi$ |
 | M83 | [小四次系数的圆盘变分](work/mass/drop.md)与[大四次系数的对数主项](work/mass/london.md) | M78、M80、M82 | $\kappa\downarrow0$ 时全荷超出线性下界的部分由 $x=\sqrt\kappa\lvert b\rvert$ 的圆盘变分余项一致相对逼近。固定 $0<\alpha<1$，先弱电荷再送 $\kappa\downarrow0$，$e^2\lvert\log\kappa\rvert(\tau_b-m_b)\to2\pi$ 对 $1\le b\le\kappa^{-\alpha}$ 一致。$\kappa\to\infty$ 时 $E_b/\lvert b\rvert=\pi\log\sqrt\kappa+O(\log\log\kappa)$ 对全部非零荷一致 |
+| M86 | [指定三个周期的绕线代价](work/mass/strand.md) | G86–G87、G8、G22、G59、D37、D39、D42、L2、L9、L74、L84 | 固定 GG 层，另两向周期固定为零或求和。相对零周期的负对数代价满足 $\limsup_n d_n(b)/n\le M_{b,N}(t-)$，$b$ 固定。冻结质量且 $b_n/n\to\infty$、$b_n=o(n^2)$ 时 $d_n(b_n)/(n b_n)\to h_{*,N}(t)$，未断言固定荷下的线张力存在 |
+| M87 | [整数荷表与周期的低温变分估计](work/mass/network.md) | G1、L84 | 任意偶边长 $n\ge6$，任意整数外荷表及周期同态约束，$0<a\le1$，$s\ge2$，$L_0=\log(2s/a)$。若 $sa^{14}\ge C_\kappa L_0^4$，则相对无荷同约束配分的负对数为最小能量 $sJ_a$ 乘 $1+O_\kappa(L_0^4/(sa^{14}))$，无总体积余项 |
+| M88 | [细格至冻结格的全荷主项](work/mass/mesh.md) | M86–M87、M78–M81、D9 | 固定 $\kappa,d$ 和 $t_+<4\kappa$，$\lambda^2=1-t/(4\kappa)$，$a=\lambda\epsilon$。$e\downarrow0$ 时 $e^2m_{b,N}(t)\sim\lambda^2 E_{a,b}$ 对 $N\ge1,t\le t_+,b\ge1$ 一致。绕线代价按物理长度归一后先取体积上极限再缩周期密度窗，也有同一主项。$a\downarrow0$ 时 $E_{a,b}\sim E_b$，$a\to\infty$ 时 $a^2E_{a,b}/b\to2\pi^2$ |
 
 ## T 温度形变
 
@@ -400,6 +403,7 @@
 | R58 | [只看零荷到一荷的快度增长](work/radial/sector.md) | R56–R57、R55、L97、L114、L82、L107、L93 | 同 R57，输出保留整个一荷扇区。从全部零荷点词空间出发保留 R56 的全阶增长指数，限制输入为热磁真空循环空间时指数为 $d_1/2$。未验证仅凭两点旋转推出全阶旋转所用的额外投影条件 |
 | R59 | [空板内任意实磁源的对数代价](work/radial/esscher.md) | L2、L45、L54、L74、L80、L84、L87、L98、G74 | 配平点紧盒中 $k$ 枚平衡单位荷，$a=k\Delta$。若 $2a<1$ 且互距至少 $h$，实闭源置于单张空板，或任意固定 $k$ 且各点时刻互距至少 $h$，实闭源可跨多张空板。均留法向余量 $0<h\le1$，扣除 Coulomb 和高斯项后 $W_q(v)\le C_k\epsilon^a h^{-2a}$，与幅度、支撑大小无关，多板情形先固定 $h$ |
 | R60 | [首个非旋转阶的新增子空间](work/radial/filtration.md) | R53、R55–R58 | 普通配平点，若前一阶共同角频率 $d_{j-1}=0$，则第 $j$ 阶只需检验交替添一枚单位荷后 $\mathcal X_{j-1}\to\mathcal X_j$ 的压缩。任意正板宽的快度增长指数为 $d_j/2$，有限能带检验等价。此前各阶旋转且某一步新增空间为零即得全阶旋转 |
+| R61 | [穿点实磁源的共同平移](work/radial/translate.md)与[任意多点的空带插值](work/radial/lowpass.md) | R59、G78、G8、L2、L48、L54、L74、L80–L81、L88、L93、分离解析图 | 有界实质量、紧盒内任意固定 $k$ 枚平衡单位荷，互距至少 $h$，$\epsilon\le h\le1$，$a=k\Delta_1$。任意实平方可和源可穿点，$W_q(v)\le C_k\epsilon^a(h^{-1}+\lVert Pv\rVert_2^2)^{2a}$，$a<1/2$ 时指数可降为 $a$。固定分离的连续律保留 Maxwell 二次项，上界只多对数代价 |
 
 ## G 规范场与响应
 
@@ -552,6 +556,9 @@
 | G145 | [指定局部读数和零磁密度的周期表](work/convex/palette.md)与[一份连续真空中的经验律](work/convex/sample.md) | G143–G144、G137、G135、G31、G99、G110、G120、G123 | 任一连续单侧真空含热折点，大球平移经验律以球体积为速度有 G137 无源率的闭集上界，开集下界限于磁均值为零的律。全部零代价律恰能用对数概率为球体积低阶的事件选出。电荷共轭平均后有完整好大偏差，未给一般非零磁均值点的匹配下界 |
 | G146 | [开盒内区的真空选择](work/guard/center.md) | G138、G114–G115、G26、G31、G59、G62、D6、D26 | 定层任意正电荷、正四次系数及实质量 $t$，保留完整站势的开盒内任一点到壁距离趋于无穷，平移后的原变量局部总变差趋于右侧真空，允许 $t_l\ge t$ 且 $t_l\to t$。物理尺度的开盒磁通局部律在热压强可微点也趋于对应真空 |
 | G147 | [低密度周期的零动量留数](work/guard/scale.md)与[环面零模的等号判据](work/guard/harmonic.md) | G115、G128、G139、G54、G110、G8、D39–D40、D44–D45 | $D_R(k)=\log[\Pr(K=0)/\Pr(K=k)]$。先送体积，后令 $\delta\downarrow0$，$0<\lvert k\rvert\le\delta R^2$ 上 $2R D_R(k)/\lvert k\rvert^2$ 的最小值按上下极限均给定层 $1/(c_e^2U_{N,t+})$。缩窗前先去格距则给 $1/(c_e^2w_{t+})$。恒源压强局部一致收敛且极限零点二次系数为 $\sigma/2>0$ 时，$K/\sqrt R$ 单分量方差趋于 $\sigma$ 等价于联合趋于 $\mathcal N(0,\sigma I_3)$ |
+| G148 | [可移动点阵的联合压强](work/insertion/budget.md)与[开路径和化学势阈值](work/insertion/cycle.md) | G129–G130、G110、G122、G124、G103 | 原 GG 在 $LD$ 内互异的 $d$ 盒中心放至多或恰好 $\lfloor\lambda L^2\rfloor$ 对单位荷，对位置和配对求和。逐层热力学后去格距和长波任意速度，归一后经验配对表 $\gamma$ 与磁通的联合好大偏差率在 $\operatorname{div}v=\partial\gamma$ 上为 $\int A(t,v)$，速度 $L^3$。允许点对数变化时，零压强等价于每条由线段和配对步组成的闭合路线收益不超过 $h_*(t)$ 乘普通段总长 |
+| G149 | [位置费用的变分极限](work/insertion/concentration.md)与[微观聚集余下的 Coulomb 能](work/insertion/excess.md) | G148、G129–G131、G133、G140、L2、L93 | G148 的逐表负对数费用除以 $L^3$ 后，在配对测度弱拓扑下 $\Gamma$ 收敛到 $D_t(\partial\gamma)$，有限性等价于 $\partial\gamma\in\dot H^{-1}$。G133 的互离有界点阵无需面积增长，极限散度 $f\in\dot H^{-1}$ 时，闭集与实源对数上界另扣固定物理尺度平滑后散度误差的 $\dot H^{-1}$ 范数平方下极限除以 $2c_e^2$。仅有弱收敛不保证费用收敛 |
+| G150 | [高密度与长波同时放大](work/insertion/crowd.md)和[不同集中尺度的联合磁通率](work/insertion/nested.md) | G149、G130–G133、G140、G8、G99、G124 | G133 的中性点阵，每物理球荷总变差至多 $CB(1+r^2)$，按 $BL^2$ 归一的散度趋于 $f$。$B,L,N$ 以任意相对速度趋于无穷，归一磁通以 $B^2L^3$ 为速度，在散度为 $f$ 的场上有好率 $\lVert v-u_f\rVert_2^2/(2c_e^2)$，$u_f$ 为 Coulomb 场。另有有限个两两可分的集中尺度 $R_j=o(L)$ 且 $B_j^2R_j^3/L^3\to a_j>0$ 时，联合率为 G131 的宏观率加各集中率的 $a_j$ 加权和 |
 
 ## D 反项与连续极限
 
