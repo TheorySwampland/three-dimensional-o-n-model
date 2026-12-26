@@ -29,6 +29,8 @@
 | A19 | A17 的增压判据、[中间割](flux/tube.md) | [双侧似然](flux/double.md)把整段条件流写成梯度的反对称积。[薄柱](flux/slim.md)只需其一次矩，仍有侧壁费用 |
 | A20 | A15、A19 | [真实长侧壁](flux/wall.md)及[旋转余项](flux/speed.md)只付端面熵。[低熵预测](flux/probe.md)与[自适应精度](nullcone/adaptive.md)在局部割上同时控制后验协方差和角度信息 |
 | A21 | A17、[双报告](flux/extra.md) | [小方](flux/block.md)和[小旋度条件](flux/curl.md)给化学势的幂改进判据。[角度热流](flux/heat.md)和[三轴交换子](flux/commute.md)用于估计旋转费用 |
+| A22 | A21、[分方光滑](flux/smooth.md) | [正则输运](flux/convex.md)、[高斯化](flux/map.md)及[相对熵](flux/relative.md)控制角误差。另见[隐藏符号](flux/green.md)、[交叉截取](flux/clip.md)和[散度抵消](flux/cancel.md) |
+| A23 | A21、[逐环预测](flux/annular.md) | [自适应分组](flux/sector.md)给出[不用组内谱隙的幂判据](flux/phase.md) |
 
 ## 增长与首达
 
@@ -80,6 +82,12 @@
 | B42 | B37 的换臂、[逐边权](returnpath/pair.md) | [成组标记](newton/group.md)与[磁腿最后一次换臂](fock/last.md)保留部分跨距二荷，排除一类宏观接触 |
 | B43 | [一访壳](twoplane/regular.md)、[两次标记的角矩](onset/planes.md#两枚近点只付一半的闭圈费用) | [同图逐项积](newton/width.md)、[保留外距](newton/outer.md)及[实轴与圆周](newton/cross.md)给内端 $\rho<2$ 纪录、外端 $X_s\lesssim s^3g_s$ 时 $b_s\gtrsim_\epsilon b_r(g_s/g_r)^{2+\epsilon}$。不用 W |
 | B44 | A1、[内部角熵](splice/entropy.md)所用的整盒耦合、[内外压强](../uniform-phase-diagram/center/shell.md) | [任意局部方向](splice/direct.md)、[坏点比例](splice/bulk.md)与[一批小窗](splice/packet.md)和[多对匹配](splice/match.md)限制未动盒内的响应损失，不保证特定格点有正底 |
+| B45 | B37、B40 的游程 | [两条游程](fock/cross.md)按合并净荷计费。[远距临界幂](fock/level.md)与[高响应点](fock/batch.md)给出 $x=9/8$ 时远距热项取等的必要条件 |
+| B46 | [空轴比较](../continuity/last-axis.md)、[实锥三阶判别式](slow/array.md) | 任意有限零场球面图上，[单轴两层](onset/average.md)之后用**[逐点停报](onset/clock.md)** 去掉平方和代价。$A=G_{EE},r=G_{Ew},l=G_{Ey}$，任意非负对角 $D$ 有 $G(w,y)\gtrsim(r^\top D l)^2/(r^\top D A D l)$ |
+| B47 | [留侧前缀](slow/half.md)、[小盘](slow/array.md)、[点差](../ward/flux/chart.md) | [三次对数间隙](onset/distance.md)和[双点平滑](onset/pixel.md)同时恢复多项式批量的真前缀后点对。接 B46 给所有宽纪录的内盒反平均值，外端任意弱 |
+| B48 | B44、[首达后收尾](splice/closure.md)、[多端](splice/many.md) | [平行线](splice/column.md)、[包围层](splice/closed.md)、[反射立方体](splice/cube.md)给三四分量的幂下界。任意分量由[消去](splice/cancel.md)、[法向外推](splice/blaschke.md)得[未动侧全点对](splice/depth.md)下界 $\exp(-C\log^5 R)$ |
+| B49 | B32、B44 | [固定割点](schur/ladder.md)、[有向角核](splice/charged.md)、[单侧法向外推](splice/inward.md)及[单根抽取](schur/diagonal.md)把响应下界传到首层 |
+| B50 | [高荷递推](continuation/budget/response.md)、[反向实场](plateau/current.md) | [不留侧的全程磁衰减](nullcone/kernel.md)及[任意后选点集](nullcone/sparse.md)给 $V_t(S,S)\lesssim R^\epsilon(\#S)^{35/18}$，用宽纪录，不用 W |
 
 ## 桥、圈和磁链
 
@@ -168,6 +176,19 @@
 | C81 | C56 的单步移荷、C58 的实高斯槽 | [左右平移](duplicate/reverse.md)和[计数协方差](schur/planeop.md)控制面上移荷。[配对副本](schur/dual.md)、[奇次项](schur/twin.md)及[圈方向方差](schur/polarization.md)保留真实耦合时尚有方向均值 |
 | C82 | C16、C59、C66 | [树上计数](nullcone/prune.md)、[实场增边](harmonic/affine.md)、[每次一根方向](harmonic/direction.md)和[周期全格删步](harmonic/lattice.md)给更广的比较。薄带同时删除尚未覆盖 |
 | C83 | C79 的可积牛顿情形、C69 | [交错停法](overlap/interlace.md)控制多个活动端共表的首根，允许一枚真起点 |
+| C84 | C74、C78 的末图 | [整批辅助桥](onset/guest.md)和[两次随机切口的反读](onset/restore.md)在**任意单一质量**的宽纪录上给真实连续轨迹收敛与所有微观停时的条件布朗续路，C79、C83 的牛顿情形可去掉可积要求 |
+| C85 | C74、C77、C84 的辅助桥 | [可见着陆](largefield/landing.md)、[事后择时](largefield/uniform.md)和[真整段](largefield/fulltime.md)使辅助桥不改主桥的可见预报，允许跳跃。另见[未动侧解析密度](duplicate/unswept.md) |
+| C86 | C85、[两向停读](duplicate/segment.md) | [重选终刀](duplicate/latest.md)、[格点终窗](duplicate/sample.md)与[整份可见预报](duplicate/suffix.md)只需一段紧邻的旧历史。[格点前补回](duplicate/repaint.md)保留同一角图早段。[换端](blocktilt/exit.md)控制真点出盒前的误差 |
+| C87 | C83、C84 的牛顿情形 | [交错相遇](overlap/meeting.md)给活动续接质量相乘，允许[完成部分桥](overlap/subtable.md)、[逐桥选终窗](overlap/label.md)与[另开整批桥](overlap/fresh.md) |
+| C88 | C87、[一访加法](overlap/marker.md) | [反向辐角](overlap/argument.md)、[第三实轴](overlap/transverse.md)将一次时间传至所有子表。[各自零方向](overlap/direction.md)保留[指定两端直接相连的一次时间](overlap/join.md) |
+| C89 | C69、C77、C87 的有限图换接 | [双活动端](largefield/two.md)、[秩界](largefield/rank.md)及[指定子表](largefield/subset.md)使每根额外根都有一枚指定的活动端。[大实场](largefield/posterior.md)恢复完整辅助表 |
+| C90 | C78、C85、C89 | [倒响应比](returnpath/density.md)、[辅助桥前段](returnpath/two.md)、[末段](returnpath/tip.md)及[上冲区间](returnpath/interval.md)限制两桥相遇。[两切口](returnpath/compare.md)给[倒根的振荡](largefield/oscillation.md)及[全值域模数](largefield/modulus.md) |
+| C91 | C69、C89、[格点二荷](returnpath/point.md) | [逐点时间的终窗比](returnpath/pole.md)和[单格直接桥](duplicate/polar.md)分离高根切口的一访余量 |
+| C92 | C77、[附加局部场](nullcone/probe.md) | [返回真点](nullcone/return.md)、[整段返程](nullcone/revisit.md)、[短段预报](nullcone/still.md)及[格点终窗](nullcone/target.md)限制方差变化。由[真实时长](nullcone/duration.md)、[回避](nullcone/avoid.md)、[格距](nullcone/distance.md)及 B50 可排除再访问已选的 $o(R^{2/77})$ 枚旧点 |
+| C93 | B32、C3、[条件预测](onset/charge.md) | [穿边计数的指数项](onset/type.md)对两个荷窗是非负双线性型，偏离原核受镜像二次型支配 |
+| C94 | C80、[两向角矩](schur/wall.md) | [三四分量的幂距离](splice/polynomial.md)与[首穿权](schur/carrier.md)把局部旋转消失推至任意 $\delta<1/118$ 的幂距离，局部估计本身不需 W |
+| C95 | C66、C82 | [非共线场](harmonic/background.md)、[低秩块](harmonic/graph.md)及[同时钉点](harmonic/augmented.md)。[等强星](harmonic/ray.md)、[不等强星](harmonic/star.md)、[树上方差](harmonic/count.md)和[余量](harmonic/balance.md)给[树的常数一比较](harmonic/tree.md) |
+| C96 | C95 | [剂量覆盖](harmonic/cover.md)、[独立接入](harmonic/reserve.md)、[小耦合](harmonic/perturb.md)及[森林增边](harmonic/forest.md)给[体积一致的扰动结果](harmonic/uniform.md) |
 
 ## 极点尺度与双层压力
 
@@ -242,10 +263,12 @@
 | D65 | D64 的局部选择、[逐层加势](blocktilt/layer.md) | [同圈密度](blocktilt/bound.md)在任意正磁谱给 $0\le F\le1$，无须假设余方差判据 |
 | D66 | D65、C8、$N\ge4$ | [局部下界](blocktilt/lower.md)使同圈局部密度等于一，允许任意正磁谱 |
 | D67 | D64 的余张量、[两份真二荷](blocktilt/mirror.md)、$N\ge4$ | [反向判别式](blocktilt/reverse.md)及[任意剂量](blocktilt/visible.md)限制余张量。若整核 $K=4\alpha^2G^2$，则[条件二点和三点](blocktilt/saturate.md)同单份磁平方 |
+| D68 | C8、D64、D67 | [单色未去迹](blocktilt/trace.md)、[矩阵检验](blocktilt/matrix.md)、[单侧触面](blocktilt/hit.md)及[压力](blocktilt/pressure.md)排除五分量起的整核饱和。[单轴](blocktilt/solo.md)和[全阶条件](blocktilt/slice.md)推进到[四分量](blocktilt/four.md) |
+| D69 | C8、D64 的磁平方、[反侧判别式](blocktilt/satellite.md) | **[全部固定有限分量](blocktilt/short.md)** 在 W 和可积纪录上都有 $K\not\equiv4\alpha^2G^2$，不要求单质量。[一致缺口](blocktilt/gap.md)含相应的合格切线 |
 
 ## 尚缺的蕴含
 
 * B37、B38 到可积纪录。已得一般 $p\ge9/8$，$x=2$ 时 $p\ge15/11$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
-* B6、C15、C21、C34、C53 至 C56、C60 至 C65、C67 至 C81、B41、B44 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
+* B6、C15、C21、C34、C53 至 C56、C60 至 C65、C67 至 C81、C84 至 C94、B41、B44 至 B50 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
 * C13 的非牛顿回归须同时满足 C20、C29、C30、C32、C39、C41、C43、C45、C46、C48、C49、C52、C57。任取一路给相反的有界性或消失估计，即可排除此分支，仍要处理牛顿回归。
-* A11、D31 至 D67 到反驳 W。全部分量的精确压力是 Wick 反设下在可积纪录上的必要条件。最终只要任一路径得到 A3 的正上极限即可。
+* A11、D31 至 D69 到反驳 W。全部分量的精确压力是 Wick 反设下在可积纪录上的必要条件。最终只要任一路径得到 A3 的正上极限即可。
