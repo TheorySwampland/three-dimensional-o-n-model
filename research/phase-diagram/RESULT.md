@@ -574,6 +574,8 @@
 | F160 | [同一强壁的比较](work/response/insulate.md)给无异号共存任意态或自由盒极限与正场参考的平方根差，保留指定位置 | A1，F1，F8，F158，F159 |
 | F161 | [任意外自旋的短臂判据](work/response/animal.md)由无场辅助号的短臂得到，在同号化时只按真正接到外端的壳点付费 | F8，F30 |
 | F162 | [可和温区 Gibbs 唯一性](work/response/summable.md)在全部有限分量成立，任意外界符号单臂一致指数衰减等价于 $\beta\notin\mathcal D_N$ | A1，A6，F158–F161 |
+| F163 | [整个内盒](work/response/interior.md)的自旋边缘在任意外自旋下有指数全变差与相对熵界，可和温区紧集上一致 | A3，F155，F158，F160–F162 |
+| F164 | [由一张参考图得到有效尺度](work/response/reach.md)给 $O(L^3\log^3(2L))$ 的任意边界短臂与内盒比较。任意温度、齐次非零场下 Gibbs 态唯一 | B78，B170，F161–F163 |
 
 ## 普通自由盒定心
 
