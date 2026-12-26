@@ -417,6 +417,7 @@
 | D111 | [三、四分量真实削弱图](work/fieldpower/physical.md)在饱和序列有逆幂磁化放大的必要条件，改幂可用任一 $p<4$ 的球谐下界 | A5，D108 |
 | D112 | [从三枚荷中抽取一条路](work/fieldpower/stopping.md)给全过程密度比及与四荷的 Hellinger 代价，限 D111 的同阶序列 | D111 |
 | D113 | [同一路过程中的两点插入](work/fieldpower/along.md)在真实削弱图有任意固定同号阶数的预算，允许逐点加权 | B47，D111，D112 |
+| D114 | [桥的同侧扣除和释放](work/fieldpower/forward.md)在全分量同阶序列中必须主要发生在不同距离 | B35，B43，B57，B69，B84 |
 
 ## 任意零磁化边界
 
@@ -611,6 +612,23 @@
 | F184 | [交换两端的二荷](work/neutrality/angle.md)给真实齐次场中 $\lambda_h-3\beta$ 的分量数显式下界 | A1，A18，A19，F173 |
 | F185 | [长分量共用一号](work/sign/trunk.md)将 F164 的衰减尺度换为 $O(L^{3/2}\sqrt\chi\log(2L))$，起始距离另乘一个对数 | A14，B78，F110，F156，F161，F163–F166 |
 | F186 | [转动已达簇](work/sign/revolve.md)对有空轴且另一轴分量至少 $h>0$ 的内场给任意外号的 $Ce^{-chR}$ 界，起始距离 $C h^{-1}\log(2/h)$。亦有完整内盒比较 | F161，F163–F165 |
+| F187 | [整星的替换](work/neutrality/factor.md)把两枚同号标签相对亏量趋零传到全部星强度和两类线性插入 | F170 |
+| F188 | [过点的严格亏量](work/neutrality/deficit.md)在有界绕路邻域把 $N\ge3$ 的过点开迹权压至两段二点乘积的 $1-\epsilon$ 倍 | A18，B214，F170，F182，F187 |
+| F189 | [相邻位置的命中率](work/resample/neighbor.md)给全部分量的恒等式，并在二、四分量补上严格系数 | A18，F180，F182 |
+| F190 | [两种键强的条件核](work/resample/resolvent.md)全分量有精确的两腿求和式 | F170 |
+| F191 | [分数配分插值](work/resample/fraction.md)把余块的温度损失转为易轴和角图质量，限两块维数各不超过二 | B72，F190 |
+| F192 | [振幅任意递增测试](work/resample/sandwich.md)与相邻两块响应均和单点同阶，$2\le N\le4$ | B214，F175 |
+| F193 | [沿给定格路转移](work/resample/ribbon.md)把 F192 的近邻界延至任意距离，费用随距离指数增长 | C7，F192 |
+| F194 | [局部自旋的影响](work/resample/collar.md)逐个内窗按外沿面积付费，限 F192 的分量数 | F192，F193 |
+| F195 | [任意固定内窗与实际二点](work/resample/window.md)可用过中心开迹权控制，限 $2\le N\le4$ | B214，D54，F170，F193，F194 |
+| F196 | [两窗的反号奇偶部](work/resample/parity.md)分别由全分量二点和 $N\le4$ 二阶球谐控制，有逐点密度版 | F170，F195 |
+| F197 | [高精度高斯边报告](work/contraction/precision.md)对逐份标量和圆周的条件比较保留平方根量级的斜率超额 | C14，C16，F138 |
+| F198 | [半张连续记录](work/contraction/sublattice.md)只保留偶点投影允许加性扰动，附邻域平方和时有 Lipschitz 温度读数 | C13，C14，F80，F81，F120，F135，F147，F167，F197 |
+| F199 | [一阶温差的表分离](work/contraction/offset.md)在真实偶点表平均弱化，三分量无序发散到较高无序逆温有体积指数分离 | C14–C16，E1，F80，F81，F106，F120，F198 |
+| F200 | [光滑温度读数](work/contraction/gradient.md)全表单轴的一阶导数绝对值和有统一指数矩 | F80，F81，F175，F199 |
+| F201 | [闭迹步数比](work/doubling/return.md)在真实零场偶周期把 $\lambda_2$ 界于 $3\beta+1/2+c$ 和 $3\beta+1-c$ 之间，允许 $O(1/\chi_2)$ 误差 | B230，B236，F170，F173，F183 |
+| F202 | [相邻两端的反对称响应](work/doubling/odd.md)在发散点给远点的条件角界，单独一条相邻边的响应有严格正下界 | A18，B23，F201 |
+| F203 | [两任意标签的过点开迹](work/doubling/pair.md)有真实星导数的空间加权上下界，未含绕行贡献 | A18，B214，B230，F173，F183，F201，F202 |
 
 ## 普通自由盒定心
 
@@ -794,6 +812,10 @@
 | H49 | [正化学势下正交实场](work/rootwave/quiet.md)在 $N\ge3$ 任意温度无一次项。三分量接触面的相同结论也覆盖有序温度 | H33，H34，H39，H41–H44，H48 |
 | H50 | [一层试探的定量界](work/rootwave/escort.md)让正交增压至多为 $C_\mu a^{4/3}\log^{4/3}(2/a)$ | H33，H34，H39，H42，H49 |
 | H51 | [逐块熵](work/rootwave/equator.md)在所有 $N\ge3$ 有序紧段给 $g(2\mu)-4g(\mu)\gtrsim\lvert\mu\rvert^3$，包括对偶严格三次下界 | A12，B39，B40，B183，B184，H32，H33 |
+| H52 | [降场后条件角的横谱](work/rootwave/budget.md)给有序点降场时保留一根横向模式的相对熵界 | A7，B15，B182 |
+| H53 | [有序相相对熵的精确分配](work/rootwave/entropy.md)外记录和条件角分别有 $N-2$ 份和一份首项，含冻结角磁化展开 | A7，A12，B18，B31，B39，H52 |
+| H54 | [倾斜时的剩余轴](work/rootwave/yukawa.md)在 $N\ge3$ 有序点给三维 Yukawa 极限及带权端点三维极限 | A7，H34，H35，H37 |
+| H55 | [同面联合增压的实场导数](work/rootwave/dyad.md)在正实场为普通导数，零场沿右侧读数 | B237，H34 |
 
 ## 尚未闭合的目标
 
