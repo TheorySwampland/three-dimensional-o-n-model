@@ -446,6 +446,8 @@
 | G83 | [同板热磁通相位](work/gauge/phase.md)与[点组及联合实指数](work/gauge/tilt.md) | G80–G82、L74、L80–L82、L86、L95、G30、L72 | 同 G82。板内留余量的 Lipschitz 热窗和 $C^2$ 磁通窗可与移动荷点重叠。任意固定有限组窗的复源板及各固定阶参数导数在复紧集上一致有界，位置差保留 G82 的两种范数指数 |
 | G84 | [宏观切口的闭整数面修复](work/insertion/repair.md)与[全空间磁通长波原理](work/insertion/induction.md) | D45、G1、G59、G21、G26、L84 的有限体积棋盘、L2 | 固定 GG 格距及实质量，零磁源正方周期任一热力学聚点。体积归一的真实磁通在分布空间满足速度 $L^3$ 的好大偏差原理，率在无散 $L^2$ 密度上为 $\int I(v)$，其余为无穷。未给跨格距一致的切口估计 |
 | G85 | [只在测试区附近加大质量的 Maxwell 下界](work/insertion/island.md) | G54、G31、G1、G44–G46、G50、G52–G53、D12、G27 | GG 共同中心，固定光滑紧支 $F$、$\delta>0$ 和质量下界。可取固定 $R$ 与有限 $T_*$，在半径 $RL$ 的盒内将增量设为 $T_*$，使充分细层全部 $L\ge1$ 有 $\operatorname{Var}J_N(F(\cdot/L))/(c_e^2L^3)\ge\lVert P_TF\rVert_2^2-\delta$ |
+| G86 | [磁化学势下的局部律](work/insertion/plateau.md)与[两份热端点的共同选取](work/current/tilted.md) | D42、G31、G59、L2、L9、G74 的角比较，第一篇另用 G84 | 原 GG 固定层，恒源在压强平台严格内部。可微质量的有源周期真空与无源局部律相同，含实指数矩及精确的带荷偏置。任意质量可共同选到两侧各自的热端点 |
+| G87 | [开口长方柱的配分率](work/insertion/prism.md)及[全荷化学势的等式](work/current/chemical.md) | G84、G86、D45、G59、L11、L40、M62、M66 的时间反射 | 固定层所有偶正方周期聚点，恒定时间磁源的压强平台宽度等于 $\lim_{b\to\infty}M_b/b=\inf_{b\ge1} M_b/b$。包含热折点，无需贯穿的指数矩界。物理宽度的上极限不超过连续点荷对应下确界 |
 
 ## D 反项与连续极限
 
