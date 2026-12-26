@@ -36,4 +36,9 @@
 
 * [条件方差分支](projection.md)每步永久条件化已穿过的坏连通块，[外壳传递](shell.md)给一组可以控制完整球面创新导数的条件。还需好胞的逐样本投影收缩和坏胞联合尾。
 
+## 给定真实报告的二阶传递
+
+* [实际滤波](filter.md)和[逐次前史](history.md)给条件方差方案。[一次高斯降幅](channel.md)、[贴边完整报告](gap.md)在单个自然盒的无前史实验中给严格收缩，不要求连续场的空间 Markov 性。
+* 共形及标准柱曲率下，[空环的两端投影](lift.md)和[靠外密度的平方倾斜](rim.md)允许任意事前二阶测试。[满球报告](filled.md)保留 $3/2-\Delta$ 以下的全部径向层。[单枚壳磁腿](oneleg.md)将[反号偶测试](even.md)提高到能量 $3/2$。这些结论允许高低表共享噪声，尚未给出很多自然盒之间的额外衰减。
+
 与 [Huang 更正版第 40–43 章](https://hexagonmath.org/2612.02399v2)和 [Ising II 的局部选择](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/tree/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Selection)的对应，在于先分类双向差商，再把长度估计局限在一个等式场附近。这里的降维不使用全空间可逆的尺度步。格点尚需导出双向递推、紧性和变分分类，尤其要识别哪些余核系数或单步能量可以由连续角的正性控制。
