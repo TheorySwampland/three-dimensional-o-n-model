@@ -42,6 +42,8 @@
 | F36 | F35、[逐条系数](../nullcone/step.md)、[计数尾](../nullcone/tailcount.md)、[整数割耦合](../nullcone/walsh.md) | [把奇计数移回可行格路](hop.md)及[局部能量截断](cost.md)把含两份出口的体增压判据推进到对数边长 |
 | F37 | [割面梯度](../nullcone/kinetic.md)、[计数移位](../nullcone/hop.md)、[整色耦合](../nullcone/local.md) | [隐轴正偏移](positive.md)给真自旋上的独立 Poisson 记录，逐点计数加一与高斯梯度共同受定荷能量控制 |
 | F38 | F35 的两次散度、F37 | [真实旋转](torque.md)对所有记录产生有界二次项。[幂尺度局部判据](boundary.md)只余真实边界力矩与割面信号乘积的条件期望 |
+| F39 | [端角变分](../../longitudinal-zero/variational.md) | [一阶系统](radial.md)逐点消去非局部项，幂系数是固定度数删边走法的终点权。[正向收缩的伴随](reverse.md)是互补半径下的有场普通路 |
+| F40 | F39、[条件横核](../../longitudinal-zero/vector-height.md) | [两份试验极化](polar.md)同时消去散度误差与非局部项，只用一枚条件径向导数和给定振幅后的符号二点 |
 
 F2 至 F7、F13、F21 至 F23、F29 的发散结论用某有界区间内有无穷多个磁质量。回归幂小于二时这项自动满足。F27、F28 使用典型回归的正比例条件。当前可用的充分条件包括下列任一项。
 
