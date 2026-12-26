@@ -38,6 +38,9 @@
 | P7 | [普通与二荷纪录互传](winding/record.md)。若 $\limsup\log_R Y_R>0$，有非高斯且二点局部强 $L^2$ 的同一实现列。另一[同列判据](slope.md)使用 $\lambda$ 的离散程度 | G1、P1 的历史比较、P6、[二荷判据](../large-charge/chargecriterion.md) | 两个充分条件任选一个，均未证 |
 | P8 | 由 $p_+>3/2$ 直接得 F5 的严格上界，再用正规变化及 F3 得其余结论 | G6、F3、P1 | W |
 | P9 | [弱外端偶极界](virial/dipole.md)及[停后小集](virial/adaptive.md)使[非高斯与超一次全历史](virial/record.md)在同一批二进尺度有正下密度。可同时取复返场和非高斯原格单层磁迹 | G4 的长短段、[裂腿](pole/split.md) | 无。历史指数为 $1+\eta$，未达 $3/2$ |
+| P10 | [末端二荷费用](virial/charge.md)、[全历史荷比幂降](virial/slope.md)和[正密度复返](recurrent/power.md)给 P9 的正密度子集上 $R^3 K(Re_1)\gtrsim1$，故 $Y_R\gtrsim\log R$。若 P7 的同列结论失败，必有 $Y_R=R^{o(1)}$ 且 $Y_R/\log R\to\infty$ | P1、P7、P9 | 无 |
+| P11 | [正场同号响应](amplitude/source.md)给邻点 $\langle z_i z_j\rangle_h\lesssim M(h)^{2+\eta}$。由[横向核削弱](amplitude/thermal.md)得 $M(h)\gtrsim h^{1/(3+\eta)}$、$\chi(\beta_\chi-t)\gtrsim t^{-1-\kappa}$，$\eta,\kappa>0$ | P2、P3、[交替环](amplitude/cycle.md) | 无，指数存在性另问 |
+| P12 | [原格单层局部三次复原](virial/plane.md)在平面盒和单位下逼近磁窗，同时压低真实一步的均方变化 | G7 的两端格点估计、G3 | 无，联合非高斯实现可取 P9 |
 
 P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正密度集合未必相交，不能据此删掉 P7 的条件。
 
@@ -81,6 +84,12 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | C9 | [复环带](mirror/annulus.md)使 C7 的单腿展开本身足以推出 C。另一前件只要求双锥内两两类空磁词的一次投影仍属该双锥实一次空间 | G1、C7 的展开、C8 的管域 | 展开版需 S，投影版只需相应无接触二点。均取 $1<q<2$ |
 | C10 | [有限射线交替和](surface/gap.md)取半径 $2$ 至 $4$，平面反射自动给指数底数 $\le1/3$，逐阶逐表严格改进即可推出 C | G1、C9 | S，$1<q<2$。严格改进未证 |
 | C11 | [对数尺度高斯平均的单腿延拓](mirror/logarithm.md)直接从复返场给全阶共形，得以逐阶选择平均 | G4、C9 | 二点的平均远端归一极限为正，每阶在正测度实内点表上有指定跨零延拓 |
+| C12 | [一张平衡荷表](mirror/charge.md)的对数尺度平均单外腿展开恢复该阶及以下的共形律，包括纯幂二点 | G4、C11 | 只用该阶正测度点表上的同一双向展开 |
+| C13 | [至多三腿的径向空间](mirror/six.md)和[近等时延拓](mirror/slab.md)由六点以内共形及应力信号推出全阶共形 | G1、G7、[面对角模板](stress/diagonal.md) | 二、四、六点共形，$1<q<2$，四腿自旋二系数 $B>0$ |
+| C14 | [四点局部向量](mirror/four.md)、[转动](mirror/rotation.md)、[各向同性](mirror/isotropic.md)、[散度](mirror/gradient.md)及[标量余项](mirror/scalar.md)删去 C13 的六点要求 | G7、C13 的延拓 | 只需无接触纯幂二点、四点共形，$1<q<2$，$B>0$ |
+| C15 | [伸缩遍历律的平均四点](ergodic.md)使整份概率集中于一条非高斯共形磁场律，实际格点可实现 | G1、G7、C1 的双团论证、C14 | 倍率二遍历，平均四点反演协变，$1<q<2$，平均核 $B>0$ |
+| C16 | [相邻差商同号计数](surface/count.md)可压成[一次抽取的非负外场](surface/source.md)下两枚原格自旋的检验，几乎处处零一二分 | G4、[相位传播](surface/propagation.md)、C9 | 振幅同时返回的典型样本。需同号比例的正下界 |
+| C17 | [截断镜奇读数](concentration/clamp.md)使非共形报告的双向相对熵至少为 $c/r$。[分层实标记](concentration/detect.md)用一项相邻尺度风险的小量给共形 | G1、[有界谱](packing.md)、[信息迭代](concentration/fisher.md) | S，$1<q<2$。需一向熵 $o(1/r)$ 或指定风险消失，无需 H |
 
 ## 全格距与其他正单位
 

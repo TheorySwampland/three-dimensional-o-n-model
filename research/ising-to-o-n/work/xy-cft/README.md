@@ -8,6 +8,8 @@
 
 ## 先取条件共形场
 
+[四点共形与非零自旋二信号](mirror/scalar.md)已足以推出全阶共形和单应力 Ward。复返场中可只验[四阶一张平衡荷表的单腿展开](mirror/charge.md)与该信号。也可在[伸缩遍历律](ergodic.md)中只验平均四点。
+
 [每阶只展开一枚远磁腿](mirror/annulus.md)即可由长复环带得到全部共形，见[两段射线上的交替和](surface/gap.md)。在复返场上还可[逐阶平均对数尺度](mirror/logarithm.md)，不先取伸缩律。
 
 * **不先取尺度律。** [双倍阶的有号平均](average.md)允许每个磁阶取不同的二进格距前缀。平均的 $4m$ 点核反演协变使每份组成场分别协变至 $2m$ 阶，并可选[严格维数与同号点裂](prefix.md)同时成立的非高斯子列。也可用[单枚切向频率](surface/recurrent.md)、[角帽曲率与真格平面迹范数](virial/lattice.md)、[远推进副本](recurrent/mean.md)或[一枚轴窗的实投影](modular/causal.md)。[原格磁楔](action/half.md)不用热迹假设。
