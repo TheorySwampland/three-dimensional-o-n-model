@@ -8,5 +8,7 @@
 | F2 | [真角与磁报告的替换](compare.md)保留两端条件互信息、平均分隔散度、条件总变差及掩膜波动。体积抽点数可达任意 $R^d$，$d<3/2$ | F1 和[逐点替换](../risk/dilute.md)。在 W、H 下由[严格真二荷指数](../endpoint/coincidence.md)可取 $d>D_2$ |
 | F3 | [局部同号两腿合并](diagonal.md)在任意弱外图上将一个双窗上界压到同一区域的真二荷一访 | W、[好行](../amplitude/point.md)、[背景开迹二访](../../switch/background.md)。加 H 和[次幂硬端替换](../smoothing/exchange.md)，给出普通桥的命中到时间比较 |
 | F4 | [远处删圈的小盒保护](protect.md)允许先给一条完整普通桥再在盒外删圈。任意强度下仍可按固定比例保留内部未动的那些图 | H、[条件真空](../winding/soup.md)、[两色穿越](../risk/jointarms.md)。不需 W |
+| F5 | [无标记的中段穿壳](transit.md)在首次到达以前给 $R^{3-D_2-\epsilon}$ 的实际时间与不同点数下尾，例外质量为伸缩指数小 | W、H，F3、F4 及[上占据](../amplitude/occupation.md)。允许壳外任意删弱 |
+| F6 | [逐点精度 $R^{-3+D_2+\epsilon}$ 的真实屏蔽](screen.md)给完整真端的条件互信息伸缩指数上界。还可只在随机入选小片按片宽上剂量 | W、H，F5、[真实标记路](../../continuity/noisy-path.md)与[分隔表](../smoothing/screen.md)。仅用 W 时，正路上界本身在 $R^{D_2-\epsilon}$ 份真角处仍可保留原量级，精确阈值见文中 (4) |
 
-尚缺未标记的中段穿壳路的占据下尾，以及从增长精度退回有限磁报告的比较。
+未将 F6 的剂量降到格距无关的磁化率单位。W、H 及单盒恢复仍待证明。
