@@ -414,3 +414,25 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X123 | [确定稀疏真角](winding/needle.md)可与整张白表同时用于[预测外壁的高次谐波](winding/porous.md)，保留原有精度幂 | X110、[同号导数正权](winding/polar.md)、[错配预测](witten/mismatch.md) | W、H，间距至少 $c\chi_r^{1/3}$。未给反向下界 |
 | X124 | [三维消矩](entropy/axis.md)在每轴次数均小于固定数的矩为零时，给整表与同协方差高斯的熵界 $C n\lambda^{3+\epsilon}$ | X107、[一侧资料](entropy/shade.md) | W。同一尺度，旧资料满足文中单侧反射与间距条件 |
 | X125 | [稀疏整角表](fold/raw.md)的[一格位移](fold/step.md)与[后验磁根](fold/root.md)给[两枚原格自旋的反演检验](fold/angle.md)。可在同一份基准数据上求导 | X20、X106、[星形覆盖](channel/angle.md) | W。非共形时有宏观分离的两根检出响应。未给响应消失 |
+
+## 全格距选择的几何与等式场
+
+沿 [Ising II 主定理](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/UniqueLimit.lean#L29)区分三步。平面几何给可用于选择的角势，角势斜率接近零时要识别磁极限，等式场的比较负责排除晚期访问不同极限。下表不以 W 作为选择 W 的输入。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X126 | [同高延伸](secant/extension.md)将直臂割线减完整条带率下界到正多边形扣周长的导数和两份非负条件互信息。[双向删角](secant/round.md)给任意平滑时间窗上的幂次余项 | X8、X46、X74、[长平带](modular/shelf.md) | 原格，按实际压强计费。正多边形的末端负部尚未消去 |
+| X127 | [两份零点质量](secant/limit.md)在任何局部有界或按压强归一的根列上相同。若直臂总量已同完整条带率平衡，有限割线的极限差恰为零角原子的负值 | X126、[条带率紧性](modular/selection.md) | 先固定臂长取列，再缩短。总量平衡和原子的消失仍须证明 |
+| X128 | [随局部压强选择开角](selection/transport.md)用同一物理时间窗和固定相对臂长给斜率下界，误差在晚期时间轴上一致小 | X74、[角输运](modular/angle.md)、[幂平均](modular/variation.md) | 该文的平滑压强包络有限。尚未证明割线在长时极限能支付全部条带率 |
+| X129 | [同一物理试验](selection/endpoint.md)在割线下极限非负及共终上界下选到斜率趋零的轨道点。固定平静窗只须比较同场的端点 | X128、[角势正部](modular/top.md)、[访问条件](isolation/passage.md) | 包络及两个上游条件。取得 W 还需取等推出伸缩、同场端点比较、等式族的局部条件 |
+| X130 | [带附加限制的相对配对](relative/README.md)给真实访问的两端比较。解析配对的存在性可用一个有限阶线性系统检验，另有固定两点的充分条件 | X9、[双向降维](isolation/reduction.md)、[加权原函数](isolation/weighted.md)、[Ising 实际配对](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/ActualRelative.lean) | 局部解析坐标、峰估计及驻定方向的配对等依原文。阶数依赖局部函数。未证 XY 实际互易 |
+| X131 | [相邻三次的谱配对](relative/comparison.md)用基场的有限截止滤子给邻场的能量一阶位移矩阵及严格高于一次的二阶泄漏上界 | X45 的[位置割线](isolation/rank.md)、正矩阵测度 | 有定量割线展开。无需邻场谱隙，识别全带分裂时要求带秩不变。未排除多个能级的共同核 |
+
+## 高斯备选与完整面
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X132 | [重配开迹的同步](endpoint/opposite.md)与[有势次序](endpoint/openorder.md)无需局部平方及普通历史。[余圈消去](endpoint/openmixed.md)、[四实色开链](endpoint/openmatrix.md)及[同向跨盒计数](endpoint/openmany.md)给有限时标和跳跃约束 | X92 的[余圈方法](zero/remainder.md)、[固定剂量](separated/stability.md)、[分离标记](endpoint/openrest.md) | 无接触、四磁 Wick 列。后组用某个正的普通历史指数，跳跃计数须共用同一乘积表。未证整条开迹为 Markov 或无跳跃 |
+| X133 | [多帽交叠正性](current/cell.md)及[双面延拓](current/interval.md)给[六面直棱柱](current/cap.md)。取[同向附加窗](current/outer-probe.md)并按最后越界轴移入，得[全部盒外的有号预测](current/outer.md) | [镜合迹](zero/boundary.md)、[内图读数](current/cut.md)、[移入一帽](current/activate.md)、[分离解析图](../ward/flux/chart.md) | 磁高斯列，实际格胞二点平方局部有界，允许平方接触。中心测试非负，无须假定削弱图也是高斯 |
+| X134 | [平面及两平行面](zero/local.md)上的有号预测允许实际二点平方和无界 | [分离矩](zero/pair.md)、[混合核](zero/mixed.md)、[正剂量延拓](zero/continuation.md) | 磁高斯列、任一正普通历史指数和极限二点局部平方可积 |
+| X135 | [两根分开及逐图重选](row/adjust.md)保留真实余图的删点费用。[细线首达表](row/branch.md)排除任意切口直接沿用旧表 | X93、[顺序擦环](row/online.md)、[探针损失](row/drift.md)、[首达表](saddle/dispatch.md) | 未控制正系数重选的费用。完整立方体面的补偿仍开 |

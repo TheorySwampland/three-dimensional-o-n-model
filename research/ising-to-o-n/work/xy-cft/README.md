@@ -58,6 +58,10 @@ $\Lambda_L(r)$ 衡量普通桥命中半径 $r$ 的盒时，命中质量能否由
 
 ## 全格距与竞争单位
 
+[平面选择与等式场 X126–X131](result.md#全格距选择的几何与等式场)沿 Ising II 分成三步。[同高延伸与圆角](secant/round.md)把短臂在极限中的损失精确定位到[零角质量](secant/limit.md)。[自适应开角](selection/transport.md)把压强波动放进开角，得到[单一物理试验](selection/endpoint.md)的选择条件。仍须比较割线与完整条带率、识别取等的伸缩律及平静端点。在等式族上，[相对配对](relative/README.md)允许有限维的连续驻定族，尚需建立原格访问所需的局部坐标和配对。
+
+对[高斯备选 X132–X135](result.md#高斯备选与完整面)，若实际格胞二点的平方局部有界，[整个盒外](current/outer.md)的有号磁预测误差控制盒内非负测试的自由方差。允许预测窗越过多张面。尚未用此估计排除高斯备选。
+
 [条件唯一共形极限](transfer.md)按 Ising II 的量词分类所有正竞争单位。[非零全格距弱极限](normalization.md)已给伸缩律、实解析分离核、单层原格磁迹。结合盒和严格上极限得 **$1/2<\Delta<3/4$** 及二点局部平方收敛。另有[互补高荷端证明](endpoint/strict.md)。另有[原格半径对合](coboundary/bare.md)的两格距充要判据。仅有一个非高斯伸缩协变子列时，[单块微扰](kelvin/one.md)已使全部高荷同号点裂消失，不需原列增长率。
 
 全格距收敛还给[真二荷指数](pole/exponent.md) $2\Delta<D_2<3/2$。严格上界由[独立桥相遇](endpoint/coincidence.md)得到，无需共形或柱曲率。另有[两团独立宽度的四点融合](exact.md)、[单格真二荷正规变化](pole/harmonic.md)和[二荷局部平方](integrated.md)。加共形即有[三荷严格谱隙](endpoint/gap.md)。再加标准柱曲率界可用[前三荷全正边界](crown.md)。在附加条件下还可用[匹配环](third.md)、[正场混合压强](wall.md)或[局限桥同步](endpoint/packet.md)控制三荷。全荷识别另有[中间正场证明](surface/all.md)。唯一性等价于[两个非负荷源的首根逐窗收敛](pole/direct.md)，可用[一份聚点的单侧平方](affine.md)识别。也可只读[一只球内的绝对磁化比](coboundary/zonoid.md)。加[反演比较](pole/inversion.md)等价于全部共形。可合成[单球内的单侧比较](pole/ball.md)、[固定有限点的一次因子](kelvin/marked.md)或[零点计数](zeros.md)。另见[首出与进入](exit/README.md)、[等式场的尺度漂移](isolation/README.md)。只问二点可用[一枚真层预测方差](axis/plane.md)或[无权正和](axis/trace.md)。
