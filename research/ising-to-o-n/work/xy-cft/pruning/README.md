@@ -8,3 +8,5 @@
 * P4 [一端完整的普通桥 (1)–(2)](window.md)只要求在与端窗隔开的厚带上，以真实总质量为单位，极限时间无零原子。这与固定剂量正场检验 U 等价。依赖 P2、P3、[带场一访](../wire/field.md)、[窗内单点](../arm/point.md)、[远处预删](../fractal/protect.md)、[固定剂量等价](../screening/layer.md)和[反向相对下尾](../screening/time.md)。
 
 P2 至 P4 取 W、H。尚未从二者推出 P4 的无零原子。已有[单端正锥下尾](../arm/weakcone.md)在端窗与时间带间留隙时仍有固定误差。
+
+* P5 [稀疏余图的正曲率 (1)–(2)](residual.md)。W、H 下，若 U 失效，则可用至多 $N^\sigma$ 条同号普通腿接入纵场，使一座固定比例的硬盒对该场仍有正曲率，周围体窗磁化却低于 $C a_s N^{-A}$。$\sigma>0$ 可任意小，$A$ 可任意大，几何比例随后固定。余图污染的 $s/N$ 盒数有严格低于二的幂界。反向在 U 下排除所有同类确定余图。依赖[同场插入](../marked/aperture.md)、[硬接线阶乘界](../smoothing/ladder.md)、[一枚活动腿](../report/gate.md)、[单路覆盖数](../aperture/factorial.md)及[逐窗加场](../screening/layer.md)。

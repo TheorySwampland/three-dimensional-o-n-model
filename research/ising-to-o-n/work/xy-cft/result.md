@@ -475,3 +475,18 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X153 | [平静轨道的过去](fixed/past.md)将伸缩识别限于白噪声不在过去闭包的场。[三档半径](fixed/kernel.md)按未来单侧反演，使平静窗的一套试验给每个半径的有限磁读数预算 | X128–129、[直臂接触](modular/contact.md) | 第一项保留非白不动场、端点及访问条件。第二项按该文的平静列、条带费用及强实现。尚缺同一网络上的饱和与取等 |
 | X154 | [两次局部重抽](relative/band.md)把有号分隔接到真实两盒的强核。[方差校准的有限字母更新](relative/step.md)在邻近等式场的访问中给出端点的弱拓扑表示 | X130 的目标、[匹配白化](pressure/matched.md)、[分离核](pressure/kernel.md)、[最低磁层](stress/fusion.md) | 用各实现列的二点上盖、局部重抽及基场的共形和谱条件。此处不能预设 W。仍缺解析坐标和驻定互易 |
 | X155 | [树上两团分离](current/outer-tree.md)给[完整盒外的有号预测](current/outer-local.md)，原格平方可无界。[少读一个外球](current/outer-gap.md)在非单质量时给固定正窗的严格差及首次出盒余图上的响应反转 | X133–134、[逆核分解](../non-gaussianity/branch/short.md)、[正障碍](../large-charge/positiveobstacle.md)、X135 | 磁高斯列，有正普通历史幂且极限单色二点局部平方可积。未把一般体积损失小量传到预先未知的停点行 |
+
+## 单侧前缀与同号磁团的宽度
+
+这里 $a_s=\sqrt{G(se_1)}$ 采用各文的点单位，$\Gamma_s=s^3 b_s$。U 仍是 X118 的自由环固定剂量检验。硬端费用 $M_1$ 见 X136。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X156 | [半盒判据](screening/half.md)把 U 化为中心一根的比较。只在一侧删弱，缺点集的盒覆盖指数严格低于二、点数为 $o(\Gamma_r)$ 时，撤场体窗响应相对硬壳磁化不能趋零 | X111、X115、X136、[实际前缀](erasure/entrance.md)、[首入分布](report/orthant.md) | W、H。用同图撤场二点，缺点可以贴到中心的邻点。未取得下界 |
+| X157 | [首入面](screening/face.md)与[硬壳增长](screening/growth.md)在同一前缀上给贴面覆盖指数小于一、局部稀疏和一整段二进层体窗亏损之和趋零。硬壳响应相对原场余程至多为半径比的 $2-\Delta+\epsilon$ 次幂乘常数 | X156、X111、[入面重拼](erasure/entrance.md) | W、H 且 U 失效的纪录反例。体窗平均小损失尚未传给指定入口那一行 |
+| X158 | [按场压强损失排序](aperture/factorial.md)给同一普通桥触及多座盒的阶乘矩，多档数目按倍率负二次加权可取任意指数矩 | [实色路](arm/vacuum.md)、[串联](../lee/series.md)、[小接线](smoothing/pin.md) | 排序为有限图，覆盖数的幂用 H。两端另取磁单位用 W |
+| X159 | [同号接场后留下的余图](pruning/residual.md)在 U 失效时可同时有正硬端曲率、任意幂小的体窗磁化及覆盖指数小于二的污染。臂数至多是所测倍率的任意小正幂 | X116、X118、X137、X158、[活动腿](report/gate.md) | W、H。U 成立则连同类确定余图也排除。正曲率不能直接换成未删图的响应 |
+| X160 | [单面时间的相对高矩](hitting/plane.md)、[前缀的局部损失](hitting/history.md)及其[阶乘矩](hitting/budget.md)给[停后返回](hitting/return.md)。[变宽的管](hitting/tube.md)使截断后的条件均值有全部逆矩 | X111、X114 的完整管、[余图损失](row/loss.md)、[切开](arm/pause.md) | W，无需 H。给定到达步前缀，时间包括以后的所有返回。没有给首次穿越的下尾 |
+| X161 | [任意弱外根的全阶格差](interior/regular.md)与[逐点时间](interior/visit.md)只付 $M_1(s)^\epsilon$。[逐档单侧下尾](interior/cone.md)及[固定点首达前缀](interior/prefix.md)以相同代价给真实首达前的下尾与单臂全变差逼近 | X111、X114、X116、X136、[全格单臂](amplitude/fresh.md) | W、H。多档下尾有内半径截止，指数不依赖 $\epsilon$。X139 仍要求离端整带 |
+| X162 | [同号磁团逐腿换宽](twoleg/width.md)及[共同镜距](twoleg/height.md)把[双腿插入](twoleg/insert.md)化成同一镜面上的范数比与夹角，允许两团的宽度不同 | X113、X116、X141、[整数背景的大集合](winding/quorum.md) | 逐腿只需 W，插入加 H。还需异宽单位向量内积有下界，且相邻阶有足够差额 |
+| X163 | [夹角与增量](twoleg/angle.md)用差荷行列式沿宽度传递。若各固定阶反射范数的相邻比有联合主幂，则 $\sup_s\Lambda_L(s)<\infty$，从而 U | X162、[角差谐波](smoothing/ladder.md)、[行列式](surface/determinant.md)、X118 | W、H。宽度比只需增至多对数。固定倍率先取极限还没有给该联合主幂 |
