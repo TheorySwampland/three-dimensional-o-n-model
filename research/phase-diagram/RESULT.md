@@ -231,6 +231,21 @@
 | B195 | [扩散子列](work/rootwave/mixture.md)在有质量处对数密度一的层距给每方向高斯混合极限与格轴方差支撑 | B178，B190，B192 |
 | B196 | [刚越过质量](work/rootwave/expense-edge.md)在 $\lambda=\min(\tau,1)$ 给 $g_H(\tau+d)\gtrsim d^2(\lambda+d)/\log^2(8/(\lambda+d))$，固定有质量点小距离时可去对数 | B118，B178，B190 |
 | B197 | [XY 首抵碰撞](work/rootwave/landing.md)给有界密度上定荷能量中点差下界 $c\delta\exp(-C/\sqrt\delta)$ 及化学势压强导数模 | B196，原单元同层接回 |
+| B198 | [被动行和](work/fieldpower/excess.md)的矩与原幂饱和时的两端集中 | B69，B174，B175 |
+| B199 | [被动次数逆向鞅](work/fieldpower/reverse.md)给相对熵耗散式 | B174，B175，B198 |
+| B200 | [逐轴记数](work/fieldpower/wick.md)给被动块两种传输式 | B174，B175，B198 |
+| B201 | [实场传输](work/fieldpower/dual.md)给非零被动场的归一系数平方下界 | B174，B175，B199，B200 |
+| B202 | [给定半径](work/fieldpower/radius.md)的被动权与高热响应事件 | B114，B174，B175，B199–B201 |
+| B203 | [给定配对重采](work/fieldpower/refresh.md)对高响应位置控制重抽后仍保留大值的概率 | A5，B137，B175，B202 |
+| B204 | [两条跨线](work/fieldpower/strand.md)控制两角谐波交叉导数，四分量起适用 | B43，B69，B134，B136，B162，B175 |
+| B205 | [多份活动配对](work/fieldpower/duplicate.md)的后验曲率控制平方磁化的条件方差 | B162，B175，B202，B203 |
+| B206 | [大自环](work/fieldpower/precision.md)把被动次数表的精度延至 $u^{-2+\epsilon}$ | A5，B69，B164，B174，B175，B201，B202 |
+| B207 | [二阶时间式](work/fieldpower/clock.md)给普通半度数协方差在确定方向上的对数幂界 | B162，B202，B206 |
+| B208 | [方向尾界](work/fieldpower/direction.md)加强 B207 的确定向量控制 | B207 |
+| B209 | [迟时大方差](work/fieldpower/late.md)在被动权高值熵小时强制大次数方差方向 | B201，B202，B206，B207 |
+| B210 | [四条短绕路](work/fieldpower/detour.md)压低单点引起的迟时大跳 | A5，B34，B47，B69，B159，B174，B198，B202，B206，B207 |
+| B211 | [普通次数表的大方向](work/fieldpower/quotient.md)在 B209 条件下可删任意 $o(t)$ 个位置 | B207–B210 |
+| B212 | [候选方向族](work/fieldpower/family.md)排除用预定的小族逼近 B211 所需的方向 | B208，B210，B211 |
 
 ## 改动模型和条件记录
 
@@ -430,6 +445,10 @@
 | F98 | [长方柱反例](work/doubling/throat.md)在实际三维 Ising 柱上把场磁化与两条到场路的概率分开 | A19，B5 |
 | F99 | [虚角反射与远相位](work/doubling/phase.md)给 $g_2(0.6453)>0.599$，将 F93 的单轴障碍延至所有 $\beta_*\le b<b'$ 且 $m_*(b')=0$。附[有理数证书](work/doubling/phase.py) | A1，A19，B185，F93 |
 | F100 | [独立叶点筛选](work/resample/filter.md)在三分量允许两侧反向调节小比例温差，低振幅上可以同时比较，若有两个无磁化温度则整表仍有体积代价 | F51，F82，F95 |
+| F101 | [小半径损失](work/contraction/loss.md)在单轴和圆周上按半径权补偿整点删除和非线性缩放 | F94，F100 |
+| F102 | [随机接线或清空](work/contraction/shell.md)在实际单轴表上支付任意大盒的接线，代价为表面阶 | F93，F94，F101 |
+| F103 | [隔开一层的盒](work/contraction/island.md)把保留退火二点时的局部似然下界推进到两温二点比 | B23，B45，F102 |
+| F104 | [同时支付递增测试](work/contraction/wire.md)在单轴 FK 上允许按预定边集随机强制接线 | B153，F102 |
 
 ## 普通自由盒定心
 
@@ -504,6 +523,15 @@
 | G67 | [双圆周外部预测](work/centerstep/horizon.md)用同时钉扎和 G66 的二次迹给普通记录的平均高谱尾 $O(k^{-0.602})$ | G47，G66 |
 | G68 | [最优场增压](work/oneaxis/envelope.md)与任意熵预算的平方预测幂互换，给逐表高谱迹下界 | G38，G47，G56，G66 |
 | G69 | [单层模长记录的相位差](work/oneaxis/reduce.md)足以传递角增压。三张平面还缺最优场增压严格超过 $3/2$ 的幂 | G47，G54–G59，G68 |
+| G70 | [已知分量总荷](work/contraction/adapt.md)后可选余下开边率 | G46 |
+| G71 | [参考态删点比](work/contraction/fringe.md)允许同时保留点和边，给 XY 异态的参考图条件 | G46 |
+| G72 | [单边全纯平方](work/contraction/factor.md)给两类截断的最优常数 | G46，G70，G71 |
+| G73 | [球面边核](work/contraction/mean.md)控制算术与几何平均差及一颗星的配分 | G71，G72 |
+| G74 | [串并图](work/contraction/network.md)给两端几何平均和不通概率比较 | B150，G73 |
+| G75 | [球面卷积](work/contraction/sphere.md)和[紧连通群](work/contraction/group.md)的最佳收缩系数 | G73，G74 |
+| G76 | [单格胞反例](work/contraction/chord.md)排除用一般不通概率代替几何平均 | G74，G75 |
+| G77 | [真实星形删点](work/contraction/star.md)保留邻点的余边可以同时增强，允许任意外界 | G73 |
+| G78 | [保留中心方向](work/contraction/direction.md)在四分量起给逐方向加强 | G77 |
 
 ## 表面压强和两种阈值
 
@@ -536,6 +564,8 @@
 | H25 | [接缝角根的热迹](work/rootwave/laplace.md)给互补荷源增压和真实横向一次矩的共同正测度 | H7，H8，H10，H13–H15 |
 | H26 | [两半荷源移动](work/rootwave/slide.md)给重叠层数离散凸性，单缝 $C=\Sigma/2$ 满足 $e(h C'(h)/2)\le P(2h)$ | B62，B169，B170，H7，H9 |
 | H27 | [相邻两层加高斯噪声](work/response/pairseam.md)给每步后验均值差平方积分 $hM-P$，把最近邻热响应归到零场单层函数，误差为同阶熵率 | B2，B3，H12 |
+| H28 | [相对角根分配](work/contraction/share.md)把角根分到另一端的各个场腿 | B139，B150 |
+| H29 | [穿越响应谱](work/contraction/cross.md)沿定积与定比曲线分别给纵横和差的正混合 | B150 |
 
 ## 尚未闭合的目标
 
