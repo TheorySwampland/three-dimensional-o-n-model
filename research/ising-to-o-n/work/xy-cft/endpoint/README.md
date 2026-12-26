@@ -4,6 +4,7 @@
 
 ## 主结论与短路线
 
+* **[开迹三枚有序标记](openthree.md)**。无接触磁四点 Wick 列上，在[有序两标](../separated/chronology.md)之后，保留三枚实际时间的先后，得到磁二点开链的精确密度。先删一枚被标根闭迹，用[末图两行](../separated/terminal.md)和[二访](../recurrent/clock.md)扣掉同端项，定出中点。再把[另一层的单标记](../recurrent/shared.md)乘到次序差，区分方向。
 * **[两条重配开迹的实际次序](opposite.md)**。在无接触的磁四点 Wick 列上，[同一无向重数的占据](../recurrent/shared.md)已相同。给两层取相反次序，再用[两组指定连接](../separated/multi.md)扣除闭圈首项。接[任意胞宽时间下尾](opentime.md)和[四时与六时交替](../current/time.md)，得到两条开迹在固定盒内的带时标测度相同，位置与时刻在满测集上互逆。无需普通历史幂、局部平方可积或另选小胞列。未排除跳跃。另有[双层四标恒等式](openword.md)，沿任意正历史幂的列可传有号乘积。
 * [跳跃起点的六个面](fullface.md)由[两侧早期反射](twoside.md)、[近对角费用](../../non-gaussianity/passage/jump.md)及[一次跳跃条件律](../../non-gaussianity/passage/shape.md)推出。在平方倒数高斯备选中，从实际格步保留首次触面后，一枚可见跳跃离开以起点为心的立方体时，各面都能最先到达，几乎处处给定盒外终点仍有正概率。平均下界对所有放大倍率一致。
 * [两侧首越同时很早](twoside.md)时，实际普通桥的未归一质量至多为 $C t^2$，只需两处到达时钟的左极限在各自内紧集。用[单跳的近对角费用](../../non-gaussianity/passage/jump.md)和[可见过程](flight.md)，在成对跳跃中只保留跳幅较小一枚的实走限制。于是[早期条件信息](flight.md#条件信息)在固定几何上有一致上界，单次实走补路全在弦的 $\epsilon$ 邻域内的概率降至 $O(\epsilon^2)$。
