@@ -19,6 +19,9 @@
 | A9 | $m=0$ 时[弱场上界](../ising-to-o-n/work/uniform-phase-diagram/ordering/bubble.md)、[平面交换](work/center/exchange.md)及[自由盒扫描](work/center/sequence.md) | A1，A3 |
 | A10 | [半格重采样](work/inequality/half.md)在 $N\ge3$ 保留原记录时可增温 | A1 |
 | A11 | [真实场的开路步数](work/disorder/duration.md)与[有限磁化率的温度导数](work/disorder/slope.md) | A1，A3 |
+| A12 | [长柱各荷首能量](../ising-to-o-n/work/uniform-phase-diagram/cylinder/coefficient.md)、[周期压强修正](work/thermal/casimir.md)和[整盒首根](../ising-to-o-n/work/phase-diagram/first.md) | A1，A7 |
+| A13 | [径向分部](../ising-to-o-n/work/uniform-phase-diagram/arm/radial.md)、[真实场下的中心化压强](../ising-to-o-n/work/walsh/finite/pencil.md)及[混合场供体](../ising-to-o-n/work/xy-threshold/donor.md)用于 XY | 旧稿 |
+| A14 | [各向同性的终点幂](work/anisotropy/combine.md)在 $N\ge3$、$m=0$ 时给 $M(h)\lesssim h^{1/d}$，任意 $d>135/7$ | A9 |
 
 ## 真实格点上的阈值和重入
 
@@ -34,6 +37,15 @@
 | B8 | [连续片段](work/doubling/trail.md)在各键强度不超过 $0.253N$ 时对圈及开路的偏向片段给指数界，应用于单穿圈 | B5，B7 |
 | B9 | [零场压强二阶差](work/pressure/fold.md)在二阶差商有界的发散点给 $S\gtrsim\lvert\Delta\beta\rvert^{-3/4}$，$S$ 为单分量磁化率 | A1，A11 |
 | B10 | [分层温度积分](work/pressure/layer.md)给 $S^{-11/8}\log^{-3/16}(2+S)$ 零扩展属于局部 $W^{1,2}$，允许发散集不连通 | A6，B9 |
+| B11 | [真实负响应](work/pressure/budget.md)区分有序退去和回到可和区。两种重入都强制某段负部积分至少按小场对数增长 | A1，A5，B3，B9 |
+| B12 | [单尺度二阶差](work/pressure/point.md)在 $N\ge5$ 的可和点控制磁化率及二点算子的真实温度导数 | A11，B9，B10，B11 |
+| B13 | [带模长的频带](work/rootwave/orbit.md)在有序紧区间将逐频场导数传到二次幂周期盒的固定前列虚根 | A12，B1 |
+| B14 | [长键移根](work/rootwave/bond.md)给每条充分长键增强时前列根严格移向零，主项是环面双调和差核 | B1，B13 |
+| B15 | [场射线](work/rootwave/window.md)不要求有序，给小动量谱下降和正场相关体积限制 | A5，A6 |
+| B16 | [首根尺度](work/rootwave/scale.md)在周期发散点给 $r_L\lesssim(\log(2+L)/L)^{3/2}$，同时无序时可取小量，XY 可去对数 | A1，A12 |
+| B17 | [固定长宽比](work/doubling/shape.md)在有序点给二次幂横截面、整数长宽比和无限长柱的压强修正 | A7，A12 |
+| B18 | [两面似然](work/doubling/lag.md)以有限横向频率逼近完整似然，分离预测平方与尚无符号的改权协方差 | B6，B17 |
+| B19 | [长时间谱与能量](work/doubling/filter.md)在有序点、二次幂宽度给首球谐副本外谱隙 $(2\pi+o(1))/L$ 及面积时间完整低能重数。仍需最近邻导数的单侧界 | A12，B17 |
 
 ## 改动模型和条件记录
 
@@ -56,13 +68,16 @@
 | D4 | [均匀薄层](work/solid/layer.md)在两种键强的实心盒内实现同类矛盾所需配置，原二点相对损失至多 $R^{-1+o(1)}$ | D1，D3，A8 |
 | D5 | [空边报告](work/solid/vacancy.md)在小固定报告率下给任意报告条件的 Ginibre 比较、真空格条件及稀疏匹配影响界 | D3，D4 |
 | D6 | [全层报告](work/solid/report.md)对真空和有源似然比给伸缩指数例外界，允许自适应揭示 | D4，D5 |
+| D7 | [自由链分组](work/response/color.md)在 XY 两端点间按盒内二点和乘对数分配匹配，保留至大部分终点的自由二点 | A8 |
+| D8 | [键长记录下尾](work/response/radius.md)由多终点 Gram 及真实背景下的压强控制后验磁化，传给比热 | A8，A13，D7 |
+| D9 | [同温小场上界](work/response/planar.md)在 XY 的 $\beta_c$ 给 $M(h)\lesssim h^{1/23+\epsilon}$，某个 $\epsilon>0$ | A8，A13，D8 |
 
 ## 任意零磁化边界
 
 | 编号 | 结果 | 依赖 |
 | --- | --- | --- |
-| E1 | [稀疏输运](work/sampling/sparse.md)以任意点集的相对熵控制整根自旋不等的最少期望数 | A6，A9 |
-| E2 | [迭代选层](work/sampling/surface.md)将内盒熵和固定偏差异常点数压到 $O(R^{2-1/39689})$ | E1 |
+| E1 | [稀疏输运](work/sampling/sparse.md)以任意点集的相对熵控制整根自旋不等的最少期望数 | A6，A9，A14，D9 |
+| E2 | [迭代选层](work/sampling/surface.md)将内盒熵和固定偏差异常点数压到 $O(R^{2-1/1439})$ | E1 |
 | E3 | [长符号臂](work/sampling/cluster.md)控制低于面积阶的稀疏平均，各中心可预选不同轴。仍非固定中心 | E1，E2 |
 | F1 | [单腿配对](work/sign/subspace.md)给实际无无穷开簇方向的线性子空间 | A3 |
 | F2 | [平面投影](work/sign/plane.md)给三、四分量在所列符号条件下的长度序与平方亏量传播 | A1，A2，F1 |
@@ -89,7 +104,7 @@
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$ | B3，B4，B9，B10，C2，C6。XY 另有 D4–D6 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
-| 排除重入 | A1，B3，B6–B8，C4，C6 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
+| $\beta_*=\beta_c$ | B3，B4，B9–B12，C2，C6。XY 另有 D4–D6 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| 排除重入 | A1，B3，B6–B8，B11，B14，B19，C4，C6 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F9 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le11$ 自由盒定心 | A2，G3，G6 | 从半径费用推到角配分，或再降低平面数门槛 |

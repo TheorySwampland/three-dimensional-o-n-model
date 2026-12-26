@@ -2,7 +2,7 @@
 
 研究推导，待复核。三维最近邻单位球面铁磁，固定有限 $N\ge2$，$\beta>0$，$m_*(\beta)=0$。记 $\pi$ 为平移不变零场态。只对这份参考律使用[平移不变态分类](../../input/README.md#哪些温度必须分清)。下文与 $\pi$ 比较的概率完全任意。
 
-假定齐次场下的每点增压满足 $H(t)\le C t^{1+\alpha}$，$0\le t\le1$，其中 $0<\alpha\le1$。所有分量数可用[弱场幂界](../../../ising-to-o-n/work/uniform-phase-diagram/ordering/bubble.md#结论)取 $\alpha=1/125$，XY 可用[同温度比较](../../../ising-to-o-n/work/uniform-phase-diagram/ordering/circle.md#结论)取 $1/33$。$N\ge4$ 时[两项方差差额](../center/deficit.md#给定记录后同一点的两个方差缺口)允许 $\alpha=1/22$。令
+假定齐次场下的每点增压满足 $H(t)\le C t^{1+\alpha}$，$0\le t\le1$，其中 $0<\alpha\le1$。所有分量数可取 $\alpha=1/23$。XY 见[同温度场上界](../response/planar.md)，$N\ge3$ 见[终点幂次](../anisotropy/combine.md)，后者可取任意 $\alpha<7/135$。只使用较早的[弱场幂界](../../../ising-to-o-n/work/uniform-phase-diagram/ordering/bubble.md#结论)时可取 $\alpha=1/125$。令
 $$
        \theta=\frac{\alpha}{1+\alpha},\qquad
        a=\frac{2\theta}{5},\qquad
