@@ -26,7 +26,7 @@
 | --- | --- | --- | --- |
 | F1 | [两荷源](source.md)、[双腿点裂](endpoint/square.md)与[所有同号点裂](drift/collision.md)。未另乘放大因子的碰撞常数共用一份 Lee–Yang 乘积 | G1 | 点裂取 S |
 | F2 | [交换远腿](endpoint/leg.md)使[最高荷有限](endpoint/degree.md)，得到[最高次整除](kelvin/top.md)和[强降阶](kelvin/descent.md) | G7、F1 | S |
-| F3 | [互补正端](endpoint/transfer.md)、[每组抽一环](endpoint/sample.md)、[小块剂量](kelvin/dose.md)与[开迹尾](endpoint/perturb.md)推出[只留一次](kelvin/one.md)。所有 $k\ge2$ 同号碰撞态为零 | F2 | S。无需原列历史幂界 |
+| F3 | [互补正端](endpoint/transfer.md)、[每组抽一环](endpoint/sample.md)、[小块剂量](kelvin/dose.md)、[实色删路](endpoint/finite.md)与[开迹尾](endpoint/perturb.md)推出[只留一次](kelvin/one.md)。所有 $k\ge2$ 同号碰撞态为零 | F2 | S。无需原列历史幂界 |
 | F4 | [复返远腿](drift/recurrence.md)、[两列返回半径](drift/high.md)和[复返转移](endpoint/recurrent.md)将 F3 推广至[任意倍率二不变概率](kelvin/orbit.md)几乎处处的非高斯样本 | G1、G7、F1 至 F3 的点裂及转移论证 | 无需样本伸缩协变 |
 | F5 | [端点磁腿](endpoint/fusion.md)与 F3 冲突，故[严格磁维数](endpoint/strict.md) $1/2<\Delta<3/4$，分片二点局部强 $L^2$ 收敛 | G6、F3 | W |
 | P1 | [两个历史最大值](drift/ratio.md)和[远标后的近标](drift/visits.md)把真二荷缺少幂降化为复返场中非零双腿碰撞，故[$d_R\lesssim R^{-\delta}$](drift/power.md)，$p_+>3/2$ | G3、G4、F4 的有限历史情形、[折叠](../large-charge/foldcharge.md) | 无 |
@@ -37,6 +37,7 @@
 | P6 | [三半以上的频率](slope.md)给每一前缀极限 $E(\lambda-3/2)_+\ge e>0$，原格历史指数超过三半的纪录有正下密度。$\lambda$ 为二进盒增量的不变条件均值 | G4、P3 | 无 |
 | P7 | [普通与二荷纪录互传](winding/record.md)。若 $\limsup\log_R Y_R>0$，有非高斯且二点局部强 $L^2$ 的同一实现列。另一[同列判据](slope.md)使用 $\lambda$ 的离散程度 | G1、P1 的历史比较、P6、[二荷判据](../large-charge/chargecriterion.md) | 两个充分条件任选一个，均未证 |
 | P8 | 由 $p_+>3/2$ 直接得 F5 的严格上界，再用正规变化及 F3 得其余结论 | G6、F3、P1 | W |
+| P9 | [弱外端偶极界](virial/dipole.md)及[停后小集](virial/adaptive.md)使[非高斯与超一次全历史](virial/record.md)在同一批二进尺度有正下密度。可同时取复返场和非高斯原格单层磁迹 | G4 的长短段、[裂腿](pole/split.md) | 无。历史指数为 $1+\eta$，未达 $3/2$ |
 
 P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正密度集合未必相交，不能据此删掉 P7 的条件。
 
@@ -50,5 +51,74 @@ P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正�
 | D2 | [一端真二荷](pole/exponent.md)和[独立宽度的两团](exact.md)。两正腿、两负腿分别在间距 $R$、宽 $r,s$ 的正窗时，原格四点窗平均 $\asymp b_R^2/(d_r d_s)$ | [两尺度反换](endpoint/fusion.md)、[多标矩](endpoint/moment.md)、D1 的裂腿估计 | $r,s,R$ 三个二进近纪录，窗有正内盒，$64\max(r,s)\le R$ |
 | D3 | [二荷指数](pole/exponent.md)存在，$K(x)=\lvert x\rvert^{-2D_2+o(1)}$，$2\Delta<D_2=2\Delta+\alpha\le3/2$。长区间上 $d_R/d_r=(r/R)^{\alpha+o(1)}$ | G6、D1、D2、[一访平方和](../embedding/association/arm-square.md) | W |
 | D4 | [连续场双端](exact.md)在固定正距处，宽度 $u,v$ 独立，四点正窗平均 $\asymp(uv)^\alpha$。上界允许每腿定点 | D2、D3 | W |
+| D5 | [双荷 Gram](pole/gram.md)使[单端四点首项](pole/asymptotic.md)精确存在，$\epsilon^{-\alpha} F(\epsilon A,B)\to\lvert a_1-a_2\rvert^\alpha h(B)$，不假设共形 | D3、D4 | W，另一端保持分离 |
 
 D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数本身不给唯一的融合系数。
+
+## 从格点取条件共形子列
+
+以下 C1 至 C4 不以磁场已经伸缩协变为起点。不同阶的格距抽样须按各判据的量词选取。
+
+| 编号 | 结论与推导 | 上游 | 外加条件 |
+| --- | --- | --- | --- |
+| C1 | [有号平均反演](average.md)。每一 $4m$ 阶前缀平均核反演协变可恢复组成场至 $2m$ 阶的协变。由[前缀选择](prefix.md)可取同一非高斯 C，$1/2<\Delta<3/4$ | G1、G4、F3、[端点频率](endpoint/frequency.md) | 对无界多个 $m$ 有平均反演式 (2)，各阶可选不同前缀和候选维数 |
+| C2 | [指定候选维数](slope.md#与有号反演合用)还能保留原格二点局部强 $L^2$ 和每个 $\sigma<3-2\Delta$ 的历史上界 | C1、P6 | C1 中指定 $d_N=(3-\log_{2^N}X_{2^N})/2$ |
+| C3 | [单枚切向频率](surface/recurrent.md)逐阶恢复伸缩及特殊共形微分式。另可用[角帽与平面迹范数](virial/lattice.md) | G1、G4 | 复返列上的单频小量，或角帽迹范数界 |
+| C4 | [远方副本均值](recurrent/mean.md)逐阶恢复伸缩律。[一枚轴窗的实投影](modular/causal.md)可从轴二点平均及原倍率高阶读数推至共形 | G1、G4 | 相应几何导数下界或实投影检验 |
+| C5 | [嵌套预测](prediction.md)加[分数次生成](fractional.md)。对球内外真磁记录间的预测算子取[绝对值内积](coboundary/polar.md)，任一固定外小球上伸缩导数的反对称部分有界等价于 C | G1 | S，$1<q<2$。尚待证明有界 |
+| C6 | [同步有限层](layer.md)和[短步阈值](virial/threshold.md)给 C5 的分层检验。另有只用至多 $2m$ 阶正向磁矩的[半正定矩阵判据](surface/matrix.md) | G1、C5 的预测构造 | S，$1<q<2$。需层交换小量或矩阵可行性 |
+| C7 | [一枚磁腿双向预测取等](surface/schur.md)给六点及以下共形与[任意阶的单腿 Laurent 展开](surface/orbit.md)。另加[平面预测误差零](surface/plane.md)即得所有阶 | C5 的极分解 | S，$1<q<2$。仅需单轴上有内聚点的半径集检验双向预测 |
+| C8 | 单腿展开传至[实时间管域](mirror/tube.md)、[类空内腿](mirror/spacelike.md)和[逐质量联合延拓](mirror/shell.md)。[类空增长](mirror/growth.md)或[模谱正尾](mirror/hardy.md)可补足共形 | G1、C7 的展开 | S，$1<q<2$。单腿展开及所列附加界之一 |
+| C9 | [复环带](mirror/annulus.md)使 C7 的单腿展开本身足以推出 C。另一前件只要求双锥内两两类空磁词的一次投影仍属该双锥实一次空间 | G1、C7 的展开、C8 的管域 | 展开版需 S，投影版只需相应无接触二点。均取 $1<q<2$ |
+| C10 | [有限射线交替和](surface/gap.md)取半径 $2$ 至 $4$，平面反射自动给指数底数 $\le1/3$，逐阶逐表严格改进即可推出 C | G1、C9 | S，$1<q<2$。严格改进未证 |
+| C11 | [对数尺度高斯平均的单腿延拓](mirror/logarithm.md)直接从复返场给全阶共形，得以逐阶选择平均 | G4、C9 | 二点的平均远端归一极限为正，每阶在正测度实内点表上有指定跨零延拓 |
+
+## 全格距与其他正单位
+
+| 编号 | 结论与推导 | 上游 | 外加条件 |
+| --- | --- | --- | --- |
+| U1 | [直接首根判据](pole/direct.md)。W 等价于每对非负紧支光滑荷源的首个负根的负倒数有全格距极限 | G1、G2、G5、F1 的两荷源 | 无。尚未证明首根收敛 |
+| U2 | [首根反演](pole/inversion.md)等价于 C，可限于[远离极点的一只球](pole/ball.md)。联用 U1 得[唯一共形极限和全部竞争单位分类](transfer.md) | G5、G6、U1 | 反演判据在 S 下。全列结论需首根收敛及反演比较 |
+| U3 | [有限首参数](finite.md)、[固定两色区域](pole/binary.md)、[单一剖面](pole/profile.md)和[有限分离点标记](kelvin/marked.md)缩小测试族。另一[近零非实根计数](zeros.md)允许多格距合测 | G1、G5、F1、U1、U2 的首根识别 | 各自要求表中指定的跨格距比较或根计数 |
+| U4 | [真整层预测](axis/plane.md)中 $2nP_n$ 有极限等价于二点正规变化和纯幂分离核。可用[单对实窗](axis/single.md)或[无权正和](axis/trace.md)检验。[对数下界](axis/lower.md)已得，系数未闭合 | G1、G3、P1 | 二点判据不蕴含高阶唯一性 |
+| U5 | [任意秩等式场可数性](isolation/countable.md)结合聚点连通性给 W | G5、[有噪格胞](exit/noisy.md)、[三维共振](isolation/resonance.md) | 所有聚点共形、有限谱带有限维、短表余量与维数三三点检测 |
+| U6 | [字典序首行下界](isolation/line.md)排除[整球单侧超快预测尾](exit/self.md)作为 U5 的输入。双侧及内点问题未决 | G7 | C，$1<q<2$ |
+
+## 原格转移和热迹
+
+| 编号 | 结论与推导 | 上游 | 外加条件 |
+| --- | --- | --- | --- |
+| L1 | [斜转移](modular/tilt.md)、[轴向锐界](modular/sharp.md)给[完整低能谱锥](modular/vector.md)及[面对角时间版](modular/diagonal.md)。全反射空间上充分低能满足 $\lVert p\rVert\le(1+\eta)E$ | 格点反射正性 | 任意 $\eta>0$，不需标度场 |
+| L2 | [磁楔任意酉的原格半面强实现](action/half.md)，速度常数一。可用自由盒的一份面 | G1、[实磁代数](modular/local.md) | 连续二点双端幂上界，含 G4 复返场和 $1<q<2$ 的 S |
+| L3 | [完整低能带的偶磁夹心](recurrent/pair.md)有额外幂降。[两远腿四点和](recurrent/collision.md)在同一非高斯复返样本上给团径与间距之比趋零时的小量 | P2、L1、F4 | 第二项需相应同列复返条件 |
+| L4 | [单侧磁窗带界](charge/band.md)及[反向缝小能隙](charge/finite.md)。若柱曲率有无界纪录 $T$，在规定磁源上至少 $cT$ 次奇偶等权发生在 $Rm_1\lesssim T^{-1/10}$ | G1、[斜率](charge/slope.md)、[定角越过](charge/fixed.md) | 反设的必要后果，未排除无界纪录 |
+| L5 | [对数荷尾](charge/sparse.md)检验二进平均柱曲率，导向[条带热迹](charge/strip.md)及[角域熵](entropy/mean.md)。另见[周期双消边](winding/read.md) | [柱角矩](charge/mean.md)、有限图反射 | 需相应荷尾或平均界 |
+| L6 | [横向核性](action/rank.md)。整板转移在能量精度 $L$ 上可由 $\exp(C L^{(2+\gamma)/(3+\gamma)})$ 个坐标控制 | [整板拼接](action/width.md)、[平面核](energy/plane.md) | 选定尺度 $n$ 上 $\max_{m\le n}(m/n)^\gamma\Pi_m$ 有界，$m$ 二进，$\Pi_m=\log Z(m,m,m)-p m^3$ 为周期压强余项 |
+| L7 | [实色正交比较](arm/orthogonal.md)和[正场刚度](intersect/stiff.md)给 $\rho(h)\lesssim h^a$、$\mathcal T_R\lesssim R^{1-\delta}$，$a,\delta>0$ | G3、[刚度](../lee/stiffness.md) | 无。仍弱于 H |
+
+## 从删边到应力和 Ward 恒等式
+
+本节 **J** 指[齐次 Poisson 真报告的匹配单环检验](separated/palm.md)。**B** 指[面对角模板](stress/diagonal.md)的四磁腿自旋二读数。
+
+| 编号 | 结论与推导 | 上游 | 外加条件 |
+| --- | --- | --- | --- |
+| T1 | [小洞删边](stress/hole.md)和[接线严格幂](smoothing/pin.md)给 $T(Q_s,\partial Q_R)\lesssim(s/R)^{1/2+\epsilon}$。[两片比较](smoothing/pair.md)给[内域互相一致绝对连续](smoothing/box.md) | [扭转](../os/vector/twist.md)、[删边](../ising-ii/annulus/twist.md) | H |
+| T2 | [原格外幂](smoothing/visible.md)给[真场的离散伸缩展开](separated/spectrum.md)。[偶通道](separated/even.md)扣掉常数后严格高于 $q$ | G7、F3、[双线性展开](smoothing/hankel.md) | S，$1<q<2$，H。固定磁词的偶部 $o(s^q)$ 无需 H |
+| T3 | [局部速度响应](separated/response.md)抽取[非零带迹应力](separated/tensor.md)，对称、分离守恒、有平移 Ward 归一。可换为[每格四值报告](separated/symbol.md) | T2、[单根展开](separated/palm.md) | S，$1<q<2$，H 及 J 或对应四值检验 |
+| T4 | [多槽分离核](stress/trace.md)、[重叠磁窗的单应力 Ward 等式](stress/affine.md)、[可见三阶系数中的唯一性](separated/unique.md)及[严格正自旋二信号](separated/curl.md) | T3 | T3 的前提 |
+| T5 | 共形缺损是[迹的一阶矩](separated/moment.md)。全磁共形等价于[镜像纯迹二点系数](stress/scalar.md) $A=0$ | T3、T4 | T3 的前提。零值未证 |
+| T6 | [稀疏报告](separated/critical.md)只验特殊共形得分的根梯度或[一位符号的条件得分](separated/bit.md)即得共形 | T2 | S，$1<q<2$，H，根平均差 $O(M^{-\rho})$，$\rho>q$ |
+| T7 | [两份真实样本的单环条件](screen/poisson-grid.md)同时给共形及[非零自旋二投影](screen/poisson-stress.md) | T2 的删边比较 | S，$1<q<2$，H 和该文单环检验，区别于 J |
+| T8 | [径向谱带](stress/radial.md)给[六对面对角模板](stress/diagonal.md)的单、双分离极限。若 $B>0$，得单应力 Ward 等式和 $C_T=9\Delta^2/(64\pi^2 B)$ | G1、G7 | C，$1<q<2$。原格模板半径按格步可增长 |
+| T9 | [径向能级数](stress/volume.md)有指数上界。[多应力模板](stress/multiple.md)可各自独立缩宽 | T2 的外幂、T8 | C，$1<q<2$，H。多槽本身只需偶谱有界能带有限维，标准单位仍需 $B>0$ |
+| T10 | [固定格步模板](stress/fixed.md)及[内切口尾](stress/trim.md)给多槽和磁窗 Ward。仅问分离核可用[两侧留白算子界](stress/time.md)替换自由预测和柱曲率 | T1、T8、[单轴比较](stress/axis.md) | W、C、$B>0$、反射检验 (R)。完整版本另需 H 与盒预测 (P) |
+
+## 屏蔽检验的局部输入
+
+| 编号 | 结论与推导 | 上游 | 外加条件 |
+| --- | --- | --- | --- |
+| R1 | [相邻层差](virial/noise.md)受单层加噪后的条件方差控制 | 转移的高斯分解 | 有限截面平稳柱 |
+| R2 | [逐点删减](risk/energy.md)、[报告正负矩](channel/erasure.md)及[两线分色](channel/parity.md)控制真实前缀。[反向分色](risk/opposition.md)给直接迁移正关联的障碍 | 格点磁链、反射和实色展开 | 各自的剂量与几何范围 |
+| R3 | [红外信息界](risk/infrared.md)、[稀疏问询](risk/dilute.md)及[确定二值函数](risk/code.md)将高斯表的平均条件总变差与条件互信息转到稀疏表 | G6、P8、[逐格交换](risk/interchange.md) | W，端与报告区域的互信息增长指数小于 $2-\Delta$ |
+| R4 | [同场镜像重叠](channel/overlap.md)有任意正剂量的指数矩，给[共享报告](entropy/shared.md)的固定精度上界 | G6、P8、[严格尾界](arm/power.md) | W |
+| R5 | [固定门槛](smoothing/threshold.md)及[有限有噪掩膜](smoothing/mask.md)将尺度迭代输入压到一次平均条件总变差 | [单环比较](smoothing/report.md) | H 及相应磁场、测量前提，门槛未证 |
