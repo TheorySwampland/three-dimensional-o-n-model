@@ -1383,6 +1383,8 @@
 | U82 | [有序单荷的远处场](work/determinant/radial.md)及[多点的远距离费用](work/determinant/goldstone.md) | U80–U81、U34、G132、U21 | 同 U81 且最大磁化为正，$\sigma=\rho_\beta$。单荷费用 $\psi_\beta(b)=\lvert b\rvert^{3/2}\psi_\beta(1)$。真实中性固定有限点表 $n_i/L^2\to b_i\ne0$、$x_i/(LT)\to z_i$ 互离，先送 $L$ 再送 $T$。扣单点费用后速度 $L^3/T$ 的好率为 $P_\rho/\sigma+\lVert v-U\rVert_2^2/(2\sigma)$，$U$ 为总 Coulomb 场、$P_\rho$ 为点对交叉能，$v-U$ 无散。未假设原格密度全旋转 |
 | U83 | [合并端球的有序外部费用](work/determinant/wire.md) | U81、U63、I90、U80、XY 有序态 | 同 U82，将互离的半径 $R$ 格球或各自含球的互离连通集内角逐组认同，角值自由。固定各有限集合后作自由耗尽。端团总荷 $q_i$ 中性，分子分母同样合并，则配分比下极限至少 $\exp[-K_\beta(\sum_i\lvert q_i\rvert/2)^2/R]$，$R$ 充分大，常数与球数、距离和荷量无关 |
 | U84 | [端团的局部乘子与辅助荷](work/step/packet.md)及[连续 GG 的轴向多团](work/step/line.md) | U65、R72、U75、U49、U48、G174、G8、L93、G122、L45、L85、U47、U44、M65、U2 | 固定 GG 质量和连续单侧，每表先去格距。固定数目的团心在同轴 $D t_{j,n}e$，$t_{j,n}\to t_j$ 严格递增，各团半径 $O(\sqrt n)$、总绝对荷 $O(n)$。$n,D/\sqrt n\to\infty$，累积荷 $Q_m=0$，逐点定标的负对数为 $\sum_j B(P_j)+h_*D\sum_{j<m}(t_{j+1,n}-t_{j,n})\lvert Q_j\rvert+o(nD)$。团内任意近，保留 Maxwell 及短桥乘子 |
+| U85 | [对数距离的唯一极小圆盘](work/dilution/disk.md)与[谱边的能量和横动量](work/dilution/threshold.md) | U79、U74、U62、U65、U71 | 同 U79，双份极小流有相同抛物圆盘密度及 $u=z\rho/2$，$M(D)-hD\sim\sqrt{8ha/(9\pi)}\Lambda(D)$。一般 $h>0$ 且 $M(T)-hT\sim Kd_T$，$d_T\to\infty$ 正则变化指数 $0\le\gamma<1$。连续荷 $k$ 点距 $D=T\sqrt k$，先送 $k$ 后送 $T$，$s=k^{3/2}d_T$。能量 $D(E-kh)/s$ 和横动量 $\sqrt{T/d_T}\,P/k$ 的速度 $s$ 好率为 $I(y-\lvert q\rvert^2/(2h))+\lvert q\rvert^2/(2h)$，$I(x)=x+\sup_{r>0}\{K(r^\gamma-1)-rx\}$ |
+| U86 | [两相端团横向尺度匹配](work/dilution/pairing.md) | U35、I82–I83、I98、G131、U39、U74、U79、U85、U72、U52 | 升温 XY 取可见宽板等号和实际磁流输入，GG 取正平台。两端单位腿有物理间距和面积增长，极限端团总量 $\pm1$、各自共同紧支及一致面积增长，GG 亦可用两枚真单极。先取内极限再送距离倍率。校准单位后 $h_*=\mu$ 且两侧 $F(s)=A(se_1)-hs$ 在零处渐近相等，任一侧满足 U74 或 U79 即有同一横向好率及光滑紧支实窗压强，未定实际参数映射 |
 
 ## 交接
 
