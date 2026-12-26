@@ -1032,3 +1032,20 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X439 | [小盖与开孔](membrane/curvature.md)给正侧向量的 $E[r_F P_s A]$ 一次展开，余量 $O(s^{1+1/20})$ | X436、X352、[整面后远端](mask/remote.md) | W，正侧磁词有固定时间间距。给单个热测试对一枚磁迹的导数，独立于 X438 的孔外测试论证 |
 | X440 | [带热增量的邻面截断](comparison/weighted.md)使两份预测差之积可截到邻片，误差 $O_\epsilon(sR^{-1+\epsilon})$。[一枚磁迹跨两端](membrane/crossing.md)据此得到 **$C_s^{(1)}(f,g;A)=s\ell(fg,A)+O_\epsilon(s^{2-\Delta-\epsilon})$** | X353、X382、X437–438、[整面加权比较](comparison/cap.md) | W。$f,g$ 为正时距单侧磁词的整面预测。截断式在 $R\ge s^{-\eta}$ 取充分接近一的矩。单差极限对乘积本身线性，仍待消去 |
 | X441 | [法向旋转和 $Q$ 的交换](membrane/boost.md)在正时间光滑体窗上给切向特殊共形的等时作用，留下 $-\ell(fg,x_i a)$ | X436、X440 | W。两份法向差商同时取同一步长，不要求它们各自有导数。仍有单差和传播两项需要处理 |
+
+## 真面局域、共同标签与易轴
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X442 | [远端的一荷项](aperture/principal.md)识别平方根密度和私有报告互信息的首项。[位置可变的真盒读数](aperture/window.md)在一荷单位有磁线性主项及正幂误差，半周偶读数在二荷单位强预紧，极限为局部磁函数 | X410–413、X418、[普通历史](pole/history.md) | 任意磁聚点，盒读数有界，盒径为观测尺度的小量。二荷单位可含中性项 |
+| X443 | [趋向球心的三列位置](aperture/sphere.md)上内外预测的 Cauchy 取等足以推出该聚点的整场共形律。偏心比取 $t_n,2t_n,3t_n$，$t_n\to0$，成比例误差 $o(t_n)$ 已识别二点幂 | X442、X418、[远根](mirror/tube.md)、[尺度平均](mirror/logarithm.md) | 所有球半径。未取得该检验 |
+| X444 | [同一热双面](cofinal/diagonal.md)上的四根法线可同时实现半面及平移。[面片投影局域性](hitting/support.md)给真半面条件投影与磁投影对易，允许有限正则孔 | X370、X397、[局部酉](fixed/entire.md)、[半面](action/half.md) | 后项暂按 W、U。前项用菱形穷竭，未包括任意倾角 |
+| X445 | [正离细缝的平方和](cofinal/slit.md)、[分片逼近](cofinal/piece.md)及[缝端](hitting/end.md)给[任意小网格](cofinal/grid.md)上的磁乘子强星逼近。可在同一范数球内取有限个互离片 | X397、X444、[穿带挖孔](transmission/notch.md) | W、U，有界有限矩形并允许正余量。尚未扩至全部物理算子 |
+| X446 | [漏一片远半面](screening/omit.md)及[漏任意小的固定远矩形](screening/tile.md)时，两片条件独立重抽相对真律反向一致绝对连续 | X397、X444、X445、[线外读数](action/line.md) | W、U，正则分区。重抽仍给定该矩形，只在检验时漏读。无关于矩形趋空的一致模 |
+| X447 | 给定余面，真律相对条件积的密度零区恰为[共同离散标签](armmotion/label.md)不等之处。余面加[一份上半壳](armmotion/hemisphere.md)可恢复标签，[固定高度的算子提升](hitting/lift.md)保持该等式 | X397、X444、[磁楔对偶](modular/duality.md) | W、U，半面与远方窗。标签平凡尚未证明 |
+| X448 | [磁条件期望的对角投影公式](armmotion/pinching.md)对有隙方窗物理读数成立。联合态对磁压缩态的相对熵至多标签熵。磁空间投影在物理空间上属于全局磁代数的中心 | X320、X447、X397 | W、U。熵界需另一侧读数与投影对易。缺长条上次线性熵界或等效上盖 |
+| X449 | [接线 Ising 有效耦合的逐边导数](density/edge.md)、[固定振幅窄缝](clock/seam.md)与[两端交比](clock/neutral.md)给原振幅律下两色同图的额外幂。[绕行代价](density/witness.md)逼出同图四臂 | X367–368 的 H、[阻断事件](density/obstruction.md) | 导数为有限图结果。两色估计区分未接线和全正振幅律 |
+| X450 | [允许自选的同图曲线](clock/contour.md)与[交叠内胞的联合重采](clock/union.md)可分别控制异号冲突和跨色统一 | X449 的符号图背景、[异号分离](entropy/conflict.md) | 仍缺同一真实振幅下覆盖整个切面且允许重采的低代价几何 |
+| X451 | [高阶增序响应](surplus/moment.md)、[强轴远处起伏](surplus/spread.md)给[自然剂量自发磁化](surplus/strong.md)及指数 $\Delta/(3-D_2)$ | X398–400、[混合一荷核](pulse/alltime.md) | W。自由穷竭后再从正侧撤去一次场 |
+| X452 | [所有半径的易轴](surplus/full.md)给 $\lambda\Gamma_s\asymp1$ 时 $m_+(\lambda)\asymp\sqrt{g_s}$ 及混合正场的弱轴质量、行和与压强。[截断盒增压](surplus/bulk.md)误差为逆边长阶 | X364–368、X451 的原格论证、[齐次场](surplus/record.md) | 无 W。$g_s$ 为一荷轴向二点，$\Gamma_s=s^3b_s$ |
+| X453 | [二荷磁化取等](surplus/equal.md)识别有序场的归一偶磁矩。[纯二次场轴](surplus/edge.md)上磁聚点决定正侧的归一自发磁化及局部联合律，自由态给两侧等权混合 | X452、X451 的增序、[一轴](operator/axis.md) | 正二次剂量至多可数个间断点例外。W 下无例外 |

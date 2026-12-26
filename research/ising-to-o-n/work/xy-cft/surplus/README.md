@@ -20,5 +20,12 @@
 | S14 | [含一次场的四腿转向](branch.md)。S13 条件和一荷单盒均值上界下，$U/b_s$ 由任一同号二点 $\langle z_x z_y\rangle/g_s$ 的 $1-1/p$ 次幂控制，要求距离与 $s$ 同阶 | 无 W。S10 的双份迹、S13、[合格壳三点](../../embedding/association/harmonic-bridge.md) |
 | S15 | [二荷纪录的混合场压强](record.md)。二荷历史落差有界的全部半径，可得 S10 及双剂量趋零时两种磁化一致趋零的相对估计 | 无 W。S13–14、[全部一次场纪录](../operator/uniform.md)、[分盒熵测试](../pulse/entropy.md)、[振幅](../amplitude/patch.md)及[锥稳定性](../../continuity/cone-source.md) |
 | S16 | [强轴自发磁化](order.md)。任意正二次场有 $m_+(\lambda)>0$。若 $G_0(x)\gtrsim (1+\lVert x\rVert)^{-p}$，则 $m_+(\lambda)\gtrsim\lambda^{p/(4-2p)}$ 于小场。另在 W 下 $m_+(1/(s^2g_s))\gtrsim a_s$ | 无 W 的部分用[三半下界](../axis/strict.md)、[实锥](../../continuity/cone-source.md)和有限图行列式。另一个剂量下界用[正规变化](../normalization.md) |
+| S17 | [振幅增序下的高阶响应](moment.md)。根处纵腿与任意固定偶数枚普通窗腿的协方差可按二枚腿的响应计费，只损任意小幂。带额外一枚二荷时另付磁化的相对对数 | W、S10、[混合一荷核](../pulse/alltime.md)、[补奇偶](../pulse/tilt.md)及[振幅格条件](../amplitude/patch.md) |
+| S18 | [强轴二点远处起伏](spread.md)。若归一二荷行和有界，远盒平均的强轴协方差随半径比的负幂下降，幂次严格超过 $2\Delta$ | W、S10、S16–17、[双份内积](../erasure/maximum.md)、[盒熵](../pulse/entropy.md)及[合格壳三点](../../embedding/association/harmonic-bridge.md) |
+| S19 | [自然剂量的强轴自发磁化](strong.md)。$\lambda\Gamma_s\asymp1$ 时 $m_+(\lambda)\asymp a_s$，自发磁化指数为 $\Delta/(3-D_2)$ | W、S10、S16–18。先取自由穷竭再让正一次场趋零，未假定二次场轴处压强可微 |
+| S20 | [全部半径的易轴尺度](full.md)。无 W，$\lambda\Gamma_s\asymp1$ 使 $m_+(\lambda)\asymp a_s$。$h/H_s+\lambda\Gamma_s\asymp1$ 时弱轴质量 $\asymp1/s$、横核行和 $\asymp s^3g_s$、二荷 $\asymp b_s$、单位点压强 $\asymp s^{-3}$ | [全尺度单位](../operator/field.md)、S15–19 的全尺度代换、[短时下尾](../screening/collar.md)及[单路改权](../pulse/alltime.md) |
+| S21 | [零场聚点内在的混合压强](bulk.md)。截断盒的归一增压误差按逆边长下降。正一次场下，两场的局部联合律及压强偏导也由同一零场律决定 | 无 W。S20、[全尺度联合场](../operator/field.md)、[外表密度](../operator/bulk.md)和[全正壳压强](../screening/wall.md) |
+| S22 | [二荷磁化的取等](equal.md)。两组有序齐次混合场下若二荷磁化只差 $o(b_s)$，则全部归一偶磁矩之差趋零。若一荷也取等，奇、偶次数均可用 | 无 W。S17、S20–21、[反号降阶](../pole/lower.md)、[逐点权](../row.md)和[一轴振幅](../operator/axis.md) |
+| S23 | [纯二次场轴的右导数](edge.md)。零场聚点决定正侧的归一自发磁化及局部联合律，只可能在右导数关于二次场的至多可数间断处例外。零一次场自由态给两侧等权混合。W 下所有正剂量的极限振幅均存在 | S18–22、[点单位正规变化](../pole/harmonic.md)仅用于 W 后的精确幂 |
 
 S1 至 S10 的推导没有使用标准柱曲率或固定剂量正场检验。S11 与 S12 使用了这两项由 W 推出的结论。S2 不直接涉及横向二阶矩长度，也没有把有限场上界传到全正边界。S5、S6 中的磁化指数用 $2\Delta$ 表示，避免与本页的正场参数 $q$ 混用。

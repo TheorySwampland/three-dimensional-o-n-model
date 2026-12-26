@@ -24,6 +24,9 @@
 | Ht18 | [指定小球内的模板](relocate.md)。支在 $B_{rh}(x+ha)$ 的固定有限磁表，以 $O(h^{-d}r^{-d-k})$ 的振幅恢复 $x$ 点的真角流与应力。球外条件预测及双热隙算子误差均为 $O(h^{k+1})$，对 $0<r\le1$ 一致 | Ht15、Ht16、[带迹应力](../separated/sensor-ward.md)、[板算子展开](../pairsector/slab.md) |
 | Ht19 | [局域量子插入的一阶逼近](margin.md)。给定面圈真角，内片对远端全角的条件总变差随半径比趋零。$\mathcal K_{\rm loc}$ 中与磁空间正交的部分恰为整面平方质量的稀有尾 | W、U、[穿带已知真角的分隔](../transmission/notch.md)、[真面孔](../separated/aperture.md)、[压缩生成的空间](../modular/reset.md) |
 | Ht20 | [两片条件振幅](product.md)。给定其余整面角，两个远片相对条件边缘积的密度平方根可用固定有限个有界张量逼近。若边缘积相对原律一致绝对连续，则 $\mathcal K_{\rm loc}=j\mathcal H$ | Ht19、[矩形包含](../modular/duality.md)。后一项反向检验未证 |
+| Ht21 | [投影保持面片局域性](support.md)。有界面片、有限孔的补集及矩形环上，$P_{\rm f}$ 后可在略放大的原面上读取。半面真角的条件投影与 $P_{\rm mag}$ 对易，允许挖去半径正则的有限孔。固定真盒在给定长方体角后补远端的预测增益至多 $R^{-\Delta+\epsilon}$ | Ht19、[量子对易](../modular/duality.md)、[真端信息](../transmission/notch.md)、[双白环](../mask/buffer.md) |
+| Ht22 | [贯入方孔的端缝](end.md)。方孔外的有界磁乘子可由四个互离矩形内的磁乘子在磁空间上作强星逼近，每个矩形在与指定小孔分开的半面内 | Ht21、[细缝](../cofinal/slit.md)、[联合角读数](../cofinal/piece.md)。未证明在物理空间上等于指定提升 |
+| Ht23 | [同一半面内的欧氏读数](lift.md)。有界真空零读数支在固定空间半面内时，其欧氏板算子和伴随均消去整个 $\mathcal K_{\rm loc}$。共同标签的任意固定高度半壳因此实现相应热夹投影 | [原格谱锥](../../ward/flux/cone.md)、[真实量子块](../energy/band.md)。后项另用 [A14](../armmotion/hemisphere.md) 和 [A15](../armmotion/pinching.md) |
 
 [完整窗的无零原子检验](../pruning/window.md)仍须控制整条普通桥在指定分隔带上的短时间。[按首次损失停止](../twoleg/clock.md)已有另一份候选证明。Ht5 控制的是给定前缀的均值，计入所有后来的返回。即使到达带的内侧才停，Ht3 仍成立，故不能直接逐层作为首次穿越的成功率相乘。
 

@@ -26,3 +26,7 @@
 | C20 | [真压强前缀](prefix.md)按齐次磁化受控档之间的空档计价，每档只损线性倍率。有界间距即给全部柱曲率与周期压强 | [全尺度单根命中](../twoleg/complete.md)、[吸收路](../operator/absorb.md)、[长短柱比较](../operator/cylinder.md)、[电流四阶正性](../../continuity/cumulant.md) |
 | C21 | **[全尺度压强上界](bound.md)** $\sup_n\Pi_n<\infty$、真压强前缀线性、每个双侧几何权有界及 $\limsup M^0(t)<\infty$ | [命中纪录的修正](../aperture/drift.md)、[两头首入](../aperture/interval.md)、[齐次场](../aperture/history.md)、C20、C1–4。亦可用[只检验真二荷磁化率](../column/history.md#只检验真二荷磁化率)或[全体近纪录](../operator/uniform.md)。均不要求 W |
 | C22 | [全体整数荷及单原子](charge.md)有 $nE_n(q)\asymp-\log\Pr(W=q)\asymp q^{3/2}$ 至 $q=n^2$，更大荷进入 $nq(1+\log(q/n^2))$ 量级。特别 $H(n;n,n)\asymp\Pi_n\asymp1$ | C21、[周期分段](../../continuity/charge-frequency.md)、[标准柱一荷](../../lee/series.md)、[截面平铺](../../large-charge/packing.md)。允许自由或周期侧壁 |
+| C23 | [同一张热双面的四根法线](diagonal.md)同时实现全部轴向和面对角磁楔及平移的强酉与模谱乘积。空间取对角菱形自由边，时间周期 | C21、[任意聚点的局部酉](../fixed/entire.md)、[横向 Gram 与半面](../action/half.md)。尚无一般倾角 |
+| C24 | [给定余面后的细缝](slit.md)相对固定正距空缺 $G$，任一族两两正离细缝的条件总变差极限平方可和，故除可数位置外 $G^c$ 磁读数可再去缝 | [穿带挖孔](../transmission/notch.md)、[两片条件振幅](../hitting/product.md)、[稀疏漏面](../separated/aperture.md)。要求 W、U，只测经典面角 |
+| C25 | [分离面片与无穷缝](piece.md)将任意联合角函数的物理压缩以分片磁乘子有限和在同一范数球强星逼近。C24 对单个磁向量可延伸至无穷缝 | C21、C23、C24、[投影局域性](../hitting/support.md)、[直接核分解](../action/direct.md)。要求 W、U，缝与缺口保持正距 |
+| C26 | **[磁角乘子的任意小网格](grid.md)** 在正余量内，任意有界有限矩形并上的磁乘子可由互离小片的磁乘子积有限和在同一范数球内于 $\mathcal K_0$ 强星逼近 | C24、C25、[补缝端点](../hitting/end.md)、[小盒对远端](../hitting/support.md)。要求 W、U，暂未涵盖一般量子算子 |
