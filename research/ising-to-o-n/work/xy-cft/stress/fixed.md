@@ -1,6 +1,6 @@
 # 固定一圈应力的单轴检验
 
-**条件定理，研究推导待复核。** 在三维最近邻零场自由 XY 的 $\beta_\chi$，取[共形磁场输入](diagonal.md)沿全格距成立，$1/2<\Delta<1$，$B>0$。采用标准柱曲率上界。设下述两个格点检验 (P)、(R) 对一圈模板的两个立方分量成立。则[固定一圈模板](../../ising-iii/transfer.md#固定模板)与[六对格点的缓慢缩宽模板](diagonal.md#原格点实现)有同一套分离核，包括任意多个应力和任意阶位置差商，且两个正定标常数唯一。后续[磁窗估计](average.md)给单应力重叠测试的附加条件。
+**条件定理，研究推导待复核。** 在三维最近邻零场自由 XY 的 $\beta_\chi$，取[共形磁场输入](diagonal.md)沿全格距成立，$1/2<\Delta<1$，$B>0$。采用标准柱曲率上界。设下述两个格点检验 (P)、(R) 对一圈模板的两个立方分量成立。则[固定一圈模板](../../ising-iii/transfer.md#固定模板)与[六对格点的缓慢缩宽模板](diagonal.md#原格点实现)有同一套分离核，包括任意多个应力和任意阶位置差商，且两个正定标常数唯一。[小洞和逐层恢复](trim.md#只保留原先两个固定模板检验)在同一前提下也给单应力重叠磁窗与完整 Ward 等式。
 
 与 [Ising III 的双镜路线](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/fc38d2fad590a89f2e4e4d115aeaa85914555057/research/stress-tensor-lean/output/StressTensor/Route/Basic.lean)相比，此处只用一个普通平面反射，不需双折叠单项式逐项定号。(P)、(R) 尚未在 XY 证明。全格距输入保证同一个格点测量在任意固定物理距离重新标尺后仍可比较。
 
