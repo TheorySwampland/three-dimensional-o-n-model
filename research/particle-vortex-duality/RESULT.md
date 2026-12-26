@@ -1072,9 +1072,22 @@
 
 | 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
 | --- | --- | --- | --- |
+| U1 | [复标量单极指数的大荷展开](work/determinant/index.md) | L45、L133 | 去掉完整 Maxwell 因子，通量 $2\pi m$ 的复高斯单极指数在 $m\ge0$ 有严格凸实延拓。$m>0$ 时 $\Delta_m/m^{3/2}$ 严格递减，$\Delta_m=\alpha m^{3/2}+\beta m^{1/2}-\gamma m^{-1/2}+O(m^{-3/2})$，其中 $\alpha=\eta(3/2)/(4\pi)$，$\eta$ 为 Dirichlet eta 函数 |
+| U2 | [随荷增长的格点闭桥](work/determinant/bridge.md) | U1、L42、L44–L45 | 无限格单荷 $m\ne0$ 的长度 $l$ 根点和在全部偶数 $l\ge2$ 满足 $\lvert A_l[m]-\Delta_m\rvert\le C\lvert m\rvert^{3/2}l^{-\sigma}$，某个绝对 $\sigma>0$。逐点定标常数 $b[m]/\lvert m\rvert^{3/2}$ 在大荷极限趋于由回路面积矩给出的绝对收敛级数值 |
+| U3 | [宏观点表的细层行列式](work/determinant/local.md) | L42、L72、L80、L125、D9、P23 的点荷设置 | 固定有限个 $O(L^2)$ 整数荷，总荷零，间距大于 $8\rho L$。紧支确定面满足指定衰减，在各 $3\rho L$ 内球精确为本点 Coulomb 面。第 $j$ 层行列式对数差减孤立单荷对角和的误差至多 $CL^3\psi(\rho/a_j)$，$\psi(u)=(1+\log(1+u))^K/(1+u)$。$a_h\le\rho$ 时原点平均的细层和减同模参考点对之半也有此界，取 $j=h$ |
+| U4 | [单极软钉常数与格点回路](work/determinant/point.md) | U2–U3、L42、L45、L72、L125、G24、G76 | 以 $a_h$ 为单位，$s=5^{N-h}$。孤立荷细层对角和与 $\sum_{l\le s^2}A_l[m]/l$ 之差至多 $C\lvert m\rvert^{3/2}$，对荷、层及分块原点一致。故前者为 $\Delta_m\log s+b[m]+O(\lvert m\rvert^{3/2})$，面积阶大荷时余项可能与体积同阶 |
+| U5 | [完整无质量行列式的几何项](work/determinant/field.md) | U1–U4、L42、L44–L45、L72、G24 | 无限格确定 Coulomb 面，固定中性表 $z_i/L\to x_i$ 互异、$n_i/L^2\to b_i\ne0$，格距和 $1/L$ 任意同时趋零。完整无质量行列式对数减参考点对之半，除以 $L^3$ 后趋于 $\sqrt{4\pi}\alpha[P(V)-\tfrac12\sum_iP(V_i^\circ)]$。$P$ 是线性 Coulomb 场三半次积分的有限部分，此处未对给定散度极小化 |
+| U6 | [任意分块原点的孤立单极定标](work/determinant/pin.md) | U2–U4、L44–L45、L72、L125、G76、D9 | 改用指定树规范，$S(m;s,\omega)=\Delta_m\log s+b[m]+\kappa_s\lvert m\rvert^{3/2}+o(\lvert m\rvert^{3/2})$ 对 $s,\omega$ 一致，$\kappa_s$ 有有限极限。点距至少 $cL$、各荷 $O(L^2)$、紧支确定面满足 $\lVert D^*F\rVert_\infty\le C\epsilon^3/L$ 时，$L\to\infty$ 和 $a_h\to0$ 任意联合极限下细层行列式按上述三项逐点相加，误差 $o(L^3)$，无需原点平均 |
+| U7 | [有窗积分的逐站对数比较](work/step/density.md) | L73、D23、GG 质量积分公式 | 实作用满足统一强凸、指数 Hessian 尾及零点梯度界。在共同内球把外标签置零后，若梯度差至多 $\delta$，则中心站的对数积分密度差至多 $C\ell^C(\delta+e^{-cR}+e^{-cP^2})$，与总体积无关。允许各站先作固定旋转及局部缩窗 |
+| U8 | [面积阶点荷的逐层局部作用](work/step/field.md) | U3、U6、L72–L73、L80、L90、L125、L127、G45 | GG 有界实质量，有限个 $O(L^2)$ 中性点荷，$O(L)$ 盒内紧支，确定面有指定平方反比界且 $\lVert D^*F\rVert_\infty\le C\epsilon^3/L$。正常行作局部扣零，内核用确定联络的标量核，扩大后例外站至多 $CL^3\ell_j^C$。线性项的面系数可取 $\lVert v_j\rVert_\infty\le Ca_j^2/g_j$、$\lVert v_j\rVert_2\le CL^{3/2}$，远尾不另乘荷数 |
+| U9 | [带荷辅助积分的一步比较](work/step/charge.md) | U7–U8、L72–L73、L80、L125、D23、G45、G51 | 同 U8，父标量和归一真空曲率在带余量盒内至多 $C\ell_j^p$，$4\le p\le7$，零心子窗半径 $\ell_j^b$，$p<b<8$。辅助积分带荷与无荷的负对数差扣父层作用差及复标量行列式后，绝对误差至多 $CL^3\ell_j^C g_j^{1/2}\le C'L^3g_j^{1/3}$。允许 $L$ 超过 $g_j^{-1}$ 的任意固定幂 |
+| U10 | [含任意真空周期的整环面一步](work/step/period.md) | U8–U9、L72、L84、L127、D12、G30、G37、G108 | 棋盘复制的紧支点表，保留三向绕数和谐和面，父层满足 U9 的局部界。采用同一套分块的整环面行列式，U9 的误差上界把 $L^3$ 换为物理总体积 $\mathsf V$，适用于零及非零真空周期和最细层行比较 |
+| U11 | [停止层外区真磁通与原局部作用](work/step/terminal.md) | U3、U6–U10、G30、G45、G51、G108、G120、G180、L73、L86、D12、D19、D22–D23 | 近点取孤立 Coulomb 面，内球半径 $\sigma L$ 满足指定下界，真空小场如 U9。含裸 Maxwell 常数的停止层带荷作用分为逐点内球自能、外区真实总面下的原折叠作用及内区作用。$P$ 份复制先 $L\to\infty$ 再 $h\to\infty$，或 $a_h^{-1}=L^{o(1)}$ 且 $h\to\infty$，误差 $o(PL^3)$。参考点对消去内球自能，内区交叉项仍须保留。同模荷内球对齐后若错位至多 $Ca_h$，共用真空数据时可作标量旋转使内区读数差为 $o(L^3)$ |
 | U12 | [指定三个整数周期的高层窗口](work/localcost/atom.md) | G180、G108–G109、G44、G50、G99、L74、D22、D39 | 齐次无荷 GG 实质量在紧段，先给定三向周期 $K=k$，$B=k/R^2$。对任意 $M,D>0$ 重选锐窗，充分高 $h$、$N>h$ 及每层充分大容许环面上，$\lvert B\rvert\le D a_h^{-3/2}\ell_h^6$ 时高层成功且终点标量至多 $\ell_h^2$、真粗面偏离均值至多 $C_*\ell_h^{11/2}$ 的条件概率至少 $\exp(-C_M R^3a_h^M)$ |
 | U13 | [终点周期积分的磁密度代价](work/localcost/period.md) | U12、G40、G99、G110、G120、D22、D24、D39、D45 | 同 U12，固定充分高 $h$ 后，终点物理边长 $P$ 沿任意 $P/a_h\in\mathbb N$ 趋于无穷，$B=k/P^2$。规定宽窗下的单位体积对数积分至多 $\pi_h-A(t,B)+C_Ma_h^M+o_{P;h}(1)$，对全部 $k$ 一致。U12 密度范围内加宽一单位系数的窄窗有相同绝对精度的下界，共同见证边长可用原窄窗及两倍密度范围 |
 | U14 | [大密度 Maxwell 余项及磁源斜率](work/localcost/growth.md) | G110、G99、G139、G67、G57 | 齐次 GG 先热力学再连续，$t\ge t_0$。令 $C=e^2/(4\pi^2)$，$J_t(B)=A(t,B)-\lvert B\rvert^2/(2C)$。有 $0\le J_t(B)\le K(\lvert B\rvert+\lvert B\rvert^{3/2})$，且任意 $H\in\partial_B A(t,B)$ 满足 $\lvert H-B/C\rvert\le K(1+\sqrt{\lvert B\rvert})$。无需可微性或小源三次律 |
+| U15 | [大荷局部带权正历史下界](work/failure/lower.md) | U8–U9、G30、G40、G51、G108、L72–L73、L80、L86、L125 | 同 U8，每层取充分大共同容许环面。裸配分比带指定实源，提出确定 Maxwell 自能及细层行列式后，至少为保留终点作用差和源的无荷正边缘积分乘 $\exp(-CL^3g_h^{1/3})$。终点内盒取 $6\le p<7$ 的标量和主面界，允许对终点与保留数据附加任意非负权。读取原带荷真面时另补确定源项 |
+| U16 | [复制大荷表的高层真实积分](work/failure/upper.md) | U8、U10–U12、U15、L74、L80、L84、L125、G44、G108–G109、G180、D22、D25 | U10 的整环面复制及 U15 的两类实源，保持三向周期，允许空胞、反射、反号和平移。用整环面平方项及细层行列式作同一减除，真实配分与停止层 $\ell_h^6$ 窗内同一折叠积分比的单位体积对数差至多 $Cg_h^{1/3}$，对胞数一致。单表局部下界仍用 U15 |
 
 ## 交接
 
