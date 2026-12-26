@@ -4,7 +4,7 @@
 
 ## 两处平坦的嵌入
 
-取一份共形磁场 $P$，无接触，$1/2<\Delta<3/4$，$\alpha=3/2-\Delta$。取[无孔球面](dome.md#球面上的位置窗)中的半径 $H$ 及两张立体坐标 $x,y$，过渡为 $y=H^2x/|x|^2$。可使其在 $\mathbb R^4$ 中光滑等距嵌入，且两处平坦图的中央在仿射三平面内。具体取光滑非减 $\theta:\mathbb R\to[0,\pi]$，在 $[-\log2,\log2]$ 外取两端值，中间严格递增，$\theta(t)+\theta(-t)=\pi$。令
+取一份共形磁场 $P$，无接触，$1/2<\Delta<1$，$\alpha=3/2-\Delta$。取[无孔球面](dome.md#球面上的位置窗)中的半径 $H$ 及两张立体坐标 $x,y$，过渡为 $y=H^2x/|x|^2$。可使其在 $\mathbb R^4$ 中光滑等距嵌入，且两处平坦图的中央在仿射三平面内。具体取光滑非减 $\theta:\mathbb R\to[0,\pi]$，在 $[-\log2,\log2]$ 外取两端值，中间严格递增，$\theta(t)+\theta(-t)=\pi$。令
 $$
        b'(t)=\tfrac12(1-\cos\theta(t)),\qquad
        b(-\infty)=0,\qquad A(r)=\exp(-2b(\log(r/H))).
