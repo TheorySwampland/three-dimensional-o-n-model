@@ -102,3 +102,4 @@
 ## 普通桥的一次命中
 
 * [低阶时间到命中](budget-hit.md)用[双弱端低阶矩](../wire/low.md)、[子盒上占据](../wire/pair.md)与[远删保护](../fractal/protect.md)。W、H 下，若最大细盒时间的均值在一访单位下优于 $K^{1-\tau}$，$\tau=3-D_2$，则[命中到时间](../fractal/diagonal.md)的倍率可取常数。一个充分条件是把双弱端低阶矩推至某个 $p<1/\tau$，尚未达到。
+* [一枚时间标记两臂的共同命中](twin.md)用[换端的前段权比较](../report/route.md)、[小接线](../smoothing/pin.md)、[单点同时访问](../../switch/visit/bridge.md)及两层球面递推。H 下命中半径比 $\rho$ 的同一盒付 $\rho^{4\gamma}$，$\gamma>1/2$。W 下保留标记的 $b_d$ 及两原端各自的一荷尺度。双弱端只保留一荷响应之积。
