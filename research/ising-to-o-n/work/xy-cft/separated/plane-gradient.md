@@ -37,3 +37,23 @@ $$
 对 $L^2$ 输入可先截断，按同一估计闭合角导数，或用原层有限点换元直接微分。取 $p\ge\max(2,s/(2-s))$，以 (1) 及 Hölder 得 (2) 首行。若 $|G|\le1$，则 $0\le V\le1$，取 $p=\max(2,\log(2R))$ 有 $\|V\|_{p/(p-1)}\le(EV)^{1-1/p}\le C/R$。这给第二行。
 
 特别在宽 $w$、长 $R$ 的缝上，若[给定面上余部的角 Poincaré 常数](../smoothing/slit.md#遮去狭缝)为 $o_{\Pr}(\sqrt{R/w}/\log(2R))$，则可在任意有界远半空间探针的预测中去掉此缝。若用一次范数的条件 Poincaré 比较，只需其常数为 $o_{\Pr}((R/w)^{1/4})$。对照 Ising 的[小块赔率比较](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/Narrow/Power.lean#L22)及[平面窄缝撤去](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/Transfer/Retreat.lean#L20)，这里尚缺相应的条件比较，直接用 (2) 不能替代任意固定外角的交比上界。
+
+## 增长到整块面片
+
+在 (2) 的首行还可取 $|I|\le C_0R^2$ 并使右边成为 $o(1)\|G\|_2$。具体地，
+$$
+       \boxed{\quad
+        \|\,\|\Gamma_I\|_{\rm op}\,\|_p=o(R)
+          \quad(1\le p<\infty),\qquad
+        \|\,|\nabla_I u|_{\ell^2}\,\|_s=o(1)\|G\|_2
+          \quad(1\le s<2).
+       \quad}                                                       \tag{3}
+$$
+对所有预定形状一致。把条件协方差按切向距离 $m$ 分开。近部算子范数至多 $C m^2$，远部由[下一整层的平方和 (1)](../smoothing/square.md#整张平面)有
+$$
+   E\|\Gamma_I^{\rm far}\|_{\rm HS}^2\le C_0 R^2
+      \sum_{|j|>m}E\|\operatorname{Cov}(Y_0,Y_j\mid X)\|_{\rm HS}^2 .
+$$
+这里 $Y_0$ 为邻层切向原点的自旋。级数尾趋零，先令 $R$ 发散再放开 $m$ 可得二阶小量。用 (1) 的任意固定高阶矩插值即得首式，仍以一步条件方差的期望为 $O(1/R)$ 得次式。
+
+即使没有速率，这也允许探针移到切向不同位置。若 $\|G\|_2\le1$，在 $I$ 上任取 $X$ 可测的单位欧氏向量试探，所得导数在 $L^s$ 趋零。对逐格有界而欧氏长度可以很大的角速度，另有[单点绝对导数](neighbor.md)，可直接在 $o(R^{1+\epsilon/2})$ 个角上求和。
