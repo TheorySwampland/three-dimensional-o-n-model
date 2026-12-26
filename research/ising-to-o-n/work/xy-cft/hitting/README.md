@@ -28,6 +28,7 @@
 | Ht22 | [贯入方孔的端缝](end.md)。方孔外的有界磁乘子可由四个互离矩形内的磁乘子在磁空间上作强星逼近，每个矩形在与指定小孔分开的半面内 | Ht21、[细缝](../cofinal/slit.md)、[联合角读数](../cofinal/piece.md)。未证明在物理空间上等于指定提升 |
 | Ht23 | [同一半面内的欧氏读数](lift.md)。有界真空零读数支在固定空间半面内时，其欧氏板算子和伴随均消去整个 $\mathcal K_{\rm loc}$。共同标签的任意固定高度半壳因此实现相应热夹投影 | [原格谱锥](../../ward/flux/cone.md)、[真实量子块](../energy/band.md)。后项另用 [A14](../armmotion/hemisphere.md) 和 [A15](../armmotion/pinching.md) |
 | Ht24 | [漏孔整面与正负两块](gap.md)。对漏掉任一固定开孔的时间零整面，联合读取其正负两侧各一只有正时间间隙的有界真盒，真空概率趋零的事件对两端局域物理态仍趋零。单侧时有强消失 | Ht23、[两孔条件乘积](../armmotion/product.md)、[任一小盒循环](../cofinal/generate.md)、[反向绝对连续](../entropy/reverse.md)。逐磁聚点适用，未覆盖触面竖壁 |
+| Ht25 | [边带相位抵消](collar.md)。非平凡对角对称在任意正余量 $\eta$ 内的局部实现必弱趋零，与宽 $O(\eta)$ 边带的量子读数配对至多 $O(\sqrt{\eta\log(e/\eta)})$。精确收圈若有非零交织即排除该对称 | 伸缩不动的磁聚点、[紧对角群](../comparison/symmetry.md)、[局部实现](../screening/local.md)、[正伸缩群](../cofinal/dilate.md)、[平面量子最大相关](../../ising-ii/maximal.md)。未证明能取非零极限 |
 
 [完整窗的无零原子检验](../pruning/window.md)仍须控制整条普通桥在指定分隔带上的短时间。[按首次损失停止](../twoleg/clock.md)已有另一份候选证明。Ht5 控制的是给定前缀的均值，计入所有后来的返回。即使到达带的内侧才停，Ht3 仍成立，故不能直接逐层作为首次穿越的成功率相乘。
 
