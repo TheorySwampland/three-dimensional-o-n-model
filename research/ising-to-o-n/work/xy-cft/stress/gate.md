@@ -51,7 +51,7 @@ $$
                          m_n(Z_n)\longrightarrow0 .                 \tag{4}
 $$
 令 $s=\lfloor 2n/(3A)\rfloor$，故 $As<n<2As$。记 $\pi$ 为 $Q_{4As}$ 的完整自由盒律。取 $\ell=\lfloor\lambda n\rfloor$，$\lambda$ 足够小，使 $4\ell<s/4$，且 $\ell$ 包含整个支撑。$U_s$ 是真角壳，定义有号密度
-$
+$$
           f(U_s)=E_\pi[Z_n\mid U_s]\,
                          \frac{d\pi_{U_s}}{d(\mathbb Q_s)_{U_s}} .
 $$
