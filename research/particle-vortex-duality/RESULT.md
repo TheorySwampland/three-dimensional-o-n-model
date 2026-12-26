@@ -414,7 +414,7 @@
 | G71 | [局部质量导数的频带迹](work/gauge/response.md) | G67、G58、G57、G48、G42、G27、G30–G31、D11 | 齐次质量增量 $c/r^2$，$r\downarrow0$。对非负光滑紧支质量方向，归一互补场二点的负导数夹入光滑紧频乘子后，与布朗回路算子之差的迹范数在 $c$ 正紧段上积分趋零，未给逐个 $c$ 的迹范数收敛 |
 | G72 | [有界局部质量变化的全空间二点算子](work/gauge/absorb.md) | G71、G67、G58、G33、G38、G30–G31、G44、D11 | 重标坐标中 $p$ 支在固定盒，$0<\gamma\le c+p\le C$。互补场协方差除以 $e^2r$ 后按算子范数一致趋于相应回路二次型。允许任意振荡，$c$ 收敛及 $p$ 弱星收敛时也按算子范数收敛 |
 | G73 | [正背景下热源与磁通源的混合展开](work/gauge/mixed.md) | G70–G72、G48、G58、G57、G27、G30、D11 | 同 G72。纯热对数归一常数误差 $o(1)$，改权后磁通或互补物质场的对数矩误差 $o(e^2r)$，含固定阶混合导数，分别用热源 $L^\infty$ 和流源 $L^2$ 的算子范数。固定 Schwartz 旋度窗的 $2n\ge4$ 流项另有 $(e^2r)^n$ 阶回路系数 |
-| G74 | [穿过任意外荷的真面小盒](work/guard/plate.md) | L54、L73–L74、L44–L45、D24，减去确定场另用 L72 | 原 GG，非负有界质量增量，固定物理盒内总变差有界的中性荷表。反射配分满足文中 $\Lambda_N+C/r$ 界时，半径 $s$ 的归一真面测试扣去 Coulomb 场后有对数矩上界 $C\lambda^2+C\lvert\lambda\rvert(1+\sqrt{s\Lambda_N})$。无条件仅取 $\Lambda_N=C(1+N)$ |
+| G74 | [穿过任意外荷的真面小盒](work/guard/plate.md) | L54、L73–L74、L80、L44–L45、D24，减去确定场另用 L72 | 原 GG，实紧质量段，固定物理盒内总变差有界的中性荷表。反射配分满足文中 $\Lambda_N+C/r$ 界时，半径 $s$ 的归一真面测试扣去 Coulomb 场后有对数矩上界 $C\lambda^2+C\lvert\lambda\rvert(1+\sqrt{s\Lambda_N})$。由 L80及高层的负质量延拓可取 $\Lambda_N=C$，真实守卫可先固定高度 |
 
 ## D 反项与连续极限
 
@@ -554,6 +554,9 @@
 | L78 | [多个磁通值的首次命中](work/lattice/hitting.md)与[单个水平磁通的局时](work/lattice/occupation.md) | L77、L75、L64–L65、L70 | 同 L77。$k\ge2$ 时指定点命中概率为零，固定时间内白化小球的命中首项只对真空给出。$k=1$ 时有联合连续局时，固定点有任意实指数矩，给定初值后路径和局时短时联合趋于布朗运动及其局时 |
 | L79 | [指定磁通值的相互作用与能量](work/lattice/delta.md) | L75–L76、L78，静态质量另用 L62 | 单枚磁通的 $d_x=\delta(Z-x)$ 有无穷小型界。固定整数荷和 $x$，$\sigma=c_e^2\lVert\nabla f\rVert_2^2$，$\lambda\to+\infty$ 时 $H-\lambda d_x$ 谱底为 $-\lambda^2/(2\sigma)+o(\lambda^2)$，正端点板由局时指数给出。$k\ge2$ 时真空点值在原能量型域上无有界型延拓 |
 | L80 | [单极曲率的局部比较](work/convex/patching.md)、[可变停止层](work/convex/surface.md)、[细管平移](work/convex/strip.md)、[单面分解](work/convex/split.md)与[固定物理盒中的两面估计](work/convex/upper.md) | L72–L74、D24、G44–G45、G50–G51、L45 | 同 L73 的原 GG、固定盒和有界非负质量增量。扣完整 Coulomb 能后 $H_q\asymp\exp(-\mathcal D(q))$，即使点在合并中也一致。并给减去确定联络的真实局部守卫。未由比较单独给出极限唯一性 |
+| L81 | [配平点小体积与水平跃变](work/lattice/endpoint.md)及[逐站有界质量的实源估计](work/guard/source.md) | L54、L61、L73–L74、L80、G74、G27、G44 | 所述原 GG 周期近似和带荷条件律，荷可合并，热场与磁通的 $p$ 阶矩根由 $C\sqrt p$ 乘 $L^1$ 与 $L^{3,1}$ 测试范数和控制，允许再作固定实源改权。一般不能降到 $L^3$ |
+| L82 | [齐次点单极、磁通与热场的联合分离极限](work/current/puncture.md) | L2、L45、L54、L80、G27、G59、G74、I4 的插值 | 实紧质量段，逐层单侧真空。按单点自能与逐荷指数定标，共同再抽，固定互异整数荷位置，全部重叠热和磁通源的整函数、接触、Ward、两类反射及分离点解析核。异号二点含正指数 $1/r$ 的奇性，无普通分布延拓 |
+| L83 | [有隙基线的点单极算子和时间零跃变](work/lattice/monopole.md) | L80–L81、L54–L55、L61、G74 | 同列分离点词反射空间。两侧保留正时间时有稠定可闭的换荷算子，无穷远整数荷和水平磁通跃变。未在时间零给单极算子的普通定义 |
 
 ## P 两侧比较
 
