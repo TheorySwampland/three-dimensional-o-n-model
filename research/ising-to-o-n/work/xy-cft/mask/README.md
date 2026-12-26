@@ -28,5 +28,9 @@
 | Ma22 | [固定稀疏闭面的四项得分差](strong.md)在同一真场上有 $L^p$ 界 $C_{p,a}k^{-a}$，允许端集与面间隙按幂次缩小 | W、U、Ma16、Ma21、[薄壳的四项差](../membrane/shell.md)、[单档投影](../membrane/germ.md)。同一基点，无需沿运动参数作平均 |
 | Ma23 | [多个完整闭面间的得分差](interaction.md)扣除各单面后有强 $L^p$ 极限，界为 $C_{p,\epsilon} b^{-\epsilon}$。中间面自身投到远域的项分开保留 | W、U、Ma16、Ma19、Ma21–22、[薄壁估计](../membrane/area.md)。面数固定，$b$ 为最小面距 |
 | Ma24 | [任意有限张平面紧片的联合法向得分](patch.md)在全部联合芽上的 $L^p$ 范数至多 $C_{p,\epsilon}\sqrt n\,s^{-\epsilon}$。任意紧子片投影相容 | W、U、Ma21 的夹面方法、[两面法向变分](../membrane/form.md)、[整面反射](cantor.md#取交)。$n$ 为层数，$s$ 为最小层距 |
+| Ma25 | [每对贴面磁窗的条件协方差](entry.md)在一阶中至多为 $C R^{-2}(1+\log R)^C$，允许给定整面后再选有界系数 | W、H、Ma7。连续整面另用 U。未给逐背景的统一算子界 |
+| Ma26 | [双白环的真盒条件相关](buffer.md)给任意两枚局部读数 $R^{-q+\epsilon}$，均可使用共同的固定个真角长方体；加上真盖后对全部远端任意快降 | W、U、[有硬角的四倍环](../paths/height.md)、[匹配根矩](../witten/lattice.md)、[普通桥的条件比较](../separated/aperture.md)。按实际样本取平均 |
+| Ma27 | [整面及外片上的镜奇投影](remote.md)允许中面无限，离开半径 $P$ 的真表在一阶中给严格超过一的距离幂 | W、U、Ma24–26、[中带和真角盖](../comparison/cap.md)。角投影前先对额外噪声积分 |
+| Ma28 | [无限中面与两张紧片](middle.md)有投影相容的联合法向得分 $T$，$\|T\|_{1+\eta}\le C_\epsilon s^{-\epsilon}$。半径 $P$ 的有框报告得分向目标芽的投影误差至多 $C_\epsilon s^{1/2-\epsilon}P^{-\delta}$ | W、U、Ma24、Ma27、[薄壳四项差](../membrane/shell.md)。$\eta>0$ 可依赖 $\epsilon$，未给整面版本的二阶上界 |
 
 Ma9 的[交错配对 (7)](frame.md#同一个反对称核)仍须给出 $o(N)$。Ma12 能压低两侧同时经过一个孔的条件协方差。将它用于[阶梯推进 (5)](../membrane/front.md#条件预测的交错一次差)时，还要处理得分增量乘一侧条件变化的项。单凭一侧增益，尚未证明第一轮的有号求和消失。

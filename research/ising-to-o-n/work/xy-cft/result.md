@@ -926,3 +926,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X378 | [共同增益下的私有噪声](relative/noise.md)使两份报告的高次差在大盒中自动收缩。原格复制可用大盒的判别距离同时控制小盒 | X308、[偶磁词的跨边](../os/cluster.md) | 仍须对实际格距取得指定的低阶或有限盒门槛 |
 | X379 | [一只周期盒的匹配](multiplication/period.md)可由[正磁窗负矩](multiplication/bessel.md)换成固定网格及截断。[两端同时变权](multiplication/mixture.md)直接给秩至多 $\exp(Cm^3)$、误差 $Ce^{-c\sqrt m}$ 的两远真盒二阶预测 | X370、X45、[有界报告桥](multiplication/compact.md)、[磁场芽与径向带](multiplication/germ.md) | 需原文的周期小量。共形时得 $\log\dim E_D([0,L])\le C(1+L^6)$。可替换普通匹配和径向有限带，仍须处理平坦外微分和三点检测 |
 | X380 | [两种同号主幂的实倾斜](multiplication/threshold.md)从下极限的曲率给宽窗及尾部检验 | X198 的磁窗定义、[全格距伸缩](normalization.md) | W。在尚未使用 H 的步骤区分上、下极限 |
+
+## 两面之间只剩单个磁迹的端点差
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X381 | [远端镜奇投影](mask/remote.md)和[无限中面上的得分](mask/middle.md)延拓任意有限中片的投影。两个端片在 $\pm s$ 的单位盒内时，得分的 $1+\eta$ 阶范数至多 $C_\epsilon s^{-\epsilon}$ | X350、X352–353、[真带扩展](comparison/cap.md#已给中带) | W。$\eta>0$ 可依赖 $\epsilon$。完整中面的二阶界仍缺 |
+| X382 | [双板保留单板基线](membrane/double.md)使所有偶阶 $C_s^{(n)}$ 有 $O_\epsilon(s^{n(1-\Delta)+1/2-\epsilon})$，二阶为 $o(s)$ | X351–353、[邻面读盖](comparison/cap.md)、[整层投影](membrane/limit.md) | W，外来词离面有正距离。逐级扩框后只在起始小框使用反对称。等时磁迹可以相互重叠 |
+| X383 | [三板分胞的整组预测](membrane/tile.md)及[同胞和异胞的拆分](comparison/single.md)给 $C_{2s}^{(1)}=O_\epsilon(s^{1-3\Delta/5-\epsilon})$ | X382、X352、[夹层裁剪](membrane/slab.md) | W。同胞项用整体反号及真盒协方差，异胞项公平二分后整组计费。严格超过 $1/2$，不足以除以 $s$ |
+| X384 | [三枚磁迹的混合交换子](membrane/triple.md)给 $C_{2s}^{(3)}=O_\epsilon(s^{3-13\Delta/5-\epsilon})$，故对正间距外来磁词，**每个 $n\ge2$ 的端点差均为 $o(s)$** | X351、X382–383 | W，$\Delta<3/4$。未得单个端点差为 $o(s)$，亦未由交换关系消去 X341 的生成元 |
