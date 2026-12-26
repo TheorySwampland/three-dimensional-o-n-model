@@ -55,7 +55,7 @@ $$
 下文的一撇、两撇均指在 $s=1$ 的普通导数。则
 $$
  \boxed{\begin{aligned}
-        ES&=\sum_x w_x U_x^2,\
+        ES&=\sum_x w_x U_x^2,\\
         4A&=\operatorname{Cov}(S,B)+
                    \sum_x w_x[(U'_x)^2-U_x U''_x].
    \end{aligned}}                                                \tag{3}
