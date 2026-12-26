@@ -1,8 +1,10 @@
 # 三维自由 XY 的唯一性与共形性
 
+[结果与依赖清单](result.md)按上游结论、推导入口和外加条件排列。
+
 固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**全格距唯一性、无条件共形和无条件应力构造仍待证明。**
 
-**无条件的原格估计。** [真二荷幂降](drift/power.md)给 $\sqrt{K(Re_1)}\lesssim R^{-\delta} X_R/R^3$，其中 $X_R$ 是普通二点盒和，$\delta>0$。由此 $\limsup \log_R X_R>3/2$，且[每个前缀](drift/record.md)都有平方泡图的幂次下界和二点局部强 $L^2$ 收敛所需的纪录。尚须把这些纪录和非高斯性放到同一列。另见[全反射空间的低能轴向谱锥](modular/sharp.md)。
+**无条件的原格估计。** [真二荷幂降](drift/power.md)给 $\sqrt{K(Re_1)}\lesssim R^{-\delta} X_R/R^3$，其中 $X_R$ 是普通二点盒和，$\delta>0$。[全阶 Wick 误差](kelvin/tree.md)使每条非高斯实现列都满足 $X_R\gtrsim R^{3/2+\sigma}$。另有[每个前缀的完整增长纪录](drift/record.md)，足够使二点局部强 $L^2$ 收敛。尚须[同列选择](slope.md)。另见[全反射空间的低能谱锥](modular/vector.md)。
 
 ## 先取条件共形场
 
@@ -14,7 +16,7 @@
 
 [条件唯一共形极限](transfer.md)按 Ising II 的量词分类所有正竞争单位。[非零全格距弱极限](normalization.md)已给伸缩律、实解析分离核、单层原格磁迹。结合盒和严格上极限得 **$1/2<\Delta<3/4$** 及二点局部平方收敛。另有[互补高荷端证明](endpoint/strict.md)。仅有一个非高斯伸缩协变子列时，[单块微扰](kelvin/one.md)已使全部高荷同号点裂消失，不需原列增长率。
 
-唯一性等价于[两个非负荷源的首根逐窗收敛](pole/direct.md)。加[反演比较](pole/inversion.md)等价于全部共形。可合成[单球内的单侧比较](pole/ball.md)、[固定有限点的一次因子](kelvin/marked.md)或[零点计数](zeros.md)。另见[首出与进入](exit/README.md)、[等式场的尺度漂移](isolation/README.md)。只问二点可用[一枚真层预测方差](axis/plane.md)或[无权正和](axis/trace.md)。
+全格距收敛还给[真二荷指数](pole/exponent.md) $2\Delta<D_2\le3/2$ 及[两团独立宽度的四点融合](exact.md)。唯一性等价于[两个非负荷源的首根逐窗收敛](pole/direct.md)。加[反演比较](pole/inversion.md)等价于全部共形。可合成[单球内的单侧比较](pole/ball.md)、[固定有限点的一次因子](kelvin/marked.md)或[零点计数](zeros.md)。另见[首出与进入](exit/README.md)、[等式场的尺度漂移](isolation/README.md)。只问二点可用[一枚真层预测方差](axis/plane.md)或[无权正和](axis/trace.md)。
 
 ## 格点缺口与模板
 
