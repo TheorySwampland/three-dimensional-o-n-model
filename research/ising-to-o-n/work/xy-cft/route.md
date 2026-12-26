@@ -22,6 +22,8 @@ flowchart TD
     S -. "第一轮得分的有号配对" .-> C["C"]
     S -. "三扇区上构造原函数" .-> C
     J -. "两种实际前缀的双根衰减" .-> C
+    J -. "质量形式的一次项有界或两项强交换" .-> R["消去整锥的模谱偏移"]
+    R --> C
     J --> T["格距、单位与共形目标全部满足"]
     C --> T
 ~~~
@@ -40,6 +42,14 @@ flowchart TD
 
 * 一旦 W 成立，[全列推论](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Result.lean#L23)给所有确定性正标量单位下的非零子列分类、伸缩律及非高斯重构。[碰撞定理](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Collision/Result.lean#L18)又给 $1/2<\Delta<3/4$。纯幂单位的绝对振幅仍可受慢变因子影响。
 * 若能直接跨格距比较，[局部首零点](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Result.lean#L19)已给 W 的充要条件。[单球反演检验](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Ball/Result.lean#L50)可同时给出两个目标。两格距须能独立送到零。
+
+## 只用极限场的另一条路线
+
+在 W 下，[外楔交的正半径](modular/pencil.md)给出与质量有关的闭二次形式。以半径对数的 Fourier 频率 $\tau$ 表示，它是
+$$
+        A_\tau[w]=\tau^2\|w\|^2+\tau B[w]+C[w]\ge0 .
+$$
+本节的 $C$ 只是常数项。[两个充分条件](modulus/criterion.md)分别能推出全阶磁矩共形。其一是 $\lvert B[w]\rvert\le K\|w\|^2$，其二是 $B,C$ 有符合[共同域约定](modulus/gamma.md)的强交换自伴实现。目前只有 $\lvert B[w]\rvert\le 2\|w\|\sqrt{C[w]}$ 和[保持形状的形式交换](modular/shape.md)。这条路线不经过正场比较。
 
 ## 正场比较的同一困难
 

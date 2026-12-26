@@ -502,3 +502,18 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X168 | [两个互斥稀疏集](operator/selection.md)保留两色磁窗，白表精度省严格幂。[全图无标号簇](operator/divide.md)的恢复阈值为 $vN^3\sqrt{G(Ne_1)}\to\infty$。[局部开闭](operator/cluster.md)可替换真实后验协方差的两端 | X167、[六点交换](pole/gram.md)、[截断簇数](risk/truncated.md)、[穿越体积](erasure/thin.md) | W、H。阈值必要性只用 W。无标号分区须包括所读点在全图的连接 |
 | X169 | [同档高水平外似然](clock/level.md)足以给多源传播所需的跨层超额估计，严重度 $n$ 时每层只开至多 $n/\log^B n$ 个孔 | X147–148 | W、U。同一高水平在多层同时超标的频次与成团相关都待控 |
 | X170 | [单边提升](sampling/lift.md)在改变分格时与边界交换，仍只用固定条边。[同一末点](sampling/path.md)把共形归到一条有序路径的条件核变差权。[单步](sampling/edge.md)有任意预定多项式空间衰减 | X149、[平稳计划](paths/height.md)、[多区域估计](exit/many.md) | 提升为有限核恒等式。共形应用用 W、U，路径总权某个 $p>1$ 阶的多项式界未证 |
+
+## 从质量算子和光面能量到共形性
+
+以下以 $\mathfrak B,\mathfrak C$ 表[正半径算子笔](modular/pencil.md)的线性项和常数项。它们在原文记作 $B,C$，与四点应力系数、共形目标分开。下列推导在 W 下进行，无需先有 U。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X171 | [外楔交的解析嵌入](atlas/causal.md)在正半径上有[二步虚移式](atlas/pencil.md)。[一次项](modular/shape.md)保持标准化的光面能量分布 | X89、[光面测度](action/moment.md)、[精确速度](action/speed.md)、[闭算子笔](modular/pencil.md) | W。只给形式交换。一次磁空间可能在零半径有投影 |
+| X172 | [贴边质量窗](atlas/edge.md)及其[全部形状](atlas/limit.md)测到[整锥模谱偏移](atlas/cone.md)。[逐频下界](atlas/lower.md)给非共形时每个质量频率上至少 $c/(1+\lvert\tau\rvert)$ 的缺损 | X171、[质量高频](coboundary/mellin.md)、[整锥分解](modular/cone.md) | W。真实内截锥与外楔交的极限未必相同 |
+| X173 | [圆周能量](atlas/detector.md)与[角能量及模谱的联合律](atlas/spectrum.md)给每个形状事件的详细平衡。[双磁腿](coboundary/atom.md)可在能量形式的对偶上定位 | X171–172、[光面贴近](action/contact.md)、[模漂移](modular/drift.md) | W。前项在外楔交极限的标准部分上，双腿定位未给 Hilbert 空间本征向量 |
+| X174 | [混合交换子](action/diagonal.md)及[有限光面段](modular/segment.md)给[单点场的向量性](atlas/vector.md)。加[二进压强均值](modular/density.md)后，零半径标签空间有限维且只含零质量 | [单点高斯场](modular/weyl.md)、[几何模作用](action/pair.md)、[原格压强](entropy/mean.md) | 前项可用无接触纯幂二点与该文磁网假设。后项用 W 与压强前缀均值界，H 足以给此界 |
+| X175 | [带频率权的逼近](modulus/approximation.md)用一次向量的零半径投影及 $\mathfrak B$ 上盖整锥缺损。[Gamma 商](modulus/gamma.md)和[实边谱隙](modulus/gap.md)给强交换时偏移与一次项的谱关系 | X171–174 | 逼近只用 W。谱隙论证还需强交换及一次无零径漏失。下文另行处理零径 |
+| X176 | [单点高斯空间上的漂移](modulus/dilation.md)只伸缩横坐标。[正半径上的强极限](modulus/sum.md)使各标签的伸缩谱相加。零径有正质量分量时，$\mathfrak B/2$ 必有覆盖实轴的绝对连续谱 | X171、X174 的高斯场、[倒置振子](modular/oscillator.md) | 漂移用 W。后两项还需[算子核心条件](modulus/sum.md#附加的算子条件)，未假定整个理论都由高斯场生成 |
+| X177 | [远置的楔算子](modulus/spectator.md)把正半径紧段上保持质量形式，提升为与质量全局强交换 | X171、[横向聚簇](modular/fiber.md)、[质量的有限传播](modular/pencil.md) | W，限于该文规定的保真空及光面变量的楔自同构 |
+| X178 | [两个充分条件](modulus/criterion.md)分别推出全阶共形。其一为 $\mathfrak B$ 在 Hilbert 范数中有界，其二为 $\mathfrak B,\mathfrak C$ 有满足共同域约定的强交换自伴实现 | X175–177 | W。无需压强界、正场检验或谱隙。两项均未从 W 得到 |
