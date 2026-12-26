@@ -489,6 +489,7 @@
 | G104 | [大点荷扣除 Coulomb 能的自由能](work/bound/macroscopic.md)与[三向恒源平台的稀释读法](work/bound/dilute.md) | D45、G84、L108、L84、L93、G87、L40 | 固定 GG 层，有限中性表荷量除以 $L^2$、位置除以 $L$ 后趋于 $f$，允许合点。扣除完整格 Coulomb 能后，负对数配分比除以 $L^3$ 趋于文中的无散变分值 $\mathscr A(f)$。$\mathscr A(\alpha f)/\alpha$ 在 $\alpha\downarrow0$ 时趋于按恒源平台支撑函数计的最小运输费用 |
 | G105 | [面对角化学势与点源率](work/bound/oblique.md)及[短于荷量平方根的高阶差分](work/bound/dipole.md) | G104、D2、G84、D42、G86–G87、G59、L2、L39、L108 | 同 G104，$b\to\infty$。面对角方向 $w$ 上 $n/\sqrt b\to\infty$ 时，反荷对补偿后负对数除以 $bn$ 趋于平台支撑函数 $\sigma(w)$。$n/\sqrt b\to0$ 时，任意固定非零格向量上 $k\ge1$ 阶差分表的负对数除以 $(bn^k)^{3/(k+2)}$ 有严格正有限极限 |
 | G106 | [同荷两种间隔消去点核](work/bound/core.md) | G104、G99、G84、G87 | 固定物理电荷，取物理自由能共同收敛子列。先在各层以同一 $b_L\sim L^2$ 比较物理间隔 $LT,LT_0$ 的反荷对。所得单位体积费用再除以 $T$，去格距与 $T\to\infty$ 在全部方向可交换，当且仅当各层恒源零集按 Hausdorff 距离趋于极限压强的零集 |
+| G107 | [连续单极的谱底给物理恒源起压](work/current/fugacity.md) | G99、G87、M62、M63、M65、L84–L85、L102、D39、L54 | 原 GG 任一逐层单侧的共同连续列。若 $H>\inf_{b\ge1} m_b/b$，则 $\liminf_N G_N(t_N,H e_0)>0$。故物理压强聚点的零区半宽夹在定层物理宽度上极限与连续大荷单位质量之间 |
 
 ## D 反项与连续极限
 
