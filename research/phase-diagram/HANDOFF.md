@@ -6,13 +6,15 @@
 
 ## 首先接续的全分量问题
 
-优先看[两个有限周期分支](work/response/alternative.md)。若阈值间遇到可和点，周期 $C R^2$、增压 $R^{-2}$ 的无权积分有 $3/16$ 倍对数下界，与[有序退去](work/response/offset.md)是同一个检验。仅在全段发散的另一种情形需要较大周期，已可取 $R^{39}$，积分有 $R^{1/8}$ 下界。下一步宜利用实际壳上的空间分离与热响应，控制这个有号积分。
+[四倍周期两端检验](work/thresholdshell/period.md)已把有序退去和从发散到可和的两项缩到 $4R$ 周期。[同一增压带](work/thresholdshell/common.md)包括正测度的无磁化发散点，但有序紧区间也强迫增长，不能在这条检验上对全部区间要求对数上界。
+
+若要保留 $R^{-1}$ 的长键系数并在全段发散时逐半径取下界，读[两个有限周期分支](work/response/alternative.md)。若阈值间遇到可和点，周期 $C R^2$、增压 $R^{-2}$ 的无权积分有 $3/16$ 倍对数下界，与[有序退去](work/response/offset.md)是同一个检验。仅在全段发散的另一种情形需要较大周期，[隔离壳](work/thresholdshell/guard.md)已可取 $R^{20}$，积分有 $R^{1/8}$ 下界。下一步宜利用实际壳上的空间分离与热响应，控制这个有号积分。
 
 [有限周期检验](work/response/finite.md)把长短键、增压反函数及有号积分全放在同一张周期图上，边长取 $R$ 的固定大幂。阈值差检验取 $u=(L/R)^3$，有序退去检验为避开零模改取 $u=1/R$。允许两盒位移平均时，[有限零模估计](work/response/offset.md)让有序退去保留 $u=R^{-2}$，周期边长只须 $C R^2$。仍需对式 (1) 或 (2) 给严格反向界。
 
 读[同增压检验](work/response/contour.md)、[两处定厚外壳](work/response/channel.md#同时检验最近邻与长键)与[未知温度版](work/response/parameter.md)。后者可取固定 $a<1/3$，在每个半径得到一张不随温度和磁场改变的有界标量函数 $W_R^\circ$，只读两处相距 $R$ 的薄壳组。相同函数在两份实际外部律上的期望差除以 $hM$，若阈值分离，在 $P_\beta(h)=u$、$R\asymp L u^{-1/3}$ 时有 (1) 的加权积分下界。若有序分支有有限右端，在 $R\asymp u^{-1/2}$ 有 (4)。两种检验均已吸收条件重构的误差。下一步可试按给定近壳后的单边条件似然分解此差，须保留远壳观察点的响应。一般的全变差数据处理仅给相反方向。
 
-[真桥的远盒到达](work/occupation/mirror.md)在 $t\asymp R$ 已无需 Wick。用在[局部改键 (4)](work/occupation/operation.md#真实温度的余项)时，显式步数项已有双边。合点时余图能量差恰好完全抵消它。应研究相隔两端在哪些条件下不能这样抵消。
+[真桥的远盒到达](work/occupation/mirror.md)在 $t\asymp R$ 已无需 Wick。用在[局部改键 (4)](work/occupation/operation.md#真实温度的余项)时，显式步数项已有双边。四分量的[三访中点切口](work/targetclock/middle.md)给真实改键温差窗口，可在[稀疏星](work/targetclock/sparse.md)上抓住过点部分的正导数。合点时余图能量差恰好完全抵消步数项。应研究相隔两端在哪些条件下不能这样抵消。
 
 保留热导数的另一路见下节后的[邻温传递](work/fieldpower/reach.md)及[可变观测盒](work/pressure/modulus.md)。需在临界零场证明二荷比的衰减，或在无衰减的纪录上直接得到真实最近邻响应下界。
 
