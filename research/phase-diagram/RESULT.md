@@ -86,6 +86,21 @@
 | B57 | [同一路径上的所有子区间](work/fieldpower/interval.md)在弱场幂同阶时迫使远端增量的归一化平方和有对数损失 | B35，B43，B47 |
 | B58 | [低荷的固定复圆盘](work/doubling/window.md)把 B50 的逐温度响应推到 $q\le\epsilon\sqrt L$，并估计模长方差与二次差分 | B32，B40，B48–B50 |
 | B59 | [零绕数概率](work/rootwave/zerocharge.md)使整盒模长的相对方差及两种缺口在全部偶边长皆至少为 $c_N p_0^4$ | B53，B54 |
+| B60 | [化学势增压](work/neutrality/plateau.md)在发散集上满足 $g(\mu)\gtrsim\lvert\mu\rvert^{34/9}$。若 $a=R^3 g(1/R)\le1$，在 $[R,R/a]$ 上相配的实场磁化率同阶 | A4，A5，B15 |
+| B61 | [对数积分](work/neutrality/sum.md)给发散集上 $\sum_{j\ge1}[2^{34j/9}g(2^{-j})]^{-9/8}\le C$，定荷能为 $o(\lvert v\rvert^{34/25})$ | B60 |
+| B62 | [实场圈层](work/neutrality/slab.md)用两张正荷源表与化学势增压控制横纵二点质量 | B15，B60 |
+| B63 | [零场逐向上界](work/neutrality/shoulder.md)在 B60 的低增压区间给 $m=0$ 的二点上界，$N\ge5$ 撤场另有对数项 | A4，B60，B62 |
+| B64 | [振幅的两段噪声带](work/contraction/ramp.md)把核心区逐点导数的严格幂延至边缘。带权总和仍缺 | B38，B56 |
+| B65 | [振幅似然停场](work/contraction/stopping.md)给 $N\ge3$、发散集上 $m=0$ 时条件圆周的归一盒源二点平方均值至多 $C R^{-11/8}(X_R/R)$，另一端任意远 | A5，B4，B38 |
+| B66 | [逐层单轴读数](work/doubling/visible.md)在任意有限连通正耦合截面可见全部保持本轴的群不变激发 | A12 |
+| B67 | [反号偶谱](work/doubling/parity.md)中去掉内群不变量的首能为 $E_2$。$2\le N\le4$ 去掉常数即足够 | B19，B66 |
+| B68 | [小隙首向量](work/doubling/moment.md)在任意温度有统一 $4+\delta_N$ 矩和首隙温导界，$N\le4$ 矩阶可取任意小于八 | B32，B33，B67 |
+| B69 | [区间释放](work/pressure/interval.md)在同阶场腿桥上以 $(1+G_{ij}/M^2)^{-6/5}$ 控制磁化平方导数的加权平方和 | B20，B35，B43，B47 |
+| B70 | [双闭区间](work/fieldpower/closed.md)给同阶序列上同时保留两端的反向分母递推，对数下界可删近项及大横向二点项 | B57，B69 |
+| B71 | [全区间极大值](work/fieldpower/maximum.md)同时控制磁化太小或二次谐波超过四次幂给定倍数的尾项 | B21，B43，B69，B70 |
+| B72 | [条件符号喷洒](work/resample/spray.md)在 $N=2,3$ 给集合连通率的磁窗微分下界，固定原记录 | B45 |
+| B73 | [最低格频分布](work/rootwave/motion.md)在 $m=0$ 的有序归一尺度上任意移动有界区间概率趋零，可扣除逐层旋转不变预测 | B16，B53 |
+| B74 | [固定序号根比](work/rootwave/pair.md)在有序紧区间全部大偶宽上消掉二次项，以三次项读出 $\rho^{-3}$ 和真实温导 | B31，B42，B49，B51，B52，B54 |
 
 ## 改动模型和条件记录
 
@@ -125,6 +140,7 @@
 | D20 | [任意角时间子表](work/solid/arm.md)在同一假设下局部化单、双端密度，误差一致于端距 | A8，D19 |
 | D21 | [角时间的同温度负矩](work/solid/reverse.md)在假设温带几乎处处给无穷分支上的一致界，移去指标时负对数有三次尾，双向熵有限 | D10，D14，D20 |
 | D22 | [点对平均](work/solid/average.md)允许预定几何及小幂端点密度，给完整角时间后的偏差尾界 | A8，D19 |
+| D23 | [独立删点掩盖](work/solid/mask.md)在假设温带内几乎每个温度的正上密度尺度给实心盒下尾和掩盖后根闭迹的远处预测下界 | A8，D2，D3 |
 
 ## 任意零磁化边界
 
@@ -166,6 +182,7 @@
 | F31 | [按接触概率重排](work/sign/order.md)允许 $\sum p_a^{1/502}<\infty$，四分量另需一正交轴上没有无穷簇 | F9，F23，F30 |
 | F32 | [逐边选桥](work/sign/scale.md)把空间权降到 $d^{33}\log^{27}d$，改按概率时只须某个 $\epsilon>0$ 满足 $\sum p_a^{1/(12+\epsilon)}<\infty$ | F29–F31 |
 | F33 | [两份独立开边取并](work/sign/double.md)在原异号无穷簇上作有限扩张，接触概率的平方根可和即得相应唯一性，仍需增开 | F9，F28–F32 |
+| F34 | [两块长度的 Poincaré 界](work/sign/length.md)在 $N\le4$ 用条件二阶球谐的行和，尚无该行和的一致控制 | A2 |
 
 ## 普通自由盒定心
 
@@ -187,12 +204,16 @@
 | G14 | [带噪声的多副本](work/centerstep/skew.md)在相邻两级精度间以反对称位移放大速度，保持整图单射 | G13 |
 | G15 | [放大偏移的角配分](work/centerstep/transfer.md)使用原表普通分母抵消主副本费用，每点余量至多 $C_{\epsilon,p}t^{0.401}+\epsilon g(2pu)$ | G9，G12，G13，G14 |
 | G16 | [共同参考表与五张平面](work/centerstep/center.md)在 $N\ge5$ 给零磁化化学势的对数幂界，$N\ge10$ 足以使普通自由盒沿全部整数半径固定中心收敛，新增 $10,11$，待复核 | A1，A2，A9，G6，G15 |
+| G17 | [末轴的定向圈](work/oneaxis/color.md)用一个 Ising 块承载化学势体增压 | A9 |
+| G18 | [有利实轴](work/oneaxis/spare.md)给奇数分量的共同参考表。$N=9$ 所需末轴转移下界仍为条件 | G15，G16，G17 |
+| G19 | [长环反例](work/oneaxis/ring.md)排除在任意记录图上直接套用单色放大 | B22，G17 |
+| G20 | [直接旋转二次场](work/centerstep/axis.md)把平方半径间的二次费用改善到 $O(t^{0.4578})$，尚未传至角配分 | G3，G6，G7，G9 |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，C2，C6。XY 另有 D4–D6 及 D10–D17 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，C2，C6。XY 另有 D4–D6 及 D10–D17 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
 | 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，C4，C6，C7 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F33 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
-| $5\le N\le9$ 自由盒定心 | A2，G12–G16 | 提高放大偏移允许范围或增强平面合并的收益 |
+| $5\le N\le9$ 自由盒定心 | A2，G12–G16，G17–G20 | 提高放大偏移允许范围或增强平面合并的收益 |
