@@ -27,6 +27,8 @@ $$
 
 ## 固定分量数的阈值与重入
 
+全分量可从[正权公式 (2)、(4)](work/doubling/calibrate.md)接续。记录在场下取样时，冻结响应非负，另有几乎完整的过点项。仍需对同一记录上的零场读数给出单侧漂移界。[仅改变冻结核](work/doubling/tilt.md)已给零磁化时的双向熵二次界，估计中用的[高阶矩匹配](work/doubling/screen.md)会消去单次过点项，不能直接代入 (4)。化学势另有[绕圈积分条件](work/threshold/winding.md)和[单点正余量](work/threshold/endpoint.md)，三、四分量要控制正交钉点差。
+
 最新的[双窗矩阵 (1)](work/doubling/twin.md#结论)对全分量控制改键导数。[逐项导数 (1)](work/doubling/inverse.md)含三份二点的平方根。早先少计一个平方根，已经撤回全分量一次倒数 Lipschitz 推论。[正场逐边式 (1)](work/doubling/ward.md#结论)在 $N\ge3$ 给出真实改键导数与纵横响应的联合界。可保留真实的同号亏损，尝试在空间平均后确定两端窗响应的符号，避免先以两份二点乘积估计。
 
 [单槽温度式 (7)](work/doubling/vacancy.md#温度与极限)在 $y=h^2/4$ 的首根 $-s$ 处，若有 $\sum_{i,b}c_{ib}\ge-Cs$，就能沿温度积分排除重入。现在[闭星尾项 (4)](work/doubling/dirichlet.md#无辅助方差的尾项)给每点 $O(\sqrt s/V)$ 的可和界。可继续比较两步和一步的点积留数，保留两种两步位移。只在有序紧区间算出的导数不足以控制区间端点。
