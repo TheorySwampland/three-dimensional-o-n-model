@@ -291,6 +291,8 @@
 | H47 | [强场中缝的荷分布](work/shell/seam.md)与[指定整数荷块的窄带跃迁](work/shell/block.md) | H44–H46、S24–S25、S30、正场相位及界面估计 | 同 H45，强一荷场中缝的荷数满足局部高斯渐近。固定 $0<\delta<1/2$，在空间自旋零、$\lvert D-E\rvert\le\delta E$ 的带内，对 $\lvert m\rvert\le c_\delta E^{2/3}$、$1\le q\le c_\delta E^{4/9}$，可逐荷选同一组单位向量，使荷 $m$ 至 $m+q$ 的球面跃迁至少 $e^{-C L_q}E^{L_q/3}$ |
 | H48 | [一荷球面迹的模](work/shell/modulus.md)、[径向实时间交换](work/shell/commutator.md)与[一、二荷的最优算子常数](work/shell/normal.md) | H45–H47、S30、磁芽分隔 | 同 H45，$q=1,2$。球面平均压缩到径向能量至多 $E$ 的算子范数和两端单位态分别受平均能量约束的最优矩阵元均渐近于 $C_q^* E^{L_q/3}$，故 $f_{j,q}\le(C_q^*+o(1))L_j^{L_q/3}$。一荷球面迹取模后保留平均能量最优常数，未保证高荷基态取等 |
 | H49 | [所有整数荷球面平均的截能幂次](work/shell/growth.md) | S30、H44–H46、H48、真谐波谱 | 同 S30，每个固定 $q\ge1$ 的球面平均截能范数与 $E^{\max(L_q/3,L_q-1)}$ 同阶。$q\ge3$、$E\ge L_q$ 时相对于 $(E/L_q)^{L_q-1}$ 的比值介于 $e^{-C L_q}$ 和 $e^{C L_q}$ 之间，常数对荷数一致 |
+| H50 | [高频交换子的真空主项](work/shell/central.md)、[同号连续升荷](work/shell/run.md)及[相对零频排除](work/shell/frequency.md) | H44、H48–H49、S15、XY 真谐波与球面预测 | 同 H49。固定非零荷的重标球面平均在频率尺度 $N$ 的交换子扣真空值后，压到 $D\le C_0N$ 的范数趋零。固定 $q\ge3$、$l=L_q$，$N^{1-l}M_q$ 在相对频差至多 $s$ 的指定光滑截断下范数上极限为 $O(s^{l-3/2})$。宽 $o(N)$ 的同一能带内不留主项 |
+| H51 | [三荷以上截能跃迁的普适常数](work/shell/fock.md) | H50、H49、S15 | 同 H50，固定 $q\ge3$。球面平均在能量至多 $E$ 的荷 $m,m+q$ 两块间范数为 $\mathfrak c_l(E-L_{\lvert m\rvert})_+^{l-1}+o(E^{l-1})$，常数由两种玻色粒子的 Fock 空间确定。绝对误差对全部整数 $m$ 一致，限制空间旋转标量亦成立，未给剩余能量趋零时的相对误差 |
 
 ## M 质量与阈值
 
