@@ -43,8 +43,13 @@
 * [任意枚磁腿](tensor.md)使[小内端预测](polish.md)分成有高矩的部分与任意幂的二阶余量。于是[平均总变差可升至二阶](upgrade.md)，此处仅覆盖半径远小于自然宽度的内端。
 * [共同磁点分子](numerator.md)与[单腿接触核](contact.md)使[散度之前的空间积分](divergence.md)保留额外三半次幂。[完整白噪声的局部响应](continuity.md)可在[插入与测试同时二阶](dual.md)下使用，固定响应另有高矩。任意多个窗只需从系数到空间的二阶算子范数有界。
 
+## 完整白噪声的共形割线
+
+* [任意秩的张量插值](sharpen.md)、[标量 Poincaré](poincare.md)和[振幅平方根的二阶界](amplitude.md)在严格维数的伸缩场上无需柱曲率。[任意秩的梯度替换](collar.md)只需要基场的空环。
+* [无孔两图](curtain.md)和[完整表的局部势](join.md)使用单场真实预测及交叠原函数。[共同噪声](shared.md)和[两份势的合并](migration.md)给出[整盒平方根割线](secant.md)，维三响应之外有严格幂次余量。这里两场均共形且有标准柱曲率上界。
+
 ## 只有一个共形基场
 
-* 对[移动格距](../exit/moving.md)的局部似然导数，[远端条件平均](gate.md)把两侧的稀有乘积都转回基场，只用邻场自身的匹配预测。尚须处理实际筛选条件和局部势。
+* 对[移动格距](../exit/moving.md)的局部似然导数，[远端条件平均](gate.md)把两侧的稀有乘积都转回基场，只用邻场自身的匹配预测。对[加权的原函数方案](../exit/gate.md)，[负幂预测权](backward.md)可控制反向热流，返回同一表时仍有额外损失。
 
 与 [Huang 更正版第 40–43 章](https://hexagonmath.org/2612.02399v2)和 [Ising II 的局部选择](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/tree/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Selection)的对应，在于先分类双向差商，再把长度估计局限在一个等式场附近。这里的降维不使用全空间可逆的尺度步。格点尚需导出双向递推、紧性和变分分类，尤其要识别哪些余核系数或单步能量可以由连续角的正性控制。
