@@ -136,6 +136,8 @@
 | B78 | [单层乘子间的真空局部荷](work/separation/causality.md)与[等时两片的横向质量壳下界](work/separation/transverse.md) | I47、B28、B77、M34、M54–M55、R48、原格局域性 | 零场自由 XY，$0<b_R\le\beta_\chi$。对满足几何间隔的有界正负一荷片，窄高斯平滑后真空局部荷交换子在指定轴向分离时间内读出片对配对，误差快于任意负幂。若 $Rm_{\rm ax}\to\mu$ 在正紧段内，取 B77 的充分小固定物理片，横距 $L$ 充分大且固定，等时配对下极限至少 $c e^{-\mu L}/L$，无需柱界 |
 | B79 | [真空法向二点与两倍质量阈值](work/separation/front.md)及[阈值上方的质量矩阵](work/separation/aperture.md) | B78、B8、B10、P5、T11、I47、M1、M14、M34、M70–M71 | 无序自由 XY，$Rm_{\rm ax}\to\mu\in(0,\infty)$。真空法向谱 $\sigma_R([0,U])\le C\exp(CU^\alpha)$、$0<\alpha<1$ 即给各模糊聚点谱底 $2\mu$。另有离点 Yukawa 表示时两种单键分离谱及质量谱同底，$[2\mu,2\mu+\delta]$ 上 $1,M^2,\ldots,M^{2n}$ 的质量 Gram 矩阵至少为 $\exp[-C(n+1)\delta^{-1/2}\log(e/\delta)]I$，$0<\delta\le1$。一枚有旋窗的两倍率方差差上界已够 |
 | B80 | [无柱界的全频净流协方差下界](work/separation/floor.md) | B77–B79、M18、P5、B8、I47、M2、B2、B28、相位增边单调性 | 自由 XY，$\beta_\chi/2\le b\le\beta_\chi$，$m=m_{\rm ax}(b)$，$d_i=2\sin(p_i/2)$。每个非零格点动量的完整净流协方差满足 $\widehat K_b(p)\succeq c\lvert d\rvert^2\Pi(d)/(m+\lvert d\rvert)$，含同键项。若当温 $R\widehat K_{b,00}(0,1/R,0)$ 有界且 $Rm\to\mu<\infty$，则完整二点极限的质量谱底为 $2\mu$，含零质量。未得无柱界的反向估计 |
+| B81 | [真空法向谱的对数积分](work/separation/budget.md)与[真空流谱控制带荷角片](work/separation/angular-plate.md) | B6、B10、B78–B79、R48、M4、T1、局域性及单面预测 | 自由 XY，$\sup_R\int_1^\infty\log(2+\sigma_R([0,U]))U^{-2}\,dU<\infty$。正质量紧段内保留 B79 的谱底及阈值窗界，另有离点表示则保留质量矩阵界。允许临界且不设质量收敛时，法向谱聚点下端为 $d_*$，平方一致可积的有界物理片上任一固定非零荷向量在 $d_*/2$ 以下的紧能带投影趋零。普通磁谱底可见时 $d_*\le2M$ |
+| B82 | [单键两流的距离下界](work/separation/distance.md) | B77–B79、B81、B28、法向红外估计 | 无序自由 XY，轴向质量 $m>0$ 充分小，任意固定 $C,\epsilon>0$。$1\le n\le C/m$ 时，$m^{-4}\min(N_b(n),U_b(n))\ge c_\epsilon\exp[-(4/\pi+\epsilon)mn\log\log(1/m)]$，无需柱界、磁标度或流矩输入，未定最优常数 |
 
 ## I 多流与局域性
 
