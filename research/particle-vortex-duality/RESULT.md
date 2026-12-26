@@ -1382,6 +1382,7 @@
 | U81 | [三维整数流的宏观拼接](work/determinant/weave.md)与[固定格距 XY 的带号磁表](work/determinant/flow.md) | U80、U36、S34、L1、I90、U19、P24 | 固定格距一及任意固定 $0<\beta<\infty$ 的零场全格自由余弦 XY。整数点表中性、共同宏观紧支、总变差 $O(L^2)$，位置除以 $L$、荷除以 $L^2$ 后弱趋于 $\rho$。真实净流在速度 $L^3$ 的强缓增分布未归一好率为散度 $\rho$ 下的 $\int A(v)$，保留实 Schwartz 倾斜，无需最小点距或荷量逐点上界 |
 | U82 | [有序单荷的远处场](work/determinant/radial.md)及[多点的远距离费用](work/determinant/goldstone.md) | U80–U81、U34、G132、U21 | 同 U81 且最大磁化为正，$\sigma=\rho_\beta$。单荷费用 $\psi_\beta(b)=\lvert b\rvert^{3/2}\psi_\beta(1)$。真实中性固定有限点表 $n_i/L^2\to b_i\ne0$、$x_i/(LT)\to z_i$ 互离，先送 $L$ 再送 $T$。扣单点费用后速度 $L^3/T$ 的好率为 $P_\rho/\sigma+\lVert v-U\rVert_2^2/(2\sigma)$，$U$ 为总 Coulomb 场、$P_\rho$ 为点对交叉能，$v-U$ 无散。未假设原格密度全旋转 |
 | U83 | [合并端球的有序外部费用](work/determinant/wire.md) | U81、U63、I90、U80、XY 有序态 | 同 U82，将互离的半径 $R$ 格球或各自含球的互离连通集内角逐组认同，角值自由。固定各有限集合后作自由耗尽。端团总荷 $q_i$ 中性，分子分母同样合并，则配分比下极限至少 $\exp[-K_\beta(\sum_i\lvert q_i\rvert/2)^2/R]$，$R$ 充分大，常数与球数、距离和荷量无关 |
+| U84 | [端团的局部乘子与辅助荷](work/step/packet.md)及[连续 GG 的轴向多团](work/step/line.md) | U65、R72、U75、U49、U48、G174、G8、L93、G122、L45、L85、U47、U44、M65、U2 | 固定 GG 质量和连续单侧，每表先去格距。固定数目的团心在同轴 $D t_{j,n}e$，$t_{j,n}\to t_j$ 严格递增，各团半径 $O(\sqrt n)$、总绝对荷 $O(n)$。$n,D/\sqrt n\to\infty$，累积荷 $Q_m=0$，逐点定标的负对数为 $\sum_j B(P_j)+h_*D\sum_{j<m}(t_{j+1,n}-t_{j,n})\lvert Q_j\rvert+o(nD)$。团内任意近，保留 Maxwell 及短桥乘子 |
 
 ## 交接
 
