@@ -1220,6 +1220,8 @@
 | U47 | [面积阶整数荷表的实际磁通律](work/localcost/limit.md) | U43–U46、U19–U20、U16、U13、U25 的远窗方法、L44 | 原齐次 GG，$t_N\to t$ 任意，逐层先取无偏正方偶周期热力学聚点，随后 $N,L\to\infty$ 任意联动。U44 的任意表用 U42 的整表乘子，在速度 $L^3$ 有未归一强缓增分布好大偏差，率为 U43 的 $\mathcal E^\#_{\rho,t}$，含任意重合、抵消、非原子极限。实 Schwartz 窗对数积分用当层荷测度代入时，误差对所有此类单表及有界窗族一致趋零，未对表求和 |
 | U48 | [Dini 条件下的逐点定标](work/step/atom.md) | U5、L44、U2、L42、U44、U47、U43、U41 | 同 U47，合并同胞后按宏观位置记 $w_i=\lvert n_i\rvert/L^2$、$M_i(r)$ 为该点半径 $r$ 内总权。若 $\sum_iw_i(\sqrt{M_i(r)}-\sqrt{w_i})$ 满足所列一致 Dini 小量，逐点减真实格单荷项后的标量行列式体积归一值趋于 $\lambda P(\rho)+\sum_x c(\rho\{x\})$，允许可数稠密原子。若非对角格 Coulomb 费用 $\Gamma_{N,L}\to\Gamma$ 有限，逐点定标好率为 U47 加上述极限及 $\Gamma$ |
 | U49 | [有符号 Coulomb 能与微观聚集费用](work/step/residue.md) | U48、U47、U44、G149、G110、L44、G24、U26、U40、G76 | 同 U47。若最近邻格距所定 $\tau_L$ 与 $\Gamma_L^+$ 有界，U48 的标量极限不需 Dini 条件。另对有界整数荷、固定正物理间距及 $\rho\in\dot H^{-1}$，若固定物理尺度平滑后的荷差平方 $\dot H^{-1}$ 范数 $E_L\to E<\infty$，则逐点定标未归一好率为 $\operatorname{div}v=\rho$ 下的 $\int A(t,v)+E/(2C)$。$E_L\to\infty$ 时体积归一实窗对数积分除以 $E_L$ 趋于 $-1/(2C)$ |
+| U50 | [指定磁腿的开迹分组](work/dilution/tag.md)、[带荷单分量板](work/dilution/beam.md)及[任意位置保留全部单位磁腿](work/dilution/perforate.md) | I91、H1、I82、I73、I42、I35、I37、I34、I75–I76、I61、I46 | 同 I91，逐个 $L$ 先去格距。中性表 $m$ 枚互异单位磁腿在固定宏观紧集，不限团数和直径。$\lVert F\rVert_\infty<\mu$ 时 $\log Z_L(P;F)\le C[L+m\log(2+m)+m\log^3(2+L)]+\sigma\sum_i\log(1/d_i)$。无需一荷可见或宽板费用取等，未给长度阶的精确系数 |
+| U51 | [任意稀释速度的多端 XY 净流](work/dilution/sparse.md) | U50、I91–I92、I83、G132，充分条件见 B64 | 同 U50，$n\to\infty$、$n=o(L^2)$，$O(n)$ 枚单位腿保持正物理间距，按 $n$ 归一的有号经验测度弱趋于 $\rho$。净流除以 $nL$ 在速度 $nL$ 的强弱闭集上界为有限向量测度 $\operatorname{div}v=\rho$ 上的 $\mu\lVert v\rVert_{\rm TV}$。加面积增长及一荷可见 $M=\mu$ 得完整好大偏差，归一后减 $\mu W_1(\rho^+,\rho^-)$ |
 
 ## 交接
 
