@@ -9,3 +9,4 @@
 | Z3 | [有孔图的总边量](sparse.md)控制实场压力、所有固定阶磁矩及首根。任意 $O(R^{1+\eta})$ 条边完整删除只损失严格负幂，合格半径按 $b_R$ 计每条边 | Z1、[能量与同号荷](../../lee/energy.md)、[两臂](../drift/cone.md)、[纪录传递](../winding/record.md) | $\beta_\chi$ 以下的任意最近邻子图，窗系数为 $O((R^3X_R)^{-1/2})$ |
 | Z4 | [位置权与辅助偶极](envelope.md)、[全部半周偶读数的真指数矩](dose.md)给任意有孔图 $\|\sum h_x(F_x-E F_x)\|_p\le C_r p\sqrt{Y_R}\|h\|_2$ | [分离多点](../../non-gaussianity/twoplane/envelope.md)、[纯二荷交换](../../non-gaussianity/radiallaw/charge.md)、[半周偶支配](../channel/double.md) | 无增长历史或标准柱假设。只要固定半径的局部读数 |
 | Z5 | [磁窗的双向扰动](dose.md#磁窗的双向扰动)保留全部磁窗极限及非负窗首根，允许局部超过临界强度 | Z3、Z4 | $R^{3/2}B_\rho(R)/\sqrt{Y_R}\to0$，近邻变动的二范数至多 $c_*/\sqrt{Y_R}$ |
+| Z6 | [有限标记的活动时间](active.md)在白噪声列归零，得到[全部固定剂量的指数矩与双向改强](white.md)，不限制原磁窗极限为高斯 | Z3–Z5、[实色标记](../winding/mass.md)、[二荷白噪声](../winding/white.md) | $u_R\to0$，近邻变动逐边至多 $A/\sqrt{R^3Y_R}$，$A$ 任意固定 |
