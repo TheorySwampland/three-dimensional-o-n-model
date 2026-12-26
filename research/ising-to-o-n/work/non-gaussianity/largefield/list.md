@@ -60,7 +60,7 @@ $$
              \big|L_R-(\Psi_J(X)\wedge b)\big|^2=0 .
           \quad}                                                    \tag{2}
 $$
-在 $\mathsf P_R$ 下，全部固定经验坐标趋于独立标准正态；在 $\mathsf P_R^{(1)}$ 下，各方差改为 $1+\theta_c\ell_j$；在 $\mathsf P_R^{(2)}$ 下，各方差改为 $(1+\theta_c\ell_j)/(1-\theta_c\ell_j)$。三份概率下，$\tau n_a$ 的共同极限在实轴是 $u_a^2$，在平面两列各为 $|\Pi_b u|^2/2$，这里 $u$ 的密度正比于 $\mathcal L(u)^2$，$\Pi_b$ 是色投影。次数极限独立于经验坐标极限。
+在 $\mathsf P_R$ 下，全部固定经验坐标趋于独立标准正态。在 $\mathsf P_R^{(1)}$ 下，各方差改为 $1+\theta_c\ell_j$。在 $\mathsf P_R^{(2)}$ 下，各方差改为 $(1+\theta_c\ell_j)/(1-\theta_c\ell_j)$。三份概率下，$\tau n_a$ 的共同极限在实轴是 $u_a^2$，在平面两列各为 $|\Pi_b u|^2/2$，这里 $u$ 的密度正比于 $\mathcal L(u)^2$，$\Pi_b$ 是色投影。次数极限独立于经验坐标极限。
 
 ## 第一层读到实际位置
 
