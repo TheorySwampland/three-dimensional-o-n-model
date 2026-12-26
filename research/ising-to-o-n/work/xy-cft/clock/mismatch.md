@@ -82,3 +82,64 @@ $$
     \mu_{Q,Y^{(I)}}\{R\ge e^{-n/4}\}\le e^{-n/4} .
 $$
 这里取 $\kappa=1/2$。这是对同一张 $Q$ 图的后验。未将给定改报值后的真角直接当作未改报的真样本。若能在一批至多 $an$ 的连通位置中，选出一组使右侧被违反，且选不出的 $Q$ 概率至多 $C e^{-c n/\log^\gamma(e+n)}$，则立即得到[所需的小孔上尾 (2)](label.md#剩下的单时刻条件)。这里尚未构造这样的选法。
+
+## 同一份真样本上可事后选择分隔面
+
+在[局部小孔](label.md#两张图和同一强度的报告)中，令 $\mathcal C$ 为预定的区域族。每个 $\Omega\in\mathcal C$ 包含全部改动边的两端，区域内的报告可被至多 $a n$ 个自然球覆盖，$\#\mathcal C\le e^{a n}$。取两图共同的域外邻点作 $S_\Omega$，也可取域外第一条完整分隔带。置
+$$
+ R_\Omega(X)=
+    \frac{dP_{X_{\Omega^c}}}{dQ_{X_{\Omega^c}}}(X_{\Omega^c})
+    =\frac{dP_{X_{S_\Omega}}}{dQ_{X_{S_\Omega}}}(X_{S_\Omega}).
+$$
+第二个等号要求 $S_\Omega$ 在两图共用的外侧隔开改动和其余外点，特别取上述外邻点即可。这里 $X$ 表真角。取 $a>0$ 充分小，则
+$$
+ \boxed{\quad
+ Q\{H(Y)\ge n\}
+       \le Q\{\ \forall\Omega\in\mathcal C,\quad
+                                     R_\Omega(X)\le e^{-n/2}\ \}
+                   + C e^{-c n}.
+       \quad}                                                       \tag{7}
+$$
+确实去掉 $\Omega$ 内报告，记余下对数比为 $H_{\rm out}^\Omega$。按上一节的整块估计，除概率 $e^{-2n}$ 外，$H\ge n$ 蕴含 $H_{\rm out}^\Omega\ge3n/4$，可对各区域求和。又
+$$
+                  E_Q[R_\Omega(X)\mid Y_{\Omega^c}]
+                                      =\exp(-H_{\rm out}^\Omega).
+$$
+故给定这些报告，发生该高水平时 $R_\Omega>e^{-n/2}$ 的条件概率至多 $e^{-n/4}$。再按所有区域求和即得 (7)。这里先估外报告的事件，没有将给定全表后仍包含 $\Omega$ 内报告的后验用这个等式替换。
+
+从而 (7) 右侧只剩真角问题，不再包含白报告。所有 $R_\Omega$ 均在**同一个** $Q$ 真样本上求值，故允许看到整份真角后再从 $\mathcal C$ 选面。区域可以按自然胞组成，也可在格点上直接规定任意形状，条件只数候选数及内部报告覆盖数。特别所有已在无报告区内的面退化为只用上式的条件均值，无需先抹报告。这个归约仍须证明至少有一个面的比值不太小。
+
+## 提高标签检验中的相关门槛
+
+回到[单时刻标签检验 (1)](label.md#剩下的单时刻条件)，记 $l=\log(e+n)$，$\beta=3-2\Delta$，取
+$$
+              d=1-\beta/3=2\Delta/3<1/2,\qquad
+              K^2=C_0 l^d .
+$$
+用这个截断重算该文的 $A_\tau$，仍按两模型预测差选择方向。$C_0$ 充分大，$\eta$ 充分小，均为固定常数。现在所需的充分条件可取
+$$
+ \boxed{\qquad
+  \int_{\tau_0}^t
+     Q\{n/2\le H_\tau\le n,\quad A_\tau\ge\eta n/l^{1+d}\}
+              \frac{d\tau}{\tau}\le C e^{-c n/l^\gamma}.
+       \qquad}                                                     \tag{8}
+$$
+由此得到[小孔尾 (2)](label.md#剩下的单时刻条件)及[跨层结论](nest.md)，其中 $\gamma$ 改为 $\max(\gamma,d)$。仍只需一份白表上的标签相关。条件 (8) 未证。
+
+事实上取 $\lambda=l^{\beta/3}$，对 $\sigma=P,Q$ 都在 $Q$ 的真实报告下估计
+$$
+        W_\sigma=\sum_i\mu_{\sigma,\tau}
+          (|e_i\cdot T_i|^2\mathbf1_{\{|e_i\cdot T_i|>K\}}).
+$$
+用 (5) 及后验 Jensen，有
+$$
+          E_Q e^{\lambda W_\sigma}
+             \le\left(1+\exp(C(2\lambda)^{3/\beta}-\lambda K^2)
+                                         \right)^{C_b n^{19}}\le2 .
+$$
+末步用 $\lambda^{3/\beta}=l$ 和 $\lambda K^2=C_0l$。于是任一固定 $\kappa>0$ 都给
+$$
+         E_Q[ W_\sigma\mathbf1_{\{W_\sigma>\kappa n/l\}}]
+                                  \le C e^{-c_\kappa n/l^d}.
+$$
+这里的 $P$ 预测没有再乘似然区间的 $e^n$。在[穿过一个似然区间](label.md#穿过一个似然区间)的 (6) 中用 $8K^2 A_\tau$ 作为首项。低于本页门槛时它至多为 $8C_0\eta n/l$，故选 $\eta$ 后可在整个 $O_b(l)$ 长度内吸收。高于门槛用 (8)，其余仍按该证明的连续鞅估计。若在标签定义中先对 $K\ge1$ 取上确界，则这里对同一读数确实提高了所需门槛，且 $1+d<3/2$。

@@ -969,3 +969,14 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X401 | [整层棱柱](sampling/prism.md)、[重心剖分](sampling/flag.md)与[逐孔的幂等链映射](sampling/restore.md)把不发生迁移的项保留为一次真实条件平均 | X336–337、[星形积](sampling/star.md) | 棱柱需新增精度比随规模减小，留下交换孔与活动槽的项。整层反复迭代的总费用尚未控制 |
 | X402 | [有限个光滑报告](sampling/window.md)保留局部钉扎下的分隔。[同时改变各胞后验](pulse/perturb.md)仍有多盒估计 | X337、[逐盒的真场转移](transmission/finite.md)、[贴边协方差](separated/raw-touch.md) | 使用所选格架与小局部势条件。允许按全部资料选小势，不任意变权资料的联合边缘 |
 | X403 | [稠密表的平面配对](pulse/dense.md)和[移动交点](pulse/anchor.md)在固定格架按参数均方指数趋于应力迹。[可改整胞的三形式](pulse/gaussian.md)给[无限格架上的局部闭三形式](pulse/tail.md) | X402、X334、[三扇区](isolation/sector.md) | W。非共形会留下非零平移配对。还需与该配对相容且保持局部性的原函数 |
+
+## 低频恢复、补样及四阶输运
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X404 | [任意阶消失矩](pruning/lift.md)的光滑窗在每个开集内恢复同一份完整磁场。[两份典型样本之差](pruning/shift.md)若非零，则适当局部 Sobolev 范数有定量发散。[环频单窗](pruning/cubic.md)的三次量恢复宏观磁窗 | [二荷指数](pole/exponent.md)、[同号平方](integrated.md)、[三半端点](endpoint/coincidence.md) | W。使用严格 $2\Delta<D_2<3/2$。环频窗的线性相关可快降，它的三次量仍保留远程磁场 |
+| X405 | [弱高斯表](pruning/annulus.md)和[每点一位](pruning/bit.md)给外微分检验。[在噪声上加三个交换旋转](pruning/rotation.md)将真实平移速度改为数据线性速度 | X404、[三形式谱隙](hodge/cycle.md)、[交错差](hodge/cube.md) | W。非共形迫使文中第四阶常数比任意指定负幂更小。线性二点小不等于取得外微分下界 |
+| X406 | [任意曲率的单角灵敏度](pruning/scale.md)及[两端同时释放](interior/release.md)保留格点回归主项。[有隙的各面真角](density/facet.md)可与中心同时匹配 | [多层对数矩](entropy/iterate.md)、[半空间的真角](entropy/half.md)、[单角筛选](pruning/README.md) | 原格。释放端点须有原文的四阶矩条件。凸盒各片留隙，未将闭合壳替换为这些片的并 |
+| X407 | [不同方向强度](clock/power.md)允许按 $\sum_j k_j\lambda_j^{3/(3-2\Delta)}$ 支付跨时刻的指数费用。[高反向似然](density/obstruction.md)要求真角给定后双号穿越，[局部纵场](density/pulse.md)控制真实远壁及横向穿越 | X335、[成团截断](operator/sparse.md)、[真实密度势](density/potential.md) | 跨时刻使用 W。反向似然障碍为有限图。余项的高联合指数矩尚未给出 |
+| X408 | [四次桥平均](interior/bridge.md)将 C 归到第四外幂的略高于一阶的矩。不共形时，[四维切片](interior/slice.md)和[整球](interior/chord.md)给出压缩至任意负幂的[发散长度线段](interior/length.md) | X334、[固定频带](hodge/fixed.md)、[凸输运](interior/README.md) | W，按逆输运外幂的权重选点。尚未从罕见集上排除这种集中 |
+| X409 | [仿射维度上界](interior/rank.md)及[五次张量报告](interior/branch.md)在坏点附近只留五组典型信号。[逐组独立抽平移](interior/trajectory.md)允许不同表任意耦合 | X408、[细壳接线](smoothing/pin.md) | 每组需给定的边缘密度上盖。实际试验仍须从共同平移转到分组平移 |
