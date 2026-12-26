@@ -1168,6 +1168,8 @@
 | U31 | [正平台上的单点运输与闭路阈值](work/dilution/route.md) | U29–U30、G122、G124、U21、U14 | 同 U30，$h=h_*(t)$，两符号总荷各为 $m$，最小运输总长 $D$。点费用极小值除以 $T$ 趋于 $hD$。$h>0$ 时速度 $TL^3$ 的未归一及概率好率分别为 $\operatorname{div}v=\rho$ 下的 $h(\lVert v\rVert_{\rm TV}-m)$ 和 $h(\lVert v\rVert_{\rm TV}-D)$。实窗的单位长度闭路积分上确界不超过 $h$ 时对数矩由有向运输给出，超过则发散，边界未给倾斜大偏差 |
 | U32 | [正 Maxwell 留数与多点 Coulomb 交叉项](work/dilution/residue.md) | U29–U30、G139、G128 | 同 U30，若右真空零质量原子 $W=w_{t+}>0$，$C=e^2/(4\pi^2)$，则极小费用扣各端单位球外纯径向和后乘 $T$ 趋于 $\sum_{i<j}b_i b_j/(4\pi C W\lvert x_i-x_j\rvert)$。概率好率在速度 $L^3/T$ 为 $\lVert v-U\rVert_2^2/(2CW)$，$U$ 为点荷 Coulomb 场，余场无散。未读固定荷的远距尾 |
 | U33 | [单对距离差与两相参数](work/dilution/axis.md)及[一对大荷间的法向平均流](work/dilution/dipole.md) | U29–U32、G110、G122、G128、S17、P18、P23、S34 | 固定 $b>0,\lambda>1$，反荷对距离从 $T$ 增到 $\lambda T$ 的极小费用增量 $\Delta_{A,b}\asymp_\lambda T^3 A(bT^{-2}e_1)$。$b=1$ 时两端之间任一固定开柱内所有指定轴对称法向窗的极限均值等于共形两点净流，恰对应 $A$ 在零处正则变化指数 $3/2$。再加 $\Delta_{A,1}\to2\ell_*\log\lambda$ 恰对应 $G(H)\sim c_*\lvert H\rvert^3$，$\ell_*=2/(3\sqrt{12\pi c_*})$，未证此检验 |
+| U34 | [同号源团的自由球费用](work/dilution/mirror.md)及[收缩端团与单点共有的外区费用](work/dilution/cloud.md) | U29–U30、U21、I82、G130 | 固定互异中性端表，各端以任意缩到该点的同号有限测度替代。假设各球有对应 $L^{p_j}$ 散度解，费用满足指定两侧幂界及共同增长控制，归一后局部一致趋于 U29 的 $B$。每团扣各自单位自由球极小费用后，强缓增分布上等紧且 $\Gamma$ 收敛到 $E_B$，允许团内费用发散，严格内区实倾斜亦同 |
+| U35 | [端团和真点的两相检验](work/dilution/phase.md) | U25、U30–U32、U34、G131、I82–I83、I88、S34 | 同 U30 的极限次序，用同团反号对作参考。GG 真点与面积增长同号端团在每个归一曲线聚点有相同费用。I82–I83 的升温 XY 端团先连续，若 $h_*(t)=\mu>0$，则与 GG 在速度 $TL^3$ 的运输好率及实偏置公式相同。若 GG 小源三次渐近系数等于临界 XY 的 $c_*$，则两侧在速度 $L^3$ 有共同三半次费用。未证参数映射或固定荷对偶 |
 
 ## 交接
 
