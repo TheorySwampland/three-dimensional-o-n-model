@@ -29,6 +29,8 @@
 | A19 | [球形模型上界](work/erosion/spherical.md)给零磁化时 $u_N\le1-1/(6g_0)$，[格林值区间](work/erosion/gain.md)给 $0.2526<g_0<0.25275$ | A1 |
 | A20 | [大分量能量](../ising-to-o-n/work/phase-diagram/mass.md)与[共同窗口](work/large/beyond.md)给 $\beta_*$ 和全体相界位置，误差 $O(N^{-1/2-\eta})$ | A1，A3 |
 | A21 | [九步记忆](work/xy/directed.md#带弦的自避路计数)按当前格路的弦修正后继数 | 旧稿 |
+| A22 | [局部虚场零点](work/disorder/local.md)和[连通有限图的单根](../ising-to-o-n/work/phase-diagram/simple.md)给锥方向的导数与同号性 | 旧稿 |
+| A23 | [球面的二次因子](work/thermal/vacancy.md)和[锥管内的热作用](../ising-to-o-n/work/continuity/cone-heat.md)给单点分解与高斯积分后的无零性 | 旧稿 |
 
 ## 真实格点上的阈值和重入
 
@@ -271,6 +273,10 @@
 | B235 | [逐表实场增益](work/rootwave/radius.md)允许直接测弱场压强，仍缺长度表变律项 | A5，B233 |
 | B236 | [改变分量数的开迹](work/doubling/dimension.md)按分量数的连续参数读出热响应，投影时可扣全部单点检验 | A17，B218 |
 | B237 | [实场与化学势的余项](work/rootwave/dyad.md)由无场的 $q$ 次幂给联合估计。有序紧区间的 XY 在同阶窗有 $h^{3/2}$ 的系数 | A7，B170，B182，B184 |
+| B238 | [单槽删除](work/doubling/vacancy.md)用一根辅助轴给全分量的两份正谱、实际变温式及每枚根的二阶矩阵界 | A22，A23 |
+| B239 | [两种跳率](work/doubling/jump.md)把辅助对角变化读作有符号 Bessel 根上的对称链，允许本点方差降到零 | B238 |
+| B240 | [虚场零点处的连通窗](work/doubling/pin.md)用单点虚场导数控制整个窗口的复密度，代价至多按点数指数增长 | A22 |
+| B241 | [球内表示](work/doubling/dirichlet.md)用 Dirichlet 本征函数实现删槽，给出半度数正核和所有有界虚根上的可和逐槽留数尾 | B238–B240 |
 
 ## 改动模型和条件记录
 
@@ -427,6 +433,13 @@
 | D121 | [带噪净数及真实整键](work/solid/screen.md)与原桥时钟同读，判别增量由点积比控制 | D1，D101，D103，D119，D120 |
 | D122 | [间隔调温的几率比](work/solid/odds.md)控制两端递增时钟读数的绝对偏差，可直接用指定强侧 | D86，D119，D121 |
 | D123 | [各段的条件横穿数](work/solid/bin.md)在联合报告后仍有独立 Poisson 近似，区间数可大于预定幂 | D105，D115，D117–D119，D121 |
+| D124 | [保留横穿位置与实际路线](work/solid/palm.md)时仍可用长周期分箱条件律 | D115，D117–D120，D122，D123 |
+| D125 | [长柱上的逐点绕数](work/solid/moderate.md)在固定温差强侧、给定部分记录后有高斯相对误差，可到标准差乘一个正幂 | D103，D115，D117–D119，D123 |
+| D126 | [四分量两端旋转](work/neutrality/window.md)在真实前缀的同阶序列上将一侧限制到原横向核很小的位置 | B35，B69，D111 |
+| D127 | [另一侧的近处贡献](work/fieldpower/boundary.md)在相同四分量序列上用原横向核分离位置 | B47，B69，B70，D111，D114 |
+| D128 | [其它点的球谐](work/neutrality/remote.md)在指定点的真实前缀放大后仍有远处乘幂上界，适用三、四分量同阶序列 | B69，D111，D126 |
+| D129 | [凸函数与边能量](work/fieldpower/perspective.md)在四分量两平面图上度量两端核比的改变 | B137，D111，D126 |
+| D130 | [真实开路逐步换色](work/fieldpower/switch.md)把该代价写成各次通过的熵和，限制四次幂饱和 | D111，D129 |
 
 ## 任意零磁化边界
 
@@ -638,6 +651,10 @@
 | F201 | [闭迹步数比](work/doubling/return.md)在真实零场偶周期把 $\lambda_2$ 界于 $3\beta+1/2+c$ 和 $3\beta+1-c$ 之间，允许 $O(1/\chi_2)$ 误差 | B230，B236，F170，F173，F183 |
 | F202 | [相邻两端的反对称响应](work/doubling/odd.md)在发散点给远点的条件角界，单独一条相邻边的响应有严格正下界 | A18，B23，F201 |
 | F203 | [两任意标签的过点开迹](work/doubling/pair.md)有真实星导数的空间加权上下界，未含绕行贡献 | A18，B214，B230，F173，F183，F201，F202 |
+| F204 | [多腿与二腿的响应](work/contraction/removal.md)给全表温标的本点对数导数界，允许完全删点 | F200 |
+| F205 | [双层正锥](work/resample/transfer.md)在任意正铁磁连通有限截面、$N\le4$ 上给非真空标量谱严格低于二阶球谐首值 | A12，A18 |
+| F206 | [奇偶谱顶](work/resample/walsh.md)对全分量识别奇部与非标量偶部各自唯一的首副本，$N\le4$ 的偶部只须扣去真空 | F205 |
+| F207 | [标量谱差下界](work/resample/spacing.md)在 $N=2,4$ 用单层振幅及非标量谱差定量，三分量多一项投影权重 | F205，F206 |
 
 ## 普通自由盒定心
 
@@ -772,6 +789,14 @@
 | G127 | [同一张独立表的整段曲线](work/oneaxis/sample.md)在 $N\ge4$ 复现局部磁化及任意固定阶对数导数，允许删去所有靠得过近的标记 | F158，G118，G123–G126 |
 | G128 | [两轴实场的优化](work/centerstep/cap.md)将负响应压到第一轴，第二轴的协方差绝对值和很小 | G118，G123 |
 | G129 | [非负两轴场](work/centerstep/quadrant.md)只优化第二轴均值，若中心异常则在两轴均值可比处有长时间的反向混合协方差，且适中场点单独有贡献 | G118，G128 |
+| G130 | [保总场的分块抽样](work/centerstep/cell.md)把各小盒的普通指数场集中到一点，固定窗与有限阶场响应有指数尾 | F155，G127 |
+| G131 | [多表分拆](work/oneaxis/tiling.md)能使每张表的点距接近块宽并同时保留响应 | G127，G130 |
+| G132 | [横向近对角的场点](work/centerstep/thin.md)承接普通自由盒的反向根响应，同一张稀疏表覆盖全部缩放 | B15，F155，F158，G123，G124，G126，G130 |
+| G133 | [反向角零点的供给](work/oneaxis/debit.md)扣除标记点自身场后的必要量 | A18，G121，G122 |
+| G134 | [不同供给点的配对损失](work/oneaxis/loss.md)实现反向角响应并控制同点差 | A18，F155，G122，G133 |
+| G135 | [两种端场](work/sign/binary.md)在中心异常假设下限制偏转点的数目及响应 | G118，G125，G127，G129 |
+| G136 | [全格弱场上的稀疏偏转](work/sign/mask.md)保留实际指数场，允许接近体积平方根的强度比 | G118，G129，G130，G135 |
+| G137 | [双向偏转](work/sign/ternary.md)在 $N\ge5$ 同时压低偏转密度和横向响应绝对和 | G128，G136 |
 
 ## 表面压强和两种阈值
 
@@ -832,6 +857,14 @@
 | H53 | [有序相相对熵的精确分配](work/rootwave/entropy.md)外记录和条件角分别有 $N-2$ 份和一份首项，含冻结角磁化展开 | A7，A12，B18，B31，B39，H52 |
 | H54 | [倾斜时的剩余轴](work/rootwave/yukawa.md)在 $N\ge3$ 有序点给三维 Yukawa 极限及带权端点三维极限 | A7，H34，H35，H37 |
 | H55 | [同面联合增压的实场导数](work/rootwave/dyad.md)在正实场为普通导数，零场沿右侧读数 | B237，H34 |
+| H56 | [时间频带](work/rootwave/band.md)控制有序点上同面场比偏移平方小一幂时的正交谱 | A12，B237，H33–H36，H51，H53–H55 |
+| H57 | [小同面场下三维谱](work/rootwave/fine.md)确定此尺度上有偏移的平面外极限 | A7，B237，H54–H56 |
+| H58 | [不同偏移的记录熵](work/rootwave/compare.md)给出有序区两份平面外记录的相对熵下界，含显式三次系数 | H34，H53，H56，H57 |
+| H59 | [化学势三次余项](work/rootwave/cubic.md)在任一有序点、$N\ge3$ 给 $g(r)-\rho r^2/2$ 的三次系数下限至少 $(N-2)/(12\pi)$ 及对偶界 | B182，B184，B237，H32，H51，H55，H57，H58 |
+| H60 | [三个边向的慢变偏移](work/rootwave/fold.md)在所有温度有二次上界，无须偏移为梯度 | H33 |
+| H61 | [平面内横向谱](work/rootwave/active.md)在偏移与场的平方根同阶时给有序点三维极限 | A7，B170，H34，H54，H60 |
+| H62 | [正荷插入](work/rootwave/insert.md)在定向作用下给局部两荷均值乘积的磁化上界 | B139，B170 |
+| H63 | [同面两荷源的非线性变分](work/rootwave/characteristic.md)在有序点允许任意连续严格正周期源及固定化学势比例，含有限阶场导数 | A7，H60–H62 |
 
 ## 尚未闭合的目标
 

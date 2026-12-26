@@ -27,6 +27,8 @@ $$
 
 ## 固定分量数的阈值与重入
 
+[单槽温度式 (7)](work/doubling/vacancy.md#温度与极限)在 $y=h^2/4$ 的首根 $-s$ 处，若有 $\sum_{i,b}c_{ib}\ge-Cs$，就能沿温度积分排除重入。现在[闭星尾项 (4)](work/doubling/dirichlet.md#无辅助方差的尾项)给每点 $O(\sqrt s/V)$ 的可和界。可继续比较两步和一步的点积留数，保留两种两步位移。只在有序紧区间算出的导数不足以控制区间端点。
+
 * 对真实变温，$N\ge3$ 可先看[垂直圆周公式](work/neutrality/thermal.md)。正项是各格点不同开路的数目，需控制条件圆周配分的径向导数随磁场的下降。[真实根的二荷增速](work/neutrality/bisector.md)现让所有固定分量数都可在小磁化段只估计[正交钉根差](work/neutrality/coefficient.md)。[星伸缩上界](work/doubling/upper.md)与之合用，在大磁化率区给严格的双侧余量。另见[全部分量的射影重抽](work/rootwave/refresh.md)与[逐表实场增益](work/rootwave/radius.md)。另一路在[最近邻系数](work/doubling/charge.md)下抵消取向，按[横向记录](work/doubling/balance.md)分离标量和环境项。[读有限个位](work/doubling/bit.md)已能保证每张表的标量增益，剩余两份环境的差。
 * [高斯重抽](work/resample/channel.md)允许读数噪声和重抽温度从 $b$ 同时改到 $t$，对全分量的一、二活动轴有严格导数增益。三分量在无磁化发散点的一次新报告已有强侧幂磁化与弱侧指数质量。若[渐降额外精度](work/resample/release.md)，可按每份确定输入做单步。在 $2\le N\le33$ 还可[逐份固定原噪声](work/resample/margin.md)。[去掉一格向](work/contraction/vertical.md)及[去掉整块频率](work/contraction/filter.md)仍能读出相应临界点。[正交重抽](work/contraction/orthogonal.md)在留一根空轴时有多项式谱隙，迭代时仍缺前一步报告分布的导数控制。
 * [一侧扣费](work/response/column.md)加强了实际喷洒对长路的容量增益。XY 在每个无磁化发散点有[根簇容量和二点](work/sign/potential.md)与[冻结磁化](work/sign/field.md)的因子 $\exp(c_s\sqrt{\log R})$，仍可能无无穷簇。已用[盒和纪录](work/response/record.md)和[标记律变换](work/response/tilt.md)去掉严格增幂所需的两尺度假设。给每条旧长路再喷洒 $R^{-\rho}$，以伸缩指数小的例外给出[同阶盒内体积](work/response/volume.md)超过 $R^{3/2+\eta}$，仍缺跨簇连通。一般分量可用[逐张活动平面长度表](work/sign/curvature.md)的转角代价，仍须处理条件核的随机性。[全分量单次时钟](work/sign/rim.md)和[两次时钟](work/response/mixture.md)可以撤去条件平面表，后者已无体积对数。四分量有[扩张比较](work/sign/block.md)，更高分量尚须比较任意扩大硬壁的磁化与角代价。
@@ -47,6 +49,8 @@ $$
 * [大分量窗口](work/large/beyond.md)把全部候选相界压至 $NG_0-\sigma$ 附近宽 $O(N^{-1/2-\eta})$ 的区间。[周期穿越](work/large/over.md)仍需 $L\le N^{1+10^{-6}}$。即使对每个固定幂都成功，也不允许先固定 $N$ 后送 $L\to\infty$。没有证明存在对所有 $N>N_0$ 的阈值重合或无重入。
 
 ## 任意临界边界
+
+自由盒异常时可将反向响应移至[横向核近对角的稀疏场点](work/centerstep/thin.md)，或用[双向偏转](work/sign/ternary.md)压低横向响应的绝对和。还须控制[不同供给点的配对损失](work/oneaxis/loss.md)或混合轴的负协方差。这些构造保留了实际自由边界。
 
 * [可和温区](work/response/summable.md)已得到任意确定外自旋下的一致指数短臂及 Gibbs 唯一性，限 $\beta\notin\mathcal D_N$。进一步有[整个内盒的指数比较](work/response/interior.md)和[非零场下的统一尺度](work/response/reach.md)，后者在齐次场用[已达簇的转角](work/sign/revolve.md)将起始距离降到 $C h^{-1}\log(2/h)$，仅已知横核指数尾时可用[长分量的方差](work/sign/trunk.md)。撤场时两者仍发散。核心是[多变量边界比较](work/sign/julia.md)、[先同号再按外端计费](work/response/animal.md)和[一根轴的对角识别](work/response/diagonal.md)。在临界点，[正场横核比较](work/response/insulate.md)仍适用于一轴无异号共存或普通自由盒极限。若与参考态不同，则[指定根的两项增长](work/response/rooted.md)必须同时出现。一般临界边界还缺消除冲突和加权和的上界。自由盒可用[独立稀疏场](work/oneaxis/sample.md)复现原场曲线，或在[两轴非负场](work/centerstep/quadrant.md)上只检验第一轴对第二轴均值的响应。还可用[固定位置场反向下降](work/oneaxis/reverse.md)、[多枚相对角零点](work/centerstep/pole.md)在[远处](work/centerstep/residue.md)的反向响应与[原图低谱变号](work/oneaxis/alternation.md)的限制。
 

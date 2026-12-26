@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**虚场首根的温度导数。** [全分量的单槽删除](work/doubling/vacancy.md)给每枚球面因子的有符号留数。改变一处辅助方差对应[两条跳链](work/doubling/jump.md)。[连通窗](work/doubling/pin.md)和[球内表示](work/doubling/dirichlet.md)给可和的留数尾，其首项由两步邻点响应决定。排除重入仍差一次根模长或单侧符号。
+
 **真实温度的一处变化。** [过点亏量](work/neutrality/deficit.md)与[两分量的补充](work/resample/neighbor.md)用一段有界绕路，给全分量的过点开迹权相对两段二点乘积的严格上界。[相邻两端](work/doubling/odd.md)在发散点给一条指定边对远二点的正响应。[两端标签的空间和](work/doubling/pair.md)只处理过点部分，尚缺绕行贡献。$N\le4$ 还可用[两窗偶部](work/resample/parity.md)和[内窗条件](work/resample/window.md)控制局部改变。
 
 **保留真实开边的符号喷洒。** [两次时钟](work/response/mixture.md)的指数尾适用全分量，证明用[同一开半球](work/response/sector.md)和[随机场强](work/response/product.md)。四分量以内可以去掉对任意扩大集合取的最小值，用[标记律变换](work/response/tilt.md)直接给条件体积的拉普拉斯上界。XY 在整个候选温区得到旧长路的[严格容量幂](work/response/record.md)和[同阶盒内体积](work/response/volume.md)。这里只改变固定记录上的符号图。
@@ -18,6 +20,8 @@
 **发散集上的化学势。** 令 $g$ 为单平面沿一根格轴的化学势体增压。对每个 $\beta\in\mathcal D_N$，[真实半径的零场棋盘](work/neutrality/tile.md)给 $g(\mu)\gtrsim|\mu|^3/\log^2(1/|\mu|)$，共轭定荷能 $e(v)\lesssim |v|^{3/2}\log(1/|v|)$。[自由内盒](work/response/screen.md)还给小增压时一段距离上的指数下降。小增压的区段还须满足[实场磁化率平台](work/neutrality/plateau.md)和[异号源的逐向限制](work/response/return.md)。[同号荷与实际二阶矩](work/response/scale.md)在 $N\ge3$ 给正场刚度 $\rho(h)\gtrsim\sqrt h$，[XY 窗口](work/secondaxis/window.md)将其补至 $N=2$ 且幂次严格小于 $1/2$。这仍允许零场刚度为零。[实场分割](work/neutrality/divide.md)及[全部距离的下界](work/contraction/threshold.md)已去掉[两窗递推](work/contraction/recursion.md)的双对数，在 $N\ge3$ 给零场盒和与化学势增压的乘积下界。[真温度质量](work/neutrality/interval.md)另由压强在发散点的二阶差控制。
 
 **冻结记录的幂次。** 任意有限分量的无磁化发散点，先在 $Q_{2R}$ 按任意外自旋取一根轴或一个平面的投影长度 $r$。令 $C^r$ 为同盒内耦合 $\beta r_i r_j$ 的自由方向点积。[有符号磁场的行列式](work/resample/determinant.md)与[多尺度磁窗](work/doubling/critical.md)给出某个 $\eta>0$，使 $\log\mathbb E\max_{x\ne y\in Q_R}(r_xr_y/C^r(x,y))^p\le C_p R^{1-\eta}$，其中 $0<p<3\dim P$，$P$ 是所取子空间。另有[高磁化点密度](work/resample/hot.md)和[原温的符号桥](work/resample/visit.md)。三分量的[冻结符号临界逆温](work/resample/order.md)几乎必等于抽表逆温 $\beta$，这里用零场平移不变态抽表，固定记录增加逆温 $s$ 后的自发磁化平均至少为 $c s^A$（$0<s\le1$）。关键是[易轴的自由穿越](work/doubling/interface.md)、[局部旋转耦合](work/resample/coupling.md)及[长簇粘接](work/doubling/gluing.md)。尚缺把抽表律同时改到 $\beta+s$。
+
+**偏移和慢变源。** 任一有序点上，[同面两荷源](work/rootwave/characteristic.md)的非线性变分式允许严格正的连续周期表及有限阶导数。[不同偏移的记录熵](work/rootwave/compare.md)给 $N\ge3$ 时[三次余项](work/rootwave/cubic.md)的系数下界 $(N-2)/(12\pi)$。这里尚无匹配的上界。
 
 **有序点的真实质量。** 固定任意有限 $N$，在有序集的紧区间上，[正场横向质量](work/rootwave/pole.md)满足 $\tau_h\sim\sqrt{m h/\rho}$，并有幂次误差。[全部固定偶阶角流](work/rootwave/power.md)与[逐块实场](work/rootwave/expense.md)给 $N\ge3$ 时 $g(\mu)-\rho\mu^2/2$ 的对数指数恰为三，[逐块熵](work/rootwave/equator.md)将下界提高到严格三次，尚未确定系数。XY 上界可取 $O_\epsilon(|\mu|^{13/4-\epsilon})$。[同面两参数](work/rootwave/dyad.md)还给 XY 在 $|\mu|\le K\sqrt h$ 的联合压强中 $h^{3/2}$ 项。另有[单荷与磁化的过渡](work/rootwave/tangent.md)。
 
@@ -93,6 +97,8 @@ $$
 **温度积分。** 取增压 $P$，$R\asymp P^{-1/3}$，$Y$ 是距离 $[R,2R]$ 上各点积增量的最小值，$d$ 是最近邻增量。[有序区的连通谱](work/response/band.md)给出[所有长键的小场首项](work/response/distance.md)，$Y\sim(N-1)m^3 hR/(8\pi\rho^2)$。若 $m=0$ 则 $Y\ge M^2/2$。[两种失败的区别](work/response/criterion.md)在同一尺度上只读 $Y>0$ 的温度。重入要求 $[-d]_+/P$ 的温度积分无界。若该积分在正紧区间上一致有界而阈值分开，则在两阈值之间任一内紧区间上，$R[d]_+/Y$ 的温度积分为 $O(h^{2/33})$。
 
 **重入。** XY 的有序集已知为一个区间。对一般 $N$ 仍须排除有序分支的有限右端，也不能预设 $\mathcal D_N$ 为区间。
+
+**有限截面。** [奇偶谱顶](work/resample/walsh.md)在奇部与扣除全部标量的偶部各只有一个首副本。对 $N\le4$，[双层正锥](work/resample/transfer.md)使偶部只须扣去真空，无需有序假设。
 
 **有序长柱。** 在 $L$ 为偶数、能量为 $O(1/L)$ 的整个窗口，[两层亲和度](work/doubling/affinity.md)和[内部类型次序](work/doubling/degree.md)给[全部振子、横动量和整数重数](work/doubling/oscillator.md)。以重数空间计，减去 $C_{\mathcal R}/(2\rho L)$ 后的 $LE$ 趋于 $2\pi\sum_{k\ne0}|k|a_k$，内部次数至 $D\sqrt L$ 一致。对真实立方周期，[整除事件](work/doubling/permutation.md)给出任意两个有序温度之间普通键数差的积分，仍须控制其正部。
 
