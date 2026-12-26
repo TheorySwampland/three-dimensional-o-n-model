@@ -30,6 +30,9 @@ class MomentPolynomial(Counter):
         result.update(other)
         return result
 
+    def __neg__(self):
+        return self * (-1)
+
     def __sub__(self, other):
         return self + (-1) * other
 
@@ -69,11 +72,10 @@ def beta_factor(j):
     return values
 
 
-def expand():
-    terms = homogenize()
+def expand(terms, size):
     factors = [beta_factor(j) for j in range(6)]
     result = Counter()
-    for powers in combinations_with_replacement(range(6), 6):
+    for powers in combinations_with_replacement(range(6), size):
         value = sum(
             weight * prod(factors[j][d] for j, d in zip(order, powers))
             for order, weight in terms.items()
@@ -100,7 +102,7 @@ def use_gap(polynomial, i):
 
 
 if __name__ == "__main__":
-    polynomial = expand()
+    polynomial = expand(homogenize(), 6)
     for index in range(5, 0, -1):
         polynomial = use_gap(polynomial, index)
     coefficients = list(polynomial.values())
