@@ -1,0 +1,14 @@
+# 牛顿尺度与二荷的内外传递
+
+**研究推导，待复核。** 返回[非高斯性结果清单](../RESULT.md)。取三维最近邻零场铁磁单位球面，固定有限整数 $N\ge3$，[偶周期磁化率端点](../../continuity/endpoint.md)先取周期热力学极限。$g_r,b_r$ 为轴向一荷二点和二荷二点的平方根所用的[单位](cross.md#结论)，即 $g_r=G(0,re_1)$、$b_r^2=\langle z_0^2\bar z_{re_1}^2\rangle$。下表列出传递所需的直接依赖，各项不预设 W。
+
+| 项 | 直接依赖 | 结论 |
+| --- | --- | --- |
+| N1 | [普通增长](../twoplane/regular.md)、[两窗](../arrival/distant.md)、[分格高矩](../arrival/apart.md) | 设内端 $b_h\lesssim(r/h)^\rho b_r$，$3/2<\rho<3$，外端 $X_s\lesssim s^3g_s$。$u=g_s/g_r,\ v=b_s/b_r$。内外桥一访至少为 $c b_r\sqrt u$，外桥两访至多为 $C_\theta b_r^2v^\theta$，$\theta$ 可任意接近一 |
+| N2 | N1、[角图双角比较](../onset/planes.md) | [分开两处标记](cross.md)在 $\rho<2$ 给 $v\gtrsim_\epsilon u^{2+\epsilon}$。[外窗双角](outer.md)允许 $\rho<9/4$，保留 $b_r/g_r^2$ 的三分之一次幂。$N=3,4$ 可直接用[逐项积](../reconnect/product.md)得 $v\gtrsim u^2$ |
+| N3 | N1、[两份角图](../arrival/planes.md) | [内窗混合亏损](defect.md)在 $N\ge4,\ \rho<12/5$ 给带条件亏损的一访上界。[振幅比较](reveal.md)在 $N\ge5$ 将它换成删去真起点后的总变差界 |
+| N4 | N1、[逐点停报](../onset/clock.md) | [定位](locate.md)在 $2\le\rho<3$ 给外臂表与起点对切口的预测。结合 N3 得[两种涂色](sector.md)的可辨性比较。另有[按真起点筛选](selection.md)，以接受率乘条件磁相关度量任何事后保留的切口 |
+| N5 | [逐点停报](../onset/clock.md)、[弱窗三次比较](../returnpath/cube.md) | [同一张末图](terminal.md)给 $v\gtrsim u^2\Lambda^2$，$\Lambda$ 为两份起点律的重叠。[强型估计](transport.md)保留多步起点移动。[留侧比较](patch.md)用[余图点对](../onset/pixel.md)给未动侧的共同均匀下界 |
+| N6 | [上指数路线](cap.md)、[平坦尺度](edge.md)、[去重迹下界](trace.md)、[合并上界](../returnpath/midpoint.md) | [磁上指数二](limit.md)时 $p=\limsup\log_R(R^3 b_R)\ge15/11$。较早的次数改进与一般 $x$ 的结果见总表 B10、B15、B22 起的条目 |
+
+N4 要越过指数二，仍缺可保留固定正比例且条件磁相关达到 $\sqrt u$ 量级的筛选。N5 的留侧比较还须覆盖实际弱桥的足够质量。N6 尚不能给出 $p>3/2$ 所需的可积纪录。
