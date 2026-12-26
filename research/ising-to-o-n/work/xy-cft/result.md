@@ -916,3 +916,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X373 | [同一凸帽的短边](secant/sector.md)给 $\int_0^{k\log2}\lvert D_*(e^t)+N(2e^t)/2\rvert\,dt\lesssim P_k$。[有号比较](secant/balance.md)的末端平均误差至多 $CP_k[m^{-1}+(1+\lvert\log v\rvert)^{-1}]$ | X372、[方环闭口](secant/ring.md)、[圆角](secant/cap.md) | $m$ 为末端集长度。更快的角度下降率仍需另证。保留 $N$ 的有号项 |
 | X374 | [周期磁点板](secant/field.md)、[热核动量差](secant/momentum.md)和[有隙磁点](secant/source.md)允许以有界收缩词替代热隙中原格的实际归一磁点 | X370、[负矩](../non-gaussianity/cascade/radius.md)、[磁点棋盘](stress/smallball.md) | 原格。对真全格及原文二幂周期横截面，仍需把指标和移动区域送入同一份极限试验 |
 | X375 | [荷能和净流概率](cofinal/charge.md)给 $nE_n(q)\asymp-\log\Pr(W_{\rm flow}=q)$。$1\le q\le n^2$ 时单位为 $q^{3/2}$，以上为 $nq[1+\log(q/n^2)]$。立方环面 $\Pi_n\asymp1$ | X370、[转移谱](../lee/spectrum.md) | 周期时间，横截面取周期或自由侧壁。这里 $q$ 是正整数荷，非标度维数。双向量级未给常数的收敛 |
+
+## 从有限投影到周期试验的判据
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X376 | [有限相邻差](fixed/chain.md)及[时间管](fixed/tube.md)将实图检验化为有限表。[一小片类空点](fixed/analytic.md)与[有界正弦](fixed/sine.md)再把二点和高阶合到[同一列 Gram 表](fixed/table.md) | X322、[整段平静](fixed/past.md)、[类空解析性](mirror/spacelike.md) | 若每份整段平静场有 $\limsup_m m^{3/4} K_m>-\infty$ 即有连续单调量及不动场的共形性。可各选子列。尚缺下界 |
+| X377 | [上下两个实空间](fixed/envelope.md)及[同列近光试验](fixed/chart.md)在对数经验极限几乎处处给两种包络内的[高度一阶响应](fixed/response.md) | X370、[斜带混合差](modular/slope.md)、[推进](modular/graze.md) | 无 W。局部四项式没有给任意背景可加性，经验极限也未覆盖所有晚期时刻 |
+| X378 | [共同增益下的私有噪声](relative/noise.md)使两份报告的高次差在大盒中自动收缩。原格复制可用大盒的判别距离同时控制小盒 | X308、[偶磁词的跨边](../os/cluster.md) | 仍须对实际格距取得指定的低阶或有限盒门槛 |
+| X379 | [一只周期盒的匹配](multiplication/period.md)可由[正磁窗负矩](multiplication/bessel.md)换成固定网格及截断。[两端同时变权](multiplication/mixture.md)直接给秩至多 $\exp(Cm^3)$、误差 $Ce^{-c\sqrt m}$ 的两远真盒二阶预测 | X370、X45、[有界报告桥](multiplication/compact.md)、[磁场芽与径向带](multiplication/germ.md) | 需原文的周期小量。共形时得 $\log\dim E_D([0,L])\le C(1+L^6)$。可替换普通匹配和径向有限带，仍须处理平坦外微分和三点检测 |
+| X380 | [两种同号主幂的实倾斜](multiplication/threshold.md)从下极限的曲率给宽窗及尾部检验 | X198 的磁窗定义、[全格距伸缩](normalization.md) | W。在尚未使用 H 的步骤区分上、下极限 |

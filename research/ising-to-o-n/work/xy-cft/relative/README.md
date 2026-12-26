@@ -4,6 +4,8 @@
 
 目前输入较少的一条链从[全部有限盒的共同坐标](metric.md)出发。对数密度及高斯后验给真实步的逐盒紧性与有限维正定性。为了得到本页的长度估计，还需[大盒相对尾和投影漂移](metric.md#只留大空间盒的相对尾)或[对数时间窗上的读数](metric.md#允许一次对数时间窗和小幂损失)，以及相对互易。这一条链不用其它分支的真角分隔、柱曲率或错配预测条件。
 
+另一条链用相邻两份报告的分辨尺度。由[原格任意块复制](noise.md#原格复制使固定盒都低一阶)和[偶磁词的两条跨组边](noise.md#只需分辨盒长严格增大)，只需在[普通时间平均](noise.md#失败时的普通时间平均)后，对某一列二倍等待长度给可求和的条件低阶费用。它能跳过投影漂移和互易，代价是要在增长的空间盒上比较两种真实输入。以下各项是不同充分条件及其局部推导。
+
 [Ising II 的全列选择](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/UniqueLimit.lean)使用同一尺度步在等式场附近的解析坐标。[实际配对](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/ActualRelative.lean)在驻定的形式参数上用标记二点的互易性，得到 $G(0)>0$ 和 $|\operatorname{skew}(G Df)|\lesssim|f|$。[弱原函数](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Selection/ChartFinal.lean)再控制真实轨道。这里改用 XY 的[双向降维](../isolation/reduction.md)和[逐项加权估计](../isolation/weighted.md)。可以保留附加方程，只在一次访问的内部检验，配对有有限阶线性判据，也可以直接做两槽的实数比较。不要求控制所有径向极点或所有变分方向的谱。
 
 ## 结果与依赖
@@ -24,6 +26,8 @@
 * R14 [真实格胞截面](section.md)由 R11 和一条对数似然恒等式取得实际坐标和定标。[保留一个方差](section.md#多留一个方差读数时的简化)时可只测一种随机振幅。再给[真实步长的相对余差](section.md#只在真实步长上作降维)，可免去全空间解析性。[混合变化](section.md#两份真实读数的混合变化)给 R1 配对的有限维检验。
 * R15 [正权后验割线](metric.md#一步割线的正权公式)逐盒有[紧的一阶主项](metric.md#固定盒的全部大字母)，在任一有限维切空间可取[有限表的正定配对](metric.md#一张有限表的正定配对)。这里保留所有有限盒，因而不需 R14 的预测收敛。
 * R16 [有限读数外的收缩](section.md#只在有限个读数外要求收缩)和[允许小幂损失的长度界](metric.md#允许一次对数时间窗和小幂损失)给两个进一步的选择判据。真实投影漂移的要求与先作谱分类的版本不同。尚未取得相应的相对余差及互易。
+* R17 [共同增益下的私有噪声](noise.md)在大盒里高阶自动收缩，$h<3/4$ 时固定振幅可只留零、一阶。[调振幅](noise.md#两边分别调一次振幅)后改用更重视大盒的距离，可只留零阶。两种低阶估计均待证。
+* R18 [原格复制](noise.md#原格复制使固定盒都低一阶)将一个大盒的真实判别距离传到全部小盒。由此有[绝对门槛](noise.md#只测一个随格距选择的盒)、[对数窗](noise.md#在对数时间窗内只成功一次)及[普通时间平均](noise.md#失败时的普通时间平均)三种判据。最后一种只比较[一只分辨盒及此前的粗报告](noise.md#一个分辨盒和已经读过的粗表)，不要求每个窗口都有成功步。这里不用非高斯性或任何谱带条件。尚缺共同历史的低阶费用上盖。
 
 ## 真实访问的两个端点
 
