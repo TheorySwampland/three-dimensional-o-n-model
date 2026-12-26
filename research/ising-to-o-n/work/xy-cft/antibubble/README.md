@@ -10,3 +10,4 @@
 | B4 | [齐次场的远端横向二荷](remote.md)在磁化半径外按距离倒数衰减。同一实色场路在两个遥远盒中各有自然时间的质量趋零 | [六面反射范数](../../continuity/prediction.md)、[弱磁化平面](../amplitude/layer.md)、[一枚访问点](../arm/pairing.md) | 用 W。平方和 (4) 另需横向二荷的行和估计 |
 | B5 | [二荷与普通标记的正交乘积](tensor.md)以带一条普通横腿的行和及轴向反射给出交点外再放一枚标记时的远端平方小量 | B4、[真实场腿时间](../amplitude/planar.md)、[局部净荷](../pressure/net.md) | W 且 $M\asymp a_s,\ hMs^3\to0$。处理了物理自旋上的差，路径展开中尚有符号 |
 | B6 | [普通横腿与额外纵腿](extra.md)把 B5 推到固定数目的额外纵腿，含两处有向普通标记的差 | B5、[短偶极](../amplitude/external.md) | 条件同 B5。四处接合式 (4) 有访问次序的符号 |
+| B7 | [四条分支与删圈记录](affinity.md)把交点四臂计时的负指数估计化到两个二荷背景的 Hellinger 亲和度，补配后的续段只付磁化平方 | [不同开迹](../../large-charge/ghost.md)、[双份删圈](../separated/erasure.md) | 有限图。W 用于末节。尚缺反号背景的区分及第二长分支 |
