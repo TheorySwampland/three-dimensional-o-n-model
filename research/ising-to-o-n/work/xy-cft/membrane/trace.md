@@ -12,7 +12,7 @@ $$
           \partial_t\!\int F\,dP_t=\int F T_t\,dP_t,\qquad
                  \|T_t\|_{L^p(P_t)}\le C_{p,d,C_0}\quad}           \tag{1}
 $$
-对每个有界 Borel 测试 $F$ 及每个 $2\le p<\infty$ 成立。常数与所选的分布族 无关。还对每个 Borel 事件 $A$ 有
+对每个有界 Borel 测试 $F$ 及每个 $2\le p<\infty$ 成立。常数与所选的分布族无关。还对每个 Borel 事件 $A$ 有
 $$
              |P_t(A)^{1/p}-P_v(A)^{1/p}|
                   \le C_{p,d,C_0}|t-v| .                          \tag{2}

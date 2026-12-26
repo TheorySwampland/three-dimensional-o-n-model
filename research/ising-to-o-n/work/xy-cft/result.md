@@ -490,3 +490,15 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X161 | [任意弱外根的全阶格差](interior/regular.md)与[逐点时间](interior/visit.md)只付 $M_1(s)^\epsilon$。[逐档单侧下尾](interior/cone.md)及[固定点首达前缀](interior/prefix.md)以相同代价给真实首达前的下尾与单臂全变差逼近 | X111、X114、X116、X136、[全格单臂](amplitude/fresh.md) | W、H。多档下尾有内半径截止，指数不依赖 $\epsilon$。X139 仍要求离端整带 |
 | X162 | [同号磁团逐腿换宽](twoleg/width.md)及[共同镜距](twoleg/height.md)把[双腿插入](twoleg/insert.md)化成同一镜面上的范数比与夹角，允许两团的宽度不同 | X113、X116、X141、[整数背景的大集合](winding/quorum.md) | 逐腿只需 W，插入加 H。还需异宽单位向量内积有下界，且相邻阶有足够差额 |
 | X163 | [夹角与增量](twoleg/angle.md)用差荷行列式沿宽度传递。若各固定阶反射范数的相邻比有联合主幂，则 $\sup_s\Lambda_L(s)<\infty$，从而 U | X162、[角差谐波](smoothing/ladder.md)、[行列式](surface/determinant.md)、X118 | W、H。宽度比只需增至多对数。固定倍率先取极限还没有给该联合主幂 |
+
+## 只留一组平行板或一条改值路径
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X164 | [两板之间的切向裁剪](membrane/slab.md)将 X144 的三向格网改成[一族平行板](membrane/plane.md)，可带外框。带框时只剩单板和相邻两板的交错和 | X143–144、[硬角旁两张白表](separated/raw-touch.md)、[薄层](separated/plate.md) | W、U。整组可以撤框，单项还须给定同一外框 |
+| X165 | [单张板的法向得分](mask/plane.md)与宏观磁词的配对多出厚度比的平方根。若板数与厚度之积至多 $N^{1/2-\delta}$，可消去不带框的全部单板项 | X143、[整层 Markov 性](../ising-ii/plane.md)、[镜面预测](separated/plane.md) | 真磁镜奇读数只需无接触的幂二点及相似律。带噪应用用 W、U。没有消去两板相互作用 |
+| X166 | [交换真磁场的局部内核](mask/slow.md)将第一轮配对限制在平均条件投影 $K$ 的 $1-K\le N^{-2+\xi}$ 谱段，$\xi$ 可任意小 | X97、X144–145、[真磁开带分隔](entropy/domain.md) | W、U。测试窗互离。尚需慢谱上的配对小量 |
+| X167 | [一轴绝对值和任意弱白表](operator/axis.md)恢复两色磁窗。连续极限只需一色白表和与该色不共本征轴的二荷分量。[振幅给定后的协方差](operator/posterior.md)在真实白表上有 Hilbert–Schmidt 小量 | [真二荷反号降阶](pole/lower.md)、[联合磁矩](integrated.md)、[密度导数](isolation/likelihood.md) | W。仍保留振幅信息，不是单色白表本身的恢复 |
+| X168 | [两个互斥稀疏集](operator/selection.md)保留两色磁窗，白表精度省严格幂。[全图无标号簇](operator/divide.md)的恢复阈值为 $vN^3\sqrt{G(Ne_1)}\to\infty$。[局部开闭](operator/cluster.md)可替换真实后验协方差的两端 | X167、[六点交换](pole/gram.md)、[截断簇数](risk/truncated.md)、[穿越体积](erasure/thin.md) | W、H。阈值必要性只用 W。无标号分区须包括所读点在全图的连接 |
+| X169 | [同档高水平外似然](clock/level.md)足以给多源传播所需的跨层超额估计，严重度 $n$ 时每层只开至多 $n/\log^B n$ 个孔 | X147–148 | W、U。同一高水平在多层同时超标的频次与成团相关都待控 |
+| X170 | [单边提升](sampling/lift.md)在改变分格时与边界交换，仍只用固定条边。[同一末点](sampling/path.md)把共形归到一条有序路径的条件核变差权。[单步](sampling/edge.md)有任意预定多项式空间衰减 | X149、[平稳计划](paths/height.md)、[多区域估计](exit/many.md) | 提升为有限核恒等式。共形应用用 W、U，路径总权某个 $p>1$ 阶的多项式界未证 |
