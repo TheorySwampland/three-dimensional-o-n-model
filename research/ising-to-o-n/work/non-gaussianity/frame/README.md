@@ -5,6 +5,7 @@
 | 从哪一步出发 | 可用的结论 |
 | --- | --- |
 | B67、B69 | [两团逐点界](../onset/pin.md)、[指定桥小盒矩](../onset/visit.md)给一次量级及高阶上界。[真面入盒](scale.md)在内外尺度可比时给实际触盒概率上界，三者均不用 W |
+| B85、B86 | [两种平面](sectorpair.md)和[小剂量窗口](sector.md)在四分量给真实二次势的磁响应及一致余项，不用 W |
 | D80 至 D83 | 小盒二访过小时可[放大](zoom.md)到分开的同号外腿响应呈体积乘积。[真实双臂](rare.md)及[直连一访](direct.md)两种取样均恢复内窗磁矩，绝对值的位置不同 |
 | D84、D86 | [平滑终窗的秩一式](../blocktilt/rank.md)、[单臂精确调零](zero.md)给 $C_i=A_i d_i+o(1)$ 和 $C_i\ge2\sqrt{\alpha A_i}-o(1)$。$A_i$ 是直连一访，$C_i$ 是两臂中标记一臂的时间系数 |
 | D85、D87 | [一格点的极点](../overlap/pole.md)和[直连末图一访](../overlap/passive.md)迫使两臂同时有正时间。[交叉判别式](../overlap/discriminant.md)允许两枚不同终窗 |

@@ -128,6 +128,8 @@
 | B82 | B81、[实际时间](traceaxis/active.md) | [平行臂占时](fock/ratio.md)把 B81 所缺改进归到 $F^5V_2\lesssim_*V_3$，树上成立。[带标记矩阵](onset/harmonic.md)在一般角图给出含相消项的精确界。若所需比较有幂损失，一臂、二臂的归一占时均值之比必须趋一 |
 | B83 | B82、[双图初访](continuation/shift/angle.md)、[指定配对的单边重数](reconnect/edgecount.md) | [多处阻尼](fock/laplace.md)及[接纳点的访问次数](fock/retune.md)在比例相消时强制三角形扣量后的荷比下降、两份试验都出现对数多个公共点。单批的访问与余量矩适用全部分量 |
 | B84 | B34、[相图组的高点截断](../../../phase-diagram/work/fieldpower/cut.md)、[磁化比的分部](../../../phase-diagram/work/percolation/picone.md) | [旋转流的分列截断](fock/column.md)在取正部后保留凸性余项，用负项支付发出端切幅，给接收点的一次微分估计。低响应一端的剩余通量待控 |
+| B85 | [开链染色](traceaxis/color.md)、[二次场的角比较](traceaxis/field.md) | [四分量两种分面](frame/sectorpair.md)把单色偶矩在相反平面势下的偶部变化量控制为剂量平方乘开链二访矩，奇部有精确一阶项 |
+| B86 | B67、B85、[短表](../../../phase-diagram/work/targetclock/chart.md)、[实际时间分格](../../../phase-diagram/work/targetclock/reserve.md)、[两根远腿](../../../phase-diagram/work/targetclock/distant.md) | [站点势窗口](frame/sector.md)在四分量给两平面的真实小剂量 Taylor 余项。远盒宽度 $r$ 上给 $t/m_r$ 的相反势时，磁二点相对响应除以 $t$ 与 $b_R^2/(b_s b_r)$ 可比，不用 W |
 
 ## 桥、圈和磁链
 
@@ -243,7 +245,7 @@
 
 ## 极点尺度与双层压力
 
-下表的格距推论共同使用 C8，外场强度取 $t\asymp d_R^{-1/4}$，其中 $d_R$ 用主磁窗。有限图恒等式本身不需要 W。
+下表按各行所列假设使用。极点尺度的推论取外场强度 $t\asymp d_R^{-1/4}$，其中 $d_R$ 用主磁窗。可积纪录上的联合律见 C8。有限图恒等式本身不需要 W。
 
 | 编号 | 直接前提 | 结论与证明 |
 | --- | --- | --- |
