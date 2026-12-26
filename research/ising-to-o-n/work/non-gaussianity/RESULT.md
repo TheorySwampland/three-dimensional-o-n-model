@@ -35,6 +35,7 @@
 | A25 | A1、[振幅格条件](../os/vector/cluster.md)、[同侧两端](discovery/front.md)、[原图生成树](cascade/tree.md) | $N=3,4$、可积纪录上，[有限阶真外圈预测](flux/appell.md)经[真实边缘扣除](flux/tree.md)足以给磁四阶亏损 |
 | A26 | A25 的分盒、[高斯一次投影](symmetric/projection.md) | [每点一次符号](onset/binary.md)及[单条分支](onset/comb.md)改用弱报告前缀，条件矩只涉及 $O(\log\log R)$ 枚标记。A25、A26 的预测条件均待证 |
 | A27 | A1、[两窗实对称表示](continuation/response/ising.md) | [磁根前缀和](blocktilt/fan.md)对正窗分解有 Ky Fan 型超可加性。在最近根倒数相对 $R^\Lambda$ 的向下纪录上，非空可见根表的倒数不属于 $\ell^{3/\Lambda}$ |
+| A28 | A25、有限区 Gibbs 性 | [逐层高斯切口](flux/rim.md)将给定整圈后的矩下降换成相邻两层函数的梯度预算。若有同文 (2) 的二阶平移连续性，[近簇平移](flux/slide.md)给出 A25 的全部预测界 |
 
 ## 增长与首达
 
@@ -99,6 +100,14 @@
 | B55 | B46 至 B49、B52 的第三窗上尾 | [包围层](splice/remez.md)和[整块比较](newton/patch.md)控制留侧桥的逐点下界。另有[有荷层](schur/enclosure.md)、[法向分位数](schur/median.md)与[斜向插值](schur/oblique.md) |
 | B56 | B44、B46 | [转场](splice/angle.md)、[逐对缩放](splice/gauge.md)和[响应分档](splice/level.md)限制未动侧上同时出现许多分裂 |
 | B57 | B43 的内外尺度、B46、B52 | [末图两起点](newton/terminal.md)及[弱端转移](newton/transport.md)把两尺度比较转为抽样律的重叠。[一访位置](newton/locate.md)、[振幅辨色](newton/sector.md)给传递失败时的检验 |
+| B58 | B34 的旋转流、B37、[磁系数](returnpath/pair.md) | [磁历史纪录与稍后取窗](fock/scale.md)给 $p=9/8\Rightarrow x<21/16$ 且普通下指数至多 $(59-\sqrt{409})/32$ |
+| B59 | B37 的角矩计价、B40 的游程 | [两组各三荷](fock/third.md)在 $x=9/8$ 将游程计数的距离比指数降至 $15/16$。[单个磁盒](fock/single.md)在 $p=9/8$、$X_R\le R^{9/8+o(1)}$ 时强迫跨盒接触列含端距至少 $R^{1-o(1)}$ 的游程 |
+| B60 | B43、B46、B57 | [按起点筛选](newton/selection.md)及[保留受控点对](newton/truncation.md)给 $2\le\rho<12/5$ 时 $b_s/g_s^2\gtrsim Y^{6/\rho-2}/[1+\log(2+Y/u)]^C$，其中 $Y=b_r/g_r^2,\ u=g_s/g_r$，外端要求 $X_s\lesssim s^3 g_s$ |
+| B61 | B52、B57、[带背景的四标签比较](../large-charge/labelexchange.md) | [三桥](overlap/triangle.md)、[交错分辨](overlap/affinity.md)及[指定两枚真终点](overlap/negative.md)在 $v=b_s/b_r=o(u^2)$ 时给出忘掉原桥后的终点乘积与给出原桥后的分辨，去掉三荷与对数要求 |
+| B62 | B57、[单圈时间](insert/sample.md)、[根触面](../continuity/real-wick.md) | [真实桥直径](overlap/escape.md)在 $2\le\rho<3$ 控制外端响应加权后的长桥。[树例](overlap/tree.md)排除用此项与同号四点亏损在一般有限图上控制磁预测 |
+| B63 | B51、B55 | [中值取样](schur/forest.md)、[一批表](schur/catalog.md)和[首层幂下界](schur/relative.md)用于任意平衡角表和真实留侧桥。要求普通盒和可比于轴值乘体积，且轴值跨距有相对严格幂 |
+| B64 | B51、[弱腿逐配对](unmarked/extra/weak.md)、[两窗半正定](../../../phase-diagram/work/doubling/twin.md) | [有向四点核](newton/directed.md)将固定远窗下的二荷比例在两个普通尺度间传递。长步损失距离比平方，短步有小亏损时只损一个与步长上界无关的常数 |
+| B65 | B51 的平衡角表、[两荷源](../continuity/cone-source.md) | [Laguerre 多项式](schur/laguerre.md)以各窗自身亏损及窗间有向总量控制任意阶消去 |
 
 ## 桥、圈和磁链
 
@@ -205,6 +214,8 @@
 | C99 | C87 至 C89、C91 的一访插入 | [临界实根](overlap/critical.md)、[一枚实轴](overlap/coordinate.md)和[直接接合](overlap/matching.md)可保留多对接法。[两臂各一访](overlap/erase.md)的损失界允许[追加普通桥](overlap/ordinary.md) |
 | C100 | C85、C90、C91 | [未动域](returnpath/open.md)、[当前磁行](largefield/exterior.md)及[直接桥](largefield/enclosed.md)确定格点一访密度。另见[局部场](duplicate/sourced.md)和[倒读末段](duplicate/reorder.md)对奇异点的限制 |
 | C101 | C90 的倒响应、B52 的有限图比较 | [多次辅助扣桥](nullcone/reciprocal.md)以同一时钟控制倒根变化，[奇异部分](nullcone/singular.md)按倒根漂移计费 |
+| C102 | C100 的改序、C85、C91 | [同号两插入](duplicate/separation.md)排除直接中段在两侧均未到达的开半空间占时。[异号两插入](duplicate/predecessor.md)使一访奇异性沿真实时间逆传，不要求正的额外首根 |
+| C103 | C100、C102、[条件端点行](newton/row.md) | $N\ge4$ 时[中段转移](duplicate/transfer.md)在可积二荷纪录上消去一访奇异部分，宽纪录还须其 (5) |
 
 ## 极点尺度与双层压力
 
@@ -283,6 +294,8 @@
 | D69 | C8、D64 的磁平方、[反侧判别式](blocktilt/satellite.md) | **[全部固定有限分量](blocktilt/short.md)** 在 W 和可积纪录上都有 $K\not\equiv4\alpha^2G^2$，不要求单质量。[一致缺口](blocktilt/gap.md)含相应的合格切线 |
 | D70 | C8、[球冠增长](blocktilt/cap.md)、D69 的反侧判别式、C6 的单侧杀死 | [局部高阶恢复](blocktilt/recover.md)和[反侧压低磁平方](blocktilt/vanish.md)对**全部固定有限分量、任意正磁谱**给 $E=0,\ K=2\alpha^2G^2$。不要求可积纪录以外的增长或根谱条件 |
 | D71 | D70、[磁极点前的预测](blocktilt/pole.md) | [中场](blocktilt/medium.md)、[实轴上界](blocktilt/axisbound.md)在三、四分量覆盖整个极点尺度，高分量另由[前段根表](blocktilt/root.md)给出可用场强 |
+| D72 | A27、D70 | [根幂和的 Pick 性](blocktilt/pick.md)与[极点和纪录同步](blocktilt/synchronize.md)在 $p>17/9$ 时提供可积纪录，其极点尺度或无可见根，或根倒数前缀和至少有幂增长 |
+| D73 | D70、D71 的极点尺度、[纵向高频](harmonic/longitudinal.md) | [带场报告](blocktilt/report.md)、[软命中](blocktilt/incline.md)、[随机小盒](blocktilt/jitter.md)与[圈表](blocktilt/table.md)在 $\liminf b_R/g_R>0$ 时将[极点横向余项消失](blocktilt/transverse.md)推进到 $N\ge5$，要求场强乘亏损四次方根留在正紧区间 |
 
 ## 尚缺的蕴含
 
