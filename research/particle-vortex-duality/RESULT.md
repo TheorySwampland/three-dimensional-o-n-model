@@ -111,6 +111,12 @@
 | M11 | [质量倍增区间的一项局部热差](work/mass/spread.md) | M2、M4、A3 的选尺度 | 另假设 (S) 的临界盒归一增量上界。在所选列所有固定正质量有非退化热极限，区别于周期正弦模条件 |
 | I12 | [单周期的错位复制](work/insertion/single.md)与[磁空间的一枚流板](work/insertion/single-field.md) | I2、I5、I7、I9 的方法 | 只需孤立的 $m=2^j$ 上 $\mathcal T_{m/32}+D_j$ 有界及同列非零磁输入。只认定单流，未认定压缩保多流 |
 | R10 | [磁投影下的整条质量轴](work/radial/spectrum.md) | R3 的三点和反射正性、B2 质量表示，或 R8 | 同列共形磁模板下谱测度支配常数乘 Lebesgue 测度。再用 D4 比较要求实际规范流隙乘长度趋零 |
+| B10 | [二次减除后的完整协方差极限](work/current/subtraction.md) | B8–B9、单轴 Stieltjes | 两动量差有界等价于任意一个有旋窗两个倍率的抵消差上侧有界，容许原始方差发散及四次逃逸 |
+| P7 | [抵消差的正下界和有限 Taylor 系数的长度无关检验](work/match/moment.md) | B4、B10、P5、G4 | 有磁见证则两倍率差有正下极限。实际有隙且四次动量系数有界时，仅比较有限个高阶系数即可排除任意给定 $e^2/M$ 上限 |
+| H2 | [周期板与分离光滑性](work/shell/period.md)、[壳方差差阵](work/shell/difference.md)及[单键的整壳一阶预测](work/shell/edge.md) | H1、I8、删边和两壳比较 | 柱曲率一致有界给 $h_j(R)\lesssim R^{-2}$，取有限自由盒或自由极限 |
+| T12 | [光滑流分块的热响应](work/thermal/partition.md)及[整空间的联合生成函数](work/thermal/background.md) | H1、T6–T7、T10 的温度单位 | 柱曲率和磁尺度条件，所有有界非正热剖面同列，保留全阶磁流接触。无需 H2，非退化仍待证 |
+| I13 | [有限磁板与弱单流](work/insertion/unbounded.md) | I12 的单周期部分、I9 的压缩方法 | 只加单周期 $F_j+D_j$ 上界与同列磁输入。强局域再用分离磁轴值在远处可和 |
+| R11 | [孤立尺度上的初级单流](work/radial/single.md) | I12、R8 的径向方法 | M、应力四点正和固定同色磁对的有限能值条件，详见文内假设 |
 
 ## 交接
 
