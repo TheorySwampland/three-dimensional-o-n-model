@@ -307,6 +307,9 @@
 | H51 | [三荷以上截能跃迁的普适常数](work/shell/fock.md) | H50、H49、S15 | 同 H50，固定 $q\ge3$。球面平均在能量至多 $E$ 的荷 $m,m+q$ 两块间范数为 $\mathfrak c_l(E-L_{\lvert m\rvert})_+^{l-1}+o(E^{l-1})$，常数由两种玻色粒子的 Fock 空间确定。绝对误差对全部整数 $m$ 一致，限制空间旋转标量亦成立，未给剩余能量趋零时的相对误差 |
 | H52 | [两个高荷之间合并小荷的上界](work/shell/cap.md) | H44–H45、S24、球面同号正性及真磁预测 | 同 H44，固定整数 $q=2a+b\ge3$，$b=0,1$。每个 $\eta>0$ 都有 $f_{j,q}\le C_{q,\eta}(1+L_j)^{L_q-\beta_q+\eta}$，$j\ge q$，$\beta_q=2(aL_2+bL_1)/3>q/3$。只用二荷的径向能带型 |
 | H53 | [高荷球态在小角片上的真空逼近](work/shell/patch.md) | S30、XY 小接线严格幂及真磁预测 | 同 S30。单位球真磁芽上任取 $\lvert j\rvert\le J$ 各最低态的单位叠加 $v$。对 $x\in S^2$，按 $\lvert v\rvert^2$ 增权的磁律在 $B(x,s)$ 内距真空的全变差至多 $C\min(1,(\sqrt J s)^\alpha)$，某固定 $\alpha>0$。球内有时间宽度的测试只指同一球态增权 |
+| H54 | [高荷最低态上的超额能量尾](work/shell/excitation.md)及[谱底上方的初级计数](work/shell/rank.md) | H53、H10、H12、H43、H48、XY 荷凸性及磁预测 | 同 H53，$J=1+\lvert j\rvert$。半径 $s\le c/\sqrt J$ 的固定长度磁窗词按球冠单位作用于 $\Omega_j$，扣去基态能和支撑斜率的能量高于 $T\ge1/s$ 部分的范数平方至多 $C_k(Ts)^{2\Delta-2}$。纯磁空间荷 $j$ 在 $[L_j,L_j+T]$ 的初级维数 $P_j(T)\ge c_d T^d$，每个固定 $d>0$ 取 $T\ge C_d\sqrt J$ |
+| H55 | [二值标签与局部幺正操作的秩](work/shell/letter.md)及[高荷底端的熵下界](work/shell/binary.md) | H53–H54 | 同 H54，$C\sqrt J\le T\le J^{3/2}$ 时 $\log P_j(T)\ge c(T/\sqrt J)\log(eJ^{3/2}/T)$，$T\ge\max(C\sqrt J,J^{3/2})$ 时至少为 $cT^{2/3}$，去掉转动重数后仍成立 |
+| H56 | [相邻基态跃迁的总平方下界](work/shell/slope.md)及[高荷球态在自然尺度的磁核](work/shell/tangent.md) | H53–H54、S15、S24、XY 带荷预测 | 同 H54。固定 $1\le A<B$，相邻荷基态的一磁跃迁有 $\sum_{Ak<i\le Bk}f_i^2\gtrsim_{A,B}k^\Delta$。$j\to+\infty$、$r\sqrt j\to a<\infty$，在球面放大并扣基态能及相邻荷能差后，有序磁核沿共同子列收敛，含部分等时，得时间反射正且二点非零的平移不变核。$a=0$ 时等时矩为临界真空平面迹矩，未得非等时唯一性 |
 
 ## M 质量与阈值
 
