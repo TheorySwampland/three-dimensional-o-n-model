@@ -18,7 +18,7 @@ T_e(f_L)\le
 \frac{a_4}{c_e^4 L}\int|\operatorname{curl}f|^4 + C_f\frac{e^2}{L^3}.
 \qquad} \tag{2}
 $$
-这里 $a_4/c_e^4\sim 3 e^2/(2\kappa)$，见[四阶系数](coefficient.md#结论)。上界 (2) 取 $L$ 与 $\ell$ 任意联动，双向首项仍见[条件 $L/(1+\ell)\to\infty$ 的估计](harmonic.md#结论)。未由 (1) 证明每个连续窗的完整四阶核首项等式。
+这里 $a_4/c_e^4\sim 3 e^2/(2\kappa)$，见[四阶系数](coefficient.md#结论)。上界 (2) 取 $L$ 与 $\ell$ 任意联动。[三槽截肢](amputation.md#定理)进一步证明 (1) 的极限恰等于 $\mathcal T(f)$，[长波四阶首项](uniform.md)给 $L\to\infty$ 与 $\ell\to\infty$ 任意联动的双向首项。
 
 ## 按网格原点平均
 

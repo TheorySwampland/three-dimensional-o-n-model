@@ -184,6 +184,12 @@
 | L23 | [自由块 Green 核与稀疏穿面流](work/lattice/neumann.md)及[齐次 Maxwell 作用](work/lattice/membrane.md) | L22、L2、S3 | 规则格、通常跳跃、齐次 Maxwell 与四次势。标量二次势分块取两值。所有固定阶单极与粗面实际磁通同列给 XY |
 | L24 | [全部细格变量的局部条件律](work/current/channel.md)及[局部读数和反射空间](work/current/equivalence.md) | L23、L1 | 允许文中增长类，分离期望和反射空间双向对应。域内乘积作一枚读数。全部读数版使用更快的细分 |
 | L25 | [局部改动块面](work/lattice/notch.md)与[统一加性质量方向](work/lattice/film.md) | L23 | 固定周期基准势、跳跃与 Maxwell。离散的大质量改动给所选温度。另有逐键温度版 |
+| D19 | [各固定层中心反项的热力学唯一性](work/diagonal/period.md) | D13、D17、尺度复制 | 指定零末层质量提取和锐窗，不涉及连续极限唯一性 |
+| D20 | [电荷平方尺度的校准](work/diagonal/crossover.md)及[首个有限部](work/diagonal/offset.md) | D18–D19、G16 | 移动高度联合重标和质量族，可到距离校准值常数倍电荷四次方。校准值尚未等同相变点 |
+| G19 | [给定模长的响应](work/gauge/conditional.md)和[运动长度四点](work/gauge/uniform.md) | G18、D18 | 局部小质量源、弱耦合与长波无相对速度条件的首项 |
+| G20 | [长波二至二十点](work/gauge/series.md) | G9、G12、D18、末层精度 | 先长波后弱电荷的树系数。六二比四四趋十，仅到所列阶 |
+| G21 | [任意逐点质量的磁通序](work/gauge/order.md) | G19 的双副本、D20、G1 | 原格方差和实矩母单调，移动尺度的夹逼以及无隙边缘的必要界。未指定窗外唯一聚点 |
+| I19 | [单个周期所有固定剂量的旋转](work/insertion/angle.md) | I15–I16、I5 的角度归纳 | 每个剂量在同一列上有界即得互离多流全旋转与强局域性。重叠另用 I18 |
 
 ## 交接
 
