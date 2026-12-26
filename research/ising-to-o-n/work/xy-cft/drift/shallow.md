@@ -17,6 +17,17 @@ $$
  \quad}                                                           \tag{2}
 $$
 
+## 经平滑荷比的另一推导
+
+若只求 (1)，前文[完整浅层因子 (1)](../../large-charge/fulldepth.md)与[严格幂降 (1)](power.md)已经足够。确实，前者给
+$$
+ Rg(R)Y_0(R)\gtrsim q_\ell^{-1},\quad
+ q_\ell=\frac{\max_{j\le\ell}2^{7j/4}\sqrt{K(2^j e_1)}}
+                    {\max_{j\le\ell}2^{7j/4}a_{2^j}},\qquad
+ \ell=\lfloor c\log_2 R\rfloor,
+$$
+其中 $c>0$ 固定，$a_l=X_l/l^3$。若分子最大值在 $j\ge\ell/18$ 处取得，就有 $q_\ell\lesssim 2^{-\delta\ell/18}$。若在更早处取得，分子由红外至多为 $C2^{\ell/24}$，分母由[反射 (5)](../../os/reflection.md#所有尺度的幂次)至少为 $c'2^{\ell/12}$。故 $Rg(R)Y_0(R)\gtrsim R^\kappa$ 对某个 $\kappa>0$ 成立，再用 $Y_\kappa(R)\ge R^{-\kappa}Y_0(R)$。下文给出在每个浅层组实际收费的另一证明。其中削弱图短边的平均不需在图内另作二点下比较。
+
 ## 两条带生存权的臂
 
 采用[同号三角 (4)–(8)](../../large-charge/shallowtriangle.md#计一次普通访问)的有限自由盒与折叠试验。下面所写期望界均指先固定 $R$ 及所有位置，再令各自由盒穷竭时的上极限。取 $r=\lfloor R/4\rfloor$，镜面为 $x_1=r$，在内侧独立抽两份反射参数，乘积为 $T$，在面及背面取零。原耦合为 $J$，削弱图为 $L=\sqrt T J\sqrt T$。取 $u=0$，并取 $|v|\ge10R$ 足够远，使 $G(v-z)\le2G(v)$ 在 $Q_{2R}$ 成立。对 $1\le d\le R/80$ 写
