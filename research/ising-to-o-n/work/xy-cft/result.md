@@ -464,3 +464,14 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X147 | [分层合并](isolation/forest.md)给按连通集同时舍去的粗胞数 $O(m+\sum_i\#T_i/L)$。[多时刻后验](clock/handoff.md)只在早一层的外表保留删边似然 | X120、[精度时钟](isolation/mark.md)、[高斯桥熵](exit/clock.md) | 几何本身无场论输入。后验应用用 W、U。仍须控制各时刻外似然的乘积 |
 | X148 | [联合抽源](operator/collective.md)及[有号传播](operator/propagate.md)把强指数矩限于成团相关。[真实方向矩](operator/direction.md)给[对数损失版](operator/sparse.md)的第一项 | [分歧数](isolation/visit.md)、[多位置估计](isolation/pilot.md)、X120 | 传播为条件推论。仍缺跨时超额和成团相关的界。[有界度单位圆例子](operator/tree.md)说明抽象失配与局部方向界不足以给单时刻任意指数矩，边势不同于 XY |
 | X149 | [局部双向抽样](sampling/kernel.md)允许分次越过固定幂的精度比。[高频补表与公共面](sampling/mesh.md)把三扇区移到[整胞改值的三余链](sampling/bridge.md) | X100、X120、[三扇区](hodge/cycle.md)、[高频投影](isolation/project.md)、[有界数据改值](witten/tube.md) | W、U，由 X97 有 (P)。若非共形则底表有非零配对及任意小的四维余项。尚未消去底表 |
+
+## 平静窗口的取等与访问
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X150 | [正多边形变分](selection/polygon.md)、[尖端两点](selection/corner.md)与[凹凸角截断](secant/corner.md)给[方环恒等式](secant/ring.md)。平均条带与有限割线的差为闭口条件信息的增长率除以 $2\pi$ 加近展开角右导数的两倍 | X126–127、[前缀极限](selection/prefix.md) | 压强前缀均值下极限有限。两项均非负，未证明消失。近展开角只余一端与顶点距离相对趋零的情形 |
+| X151 | [一枚指数核](selection/window.md)上的平均负部检验给同一非高斯复返场上的平衡、零角无原子、角作功消失和一列平静窗 | X150、[复返实格距选择](modular/selection.md) | X150 的前提，检验未证。有号平均相等仍需排除局部抵消。未得到全列 |
+| X152 | [未来侧的包络](selection/transport.md#用未来一侧的稀疏读数给共同上界)只需稀疏有界中心。[同场势差](selection/endpoint.md#同场的势差只需遗漏任意小的一列数)可容许非零极限，只须遗漏趋零的一列实数 | X128–129、[完美子集](isolation/passage.md) | 仍需角势斜率下界、有界偏移稳定及同场端点与访问输入。未推出实际势差有空隙 |
+| X153 | [平静轨道的过去](fixed/past.md)将伸缩识别限于白噪声不在过去闭包的场。[三档半径](fixed/kernel.md)按未来单侧反演，使平静窗的一套试验给每个半径的有限磁读数预算 | X128–129、[直臂接触](modular/contact.md) | 第一项保留非白不动场、端点及访问条件。第二项按该文的平静列、条带费用及强实现。尚缺同一网络上的饱和与取等 |
+| X154 | [两次局部重抽](relative/band.md)把有号分隔接到真实两盒的强核。[方差校准的有限字母更新](relative/step.md)在邻近等式场的访问中给出端点的弱拓扑表示 | X130 的目标、[匹配白化](pressure/matched.md)、[分离核](pressure/kernel.md)、[最低磁层](stress/fusion.md) | 用各实现列的二点上盖、局部重抽及基场的共形和谱条件。此处不能预设 W。仍缺解析坐标和驻定互易 |
+| X155 | [树上两团分离](current/outer-tree.md)给[完整盒外的有号预测](current/outer-local.md)，原格平方可无界。[少读一个外球](current/outer-gap.md)在非单质量时给固定正窗的严格差及首次出盒余图上的响应反转 | X133–134、[逆核分解](../non-gaussianity/branch/short.md)、[正障碍](../large-charge/positiveobstacle.md)、X135 | 磁高斯列，有正普通历史幂且极限单色二点局部平方可积。未把一般体积损失小量传到预先未知的停点行 |
