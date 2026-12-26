@@ -756,6 +756,7 @@
 | G197 | [磁通弱极限的方差损失](work/critical/defect.md) | G187–G188、G22 | 齐次 GG 单侧真空的实倍重标列，二点有共同 $H^1$ 窗上界且与联合弱律均收敛。方差差有正谱、无零质量原子，乘子满足 $F_D(Br)\ge2F_D(r)$，某绝对 $B>1$。若极限二点乘子沿某个趋无穷子列为 $o(r^{\log_B2})$，则保留全部二阶矩。未由此覆盖线性增长 |
 | G198 | [随机选频的周期单胞压强](work/critical/wave.md)与[真空流消失时的复零点](work/critical/wavezero.md) | G194、G188、G8、G21、G101、G128、D25 | 原 GG 用随机选频的周期源压强选取常质量。未倾斜两侧及更低单侧的磁通乘子 $F_R(r)\le C_A(1+r)$，联合律在局部 $H^{-s}$、$s>2$ 紧，保留重叠矩和有限源整函数。若右侧局部流趋零，则任意 $r>2/3$ 下按最大剂量缩放的半径 $r$ 盘内离坐标轴区域有正密度周期零点。未排除这一情形 |
 | G199 | [重叠磁通词的反射空间](work/critical/local.md) | G198、G187–G188、I6、G5、G33、D4 | G198 控制下任一完整磁通聚点，包括零律。严格分时的磁通词已在整个反射空间中稠密，可作实时间重构，时间重叠或瞬时插入不产生额外反射态。未加入热场或磁荷 |
+| G200 | [对偶角的带号反射图](work/gauge/arc.md)、[多片连接](work/gauge/relay.md)与[分离支撑上的平台检验](work/gauge/annular.md) | L2、G113、G55、G60、G124、L93、M65、XY 反射图 | 有限环面 GG 的裸单极二点及真磁通协方差有共同带号分量表示。任一单侧先热力学再连续及长波，同一图上指定 $m$ 对互离窗的带号读数平均以指数尾集中于 $aw_{t\pm}$。两片环带归一增量的极限为 $\int\phi(x)g_t'(H/r)\,dx$，使某一允许厚度下该值为正的 $H$ 的下确界为恒源起压半宽，未要求反射图自身有连续极限 |
 
 ## D 反项与连续极限
 
@@ -853,6 +854,8 @@
 | D90 | [孤立短叶与磁自能](work/diagonal/isolate.md)及[刚度等式的幂次余量](work/diagonal/budget.md) | D86、D88–D89、D80、D9、G25 | 同 D89 的定层 GG，固定 $\kappa>0$，充分小 $g$，只需 $\nu\ge-(8\kappa+1)G_*g^2+g^{2+1/10000}$ 即得定层单极、角团公式及 $c_e^2w\lambda_{\epsilon,t}=1$。冻结中心时 $t_N\ge4(e^2/\epsilon)(e\sqrt\epsilon)^{1/10000}$ 即够 |
 | D91 | [单极移位与长树尾](work/diagonal/recoil.md)、[截断后的单闭桥](work/diagonal/modulation.md)、[标记闭桥的主项](work/diagonal/sole.md)及[全距离行列式](work/diagonal/cuttail.md) | D88–D89、D79、D81、D85–D86、D9、L44–L45、G25 | 同 D89，固定 $\eta>0$，$\sigma=\nu+(8\kappa+1)G_*g^2\ge\eta g^2$。逐层先热力学再取 $g\to0$，总变差有界的任意中性整数表，裸配分比负对数扣去 Maxwell 费用后为有质量自由复标量相对行列式对数 $\mathcal D_\sigma(q)+o((1+\sigma)^{-4})$。误差对全部位置一致，未改用 D90 的缩小余量 |
 | D92 | [移动质量尺度与整数荷裸平台](work/diagonal/apex.md) | D91、D89、L45、L136 | 同 D91，每层先送端距到无穷。任一固定非零整数荷 $d$，裸平台满足 $-\log(e^{d^2G_*/(2c)}\sqrt{m_d})=D_d(\sigma)+o((1+\sigma)^{-4})$。$\sigma\to0$ 时 $D_d(\sigma)=b[d]+\Delta_d\log(1/\sqrt{2\sigma})-\log c_d+o(1)$，无需 $\Delta_d<3/2$ |
+| D93 | [带荷真磁通全窗比较](work/diagonal/torque.md)、[非齐次背景的局部唯一性](work/diagonal/medium.md)及[正站势下的行列式](work/diagonal/array.md) | D79、D81、D86、D88–D89、D91、G25 | 同 D89 的定层 GG，固定余量 $\eta>0$，有效站势 $\sigma_x=\eta g^2+m_x$，任意 $m_x\ge0$。各层逐站逼近后，固定中性整数表的配分比及归一模长和真面联合局部律有唯一周期极限。$g\to0$ 时对总变差有界的荷表和有界 $\ell^2$ 复窗，去纵场磁通母函数与自由横向高斯差 $O(g^{1/16})$，扣 Maxwell 的负对数配分比距自由行列式对数 $O(g^\delta)$ |
+| D94 | [有限剂量的真实带荷热磁源](work/diagonal/dose.md)与[质量尺度的单极热磁律](work/diagonal/torch.md) | D93、D91、D9、L42、L44–L45、L140、G42 | 同 D93，有限支撑站表改变 $w$ 保持 $m+w\ge0$，$\lVert w\rVert_1=O(1/g)$ 时有自由热磁源比较。若 $\mu\to0$、$\mu\gtrsim g$，$\sigma_x=\mu^2 V_\mu(\mu x)/2$ 且轮廓有共同正上下界、局部 $L^1$ 收敛，则中心热场在质量单位下有单极相位加权的布朗回路公式，磁通扣纵场后给独立横向高斯因子，允许点合并或逃向无穷 |
 
 ## L 格点对偶
 
