@@ -1276,6 +1276,7 @@
 | U62 | [偶极距离费用的连续斜率](work/dilution/smooth.md)及[真实点单极的大荷质量带](work/dilution/spectral.md) | U21、U33、U26–U27、U14、S32、U36、L93、M65、R72、U25、U39 | 固定 GG 物理质量，反荷对费用 $M=M_{A,1}$ 在正距离上局部 $C^{1,\alpha}$，$0<\alpha<1/10$，斜率从无穷降到平台半宽。连续单侧或可微真空，$T>0$ 固定、$k\to\infty$，荷 $k$ 点向量的反射端距为 $T\sqrt k$。不变质量及能量各除以 $k$ 均在速度 $k^{3/2}$ 有好率 $Tx-M(T)+\sup_{t>0}(M(t)-tx)$，集中到 $M'(T)$，未给固定荷的孤立粒子 |
 | U63 | [任意距离和点数的开孔磁荷界](work/determinant/shell.md) | U56、P14、L85、L39、P16、L84、L87、D49、G8 | 同 U56，任意有限中性整数表，每荷点半径 $R$ 的物理球内置零标量，可任意扩孔。充分大 $N,R$ 时，含完整 Maxwell 补偿的开孔配分比满足 $\exp[-K(\lVert q\rVert_1/2)^2/R]\le H_N^\circ(q)\le1$，对点数、位置和荷量一致。无需先送点距，仍未支付原内球积分 |
 | U64 | [有限总变差磁荷的临界长波对应](work/localcost/critical.md) | P20、S12、S34、U60–U61、S32、U47、U19 | GG 满足小源三次律且系数等于 S12 真实 XY 的 $c_*$。共同紧支、总变差有界的中性源趋于 $\rho$。GG 在固定 $T$ 先作 U47 的任意联动再送 $T$，XY 对每张有限点表先去格距再送整数荷尺度 $k$，最后取测度极限。分别自归一后在速度 $L^3,k^{3/2}$ 有同一 U60 好率及实 Schwartz 窗倾斜，未证 GG 的圆环检验或 XY 点数与荷量任意联动 |
+| U65 | [任意稀释速度下的连续单极质量和动量](work/dilution/motion.md) | U62、U39、G122、M65 | 同 U62，固定物理质量的连续单侧或可微点，$k\to\infty$、$D/\sqrt k\to\infty$ 相对速度任意。荷 $k$ 点距反射面 $D/2$，平台半宽 $h\ge0$。$(E/k,P/k)$ 在速度 $kD$ 的好率为 $y\ge\sqrt{h^2+\lvert p\rvert^2}$ 上的 $y-h$，其余无穷。$-\log S_k(D)/(kD)$ 和 $-\partial_D\log S_k(D)/k$ 都趋于 $h$ |
 
 ## 交接
 
