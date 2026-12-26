@@ -192,6 +192,13 @@
 | I19 | [单个周期所有固定剂量的旋转](work/insertion/angle.md) | I15–I16、I5 的角度归纳 | 每个剂量在同一列上有界即得互离多流全旋转与强局域性。重叠另用 I18 |
 | B16 | [固定镜面荷的三角上界及总向闭迹一阶尾](work/current/loop.md)与[独立总向探针](work/bound/probe.md) | B14 的无穷总谱重分支、双定向、部分 Wick | 从 B14 去掉平方和与内闭迹矩输入。任何非零正距、无磁接触的高斯磁核均给某个比例半径的两流严格下界 |
 | B17 | [按磁盒和增长计算两流下界的比例](work/current/coverage.md) | B12–B13、B16、临界磁谱，前缀比例另用严格三半下界 | 任意长区间，损失只可能集中在磁白噪声。原点前缀的好比例严格大于四分之三。若全尺度磁非退化就有全半径严格下界 |
+| M18 | [全格所有频率的流乘子](work/thermal/symbol.md) | M16–M17、I8、B2 | 柱界下在整个温带与 $p^2/(m+\lVert p\rVert)$ 乘横投影同阶，使用格动量 |
+| T18 | [实际背景再作热扰动](work/thermal/repeat.md)、[真温度热标](work/thermal/actual.md)和[正隙段整空间微分](work/thermal/smooth.md) | T14–T16、M16–M17 | 柱与热磁尺度条件下，升温的局部响应，整空间高阶另要正缩放质量 |
+| T19 | [零散尺度热对](work/thermal/sparse.md)与[同列升温](work/thermal/sparse-flow.md) | A3、H5、T14、M17 | 只要临界柱曲率超过大门槛的下密度够小，可同取一份临界列及真实升温列，未证正剂量必给正隙 |
+| R19 | [有限初级制备](work/radial/finite.md)、[热磁见证到热流](work/radial/strict.md)与[一阶消失的刚性](work/radial/rigidity.md) | R18、T14、M16 | 一类二点的一阶热标全消失会冻结该类的热响应。可见热磁到每个有旋流的严格关系另要磁共形、应力与取等 |
+| H9 | [自由窗的复零点计数](work/shell/zero.md)与[按尺度累积的上界](work/shell/gradient.md) | H8、角 Gram 与零点势 | 全尺度柱界可换成指定流窗的方差和加权零点数。仍须控制靠近实轴的根 |
+| I20 | [无额外重叠态](work/insertion/complete.md)及[非高斯稀疏选择](work/insertion/sparse.md) | I17–I19、B1 的复返 | 一份固定波形剂量的好步和磁亏损同时有正上密度，给非高斯同列强局域及全接触 |
+| I21 | [尖峰波形](work/insertion/peak.md)、[真点插入](work/insertion/point.md)与[完整接触](work/insertion/union.md) | I15、I18–I20 的方法、S7 | 同一稀疏周期一枚剂量，允许磁白噪声。真二荷另取 W |
 
 ## 交接
 
