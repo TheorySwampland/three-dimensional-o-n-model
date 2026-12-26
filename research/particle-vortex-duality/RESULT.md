@@ -1277,6 +1277,8 @@
 | U63 | [任意距离和点数的开孔磁荷界](work/determinant/shell.md) | U56、P14、L85、L39、P16、L84、L87、D49、G8 | 同 U56，任意有限中性整数表，每荷点半径 $R$ 的物理球内置零标量，可任意扩孔。充分大 $N,R$ 时，含完整 Maxwell 补偿的开孔配分比满足 $\exp[-K(\lVert q\rVert_1/2)^2/R]\le H_N^\circ(q)\le1$，对点数、位置和荷量一致。无需先送点距，仍未支付原内球积分 |
 | U64 | [有限总变差磁荷的临界长波对应](work/localcost/critical.md) | P20、S12、S34、U60–U61、S32、U47、U19 | GG 满足小源三次律且系数等于 S12 真实 XY 的 $c_*$。共同紧支、总变差有界的中性源趋于 $\rho$。GG 在固定 $T$ 先作 U47 的任意联动再送 $T$，XY 对每张有限点表先去格距再送整数荷尺度 $k$，最后取测度极限。分别自归一后在速度 $L^3,k^{3/2}$ 有同一 U60 好率及实 Schwartz 窗倾斜，未证 GG 的圆环检验或 XY 点数与荷量任意联动 |
 | U65 | [任意稀释速度下的连续单极质量和动量](work/dilution/motion.md) | U62、U39、G122、M65 | 同 U62，固定物理质量的连续单侧或可微点，$k\to\infty$、$D/\sqrt k\to\infty$ 相对速度任意。荷 $k$ 点距反射面 $D/2$，平台半宽 $h\ge0$。$(E/k,P/k)$ 在速度 $kD$ 的好率为 $y\ge\sqrt{h^2+\lvert p\rvert^2}$ 上的 $y-h$，其余无穷。$-\log S_k(D)/(kD)$ 和 $-\partial_D\log S_k(D)/k$ 都趋于 $h$ |
+| U66 | [可移动单位荷的格点 Coulomb 费用](work/step/ground.md) | G148、格 Green 核及合流随机游走 | $\epsilon L\to\beta\in(0,\infty)$，最细对偶格的固定宏观立方内放互异单位点，按 $L^2$ 归一的正负经验测度趋于 $\mu^\pm$。$(q,Gq)/L^2$ 的下极限至少为 $\beta\lVert\mu^+-\mu^-\rVert_{\dot H^{-1}}^2+\mathcal B(\mu^+,\mu^-)$，局部密度 $e_0(a,a)=a/6$。给定中性表的任意极限配对且右端有限，有保配对的等号恢复列 |
+| U67 | [最细格移动单极的联合压强](work/step/mobile.md) | U66、U47、U49、G148、G110 | 原齐次 GG，逐层先热力学，$\epsilon L\to\beta\in(0,\infty)$。在物理盒 $LD$ 内对互异格点上 $\lfloor\lambda L^2\rfloor$ 对或至多此数的单位荷逐点定标并对配对表求和。配对经验测度 $\gamma$ 与真磁通的未归一联合好率在速度 $L^3$ 为 $\int A(t,v)-[2mG(0)-\mathcal B(\mu^+,\mu^-)]/(2C\beta)$，$m$ 是配对总质量，$v\in L^2$、散度为边际差，允许实配对权及磁窗倾斜 |
 
 ## 交接
 
