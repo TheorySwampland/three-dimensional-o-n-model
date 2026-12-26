@@ -6,7 +6,7 @@
 
 * [块二次倾斜](block.md)证明对每个固定有限 $N\ge3$，$\neg\mathrm W$ 等价于块二次倾斜在临界剂量的方差放大倍数有有限下极限。条件高斯自由场定理的 $L^{-5}$ 方差正极限前提在指定态不成立。[相对平坦的磁谱](../newton/slice.md)给出用自身方差时一种高斯子列的充分条件。
 * [两处首交](../returnpath/power.md)给全部分量 $p>1$，[游程次序](../returnpath/order.md)给 $x\ge85/76$。都不用 W。W 下[回归纪录](recurrent.md)可在两个尺度方向取同一增长幂。[镜像窗](gap.md)给三、四分量的充分条件，只需比较真实触面和单层线性预测。
-* [首达点前方](../continuation/first.md)已将 W 下的归一近场上界压至 $O(r/\sqrt{\Phi(r)})$，同时给出连续换时反例。[真实前缀和面终点](../overlap/prefix.md)在 $\rho<2$ 时保留首达入步，给出联合密度比较。[面终点的幂尾](../overlap/face.md)改用独立面积作参照。尚无匹配的近场下界。
+* [首达点前方](../continuation/first.md)已将 W 下的归一近场上界压至 $O(r/\sqrt{\Phi(r)})$，同时给出连续换时反例。[真实前缀和面终点](../overlap/prefix.md)在 $\rho<2$ 时保留首达入步，给出联合密度比较。[面终点的幂尾](../overlap/face.md)改用独立面积作参照。[跨面桥的两阶占时](../fock/clock.md)恰好读出线性预测方差。[首达报告及面格点终端](../nullcone/conditional.md)可同时保留未动侧的占用。尚无匹配的近场下界。
 
 ## 余图与压力
 
@@ -16,7 +16,8 @@
 2. [余图端点对](../overlap/density.md)对 $N=3,4$ 证明了[续稿末批](../continuation/link/README.md)中另加的密度紧性。[边缘与初图比较](../overlap/margin.md)可在一端覆盖全部分量。有限图比较方式另见[混合行](../newton/row.md)。
 3. [单侧预测](reflection.md)对全部固定有限 $N\ge3$ 排除余张量在两窗上复制第二份独立 Wick 平方。[磁投影迁移](../harmonic/lift.md)表明 $N=3,4$ 时若余图有两块瓶颈，则短距再定标后必有这样的复制律。另一条证明结合[匹配平方](../duplicate/square.md)与[余图矩下界](../duplicate/window.md)，不需耦合两份振幅。
 4. 因此 $N=3,4$ 的[全耦合双层压力](../harmonic/lift.md#排除两块与全耦合压力)只剩秩一主项。还需独立的临界估计来反驳该行为。
-5. [多窗截取](../largefield/cut.md)排除全部分量的三块分割。[两块条件经验律](../largefield/saturate.md)与[真实强场反射](../harmonic/mirror.md)之间还须撤去筛选。
+5. [多窗截取](../largefield/cut.md)排除全部分量的三块分割。[两块条件经验律](../largefield/saturate.md)经[分离中心](../duplicate/law.md)撤去筛选，与[真实强场反射](../harmonic/mirror.md)合给[全部分量的两块排除和标签交换](mixing.md)。
+6. [真实竖边双层压力](../largefield/pressure.md)在非主模式保持严格次临界时，对全部分量可用。
 
 ## 单圈与多臂
 

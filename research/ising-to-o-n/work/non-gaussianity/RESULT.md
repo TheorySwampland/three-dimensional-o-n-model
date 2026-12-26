@@ -17,6 +17,7 @@
 | A7 | A1、[快纪录亏损](positive/active.md)、[跨尺度比较](summable/strict.md) | $N=3,4$ 有 $p\le x<2$，不能靠假定 $p=2$ 获取任意快的纪录 |
 | A8 | A3、[角图停留](continuation/decay/color.md)、[联合估计](continuation/decay/joint.md) | $\neg\mathrm W$ 必有 $\limsup (R^3b_R)^{11}/(R^9 X_R^3)>0$，特别 $p\ge9/8$ |
 | A9 | A7 中的[离散远端行](slow/far.md)、[删槽逐时界](slow/cap.md)、[低阶插入](positive/insert.md) | [离散末步](onset/jump.md)只按选列后的七与八次范数因子支付末步，允许保留信号有大跳。这里修正离散接口，不是 A7 的新前提 |
+| A10 | A9 的宽二阶矩、[低阶区间](positive/pinch.md) | [整面末轮](onset/last.md)在逐点截止的估计外，以一次换测度补回本面已结束槽，无须改变保留事件 |
 
 ## 增长与首达
 
@@ -39,6 +40,9 @@
 | B13 | B3、[标记穿越的七表](splice/seven.md)、[长游程](splice/travel.md)、[同终点估计](returnpath/terminal.md) | [逐段调号](splice/row.md)给 $x\ge51/47$，再经[余表五阶](splice/five.md)和[双出现字](returnpath/order.md)得 $x\ge85/76$ |
 | B14 | B3、[高荷分离](newton/charge.md)、[两根弱端](overlap/metric.md)的标签选择 | [任意指定配对](returnpath/pair.md)逐边付普通磁权、逐处付额外荷权，至多损失任意小幂。另有[两个中心](returnpath/triangle.md)、[错开位置](returnpath/offset.md)及[所有配对的和](splice/density.md) |
 | B15 | B10 的轴比较、[二荷纪录比例](newton/count.md)、[同表短步链](overlap/contact.md) | 在磁上指数二、$p\le3/2$ 时，[指定列的公共点](newton/contact.md)有更强覆盖限制。另有[多处融合](newton/fusion.md)、[同入格盒](overlap/cover.md)及[两次卷积](newton/convolution.md) |
+| B16 | B8、B14、[余表两胞核和](returnpath/rectangle.md) | [显式二荷时间](returnpath/clock.md)给 $p\ge 1+10^{-9}$ |
+| B17 | B14、[同表角图](stair/terminal.md) | [双角插值](newton/operator.md)改善任意指定时段的末图算子上界。另有[首越两段染色](overlap/color.md) |
+| B18 | [反向实场](plateau/current.md)、B14、[二荷纪录比例](newton/count.md) | [事后选择探针](newton/response.md)给宽纪录上 $d_R\gtrsim b_R$ 等。$x=2$ 的平坦纪录上[余图最大相对能量](newton/energy.md)以正概率至少为 $c_\xi d_R^{-\xi}$，任意 $0<\xi<3/19$ |
 
 ## 桥、圈和磁链
 
@@ -61,6 +65,8 @@
 | C15 | C14、C7 的平面条件 | [真面时钟](nullcone/face.md)给首达条件指数律。[六腿二次型](nullcone/negative.md)到[自选终点压缩](nullcone/compress.md)，给定首达报告的整行可由细胞平均按总变差恢复 |
 | C16 | C11、C12 | [秩一新边](fock/arm.md)的任意多条同端桥可共同削弱，含[对数凹单点权](fock/axis.md)。[两处剂量](fock/two.md)满足整体比较。[带场平均逆阵](schur/precision.md)的逐步加强不成立 |
 | C17 | C3、[薄磁端](replica/roughend.md)、[单层预测](continuation/ising/plane.md)、[相对增长](continuation/ising/growth.md)、[无接触传递](continuation/scales/interval.md) | [一对镜像窗](onset/gap.md)在 $\rho<2$ 的纪录上有 $H\ge L-o(B)$。若全尺度另有 $B-H\ge(1+\epsilon)(B-L)-o(B)$，则 W 强迫所有磁极限牛顿且 $p=x=2$，与 A7 在三、四分量冲突 |
+| C18 | C3、C17 的薄磁端与平面谱、[同号预测](../continuity/predict-ward.md) | [跨面矩比](fock/clock.md)在 $\rho<2$、固定正体窗时给 $\inf_{v\ge0}\mathbb E L_v^2/(\mathbb E L_v)^2\to 2\mathcal B/\mathcal L$，可用逐点变化的面权 |
+| C19 | C14、C15 | [附加固定条桥](nullcone/stack.md)及[整组面终点](nullcone/vector.md)推广细胞平均后的总变差收敛。[联合条件公式](nullcone/conditional.md)还可保留未动侧任意固定次占用及非负势 |
 
 ## 极点尺度与双层压力
 
@@ -85,11 +91,15 @@
 | D15 | D4、D6、D12、[局部双访能量](harmonic/energy.md) | [单访与双访](harmonic/sharp.md)及[三腿谱估计](duplicate/spectral.md)给全部分量强场余图的平均二荷锐上界，D7 中的端点密度紧性也[推广到全部分量](largefield/README.md) |
 | D16 | D15、[内区插值](harmonic/chart.md)、[分离磁核](harmonic/point.md) | [直接在极点场反射](harmonic/mirror.md)取 $N\ge4$，排除无筛选的两窗横向双副本律 |
 | D17 | D5、D15、[一双访与任意单访](largefield/star.md) | [有界点对](largefield/bound.md)与[条件角截取](largefield/cut.md)排除三块。[只留一窗不截边缘](largefield/spare.md)给[两块事件上的小窗经验律](largefield/saturate.md)。另有[带时间的多窗投影](largefield/decorate.md) |
-| D18 | D6、D15、D17 的同号补齐 | [两个分离小窗上的逐表分解](duplicate/factor.md)在依测度意义下成立。提升到联合律仍需积分估计 |
+| D18 | D6、D15、D17 的同号补齐 | [两个分离小窗上的逐表分解](duplicate/factor.md)在依测度意义下成立 |
+| D19 | D18、[分离核阶乘](duplicate/radius.md)、[单胞两位置](duplicate/cell.md) | [分离中心的联合律](duplicate/law.md)在再定标后相互独立。另有[全距离界](harmonic/near.md)和[任意固定阶混合矩](harmonic/hybrid.md) |
+| D20 | D9、D11、D15、D16、D17、D19 | [撤去事件](onset/mixing.md)得到全部固定有限分量的两块排除、平均总变差混合及剂量积分下的实际标签交换 |
+| D21 | D6、[中心重叠](largefield/center.md)、[主模剖面](continuation/response/ising.md) | [真实竖边的双层压力](largefield/pressure.md)在非主空间系数 $0\le q<1$ 时对全部分量成立，含主模临界窗口 |
+| D22 | D14、短距二次均值收敛 | [有限质量切线](blocktilt/tangent.md)上消去余张量，磁幅次幂零时可取密度一 |
 
 ## 尚缺的蕴含
 
 * B8、B9、B10 到可积纪录。已得 $p>1$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
 * B6、C15 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
-* D16、D17、D18 到高分量的两块排除。还要将 D17 的经验律撤去分割事件。即使排除两块，全耦合压力中标签密度的平方尾仍须处理。
+* D20、D21 到全部分量的全耦合压力。总变差混合没有给出标签密度的平方尾，固定次临界系数还须推进到一。
 * D10 到反驳 W。当前精确压力是 Wick 反设下的必要条件。最终只要任一路径得到 A3 的正上极限即可。
