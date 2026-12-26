@@ -226,6 +226,7 @@
 | I83 | [面积增长的单位荷点阵](work/thermal/frostman.md)与[有界整数磁荷点阵](work/thermal/integer.md) | I82、I75、I80、S11–S12、S31、G130–G131、同号融合 | 同 I82，单位荷中性点表有共同正物理间距，缩放后位于固定紧集，任意半径 $r$ 的球内点数为 $O(1+r^2)$，缩放有号测度趋于 $\rho$。实增压及好率公式保持，允许两符号在宏观重叠。临界 S12 下按本荷二点单位可用固定有界整数荷，增长按总变差计，费用为 $\kappa\int\lvert V\rvert^{3/2}$。未认定与规范侧费用相同 |
 | I84 | [体窗中两份磁场消端](work/bound/couple.md)、[对数权控制](work/bound/coercive.md)、[沿轴开柱与偏置旋转](work/bound/calibrate.md)及[平面费用取等的真空大偏差](work/bound/vacuum.md) | I3、I5、I7–I8、I15、I37、I40、I61、I72–I73、I75–I76、I80、M84–M85、S14、S27–S28、S31，充分条件见 M91 | 临界自由 XY，标准柱界、非零全格距磁极限，任一磁流共同列。若 $I_{\rm mag}=G^*$，则含接触净流的真空长波压强为 $\inf_{\phi\in C_c^\infty}c_*\int\lvert F+\nabla\phi\rvert^3$，强弱缓增分布均有速度 $L^3$ 的好大偏差，率为无散场上的三半次费用。无需单盒预测、自由域旋转或高荷点核 |
 | I85 | [横向贯穿的逐层二荷势](work/insertion/sheath.md) | H17、XY 严格指数、局部裁剪入口、横向路与二荷势、层访问分数矩 | 临界自由 XY 有非零全格距磁极限。若 $W_{\lfloor R/1000\rfloor}\le A a_R$，在补横向周期的柱中按条抽取贯穿，曲率发散时除期望比例趋零的中层外，各层全部路点的截断二荷势至少为曲率对数的固定正倍。若至少固定正概率有中段不同路点数 $N\le C R/(D b_D)$，$D$ 取指定小幂尺度，则原柱曲率有界，未证此概率条件 |
+| I86 | [有场开边增量与未归一短路质量](work/insertion/rejoin.md) | I85、H21、XY 普通桥增量及指定配对 | 临界 XY 非零全格距磁极限，完整无场内盒 $Q_N$，$w=W_{\lfloor N/8\rfloor}\le\epsilon_0a_s$、$1\le r\le s\le N/1000$。有场横向路在 $Q_r$ 内横跨至少 $r/2$ 且在 $Q_{2r}$ 内至多访问 $Ar/(D b_D)$ 个不同点的未归一质量至多 $C e^{CA}w^2 b_s/(a_s^2 b_r)$，$D$ 取指定小幂，无需端角曲率上界 |
 
 ## A 稀疏选列
 
@@ -431,6 +432,8 @@
 | M137 | [静态压强和全部荷扇区](work/mass/static-charge.md)、[纯读数给出的互离混合核](work/mass/joint-charge.md)及[分离长列与点板](work/mass/array-charge.md) | L93、R72、R56、L19、L54、L61、L82–L83、L85、L96、M63–M64、M127、M133、G21、I6–I7、I9、I12、R1 | GG 连续单侧，若指定真空静态窗压强一致有界，则全荷空间法向磁通的能量截断范数为 $O_f(1+L)$。另在 R72 共同旋转下，纯单极核的互离上界及真空磁通各阶矩界给全部互离混合核的解析紧性，保留位置导数、反射正性及 Ward。聚点中的两类纯词长列界可控制整个混合空间的插入板 |
 | M138 | [临界纯单极匹配的三点和谱下界](work/mass/critical-charge.md) | M137、M127、G22、L93、R1、R3–R4、R10–R11、I12、磁应力四点 | 假设纯单位点核匹配 XY 共形磁场，$B>0$ 且指定双磁向量的有界伸缩谱段只取有限值，另用 M137 静态压强或真空各阶矩和聚点纯流长列检验。带反荷点对的一次磁通三点取规范值，$B_J>0$。任意 $0\le a<b$ 有 $\liminf_R c_e^2 R\rho_{t_R}((a/R,b/R))\ge(b-a)/(16\pi B_J)$，故 $Rm_J(t_R)\to0$。未证匹配输入 |
 | M139 | [只给宏观弱律的带点极限](work/mass/weak-charge.md)与[互离混合核恢复磁通接触](work/mass/contact-charge.md) | M137–M138、M133、I1、I3、I12、G5 | 同 M137 的旋转与纯点上界，真空特征函数趋于有连续各阶矩的弱律，则离荷窗有带点聚点并可在极限内微分。对 I3 的指定 XY 目标，若纯点及互离混合核匹配，另取真空弱匹配或实际真空各阶矩界、完整二点匹配及目标乘子线性上界，则离开磁窗的流窗任意重叠仍匹配。仅弱输入时未给极限前微分收敛 |
+| M140 | [无柱界的正场长波压强](work/guard/vapor.md)与[次幂曲率下的磁流白噪声](work/guard/drizzle.md) | M130、M136、正场横色质量、刚度与路径截断 | 临界自由 XY 齐次正场 $h\downarrow0$，$Lm_T\sqrt\rho\to\infty$、$\chi\log(2+L)/\sqrt{\rho L^3}\to0$ 时，以实际刚度 $\rho$ 作单位的净流在 $L$ 尺度趋白噪声，母函数复紧集一致，无需柱界。若 $\mathcal T_s=s^{o(1)}$、$X_s=s^{p+o(1)}$，则 $h=H_s$、$L\ge s^{1+\epsilon}$ 即可，含纵横磁窗 |
+| M141 | [缓变正场的小流速局部压强](work/guard/cell.md) | M140、M130–M131、M136、分块正场估计 | 同 M140 的次幂曲率版本，$h_x=H_s b(x/L)$，固定正上下界的 Lipschitz 剖面。$0<a\le s^{-1-\epsilon}$、$L\ge s^{1+\epsilon}$，边中点窗 $A=a F(\cdot/L)$ 的实增压、实相位代价与方差之半均为 $\tfrac12a^2L^3\int\rho(H_sb)\lvert F\rvert^2+o(a^2L^3\rho(H_s))$ |
 
 ## T 温度形变
 
