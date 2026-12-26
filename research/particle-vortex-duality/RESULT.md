@@ -1170,6 +1170,10 @@
 | U33 | [单对距离差与两相参数](work/dilution/axis.md)及[一对大荷间的法向平均流](work/dilution/dipole.md) | U29–U32、G110、G122、G128、S17、P18、P23、S34 | 固定 $b>0,\lambda>1$，反荷对距离从 $T$ 增到 $\lambda T$ 的极小费用增量 $\Delta_{A,b}\asymp_\lambda T^3 A(bT^{-2}e_1)$。$b=1$ 时两端之间任一固定开柱内所有指定轴对称法向窗的极限均值等于共形两点净流，恰对应 $A$ 在零处正则变化指数 $3/2$。再加 $\Delta_{A,1}\to2\ell_*\log\lambda$ 恰对应 $G(H)\sim c_*\lvert H\rvert^3$，$\ell_*=2/(3\sqrt{12\pi c_*})$，未证此检验 |
 | U34 | [同号源团的自由球费用](work/dilution/mirror.md)及[收缩端团与单点共有的外区费用](work/dilution/cloud.md) | U29–U30、U21、I82、G130 | 固定互异中性端表，各端以任意缩到该点的同号有限测度替代。假设各球有对应 $L^{p_j}$ 散度解，费用满足指定两侧幂界及共同增长控制，归一后局部一致趋于 U29 的 $B$。每团扣各自单位自由球极小费用后，强缓增分布上等紧且 $\Gamma$ 收敛到 $E_B$，允许团内费用发散，严格内区实倾斜亦同 |
 | U35 | [端团和真点的两相检验](work/dilution/phase.md) | U25、U30–U32、U34、G131、I82–I83、I88、S34 | 同 U30 的极限次序，用同团反号对作参考。GG 真点与面积增长同号端团在每个归一曲线聚点有相同费用。I82–I83 的升温 XY 端团先连续，若 $h_*(t)=\mu>0$，则与 GG 在速度 $TL^3$ 的运输好率及实偏置公式相同。若 GG 小源三次渐近系数等于临界 XY 的 $c_*$，则两侧在速度 $L^3$ 有共同三半次费用。未证参数映射或固定荷对偶 |
+| U36 | [中性点簇缩小时的有限部分](work/localcost/collapse.md) | U21、U28、U5、U27、U14 | 原 GG 实质量在紧段，先看连续费用。固定有限中性点表缩至 $r z_i$，$r\downarrow0$ 时极小值为 Coulomb 交叉项、单位球 Maxwell 自能、线性 Coulomb 场三半次有限部分乘 $\sqrt{4\pi}\alpha$ 之和再减各端 $\mathcal R_t(b_i,1)$，误差 $O(r^{1/3}(1+\lvert\log r\rvert)^m)$。未把距离与格距直接交换 |
+| U37 | [压缩中性大荷表的绝对配分](work/determinant/compact.md) | U15–U17、U19–U20、U8、U10、U2–U5、L44、L125、L72、G24 | 原齐次 GG 有界实质量，每层先送任意正方偶周期。点数有界、中性、各整数荷 $O(L^2)$，允许合并抵消。$N,L\to\infty$ 任意联动，对物理直径不超过 $\delta L$ 的表，扣完整格 Maxwell 项的负对数配分比距无限格无质量行列式的误差除以 $L^3$ 后上极限至多 $C\delta^{1/60}$，$\delta$ 充分小 |
+| U38 | [单荷球内时长、软钉与空间减除的常数换算](work/determinant/excision.md) | U5–U6、L136、U26、U21、U28、L44 | 单荷 $b\ne0$，时长余项减软钉局部迹的密度 $T$ 在半径 $R$ 球中按纯径向场积分为 $\alpha\lvert b\rvert^{3/2}\log R-\kappa_\infty\lvert b\rvert^{3/2}+c(b)+O((1+\log R)^k/R)$。给出逐端常数 $\Theta_t(b)=c(b)-b^2/(8\pi C)+\mathcal R_t(b,1)$，$C=e^2/(4\pi^2)$ |
+| U39 | [以压缩对校准逐点乘法定标的大荷核](work/determinant/absolute.md) | U25、L83、U36–U38、L45、U5、U21、U28、L93 | 同 U25，取消参考点对，逐点乘 $e^{n^2G(0)/(2c_N)+b[n]}\epsilon^{-\Delta_n}$，全用准确整数荷常数。速度 $L^3$ 的未归一强缓增分布好率为 $\mathcal I_{\rho,t}+\sum_i\Theta_t(b_i)$，可为负，任意实 Schwartz 窗有对应对数矩极限。允许先取实际连续点单极，无需小源幂律 |
 
 ## 交接
 
