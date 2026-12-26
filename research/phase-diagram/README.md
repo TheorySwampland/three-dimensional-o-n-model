@@ -13,7 +13,7 @@
 
 [稀疏点集增键](work/contraction/mask.md)允许任意固定有限 $N$，保留各向同性和严格有限程。在 $\beta\in\mathcal D_N$，令 $R=q^3$、$q$ 为大奇数，每 $R$ 个点只选一个活动点。每个活动点增加总强度 $C R^{-1/8}$ 的邻块键，有同一块平移不变态，活动点和全点的两种平均磁化均至少 $c R^{-15/16}$。[逐块完美匹配](work/contraction/permutation.md)另给每活动点仅增六条边的固定环境版本，匹配表一般非周期。两种均未缩回最近邻。
 
-[实场标记路](work/doubling/sheet.md)给任意 $N$ 在三向键强至多 $0.183N$，或两向至多 $0.253N$、另一向至多 $0.05N$ 时的指数混合，允许任意实外场与正交传输。高温侧与候选点附近的弱层都可使用。另有[有限标签的半格比较](work/resample/label.md)，条件于两温度的相容标签后，隐圆周全部有效键可同时增强。两温度的标签分布尚须比较。
+[实场标记路](work/doubling/sheet.md)给任意 $N$ 在三向键强至多 $0.183N$，或两向至多 $0.253N$、另一向至多 $0.05N$ 时的指数混合，允许任意实外场与正交传输。高温侧与候选点附近的弱层都可使用。另有[有限标签的半格比较](work/resample/label.md)，条件于两温度的相容标签后，隐圆周全部有效键可同时增强。[两温度标签](work/resample/separation.md)在磁化率回到有限值或有序相退去时必须指数分离。
 
 **弱易轴判别。** 对 $N=2,3$ 得到
 
@@ -67,13 +67,14 @@ $$
 * [保留二次矩](work/erosion/gain.md)、[相邻大荷](work/erosion/large.md)与[严格球形界](work/erosion/strict.md)在所有有限 $N$ 的零磁化点给最近邻点积严格上界 $1-1/(6G_0)$，$G_0$ 为格点格林核的原点值，另有[热核证明](work/erosion/heat.md)。[整层减弱](work/erosion/grid.md)只需整张割上的响应控制，[匹配边例子](work/erosion/gate.md)说明一般图上的困难。
 * 在 $\beta_c$ 及其以下，[周期稀薄弱区](work/erosion/screen.md)用每个 $R$ 周期中至多 $R^{2-c}$ 个弱化点使 XY 全格自由二点以至少 $a\log R/R$ 的速率指数衰减。弱区内的参数可取趋近 $\beta_\chi$。这也允许 $\beta_\chi=\beta_c$。
 
+* [实心盒均匀薄层](work/solid/layer.md)把大负曲率压到原二点相对损失、弱区和测试组总对数响应、源与真空的相应半径记录双向熵均至多 $R^{-1+o(1)}$ 的同一图。另有[重抽闭迹](work/solid/renewal.md)、[联合降键](work/solid/contrast.md)和[部分电缆观测](work/solid/cable.md)。
 * 若有 XY 开温带，[有限盒的同时降键](work/fidelity/screen.md)会产生对数级的负二阶项。[两组平行键](work/fidelity/matching.md)把检验改为混合导数，键强全程至少 $1/20$，测试键之间的平方点积行和趋零。[平行链](work/fidelity/parallel.md)排除了忘掉三维几何的直接比较。另有[试验键长度](work/erosion/reach.md)、[两次换层](work/erosion/lift.md)与[折叠后格条件的限制](work/erosion/fold.md)。
 * [沿单臂的负曲率](work/erosion/ray.md)可改为只检验[加权最高点](work/erosion/relay.md)，需避开[长弧反例](work/xy/arch.md)。[振幅观测](work/xy/observe.md)、[整面带噪记录](work/xy/sparse.md)及[精确稀疏记录](work/xy/thin-axis.md)控制单源记录的密度，仍须转到真正削弱耦合的图。
 * [首达面](work/xy/aperture.md)、[擦圈](work/xy/erased.md)、[截面分格](work/xy/tiling.md)与[净流的周长律](work/xy/perimeter.md)给出[局部正态近似](work/xy/local-limit.md)、[余数](work/xy/residue.md)及[同时指定多处整数通量](work/xy/prescribe.md)。另见[双向读箭熵](work/xy/backward.md)。净通量不指定实际开迹的经过位置。
 
 **重入。** XY 的有序集已知为一个区间。对一般 $N$ 仍须排除有序分支的有限右端，也不能预设 $\mathcal D_N$ 为区间。
 
-[周期能量差](work/thermal/excess.md)把刚度的对数导数归到同一键在周期盒倍增前后的变化。[两张切面](work/disorder/seam.md)分离绕数温度导数中的正项，仍有两份协方差。[半格记录](work/inequality/half.md)给所有 $N\ge3$ 在保留部分旧记录时的严格增益，尚须[转换边缘](work/inequality/mobility.md)。见[有序分支与首根](work/thermal/README.md)及[群上正定核的限制](work/inequality/orbit.md)。
+[高斯切面](work/doubling/plane.md)将有限右端所需的负周期能量差定位到单面 Fisher 信息的差。[周期能量差](work/thermal/excess.md)把刚度的对数导数归到同一键在周期盒倍增前后的变化。[两张切面](work/disorder/seam.md)分离绕数温度导数中的正项，仍有两份协方差。[半格记录](work/inequality/half.md)给所有 $N\ge3$ 在保留部分旧记录时的严格增益，尚须[转换边缘](work/inequality/mobility.md)。见[有序分支与首根](work/thermal/README.md)及[群上正定核的限制](work/inequality/orbit.md)。
 
 * 任意 $N\ge2$，[沿变场的均值](work/thermal/motion.md)、[平滑频带](work/thermal/packet.md)和[一枚真实近邻能量插入](work/thermal/velocity.md)给出[刚度的温度导数](work/thermal/slope.md)。在有序集内的任意紧区间，$m_*,\rho,m_*^2/\rho$ 均为 $C^{1,\gamma}$，$0<\gamma<2/3$。这仍未限制导数在分支端点附近的符号。
 
@@ -206,14 +207,15 @@ $$
 
 自由盒结果与任意 Gibbs 态的结果分列。此处均可在 $m_*(\beta)=0$ 使用，特别包括 $\beta_*$ 与 $\beta_c$。
 
-**任意外界。** 对每个固定有限 $N\ge2$，在 $m_*=0$ 时，[稀疏输运](work/sampling/sparse.md)和[带权采样](work/sampling/surface.md)给出某个 $\sigma>0$，可统一取 $1/39689$。任意两份 $Q_{4R}$ 的 Gibbs 核混合在 $Q_{2R}$ 的相对熵至多为 $C R^{2-\sigma}$。在 $Q_R$ 内任取远多于 $R^{2-\sigma}$ 个中心，固定窗总变差的平均以及[给定投影后的正号磁化和实际长臂概率](work/sampling/cluster.md)均趋零。没有排除孤立异常。另有[无无穷开簇的投影方向是线性子空间](work/sign/subspace.md)与[三、四分量下的平方投影亏量及四分量的三轴判据](work/sign/plane.md)。
+**任意外界。** 对每个固定有限 $N\ge2$，在 $m_*=0$ 时，[稀疏输运](work/sampling/sparse.md)和[带权采样](work/sampling/surface.md)给出某个 $\sigma>0$，可统一取 $1/39689$。任意两份 $Q_{4R}$ 的 Gibbs 核混合在 $Q_{2R}$ 的相对熵至多为 $C R^{2-\sigma}$。在 $Q_R$ 内任取远多于 $R^{2-\sigma}$ 个中心，固定窗总变差的平均以及[给定投影后的正号磁化和实际长臂概率](work/sampling/cluster.md)均趋零。没有排除孤立异常。
+**符号簇。** [无无穷开簇的投影方向](work/sign/subspace.md)构成线性子空间。[平方投影亏量](work/sign/plane.md)与[有限标记核](work/sign/sweep.md)给[三分量的一根轴判据](work/sign/hemisphere.md)。实际符号图一根轴没有异号无穷簇共存就能识别任意态。一个闭半球内的外自旋可随盒变化，中心固定窗仍一致收敛。[四分量](work/sign/partial.md)可用一根无无穷簇的轴加另一根不平行的无共存轴。缺口是没有轴假设的任意态。
 
 任意外角的后续结果汇于[固定中心与任意边界](work/center/status.md)及[界面分析](work/interface/README.md)，包括[无限稀疏点的真实角度](work/center/holes.md)、[薄层的条件尾平凡](work/interface/wall.md)和[相位改权](work/center/phase.md)。
 
 * [稀疏点集的输运](work/interface/code.md)与[局部收敛和熵密度](work/interface/local.md)及[三、四分量版](work/interface/block.md)可用于不连通的点集。XY 若有异态，则每个单一谐波的全体点位联合律在任意有限窗外都能区分它，见[对称化识别](work/erosion/projection.md)。另有[局部正交向量](work/interface/score.md)。
 * **固定中心。** [易平面增压](work/center/easy.md)结合[两平面交换](work/center/exchange.md)把普通自由立方盒全列收敛扩到 $N\ge16$，[二值探针](work/center/probe.md)和[平方根信息界](work/center/precision.md)再至 $N\ge14$，[双重方差缺口](work/center/deficit.md)再至 $N\ge12$。结合已有 $N\le4$ 的结论，剩余 $5\le N\le11$。推导要用[两点二次谐波](work/center/product.md)和[逐点撤去记录](work/center/leave.md)。前期[投影输运](work/center/metric.md)、[保半径方向更新](work/center/window.md)结合[部分记录](work/center/sparse.md)、[揭示估计](work/center/reveal.md)、[磁化幂界](work/center/thinning.md)和[低频曲率](work/center/charge.md)，将 $N\ge852$ 扩至 $N\ge374$。另有[条件角增压的导数](work/center/score.md)。
 * [保留一根轴](work/center/boost.md)、[奇数分量](work/center/odd.md)、[实场转向](work/center/turn.md)及[单向输运](work/center/oneway.md)考察固定中心估计中未用尽的半径。亦可[移走偏移圈](work/center/erase.md)再读剩余零场图。
-* [整倍荷表](work/centerstep/repeat.md)允许有限图任意分量数及有荷背景。在三维零磁化点，$N\ge4$ 时给出实四次谐波增压 $O(|t|^{3/2})$。
+* [整倍荷表](work/centerstep/repeat.md)允许有限图任意分量数及有荷背景。在三维零磁化点，$N\ge4$ 时给出实四次谐波增压 $O(|t|^{3/2})$。另见[单向半径均方费用](work/centerstep/cost.md)、[中心化高矩](work/centerstep/group.md)。
 * [二次谐波各阶矩](work/center/cycle.md)、[逐点分母](work/center/site.md)和[多次扫描](work/center/sequence.md)在 $N\ge4$ 为易平面增压估计给出 $Q>104/5$，尚不足以再降一档分量数。[正交端的虚轴极点](work/center/pole.md)只需跟踪向原点移动的部分。
 * **XY 任意边界。** 若存在异态 $\eta$，则[删去整盒的配分比](work/radial/growth.md)满足 $L_\eta(Q_r)/r^{2p}\to\infty$，$p>1$ 与普通二点的严格幂相同。全格参考态中[有方向的补边](work/radial/tilt.md)或[整张指定方向表](work/interface/slope.md)从 $Q_r$ 出发，可达集有限的概率都必须为 $o(r^{-2p})$。还可允许[少量出容量](work/radial/port.md)。直接改成一份普通流的无向簇有[有限图障碍](work/radial/cycle.md)。
 * [普通链的谱条件](work/radial/potential.md)给不同 XY Gibbs 态的两份径向配分比所必需的放大程度。对任意 $N$，[高斯分离层](work/interface/fisher.md)与[正交子空间](work/interface/matrix.md)用相对 Fisher 信息描述非唯一所需的熵变化。
