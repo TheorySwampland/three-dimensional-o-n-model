@@ -1213,6 +1213,8 @@
 | U45 | [恒磁场开盒的标量积分](work/step/frozen.md)及[面积阶总变差下逐盒冻结](work/step/measure.md) | U40、U6、U8–U11、U5、U26、U44 的背景、U15–U16、U20、U3、L74、D9 | 同 U44，点数可增长，无端距下界。确定面紧支且 $\lVert D^*F\rVert_\infty\le K\epsilon^3/L$。在指定父子窗中 U9 的单胞一步误差仍至多 $CL^3g_j^{1/3}$。固定停止高度，逐盒取恒定磁场，仅旋转带荷项标量，扣一次项后作用差误差为 $o(L^3)$，对窗内任意真空周期一致 |
 | U46 | [一般荷表的终点开盒积分](work/localcost/partition.md) | U44–U45、U18、U8、U17、U11、U13 | 同 U44，开立方 $D$ 内终点取标量窗 $\ell^2$、主面窗 $\ell^{23/4}$。体积归一对数积分上界为 $\pi_h\lvert D\rvert$ 减去可达弱 $L^2$ 聚点上 $\int_D Q_C(W)+\int_{I_-}J_t(G+W)+\int_{I_+}T_a(G)$ 的下确界，加随高度消失的误差。$I_+$ 为确定场高值区，固定紧支光滑无散场的弱邻域有同精度下界，允许强 $L^2$ 收敛的实倾斜 |
 | U47 | [面积阶整数荷表的实际磁通律](work/localcost/limit.md) | U43–U46、U19–U20、U16、U13、U25 的远窗方法、L44 | 原齐次 GG，$t_N\to t$ 任意，逐层先取无偏正方偶周期热力学聚点，随后 $N,L\to\infty$ 任意联动。U44 的任意表用 U42 的整表乘子，在速度 $L^3$ 有未归一强缓增分布好大偏差，率为 U43 的 $\mathcal E^\#_{\rho,t}$，含任意重合、抵消、非原子极限。实 Schwartz 窗对数积分用当层荷测度代入时，误差对所有此类单表及有界窗族一致趋零，未对表求和 |
+| U48 | [Dini 条件下的逐点定标](work/step/atom.md) | U5、L44、U2、L42、U44、U47、U43、U41 | 同 U47，合并同胞后按宏观位置记 $w_i=\lvert n_i\rvert/L^2$、$M_i(r)$ 为该点半径 $r$ 内总权。若 $\sum_iw_i(\sqrt{M_i(r)}-\sqrt{w_i})$ 满足所列一致 Dini 小量，逐点减真实格单荷项后的标量行列式体积归一值趋于 $\lambda P(\rho)+\sum_x c(\rho\{x\})$，允许可数稠密原子。若非对角格 Coulomb 费用 $\Gamma_{N,L}\to\Gamma$ 有限，逐点定标好率为 U47 加上述极限及 $\Gamma$ |
+| U49 | [有符号 Coulomb 能与微观聚集费用](work/step/residue.md) | U48、U47、U44、G149、G110、L44、G24、U26、U40、G76 | 同 U47。若最近邻格距所定 $\tau_L$ 与 $\Gamma_L^+$ 有界，U48 的标量极限不需 Dini 条件。另对有界整数荷、固定正物理间距及 $\rho\in\dot H^{-1}$，若固定物理尺度平滑后的荷差平方 $\dot H^{-1}$ 范数 $E_L\to E<\infty$，则逐点定标未归一好率为 $\operatorname{div}v=\rho$ 下的 $\int A(t,v)+E/(2C)$。$E_L\to\infty$ 时体积归一实窗对数积分除以 $E_L$ 趋于 $-1/(2C)$ |
 
 ## 交接
 
