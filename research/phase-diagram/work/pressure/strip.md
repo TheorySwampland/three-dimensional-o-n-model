@@ -32,7 +32,7 @@ $$
 $$
                  B_t(d;J)\le -c_J t^{1+2/(1+\alpha)} .             \tag{2}
 $$
-其中 $N=3$ 可取 $\alpha=1/23$，$N\ge4$ 可取任意 $0<\alpha<3/65$，见[分量数的输入](budget.md#先用对数尺度排除重入)。$N=2$ 已由 Ginibre 排除这一情形。若 $a\in\mathcal D_N$ 而 $S(c)<\infty$，则更有 $B_t(d;J)\sim -t^2/(2S(c))$。
+其中 $N\ge3$ 可取任意 $0<\alpha<7/135$，见[分量数的输入](budget.md#先用对数尺度排除重入)。$N=2$ 已由 Ginibre 排除这一情形。若 $a\in\mathcal D_N$ 而 $S(c)<\infty$，则更有 $B_t(d;J)\sim -t^2/(2S(c))$。
 
 ## 沿一条等增压线
 

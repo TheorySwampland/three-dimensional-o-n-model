@@ -15,9 +15,9 @@ $$
 * 若对每个 $I$ 都有
   $$
        \liminf \frac{\int_{I\cap\{m>0\}}\overline V(\beta,h)\,d\beta}
-                        {\log(1/h)} < \frac1{69},                  \tag{1}
+                        {\log(1/h)} < \frac7{405},                 \tag{1}
   $$
-  则有序集没有有限右端。对 $N\ge4$ 可把 $1/69$ 换成 $1/65$。这里不限制未磁化点上的负响应。
+  则有序集没有有限右端。这里不限制未磁化点上的负响应。
 * 对 $b\in(\beta_*,\beta_c)$，若
   $$
       \liminf\frac{\int_{\beta_*}^b V(\beta,h)\,d\beta}
@@ -41,13 +41,17 @@ $$
               3\int_a^c \overline V(\beta,h)\,d\beta
                    \ge \log\frac{P_a(h)}{P_c(h)} .                  \tag{4}
 $$
-若 $a$ 是某有序分支内点，$c$ 是其有限右端，取 $P_a(h)\ge h m(a)$，$P_c(h)\le C h^{1+\alpha}$。$N=3$ 时[斜轴一次撤点 (1)](../anisotropy/oblique.md)允许 $\alpha=1/23$，其零频估计包括三分量。$N\ge4$ 时[同点方差差额 (1)](../center/deficit.md)允许任意 $\alpha<3/65$。因此 (4) 除以 $\log(1/h)$ 后取下极限，至少给 $\alpha/3$。$N=2$ 由 Ginibre 直接有 $\overline V=0$，并已有磁化不减。分类与连续性只用于确定分支端点磁化为零，见[平移不变态与磁化](https://hexagonmath.org/pdf/2612.07648v1#page=1)。
+若 $a$ 是某有序分支内点，$c$ 是其有限右端，取 $P_a(h)\ge h m(a)$，$P_c(h)\le C_\alpha h^{1+\alpha}$。对全部 $N\ge3$，[两种稀疏记录给出的终点估计 (2)](../anisotropy/combine.md)允许任意 $0<\alpha<7/135$。这里使用各向同性场曲线，所引结果在这一条件下已包含三分量。因此 (4) 除以 $\log(1/h)$ 后取下极限，至少给 $\alpha/3$，再取上确界即得 $7/405$。$N=2$ 由 Ginibre 直接有 $\overline V=0$，并已有磁化不减。分类与连续性只用于确定分支端点磁化为零，见[平移不变态与磁化](https://hexagonmath.org/pdf/2612.07648v1#page=1)。
 
-在 $N\ge3$，(1) 中还可只检查一个场带。固定 $0<\theta_1<\theta_2<1/23$，将积分限制在
+在 $N\ge3$，(1) 中还可只检查一个场带。固定 $0<\theta_1<\theta_2<7/135$，将积分限制在
 $$
                    h^{1+\theta_2}\le P_\beta(h)\le h^{1+\theta_1}
 $$
-并把右侧常数换成 $(\theta_2-\theta_1)/3$ 即可。确实将 (4) 中 $\log P$ 截断到该带，起点高于上端，终点低于下端。由[一致磁化误差](../anisotropy/oblique.md)，这个带上 $m(\beta)=P_\beta(h)/h+O(h^{1/23})\sim P_\beta(h)/h$ 一致成立。这里仍须保留 $\overline V$，未假设有序分支靠近端点时的 $Y$ 一致为正。
+并把右侧常数换成 $(\theta_2-\theta_1)/3$ 即可。确实将 (4) 中 $\log P$ 截断到该带，起点高于上端，终点低于下端。此带内还有一致的
+$$
+      \tfrac14 (P_\beta(h)/h)^2\le m(\beta)\le P_\beta(h)/h .
+$$
+事实上若二次谐波 $A_\beta^{(2)}(h)>16m(\beta)^2$，取 $\theta_2<\alpha<7/135$，由[终点估计 (1)](../anisotropy/combine.md)和 $A_\beta^{(2)}(h)\ge M_\beta(h)^4$ 得 $M_\beta(h)\le C_\alpha h^\alpha$，与 $M_\beta(h)\ge h^{\theta_2}$ 矛盾。故 $M_\beta(h)^4\le16m(\beta)^2$，即有下界。若进一步取 $\theta_2<1/23$，由[一致磁化误差](../anisotropy/oblique.md)可加强为 $m(\beta)\sim P_\beta(h)/h$。这里仍须保留 $\overline V$，未假设有序分支靠近端点时的 $Y$ 一致为正。
 
 若 $a\in\mathcal D_N$，$c>a$ 且 $S(c)<\infty$，则[弱场下界](../disorder/average.md)及零场商给 $P_a(h)\ge c_0 h^{16/11}$，$P_c(h)\le S(c) h^2/2$。于是 (4) 至少给 $(6/11)\log(1/h)-O(1)$，在未磁化区间即得 (2)。更一般地，若 $(\beta_*,b)$ 内有 $k$ 个不同的可和分支，从各分支左端到其中一点分别应用此式再相加，(2) 左边至少为 $2k/11$，允许 $k$ 任意大。同样，(1) 的代价也能对不同有序分支分别累加。
 
