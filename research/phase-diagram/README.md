@@ -11,6 +11,8 @@
 
 **真实局部改键。** [三个短表](work/targetclock/chart.md)和[逐键窗口](work/targetclock/reserve.md)在二至四分量给出边长 $t$ 的盒中各键独立改动 $c/(t^3 B(t))$ 后的多点界，允许改向。三、四分量的[两枚远端](work/targetclock/distant.md)从盒外任意远处读取，过点量仍有双边。
 
+**两个瓶颈。** XY 阈值分离迫使[所有活动键出现同一超对数斜率](work/thresholdshell/optimizer.md)。自由盒定心失败迫使[几乎各尺度的无质量电流谱](work/centerstep/current.md)和[面元环流的相对消失](work/centerstep/vortex.md)。两种必要条件尚未排除。
+
 **双向检验。** [一层实自旋](work/thresholdshell/layer.md)在给定有限体积增压下逐点区分无磁化发散温度。[同一张有限温度表](work/thresholdshell/equivalence.md)只取一个增压，主命题成立时上极限至多零，失败时某个区间的下极限至少 $7/142$。尚缺反向的实际数值上界。
 
 **四倍周期。** [两个端点](work/thresholdshell/period.md)从发散到可和、从有序到无磁化时，无权有号积分都至少按对数增长。[增压带上的积分](work/thresholdshell/common.md)还能看见正测度的无磁化发散点，但同时受到有序内部的影响。

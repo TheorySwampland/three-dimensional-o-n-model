@@ -26,6 +26,8 @@
 
 最新构造见[单个子层调温](work/solid/onset.md)和[平滑双端](work/solid/smooth.md)。前者可在假设开温带内每一点做，允许盒内三种键强、点积只保留固定逆幂下界。匹配上的负混合导数比可超过任意常数倍的 $\log R$，所以若能按每个指定键的原响应给出对数级总损失界就够。后者还把这项异常和可逐键读取的区域放在同一张图上。略过的少数键仍可能承担主要损失。
 
+[同一弱层的最优化](work/thresholdshell/optimizer.md)使全部活动键都有同一有号负斜率。已知[逐行的平方预算](work/thresholdshell/deficit.md)，仍缺能控制有号行和的改进。
+
 从[平行键判据 (1)、(7)](work/fidelity/matching.md)开始。此处固定 $N=2$，不需要临界标度假设。若 $\beta_\chi<\beta_c$，在开温带几乎每个 $\beta$、每个充分大的二进 $R$，盒中相距 $R$ 的两点有以下现象。
 
 仅把一段厚 $w\asymp\log R$ 的平行切面中的穿面键改为同一强度 $s\in(1/20,\beta)$。记改动后的两点函数为 $F$。可选取 $s$ 及两组相距趋于无穷的平行键 $E_1,E_2$，令 $E=E_1\cup E_2$，$D_H=\sum_{e\in H}\partial_{J_e}$。$F$ 仍至少是未改图的一半，但某个 $\delta>0$ 满足
@@ -99,5 +101,5 @@ $$
 
 * 对所有 $N$ 的任意外界，[带权采样](work/sampling/surface.md)把任一固定偏差的异常点数压至 $O(R^{2-9/10231})$，[长臂](work/sampling/cluster.md)允许各中心预先取不同投影轴。仍可能在指定点异常。另见[无无穷开簇的方向](work/sign/subspace.md)与[平方投影亏量](work/sign/plane.md)。[消去配对余项](work/sign/sweep.md)已使[三分量一根轴无共存](work/sign/hemisphere.md)及[四分量两轴条件](work/sign/partial.md)足够。三分量剩下的异纯态必须对每根预定轴几乎必然有异号无穷簇共存。定量地，见[逐边选桥](work/sign/scale.md)和[两份开边](work/sign/double.md)，尚须控制实际接触边。[XY 的壁探针](work/sign/probe.md)及[三分量含洞外墙](work/sign/hole.md)只需某一预选轴的实际接触边数一阶矩有限，就能推出该 Gibbs 态等于参考态。
 
-* 普通自由盒固定中心的全列收敛，已有 $N\le4$，另有[形式化的 $N\ge12$](input/README.md#任意临界边界)。[四平面研究推导](work/centerstep/move.md)在任一零磁化点给 $N\ge8$，待复核。尚余 $5\le N\le7$。[带模长分母的角度预测](work/oneaxis/branch.md)在[叶模长演化](work/centerstep/drift.md)和[大计数净流尾](work/response/passage-angle.md)下保留平方费用幂 $B=0.50482$，故对数幂可取 $\nu<\log\lfloor N/2\rfloor/\log(2/B)$。要使 $\nu>1$，三张平面还需 $B>2/3$，两张则需 $B>1$，也可另降柱端积分的损失。[只给定第一层模长](work/oneaxis/reduce.md)可把三平面所需的增益归到[最优场](work/oneaxis/envelope.md)的体增压幂严格高于 $3/2$。仅有[普通模长律的高谱尾](work/centerstep/horizon.md)还不够。在零场可逼近态中，[一个平移周期](work/rod/line.md)足以确定参考态。另有[条件圆周奇函数](work/oneaxis/angular.md)的谱判据，尚缺足够好的奇函数方差上界。这些定心结论都没有覆盖任意外自旋。
+* 普通自由盒固定中心的全列收敛，已有 $N\le4$，另有[形式化的 $N\ge12$](input/README.md#任意临界边界)。[四平面研究推导](work/centerstep/move.md)在任一零磁化点给 $N\ge8$，待复核。尚余 $5\le N\le7$。最新必要条件见[法向谱](work/centerstep/current.md)和[面元环流](work/centerstep/vortex.md)，自由盒异常要求几乎所有二进尺度的归一化电流谱有同一无质量极限。[带模长分母的角度预测](work/oneaxis/branch.md)在[叶模长演化](work/centerstep/drift.md)和[大计数净流尾](work/response/passage-angle.md)下保留平方费用幂 $B=0.50482$，故对数幂可取 $\nu<\log\lfloor N/2\rfloor/\log(2/B)$。要使 $\nu>1$，三张平面还需 $B>2/3$，两张则需 $B>1$，也可另降柱端积分的损失。[只给定第一层模长](work/oneaxis/reduce.md)可把三平面所需的增益归到[最优场](work/oneaxis/envelope.md)的体增压幂严格高于 $3/2$。仅有[普通模长律的高谱尾](work/centerstep/horizon.md)还不够。在零场可逼近态中，[一个平移周期](work/rod/line.md)足以确定参考态。另有[条件圆周奇函数](work/oneaxis/angular.md)的谱判据，尚缺足够好的奇函数方差上界。这些定心结论都没有覆盖任意外自旋。
 * XY 任意外角下，见[边界交接](work/center/status.md)及[条件核索引](work/interface/README.md)。若有互奇态，按独立均匀角固定某些无限稀疏集后仍有互奇态。[真实外墙](work/interface/wall.md)给出固定厚度薄层的条件尾平凡。还缺从薄层到原全格的控制。$N=2,3$ 已能[只留下正号开边](work/sign/directed.md)，并只借用[另一根轴](work/sign/rotate.md)在指定匹配上的孤立二点正簇，就足够连接两号无穷簇。[有限盒喷洒](work/sign/vanishing.md)还允许强度趋零。在零磁化发散点，若接触有限，则[全部异号无穷簇点对](work/sign/polynomial.md)在距离至多 $d$ 时的总数几乎必然至多为多项式。下一步要压住正号有限簇在中途的作用，见[两号同时薄化](work/sign/margin.md)。[相位导数](work/center/phase.md)中须控制记录概率随转角的重新分配，[两臂前段](work/interface/gram.md)中须控制相交修正。
