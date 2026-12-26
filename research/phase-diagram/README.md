@@ -7,7 +7,7 @@
 
 记 $s_i=(X_i,V_i)$。用三个实参数表示每条边的 $JX_iX_j+K V_i\cdot V_j$ 及每点的 $uX_i^2$，$m_X$ 是平移不变 Gibbs 态中纵向均值的最大值。原问题读 $(J,K,u)=(\beta,\beta,0)$。
 
-**发散集上的化学势。** 令 $g$ 为单平面沿一根格轴的化学势体增压。对每个 $\beta\in\mathcal D_N$，[实场磁化率比较](work/neutrality/plateau.md)与[可和性](work/neutrality/sum.md)给 $g(\mu)/|\mu|^{34/9}\to\infty$，共轭定荷能 $e(v)=o(|v|^{34/25})$。$R^3g(1/R)$ 小的区段必须满足[实场壳层](work/neutrality/slab.md)与[撤场后逐向界](work/neutrality/shoulder.md)。这些限制尚不足以推出正刚度。
+**发散集上的化学势。** 令 $g$ 为单平面沿一根格轴的化学势体增压。对每个 $\beta\in\mathcal D_N$，[实场磁化率比较](work/neutrality/plateau.md)与[可和性](work/neutrality/sum.md)给 $g(\mu)/|\mu|^{34/9}\to\infty$，共轭定荷能 $e(v)=o(|v|^{34/25})$。$R^3g(1/R)$ 小的区段必须满足[实场壳层](work/neutrality/slab.md)与[撤场后逐向界](work/neutrality/shoulder.md)。[随机启用整层](work/response/thinning.md)并[错开两种荷源](work/response/opposite.md)，再由[实场距离微分](work/response/return.md)回代，得到 $g(\mu)\gtrsim|\mu|^{11/3}\log^{-10/3}(1/|\mu|)$。这些限制尚不足以推出正刚度。
 
 **改变作用范围的判据。** 任意 $N\ge2$。$\beta\in\mathcal D_N$ 当且仅当对每个 $t>0$，能在原最近邻模型上加平移不变、每点总强度至多 $t$ 的**有限程单轴铁磁键**使纵向有序。见[有限程增键](work/anisotropy/compact.md)与[按每行总强度的稳定性](work/anisotropy/row.md)。作用范围允许依赖 $t$。保留完整 $O(N)$ 对称时可用[三向几何分布的积](work/anisotropy/range.md)，衰减尺度 $R\ge C t^{-8/9}$、总强度 $0<t\le1$ 给出 $m_R(t)\ge c t^{5/6}$。两类都得到固定 $t$、$R\to\infty$ 的磁化极限，正值的充要条件为 $t>a^{-1}$，其中 $a=\lim_{h\downarrow0}M(h)/h$。尚缺把范围缩回最近邻的步骤。
 

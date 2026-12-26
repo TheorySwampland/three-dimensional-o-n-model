@@ -103,6 +103,7 @@
 | B74 | [固定序号根比](work/rootwave/pair.md)在有序紧区间全部大偶宽上消掉二次项，以三次项读出 $\rho^{-3}$ 和真实温导 | B31，B42，B49，B51，B52，B54 |
 | B75 | [稀疏荷源](work/response/thinning.md)在随机启用整层时将总凹度控制到均匀实场的凹度与同段内纵横差之和 | A5，B15，B62 |
 | B76 | [异号分层](work/response/opposite.md)在 $m=0$ 的发散点，若 $a=R^3g(1/R)\le1/2$，则 $G(8Le_1)\lesssim R^{-3}C(R)a^{17/13}\sqrt{\log R}$，$L=\lceil40R\log R\rceil$。全尺度化学势下幂可取任意大于 $64/17$ | A9，B60，B63，B75 |
+| B77 | [正场远端的平方根微分](work/response/return.md)多出 $\xi^2/d^2$ 因子。代回异号分层使 B76 中的幂增至 $3/2$ 并付 $\log^3 R$，发散集上 $g(\mu)\gtrsim\lvert\mu\rvert^{11/3}\log^{-10/3}(1/\lvert\mu\rvert)$ | B15，B60，B75，B76 |
 
 ## 改动模型和条件记录
 
