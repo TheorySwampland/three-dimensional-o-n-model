@@ -8,11 +8,11 @@
 $$
  \boxed{\quad
    \left|\partial^\gamma(s\partial_s)^m F_\pm(-s)\right|
-          \le C_{\gamma,m}\,s^{-3\kappa}N_s^{C_{\gamma,m}},
+          \le C_{\gamma,m}\,s^{-3\kappa/2}N_s^{C_{\gamma,m}},
              \qquad N_s=1+|\log s|.
  \quad}                                                             \tag{1}
 $$
-其中 $F(z)=z^\Delta\widehat S(z\rho_1,z\rho_2,z\rho_3)$，$\partial$ 可取角度或三条比例，标签任意。[三弧的绝对积分](../atlas/absolute.md)及其[全比例版本 (1)](slit.md#读数及结论)在这里用作平均上界。难点是三枚内点同时接触根的光锥时仍保留与 $s$ 无关的复角邻域。
+其中 $F(z)=z^\Delta\widehat S(z\rho_1,z\rho_2,z\rho_3)$，$\partial$ 可取角度或三条比例，标签任意。[三束频带 (1)](../atlas/beam.md#结论)在这里用作平均上界。难点是三枚内点同时接触根的光锥时仍保留与 $s$ 无关的复角邻域。
 
 结合[一次谱的大端 (2)](../atlas/mass.md#结论)，每个 $p>0$ 都有逐表的绝对积分
 $$
@@ -22,7 +22,7 @@ $$
 $$
 截到 $[\epsilon,M]$ 的损失在 $p$ 的正紧段上至多
 $$
-          C\epsilon^{1-3\kappa}N_\epsilon^C
+          C\epsilon^{1-3\kappa/2}N_\epsilon^C
                   +C M^{-1+\kappa/2}N_M^C .
 $$
 事实上两端的一致界使[原来的三弧等式 (2)](slit.md#读数及结论)两侧都连续。这里只控制截断误差，尚未消去有限段的相位。
@@ -66,7 +66,7 @@ $$
 
 ## 从平均值恢复一点
 
-在复邻域内取更小的实乘积盒，逐坐标截 Taylor 级数到次数 $K$。对固定阶的全部导数，截断误差均为 $O_\gamma(s^{-B}e^{-c_4 K})$。在 $d,a$ 坐标下先保留三弧，在余下四个实变量上再积分。由[全比例割线的平方平均 (1)](slit.md#读数及结论)，实盒上的 $L^2$ 范数至多 $C s^{-3\kappa}N_s^{\Delta+3\kappa}$。小端的常数在 $a=0$ 附近也一致，因为只用该处的共同热隙和[类时实轴的局部图](../atlas/absolute.md#跨过类时实轴的半径)。
+在复邻域内取更小的实乘积盒，逐坐标截 Taylor 级数到次数 $K$。对固定阶的全部导数，截断误差均为 $O_\gamma(s^{-B}e^{-c_4 K})$。在 $d,a$ 坐标下先保留三弧，在余下四个实变量上再积分。由[三束频带的平方平均 (1)](../atlas/beam.md#结论)，实盒上的 $L^2$ 范数至多 $C s^{-3\kappa/2} N_s^C$。这里只用[全比例割线的平方平均 (1)](slit.md#读数及结论)也可在 (1) 和截断上界中将 $3\kappa/2$ 换成 $3\kappa$。
 
 取 $K=\lceil C_5 N_s\rceil$，使上述误差有界。盒上此次数的多项式从 $L^2$ 到上确界只损失 $C(K+1)^7$，逐坐标用正规化 Legendre 基及 Cauchy 不等式即可。任一固定阶导数再按 Markov 不等式每次付 $C(K+1)^2$。这证明 (1)，紧片上取有限覆盖，离零的剩余部分用实解析性。
 
