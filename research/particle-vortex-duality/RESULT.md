@@ -55,6 +55,7 @@
 | B22 | [三面八角的失配](work/current/corner.md)和[逐片符号的反例](work/bound/tilt.md) | B21、S6，反例用双定向 | 三张面在精确长方体上至少一处失配。独立平均尚未传到共用几何。一般对称铁磁图上一种逐片加强失败 |
 | B23 | [双端同时移荷](work/current/wedge.md)与[面对角的八点轨道](work/bound/orbit.md) | B21、分离磁场的同号双碰撞、磁谱 | 含接触，固定倍率轴值可比且 $X_R\lesssim R^3g(R)$。非零与零碰撞两条分支都排除全部正距流消失 |
 | B24 | [一次磁增长给两流下界](work/current/band.md) | B23、S5 的磁窗换算、P6 的单窗估计 | 原格允许调温。任意磁可见列均有固定正距离带，包括 S2 原列。只比较严格分离两流就必须 $M_l L_l=O(1)$，电荷尺度另需输入 |
+| B25 | [磁盒和超过轴值时的定量两流下界](work/bound/rate.md) | B12、B16、B20–B21、B23 | 温度可变，仅假设固定倍率轴值可比。$\kappa=\max(1,X_R/(R^3g_R(R)))$ 可无界，某个固定比例上两流缩放下界为 $c\kappa^{-6}$，非零同号双碰撞时可到四次 |
 
 ## I 多流与局域性
 
@@ -86,6 +87,10 @@
 | I24 | [单面实相位的严格二倍角差](work/insertion/phase.md) | I23 的带荷 Gram 法、P5 的磁条件、纯磁重构 | 无须隙。可见分离磁二点，单面实相位有正下界。普通非零均值窗另有方差判据 |
 | I25 | [一张周期图上的大矩、尾与实相位](work/insertion/readout.md) | I15、I21 的波形定义，独立截面与末层转移 | 临界上端。大矩阶数随周期增长，尾与正弦组合另用膨胀参数 |
 | I26 | [横向秩](work/insertion/rank.md)、[长波四阶下界](work/insertion/lower.md)与[任意有旋窗的短偶极检验](work/insertion/dipole.md) | I24、P5、S6 | 分离磁见证，可有磁接触。任一有旋窗方差有界即给所有有旋窗严格四阶。去掉方差和量化长波各有磁端条件 |
+| I27 | [定向磁短偶极](work/insertion/angular.md)和[任意有旋窗的严格实相位](work/insertion/phase-local.md) | I24、I26、P5 | 可见分离磁二点和一枚有旋窗的方差界即得 $\chi(2A)>\chi(A)^4$ 及严格高斯比较，允许零积分 |
+| I28 | [四阶下界的尺度比例](work/insertion/frequency.md) | I26、B13、B17、磁四点复返 | 临界全格，不加流上界。紧集内所有非梯度窗共用有正下密度的步，可同时有磁亏损及分离两流下界 |
+| I29 | [零绕数与同尺度压强](work/insertion/return.md)、[一枚平移偶矩](work/insertion/finite.md)与[整层梯度的平移](work/insertion/strip.md) | I15、I21、I25、双盖及势比较 | 在一座与波形同周期的环面上检验即可，不用共同历史。阶数随边长变动 |
+| I30 | [方环管绕数](work/insertion/annulus.md)与[三次增压及三半次尾](work/insertion/cubic.md) | M13、I1–I2、I8、荷能量比较 | 仅柱界和有界缩放质量，无需磁极限输入。欧氏净流任意光滑紧支有旋窗在连续极限有 $\log\mathbb E e^{sX}\asymp\lvert s\rvert^3$，原格到 $cR$。与 I10 的实时间荷分开 |
 
 ## A 稀疏选列
 
@@ -94,6 +99,7 @@
 | A1 | [对数平均下的前后尺度选择及稀疏指数矩](work/current/average.md) | I8 的对径正性、带限比较、压强 | 假设 (A)，允许个别压强余项很大 |
 | A2 | [选列上恢复柱曲率、全阶重构、强局域与电荷](work/insertion/selected.md) | A1、I1、I3–I7 的论证 | 以带小幂损失的估计替代统一 (S)，指定磁列须另查相容性 |
 | A3 | [只数超门槛的周期步，选同一条非高斯且有局域流的列](work/current/density.md) | I8、A1 的变步递推、A2、B1 的纪录和复返 | 只需周期零绕数概率在足够大比例的步上有固定正下界。条件未证。该列独立选取 |
+| A4 | [由绕数比例选取共同守恒流](work/insertion/density.md) | A1、A3、B17、I20、I29、磁增长严格三半界 | 临界零绕数概率有固定正下界的步上密度达 $5/8$ 即够，更一般用 $d(P)<p_-/4$。尚未建立此假设，未将此常数传给 T19 |
 
 ## H 外壳与荷谱
 
@@ -112,6 +118,8 @@
 | H11 | [可比周期的大荷传输](work/shell/packet.md) | H10、I15、共形磁谱凸性 | 所选共形磁列只加一个可比物理周期的波形增压界，得 $L_q\asymp\lvert q\rvert^{3/2}$ 及正荷相邻差与平方根同阶 |
 | H12 | [原格六面传输](work/shell/finite.md)和[初级态数](work/shell/primary.md) | H11 的事件移动法、I15，初级另用 H7、H10–H11 | 原格只读单周期压强。初级下界只用磁共形。真本征态计数上界另要好柱比例 |
 | H13 | [带场整路重采样](work/shell/clock.md)和[纵向磁词的损失](work/shell/word.md) | 横向有号端比较、带场分区、相位 Rayleigh | 有限铁磁 XY，非负纵场。一根空轴足够，损失按实际场端标签数计 |
+| H14 | [抽完全部场路的随机零场图](work/shell/bath.md)与[同时选出多条贯穿](work/shell/factorial.md) | H13、角度零点及相位比较 | 有限铁磁 XY。余振幅混合保留全部横向桥和绝对时间标，贯穿用阶乘矩选取 |
+| H15 | [指定整数通量](work/shell/sector.md)、[磁词的相对误差](work/shell/relative.md)及[一阶响应](work/shell/linear.md) | H13–H14、角度 Rayleigh | 两端曲率 $T$，固定词长及 $1\le\lvert Q\rvert\le(2-\delta)T$，对自由端值作一阶展开，误差为二次。词长增长另限范围 |
 
 ## M 质量与阈值
 
@@ -147,6 +155,7 @@
 | M28 | [有源双盖](work/mass/cover.md)和[整数荷的片投影](work/mass/sheet.md) | 有限图双盖恒等式、M27、M13、T23 的绕数比较 | 有限图的投影不等式无柱条件。加柱条件及 $Rm$ 两侧正界后，宽 $nR$ 周期柱一荷缩放质量误差至多 $Ce^{-cn}$ |
 | M29 | [李杨边的割线比较](work/mass/slit.md)、[实背景的两色复邻域](work/mass/background.md)及[横向隙](work/mass/transverse.md) | M21、M23、M4、同向场横向支配 | 不用柱界。正缩放质量且零场磁分离非零时，横向尾读出整份磁反射空间的隙，$\log M(H)$ 对 $H^2$ 局部 Lipschitz，可能超过原格缩放极限 |
 | M30 | [各阶温度导数的共同磁场带](work/mass/partial.md) | M23–M24 | M24 正质量紧段，热磁混合导数界加强至 $C^{k+l+1}(k!)^{3/2}l!$ |
+| M31 | [周期一荷有限宽度误差的两种指数](work/mass/width.md) | M28、M13、横向转移的绕数比较 | 临界柱界，$s=Lm$ 足够大。$L(E_1-m)$ 的上下误差分别至多多项式乘 $e^{-s}$ 和 $e^{-2s}$，下界对全部整数荷同时成立 |
 
 ## T 温度形变
 
