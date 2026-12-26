@@ -221,6 +221,16 @@
 | B185 | [首次返回](work/inequality/return.md)逐步扣除骨架之前的访问，$\beta_*/N$ 在 $N=3,4,5,6,\ge7,\ge10$ 分别严格超过 $.2151,.2159,.2164,.2169,.2173,.2180$。附[整数证书](work/inequality/return.py) | A17，A18，A21，B44 |
 | B186 | [短出口](work/inequality/exit.md)使 B185 的可和侧指数界同时适用任意删点的诱导子图。附[出口计数](work/inequality/exit.py) | B185 |
 | B187 | [已访点次数与十六步禁圈](work/response/pair.md)给三分量 $\beta_*>0.651$，从十一分量起 $\beta_*/N>0.2196$，自由长方体亦有一致指数衰减。附[有理界](work/response/pair.py)和[整数检验](work/response/pair.cpp) | A17，B185 |
+| B188 | [多荷与实场](work/rootwave/rotor.md)在三分量起给反对称化学势矩阵的联合插值 | B178，B179 |
+| B189 | [磁化球面边缘](work/rootwave/corner.md)给多荷与接近磁化球面的磁矩同时变化的能量极限 | A7，B178，B179，B188 |
+| B190 | [真实横向层和](work/rootwave/diffusion.md)给有质量点横向位移的高斯型和指数型尾 | B178 |
+| B191 | [横向质量的增量](work/rootwave/holder.md)由层和给出含对数的连续模 | B178，B190 |
+| B192 | [越过相关长度](work/rootwave/propagation.md)给有序分支内小实场长层距的横向点值极限 | A7，B177，B178，B190 |
+| B193 | [横向配对路](work/rootwave/variation.md)给真实正场的两参数导数及质量的局部 Lipschitz 界 | B178，B191 |
+| B194 | [质量的精确场速度](work/rootwave/speed.md)给 $\log\tanh(\tau/4)$ 对 $\log h$ 的 Lipschitz 常数一，零场可和区内对逆温局部 Lipschitz | A5，A6，B178，B190，B191 |
+| B195 | [扩散子列](work/rootwave/mixture.md)在有质量处对数密度一的层距给每方向高斯混合极限与格轴方差支撑 | B178，B190，B192 |
+| B196 | [刚越过质量](work/rootwave/expense-edge.md)在 $\lambda=\min(\tau,1)$ 给 $g_H(\tau+d)\gtrsim d^2(\lambda+d)/\log^2(8/(\lambda+d))$，固定有质量点小距离时可去对数 | B118，B178，B190 |
+| B197 | [XY 首抵碰撞](work/rootwave/landing.md)给有界密度上定荷能量中点差下界 $c\delta\exp(-C/\sqrt\delta)$ 及化学势压强导数模 | B196，原单元同层接回 |
 
 ## 改动模型和条件记录
 
@@ -501,12 +511,15 @@
 | H22 | [正场中一类荷的计数](work/rootwave/coin.md)将逐点体根上界改用同一场的纵横差一次矩 | B29，B75，H16，H17，H21 |
 | H23 | [同号三阶式](work/rootwave/triangle.md)以 $J_D^{3/2}+(hM)^3$ 控制体根的三次矩，发散点可去掉后项 | B15，B146，H17，H22 |
 | H24 | [在正场撤掉一盒](work/rootwave/hole.md)得到小窗的面积误差和极小根的对数权 | B62，B75，B139，B148，H20，H22 |
+| H25 | [接缝角根的热迹](work/rootwave/laplace.md)给互补荷源增压和真实横向一次矩的共同正测度 | H7，H8，H10，H13–H15 |
+| H26 | [两半荷源移动](work/rootwave/slide.md)给重叠层数离散凸性，单缝 $C=\Sigma/2$ 满足 $e(h C'(h)/2)\le P(2h)$ | B62，B169，B170，H7，H9 |
+| H27 | [相邻两层加高斯噪声](work/response/pairseam.md)给每步后验均值差平方积分 $hM-P$，把最近邻热响应归到零场单层函数，误差为同阶熵率 | B2，B3，H12 |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，F59–F65，F71–F82，F91，F92，C2，C6，C10–C12，H7–H24。XY 另有 D4–D6、D10–D17、D31–D47 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
-| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B184，C4，C6，C7，H7–H16 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
+| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，F59–F65，F71–F82，F91，F92，C2，C6，C10–C12，H7–H27。XY 另有 D4–D6、D10–D17、D31–D47 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，C4，C6，C7，H7–H16 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
-| $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G59 | 提高放大偏移允许范围或增强平面合并的收益 |
+| $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G69 | 提高放大偏移允许范围或增强平面合并的收益 |
