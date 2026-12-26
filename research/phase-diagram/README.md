@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**冻结符号的严格平层有序。** 在每个有序点及所有固定有限 $N\ge2$，[任意非横向投影](work/percolation/incline.md)的冻结符号图都可同时扣去固定振幅和逆温余量，仍在有限厚平层内有无穷簇。实际记录仍由原有序点抽取。[纵轴平层](work/percolation/order.md)与[方向不变性](work/percolation/tube.md)还使完全横向记录在左邻域的退火指数质量为零，尽管典型记录上的质量严格为正。
+
 **两种温度变化。** 对[真实点积](work/dilation/minor.md)，$N\ge3$ 可在删去同一处行后比较两个不同阶的矩阵分布。[柱上开迹](work/threshold/bridge.md)还给[真空二次响应下界](work/threshold/susceptibility.md)。对[只改冻结核](work/percolation/slant.md)，有序点上退火指数质量在弱侧比温差的任意幂都小，方向通过[有限平层公式](work/percolation/tube.md)消去。
 
 **磁盒与零场真迹。** [方差一的局部磁窗](work/fieldpower/finite.md)给四次亏损上界。若端点磁化在全部小场取到 $h^{5/11+o(1)}$，[一至三荷的共同上指数](work/fieldpower/record.md)是 $9/8$。同一列上，[普通角桥的初始表](work/fieldpower/origin.md)在去重迹上有至少 $R^{3/8-o(1)}$ 的算子范数，$N=3,4$ 还有[同窗两桥公共占用](work/fieldpower/overlap.md)。这些零场条件也可从单列实窗亏损和盒和出发。
