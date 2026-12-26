@@ -32,4 +32,6 @@
 
 ## 周期柱
 
+[单层补场](rung.md)用[普通边导数](../../large-charge/derivative.md)和 Ward 行和在原尺度控制两层差核，接[后验双抽样](../charge/posterior.md)得远端记录的匹配熵及旋转 Fisher 信息。再用[正磁窗的逐点上界](../arm/spread.md)和[一臂估计](../arm/coarse.md)，在非零磁场全格距假设下，[增长精度报告](fisher.md)把周期消边报告的低精度条带、面和体的磁报告都压到 $C(tT^{2\theta}+t^{1/(1-2\theta)})$。这里 $T$ 为历史柱曲率上界加一，$\Delta/D_2<\theta<1/2$。零场体积磁张量的阶乘指数也可取同一 $\theta$。
+
 [两缝积分](seam.md)及[真实报告](read.md)在原周期律上表达热迹超额。[角得分](angle.md)与[慢角流](slow.md)保留绕数方差。[振幅与符号](slit.md)给两枚删点的检验，[强场端角](component.md)与[标记角流](drift.md)给固定端柱的振幅读数及能量分解。尚未由这些表示取得临界周期热迹或柱曲率一致上界。
