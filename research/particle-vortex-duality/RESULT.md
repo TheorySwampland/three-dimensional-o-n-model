@@ -90,6 +90,9 @@
 | B53 | [逐点热斜率与整段严格性](work/separation/slope.md) | B52、B47–B49，临界端点另用 B44、B46、B51 | 一荷和真二荷分别二分。或全部非负剂量的纯磁矩不变且热磁矩因子化，或任一正剂量及正距离紧段的二点有统一正下降斜率下界。加 B44 后下界可含零剂量，真二荷严格分支恰对应体压强不恒零 |
 | B54 | [有旋窗的温度严格性与纯流接触](work/separation/strict.md) | B44–B47、B49、B52、A1、G5、相位单调性 | B44 的共同列上，或全部紧支有号改温及整格有界升温的纯流响应含接触均不变，或每枚实光滑紧支有旋窗的完整流方差在有限剂量段有严格正下降斜率下界。后一分支的分离二点能区分任意两剂量，未证与真二荷严格分支相同 |
 | B55 | [热流二点的短距下幂与有号质量谱](work/separation/ultraviolet.md) | B54、B47、P5、H5、B44–B46、B51、R15、A1 | B54 的严格分支，选列再保留临界局部热导数。两有限剂量下有旋窗缩到 $s$ 时方差之差介于 $c_\epsilon s^{3-y+\epsilon}$ 与 $C_p s^p$，$\epsilon>0$、$1<p<\min(2\gamma,3-y)$。两质量谱差的总变差在高质量端每个 $\alpha>2-y$ 阶矩均无穷 |
+| B56 | [两种磁场的短距热差](work/separation/difference.md)与[原格碰撞处强收敛](work/separation/strong.md) | B40、B42–B43、T1、I4、同号点裂与位移插值 | 保留同号点裂的共同复返列，无须柱界。有限闭剂量三角形上，一荷二点差含原点局部一致收敛且极限在原点为零，真二荷差局部强 $L^p$ 收敛，$1\le p<3/\sigma$、$\sigma<3/2$。一荷核有变化时质量谱差不能至多一次变号 |
+| B57 | [一荷与真二荷热差的高频符号](work/separation/sign.md) | B56、B44、B53、B47、B55、B51 | 加零散柱条件并共同选列。两剂量按较冷减较热取二点差，在相应磁标签严格变化的分支，一荷 Fourier 差在任意高频仍有负值，真二荷差仍有正值。未给最终单号，未排除一荷全不变的分支 |
+| B58 | [分离流的热差与正权齐次平均](work/separation/annulus.md) | B55、P5 | 同 B55 严格分支。所有有旋窗的短距方差差有共同的对数比下极限 $1<d\le3-y$。完整协方差差在原点局部可积且无残余接触，存在趋零半径列使两种轴向差在同一距离均正，切向与法向之比趋于 $(2-d)/2$，另有正权尺度平均的齐次极限 |
 
 ## I 多流与局域性
 
@@ -205,6 +208,7 @@
 | H33 | [一次正交场抽取](work/shell/orthogonal.md)与[两个方向的逐点响应](work/shell/quadrant.md) | H32、H23、正交场实配对、相位比较与相邻荷比 | 有限铁磁 XY，抽去正交新场 $w$ 的全部普通桥，旧场 $h=u+v$ 的期望曲率损失至多 $h^{\mathsf T}K_{h+w}w/4$。正交时逐点两分量各在相应同向响应的一至二倍间。临界母步 $T\ge1$ 时可保留一半曲率并使归一中面横向方差至多 $CT^{-(1-2\theta)}$ |
 | H34 | [正交抽取后再加横场的平方和公式](work/shell/semigroup.md) | H33、单轴实配对 | 同一非负窗 $f$，按 $tf$ 抽去 $N$ 条桥，余图记 $p$。以 $B_p(s)$ 表余图横场指数矩，则 $\mathbb E_t[\lambda^N B_p(s)]=B(\sqrt{\lambda t^2+s^2})/B(t)$，$\lambda\ge0$。在 H33 母步的同一余图可同时控制全部阶的中心化磁矩 |
 | H35 | [保留未标记贯穿律](work/shell/stability.md)与[在任意到达步改变未来试验](work/shell/intervene.md) | H33–H34、H23、H30、逐路加场比较与横向首击公式 | 适应地作正交抽取，H33 中对齐角曲率之和期望为 $B$。余图各自归一再混合的完整贯穿边缘与原律总变差至多 $3B/(4T)$。按前段停在到达步，选 $0\le w\le g$，按指定后端余图质量改权后全路误差至多 $4K_h(u,g)/T$ |
+| H36 | [单个周期的法向流迹界](work/shell/sandwich.md)与[斜切环面的切向流](work/shell/oblique.md) | I8、I29、S1、绕数与覆盖环面反射 | 零场铁磁余弦 XY，在上端逆温 $\beta_*$ 的一个偶周期 $m\ge4$ 立方只需一向零绕数概率有正下界。$0<\beta\le\beta_*$ 且横截面 $B$ 的两边为 $64m$ 的二幂倍数时，法向及切向每枚键两侧各留 $17m$ 空步的迹范数至多 $e^{C\lvert B\rvert/m^2}/\lvert B\rvert$，未给无限横宽的一致常数 |
 
 ## M 质量与阈值
 
@@ -284,6 +288,12 @@
 | M72 | [粗键与模长的能量界](work/mass/coercive.md)及[保留完整塔能量的弱电荷下界](work/mass/rigid.md) | M66、G44、D46、G6、D15、D18、D42 | 深 Higgs 窗，固定 $t_+<4\kappa$，$e$ 充分小，$t\le t_+$，$\lambda=\sqrt{1-t/(4\kappa)}$。有 $m_J\asymp\lambda$ 及 $m_b\ge c\lambda^2\lvert b\rvert/e^2$。共同容许周期的绕数指数尾也给同阶物理恒源平台下界 |
 | M73 | [校准质量轴上匹配的必要区间](work/mass/corridor.md) | M72、D20–D21、L93、M62–M64、M16、L82、G22、D48–D49、G44、G54、L63 | 弱电荷，先取逐层单侧真空的共同连续点律。校准中心 $t_e^\diamond$ 以下相距至少 $A_-e^4$ 时 $m_J<2\inf_{b\ne0}m_b$，以上相距至少 $A_+e^4$ 时各质量为零。中间区间是匹配正二倍阈值的必要条件，未证明存在匹配点 |
 | M74 | [移动停层的标量尾](work/mass/scale.md)、[相反磁背景的共同平移](work/mass/frame.md)及[双份标量试探](work/mass/trial.md) | M72–M73、M62–M63、M66、D12、D17–D18、D23–D24、L40、L44–L45、L72–L73、L80、G30、G44–G45、G51 | 同 M72，对全部非零整数 $b$ 一致有 $m_b\asymp\lambda^2\lvert b\rvert/e^2$，各充分细层的原格物理率亦然。M73 负侧窗口内相应为 $\lvert b\rvert(t_e^\diamond-t)/e^2$ 阶。未给每单位荷的共同精确系数或两种谱底极限交换 |
+| M75 | [小四次系数时绕线的横向容量](work/mass/capacity.md) | M72、M66、G44、D24 | 零质量增量，$0<\kappa\le1$，依次选容许的 $d\le1$ 和充分小的 $e$。原格物理率与连续率均有 $\inf_{b\ne0}m_b(0)\ge c/[e^2(1+\lvert\log\kappa\rvert)]$，$c$ 与三参数无关。此项未乘荷数 |
+| M76 | [真空标量的共同相位](work/mass/alignment.md)、[固定形状的平移代价](work/mass/profile.md)及[常磁通管试探](work/mass/tube.md) | M75、M74、M72、M66、D12、D17、D23–D24、G30、G34、G38、G45、L72–L73、L44 | 零增量深窗，先取连续点质量，再送弱电荷，最后送大荷。$e^2m_b(0)/\lvert b\rvert$ 的迭代上极限至多 $2\pi\sqrt{2\kappa}$。充分小 $\kappa$ 再取弱电荷时，有高荷低于所有两份非零荷拆分的质量和，未由此证明孤立质量原子 |
+| M77 | [带权 Stokes 公式与每单位磁荷的线张力](work/mass/stokes.md) | M75–M76、M72、M66、M63、G87 | 零增量深窗，$k=\min(\kappa,1)>0$。对每个 $\kappa$ 选 $d$ 和充分小的 $e$，有 $e^2m_b(0)\ge c\max\{\sqrt k\lvert b\rvert,(1+\lvert\log k\rvert)^{-1}\}$，$b\ne0$。$0<\kappa\le1$ 时弱电荷下每单位荷最低代价乘 $e^2$ 为 $\sqrt\kappa$ 阶 |
+| M78 | [经典涡旋的格点能量下界](work/mass/classical.md)与[真实截面周期的分量分解](work/mass/period.md) | 二维变分与格点插值、G6、M72、D18、G44、D12、M66 | 零增量。每一非零分离族在活动积分前已有整数分解 $\mathsf K=\sum_c k_c$，单分量确定性延拓的塔能量至少 $n\epsilon I_{\epsilon,n}(k_c)/e^2$。固定 $b$ 时 $\epsilon\downarrow0$、$n\epsilon\to\infty$ 下二维格点最小能的下极限至少为经典变分值 $E_b$ |
+| M79 | [周期分量的多变量无零盘](work/mass/gas.md)与[经典涡旋能量下界](work/mass/value.md) | M78、M66、M72、G6、G87、L40、M62 | 深 Higgs 零增量，按真实整数周期分量保留任意固定小于一的经典能量比例。每个固定 $b$ 有 $\liminf e^2m_b(0)\ge E_b$，另有大荷每荷斜率下界 |
+| M80 | [平滑联络与标量形状](work/mass/connection.md)、[轴向涡旋试探](work/mass/recovery.md)及[全荷经典主项](work/mass/vortex.md) | M79、M74–M76、M62–M63、G87、G107，连续平台也可用 G122 | 同 M79，$\sup_{b\ge1}\lvert e^2m_b(0)-E_b\rvert/b\to0$，在定层物理质量上先取层的上极限亦成立。故 $e^2h_*(0)\to \inf_{b\ge1}E_b/b$，在 $0<\kappa\le1/8$ 时为 $2\pi\sqrt{2\kappa}$ |
 
 ## T 温度形变
 
