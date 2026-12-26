@@ -48,7 +48,7 @@ $$
 
 ## 三维临界格点
 
-取[母尺度](power.md) $R=2^j,j\in\mathcal A$，$f$ 支于 $Q_{3R}\setminus Q_{2R}$，取单位方差非负权。$x\in Q_R$，$1\le l\le R/16$，$A=x+Q_{2l}$。考虑两种 $g$，其一是 $x$ 本身，其二是 $x+Q_l$ 上的均匀概率权。记 $d_R=b_R/u_R$。对任意
+取[母尺度](power.md) $R=2^j,j\in\mathcal A$，$f$ 支于 $Q_{3R}\setminus Q_{2R}$，取单位方差非负权，记 $L_f=\sum f$。单点起端也允许。$x\in Q_R$，$1\le l\le R/16$，$A=x+Q_{2l}$。考虑两种 $g$，其一是 $x$ 本身，其二是 $x+Q_l$ 上的均匀概率权。记 $d_R=b_R/u_R$。对任意
 $$
          0<\nu<\frac{(2-p)^2}{p-1},
          \qquad \limsup_R \log_R X_R<p<2,
@@ -57,13 +57,13 @@ $$
 $$
  \begin{aligned}
    \limsup_{\rm vol}\mathbb P_{ff}(\gamma\cap A\ne\varnothing)
-               &\lesssim b_R l^{2-\nu}+C l^3 u_R^{-1}e^{-c l^a},      \tag{2}\\
+               &\lesssim L_f^2\left[u_R b_R l^{2-\nu}+C l^3 e^{-c l^a}\right],      \tag{2}\\
    \limsup_{\rm vol}\mathbb E_{fx} M
                &\lesssim d_R l^{1-\nu/2}
                          + C R^C e^{-c l^a}.                         \tag{3}
  \end{aligned}
 $$
-这里 $a,c>0$ 只依赖模型和固定指数，$\limsup_{\rm vol}$ 表先固定 $R,l$ 再做自由盒穷竭。由合格半径的比较，$m\asymp\sqrt{u_R}$，$\sum f\asymp u_R^{-1/2}$，且[两枚任意远腿的三点上界 (7)](power.md#一对近腿和两枚任意远腿)给 $U_{ff;zz}\lesssim b_R$ 于 $z\in x+Q_{4l}$。故后一个盒里访问点数的期望至多 $C b_R l^3$。一旦入 $A$，由[任意区间的穿越时间 (1)](../drift/speed.md#全部区间)直到再次出 $x+Q_{4l}$ 前有至少 $l^{1+\nu}$ 个不同点，除去 (2) 右边的指数尾。因为两端均在远壳，必定再出。对两端权求和给该尾中的 $u_R^{-1}$。故得 (2)，再用 (1) 的单点版即为 (3)。若不要求 $\nu>0$，直接用连通性至少经过 $l$ 个点，两式均不需指数尾。
+这里 $a,c>0$ 只依赖模型和固定指数，$\limsup_{\rm vol}$ 表先固定 $R,l$ 再做自由盒穷竭。由合格半径的比较，$m\asymp u_RL_f$，$1\le L_f\lesssim u_R^{-1/2}$，且[两枚任意远腿的三点上界 (7)](power.md#一对近腿和两枚任意远腿)给 $U_{ff;zz}\lesssim L_f^2 u_R b_R$ 于 $z\in x+Q_{4l}$。故后一个盒里访问点数的期望至多 $C L_f^2 u_R b_R l^3$。一旦入 $A$，由[任意区间的穿越时间 (1)](../drift/speed.md#全部区间)直到再次出 $x+Q_{4l}$ 前有至少 $l^{1+\nu}$ 个不同点，除去 (2) 右边的指数尾。因为两端均在远壳，必定再出。对两端权求和给该尾中的 $L_f^2$。故得 (2)，再用 (1) 的单点版，$L_f^2$ 恰好消去，得到 (3)。若不要求 $\nu>0$，直接用连通性至少经过 $l$ 个点，两式均不需指数尾。
 
 若 $l=2^i$ 且 $i\in\mathcal A$，设 $l/R$ 小于统一常数，则对均匀概率窗 $g$ 还有
 $$
@@ -74,7 +74,7 @@ $$
 $$
 确实 $W\lesssim u_l$。在中心 $x$ 用[近窗的裂腿界 (4)](../pole/split.md#二荷纪录处的一段)，取 $k=2l$。所需的 $t$ 比值由[母尺度间的相对幂](power.md#在含许多非高斯纪录的区间内支付)给出，$2l$ 的合格性和荷比比较由 $l$ 的固定倍率比较。故
 $$
-       U_{ff;gg}\lesssim b_R/d_l,\qquad s\lesssim d_R/d_l .
+       U_{ff;gg}\lesssim L_f^2 u_R b_R/d_l,\qquad s\lesssim d_R/d_l .
 $$
 将 (2) 放入 (1)，用 $d_R=b_R/u_R, d_l=b_l/u_l$ 得 (4)。
 
