@@ -553,6 +553,7 @@
 | L77 | [水平磁通的多时刻核和条件路径](work/lattice/path.md) | L75–L76、L54、L61、L65 | 同 L76。多时刻密度有高斯上界。每个指定初值均可取连续条件路径，时间缩短为 $t$、增量除以 $\sqrt t$ 后趋于双边布朗运动，指定两端按同尺度给布朗桥。未假定原过程有 Markov 性 |
 | L78 | [多个磁通值的首次命中](work/lattice/hitting.md)与[单个水平磁通的局时](work/lattice/occupation.md) | L77、L75、L64–L65、L70 | 同 L77。$k\ge2$ 时指定点命中概率为零，固定时间内白化小球的命中首项只对真空给出。$k=1$ 时有联合连续局时，固定点有任意实指数矩，给定初值后路径和局时短时联合趋于布朗运动及其局时 |
 | L79 | [指定磁通值的相互作用与能量](work/lattice/delta.md) | L75–L76、L78，静态质量另用 L62 | 单枚磁通的 $d_x=\delta(Z-x)$ 有无穷小型界。固定整数荷和 $x$，$\sigma=c_e^2\lVert\nabla f\rVert_2^2$，$\lambda\to+\infty$ 时 $H-\lambda d_x$ 谱底为 $-\lambda^2/(2\sigma)+o(\lambda^2)$，正端点板由局时指数给出。$k\ge2$ 时真空点值在原能量型域上无有界型延拓 |
+| L80 | [单极曲率的局部比较](work/convex/patching.md)、[可变停止层](work/convex/surface.md)、[细管平移](work/convex/strip.md)、[单面分解](work/convex/split.md)与[固定物理盒中的两面估计](work/convex/upper.md) | L72–L74、D24、G44–G45、G50–G51、L45 | 同 L73 的原 GG、固定盒和有界非负质量增量。扣完整 Coulomb 能后 $H_q\asymp\exp(-\mathcal D(q))$，即使点在合并中也一致。并给减去确定联络的真实局部守卫。未由比较单独给出极限唯一性 |
 
 ## P 两侧比较
 
