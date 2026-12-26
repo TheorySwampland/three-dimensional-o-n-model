@@ -117,6 +117,14 @@
 | T12 | [光滑流分块的热响应](work/thermal/partition.md)及[整空间的联合生成函数](work/thermal/background.md) | H1、T6–T7、T10 的温度单位 | 柱曲率和磁尺度条件，所有有界非正热剖面同列，保留全阶磁流接触。无需 H2，非退化仍待证 |
 | I13 | [有限磁板与弱单流](work/insertion/unbounded.md) | I12 的单周期部分、I9 的压缩方法 | 只加单周期 $F_j+D_j$ 上界与同列磁输入。强局域再用分离磁轴值在远处可和 |
 | R11 | [孤立尺度上的初级单流](work/radial/single.md) | I12、R8 的径向方法 | M、应力四点正和固定同色磁对的有限能值条件，详见文内假设 |
+| D10 | [局部标量及链、面读数的改进退化](work/diagonal/suppression.md) | D7–D9 | 冻结层族，固定格步内平方一致可积，按格距负二分之一次幂仍退化 |
+| D11 | [物质流与磁通流的精确源变换](work/diagonal/matter.md) | G1、D4、D8 的整数表示 | 物质流为跳跃 Fourier 变量，保留旋度接触，和磁通有相同单流谱底 |
+| D12 | [历史变量](work/diagonal/history.md)、[中间步方差](work/diagonal/fluctuation.md)、[条件投影](work/diagonal/projection.md)与[短距 Maxwell 极限](work/diagonal/maxwell.md) | D4、D11、GG 多层估计的纸面接续 | 固定所选耦合先取连续聚点，后取短距，磁通谱总质量 $(e/(2\pi))^2$ |
+| G12 | [径向色散附近的二流谱权](work/gauge/residue.md)及[单流谱集中](work/gauge/vector.md) | G9、G11、D4 | 两个固定时间差给 Proca 协方差一致 $O(e^2)$ 误差。二流结论要求粗格距更小 |
+| G13 | [阈上密度下界](work/gauge/branch.md)与[一流和三流的混合转移](work/gauge/transfer.md) | G9 的六阶余项、G12 | 矢量加径向质量以上的小窗，弱耦合取极限后的测度下界，未认定固定电荷谱型 |
+| L13 | [末层标记](work/lattice/terminal.md)、[弱电荷比较](work/lattice/weak.md)与[粗面差额](work/lattice/branch.md) | L5–L7、GG 末层簇展开 | 齐次卷积余项的同族识别，粗面标记在原积分中提出是新推导 |
+| L14 | [细格方差的迹](work/lattice/trace.md) | L13、L7 | 原 GG 真空与余项逐面比较到指数精度。保留同反项和同环面 |
+| L15 | [角窗独立](work/lattice/independence.md)与[齐次改权联合局部律](work/lattice/joint.md) | L11–L12、D1、D5、L13 的末层标记及 L14 的纵向投影估计 | 卷积模型取多项式窗，原 GG 真空与全格 XY 带荷读数的总变差分解，不依赖粗面差额 |
 
 ## 交接
 
