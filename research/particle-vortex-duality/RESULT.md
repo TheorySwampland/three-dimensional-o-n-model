@@ -248,6 +248,7 @@
 | I97 | [实际温度下的硬角读数比较](work/thermal/shield.md) | T12、T14、I3、I35、I37、I55、I73、I75、I87、R18、S12、S31、临界单盒预测或 M94 整格检验 | 自由 XY 临界柱界及指定热磁流共同列，$d_0<2,\Delta_*<1$，$b_R=\beta_\chi-t_R/T_R$、$0\le t_R\to t<\infty$。再有非零全格距磁极限及单盒预测，或临界整格中间正场检验。$Q'\Subset Q$，实流窗严格内置，$Q$ 的全正钉实指数矩上极限不超过任意刚性移动后 $Q'$ 对应下极限，可插固定个正权单位磁窗。纯临界可免热尺度，未给自由域磁核比较 |
 | I98 | [实际升温的同时极限与三向绕数](work/thermal/season.md) | I97、I80、I82–I83、I87–I90、I34、I37、T4、T14、M85、G131，充分条件见 M89、M92、M99 | 同 I97，$\Delta_*<3/4$，加可见宽板费用 $I_{\rm mag}=I$，$I$ 为当温净流压强共轭。只用单位磁腿，沿共同列任意同时送 $R,L\to\infty$。全空间、Lipschitz 自由域及斜平坦三环面在 I88–I90 的几何和散度约束下均有速度 $L^3$ 的未归一强弱好大偏差，率为 $\int I(U)$，允许压强折点。真空环面 $q/L^2\to w$ 时三向精确绕数 $-L^{-3}\log\Pr(W=q)\to V_0 I(Bw/V_0)$ |
 | I99 | [两个尺度联动的原格 Maxwell 二次型](work/bound/wave.md)及[任意斜向及全正外壁的长度阶](work/bound/slant.md) | B2、I43、M17、S31、B83、B90、I46、I42、I35、S10 | 自由 XY 临界柱界，$\beta_\chi/2\le b_R\le\beta_\chi$、$Rm_{\rm ax}\to\mu>0$。任意光滑紧支窗的全格真空方差距 $a_{2,R}\lVert\operatorname{curl}U\rVert_2^2$ 至多 $C\lVert\nabla\operatorname{curl}U\rVert_2^2$。$R,L$ 任意同时趋于无穷，$\lVert F\rVert_\infty\le S<\mu$ 且全正外壁距窗至少 $gL$ 时，$F(\cdot/L)$ 的对数矩等于无壁方差之半加 $o(L)$，允许有孔外壁 |
+| I100 | [磁词的相对损失](work/insertion/reserve.md)、[单边二荷源和不同场路](work/insertion/shear.md)及[逐腿交错与零点分配](work/insertion/interlace.md) | XY 实色配对、单边源稳定性和单点谱表示，小剂量柱判据另用 I86 | 有限铁磁 XY 非负纵场。抽一条场路的磁词相对损失积分至多为腿数。非负加权的边次数和顶点时间 $L_\gamma$ 满足 $E\prod_\gamma(1+tL_\gamma)=\prod_j(1+t\lambda_j)$，$\lambda_j>0$，只计不同开路。连通且场不恒零时任意整数背景下单边二荷源仍仅有负零点，随非负剂量追加正、负腿的配分比分别不增、不减。柱界仍需对数导数上界 |
 
 ## A 稀疏选列
 
