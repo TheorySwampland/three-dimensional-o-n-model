@@ -3,6 +3,8 @@
 问题和精确定义见[入口](ENTRY.md)。已形式化的起点和原单元研究稿见[输入](input/README.md)。以下新增结果均为数学研究稿，待复核。**阈值重合、一般分量数无重入及任意临界 Gibbs 态唯一性仍待解决。**
 [结果清单](RESULT.md)按直接依赖排列各项推导。[本轮交接](HANDOFF.md)按主目标列出最短的未证步骤。固定分量数的直接尝试可先看[三维 XY 的稀疏匹配判据](work/fidelity/matching.md)和[一般分量数的真实温度导数](work/disorder/seam.md)。
 
+**可和温区的任意边界。** 研究稿[周期磁化率有限时的唯一性](work/response/summable.md)给出任意固定有限 $N$、$\beta\notin\mathcal D_N$ 时的 Gibbs 唯一性，任意外自旋下的实际符号单臂一致指数衰减。证明先用[横向二点的平方根差](work/sign/julia.md)，再按[接到外界的壳点数](work/response/animal.md)处理异号冲突。$\beta_c$ 处磁化率发散，仍须处理临界长臂。
+
 ## 磁化率与有序
 
 **保留真实开边的符号喷洒。** [两次时钟](work/response/mixture.md)的指数尾适用全分量，证明用[同一开半球](work/response/sector.md)和[随机场强](work/response/product.md)。四分量以内可以去掉对任意扩大集合取的最小值，用[标记律变换](work/response/tilt.md)直接给条件体积的拉普拉斯上界。XY 在整个候选温区得到旧长路的[严格容量幂](work/response/record.md)和[同阶盒内体积](work/response/volume.md)。这里只改变固定记录上的符号图。
