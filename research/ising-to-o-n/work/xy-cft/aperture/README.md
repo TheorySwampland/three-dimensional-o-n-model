@@ -12,6 +12,8 @@
 | Ap6 | [任意条数的短场路](short.md)。U 失效时每个固定 $b$ 都有从同一缩点到实际场的 $b$ 条路，在指定厚环的合计归一时间有零点原子，质量下界是半径比的幂 | W、H、[一荷纪录](../screening/half.md)、[场路预删](../pruning/field.md)、[真实命中](../report/gate.md)、Ap5 的单荷估计 |
 | Ap7 | [三半覆盖与弱端行和](cover.md)。U 失效时 $\lambda_{j+1}\le p_j+3/2-\Delta$，且 $\lambda_{j+b}\le p_j+\Delta+(3/2-\Delta)(b-1)^2$ 于 $b\ge2$ | W、H、Ap5、[独立平移给出的覆盖下界](../screening/translate.md)。两荷版另见[三半门槛](../screening/area.md) |
 | Ap8 | [混合表的单腿夹角](angle.md)。共用任意同心窗背景，单腿变宽的归一镜像内积至少是 $c_k a_D/a_d$。多腿版用两侧交叉差，另有宽度增量的一阶上盖 | W、[混合反射](../twoleg/reflection.md)、[任意整数背景](../winding/quorum.md)、[双份 Ginibre](../../infrared/charged.md)。对数轮廓结论还用[一枚中介](../twoleg/mediate.md)和[两窗混合](../twoleg/mixture.md) |
+| Ap9 | [镜距和窗宽的二维轮廓](rectangle.md)。镜距增量按硬壳指数收费，严格间隙区的矩形交叉差为零。允许原镜距参数的跳跃 | W、H、Ap8、[分离盒](../screen/period.md)、[同号团原格下界](../multiplication/lower.md)和[累积夹角](../twoleg/angle.md) |
+| Ap10 | [纪录以下一整段的齐次质量](mass.md)。对任意 $0<A<B<1/[3(2-D_2)]$，纪录 $M=\Lambda_{\le s}=\Lambda_L(s)$ 充分大时，$s M^{-B}\le r\le s M^{-A}$ 整段都有 $r m_T(H_r)\le M^{-\delta}$，某个 $\delta>0$ | W、H、[自由环与横向指数质量](../operator/mass.md)、[外壳分片](../winding/crown.md)、[两团局部计时](../twoleg/local.md)。不依赖 Ap9 |
 
 将 Ap7 的选盒用到 Ap6 可以把[时间零原子的下界 (7)](short.md#用三半覆盖和原图行和改善幂)加强为 $c_b K^{-(3/2-\Delta)b^2}$。
 

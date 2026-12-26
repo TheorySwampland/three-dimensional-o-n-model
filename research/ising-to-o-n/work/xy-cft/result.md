@@ -736,3 +736,13 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X287 | [正振子](copy/oscillator.md) $K_*=\mathsf M^2/4+R^2$ 用物理质量和外楔交半径。只要一枚磁点真空标签 $\gamma$ 在 $[0,d)$ 上无谱，即得共形 | X171–172、[逐频下界](atlas/lower.md) | 只用 W 作归约。允许零半径部分，未要求 $K_*$ 是离散谱 |
 | X288 | [热乘积](copy/drift.md)与[原点检验](copy/source.md)可改用[随时间变化的高斯权](copy/bottom.md)。由 $\lvert i\{b(w,Cw)-b(Cw,w)\}\rvert\le (3-2\Delta)C[w]+K_1\|w\|^2$ 得 X287 的无低谱，故共形 | X210、X250 的物理能量界、X287 | 只在 $C$ 的有界谱段并上取统一 $K_1$。低谱恢复只用局部零能方程，无须指定原点作用。该弱交换子界仍未取得 |
 | X289 | [预解式的低谱方程](copy/harmonic.md)与[高斯权伸缩](copy/curvature.md)允许把 X211 的单侧下界从一降到 $d$。任一非空光面开盒中一列高能档的下确界上极限达到 $d$ 即得共形 | X211、X287、[光面有限传播](copy/window.md) | W。无需 X288 的双侧界。利用 $d<1/4$ 可统一用 $1/4$ 检验，仍缺该方向的曲率下界 |
+
+## 端点预测、长窗与多根阵列
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X290 | [周期高斯桥](screening/bridge.md)及[半格采样](screening/sample.md)将 X272 的切平面号化为同一后验协方差平方的两种平均。[半圈检验](pruning/parity.md)可只测一个奇偶字符 | X272 | 有限维。尚缺连续平均与离散平均的次序，半圈版本仍需后验余弦比较 |
+| X291 | [复高斯边观测](comparison/phase.md)在原始 XY 图上直接给 $\sum_D w_D E\lvert E[X(\alpha)\mid Z_D]\rvert^2\le C\mathcal T_E$。给定双份角后只对虚部作正交分解。[单张真角](pruning/posterior.md)的两种条件余弦协方差非负即给子图二点平方下界 | [端荷展开](pruning/current.md)、X234 | 打包适用于任意有限铁磁图。森林已有协方差号。若全环中对稀疏子图取得预测下界，则 W、H 推出 U。未假定全环与子图端荷饱和 |
+| X292 | [逐条配偶](twoleg/stieltjes.md)后，同起始窗的余图配分均值相邻比为平方场强的 Stieltjes 变换，测度支在零到原始二点之间 | X276、[多元稳定性](../large-charge/uniformtilt.md) | 有限铁磁图。尚未控制零点附近的谱质量 |
+| X293 | [镜距与宽度的二维轮廓](aperture/rectangle.md)在严格间隙内有零矩形交叉差。[纪录下整段的横向质量](aperture/mass.md)在 $M=\Lambda_L(s)=\Lambda_{\le s}$ 足够大时给 $r m_T(h_r)\le M^{-\delta}$，同时 $\Lambda_L(r)\ge cM^\delta$ | X162、X198、X257、[局部计时](twoleg/local.md)、[外壳分片](winding/crown.md) | W、H，$sM^{-B}\le r\le sM^{-A}$，任意 $0<A<B<1/[3(2-D_2)]$。长窗结论不依赖二维轮廓 |
+| X294 | [逐段收窄](multiplication/taper.md)、[斜切伸长](multiplication/hinge.md)和[分散弱根阵列](multiplication/array.md)给[任意荷增量](multiplication/cone.md) $\lambda_{j+k}\le p_j+Ck^{3/2}$，共轭差 $D_*(\theta)\gtrsim\theta^3$，不超过 $\theta$ 的额外斜率至少有 $c\theta^2$ 枚 | X198、X241、X274、[重数](aperture/slope.md) | W、H 且 U 失效，$C$ 与 $j,k$ 无关。尺度倍率以外的常数可以依赖荷数。仍须排除这一额外重数 |
