@@ -50,6 +50,21 @@
 | B21 | [两种传输](work/fieldpower/transfer.md)在弱场幂界达到同阶时，要求两个方向的径向导数权集中在不同条件图上 | B20 |
 | B22 | [平面净流](work/resample/jump.md)以一个内平面的正跳核精确读取旋转不变测试的真实温度导数，尚缺两种流之差的符号 | A3 |
 | B23 | [定量旋转](work/neutrality/rotation.md)在 $m=0$ 的周期极限给全方向 $G(x)-g(\lvert x\rvert_2)=O(R^{-5/2}\log^7 R)$。未对任意态作旋转假设 | A1，A4 |
+| B24 | [等增压场带](work/pressure/strip.md)在阈值分开的假设下，固定距离 $R\asymp t^{-1/3}$ 的温度积分比 $B_t(d)/B_t(Y)\le C R^{-9/8}$。保留符号即可，不假设发散集连通 | B3，B9，B11 |
+| B25 | [磁化率倒数](work/pressure/level.md)含发散零点在内有局部有限 $4/3$ 次变差，另给单侧导数界 | B9，B10，B12，B24 |
+| B26 | [接近最大速度](work/pressure/speed.md)时开迹长度与同侧的零场比热下界相联系 | A11，B11，B25 |
+| B27 | [周期增压](work/rootwave/pressure.md)在 $P(h)\gg D/L^2$ 给磁化比收敛，$N\le4$ 取 $D=1$，其余取 $\log^2(2+L)$ | A4，A5，B15 |
+| B28 | [相隔两层](work/rootwave/strip.md)在齐次实场给压强绝对误差 $O(L^{-2}\log^2 L)$ | A3，B27 |
+| B29 | [次线性根序](work/rootwave/rank.md)在任意 $a=o(V)$ 给 $j_a/(V r_{a,L})\to m$，且 $r_{a,L}\to0$ 当且仅当 $\beta\in\mathcal D_N$ | A9，A12，B16，B27 |
+| B30 | [全体虚场驻点](work/rootwave/stationary.md)给首根与真实增压温度导数的共同正权式，驻点处响应仍无符号 | A11，B16 |
+| B31 | [全部偶数横宽](work/doubling/even.md)的有序长柱在面积时间上以迹范数收敛到方向热核，给全部固定有限分量数的低能重数 | B17，B18，B19 |
+| B32 | [第一荷热响应](work/doubling/pulse.md)在两种层上分离严格正项与模长改权 | B19，B31 |
+| B33 | [第一荷速度平方](work/doubling/budget.md)以零场压强曲率和首二荷能量控制 | B32 |
+| B34 | [取到弱场幂时的两份径向权](work/fieldpower/shell.md)在 $N\ge3$ 有一侧紧而另一侧逃逸 | B4，B20，B21 |
+| B35 | [逃逸权的体积](work/fieldpower/volume.md)使 $o(1/(hM))$ 个任意预选点均只得小量 | B34 |
+| B36 | [方格绕数](work/resample/circulation.md)在开迹上保留实际访问的贡献，删去开迹后闭圈变化尚缺符号 | B22 |
+| B37 | [整圈转角](work/resample/twist.md)在 $N\ge3$ 正场给一键扭转时方向差的双侧估计 | B22，B36 |
+| B38 | [双面投影](work/contraction/projection.md)在 $N\ge3$、$m=0$ 的发散点将壳内预测的主要误差归到振幅导数 | B4，B23 |
 
 ## 改动模型和条件记录
 
@@ -79,6 +94,8 @@
 | D10 | [独立删键](work/solid/island.md)使稀少删键后无限簇内两点负矩受稍低逆温度的完整格点控制，$t>\beta_\chi$ 时逐根淬火发散 | A8 |
 | D11 | [连通删键簇](work/solid/clock.md)给角时间条件二点的小正阶平均比较 | D10 |
 | D12 | [固定角时间](work/solid/axis.md)允许与高保留率独立删键图耦合，在其无限簇上控制小负矩。去掉指标一般无负矩 | D10，D11 |
+| D13 | [角时间高矩](work/solid/moment.md)在假设温带的内紧区间以稍高逆温的同位移二点控制 | A8 |
+| D14 | [淬火二点的对数](work/solid/bubble.md)有三次幂下尾界，每个固定根的平方泡图发散 | D12，D13 |
 
 ## 任意零磁化边界
 
@@ -103,6 +120,14 @@
 | F14 | [标记荷的间隙](work/neutrality/marked.md)允许任意总次数中性荷，常数不依赖电荷大小 | F13 |
 | F15 | [两键传播](work/neutrality/transfer.md)由参考图联合删键超额传递代价。[轴向电流](work/neutrality/power.md)给初步多项式下界 | F13，F14，E2 |
 | F16 | [空间差分](work/neutrality/difference.md)使临界 XY 整星代价沿任意方向传递，距离损失至多八次幂 | B23，F15 |
+| F17 | [固定正测度](work/neutrality/mass.md)将全格磁二点逼近为连续或格点 Yukawa 核混合，允许各阶差分 | B23，F16 |
+| F18 | [二荷历史纪录](work/neutrality/record.md)在 $\beta_*$ 给相对误差，$N\ge3$ 用[二荷上指数](../ising-to-o-n/work/non-gaussianity/returnpath/power.md)可取无穷多尺度 | F17 |
+| F19 | [横向动量](work/neutrality/transverse.md)将磁二点混合余量改进到 $O(r^{-3}\log^{11}(2r))$，另给正密度二荷纪录的相对估计 | F17，F18 |
+| F20 | [XY 角流张量](work/neutrality/tensor.md)在 $0<\beta\le\beta_c$ 给低频横向投影及高于一次的误差 | A8，B23，F19 |
+| F21 | [全方向的质量测度](work/neutrality/current.md)在 XY 两端点间给角流矩阵最小奇异值 $\gtrsim_\epsilon r^{-4-\epsilon}$ | F15，F20 |
+| F22 | [有限圆周窗口](work/sign/angle.md)从邻键亏损及对齐磁化恢复全变差上界 | F10 |
+| F23 | [单轴外图](work/sign/window.md)在 $N=2,3$、$m=0$ 时给固定窗口全变差幂界，包含任意共同闭半球外自旋 | F3，F4，F11，F22 |
+| F24 | [四分量的中性条件](work/sign/fourth.md)给同类幂界，包含任一三维子空间中的共同闭半球外界 | E1，F6，F11，F23 |
 
 ## 普通自由盒定心
 
@@ -116,6 +141,7 @@
 | G6 | [整列与三轮扫描](work/centerstep/join.md)使平面数的充分门槛降到 $321/62$ 以上，尚不能用五个平面 | A9，G5 |
 | G7 | [保序输运](work/centerstep/order.md)在偏移表的同一计划上同时控制一次和四次费用 | G3，G6 |
 | G8 | [五平面的两段](work/centerstep/end.md)在 $Q=19.9999$ 处理 $1\le a\le1.428$ 和 $1.85\le a\le2$ 的方差。中段尚缺 | G4，G5，G6 |
+| G9 | [保序表上的角配分斜率](work/centerstep/slope.md)给普通偏移下的相对熵和费用，放大偏移时仍缺估计 | G7 |
 
 ## 尚未闭合的目标
 
