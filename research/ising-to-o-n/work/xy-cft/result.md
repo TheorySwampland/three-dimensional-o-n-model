@@ -756,3 +756,12 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X297 | [整串白报告](mask/tail.md)在任一上盒维数小于二的紧集上实现磁场芽。[单档得分](membrane/germ.md)强收敛并按包含关系作条件投影。[跨参数版本](mask/version.md)选出与局部共形换元相容的共同 Borel 代表 | X120–122、[薄壁](membrane/area.md)、[局部得分](gradient/uniform.md) | W、U。平面上的法向得分为零，靠近平面时目前只给定性小量。一般零概率事件未作跨律识别 |
 | X298 | [一份图标签](clock/label.md)与[逐层留孔](clock/nest.md)把多时刻小孔比较归到对数似然在 $[n/2,n]$ 时一份白表上的标签相关。[两组异号簇](density/sign.md)在有隙分隔时有相对同号的乘性下界 | X231–232、X264、[整色及开闭](risk/uncolored.md) | 报告应用用 W、U。标签尾已得任意负幂，还缺所需近指数界。异号簇比较的带须离开已读区 |
 | X299 | [每胞保留一份报告](sampling/resident.md)把共形归到[本胞至多五份副本的单纯同伦](sampling/column.md)。[实读护带](sampling/buffer.md)给后验协方差对数上界，故[单胞原函数](sampling/cone.md)在新自然盒数为 $o(\log M)$ 或新精度为旧表的 $o(1/\log M)$ 倍时有界 | X149、X264–265、[条件分歧](isolation/visit.md) | W、U。不须多层似然检验。共同的二阶和四阶费用尚未扩到全程所需的增精度范围 |
+
+## 单向角曲率和四点的旋度势
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X300 | [一片开形状](weakform/block.md)上对光滑向量的单侧 $F=i[b,C]\le K C+K_0 I$ 与[全域反向曲率](weakform/shape.md) $\mathcal R\ge (1-K/2)H'$ 等价。[逐频还原](weakform/return.md)可将右端换成 $K\inf_\tau A_\tau$，消去 $K_0$ | X171、X211、X289 | W，$H'=P_u$，$C$ 是算子笔常数项，$K\ge0$。只须 $K\le3-2\Delta$。未取得此界 |
+| X301 | [热轨道检验](modulus/orbit.md)只测一枚真磁点的预解向量，要求相对曲率不足 $d$ 的正差平均消失。另可给[某个整数次的单侧界](modulus/power.md)，从局部高次方程退回零能 | X287、X289 | W，$d=\Delta-1/2$。两种检验各自充分。按 $m$ 次折算的 $d/m$ 不能直接用作一次下界 |
+| X302 | [反足点的球柱谱](pairball/packet.md)及[全自旋单位窗](pairball/belt.md)给初级系数 $\sum_{\lvert d-E\rvert\le1} b_{d,j}^2/(2j+1)\lesssim E^{2\Delta-2}(1+E-j)^{2\Delta-5/2}$，$0\le j\le E$。[垂直后裔](pairball/reduction.md)另给扭率相位增益 | X218、[两磁腿空间](pairball/plane.md)、X256 的两权余量 | 此处 $d$ 改指初级维数。单位窗用四点共形、有界能带有限维。相位增益另取 $B=0$ 分支的扭率隙 |
+| X303 | [大圆](pairball/arc.md)、[拟光向](pairsector/profile.md)与[螺旋度二](pairball/polar.md)给旋度势的边值及首项控制。[Casimir 方程](pairsector/casimir.md)的[显式解](pairsector/legendre.md)使乘 $(a^2-c^2)^3$ 后的角积分只留自旋二和四，$a\downarrow1$ 时应趋于 $(32/35)2q/\pi$ | X255–256、X302、[单腿融合](separated/sensor-ward.md) | W、H、(P)、四点共形、$B=0$，$q=2\Delta$。每份固定家族可取端点，尚不能与求和交换 |

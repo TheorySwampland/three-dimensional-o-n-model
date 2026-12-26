@@ -22,3 +22,5 @@
 | M16 | [零端的复频](indicial.md)用[弱交换子的能量域](../weakform/energy.md)。把 $A_{z+i}Z_s$ 在一段 $s$ 上合看。解析左逆失败要求 $b=B/2$ 与 $C$ 在同一列近取 $-\tau,\tau^2+(1-\alpha)^2$ | W 加[弱交换子有限相对界](../weakform/operator.md)。未预设强交换 |
 | M17 | [保持磁迹的四次滤波](filter.md)由 M16 和一次谱序得到。若共轭后磁点仍为 $c_s\phi$，则 $c_s$ 非平凡迫使 M16 的模式出现在 $0\le\alpha<\kappa,\ |\tau|<\sqrt\kappa$，只额外允许 $c_s=e^{-\kappa s}$ | M16 加标量关系。一次无零径漏失可去后一个例外。尚未排除紧窗内的共同近本征列 |
 | M18 | [紧谱窗中的障碍容量](capacity.md)在 M17 滤波中加上首一多项式的高次幂。使磁迹变化的共同近本征参数必须在某个紧矩形内有正 Chebyshev 常数，特别不可数 | M17 的条件及例外。未排除真正连续的障碍集 |
+| M19 | [磁点热轨道的曲率](orbit.md)由[正振子低谱检验](../copy/oscillator.md)、[低谱指数权与预解配对](../copy/harmonic.md)及真实磁迹得到。只要求 $e^{\tanh(r)Q_*}e^{-tK_*}\gamma$ 的一份预解向量在 $T\le t\le2T$ 上，相对曲率低于 $d=\Delta-1/2$ 的正差平均消失，$r=\theta T$ 且 $\theta\downarrow0$ | W 加单轨道检验。无低谱全空间、算子核心、压强或有限弱交换子要求 |
+| M20 | [任一整数次单侧曲率](power.md)由[加权低谱方程](../copy/harmonic.md)、[局部零能到共形](../copy/curvature.md)得到。任一整数 $m\ge1$ 上 $\Re(-iL(H^mv,v))\ge d\langle v,H^mv\rangle$ 即给全阶共形。用 $H/(1+H)$ 的高次幂和有限传播，将局部的 $H^m$ 方程降回零能 | W 加高次下界。按每阶折算为 $d/m$，不能只以此数值检验一阶 |
