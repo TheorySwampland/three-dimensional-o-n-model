@@ -123,6 +123,8 @@
 | B69 | [正场增隙和整层原子](work/separation/slab.md) | B64、B68、M2、M13、T16、外部预测与正场响应 | 自由 XY 临界柱界，$0<c_0\le Rm\le C_0$，$h=H/(R^3v_R)$，$0<H\le H_0$。若 $\eta=\min(1,R(m_T-m))>0$，原格整层原子有 $a(b)/(R^2v_R^2)\ge c\exp[-C\log(2/\eta)/\eta]$。未证某个固定剂量必给正的缩放增量 |
 | B70 | [可见质量偏大与自由矩形柱简并](work/separation/crossing.md) | M84、M93、M13、I33、I38、正首向量和绕圈估计 | 自由 XY 临界柱界，$\beta_\chi/2\le b_R\le\beta_\chi$，$Rm\to\mu<\infty$ 且磁矩收敛、分离磁二点非零。矩形柱内正窗的可见一荷底等于某次相邻真荷能量差。若 $M>\mu$，每个充分大 $q$ 在边长均为 $\sqrt q$ 阶的一族矩形中，荷 $q$ 首态与次态之差按物理能量计的下极限为零，简并形状投影含一整个宽度区间 |
 | B71 | [加入净流和温变后的非零荷谱底](work/separation/sector.md) | B67、I3、T14、M4、M13、M16、M84、带场配对 | 自由 XY，$Rm\to\mu<\infty$，普通磁矩已有极限且相应联合解析反射空间已构造。在磁场加任意多流、紧支温变或两者的联合真空空间，每个 $q\ne0$ 的谱底仍为 $\lvert q\rvert M$，允许 $M=\infty$。含真实角流且有柱界时中性去真空底为 $2\mu$。未加入一般格距依赖的角片 |
+| B72 | [中心化磁偶极乘流的近似](work/separation/mixed.md)与[自由柱全部荷谱底](work/separation/jump.md) | R38–R40、R15–R16、M84–M85、M91–M92、I3、I7、H1、B67 | 临界自由 XY 标准柱界、同列共形磁矩、$1/2<\Delta<1$、磁应力四点 $B>0$ 及 $Dj=2j$。一流两磁可在壳预测中逼近原流，允许纯磁空间外的维二初级。临界或另取 R15 有界热剂量及 $d_0<2,\Delta_*<1$，$Rm_{\rm ax}\to\mu<\infty$ 时各固定宽度及 $q\ge1$ 有 $R E^{\rm fr}_{q,R}(K)\to e_q(K)$，故 $I_{\rm mag}=G^*$、$M=\mu$ |
+| B73 | [真实单磁原子的保留](work/separation/residue-flow.md)及[短距极限的有限精度检验](work/separation/lens.md) | B72、M1、M13、M41、M49、M53、M55、M92、T7、B69、I7、H1、小接线严格幂 | 同 B72 实际升温，$0<c_0\le Rm_{\rm ax}\le C_0$ 时原格零横动量层原子 $a(b_R)\asymp R^2v_R^2$，$\chi(b_R)\asymp X_R$，正质量极限保留正原子。另在 $s m_{\rm ax}\to0$ 时，只用柱界、同色互离二点趋于正指数幂律及一流两磁壳预测误差 $O(h^A)$，$A>100/(2\gamma-1)$，$\gamma>1/2$ 为小接线指数，即有 $\liminf a(b_s)/(s^2 v_s^2)>0$ |
 
 ## I 多流与局域性
 
@@ -201,6 +203,10 @@
 | I73 | [有隙轴柱闭合条带](work/thermal/rod.md)、[保留循环的铺管](work/thermal/circuit.md)与[任意实长波测试和全空间大偏差](work/thermal/flow.md) | I72、M105、M84–M85、I7、I15、I30、I62、整数荷隙及带源增边 | 同 I72，真空或两排磁窗的散度 $\rho$。对任意实光滑紧支向量测试 $F$，未归一长波压强为 $\max_{\operatorname{div}V=\rho}\{\int F\cdot V-\int I(\lvert V\rvert)\}$。归一律在强弱两种缓增分布拓扑均满足速度 $L^3$ 的好大偏差，率为约束下的积分费用减去最小值，真空下包括全部无散度 $L^{3/2}$ 场 |
 | I74 | [同心球面的单位磁荷积分](work/thermal/spherical.md)、[两端球面权的独立转动](work/thermal/carousel.md)与[磁窗阵列和自由柱的依赖清单](work/thermal/array-index.md) | I72–I73、M105、M85、M93、S12–S13、I15、I62 | 同 I72，采用共形带荷响应。两同心球面各积分 $k$ 枚反号单位磁点，限制经验分布逼近指定光滑概率时，$\sqrt k F$ 实源下 $k^{-3/2}$ 归一对数下极限至少为 I73 对相应面散度的变分值。半径分别趋于 $1$ 和 $D>1$，扣除两端对数权的球面均值后，对正端权一致有均匀面积散度的下界，未给一般匹配上界 |
 | I75 | [实偏置下严格磁点的上界](work/thermal/punctual.md)、[指定球面点阵的下界](work/thermal/bouquet.md)及[多个互离球面的容量](work/thermal/multipole.md) | I72–I74、M105、S11–S12、I7、I12、临界磁单位正则变化 | 同 I74，固定有限个两两不交的闭球。各球面同号单位荷数 $k_i/k\to b_i>0$，总荷逐次为零，球面经验概率趋于均匀且间距至少 $c/\sqrt k$。$\sqrt k F$ 实偏置的 $k^{-3/2}$ 归一对数下极限至少为 $\int F\cdot V-\kappa\int\lvert V\rvert^{3/2}$ 对指定试流的上确界，要求球内为零、近球外侧径向、球外光滑紧支无散。球面积分扣除各腿对数权均值后也有一致下界 |
+| I76 | [指定磁腿的全格棋盘和面源上界](work/thermal/mixedboard.md) | I61、I75 的严格点上界、I73、I3、I7、I40、S12、S14 的复制估计 | 临界 XY 同 I61 的共同磁流极限及 I75 的严格点条件。齐次正场下胞内互离的非负光滑单位荷窗可与实流窗相交，$\log W_h$ 不超过各胞三向正偶数次反射铺排的每胞对数上确界之和。零场 $O(L^2)$ 枚严格点缩放后趋近零体积紧集时，实偏置 $F(\cdot/L)$ 的对数读数至多 $L^3(\int G(\lvert F\rvert)+o(1))+b\sum_j\log(1/d_j)$，$\Delta<b<1$，无需间距下界 |
+| I77 | [严格凸曲面的简单闭轨](work/bound/surface.md)、[割球和局部共形运动](work/bound/mobius.md)及[任意结型的单向窄管](work/bound/knot.md) | I65、I67–I69、I37，任意结型另取 S13 的真空协变 | 同 I69，第二基本形式正定的光滑严格凸紧体边界或凸域正定 Hessian 图上的光滑简单闭轨，先长波再缩管，紧支径向 $L^3$ 截面满足 $\delta^{-2}P_\pm\to\lvert\gamma\rvert\int G(u)$。另加含接触项的真空 Möbius 协变，任意结型的分段 $C^3$ 简单闭轨有同式，允许有限个非反向折角及单号截面 |
+| I78 | [稀释的线流概率代价](work/bound/rarefy.md)与[管道下界及并管损失](work/bound/assembly.md) | I40、I42、I59–I60、I65–I70、I77 的凸曲面部分 | 标准柱界下 $\beta_\chi/2\le b_R\le\beta_\chi$，自由净流极限的缩放磁质量 $0<\mu<\infty$。先 $L\to\infty$ 再 $\rho\downarrow0$，$X(F(\cdot/L))/(\rho L^3)$ 按速度 $\rho L^3$ 有闭集上界，守恒有限向量测度的率为 $\mu\lVert T\rVert_{\rm TV}$，其余为无穷。匹配邻域下界适用于垂直固定方向的守恒测度及指定线流有限和的保总变差极限。互离 $N$ 管合并的压强亏损至多为单管亏损和的 $2N$ 倍 |
+| I79 | [穿过球面的完整变分式](work/thermal/through.md) | I75–I76、I72–I74、I59 | 同 I75，互离球面允许任意光滑严格正的经验极限密度，保持 $c/\sqrt k$ 间距，亦适用于原均匀同心双球。指定点表的 $\sqrt k F$ 实偏置对数及扣除对数权均值的端权容量除以 $k^{3/2}$，均趋于 I73 对相应面散度的全空间极值，允许穿过球面。固定点表的归一净流 $X/k$ 有速度 $k^{3/2}$ 的强弱缓增分布好大偏差，率为约束费用减最小值 |
 
 ## A 稀疏选列
 
@@ -258,6 +264,8 @@
 | H40 | [孤立好柱的两方向流二点](work/shell/isolated.md)与[长区间的好柱比例](work/shell/banach.md) | H37–H39、I29、A3 | 自由临界 XY。一个充分大的二进半径 $r$ 有 $\mathcal T_r\le K$，法向和切向有号流二点在 $l\ge Dr$ 时均至多 $C_Kr^{-4}$，在 $l\ge1$ 时均至少 $c_Kr^{-4}e^{-C_Kl/r}$。好柱步有正上 Banach 密度即给 H39 的有序重构，普通磁场可见另要求同批好步上磁盒和有固定正比例增长 |
 | H41 | [截断荷与分离四流](work/shell/fourth.md)及[长区间下的磁空间压缩](work/shell/magnetic.md) | H40、H39、I6–I7、I9–I10、完整体积的一臂估计 | 同 H40 的长区间选列且磁场有非零分离二点，含保留该见证的变温极限。原始同向角流及纯磁空间压缩荷密度的分离四点连通核均非恒零。压缩流局域、守恒且保留严格有序单次插入，实涂抹闭包从属于对偶局部代数，未证自伴或全部多流投影取等 |
 | H42 | [整数绕数和真周期四流](work/shell/circle.md)与[周期和全格的依赖清单](work/shell/dependency.md) | H37、A3、和差定向及柱曲率比较，清单另列 H36、H38–H41 | 有限铁磁余弦 XY 图上整数值 Fourier 流读数 $W$ 满足 $\kappa_4(W)\ge2v^2e^{-2\pi^2v}$，$v=EW^2$。临界一枚二进好柱 $r$ 在周期 $2^h r$、固定 $h\ge8$ 时给绕数四阶累积量正下界，H37 的周期分离极限中四流连通核非恒零，无需普通磁场见证 |
+| H43 | [球面磁矩常数与高荷跃迁](work/shell/surface.md) | S15、S23–S25、球面正性 | 同 S24，$h=\Delta$，$\rho=2/(2-h)$，单位荷场的球面概率平均 $M$ 满足 $a=\lim_{t\to\infty}t^{-\rho}\log E e^{t\Re M}\in(0,\infty)$、$\lVert M\rVert_n\sim(a\rho)^{1/\rho}(n/e)^{h/2}$。径向能量不超过 $\Lambda$ 的压缩满足 $\lVert E_\Lambda M^q E_\Lambda\rVert\le[C(q+(1+\Lambda)^{2/3})^{h/2}]^q$，$q\ge1$ |
+| H44 | [高荷之间的同号球面腿](work/shell/ladder.md)及[固定轻荷的点态下界](work/shell/satellite.md) | H43、S12、S24–S25、S28、差荷交换 | 同 H43，固定正整数 $q_i$，$q=\sum q_i$、$\sigma=\sum L_{q_i}$、$R_j=1+L_j$。两高荷 $j-q,-j$ 之间的 $q$ 条单位球面腿平均至少 $c_\eta R_j^{-q(q-h)-\eta}$。球面点间距至少 $\delta>0$ 时，轻荷 $q_i$ 的点态核在 $cR_j^{-q^2-\sigma-\eta}$ 与 $CR_j^\sigma$ 之间，$j\ge q$，任意 $\eta>0$。无需一致高荷谱隙 |
 
 ## M 质量与阈值
 
@@ -378,6 +386,7 @@
 | M116 | [双矢量核的第二次消去](work/mass/pair-kernel.md)与[改用真实平移不变标签](work/mass/pair-coordinate.md) | M114、M95、M106、M108 | 同 M106，$\mu>1$。消去单根站线与两根修正键线后，偶端和双奇端的剩余核在实际末层平移不变标签中仍有超过 $2d$ 的中心距离指数率及正的相对距离指数率。该界不直接把双矢量传播延拓过两倍真实质量 |
 | M117 | [大间隔三项二点检验](work/mass/long-shape.md) | M115、M106、M108、M60、M16、M71、M18、M80、M59、M13、B2、R16 | 自由 XY 柱界及正有限缩放磁质量，净流有分离质量表示，按流隙一计。对任意固定 $\kappa>0$ 的弱电荷 GG 深窗，取空间积分非零的指定法向窗，在一个充分大间隔比较原窗及其 Laplace 导数的三个镜像二点，即可排除任意长度比和非零共同实振幅下的匹配。未处理临界参数共同变化 |
 | M118 | [双矢量阈下离散质量](work/mass/pair-spectrum.md) | M115–M116、M114、M106–M108、M95 | 同 M106，$\mu>1$ 且物理电荷充分弱而非零。全中性点词共轭偶部在 $(0,2m_J)$ 只有孤立的有限重数质量原子，每个紧子段至多有限个。低于 $2m_J-\exp(-C/e^2)$ 的总重数至少三，$1<\mu<2$ 时扣除轻标量至少还剩二 |
+| M119 | [内部正场穿越与自由柱奇隙](work/guard/edge.md) | M90、M111、I71、正交端穿越比较 | 临界 XY 标准柱界下，正场 $h$ 中完整 $Q_{8L}$ 的第二色 FK 从 $Q_L$ 到外层的穿越率对所有外记录一致充分小，则任意矩形横截面的时间无限自由柱原格奇隙至少 $c/L$。有非零全格距磁极限时，$H_s=1/(s^3a_s)$ 给所有 M111 的 $\nu$ 以 $s\,m_T^{\rm fr}(H_s)\ge c_\nu(\log(2+s))^{-\nu}$，未得固定剂量同阶下界 |
 
 ## T 温度形变
 
