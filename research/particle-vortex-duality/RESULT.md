@@ -881,6 +881,8 @@
 | D93 | [带荷真磁通全窗比较](work/diagonal/torque.md)、[非齐次背景的局部唯一性](work/diagonal/medium.md)及[正站势下的行列式](work/diagonal/array.md) | D79、D81、D86、D88–D89、D91、G25 | 同 D89 的定层 GG，固定余量 $\eta>0$，有效站势 $\sigma_x=\eta g^2+m_x$，任意 $m_x\ge0$。各层逐站逼近后，固定中性整数表的配分比及归一模长和真面联合局部律有唯一周期极限。$g\to0$ 时对总变差有界的荷表和有界 $\ell^2$ 复窗，去纵场磁通母函数与自由横向高斯差 $O(g^{1/16})$，扣 Maxwell 的负对数配分比距自由行列式对数 $O(g^\delta)$ |
 | D94 | [有限剂量的真实带荷热磁源](work/diagonal/dose.md)与[质量尺度的单极热磁律](work/diagonal/torch.md) | D93、D91、D9、L42、L44–L45、L140、G42 | 同 D93，有限支撑站表改变 $w$ 保持 $m+w\ge0$，$\lVert w\rVert_1=O(1/g)$ 时有自由热磁源比较。若 $\mu\to0$、$\mu\gtrsim g$，$\sigma_x=\mu^2 V_\mu(\mu x)/2$ 且轮廓有共同正上下界、局部 $L^1$ 收敛，则中心热场在质量单位下有单极相位加权的布朗回路公式，磁通扣纵场后给独立横向高斯因子，允许点合并或逃向无穷 |
 | D95 | [有质量行列式的远距交叉项](work/diagonal/dipole.md)、[磁树扩散和远端 Hessian](work/diagonal/lapse.md)及[移动端距的刚度](work/diagonal/matched.md) | D79–D81、D85、D88–D89、D91–D93 | 同 D91，$\mu=\sqrt{2\sigma}\to0$、$\sigma\ge\eta g^2$，$\eta>0$ 固定。中性整数表总变差有界，最小端距 $R$ 只需 $\mu R\to\infty$。扣去逐点裸平台后，负对数配分比为 $(cw)^{-1}\sum_{i<j}d_i d_jG(x_i-x_j)+o((\mu R)^{-1})$，$1-w\sim g^2/(24\pi\mu)$ |
+| D96 | [任意大整数荷的行列式误差](work/diagonal/magnitude.md)及[实倾斜下的磁通涨落](work/diagonal/spread.md) | D93、D89、D91、D95、D79、D86、G8、G21、G24–G25、G59 | 同 D93，允许中性荷量及点数随层任意增长，$B$ 为实无散平方可和背景，$u=v_q+B$。提出确定平方项后 $-\log H_m(q;B)$ 距自由行列式对数至多 $Cg^\delta K(u)^{3/2}$，$K$ 为弱 $\ell^{3/2}$ 准范数。按真实均值中心化的磁通协方差除以 $c$ 后距横向投影的算子范数至多 $Cg^{3/4}$，有界二范数窗的母函数趋于相应高斯值 |
+| D97 | [宏观整数荷与有质量磁背景](work/diagonal/giant.md)及[局部磁代价和一次响应](work/diagonal/massfield.md) | D96、U2、U5、L45、D9、G24 | D96 中 $\mu,g\to0$、$\mu\ge c_0g$，站势 $\mu^2V_{\rm lat}/2$ 的有界正轮廓有共同正下界且局部 $L^1$ 收敛。各层先热力学，固定有限个中性点荷按 $L^2$ 放大，位置在 $L/\mu$ 尺度互离。扣逐点 $\Delta_n\log(1/\mu)+b[n]$ 后体积归一费用趋于有质量回路积分 $\Psi(H)$。实倾斜一次响应趋于 $-\partial_F\Psi(H)$，中心涨落乘 $\sqrt{cL^3/\mu}$ 趋横向高斯 |
 
 ## L 格点对偶
 
