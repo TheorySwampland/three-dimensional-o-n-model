@@ -17,7 +17,7 @@
 | N11 | N10、[普通磁链](../tensor/apply.md)、[上升量回归](../onset/recurrent.md) | [两种选列](tangent.md)在 W 下分别给回归指数 $\beta\ge x$ 和对全部 $t>0$ 成立的 $G(t)\le t^{x-3}$ |
 | N12 | N10、[分离薄端](../replica/roughend.md)、[单层投影](../onset/gap.md) | [硬触面下界](plane.md)在 W 与普通磁指数大于一的纪录上收回对侧半空间预测，多质量时严格大于单层预测 |
 | N13 | N12、[增长判据](../continuation/ising/growth.md)、[区间荷比](../continuation/scales/interval.md) | [预测误差与磁幂](iteration.md)在 W 下将镜像误差 $e\le1/2$ 转成全区间 $2-Ce$ 的磁增长下界，允许任意小幂损失 |
-| N14 | [两份真实角腿](../../xy-cft/endpoint/angle.md)、[两块的格条件](../../../../phase-diagram/work/disorder/charge.md)、N8、N9 | [三种分组](minor.md)在 $N=3,4$ 的有限图给 $\lvert G_{ac}G_{bd}-G_{ad}G_{bc}\rvert\le H_{ab\mid cd}$，长步只损一次。W 下有 $p\ge3x/2-1$ |
+| N14 | [两份真实角腿](../../xy-cft/endpoint/angle.md)、[两块的格条件](../../../../phase-diagram/work/disorder/charge.md)、N8、N9 | [三种分组](minor.md)在 $N=3,4$ 的有限图给 $\lvert G_{ac}G_{bd}-G_{ad}G_{bc}\rvert\le H_{ab\mid cd}$及保留行列式的单键导数下界，长步只损一次。W 下有 $p\ge3x/2-1$ |
 | N15 | N9 至 N11、N14、[质量谱](../continuation/ising/plane.md) | [按纯接触频率计费](gap.md)在 W 下给 $x-p\le\gamma m\le\gamma(1-x/\lambda)$，其中 $\gamma$ 在三、四分量为一，其余为二，$\lambda$ 为长区间最高增长幂。给出回归指数的提升及极端等号时的连续牛顿纪录 |
 | N16 | N5 的整块比较、[牛顿次取样](../schur/remainder.md)、[真实桥负矩](../schur/inverse.md) | [一段普通尺度](corridor.md)在 W 下只要求 $[r,d]$ 内的普通磁条件，给距割足够深的两盒之间所有真点的相对下界，允许在 N15 的长段上使用 |
 
