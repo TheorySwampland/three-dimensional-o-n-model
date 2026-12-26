@@ -27,7 +27,9 @@ $$
 
 ## 固定分量数的阈值与重入
 
-真实变温在 $N\ge3$ 还可看[删一处全部行 (3)](work/dilation/minor.md)。两份样本用相同矩阵读数，一阶有收缩，仍须比较两份分布。[不交自避路的联合权 (1)](work/dilation/avoid.md)给另一条精确温导数公式，应对真实格路求和，逐对比较有树形反例。固定原表时，[非横向冻结符号](work/percolation/incline.md)在有序点的严格左邻域仍有平层渗流，[任意单轴的退火指数质量](work/percolation/order.md)在那里恒为零。活动平面仍只有[弱侧的任意幂上界](work/percolation/slant.md)。尚缺把原表换成新温度下实际抽到的表。
+真实变温在 $N\ge3$ 还可看[删一处全部行 (3)](work/dilation/minor.md)。两份样本用相同矩阵读数，一阶有收缩，仍须比较两份分布。[不交自避路的联合权 (1)](work/dilation/avoid.md)给另一条精确温导数公式，应对真实格路求和，逐对比较有树形反例。[独立抽圈](work/dilation/retain.md)已把两方向所需的损失写成完全避开骨架的圈总长。[避开二点阵](work/dilation/schur.md)半正定，但要在实际格上估计它与原阵的差，一般图的[正方向数界](work/dilation/spectrum.md)有反例。固定原表时，[非横向冻结符号](work/percolation/incline.md)在有序点的严格左邻域仍有平层渗流，[任意单轴的退火指数质量](work/percolation/order.md)在那里恒为零。活动平面仍只有[弱侧的任意幂上界](work/percolation/slant.md)。尚缺把原表换成新温度下实际抽到的表。
+
+[两轴正场分部](work/percolation/picone.md)还可把给定其它分量后的冻结热响应改权为[随机占优的表](work/percolation/bias.md)，适合以对一轴绝对值递增的函数作检验。
 
 全分量可从[正权公式 (2)、(4)](work/doubling/calibrate.md)接续。记录在场下取样时，冻结响应非负，另有几乎完整的过点项。仍需对同一记录上的零场读数给出单侧漂移界。[仅改变冻结核](work/doubling/tilt.md)已给零磁化时的双向熵二次界，估计中用的[高阶矩匹配](work/doubling/screen.md)会消去单次过点项，不能直接代入 (4)。化学势另有[绕圈积分条件](work/threshold/winding.md)和[两根估计](work/threshold/pencil.md)，三至十分量要控制正交钉点差。另可在[一荷贯通路](work/threshold/cylinder.md)的温导中控制绕开根部分，过点部分已有严格正余量。
 
