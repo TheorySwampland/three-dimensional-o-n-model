@@ -879,3 +879,17 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X351 | [等时磁多项式](membrane/equal.md)上有 $B_s=sD_{\rm mag}+O(s^{1+\gamma})$，$\gamma<2-2\Delta$，双交换子为零。[外部磁词的混合交换子](membrane/mixed.md)在四阶起均为 $o(s)$ | X340–341、[单层差](mask/current.md) | W。等时磁迹未必生成整面芽。外部词的三阶直接估计要求 $2\Delta<4/3$ |
 | X352 | [贴面磁词](mask/entry.md)的条件协方差平均绝对值至多 $CR^{-2}\log^M R$。[双白环](mask/buffer.md)允许两端改为任意真盒读数，衰减为 $R^{-2\Delta+\epsilon}$，可共同使用已知真角 | X334、[真面条件协方差](mask/covariance.md)、[真角旁的多段分隔](transmission/ramp.md) | W。后者给有限个真角长方体后使用，控制固定高矩。在夹层内加真盖还有任意快降 |
 | X353 | [给定完整中面和邻片](comparison/cap.md)后，邻面整层预测截到半径 $R$ 的一阶误差为 $O(\sqrt s R^{-1-\alpha})$。[双面投影后再读盖](comparison/cap.md#投影以后再读盖)亦得同阶界 | X352、[远白报告](mask/far.md)、[夹层串联](membrane/slab.md) | W。$R\ge s^{-\eta}$，$\eta>0$ 固定。条件于局部片后用 Hellinger 及稀疏二进表。先固定几何取原格上极限 |
+
+## 普通单根的整段损失和二荷增长历史
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X354 | [齐次磁化的两种单位](aperture/history.md)及[增长历史下的单根命中](column/history.md)使二荷盒和 $Y$ 的全尺度正下幂足以给 H。[两硬壁间的纵场](aperture/singular.md)还允许能量指数大于 $2\Delta$ 的奇异测度 | X206、X332–333 的原格部分、[局部二荷斜率](surplus/local.md)、[楔内增边](winding/record.md) | 第一项无需 W。[多层稀疏环](screening/sparse.md)只在 W 且 H 失效的反设下作中间比较。奇异场使用 W、H。单根在弱磁区以 $fG(x,F_s)/u_s$ 为单位，$u_s=X_s/s^3$ |
+| X355 | [单个二荷增长纪录](column/record.md)及[两个近纪录](column/pair.md)给完整窗上的磁矩损失。[跨尺度比较](twoleg/jump.md)得 $A_L(s)\lesssim\max\{(s/t)^6,(t/s)^{1/6}A_L(t)\}$ | X332 的网格、X354 的局部比较、[非高斯点裂](kelvin/orbit.md) | 原格。$A_L$ 是单根命中常数。小端 $t$ 要求二荷纪录或近纪录对的荷比下降。大端可任意 |
+| X356 | [首越筛选](column/height.md)给所有尺度 $A_L(s)\lesssim_\epsilon s^\epsilon$，在普通超一次历史起点后只损尺度比的小幂。[后缀选档](twoleg/density.md)得 $A_L(2^n)\lesssim_{\epsilon,\sigma}2^{\epsilon D_n^\sigma}$，$D_n^\sigma$ 是 $Y_{2^n}/2^{\sigma n}$ 距过去最大值的二进对数差 | X355、[长段保留率](virial/record.md)、[前缀选档](winding/prefix.md) | 原格，$0<\sigma<1$。二荷增长纪录上及其固定倍率的一致常数无需 W |
+| X357 | [弱根线性化](screening/linear.md)和[同图两条同号腿](screening/joint.md)将一根换为两枚任意弱根。单个二荷增长纪录上，普通桥命中常数 $\Lambda_L$ 一致有界 | X355–356、[第二次配偶](recurrent/stopping.md) | [两弱端的时间比较](aperture/thin.md)另保留稀疏集增益。乘积比较在任意尺度只损任意小幂，同图比较可按 $D_n^\sigma$ 计费 |
+| X358 | [乘积命中](aperture/product.md)及[概率势的大窗分类](screening/potential.md)与[两端首次入口](aperture/interval.md)给三项等价条件。普通盒和 $X$ 全尺度超三半增长，或 $Y$ 全尺度有正下幂，或 $X$ 全尺度超一次增长且无高斯聚点 | X354、[同号四点](recurrent/stopping.md)、[亏损放大](recurrent/chain.md)、[迟返](axis/marked.md) | 原格。这里全尺度指所有 $t\le R$ 的相对增长。任一条件均给 H。X357 另给乘积比较的短证 |
+| X359 | [停后自选小集](twoleg/volume.md)和[真实场路上矩](twoleg/field.md)给[三尺度收缩](twoleg/time.md)，小荷比损失尚不足时仍有 $A_L(s)\le\max\{K^{D_0},K^{-1/30}A_L(t)\}$ | X355、[停后小集](virial/adaptive.md)、[实际腿换位](amplitude/face.md) | $K=s/t$ 足够大。三个尺度均有普通超一次历史，$r\le sK^{-B}$，且 $q_r\le C q_t$，$q$ 为二荷轴值平方根与普通轴值之比 |
+| X360 | [普通历史的单根上盖](column/ordinary.md)将 X356 推到每个 $X$ 超一次增长纪录。另一方面[带首越的区间增量](aperture/height.md)在 $x_j-x_i\ge(j-i)/2$ 时有 $a_j-a_i\le x_j-x_i-(1+\delta)(j-i)+C$，另一支直接下降 | X355–356、X359、[短波筛选](endpoint/band.md) | $a_j=\log_2 A_L(2^j)$，$x_j=\log_2 X_{2^j}$。普通历史的时间输入由 X359 提供。两法均为原格 |
+| X361 | [选择此前的最大值](twoleg/complete.md)给**全部尺度的单根命中常数一致有界**及 $X$ 全尺度超一次增长 | X360、X359 | 不假设 W。取 $m$ 最大化 $x_i-(1+\delta/2)i$，先从普通历史得 $a_m=O(1)$，再用区间增量，不要求另一端有任何纪录 |
+| X362 | [接近单根纪录的任意长后缀](aperture/record.md)有统一超三半增长。由 X361，**$X_t/X_R\lesssim(t/R)^{3/2+c}$，$Y_t/Y_R\lesssim(t/R)^\gamma$ 于全部 $1\le t\le R$，且 H 成立** | X355–356、X358、X360–361、[点裂与复返](kelvin/orbit.md) | 原格候选证明，待复核。因 $a_i$ 一致有界，长度超过固定门槛后均满足近纪录条件。排除全部高斯弱聚点，尚未唯一化不同非高斯极限 |

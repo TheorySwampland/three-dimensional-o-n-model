@@ -15,7 +15,20 @@
 | Ap9 | [镜距和窗宽的二维轮廓](rectangle.md)。镜距增量按硬壳指数收费，严格间隙区的矩形交叉差为零。允许原镜距参数的跳跃 | W、H、Ap8、[分离盒](../screen/period.md)、[同号团原格下界](../multiplication/lower.md)和[累积夹角](../twoleg/angle.md) |
 | Ap10 | [纪录以下一整段的齐次质量](mass.md)。对任意 $0<A<B<1/[3(2-D_2)]$，纪录 $M=\Lambda_{\le s}=\Lambda_L(s)$ 充分大时，$s M^{-B}\le r\le s M^{-A}$ 整段都有 $r m_T(H_r)\le M^{-\delta}$，某个 $\delta>0$ | W、H、[自由环与横向指数质量](../operator/mass.md)、[外壳分片](../winding/crown.md)、[两团局部计时](../twoleg/local.md)。不依赖 Ap9 |
 | Ap11 | [非均匀纵场的平均剂量](average.md)。单环直接曲率足够小时，$r m_T(C b_p)\gtrsim p-1$，$b_p^p=r^{-3}\sum_i w_i^p$，$1<p\le2$。Ap10 的整段上，若压强足够小，$a_r\sum_i w_i$ 按任意小的正次幂对数加权后必须是纪录的正幂量级或更大 | H、[两横号](../operator/pivot.md)、[格块链](../smoothing/mass.md)与[右半平面估计](../../lee/slit.md)。对数加权用 W 和[三组场比较](../../lee/phase/rayleigh.md) |
+| Ap12 | [两硬壁之间的奇异纵场](singular.md)。中间场的 $\alpha$ 阶能量有界且 $\alpha>2\Delta$ 时，全部固定阶角配分随场的弱距离一致 Hölder 连续。允许面积测度 | W、H、[零场二点格差](../winding/slot.md)、[三组配偶](../operator/pivot.md) |
 
 将 Ap7 的选盒用到 Ap6 可以把[时间零原子的下界 (7)](short.md#用三半覆盖和原图行和改善幂)加强为 $c_b K^{-(3/2-\Delta)b^2}$。
 
 在 W、H 下，[普通桥命中常数一致有界](../screening/layer.md)等价于 U。Ap4、Ap5 排除了只有有限个额外斜率的失效情形。Ap6 和 Ap7 对新增荷数的费用仍是二次，尚未从两项假设排除无限多个额外斜率或时间零原子。
+
+## 全尺度增长
+
+* Ap13 [齐次场](history.md)。若真二荷磁化率有全尺度正下幂，则 $M(h_s)\asymp a_s$、$U(h_s)\asymp b_s$，全正边界也有按实际一荷选径的二荷定标。依赖[纪录传递](../winding/record.md)、[普通历史](../pole/history.md)、[弱磁化层](../amplitude/layer.md)、[横向行和](../pulse/bound.md)及[局部二荷斜率](../surplus/local.md)的原格推导，不要求 W。
+
+* Ap14 [双弱端的乘积命中与时间](product.md)。普通盒和有全尺度超三半增长、磁场无高斯弱聚点时，零场普通桥的 $\Lambda_L$ 一致有界。依赖[完整窗与一枚良远端](../column/history.md)、[第一份前缀的网格](../twoleg/grid.md)、[差向交换](../../large-charge/dipole.md)和[双副本乘积下界](../recurrent/stopping.md)。不要求 Ap13。
+
+* Ap15 [任意区间的二荷增长](interval.md)。普通盒和有超一次增长、磁场无高斯弱聚点、普通桥命中常数有界，推出真二荷磁化率有全尺度正下幂。依赖[标记迟返](../axis/marked.md)、[单侧时间](../endpoint/clock.md)、[两头回接](../wire/hard.md)和[反向配偶](../virial/couple.md)。若超三半可直接用 Ap14。
+
+  合并[大响应窗的分类](../screening/potential.md)和[高斯列的亏损放大](../recurrent/chain.md)，真二荷磁化率全尺度正下幂、普通盒和全尺度超三半增长、普通盒和全尺度超一次增长且磁场没有高斯弱聚点三者等价。
+
+* Ap16 [两弱端的真时间](thin.md)。单个真二荷近纪录处，普通响应乘积小于放大盒命中质量时，桥的平均时间有相对幂降。依赖[单个近纪录的两弱端矩](../column/pair.md)、[稀疏集估计](../../non-gaussianity/fourarm/sparse.md)及[同号三角](../../large-charge/collisionlimit.md)。不要求其它尺度有正下增长。

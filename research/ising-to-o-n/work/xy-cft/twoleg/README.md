@@ -2,7 +2,7 @@
 
 三维最近邻零场自由 XY，$\beta_\chi$。W 指[非零全格距磁极限](../normalization.md)，H 指[标准柱曲率上界](../../os/vector/twist.md)。以下推导待复核。目标是从 W、H 推出[普通桥命中常数](../wire/hard.md) $\Lambda_L$ 一致有界。该结论与[固定剂量正场检验](../screening/single.md#单根条件)等价。
 
-**[从所有小盒的首次接近估计命中](grid.md)在 W 下给出到全部正场的单根局部比较，不要求 H。** 测试盒为 $Q_s$，$Q_{Ls}$ 完整无场，根 $x$ 在外，$F$ 为 $Q_{3s}$ 上均匀概率。若实际磁化在 $Q_{3s}$ 至多 $f\le a_s$，则真实到场路命中 $Q_s$ 的质量至多 $C f G(x,F)/g_s$。$G$ 是本图的零场点积。该推导待复核。
+**[全部尺度的单根命中](complete.md)不要求 W、H。** 测试盒为 $Q_s$，$Q_{Ls}$ 完整无场，根 $x$ 在外，$F$ 为 $Q_{3s}$ 上均匀概率。令 $u_s=X_s/s^3$ 为全格自由零场点积盒和除以 $s^3$。若实际磁化在 $Q_{3s}$ 至多 $f\le C_*\sqrt{u_s}$，则真实到场路命中 $Q_s$ 的质量至多 $C f G(x,F)/u_s$。$G$ 是本图的零场点积。另有全尺度普通磁化率超一次增长。该推导待复核。
 
 [首次磁矩损失以前的所有入口](clock.md)另给出 W、H 推出普通桥命中常数一致有界的完整候选证明。每次从合格首入改接到同一宏观磁窗，只计后段在一座新窗造成的磁矩损失。共用的停止时刻把所有早先的小窗变成已知阵列，由双副本开迹的一访、二访控制重复计费。两个证明都只用低阶读数。下文高阶的充分条件及失效时的退化要求是另一条路线。
 
@@ -40,6 +40,12 @@ $N_0=1$。$\lambda_j$ 是[内外硬端的最优一致幂](../smoothing/ladder.md
 | T15 | [逐条配偶的配分比](stieltjes.md)。在同一起始窗添入同号标签，余图磁窗配分的平均相邻比为平方场强的 Stieltjes 变换 | 有限图、T14、[多元稳定逼近](../../large-charge/uniformtilt.md) |
 | T16 | [首次磁矩损失](clock.md)。单根硬端比较、固定剂量正场检验、普通桥命中常数一致有界 | W、H、[单根纪录](../screening/half.md)、[首入壳响应](../screening/growth.md)、[有孔壳](../report/cut.md)、[配偶损失](../aperture/charge.md)、[定向数 Gram](../pole/gram.md)、[双窗损失](../wire/loss.md)、[两次访问](../../switch/background.md)。不依赖 T1–15 |
 | T17 | [网格首次接近](grid.md)。对任意弱根保留一份局部磁化的上盖，按累计权截断全体网格盒，停后任意位置的行和严格次一次 | W、[带号配偶损失](../aperture/charge.md#前缀上所有固定比例的磁矩)的有限图部分、[定向数 Gram](../pole/gram.md)、[双窗到一访](../wire/pair.md)、[双窗损失](../wire/loss.md)、[两次访问](../../switch/background.md)。不依赖 T16 |
+| T18 | [跨尺度比较](jump.md)。$u_s=X_s/s^3$ 作单位。小尺度 $t$ 的局部条件给出 $A(s)\lesssim\max\{(s/t)^6,(t/s)^{1/6}A(t)\}$，较大尺度 $s$ 不要求合格 | T17 的有限图部分、[滑动红外](../../infrared/scale.md)、[二荷纪录](../column/record.md)或[一对二荷近纪录](../column/pair.md)。不依赖 W |
+| T19 | [二荷纪录上的一致界](density.md)。$Y_{2^n}/2^{\sigma n}$ 刷新的全部尺度及任意固定倍率，单根命中常数一致有界 | T18、[长段筛选的区间形式](../column/height.md#从一个有普通历史的半径开始)、[后缀纪录计数](../winding/prefix.md#每段向内区间都可选层)。不依赖 W |
+| T20 | [停后的真实时间](volume.md)。$K=s/t$，停时自选 $O(Kt^3)$ 个位置后，平均剩余时间至多 $C_\epsilon K^{6/7+\epsilon}\Gamma_t$ | $s,t,h$ 的普通超一次历史，$h\le sK^{-B}$，$q_h\lesssim q_t$、[停后小集](../virial/adaptive.md)、[保留一枚活动端](../../non-gaussianity/radius/adaptive.md)。不依赖 W |
+| T21 | [弱磁区里的真实场路](field.md)。在二荷近纪录 $t$ 上，只要求局部磁化 $\le f\ll\sqrt{g_t}$。由场路上矩及插值得实际时间的上界。任意弱根可删去一组确定的小例外集 | [两条实际腿的中间端换位](../amplitude/face.md)、[两次切口](../amplitude/layer.md)、[辅助偶极交换](../../large-charge/onefar.md)、[合格壳](../../embedding/association/residence-power.md)。不依赖 W |
+| T22 | [三尺度的单根时间比较](time.md)。$s>t>r$ 的超一次历史、$K=s/t$ 足够大、$r\le sK^{-B}$、$q_r\lesssim q_t$ 给出 $A_L(s)\le\max\{K^{D_0}, K^{-1/30}A_L(t)\}$ | T17–18 的网格及 Gram 估计、T20–21、[两弱端一访](../column/pair.md)。不依赖 W |
+| T23 | [全部尺度的单根命中](complete.md)。$A_L(s)$ 一致有界，且 $X_t/X_s\lesssim (t/s)^{1+\delta}$ 于 $1\le t\le s$ | T22、[普通增长历史](../column/ordinary.md)、[短段首越增量](../aperture/height.md)。不依赖 W、H |
 
 ## 高阶路线的余项
 
