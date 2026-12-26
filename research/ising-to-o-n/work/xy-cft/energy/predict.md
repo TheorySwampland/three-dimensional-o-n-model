@@ -1,102 +1,85 @@
 # 逐轮选择两侧的能量动量
 
-**研究推导，待复核。** 以下有限维不等式把[双侧能量动量的仿射选择](balance.md)用于一串有先后次序的读数。第一侧只须各读数负部的一阶矩小。第二侧只须由前面各轮决定系数时，下一轮的加权均值有下界。
+**研究推导，待复核。** 以下有限维不等式把[双侧能量动量的仿射选择](balance.md)用于一串有先后次序的读数。第一侧只须各读数负部的一阶矩小。第二侧只须由总量与前面各轮决定系数时，下一轮的加权均值有下界。
 
 ## 读数与结论
 
 固定 $s,t>0,\ s^2+t^2<1$。取一组速度 $v_i$，$1\le i\le n$，如[有限方向的选择](pressure.md#有限方向的仿射选择)，模长等于 $\rho<1$，关于正方形群对称，凸包含半径 $a>\sqrt{s^2+t^2}$ 的闭圆盘。记
 $$
-          u[w]=u_0+w\cdot u',\qquad
-          (D u)_i=u[v_i],\qquad u=(u_0,u')\in\mathbb R^3 .
+      u[w]=u_0+w\cdot u',\qquad (D u)_i=u[v_i],\qquad
+      m_s(u)=u_0-s|u'|=\min_{|w|\le s}u[w]
 $$
-$L$ 为[同一线性公式](pressure.md#有限方向的仿射选择)给出的左逆，$L D=1$，$(L x)_0$ 为各读数的平均。
+对 $u=(u_0,u')\in\mathbb R^3$。$L$ 为[同一线性公式](pressure.md#有限方向的仿射选择)给出的左逆，$L D=1$，$(L x)_0$ 为各方向读数的平均。
 
 存在仅依赖上述数据的有限整数 $N$ 及 Lipschitz 正齐次函数
 $$
-          A:(\mathbb R^n)^{N+1}\to\mathbb R^3,\qquad
+           A:(\mathbb R^n)^{N+1}\to\mathbb R^3,\qquad
                 x=(x^1,\ldots,x^{N+1}),
 $$
 满足同时平移律
 $$
-                 A(x+(D u,\ldots,D u))=A(x)+u.                       \tag{1}
-$$
-若 $x^k_i\ge0$ 全部成立，则
-$$
-                         A(x)_0\ge s|A(x)'| .                        \tag{2}
+                A(x+(D u,\ldots,D u))=A(x)+u .                     \tag{1}
 $$
 
-对每个 $|w|\le t$，还有 Borel 函数 $q_{ki}$，取值在 $[0,1]$，只用 $w$ 和严格早于第 $k$ 轮的读数，满足
+对任意总量 $h\in\mathbb R^3$ 有 Borel 系数 $q_{ki}$，仅用 $h$ 和严格早于第 $k$ 轮的读数，非负且总和为一，满足
 $$
- \boxed{\quad
-        \sum_{k,i} q_{ki}(1,v_i)=(1,w),\qquad
-              A(x)[w]\le \sum_{k,i}q_{ki}x_i^k .
-              \quad}                                                \tag{3}
+     \boxed{\quad
+        m_s(A(x))\ge-C\sum_{k,i}(x_i^k)_-,\qquad
+        m_t(h-A(x))\ge
+               \sum_{k,i}q_{ki}(h,x^{<k})\,(h[v_i]-x_i^k).
+                          \quad}                                    \tag{2}
 $$
-(3) 对所有 $x$ 成立，包括带负读数的情形。由于 $A$ 为 Lipschitz，对任意 $x$，(2) 的右端最多只须再减去 $C\sum_{k,i}(x_i^k)_-$。
+两式均为每个样本上的下界。在第二式中，允许使用总量 $h$ 是为了同时控制所有方向的最小值。
 
-## 单轮的余量
+## 单轮的选择
 
-对每个 $z\in\mathbb R^n$，定义凸、凹包络
+取 $s_0>s,\ t_0>t$ 使 $s_0^2+t_0^2<a^2$。对每个 $z\in\mathbb R^n$，定义凸、凹包络
 $$
   l_z(w)=\min_{q\in B(w)} q\cdot z,\qquad
   h_z(w)=\max_{q\in B(w)} q\cdot z,\qquad
   B(w)=\{q_i\ge0:\textstyle\sum_i q_i(1,v_i)=(1,w)\}.
 $$
+取以原点为中心的两个有限凸多边形，分别包含半径 $s_0,t_0$ 的圆盘，但顶点仍在半径 $s_1,t_1$ 的圆盘内，$s_1^2+t_1^2<a^2$。
+
 有 Lipschitz 正齐次函数 $\lambda(z)\in\mathbb R^3$，对每个 $u$ 满足 $\lambda(z+D u)=\lambda(z)+u$，且
 $$
-    \lambda(z)[v]\ge l_z(v)\quad(|v|\le s),\qquad
-    \lambda(z)[w]\le h_z(w)\quad(|w|\le t).                           \tag{4}
+    \lambda(z)[v]\ge l_z(v)\quad(|v|\le s_0),\qquad
+    \lambda(z)[w]\le h_z(w)\quad(|w|\le t_0).                         \tag{3}
 $$
-还可要求对 $z_i\ge0$，$\lambda(z)[v]\ge c\sum_i z_i$ 在 $|v|\le s$ 成立，其中 $c>0$ 固定。
+事实上，由[共用重心的两组凸组合](balance.md#共用重心的两组凸组合)，在较大的两个圆盘上存在仿射函数满足同样的不等式。只在两个多边形的顶点施加相应制约，靠凸凹性已够。每个顶点处的包络是有限个线性函数的最小或最大值，因为 $B(w)$ 是多面体。
 
-先稍增 $s,t$ 成 $s_1,t_1$ 使 $s_1^2+t_1^2<a^2$。由[两组共重心的比较](balance.md#共用重心的两组凸组合)，在这些半径取一份满足 (4) 的仿射系数 $b$。$h_z-b$ 在 $t_1$ 盘上凹且非负，故在 $t$ 盘至少为
-$(1-t/t_1)(h_z(0)-b_0)$。把 $b_0$ 增加这一量的一半。所得仿射系数仍满足原半径的 (4)，且在 $z\ge0$ 时，$b$ 在 $s_1$ 盘非负，故对 $|v|\le s$，新值至少为
-$$
-      (1-s/s_1)b_0+
-            \tfrac12(1-t/t_1)(h_z(0)-b_0)
-                         \ge c h_z(0)\ge(c/n)\sum_i z_i .
-$$
-更一般地，只要先将 $z$ 减去任一 $D u$，上述改动后的系数同减 $u$ 就满足相同结论。这是因为两种包络均加上同一仿射函数，上述增加量不变。
-
-为给出 Lipschitz 选择，只对 $z_*=z-DLz$ 用单位球面上的有限细网及光滑单位分解，再按正齐次延拓并加回 $Lz$。若剩余空间为零则直接用 $Lz$。在单位球面上，各网点使用上面已增加常数的系数。网足够细后，(4) 第二式至多损失 $\epsilon|z_*|$，因 $h$ 对数据有一致 Lipschitz 界。
-
-若 $z\ge0$，把附近某网点按 $|z_*|$ 放大并加回 $D Lz$ 后，各分量都至少为 $-\epsilon|z_*|$。再给各分量同加 $\epsilon|z_*|$，就可逐个使用上一段的严格下界。故单位分解后的系数给出的仿射函数仍至少为 $c'\sum_i z_i-C\epsilon |z_*|$。再将常数项扣除 $\epsilon|z_*|$ 以确保 (4) 第二式。因 $|z_*|\le C\sum_i z_i$，$\epsilon$ 固定充分小，保留一份严格下界。对一般 $z$ 以及任一 $D u\le z$，将此下界用于 $z-D u$，得 $\lambda(z)[v]\ge u[v]$。这些 $u[v]$ 的上确界正是 $l_z(v)$，由有限线性规划对偶即得。完成 (4)。
+先只对 $z_*=z-D Lz$ 作选择。在该线性空间内，固定全部顶点所用极值的次序并用坐标符号分区，得有限个有公共面的闭多面锥，其上各包络均线性。将这些锥在一范数单位球面上的截面作相容三角剖分，例如从各面重心向已剖分的边界连锥，维数自低向高。每个顶点选一份可行系数，按单形线性插值后正齐次延拓。所有制约在各锥上线性，故解仍可行。此映射连续、分片线性，因片数有限而 Lipschitz。在原点取零，若空间为零则仅用零值。最后加回 $Lz$，给出 (3) 和所需平移律。
 
 ## 各轮最小值
 
-记 $m_i^k=\min_{1\le j\le k}x_i^j$，再记 $m=m^{N+1}$。对固定 $w$，取 $q^0(w)\in B(w)$，使每个分量至少为一个固定的 $\alpha>0$。可先缩小 $B(w)$ 中待表示的总权，再由 $\{|w|\le t\}$ 严格落在凸包内和均匀平均为零，把剩余加到均匀权上。对 $1\le k\le N$，取 $q^k(w)\in B(w)$ 实现 $h_{m^k}(w)$。这些选择可测，因为只需在由至多三个仿射无关点给出的有限个候选重心中依次选择。
+令 $z_i^k=\min_{1\le j\le k}x_i^j$，$z=z^{N+1}$，$\bar z=n^{-1}\sum_i z_i$。取
+$$
+               \theta=\frac{n}{n+N}
+$$
+使 $s/(1-\theta)\le s_0,\ t/(1-\theta)\le t_0$，只须 $N$ 固定充分大。定义
+$$
+            A(x)[w]=\theta\bar z+
+                       \frac{1-\theta}{N}\sum_{k=1}^N
+                              \lambda(z^k)[w/(1-\theta)] .           \tag{4}
+$$
+首项不读空间方向。由于速度平均为零，平移 $x$ 后首项增加 $\theta u_0$，后项增加 $(1-\theta)u_0+w\cdot u'$，得 (1)。若所有 $x_i^k\ge0$，(3) 给出 $m_s(A(x))\ge0$。一般情况由 Lipschitz 性得到 (2) 第一式。
 
-由 (4) 及最低值逐轮下降，
+对 $1\le k\le N$，取 $w_k$ 在 $|w|\le t/(1-\theta)$ 上极小化 $(h-\lambda(z^k))[w]$，再取 $q^k\in B(w_k)$ 实现 $h_{z^k}(w_k)$。选择可测，$w_k$ 可直接沿一次系数的反方向取，系数为零则取原点。重心权只需在由至多三个仿射无关点给出的有限候选中选择。于是
 $$
  \begin{aligned}
-     \lambda(m^k)[w]
-       &\le q^k(w)\cdot x^{k+1}
-                                    +\sum_i (m_i^k-m_i^{k+1}),\\
-     \lambda(m)[w]
-       &\le q^0(w)\cdot x^1-\alpha\sum_i(x_i^1-m_i)
-                                    +C_0|m-D Lm| .
+    m_{t/(1-\theta)}(h-\lambda(z^k))
+      &\ge \sum_i q_i^k(h[v_i]-z_i^k)\\
+      &\ge \sum_i q_i^k(h[v_i]-x_i^{k+1})
+                                    -\sum_i (z_i^k-z_i^{k+1}),\\
+    h_0-\bar z&=\frac1n\sum_i(h[v_i]-x_i^1)
+                                    +\frac1n\sum_i(x_i^1-z_i).
  \end{aligned}                                                       \tag{5}
 $$
-第二式用 $\lambda(m)[w]-q^0(w)\cdot m$ 在 $m$ 为仿射表时恒为零，并对 $m$ 一致 Lipschitz。置 $\theta=(1+\alpha N)^{-1}$，定义
-$$
-     A(x)=\frac{1-\theta}{N}\sum_{k=1}^{N}\lambda(m^k)
-                     +\theta\lambda(m)
-                     -\theta C_0 |m-D Lm|\,(1,0,0).
-$$
-这给出 (1)。在 (5) 以相同系数求和，因 $(1-\theta)/N=\alpha\theta$，最低值下降的全部代价恰好相消，得到 (3)，其中第一轮用 $\theta q^0$，第 $k+1$ 轮用 $(1-\theta)q^k/N$。
+第一行到第二行只用 $x_i^{k+1}\ge z_i^{k+1}$ 和 $q_i^k\in[0,1]$。将 (4) 从 $h[w]$ 中减去，对 $|w|\le t$ 取下确界，其中后 $N$ 项可分别取最小值。以相应系数代入 (5)，因 $\theta/n=(1-\theta)/N$，各轮下降的代价恰好相消。得到 (2) 第二式，第一轮权为 $\theta/n$，第 $k+1$ 轮权为 $(1-\theta)q_i^k/N$。
 
-若 $x\ge0$，则 $\lambda(m^k)[v]\ge c\sum_i m_i^k\ge c\sum_i m_i$ 对 $|v|\le s$ 成立。最后的扣减至多 $C_1\theta\sum_i m_i$。取固定 $N$ 充分大，得到 (2)。
-
-## 一阶矩形式
-
-例如对一个可积的随机表 $x$ 及随机三元组 $G$，若有 $C$ 使
+特别，若有一份作用于 $(x,h)$ 的正算子值概率测度，记其积分为 $M$，并有
 $$
-    \mathbb E(x_i^k)_-\le C,\qquad
-          \mathbb E\big[f(x^1,\ldots,x^{k-1})(G[v_i]-x_i^k)\big]\ge-C
+              M((x_i^k)_-)\le C I,\qquad
+          M(f(h,x^{<k})(h[v_i]-x_i^k))\ge-C I
 $$
-对每个 $0\le f\le1$ 的 Borel 函数成立，则
-$$
-   \mathbb E A(x)_0\ge s|\mathbb E A(x)'|-C' C,\qquad
-   \mathbb E (G-A(x))_0\ge t|\mathbb E(G-A(x))'|-C' C .
-$$
-第一条还可把期望放到欧氏模长之外，即左端可以控制 $s\mathbb E|A(x)'|$。第二条只用了按先前读数选择的各权，没有控制逐个样本的第二侧负部。
+对每个 $0\le f\le1$ 的 Borel 函数成立，则 $M(m_s(A))$ 与 $M(m_t(h-A))$ 都不低于 $-C' C I$。右端损失只用固定的几何参数。由于先取每个样本上的最小值，再作积分，这也控制[两阶块矩阵](lattice.md#结论)的算子下界。
