@@ -137,3 +137,50 @@ $$
 确实每个仍分开的节点至多有 $1+n_v$ 种分法，按层的对数和用 (3) 的同一计数。
 
 将 (3)、(4) 和初始选项的费用合并。先使 $m_0$ 足够大，再用 $J=O(1+\log(1/r))$ 吸收所有固定次对数。开 $n$ 次根得到 (1)。这一步容许第一项也损失 $r^{-\epsilon}$，无须对每层预算作严格压缩。
+
+## 稠密点的额外费用
+
+还有一个用于弱振幅的版本。任取 $1<q<2$，固定正整数 $k$，置
+$$
+     L_i'=1+\sum_{j\ne i}\min(1,r/|x_i-x_j|)^q,\qquad
+     \delta=\sigma(1-1/q).
+$$
+若 $0<\lambda\le1$ 且
+$$
+                     \lambda^{(k-2\sigma/q)_+}\ge n^{-\delta},
+$$
+则
+$$
+ \boxed{\quad
+  \left(E\prod_i h_i^\sigma\min(1,\lambda^k (L_i')^{k/2})\right)^{1/n}
+     \le C_{\sigma,\epsilon,q,k} r^{-\epsilon}\lambda^k
+                                  \left(r+(nr)^\sigma\right).
+       \quad}                                                       \tag{5}
+$$
+注意 $L_i'$ 计实际三维邻点，与高度归一化中的 $L_a$ 不同。
+
+高度微扰及随机平移立方树对 $L_i'$ 的替换和第一节相同。逆距离的 $q$ 次幂在对数比较中只多因子 $q$，再取 $k/2$ 次幂及截断到一也只损失固定倍。替换后，$L_i'$ 至多
+$$
+            C\left(1+m_0+\sum_{\text{大祖先}} m\rho^q\right).
+$$
+若各项 $m\rho^q\le1$，用 $C_{m_0,k}(J+2)^{k/2}\lambda^k$ 处理新因子，$h_i$ 的选项照旧。否则选取其中 $L=m\rho^q$ 最大的层，将本点固定为那一层的 $B_h$ 类。原 $h_i$ 用上界一，故这一次在所选 $(m\rho)^\sigma$ 的预算内只付以下比例，
+$$
+             C_{m_0,k}(J+2)^{k/2}
+                     (m\rho)^{-\sigma}\min(1,\lambda^k L^{k/2}).
+$$
+
+在通往这一层的每一步，大块比较可保留一项余量，
+$$
+     (2l/m)^\sigma\le
+         Z W^\beta(2p_j)^\beta(l/m)^{\sigma-1}.
+$$
+确实 $Z W^\beta (2p_j)^\beta\ge 2^\sigma l/m$。新增因子沿路径相乘恰为 $(m/n)^{\sigma-1}$，这里的 $m$ 取最后选定的大块点数。于是总比例除去对数后至多
+$$
+ \begin{aligned}
+   (m/n)^{\sigma-1}(m\rho)^{-\sigma}\min(1,\lambda^k L^{k/2})
+     &\le n^{-\delta}L^{-\sigma/q}\min(1,\lambda^k L^{k/2})\\
+     &\le n^{-\delta}\lambda^{\min(k,2\sigma/q)}
+      \le \lambda^k .
+ \end{aligned}
+$$
+第一步用了 $m\le n$ 及 $\sigma\ge q$。上述余量与所选层实际点数有关，可在作任何条件平均**之前**先从逐层预算比中同时提出，和两类高度因子一样只在实际分配上合并。再对每个预定的稠密与非稠密标签表，去掉选中最大层等额外限制，按 (3)–(4) 估计剩下的比。标签选择多付 $2^n$，对数仍可吸收，证 (5)。
