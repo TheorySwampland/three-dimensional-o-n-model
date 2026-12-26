@@ -5,6 +5,8 @@
 
 ## 磁化率与有序
 
+**保留真实开边的符号喷洒。** [两次时钟](work/response/mixture.md)的指数尾适用全分量，证明用[同一开半球](work/response/sector.md)和[随机场强](work/response/product.md)。四分量以内可以去掉对任意扩大集合取的最小值，用[标记律变换](work/response/tilt.md)直接给条件体积的拉普拉斯上界。XY 在整个候选温区得到旧长路的[严格容量幂](work/response/record.md)和[同阶盒内体积](work/response/volume.md)。这里只改变固定记录上的符号图。
+
 记 $s_i=(X_i,V_i)$。用三个实参数表示每条边的 $JX_iX_j+K V_i\cdot V_j$ 及每点的 $uX_i^2$，$m_X$ 是平移不变 Gibbs 态中纵向均值的最大值。原问题读 $(J,K,u)=(\beta,\beta,0)$。
 
 **两种阈值的同一读数。** 在两个半周期盒上分别加 $h(X+\mathrm iY)$ 和 $h(X-\mathrm iY)$。对数配分之差除以单面面积有极限 $\Sigma(h)$。[表面压强](work/rootwave/surface.md)与[面积谱](work/rootwave/area.md)给两种等价判据。$\Sigma(h)/h^2$ 发散恰在 $\mathcal D_N$，$\Sigma(h)/\sqrt h$ 趋于 $8\sqrt{2\rho m}$，其正性识别有序。[撤去反荷](work/response/release.md)在发散点将下界提高到 $h\Sigma'(h)\gtrsim h$，[沿缝铺盒](work/response/face.md)在 $\beta_\chi\le\beta\le\beta_c$ 的 XY 给 $\Sigma(h)\gtrsim h^{8/9-\epsilon}$。[条带分解](work/response/stripe.md)给局部窗到体压强的表面积误差，对所有固定阶场导数也适用。[按体积计的 Lee–Yang 根](work/response/count.md)在 $[0,h]$ 的密度至多为 $C\Sigma(h/2)^{3/2}$。还须控制增压的实际温度变化。
