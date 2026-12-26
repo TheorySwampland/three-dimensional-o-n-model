@@ -104,3 +104,42 @@ $$
              x\le 6+\tfrac{49}{20}(p-3)+(3-x)/4 ,
 $$
 即 (1)。$x=p$ 时直接成立。所得指数仍不足以由 $x=2$ 保证可积二荷纪录。
+
+## 再交换一次，保留两枚分离的同号腿
+
+将 $H^4$ 的估计换成两个不同位置的比较可再省一项，得到
+$$
+        \boxed{\qquad 11x\le22p-6,\qquad
+                     x=2\ \Longrightarrow\ p\ge14/11 .\qquad}       \tag{7}
+$$
+在 (2) 的同一纪录上，右侧末项相应换成
+$$
+       R^3 B_R^{17/18}A^{-4/9}
+          \sum_{\substack{l\le R\\l\ {\rm 二进}}}
+                       l^3(l/R)^{1/9}B_l^{3/2}.                    \tag{8}
+$$
+
+确实，令 $U=\widehat{z_k z_y\bar z_W^2}$。再一次条件双角比较给
+$$
+                 g^2 H^2\le Z U,\qquad
+                 U^4\le \widehat{z_k^2 z_y^2\bar z_W^4}
+                                            \,\widehat{|z_W|^4}.
+$$
+后一式同样用 Ginibre 合入一表后抽去两对窗腿。由[同号源的稳定性](../arrival/planes.md#两条桥的一访上界)，
+$$
+        \mathbb E_a U^4\lesssim\langle z_k^2 z_y^2\bar z_W^4\rangle
+             \lesssim \langle z_k^2\bar z_W^2\rangle
+                       \langle z_y^2\bar z_W^2\rangle
+             \lesssim B^2 .
+$$
+把 $Z^2 g^2\le JH$ 平方，再代 $g^2 H^2\le ZU$，即 $Z^3 g^6\le J^2 U$。若 $Z=0$，此式也成立。于是
+$$
+ \begin{aligned}
+  \mathbb E_a[Zg]
+     &\le (\mathbb E_a Z)^{2/3}(\mathbb E_a g^4)^{1/12}
+                      (\mathbb E_a J)^{2/9}(\mathbb E_a U^4)^{1/36}\\
+     &\lesssim B^{17/18} L^{3/2} A^{-4/9}(d/R)^{1/9}.
+ \end{aligned}
+$$
+求和得 (8)，距离幂仍严格为正。最后 $x>p$ 时
+$x\le6+22(p-3)/9+2(3-x)/9$，化简得 (7)。因 $p\ge1$，(7) 严于 (1) 给的 $x$ 上界。
