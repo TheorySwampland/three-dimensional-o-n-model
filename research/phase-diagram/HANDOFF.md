@@ -25,6 +25,8 @@ $$
 
 ## 固定分量数的阈值与重入
 
+* [真实长键](work/response/criterion.md)对所有固定 $N$ 统一检验两种失败。增压 $P$，最近邻增量 $d$，距离 $R\asymp P^{-1/3}$ 的长键最小增量 $Y$。只在 $Y>0$ 处，若 $d+C(\beta)P\gtrsim Y/R$ 且 $C$ 局部可积，就可证明阈值重合并排除重入。还缺短键的反向控制。已有[低频谱场导数](work/response/band.md)和[长键首项](work/response/distance.md)不提供高频符号。
+
 * 对 $N=2,3,4$，$\beta\in\mathcal D_N$ 可用任意小的单轴增键或单点易轴使纵向有序来判别。见[单轴](work/disorder/axis.md)、[四分量](work/disorder/four.md)和[可和区](work/disorder/stable.md)。$N=2,3$ 的下界可取线性。完整旋转对称的[增程判据](work/anisotropy/handoff.md)适用于所有有限 $N$，但作用范围随扰动变小而增长。[每点至多六条增边](work/contraction/permutation.md)已能保留各向同性，有序的固定匹配环境一般非周期。两条路线都还缺传回原模型的一步。
 * 对有序分支，令 $a_L$ 为零场周期盒的最近邻点积，$\rho$ 为体刚度。[周期能量差](work/thermal/excess.md)给出沿二次幂 $L$ 的极限 $L^3(a_L-a_{2L})\to 7(N-1)\rho'/(48\rho)$。收敛在分支内部紧区间上一致。若有有限右端，该极限函数在趋向右端时积分将降至负无穷。不能直接把紧区间误差积分到端点。
 * [两张切面](work/disorder/seam.md)把真实温度导数分成正项和两份协方差。尚缺后两项之和的负部除以 $\rho$ 后在右端附近的可积界。另一条[半格重采](work/inequality/half.md)保留较低逆温度的记录时有严格增益，尚缺换回较高逆温度的真实记录。$N=3,4,6$ 另见[首根留数](work/thermal/vacancy.md)。

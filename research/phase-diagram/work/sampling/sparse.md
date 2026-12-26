@@ -39,7 +39,7 @@ $$
 
 ## 在指定位置加场
 
-将 $\lambda$ 按密度 $d\lambda/d\pi_S$ 延拓为全格概率 $\Lambda$，相对 $\pi$ 的熵仍为 $d$。以下只需证 $0<d<n$。写 $s_i=(z_i,T_i)$，$r_i=|T_i|=\sqrt{1-|z_i|^2}$。取 $U=S_{\ell+2}$，$v=|U|$。由[逐点棋盘比较](../anisotropy/range.md#原模型与变分值)，
+将 $\lambda$ 按密度 $d\lambda/d\pi_S$ 延拓为全格概率 $\Lambda$，相对 $\pi$ 的熵仍为 $d$。以下只需证 $0<d<n$。写 $s_i=(z_i,T_i)$，$r_i=|T_i|=\sqrt{1-|z_i|^2}$。取 $U=S_{\ell+2}$，$v=|U|$。由[逐点棋盘比较](../anisotropy/range.md#增压与一个行列式)，
 $$
        \log\pi\exp\left(\pm h\sum_{i\in U}T_i\right)
                           \le v H(h)\le C v h^{1+\alpha},\quad 0<h\le1 .
