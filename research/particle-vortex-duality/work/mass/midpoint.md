@@ -71,16 +71,16 @@ $$
 
 ## 多远以后无需再测
 
-记 $H_n=\sum_{x_t=n}G_\beta(x)$。由[整层原子](inversion.md#整层谱的原子)，$H_n\ge a e^{-mn}$。对 $n\ge R$，用时间坐标压缩对 $0\le x_t\le n$ 作平均，再用[几何尾](limit.md#同一格距和磁单位)，
+记 $H_n=\sum_{x_t=n}G_\beta(x)$。由[整层原子](inversion.md#整层谱的原子)，$H_n\ge a e^{-mn}$。对 $n\ge R$，用横向方壳及坐标压缩，再用轴谱至多 $e^{-m}$，
 $$
-   \sum_{x_t=n,\ |x_\perp|_\infty>l}G_\beta(x)
-       \le C\chi e^{-ml}/n.
+ H_n\le (2n+1)^2g(n)+8\sum_{l>n}l g(l)
+                 \lesssim (n+1/m)^2 g(n).
 $$
-因 $\chi\lesssim_\mu X_R$，取 $l=\lceil n+C_\mu R d_R\rceil$ 可以使该项至多 $a e^{-mn}/2$。剩下每项都至多 $g(n)$，故
+因此
 $$
-   p_\beta(n)\ge e^{mn}g(n)\gtrsim_\mu\frac{a}{(n+Rd_R)^2}.
+   p_\beta(n)\ge e^{mn}g(n)\gtrsim_\mu\frac{a}{n^2}.
 $$
-首个不等式是轴谱支撑的直接后果。因此 $w_j^+\le C_\mu(d_R+j)$。用 $a\ge1$ 和 $X_R\lesssim R^2$ 完成 (2)。与只用 $g(n)\ge g(1)^n$ 相比，此处没有留下随 $n$ 线性增长的对数代价。
+首个不等式是轴谱支撑的直接后果。故 $w_j^+\le C_\mu(d_R+j)$。用 $a\ge1$ 和 $X_R\lesssim R^2$ 完成 (2)。与只用 $g(n)\ge g(1)^n$ 相比，此处没有留下随 $n$ 线性增长的对数代价。
 
 ## 中点对温度的比较
 

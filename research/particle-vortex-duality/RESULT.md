@@ -83,6 +83,11 @@
 | G8 | [带磁荷的双副本与四阶正性](work/gauge/duplicate.md) | L2 的模型、G1，任意非梯度窗严格性另用 G2、D3 | 先固定格点的 Gram 核，后作连续推论 |
 | P3 | [无序 XY 横向系数](work/gauge/susceptibility.md)与[共同的长波涨落](work/gauge/infrared.md) | S3、M1、S5、G2、G4、G6 | 长度各取 $L=\lambda\Xi$，共同放大 $\sqrt\lambda$，得白噪声旋度。未放大同趋零 |
 | P4 | [四阶响应的低频阶数](work/gauge/quartic.md) | P3 的聚簇、G8、D3、XY 双副本与局部环 | 固定参数，区分非零四阶累积量与低频首个非零阶 |
+| I9 | [纯磁空间内的非零强局域流与多次插入的等号判据](work/insertion/projection.md) | I6–I7 或 A2、非零分离磁二点 | 压缩保单插入，酉属磁网的局域对偶网。保全部有序词另需 (6) 等号 |
+| I10 | [截断荷真空大值的下界与分离四流非高斯](work/insertion/tail.md) | I7 或 I9、欧氏磁 Wick 上界 | 任一内区实现，尾沿一列至少为 $\exp(-C u^{3/2})$。不需要伸缩或质量隙 |
+| I11 | [欧氏净流各方向的严格四阶与指数比较](work/insertion/fourth.md) | I10、I3–I6 或 A2、和差正性 | 任意非零均方闭线性方向，含接触。真空谱分布与欧氏律分开 |
+| B5 | [双对数平均的单键判据](work/bound/majorant.md)及[全半径次幂下界](work/bound/descent.md) | B4、S5、临界磁反射与流乘子上界 | 前者允许调温。临界全半径至少 $c\exp(-C\sqrt{\log R})$，仍有损失 |
+| M9 | [质量环带磁比与中点访问](work/mass/annulus.md)及[两类谱反例](work/mass/example.md) | M5–M6 | 同温度判据。反例为格点 Green 函数混合，未实现为 XY |
 
 ## 交接
 
