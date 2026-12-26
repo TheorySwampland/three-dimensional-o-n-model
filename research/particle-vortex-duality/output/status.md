@@ -28,6 +28,7 @@ $$
                        l^4\min\{N(l),U(l)\}\ge c
     $$
     的二进步 $j$ 在原点前缀中下密度严格大于 $3/4$。这一比例使用[临界磁轴值的严格三半幂下界](../../ising-to-o-n/work/xy-cft/axis/strict.md)。在每份无磁接触且正距可见的极限上，[一次短边碰撞](../work/bound/collision.md)直接给某个固定比例距离的严格流下界，允许变温。另一条证明分别以[触面双访](../work/bound/visit.md)和[高斯磁场上的总向探针](../work/bound/probe.md)处理非高斯复返点及高斯点。若 $\limsup X_{\lfloor R/2\rfloor}/X_R<1$，下界覆盖全部充分大距离。仍须排除只见磁白噪声的长区间。
+* **含同键项的全频下界**　[B80](../work/separation/floor.md) 在 $\beta_\chi/2\le b\le\beta_\chi$ 令 $d_i=2\sin(p_i/2)$，$\Pi(d)$ 为到 $d^\perp$ 的正交投影，$m=m_{\rm ax}(b)$。无需柱界或磁极限，所有非零动量均有 $\widehat K_b(p)\succeq c|d|^2\Pi(d)/(m+|d|)$。若再有 $R\widehat K_{b,00}(0,1/R,0)$ 有界且 $Rm\to\mu<\infty$，则完整二点极限的质量谱底为 $2\mu$。[B83](../work/separation/channel.md) 在临界柱界及 $\mu>0$ 下给 $0<\rho([2\mu,2\mu+d])\le C d$，$0<d\le1$，因而阈值没有原子。
 * **多流和局域实现**　一个充分条件是临界[标准柱曲率](../../ising-to-o-n/work/os/vector/twist.md#把三维环带压到一个标准柱体) $\sup_R\mathcal T_R<\infty$。取 $[-R,R]\times[-4R,4R]^2$，自由侧壁，两端面施强度 $\beta_\chi$ 的同向场。$\mathcal T_R$ 是两端横向自旋的跨面相关和乘 $\beta_\chi^2$。[I8](../work/insertion/period.md) 也可改检周期绕数为零的概率或一个横向正弦模。由[全阶响应](../work/insertion/limit.md)、[共同重构](../work/insertion/reconstruction.md)及[局部酉旋转](../work/insertion/strong.md)可得非零局域流。[压到磁空间](../work/insertion/projection.md)保留单次插入，保全部有序多流另看反射范数是否取等。只沿稀疏列也有[单剂量波形判据](../work/insertion/peak.md)。
 * **长区间上的稀疏条件**　[H40](../work/shell/banach.md) 允许只在任意长的一批平移区间中有正比例的二进步满足同一柱界。选列得到有序重构，普通磁场可见还需同批磁盒和的比例增长。[H41](../work/shell/fourth.md) 给分离四流非 Wick，[压缩流](../work/shell/magnetic.md) 保留单次有序插入，未给这种稀疏条件下的任意重叠接触或自伴性。
 * **单窗的非高斯性**　有正距磁见证时，[一枚有旋窗方差有界](../work/insertion/dipole.md)可推出每枚光滑紧支有旋窗的净流四阶累积量有严格正下极限，允许磁接触。未假设全部流矩有界，故不从该结论直接认定任意弱聚点的四阶累积量。
@@ -70,6 +71,8 @@ $$
 [M93](../work/current/slit.md) 给真实柱荷能量关于物理横宽的一致平方根模。[M94](../work/current/screened.md) 将临界中间正场检验传入紧剂量升温的全部小尺度。[M99](../work/current/hard.md) 据此用普通磁窗读出真柱荷能量，给出谱带的定量下界、$I_{\rm mag}=G_{\rm X}^*$ 及 $M_{\rm vis}=\mu$。临界只需上述正场检验，升温另加热磁尺度条件。检验本身尚未证明。
 
 **从 Ising 迁来的温度形变。** [T19](../work/thermal/sparse-flow.md) 只假设临界柱曲率超过大门槛的下密度足够小。由磁增长纪录、单键热预测和积分热对选出一条共同列及单位 $T_R$。每个有限 $t\ge0$ 取 $\beta_R(t)=\beta_\chi-t/T_R$，临界磁单位不变，保留非高斯磁场、非零局部流、接触和连续不减的 $\mathfrak m(t)=\lim Rm(\beta_R(t))$。两流谱底为 $2\mathfrak m(t)$。尚缺真实临界柱条件，也未证有有限 $t$ 使 $\mathfrak m(t)>0$。逆质量选温可以预设 $\mu$，不能据此推断热剂量有限。若有统一柱界与热尺度，某个 $1<y<2$ 使 $(Rm)^y$ 在每个紧剂量段[一致 Lipschitz](../work/thermal/lipschitz.md)，且质量本身的剂量导数在 $L^p$ 中强收敛，$1\le p<y/(y-1)$。另有[正质量磁场的无零盘](../work/mass/zero.md)，仅用实际磁化率与相关长度，无须柱条件。各档条件见[温度形变](../work/thermal/README.md)和[磁质量](../work/mass/README.md)。
+
+**全格距热形变。** [T30–T32](../work/crossover/law.md) 在 S12 及去真空内部单态谱底 $d<2$ 下，令 $p_R$ 为临界平行单键能量协方差的平方根，$T_R=R^3p_R$。磁、热与流的联合响应沿全格距确定，$Rm_{\rm ax}\to Mt^{1/(3-d)}$。未知 $M$ 是否严格正。[T34](../work/crossover/response.md) 给普通磁二点和完整净流方差的低阶热响应，区分 $d$ 在 $3/2$ 的两侧及对数边界。
 
 **判据与可见阈值。** [M39](../work/mass/probe.md) 对任意无序温度列，无须柱界，给出 $\liminf R m>0$ 的充要检验。它同时检查一个缩放正场的横向质量和零场附近的压强二差。若已有同列压强极限，后一项可改成原点的四阶 Peano 展开。[M49](../work/mass/fixed.md) 在 $R m$ 有正下界和有限上界、当温一个倍率的接线曲率有界时，只要归一整层磁和有非零的正质量谱极限，其可见谱底处就有正原子。尚需额外输入才能认定它在 $\lim Rm$，也未断言它孤立。
 
@@ -196,7 +199,9 @@ $$
 
 [P20](../work/match/ring.md) 仅用一张没有平顶的光滑真空圆环窗，固定振幅，得到与上述小源条件等价的长波检验。在 S29 的输入下，该检验给两点实验完整的共同大偏差和实偏置公式，真空与异号平板也可对照。尚未在齐次 GG 上证明圆环检验本身成立，仍缺与固定窗红外极限的交换。
 
-**单点大磁荷。** [P21–P23](../work/match/summit.md) 在上述圆环检验和 S12 下，规范侧也可在每个位置只放一枚整数单极。令 $n_i/k\to b_i\ne0$，$L=\sqrt k$。每层先取无偏周期热力学极限，再把 $k$ 送大，点距按 $LT$ 放大。此后去格距，最后送 $T\to\infty$。以距离 $LT$ 的同模反荷对作单位二点归一，$J_N(F(\cdot/(LT)))/(TL^3)$ 在速度 $L^3$ 有与 S34 一致的未归一多点核主项、实偏置公式和强缓增分布大偏差。**这里的荷量先于格距**，尚不能据此给固定荷的连续红外匹配。
+**单点大磁荷。** [U21–U25](../work/match/pointlaw.md) 先只看真实齐次 GG。任意固定物理质量 $t_N\to t$，令 $n_i/k\to b_i\ne0$，$L=\sqrt k$。每个端点只放一枚整数磁荷，位置按 $LT$ 放大。每层先取任意无偏正方偶周期聚点，固定 $T>0$ 时允许去格距和增大 $k$ **任意联动**，也可先去格距。以距离 $LT$ 的同模反荷对作单位二点归一。速度 $L^3$ 下，配分主项和完整磁通大偏差由[连续磁密度费用的单点有限部分](../work/match/part.md)给出，无需小源假设。关键是[高磁密度的余项斜率](../work/localcost/growth.md)和[内球法向数据的消去](../work/match/seam.md)。
+
+[P27](../work/match/mountain.md) 在上述圆环检验及 S12 下，最后送 $T\to\infty$。$J_N(F(\cdot/(LT)))/(TL^3)$ 有与 S34 一致的未归一多点核主项、实偏置公式和强缓增分布大偏差。[P21–P23](../work/match/summit.md) 先在定层增大 $k$，另给 $N,T$ 同取的一种条件。两条路线都未证明固定整数荷的连续红外匹配。
 
 ## 可实现的格点对应
 
