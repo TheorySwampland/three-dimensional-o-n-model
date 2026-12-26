@@ -10,7 +10,7 @@ $$
 
 ## 两端都保留低阶荷
 
-存在常数 $C$ 使以下两式对全部 $k\ge1$ 成立。以下省去 $x$ 并把 $L_k(\beta,h;x)$ 简记为 $L_k$。
+固定任意正整数 $k_0$。存在常数 $C=C(k_0)$ 使以下两式对 $1\le k\le k_0$ 成立。以下省去 $x$ 并把 $L_k(\beta,h;x)$ 简记为 $L_k$。
 $$
  \boxed{\begin{aligned}
      \sqrt{L_k}
@@ -24,7 +24,7 @@ $$
  \left|\sqrt{L_k}-\sqrt{L_k^*}\right|
         \le C_k d\,(\sqrt{g(x)}+d)^{k-1}.                           \tag{2}
 $$
-对 $h=t$，只需去掉 $m_*(\beta)=0$，结论仍成立。若只在同一温度 $\beta_*$ 变场，(1) 中指数因子可去掉，$Cd$ 可换成 $\int_0^h M_{\beta_*}(s)\,ds/s$。
+对 $h=t$，只需去掉 $m_*(\beta)=0$，结论仍成立。若只在同一温度 $\beta_*$ 变场，(1) 的常数不依赖 $k_0$，指数因子可去掉，$Cd$ 可换成 $\int_0^h M_{\beta_*}(s)\,ds/s$。
 
 沿三段走。由[场速度 (4)](speed.md#齐次场的用法)先在 $\beta_*$ 从零场到 $t$，最后在 $\beta$ 从 $t$ 到 $h$。中间一段保持场 $t$ 变温，先在有限偶周期上做。由[保留原阶的改键式 (3)](bond.md#局部项也保留原阶)和 Ward 行和，
 $$
@@ -43,7 +43,7 @@ $$
 
 ## 不截断的温度比较
 
-同一推导允许在没有任何零场条件的两份真实温度 $\alpha,\gamma$ 之间用固定正场 $s\le1$。若 $\Delta=|\alpha-\gamma|\le s$，则 (1) 对 $L_k(\alpha,s;x),L_k(\gamma,s;x)$ 成立，指数中的 $t$ 换为 $\Delta$，$d$ 换为
+仍固定 $k_0$。同一推导允许在没有任何零场条件的两份真实温度 $\alpha,\gamma$ 之间用固定正场 $s\le1$。若 $\Delta=|\alpha-\gamma|\le s$，则 (1) 对 $L_k(\alpha,s;x),L_k(\gamma,s;x)$ 成立，指数中的 $t$ 换为 $\Delta$，$d$ 换为
 $$
                           (\Delta/s) M_\alpha(s).
 $$

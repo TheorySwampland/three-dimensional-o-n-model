@@ -1013,8 +1013,8 @@
 | H111 | [留盒步数的二荷比](work/percolation/envelope.md)在 $\beta_*$ 可用此前任意一档，得到冻结弱侧 $\delta\Xi_\delta\gtrsim 1/q(\lfloor\delta^{-1/2}\rfloor)$ | G176，H109，原单元的弱腿一次矩 |
 | H112 | [冻结弱侧的指数质量](work/percolation/time.md)在 $\beta_*$ 给退火质量上界 $C_\epsilon\delta^{\max(1/p,2/3)-\epsilon}$。$p$ 为临界二荷时间上指数。定表平均距离可用 $1/m(R)$ 温差 | F65，G156，G158，G159，G176，H111，原单元的全阶弱腿时间及真实速度 |
 | H113 | [真实磁化率的两种倒数界](work/pressure/envelope.md)给全分量临界 $M(h)\gtrsim h^{5/11}/\Theta(h)$，相应零场 $11/6$ 次倒数的温度连续模及压强曲率版本 | A11，B9，H18，H109，H110，[邻温对数比较](work/disorder/thermal.md) |
-| H114 | [横向各阶荷的改键界](work/fieldpower/bond.md)以删一个根后的系数保留真实低阶荷，局部移动一枚角标签的代价与荷数无关 | A6，F222，H82，[两表逐根式](work/disorder/profile.md) |
-| H115 | [邻温各阶荷的传递](work/fieldpower/reach.md)在 $N\ge3$ 用临界磁化控制真实横向荷及共同鬼点的原格二点与二荷 | B249，E1，H82，H109，H110，H114 |
+| H114 | [横向各阶荷的改键界](work/fieldpower/bond.md)对每个固定阶用删一个根后的系数保留真实低阶荷，局部移一枚角标签至多付线性阶数 | A6，F222，H82，[两表逐根式](work/disorder/profile.md) |
+| H115 | [邻温固定阶荷的传递](work/fieldpower/reach.md)在 $N\ge3$ 用临界磁化控制真实横向荷及共同鬼点的原格二点与二荷 | B249，E1，H82，H109，H110，H114 |
 | H116 | [任意大小观测盒](work/fieldpower/cell.md)把场与温差误差控制到 $M_*(t)\log(2/t)/\sqrt{X_r/r^3}$，只用临界盒平均，在弱轴值胞直接普通配对 | H109，H115，原单元的首个倍增距离及弱腿时间矩 |
 | H117 | [邻温的可变盒连续模](work/pressure/modulus.md)用所有半径的临界数据给 $N\ge3$ 的磁化、磁化率下界及跨发散集的倒数幂界 | A11，H109，H110，H113，H116 |
 | H118 | [单列五比十一同阶](work/fieldpower/single.md)时全部 $N\ge3$ 在温差 $O(t)$ 的无磁化温度都有零场盒和 $R^{9/8}$ 阶至多损失四次对数，$R=t^{-16/33}$。三阶同窗双边界可在真实正场小区间传递 | A5，B24，B34，B251，E1，F166，H82，H115，原单元的反射范数 |
