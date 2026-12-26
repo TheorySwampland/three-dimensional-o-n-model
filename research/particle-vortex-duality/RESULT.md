@@ -394,6 +394,12 @@
 | G65 | [正频率与长波的比较](work/convex/twist.md)、[软钉核](work/convex/wave.md)及[真实变分试探](work/convex/trial.md) | G51–G54、G56–G58 | G54 选数。用三维逆算子迹控制正频率向零外推的二次差，以单盒线性试探给局部角响应的首项上界 |
 | G66 | [局部低频观测](work/gauge/auxiliary.md)、[积分标量的角导数](work/gauge/score.md)、[撤去观测](work/gauge/observation.md)及[局部响应与真实磁通](work/gauge/defect.md) | G51–G54、G56–G58、G65 的正频率记号 | G54 选数。局部测试的非 Maxwell 角 Hessian 有重标上界，由有质量极化和 $O(1/B)$ 误差给出，供 G67 的替代证明使用 |
 | G67 | [大正质量下 Maxwell 零原子首项](work/convex/residue.md) | G54、G56–G58、G65，替代路线可用 G66 | 两份单侧真空均有 $1-w_t\sim e^2/(24\pi\sqrt t)$，正质量谱乘 $\sqrt t/e^2$ 按 $M/\sqrt t$ 推前后在闭半轴弱收敛，乘子首项全频一致。未证明固定质量下有严格的正质量谱下界 |
+| G68 | [长波角响应的绝对误差](work/convex/packet.md)、[全长度生成泛函](work/gauge/law.md)与[平方可积窗的指数矩](work/gauge/square.md) | G67、G58、G52–G54、G47、G56、G66、D11 | 固定 GG，先取各 $t$ 的连续律再令 $t\to+\infty$。有限组 Schwartz 窗共同伸缩时，磁通与互补物质场各自生成泛函的高斯首项误差为 $o(\min(e^2/\sqrt t,e^2L))$，全长度一致。$L^2$ 紧集改用 $o(e^2/\sqrt t)$ |
+| G69 | [带外权的局部试探](work/gauge/field.md)和[频带角响应上界](work/gauge/band.md) | G68 的平移平均、G52–G53、G56–G58、G65、带权短盒试探 | 外权 $0\le P\le1$ 不读内标量与孔团相位。粗格频率 $\lvert q\rvert\le C_0m$ 的单方向键表，极化上界首项保留 $\mathbb E P$，算子误差至多 $C_{C_0}g^2/m+o_{B_*}(m)$。梯度另有零频比较 |
+| G70 | [复源球上一致的大质量首项](work/gauge/operator.md) | G68–G69、G67、G66、G52–G54、G31、D11 | 任意周期候选、单侧真空及同质量混合。磁通与互补物质场各自的生成泛函及固定阶 Fréchet 导数在横向复 $L^2$ 有界球上有 $o(e^2/\sqrt t)$ 误差，允许随质量改变测试。三阶以上累积量有同阶小量 |
+| G71 | [局部质量导数的频带迹](work/gauge/response.md) | G67、G58、G57、G48、G42、G27、G30–G31、D11 | 齐次质量增量 $c/r^2$，$r\downarrow0$。对非负光滑紧支质量方向，归一互补场二点的负导数夹入光滑紧频乘子后，与布朗回路算子之差的迹范数在 $c$ 正紧段上积分趋零，未给逐个 $c$ 的迹范数收敛 |
+| G72 | [有界局部质量变化的全空间二点算子](work/gauge/absorb.md) | G71、G67、G58、G33、G38、G30–G31、G44、D11 | 重标坐标中 $p$ 支在固定盒，$0<\gamma\le c+p\le C$。互补场协方差除以 $e^2r$ 后按算子范数一致趋于相应回路二次型。允许任意振荡，$c$ 收敛及 $p$ 弱星收敛时也按算子范数收敛 |
+| G73 | [正背景下热源与磁通源的混合展开](work/gauge/mixed.md) | G70–G72、G48、G58、G57、G27、G30、D11 | 同 G72。纯热对数归一常数误差 $o(1)$，改权后磁通或互补物质场的对数矩误差 $o(e^2r)$，含固定阶混合导数，分别用热源 $L^\infty$ 和流源 $L^2$ 的算子范数。固定 Schwartz 旋度窗的 $2n\ge4$ 流项另有 $(e^2r)^n$ 阶回路系数 |
 
 ## D 反项与连续极限
 

@@ -63,9 +63,14 @@
 * [活动标签的有限传播](tower.md)及[真实密度的导数误差](smooth.md)允许远处移除，给出局部一阶与两站二阶误差的高次幂和距离指数界。
 * [条件标量协方差](massive.md)在实虚分量的总迹中消去角的一阶项，给[热均值与压强](asymptotic.md) $q_t\sim-e\sqrt t/(2\pi)$ 和 $P(t)\sim t^{3/2}/(6\pi)$。
 * [有质量窗口](crossover.md)在 $r\downarrow0$、$r\sqrt t\to m$ 时将共同回路强度乘 $e^{-m^2u/2}$，$u$ 为时长。[极化与磁通展开](screening.md)给全部固定阶的首个非高斯项、任意热插入及 $M/\sqrt t$ 在正半轴上的磁通谱密度极限。$\liminf \sqrt t(1-w_t)/e^2\ge 1/(24\pi)$，结合[迹上界](../convex/trace.md)及[正频率外推](../convex/residue.md)，极限为 $1/(24\pi)$。
-* [非齐次质量表](profile.md)只需重标坐标下的非负有界质量平方在局部 $L^1$ 收敛到 $v$，即可将回路强度乘 $e^{-O_v/2}$。容许紧区间内的增量变号并使总表局部到达零。
+* [非齐次质量表](profile.md)只需重标坐标下的非负有界质量平方在局部 $L^1$ 收敛到 $v$，即可将回路强度乘 $e^{-O_v/2}$。容许紧支增量变号并使总表局部到达零。
+* [低频辅助观测](auxiliary.md)给[角导数](score.md)的带权估计，按[实角坐标](observation.md)撤去观测，得到[局部试探上界](defect.md)。与[零频比较](../convex/twist.md)结合，给精确 Maxwell 留数的另一份上界。
+* [全长度首项](law.md)在 Schwartz 窗上给磁通与物质互补场的生成泛函，绝对误差 $o(\min(e^2L,e^2/\sqrt t))$。[平方可积窗](square.md)给单位球指数矩上界。[非负二次型试探](field.md)及[频带比较](band.md)将[首阶误差](operator.md)做到整个复 $L^2$ 有界球上的 $o(e^2/\sqrt t)$，包括任意固定阶导数的算子范数。两种场分别取期望。
+* [局部质量响应的迹](response.md)在任意固定频带给出积分迹范数收敛。由此[局部质量下的二点算子](absorb.md)对严格正背景上的有界紧支改动一致收敛，容许任意振荡，要求总表也有正下界。[混合源](mixed.md)给热插入与磁通插入的联合公式，热窗按有界函数范数、磁通窗按二阶范数计。另给固定光滑旋度窗全部偶累积量的首项。
 
-[固定格距的单侧联合律](../current/layer.md)与[紧角反演](../current/fiber.md)允许任意正格点电荷。连续律中，单侧真空的[三半次长波极限](../current/boost.md)具有确定的 Maxwell 方差。若[逆质量平方矩有限](../guard/normal.md)，则半次长波归一给白噪声旋度，无须额外正隙。\n\n## 高质量与固定格距的响应
+[固定格距的单侧联合律](../current/layer.md)与[紧角反演](../current/fiber.md)允许任意正格点电荷。连续律中，单侧真空的[三半次长波极限](../current/boost.md)具有确定的 Maxwell 方差。若[逆质量平方矩有限](../guard/normal.md)，则半次长波归一给白噪声旋度，无须额外正隙。
+
+## 高质量与固定格距的响应
 
 * [高质量比较](coulomb.md)定义每层横向磁通有一致正下界的阈值 $t_{{\rm C},N}$。只用未耦合标量回路可先得 $t_{{\rm C},N}\le4\kappa+O(e^2/\epsilon)$。
 * [有限程的规范自能](bridge.md)、[标记回路的占时](occupation.md)与[符号链求和](chain.md)将阈值压到 $o(e^2/\epsilon)$。更精确地，令 $g=e\sqrt\epsilon$。当总裸质量平方不小于 $-2[(8\kappa+1)G_*-\eta]g^2$，$\eta>0$ 固定，横向协方差至少为纯 Maxwell 的 $(1+C_\eta g)^{-1}$ 倍。故固定物理电荷下这整个区域去格距给纯 Maxwell 律。阈值在总裸质量中的首项与[中心反项](../diagonal/counterterm.md)相同。[零频率与全频比较](../current/zone.md)接[带孔积分](../current/patch.md)，进一步给出[有限物理质量上界](../current/floor.md)。
