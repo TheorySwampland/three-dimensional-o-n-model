@@ -26,6 +26,12 @@
 | T2 | [实际单流配对的升温连续性](work/thermal/transport.md) | S1、T1、三次合图 | 非零分离磁窗，误差含临界测试方差。在该方差有界时整段可同列取极限 |
 | B1 | [同列非高斯磁场和非零两流质量谱](work/bound/selection.md) | S1、原格谱分解、复返 | 判据 (1) 或充分条件 (4)，另选子列，不默认是 S0 的子列 |
 | B2 | [调温的二点谱、隙和小动量系数](work/bound/heating.md) | M1、S3、临界谱上界、Rayleigh 单调性 | 在 B1 列上有分离热磁见证即保留非零二点和短距幂次 |
+| G1 | [GG 面心换算、全阶界、连续守恒与旧版范围](work/gauge/source.md) | 偶环面闭性、高斯支配、反射正性 | 每层先热力学再去格距，$J=(e/2\pi)*F$，$F$ 为动能归一化 |
+| G2 | [在统一估计处一次选择反项与见证](work/gauge/family.md) | G1、固定版 UniformNGx 等中间结果 | 深 Higgs 窗，按所选反项的任意可容许层族。组合结论并非原 Lean 主声明 |
+| G3 | [时间切片、线性谱率双边界和分离四点](work/gauge/slice.md) | G2 | 有限套法向流测试，有一组截断四点严格正 |
+| L1 | [余弦 XY 的整数面模型与中性反射空间](work/lattice/cosine.md) | S3、I1 的有限边尾界，质量另用 M1 | 精确 Bessel 权，$\partial=-d^*$，保留绕数或指定自由边界 |
+| L2 | [GG 软标量的对偶自旋表示及 Coulomb 因子](work/lattice/maxwell.md) | G1 的原格定义、Poisson 求和 | 有涡线代价的 Villain 权，未等同 L1 |
+| L3 | [裸单极的近对角障碍](work/lattice/defect.md) | L2、径向矩与移弦 | 固定 $e$，$dm=q$ 的裸定义，允许乘法定标和指定范围内的接触反项 |
 
 ## 交接
 
