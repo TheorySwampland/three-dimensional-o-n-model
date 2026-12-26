@@ -116,6 +116,12 @@
 | I42 | [单圈直径的加权尾界](work/insertion/reach.md)与[磁隙内的线性长波上界](work/insertion/linear.md) | I34–I35、场端开迹和单圈计数，连续旋转另用 I40 | 临界柱界，$Rm\ge m_0>0$，自由子图或全格。文中横向二阶差分条件下，单分量对数矩在 $\lvert s\rvert\le m_0-\delta$ 至多 $Cs^2L$，三分量用 $3\lvert s\rvert\le m_0-\delta$ |
 | I43 | [有隙真空流的小剂量 Maxwell 增压](work/insertion/maxwell.md) | I42、I2、B2、I8、双定向和差核 | 同 I42，改用全方向二阶差分界。固定小剂量下对数矩减方差项为 $O(s^4/L)$。$Rm\to\mu\in(0,\infty)$ 的连续真空流首项为 $\tfrac12 s^2a_2L\int\lvert\operatorname{curl}F\rvert^2$，$a_2>0$，小偏置下有高斯涨落 |
 | I44 | [圆环单窗的高剂量尾和大荷主项](work/insertion/dilation.md) | I41、I40、I37–I39、M13、I2 | 同 I41，不要求尺度不变。$Lt\to\infty$ 即得圆环对数矩除以 $L^3$ 后的压强公式，误差 $o(t^3)$。有限缩放质量、窗支在离轴处时，负对数尾等于单窗对数矩的凸共轭加 $o(v^{3/2})$。特选平顶窗还确定同列单位环面大绕数和大荷能量主项 |
+| I45 | [有隙真空各偶阶累积量的局部展开](work/insertion/coefficient.md) | I43、I22、I40、M1，四阶严格性另用 I23 | 临界柱界，连续真空净流，$0<\mu<\infty$。每个偶阶 $n\ge2$ 的首个允许项为 $L^{3-n}a_n\int\lvert\operatorname{curl}F\rvert^n$，可按 $L^{-2}$ 展开至任意有限阶。未证更高阶首项非零 |
+| I46 | [单分量磁隙内部](work/insertion/subthreshold.md)与[任意方向的长度阶 Maxwell 主项](work/insertion/interior.md) | I35、H1、I37、I40–I43、单圈增压 | 同 I45，$\lvert s\rvert\inf_{\phi\in C_c^\infty}\lVert F+\nabla\phi\rVert_\infty<\mu$ 时，净流对数矩除以 $L$ 局部一致趋于 $\tfrac12s^2a_2\int\lvert\operatorname{curl}F\rvert^2$。未在一般向量窗的区间外证明体积增压严格正 |
+| I47 | [固定格步能带的角荷交换子](work/thermal/discrete.md)与[低能有限角旋转](work/thermal/implement.md) | T11 的一步插入、整层转移、原格谱锥与能量滤波 | $0<\beta_R\le\beta_\chi$，无柱界。对有空间余隙的定荷小盒乘子作窄能量滤波，在固定低能输入上以任意幂精度实现内区旋转。外窗可依赖预定角度段，未给酉群连续极限 |
+| I48 | [实时间磁词的强极限](work/thermal/realtime.md) | M47 的逐腿估计、磁盒和上界、整层转移与分离欧氏点词极限 | 无柱界或远端可和要求。实时间 Schwartz 涂抹的固定磁词作用于真空或固定正欧氏时间准备，在各阶能量图范数中强收敛，允许空间点随列收敛。未给任意外向量的算子收敛 |
+| I49 | [固定小剂量的全阶长波展开](work/insertion/series.md) | I45、I43、I2、单圈计数 | 同 I45，$\lvert z\rvert\le s_0$ 且 $\Re(z^2)\ge0$。充分大 $L$ 后无零点，对数矩截到第 $2m$ 阶累积量的误差为 $O_{m,F}(L^{1-2m})$，剂量上限与阶数无关 |
+| I50 | [有时间厚度的欧氏磁块与远处角荷](work/thermal/slab.md) | I47、原格频带传播、四块 Gram 矩阵 | 无柱界，真空输入与固定格步能带输出。磁块宽 $W\le S^{1/3}$，距切口为 $S$ 量级。在格步时间 $\lvert t\rvert\le cS$ 保留 $e^{WH}$ 的厚度补偿，移荷误差至多 $Ce^{-c'\sqrt S}\lVert F\rVert_\infty$ |
 
 ## A 稀疏选列
 
@@ -212,6 +218,9 @@
 | M50 | [中垂面的空间积分和磁虚频发散](work/mass/middle.md) | M48、M4、R33，逆核另用 M12、M23 | 同 M48，$0<k=(2-2\Delta)/\theta<1$。$G_t(L)\ge cL^{-2-k}(1+ML)e^{-ML}$，$L\ge1$。若 $M=M_\Phi>0$，则 $S(-(M-\delta)^2)\ge c_M\delta^{k-1}$，此界单独不保证原子 |
 | M51 | [辅助尺度与有限快度](work/thermal/rapidity.md)、[共同频率延拓](work/thermal/ray.md)、[逐对积分](work/thermal/pairing.md)及[多列磁点](work/thermal/column.md) | M47、M2、M9、M34、复快度拼接与跨组配对 | $Rm\le R^{-3\rho}$，选取 $R^{1+\rho}\le S\le R^{1+2\rho}$。多列磁词在有限快度段有逐对频率代价上界，远距分组极限在任一固定符号开参数盒内不能一致多得正指数 |
 | M52 | [全部类时窗的磁词谱权](work/thermal/timelike.md)与[零质量全锥的短支撑选择](work/thermal/shrink.md) | M51、M34、M44–M45、M19、M40 | $Rm\to0$，无柱界。正能锥每点的任意开邻域，各非零荷及中性去真空两型均可在短盒内选出。支撑半径和系数绝对和的对数至多 $C_\epsilon R^{1/2+\epsilon}$，一荷类时窗用三腿。未给固定连续磁窗的谱权 |
+| M53 | [一枚真实流的磁逼近保留原格层原子](work/mass/pinned.md) | M2、M13、M49、M4，局部输入可用 R16、R30、M41 | 临界柱界，$Rm$ 在正紧段，另加文中自由盒单键预测逼近。先在每格距送距离，$a(\beta_R)\asymp X_R/R$。磁收敛列上若 $Rm\to\mu$，则 $M_\Phi=\mu$ 且该处有原子，未证孤立 |
+| M54 | [局部向量在有界质量段的动量密度](work/mass/shell.md) | 正能质量锥、两轴外的因果条件、标准实子空间的 Borchers 关系 | $2+1$ 维有限正谱，质量正下界，允许固定空间余量。任意有界质量段乘有界 Borel 权后，空间动量密度实解析。未要求读数按 Lorentz 张量变换 |
+| M55 | [原角平面片的一荷质量壳谱权](work/mass/patch.md) | M54、M34、M2、M1、M49 的平面钉扎方法 | $Rm\to\mu>0$，无柱界。可选单位二阶范数的当温片函数，其每个有限能量谱聚点在一荷质量壳上有解析动量密度，$f(0)\ge(2\pi)^{-2}$。未要求普通单磁场在该壳有权 |
 
 ## T 温度形变
 
@@ -288,6 +297,10 @@
 | R35 | [临界余谱的高质量对数平均](work/radial/annulus.md) | R34、R30、R32–R33、R22 的谱积分、H2、T7 | 同 R34，$\sigma$ 为 $j-V$ 的质量谱。若 $\liminf_{U\to\infty}(\log U)^{-1}\int_{[1,U]}M^{-1}d\sigma=0$，则 $c(V)=1$ 且 R34 的通量为零。沿原列升温即有单位荷，无须余谱全零 |
 | R36 | [双尺度温窗](work/radial/partition.md)与[当温热标的小通量](work/radial/balance.md) | R30、T18、T7、R31 的局部改温、R18、R33 | 同 R30，每方向升温剂量趋于 $t>0$。在分离两球的磁词配对中，热磁流散度为当温热标小通量极限的 $3t$ 倍。此温度守恒等价于这些极限全零，未反推 R34 |
 | R37 | [临界余谱控制两种质量与投影取等](work/radial/residual.md) | R17、M4、M16–M17、R16，取等另用 R8、R18–R19、R35 与三次接线排除 | 同 R17，$j-V$ 的总谱重 $S<\infty$ 时对任意 $\delta>0$ 有 $\mathfrak m(t)\le M_\Phi(t)\le(1+\delta)\mathfrak m(t)+C_\delta S$。全格距共形、应力见证及匹配单环等额外条件下，另有热标或原流投影取等的充分判据 |
+| R38 | [同列点插入空间的应力能量与有限环压强](work/radial/pressure.md) | R1 的 M、标准磁应力、通量分级与自由端点方程 | $1/2<\Delta<1$，磁应力四点 $B>0$ 且临界柱界成立。排除能量 $1/2$ 的标量及能量一的自旋 $1/2$ 初级。零能量与几何场的互离核因式分解，另加带内洞的正场压强检验则只余常数 |
+| R39 | [原键流在应力伸缩下的两种能量](work/radial/extension.md) | R38、H2、R18 的点板、R33、R10 | 同 R38 的基础条件。$j=J+R$，$J=Dj/2$ 是非零维二共形极向量初级，$R$ 有零伸缩能量，两者均守恒。加 R38 的压强检验可得 $R=0$，仍未给原流磁投影取等 |
+| R40 | [由两枚几何流制备标准应力](work/radial/joint.md) | R38–R39、R19 的双腿投影、薄环计数与应力唯一性 | 磁场与 $J$ 共同生成的径向空间中 $P_{JJ}T=T$，制备保留原格一阶壳预测。$J$ 的互离四点不全是高斯配对，$R=0$ 时可直接改用原键流 |
+| R41 | [一枚热标与零伸缩能量流的混合项](work/radial/crossed.md) | R39–R40、R18、R3、H2、I9 | 同 R39 加热标共同实现及 $d_0<2$。一枚热标、一枚 $R$ 与任意互离 $\Phi,J$ 词的核为零。一次热标对几何词的投影由维数 $1<d\le d_0$ 的有限个标量初级实现，仍可有不可见部分 |
 
 ## G 规范场与响应
 
@@ -473,6 +486,10 @@
 | L56 | [细长管横向剖面](work/lattice/profile.md)与[整数磁荷的短距定位能量](work/lattice/cost.md) | L53–L55、L48、D12、G38 | 同 L55，给定趋零的半径与容差两列，在共同构造中限制时间零圆盘磁通以概率一落在 $b\pm\delta\lvert b\rvert$。固定 $b\ne0$，先缩半径再送容差，$r^2 E_b(r,\delta)\to2\pi b^2/e^2$ |
 | L57 | [时间零磁通的能量型界与最优态刚性](work/lattice/form.md) | L54、L56 的谱区间下界 | 任意有限能量向量属于每个 $H^1$ 空间窗磁通生成元的定义域，无须先识别无穷远荷。L56 的渐近最优态在每个固定缩放窗上均方趋于单位圆盘内均匀密度 $b/\pi$ 的读数 |
 | L58 | [任意平滑磁通剖面的实现与最低能量](work/lattice/recovery.md) | L53–L57 | 同 L55，固定非零整荷 $b$，实光滑紧支剖面 $u$ 可变号且 $\int u=b$。给定半径趋零列，时间零缩放磁通可逐窗均方趋于该剖面，$r^2\mathcal E\to(2c_e^2)^{-1}\int u^2$。只要求均值收敛仍有此下界 |
+| L59 | [带荷板的小场条件](work/lattice/guard.md)与[短时空间磁通脉冲](work/lattice/pulse.md) | L53–L54、D24、D12、D23、G30，所选向量另用 L55–L56、L58 | 在正端点生成的同列带荷表示，$v_t=t^{-1/2}v(\tau/t,x)$ 仅含空间分量。$t\downarrow0$ 时 $K_t(zv_t)$ 强趋于 $\exp(-z^2c_e^2\lVert v\rVert_2^2/2)I$，复参数紧集上保留各阶强导数 |
+| L60 | [时间零磁通的能量双交换子](work/lattice/commutator.md) | L59、L54、L57，无穷远荷另用 L55 | 实 $H^1$ 空间窗，Weyl 群保持能量型域，按型导数有 $[Q(f),[H,Q(g)]]=c_e^2(\nabla f,\nabla g)I$。L55 的酉乘子在能量图范数中也强收敛 |
+| L61 | [带荷空间的真实热场板](work/lattice/thermal.md)与[薄板二阶矩](work/lattice/thin.md) | L54、L59、G27、G29–G30、G34、D23 | GG 配平点，热场磁通板可取复 $L^2$ 源，实静态质量改动给强连续自伴半群。正带荷端点留固定外带，对固定光滑空间窗先取连续上极限，宽 $t$ 的热场二阶矩为 $o(t)$。未给等时热场算子 |
+| L62 | [带荷表示上的静态质量平方变化](work/lattice/potential.md) | L61、L60、L55、L54，定位另用 L56–L58 | 原配平有隙族，实 $u\in L^2(\mathbb R^2)$。同一型域上 $H(u)=H+V(u)$，$V$ 实线性且在时间零磁通酉群下不变。小扰动保留简单有隙基态，未处理空间常量耗尽 |
 
 ## P 两侧比较
 
