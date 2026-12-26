@@ -35,7 +35,7 @@
 | P4 | [全阶 Wick 误差](kelvin/tree.md)为 $O_k(R^{-2\sigma}X_R^2/R^3)$，允许分离点和重叠体窗。每条非高斯实现列上 $X_R\gtrsim R^{3/2+\sigma}$ | G1、P2 | 无 |
 | P5 | [单面](drift/image.md)及[矩形镜像](drift/box.md)计算留域普通桥和自由矩形二点的共同极限。另有[变动区域夹逼](drift/domain.md) | G1、P2 | 某固定 $\sigma>0$ 下 $R^{-\sigma}X_R^2/R^3\to0$，取分离核收敛子列 |
 | P6 | [三半以上的频率](slope.md)给每一前缀极限 $E(\lambda-3/2)_+\ge e>0$，原格历史指数超过三半的纪录有正下密度。$\lambda$ 为二进盒增量的不变条件均值 | G4、P3 | 无 |
-| P7 | [普通与二荷纪录互传](winding/record.md)。若 $\limsup\log_R Y_R>0$，有非高斯且二点局部强 $L^2$ 的同一实现列。另一[同列判据](slope.md)使用 $\lambda$ 的离散程度 | G1、P1 的历史比较、P6、[二荷判据](../large-charge/chargecriterion.md) | 两个充分条件任选一个，均未证 |
+| P7 | [普通与二荷纪录互传](winding/record.md)。若 $\limsup\log_R Y_R>0$，有非高斯且二点局部强 $L^2$ 的同一实现列。另一[同列判据](slope.md)使用 $\lambda$ 的离散程度 | G1、P1 的历史比较、P6、[二荷判据](../large-charge/chargecriterion.md) | 两个充分条件任选一个。第一项已由 P36 满足 |
 | P8 | 由 $p_+>3/2$ 直接得 F5 的严格上界，再用正规变化及 F3 得其余结论 | G6、F3、P1 | W |
 | P9 | [弱外端偶极界](virial/dipole.md)及[停后小集](virial/adaptive.md)使[非高斯与超一次全历史](virial/record.md)在同一批二进尺度有正下密度。可同时取复返场和非高斯原格单层磁迹 | G4 的长短段、[裂腿](pole/split.md) | 无。历史指数为 $1+\eta$，未达 $3/2$ |
 | P10 | [末端二荷费用](virial/charge.md)、[全历史荷比幂降](virial/slope.md)和[正密度复返](recurrent/power.md)给 P9 的正密度子集上 $R^3 K(Re_1)\gtrsim1$，故 $Y_R\gtrsim\log R$。若 P7 的同列结论失败，必有 $Y_R=R^{o(1)}$ 且 $Y_R/\log R\to\infty$ | P1、P7、P9 | 无 |
@@ -54,7 +54,7 @@
 | P23 | [逐轴加权点表](axis/weighted.md)、[一根轴上的三段成圈](drift/fiber.md)和[短段排除](drift/short.md)给任两相距至少 $R^\theta$ 的交点在两条桥上都隔了至少距离的 $3/2-\nu$ 次幂步 | P21 的一访、[二访](drift/triangle.md)、[管道高阶矩](drift/tube.md) | $Y_R=R^{o(1)}$，任意固定 $\theta,\nu>0$，除幂小质量 |
 | P24 | [完整的历史增益](virial/long.md)、[单路删除](virial/gap.md)和[相遇的局部时段](axis/local.md)给[超对数个交点](drift/many.md)。在联合纪录上 $R^3 K(Re_1)/\log R\to\infty$，全半径 $Y_R/(\log R)^2\to\infty$ | P20、P22、P23、[两侧裂腿](virial/envelope.md)、[联合纪录](virial/slope.md) | $Y_R=R^{o(1)}$。乘积界用固定段数和超一次历史 |
 | P25 | [时刻直径的稀疏叶](leaf.md)。只需对 $o(\log R)$ 个有点壳的指定表得一项幂小估计，就能排除二荷和的次幂增长 | P16、P21、P24 的长度表 | 组合选取无条件。尚缺段数增长时的统一费用 |
-| P26 | [多偶极](virial/size.md)、[变动步数](virial/length.md)及[变长乘积](virial/variable.md)先给 $Y_T\ge\exp(c(\log T)^{1/3})$，再由[开缝](drift/window.md)给[平方根对数下界](drift/root.md) $Y_T\ge\exp(c\sqrt{\log T})$ | P9、P16、P24、P25、[可变阶磁响应](drift/response.md)、[三角成圈](arm/cycle.md) | 无，所有充分大半径。P25 的统一费用已付到此精度，仍缺正上幂 |
+| P26 | [多偶极](virial/size.md)、[变动步数](virial/length.md)及[变长乘积](virial/variable.md)先给 $Y_T\ge\exp(c(\log T)^{1/3})$，再由[开缝](drift/window.md)给[平方根对数下界](drift/root.md) $Y_T\ge\exp(c\sqrt{\log T})$ | P9、P16、P24、P25、[可变阶磁响应](drift/response.md)、[三角成圈](arm/cycle.md) | 无，所有充分大半径。P25 的统一费用已付到此精度，正幂见 P36 |
 | P27 | [任意时间矩形](drift/patch.md)、[局部有序交点](drift/order.md)、[近宏观平移](drift/carry.md)、[交替相遇](drift/alternating.md)。在联合纪录上，全部 $\lvert w\rvert\le R^{1-\theta}$ 的平移同时有超对数个交点的质量至少为四阶亏损减幂小量 | P21、P23、P24、[局部长度表](axis/gap.md) | $Y_R=R^{o(1)}$，任意固定 $\theta>0$ |
 | P28 | [径向阶乘](virial/radial.md)、[两路位置和](virial/position.md)、[实际停留切口](virial/clock.md)消去稀疏壳条件下的排列和度数损失 | P25、P26、[实际时间](../non-gaussianity/interior/damping.md) | 接续 P26，仍有各个标记的振幅损失 |
 | P29 | [固定标记密度](virial/density.md)、[有效半径](virial/effective.md)与[任意半径的变长荷表](virial/general.md)。每个增长段上负二荷数有固定上界时，去掉 P28 的合格半径限制 | P28、[四腿信号](virial/signal.md) | 按该页的径向间隔和标记数。尚未去层内限制 |
@@ -64,8 +64,12 @@
 | P33 | [指定环带交点](axis/annulus.md)。两条独立普通桥或无限臂在 $Q_R\setminus Q_m$ 至少 $c\log(R/m)$ 个交点，例外概率至多 $C(m/R)^\eta$ | [内部标记](axis/marked.md) | $R$ 取正下密度集，起点相距至多 $m$ |
 | P34 | [根闭迹中途停止](arm/free.md)给任意充分稀疏的预选二进半径表上的标记普通桥占据指数下尾 | [任意选层](arm/arbitrary.md)、[弱腿传递](arm/inherit.md) | W，指定起图完整邻域及两条弱腿初值。无需 H |
 | P35 | [联合纪录下尾](arm/joint.md)在正下密度的二进尺度中允许预选任意充分稀疏子表，保留 P34 的指数下尾 | [随机留锥](drift/aperture.md)、[根内暂停](arm/pause.md)、[行和串接](arm/stitch.md) | 无 W 或 H。测量位置和起图按该文所列 |
+| P36 | [任意选层的相遇费用](endpoint/cost.md)、[母尺度](arm/ledger.md)、[整团首段](endpoint/power.md)给正下密度的二进半径上 $R^3 b_R^2\ge R^\eta$，且全部充分大半径上 $Y_R\ge R^\nu$，$\eta,\nu>0$ | P35、[两档迟返](endpoint/pairing.md)、[打包](endpoint/sequence.md)、[反向配偶](virial/couple.md) | 无。故 P7 的第一项成立 |
+| P37 | [长区间的增量](endpoint/increment.md)。对预选指标占比至少 $\gamma>0$ 的任意区段，相遇费用的负对数至少线性增加，允许固定加性误差 | P36 的选层与母尺度、[单侧时间](endpoint/clock.md) | 无。由费用转回壳比需左端为保留指标 |
+| P38 | [固定普通桥切口的停后小集与短偶极](arm/sparse.md)。从到达时停止到标记的规范占时受所选体积分数的正幂控制，原两端允许重合 | [近距表](axis/cell.md)、[保留配偶](pressure/mass.md) | $X_l/X_R\lesssim(l/R)^{1+\alpha}$，$0<\alpha<1$。停止不读切口 |
+| P39 | [任意整数荷的穿面净流](kelvin/plane.md)。源与反源可逐样本耦合，穿面平均净流的绝对值之和至多为源总变差的一半 | [双角穿缝展开](kelvin/seam.md) | 零场铁磁镜像有限图，无固定点，仅镜点之间有跨边 |
 
-P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正密度集合未必相交，不能据此删掉 P7 的条件。
+P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正密度集合未必相交，P7 第一项由下述 P36 独立得到。
 
 ## 真二荷与二团融合
 
@@ -116,6 +120,11 @@ P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正�
 | D41 | [两硬壳的传递](wire.md)及[一维近似](fused.md)。每个非零荷的任意有界 $Q_r$ 读数有唯一的中心谐波系数，尺度 $n$ 的相对预测余量有任意小于本荷底隙的正幂降 | D40、[小接线](smoothing/pin.md)、[壳预测尾](screen/low.md) | W、C、H、单盒 (P) |
 | D42 | [真角律的全变差展开](record.md)。各固定非零荷在多盒上按中心核乘局部系数测度分解。两盒的完整律去独立项后以一荷及其共轭为首项，其余有统一相对幂降 | D41、[中性底界](endpoint/parity.md)、[任意低次插入](stress/polar.md)、[六面传递](screen/crossbox.md) | 同 D41。盒半径可各自变化 |
 | D43 | [标记相遇](endpoint/coincidence.md)。仅 W 即得 $1<2\Delta<D_2<3/2$。D13 只余局部平方，二点碰撞带可取任意小于 $3-2D_2$ 的正幂降 | D10、P34、[首达前占据](endpoint/arrival.md)、[相遇集打包](endpoint/packing.md)、[首段内的相遇团](endpoint/chronology.md)、[配偶标记](virial/couple.md) | W。无需 C、H、$B>0$ 或匹配检验 |
+| D44 | [同列联合重构](companion.md)。正下密度二进纪录同时给非高斯磁场、真二荷与每个固定半周偶局部读数的欧氏联合聚点、全矩及共同 Wightman 重构。磁二点局部强 $L^2$ 收敛，可取双向复返 | G1、P7、P36、D14、[局部指数矩](channel/double.md) | 无。普通、二荷盒和的同列向内幂为 $(3+\epsilon)/2,\epsilon$ |
+| D45 | [中介比较](drift/mediator.md)与[局部二次恢复](drift/visible.md)给[同一磁场律上的唯一性](drift/intrinsic.md)。两份相同磁场律共用一组局部二次读数恢复真二荷 | D2、D44 的紧性、P7 的双向传递 | 两列都满足 $a_l/a_R+b_l/b_R\lesssim(R/l)^p$，$1<p<3/2$，两场按轴定标。无需复返。没有判定磁场律唯一 |
+| D46 | [不需流的中性偶严格隙](pole/anisotropy.md)、[荷一第二能级](pole/translation.md) | D6、D10、D16、D38 的双副本比较、D43 | W、C，磁径向有界能带有限维 |
+| D47 | [两端中性角](thermal.md)。任意两枚固定半径、单位有界的内部 $O(2)$ 不变读数，平移到距离 $n$ 的协方差一致为 $o(b_n^2)$，体积和的方差为 $o(n^3Y_n)$ | D43、D44 的局部矩界、D46、[固定词定标](pole/fixed.md)、[半周商](channel/quadrupole.md) | 同 D46。不使用磁恢复或应力，尚无严格幂增益 |
+| D48 | [偶部与反交换转移](pole/rates.md)给[荷一严格余项](pole/angle.md)。每色奇磁词去掉一腿后衰减指数严格高于 $D_2-\Delta$ | D43、D15 的行列式、[可见磁混合](entropy/density.md) | W 及好柱尺度正上密度。无需 C |
 
 D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。D4 的双边常数经 D5、D7 提升为唯一的融合系数，D10 将其与单格真二荷的放大极限识别。
 
@@ -201,6 +210,7 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | L25 | [高频磁包](surface/ballistic.md)与[光锥边缘](surface/half-wave.md)。在固定能动量差轮廓下，局部能量动量在单磁腿空间按半波传播读出，误差控制全部输出 | L24、[物理带](energy/bandwidth.md) | H 及幂律磁二点和相应局域磁代数，先送格距再升频，尚未给低能局部应力 |
 | L26 | [全部四磁点](kelvin/magnetic.md)固定分离比下的格点正交旋转误差 $O(R^{-7/2-\delta})$，任意阶位置导数再降同阶 | G3、L20、[复角换序](kelvin/splice.md)、[多端](kelvin/fan.md) | 无。取快速下降实插值 |
 | L27 | [带形截断](kelvin/line.md)与[八阶磁旋转](kelvin/eight.md)给固定形状四、六、八点按盒单位的相对旋转误差 $O(R^{-1-\delta})$、$O(R^{-1/2-\delta})$、$O(R^{-\delta})$ | L26、[低能谱锥](modular/vector.md) | 无。相对量用 $a_R^{k/2}$ 作分母 |
+| L28 | [单层旋转的能量律](mirror/jumps.md)。真层上的光滑转角在固定低能带内有同一格步能量律，时间间隔可至格步数的小正幂 | G3、[水平相位](mirror/wafer.md)、[能量律](mirror/levy.md) | 无 |
 
 ## 从删边到应力和 Ward 恒等式
 

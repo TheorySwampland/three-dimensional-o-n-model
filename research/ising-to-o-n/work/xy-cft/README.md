@@ -4,7 +4,11 @@
 
 固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**全格距唯一性、无条件共形和无条件应力构造仍待证明。**
 
-**无条件的原格估计。** 由[有号源最佳分区](kelvin/bond.md)、[有孔图浅层表](axis/hole.md)和[外壳界](axis/mask.md)，对普通二点盒和的[倒数求和](growth.md)得到全部半径 $X_R\gtrsim R^{3/2+\tau}$，某个 $\tau>0$。[逐点严格下界](axis/strict.md)还给 $G(x)\gtrsim(1+|x|)^{-3/2+\delta}$，$\delta>0$。关键输入是[真二荷幂降](drift/power.md)和[全方向三点](drift/cone.md)。[超一次的全历史](virial/record.md)已能与非高斯、原格单层磁迹同时选取。三半以上仍须[同列选择](slope.md)，已有[高斯聚点处的亏损尺度比较](recurrent/chain.md)。[相遇时序选段](leaf.md)和[变长标记](virial/variable.md)已使[二荷和](drift/root.md)在所有大半径满足 $Y_R\ge\exp(c\sqrt{\log R})$，仍缺正上幂。另见[全反射空间的低能谱锥](modular/vector.md)。
+**主问题。** 在同一自由态上证明非零全格距弱极限 W，并证明其分离磁核共形。W 已蕴含[任意确定性正单位下的非零子列分类](normalization.md)，见[形式化的全列推论](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Result.lean#L24)。[局域首零点收敛](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Result.lean#L19)和[两个独立格距的单侧反演比较](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Ball/Result.lean#L50)分别给出判据，尚缺原格比较。另一条路线是沿 [Ising II 的平面选择](../ising-ii/README.md)找伸缩不变律，再用[局部观测](entropy/README.md)和[极限律的孤立性](isolation/README.md)。
+
+**无条件的原格估计。** 由[有号源最佳分区](kelvin/bond.md)、[有孔图浅层表](axis/hole.md)和[外壳界](axis/mask.md)，对普通二点盒和的[倒数求和](growth.md)得到全部半径 $X_R\gtrsim R^{3/2+\tau}$，某个 $\tau>0$。[逐点严格下界](axis/strict.md)还给 $G(x)\gtrsim(1+|x|)^{-3/2+\delta}$，$\delta>0$。关键输入是[真二荷幂降](drift/power.md)和[全方向三点](drift/cone.md)。[相遇费用与迟返](endpoint/power.md)给所有大半径 $Y_R\ge R^\nu$，某个 $\nu>0$。[区间增量](endpoint/increment.md)适用于预选半径占正比例的区段。尚未得出任意长区段上的相对增长。另见[高斯聚点处的亏损尺度比较](recurrent/chain.md)和[全反射空间的低能谱锥](modular/vector.md)。
+
+**同一列的磁场。** 在一批正下密度的二进指标上，[联合重构](companion.md)同时取得非高斯磁场、真二荷和固定半周偶局部读数，普通二点局部强 $L^2$ 收敛，普通盒和对全部较小半径的相对增长幂严格超过三半。还可取双向复返。按该文的历史界，[真二荷由磁场律唯一决定](drift/intrinsic.md)，不须复返。这里仍可能有不同的磁场律。固定普通桥切口的[停后小集估计](arm/sparse.md)只用超一次普通历史。
 
 **从单盒接到应力。** 已有非零全格距极限时，[标准柱曲率界](../os/vector/twist.md)与[单盒磁恢复 (P)](entropy/grid.md)给[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。此时共形只缺一枚迹二点为零。若成立，自动有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
 
