@@ -5,7 +5,7 @@
 ## 零场与增长
 
 * [块二次倾斜](block.md)证明对每个固定有限 $N\ge3$，$\neg\mathrm W$ 等价于块二次倾斜在临界剂量的方差放大倍数有有限下极限。条件高斯自由场定理的 $L^{-5}$ 方差正极限前提在指定态不成立。[相对平坦的磁谱](../newton/slice.md)给出用自身方差时一种高斯子列的充分条件。
-* [共同小胞](../returnpath/cell.md)和[最长的游程](../returnpath/growth.md)给全部固定有限 $N\ge3$ 的 $x\ge1+e$，$e>0$ 为绝对常数。对 $N=3,4$，[保留两外臂](../splice/excursion.md)给 $x>1+13/2000$。均不假设 W。尚未从普通盒和得到可积二荷纪录。
+* [共同小胞](../returnpath/cell.md)和[最长的游程](../returnpath/growth.md)给全部固定有限 $N\ge3$ 的 $x\ge1+e$，$e>0$ 为绝对常数。对 $N=3,4$，[保留两外臂](../splice/excursion.md)给 $x>1+13/2000$，[共同余表](../splice/common.md)将其提高到 $x>1+9/500$。均不假设 W。尚未从普通盒和得到可积二荷纪录。
 * [首达点前方](../continuation/first.md)已将 W 下的归一近场上界压至 $O(r/\sqrt{\Phi(r)})$，同时给出连续换时反例。[真实前缀和面终点](../overlap/prefix.md)在 $\rho<2$ 时保留首达入步，给出联合密度比较。[面终点的幂尾](../overlap/face.md)改用独立面积作参照。尚无匹配的近场下界。
 
 ## 余图与压力
