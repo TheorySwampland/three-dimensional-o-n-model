@@ -130,6 +130,7 @@
 | B84 | B34、[相图组的高点截断](../../../phase-diagram/work/fieldpower/cut.md)、[磁化比的分部](../../../phase-diagram/work/percolation/picone.md) | [旋转流的分列截断](fock/column.md)在取正部后保留凸性余项，用负项支付发出端切幅，给接收点的一次微分估计。低响应一端的剩余通量待控 |
 | B85 | [开链染色](traceaxis/color.md)、[二次场的角比较](traceaxis/field.md) | [四分量两种分面](frame/sectorpair.md)把单色偶矩在相反平面势下的偶部变化量控制为剂量平方乘开链二访矩，奇部有精确一阶项 |
 | B86 | B67、B85、[短表](../../../phase-diagram/work/targetclock/chart.md)、[实际时间分格](../../../phase-diagram/work/targetclock/reserve.md)、[两根远腿](../../../phase-diagram/work/targetclock/distant.md) | [站点势窗口](frame/sector.md)在四分量给两平面的真实小剂量 Taylor 余项。远盒宽度 $r$ 上给 $t/m_r$ 的相反势时，磁二点相对响应除以 $t$ 与 $b_R^2/(b_s b_r)$ 可比，不用 W |
+| B87 | B85、B86 的本地短表、[站点分格](../../../phase-diagram/work/targetclock/reserve.md) | [二荷偶部](frame/even.md)在四分量和势远离两端时有一致的二次误差。用一条带奇数枚标记的闭迹支付异势平面里同号腿互接的开销。奇部的一访仍是正剂量的平均 |
 
 ## 桥、圈和磁链
 
