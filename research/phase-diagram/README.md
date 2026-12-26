@@ -7,7 +7,9 @@
 
 ## 磁化率与有序
 
-**零场记录与真实换温。** [真键合并](work/doubling/carry.md)和[多份独立读数](work/doubling/power.md)给高阶同号荷的全格高斯尾。由此在 $m_*=0$，只看[一张平方表](work/doubling/screen.md)就能把任意加权星能量估计到高斯误差。[改动冻结核](work/doubling/tilt.md)的双向熵代价为温差平方阶。真实场路可用[固定根的转动](work/dilation/anchor.md)和[单轴正权](work/doubling/calibrate.md)分开局部响应与记录漂移。
+**弱场下界的等号情形。** [指定跨线](work/fieldpower/coefficient.md)能保留真实横向荷矩。[同时读出桥的两端](work/fieldpower/scale.md)后，若 $N\ge3$ 且 $M(h)\asymp h^{5/11}$ 沿小场列出现，则在同阶场强、半径 $R\asymp h^{-16/33}$ 上，正比例位移的横向 $k$ 荷与 $R^{-15k/8}$ 同阶，$k=1,2,3$。$N=3,4$ 还可回到零场。
+
+**零场记录与真实换温。** [真键合并](work/doubling/carry.md)和[多份独立读数](work/doubling/power.md)给高阶同号荷的全格高斯尾。由此在 $m_*=0$，只看[一张平方表](work/doubling/screen.md)就能把任意加权星能量估计到高斯误差。[改动冻结核](work/doubling/tilt.md)的双向熵代价为温差平方阶。[条件圆周](work/percolation/exponential.md)的有限图版本允许同向场，在原温无磁化发散点给出[固定倍数盒的弱侧短连接](work/percolation/bridge.md)。真实场路可用[固定根的转动](work/dilation/anchor.md)和[单轴正权](work/doubling/calibrate.md)分开局部响应与记录漂移。
 
 **全分量的温度界。** [双窗同号亏损](work/doubling/twin.md)控制一条真实边的点积响应，容许有符号的测试。[零场导数](work/doubling/inverse.md)有三点乘积的平方根界。对 $N\ge3$，[正场逐键式](work/doubling/ward.md)将中心化响应限制在纵横核的平方差内。此前的全分量一次倒数 Lipschitz 推论计算有误，已经撤回。尚缺足够的单侧符号。
 
