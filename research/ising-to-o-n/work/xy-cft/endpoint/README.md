@@ -4,6 +4,7 @@
 
 ## 主结论与短路线
 
+* [实走跳跃的两面偏移](ray.md)用[给定首越以前资料的下一可见位置](flight.md)及[单次跳跃紧集律](../../non-gaussianity/passage/shape.md)。在[平方倒数高斯备选](flat.md)中，普通桥一次跳跃的实走紧集不是直段，若终点在某一坐标上是严格唯一最高点，在该处也不能有以该坐标为参数、带正 Hölder 余量的线性近似。另有条件相对熵上界。依赖[时钟](closure.md)、[停后小集](localarm.md)、[有序二访](../../non-gaussianity/process/pair.md)与[短桥同步](../../non-gaussianity/passage/instant.md)。
 * [超过指数二的时间矩](occupation.md)由[分离标记的角扇区](angular.md)、[真实时间分格](../../non-gaussianity/branch/chain.md)和[正截断](truncate.md)，在磁高斯子列及指数 $2<\rho<5/2$ 的单个二荷近纪录上，给出分离链和占据矩确定性。有限阶截断可到 $(k+1)(\rho-2)<1$，此处还没有识别实际时钟。
 * **[未删图普通桥的快速贯穿](screen.md)**。若普通历史没有超一次增长，则真实普通桥在厚度 $s\to\infty$ 的必经层上有 $T(S_s)/\Gamma_s\to0$ 依概率。先用[未删图的二择](flat.md)，再于平方倒数高斯备选中用[低阶共同推进](angular.md)、[实际时间矩的正谱截断](truncate.md)和[一次加腿](closure.md)，得到实际桥时钟的预解式。此时跨层时间末尾有 $1/\log(R/s)$ 的概率达到 $\Gamma_s\log(R/s)$ 量级。一致正概率的反向估计仍开。
 * **[单臂一访和磁盒平方的严格相对幂](quotient.md)**。大端 $g_R\gtrsim a_R$ 即有 $a_R^2/P_R\lesssim(s/R)^\eta a_s^2/P_s$，$P$ 为普通无限臂一访。由[单臂两种比较](../../non-gaussianity/ratio/arm.md)、[磁二点的质量谱](../../non-gaussianity/spectrum/rank.md)及[牛顿核四点检验](../../continuity/free.md)排除两项同时接近等号。[本地腿和停后小集](localarm.md)把弱外端及固定两端的体积控制推进至单个指数 $2+\delta$ 的二荷近纪录，无须普通超一次增长或 Wick 假设。
