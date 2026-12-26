@@ -457,6 +457,8 @@
 | M143 | [磁通窗穿过多个单极](work/mass/endpoint-charge.md) | M139、M133、M137、L93、I1、I3 | 取 M139 任一匹配输入及 M133 的跨尺度单位荷二、四点上界，无需终端二点下界。磁通测试可穿过任意有限组互离单位点荷，$D<3/4$ 时当尺度单窗方差界、$D<1$ 时各子尺度单窗方差界均足以传递特征函数。有限 $D$ 下逐窗各子尺度全部矩界还给极限前流矩收敛 |
 | M144 | [有序质量的奇点对 Gram 界](work/mass/odd-charge.md)及[同号磁对温差的体积幂](work/mass/pair-dose.md) | L82、L87、L89、L93、L126、G31、R72、M143、R1、R15、I1、T3、T7、T12 | GG 同一紧段内的有序质量，带一对端点的交叉加权磁通一阶差，经位置积分后模平方至多为真空方差差乘纯四点温差的正半定型。另在 XY 共形磁子列及 R15 有界升温输入下，先连续再缩窗，指定互离小盒上的和差四点交叉差的绝对积分为 $O(\delta^{-K}s^p)$，$1<p<\min(2\gamma,3-d_0)$，$\delta$ 为盒距 |
 | M145 | [逐点转角的整数涡旋线](work/guard/vortex.md) | M131、M141–M142、XY 角相位比较与竖直线估计 | 同 M142 的临界柱界、盒和增长及长度条件，横宽 $8L+1$ 的自由柱，齐次纵场按固定整数绕数逐点转角，涡核缩至单格。对任意 $n\ge L$，$\log(Z_+/Z_\phi)/n=\pi\rho(h)\sum_{ij}q_iq_j\log(L/d_{ij})+o(\rho(h)\log(L/s))$，允许中心移动、重合。未及未平滑管的实化学势或方差 |
+| M146 | [任意正场中平滑净流的四阶余项](work/guard/spray.md)及[齐次扭角与化学势的三次余项](work/guard/cubic.md) | M140、M135、M131、XY 柱曲率、逐路平滑积分及齐次流谱界 | 临界自由 XY 标准柱界。有限子图边强度至多 $\beta_\chi$、任意非负纵场，对半径 $R$ 的指定平滑测试有 $0\le P_h(tA)-t^2V_h(A)/2\le C_T t^4$，$\lvert t\rvert\le T$，远距 $cR$ 外再加正场使方差至多增加 $C_c$。齐次纵场的实扭角代价和实净流增压每站分别从下、上逼近 $\rho(h)\lvert v\rvert^2/2$，误差 $O(\lvert v\rvert^3)$ 对场强及方向一致 |
+| M147 | [只用实际刚度的局部压强](work/guard/breeze.md)及[任意纵横比的整数涡旋线](work/guard/line.md) | M146、M141–M142、M145、M131、XY 齐次流谱和四阶累积量 | 同 M146。$L\rho(h)\to\infty$、$a=o(\rho(h))$，紧支 Lipschitz 窗 $aF$ 及有正上下界的 Lipschitz 场剖面 $hb$，$P,D,V/2$ 同为 $\tfrac12a^2 L^3\int\rho(hb)\lvert F\rvert^2+o(a^2 L^3\rho(h))$。另在 $1\le s\le L\le n$、$0\le h\le C_0H_s$ 时，M145 单格面整数涡旋的每步角代价余项为 $O(1/s)$，无需盒和增长。平滑管三种读数均有该精度 |
 
 ## T 温度形变
 
