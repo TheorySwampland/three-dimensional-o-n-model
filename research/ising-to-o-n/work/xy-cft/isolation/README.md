@@ -13,6 +13,11 @@
 * [双图观测](../exit/globe.md)避免单侧起始。对[匹配路径](../exit/stokes.md)，[整体伸缩消元](terminal.md)控制欧氏终面。[球面绕数与平移锥](cone.md)给另外两种分解。[一阶换根](cartan.md)延至[三阶形式](moment.md)，由[极矢量接触估计](vector.md)压低平坦内区的全部锥项，反演格中间宽度的有向立体角归到[一阶伸缩积分](scale.md)。
 * 共形之前，[三阶纯迹的盒边界公式](boundary.md)把局部原函数问题压到薄面、棱、角上的移动远面梯度差。这项真实样本比较尚未从完整环屏蔽取得。
 
+## 不用柱曲率的报告估计
+
+* 对 $1<q=2\Delta<3/2$，[类空交换与等时消矩](spacelike.md)一次控制任意多枚有界孤立窗。结合[先截裁再取差](../concentration/trim.md)，[连续切向小波](frame.md)或[二进平面分解](../concentration/dyadic.md)给任意立方体完整白噪声报告的单位体积熵上界。无需反演、连续场 Markov 性或柱曲率。
+* [单批额外平面](holder.md)给整空间点预测的均方 Hölder 界和高频壳质量。用[多份后验抽样](../concentration/sample.md)及[相邻层重构](../concentration/reconstruct.md)已可取四阶。另有[法向有限差](normal.md)在全三维格上的有号次高斯估计。
+
 ## 真实报告的局部原函数
 
 * [共形前的判据](conformal.md)在标度协变场上用普通胞的四级原函数、保留一枚外圈形式，换得磁场的特殊共形恒等式。所需匹配梯度可从原格[双切自由环](../smoothing/report.md)检验，另需标准柱曲率。共形后与[两场比较](../exit/assemble.md)接合。
@@ -20,6 +25,6 @@
 * $1<2\Delta<3/2$ 时，[单位体积熵](volume.md)、[内球两次加噪声](localmean.md)、[坏集迭代](iterate.md)给实际全报告下点预测的任意固定阶矩和 Hölder 界。共形场上用径向反射，[共形前](before.md)用标准柱曲率。在此基础上，[完整白噪声](white.md)的原函数不付环境维数，[高频似然截断](project.md)把它压回事先选的有限表。
 * [逐级增广](extend.md)把人工交叠上的条件减至单场完整白噪声的创新导数尾。共形前取平坦径向强度，共形后只在[完整球面](sphere.md)上检验。双侧比较时两份辅助报告各自选取。尚缺创新导数尾及原始格表的匹配屏蔽。
 * [混合后验矩与精度微分](block.md)、[高频逐槽小量](hermite.md)把完整球面的[协方差空间加权矩](flat.md)归到[单一有限格宽](grid.md)的平坦匹配环。此处得任意固定阶，尚不足以直接控制长时间乘积。
-* 有限表可改用[分块创新同伦](sequence.md)和[随机排列](order.md)。[贴边真外部的平方指数](whitney.md)使[有限秩分层报告](packet.md)的各个混合进度对角费用都有可加指数界。[分片嵌入](carry.md)准确保留全部原标签。除原始预测条件外，尚缺归一协方差沿每级不重复到达位置的空间乘积界。
+* 有限表可改用[分块创新同伦](sequence.md)和[随机排列](order.md)。[贴边真外部的平方指数](whitney.md)使[有限秩分层报告](packet.md)的各个混合进度对角费用都有可加指数界。[分片嵌入](carry.md)准确保留全部原标签。除原始预测条件外，尚缺归一协方差沿每级不重复到达位置的空间乘积界，见[最小树选环](../risk/forest.md)及[短阶段](../exit/phase.md)。
 
 与 [Huang 更正版第 40–43 章](https://hexagonmath.org/2612.02399v2)和 [Ising II 的局部选择](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/tree/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Selection)的对应，在于先分类双向差商，再把长度估计局限在一个等式场附近。这里的降维不使用全空间可逆的尺度步。格点尚需导出双向递推、紧性和变分分类，尤其要识别哪些余核系数或单步能量可以由连续角的正性控制。
