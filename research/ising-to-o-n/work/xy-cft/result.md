@@ -315,3 +315,18 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X36 | [确定频带表](hodge/fixed.md)与[每格一位](hodge/bit.md)的确定试验。非共形时，任意大盒的[三到四次交错差矩阵](hodge/cube.md)的非零最小奇异值比每个负幂小。[少看三位的后验方差](hodge/posterior.md)沿翻号积分必快于对数增长 | X17、[三扇区](separated/sensor-cycle.md) | W、H、单盒 (P)。表的设计与幂次无关，先送原格距。缺反向界 |
 | X37 | [每点一枚弱信号](witten/thin.md)及[扩大表](witten/pack.md)，可在[真读数的整球](witten/tube.md)取微分上确界。逆向凸输运只检验[四坐标改值](witten/four.md) | X17、[四阶主子式](witten/minor.md) | X16 的前提。实际改值后是否仍避开低概率开集待证 |
 | X38 | [单位方圈旋度](stress/curl.md)在正下密度的二幂有六次下界。[方形两种对角差](stress/square.md)给分离四点共形升至全阶的原格检验 | X15、[短时磁对](stress/trigger.md) | 单位方圈下界不要求共形。升阶用纯幂二点、$1<q<2$ 和四点共形，跨宽度比较仍开 |
+| X39 | [独立换块](entropy/switch.md)允许任意字母表。[只读每块磁窗的方向](entropy/compass.md)时，单份自由盒的匹配门槛能在精度之前选定 | X33、[整圈转动](locality/orbit.md) | H，伸缩协变列，无接触且 $1<q<2$。未证实际门槛 |
+| X40 | [中间壳的有界读数](witten/proxy.md)给[从远到近揭示](witten/reveal.md)的多点预测界。取样间距 $M$，窗宽 $\sqrt M$，强度 $a$，各端可取互离半径，至自然半径 $(M^{3-\kappa}/a^2)^{1/(3-2\kappa)}$ 的小常数倍 | [可见场](smoothing/visible.md)、[预测谱](witten/proxy.md) | W、H，$1/2<\kappa<\Delta$，固定端数和矩阶。任意确定子表，不用单盒恢复。超过自然半径的衰减仍缺 |
+| X41 | [近对收缩](winding/contraction.md)、[真方差](winding/pair.md)给[单盒全边界二次词](winding/boundary.md)和[任意两点偶函数之和](winding/even.md)到真半空间的预测迹及磁恢复 | X24、[条件磁矩](winding/moment.md)、[局部测试](winding/bath.md) | W、H。未覆盖随格距增加次数的一般真边界读数 |
+| X42 | 非共形时，[确定光滑表](kelvin/bilateral.md)的真实重合至多 $2\exp(-c/s)$，进一步加噪后的表有同阶双向估计 | X22、[共同势](kelvin/common.md) | 无接触伸缩律，$1<q<2$。下界只适用于降级表 |
+| X43 | [第二区块行](coboundary/matrix.md)在纪录中断时有任意多对非零谱量。[一格反演的有号累加](coboundary/chord.md)把选择和共形联系到实际长区间的秩 | X18–X21、[一格倒像](coboundary/grain.md)、[矩阵](coboundary/spectrum.md) | 纪录检验有候选维数范围。未证秩上界 |
+| X44 | [两侧分别中心化](coboundary/paired.md)后，[共同平移差](coboundary/offset.md)按迹范数归到两端真过去的预测核，误差与区间长度无关 | X43、[平移交换子](../ising-ii/mesh.md) | 无需纪录、W 或 H。共同平移不变的部分仍须控制 |
+| X45 | [平滑位置报告](isolation/position.md)与[同宽比较](isolation/integral.md)把[任意秩的选择](isolation/rank.md)降到等式场各自的一列[普通匹配](isolation/single.md)和极限场上的原函数 | X34、[维三共振](isolation/countable.md) | 角势输入、三点识别、匹配及极限场上的谱隙仍是条件 |
+| X46 | [圆周扫掠](modular/anchor.md)按实际压强给[固定开角上界](modular/top.md)。[单臂矩阵](modular/matrix.md)及[直臂接触](modular/contact.md)把保留项下界接到连续磁测试 | X8、X26、[强实现](action/compact.md) | 上界无需磁识别。下界保留实现列及磁代数条件，尚缺与真条带率的比较 |
+| X47 | [整数角动量记录](action/flow.md)的换向给两片总变差界，[反复换向](action/iterate.md)给互信息上界。[分段四孔权](action/duo.md)控制任意远测量后分离磁腿的平方均值 | X27、[错层取样](action/moving.md) | 实际测量，互信息的对数估计有小量前提 |
+| X48 | [原格预解式](arm/resolvent.md)经[复相位](arm/phase.md)、[横距矩](arm/between.md)给[未滤波的实时间比较](arm/time.md) | X28、[单角比](arm/ratio.md)、[横键](arm/horizontal.md) | 固定原格带。整体低能臂的比较仍缺 |
+| X49 | [两种穿层时间](endpoint/plate.md)和[长区间](endpoint/flat.md)刻画指数二附近的历史。[一访商](endpoint/quotient.md)控制[指定外半径的臂](endpoint/localarm.md)。[首次入盒](row/entry.md)后，[放回实桥](row/join.md)的[开边增量](row/edge.md)可由同号远腿控制 | [原格命中](endpoint/power.md)、[删时](row/loss.md) | 首入用普通超一次历史，增量在命中的长段。任意相对尺度上的增长仍缺 |
+| X50 | [保留背景删一枚圈](current/background.md)给有向秩一损失及四点亏损控制，[多枚同向偶极](zero/ordered.md)给小亏损时全程上升的上界。[行停止](current/flow.md)在小亏损时给预解式比较 | X30–X32、[有向核](current/frequency.md) | 有限图，保留整数背景。未控原图中删圈的越界 |
+| X51 | 在[直线两端](separated/sensor-line.md)比较三扇区，接合时只用三根速度。逆向输运的改值只需考察[局部凸包](witten/hull.md)及[一次平移](witten/jump.md) | X35–X37、[改值](witten/fiber.md)、[球平均](witten/average.md) | W、H、单盒 (P)。仍缺接合路径或改值后的下界 |
+| X52 | 一侧各分量跨到分隔集的耦合各为秩一时，[正补偿](saddle/branch.md)在分隔集上同时上下比较任意非负远源，并给正二次响应 | [二元铅笔](../large-charge/obstacleloss.md) | 有限图。另一侧任意，一般分隔集尚缺 |
+| X53 | [一次方形接线](stress/incidence.md)的两种对角位置读数有[原格比较](stress/balance.md)，另有[双极限中的位置相关](stress/angle.md) | X38、[两层剪切](stress/shear.md) | 双极限采用文中非高斯四点假设。未证四点共形 |

@@ -14,10 +14,12 @@
 
 ## 从原格比较接两项目标
 
-[比较及依赖 X1–X38](result.md#磁场唯一性与共形性的原格比较)把已取得的估计与条件检验分开。
+[比较及依赖 X1–X53](result.md#磁场唯一性与共形性的原格比较)把已取得的估计与条件检验分开。
+
+* **从 W 推共形。** [严格维数和碰撞](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Collision/Result.lean#L18)已从 W 给出伸缩律及 $1/2<\Delta<3/4$。沿 [Ising 的条件证明](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)，先在一层内用[命中转体积](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/Erasure/Contact.lean#L38)和噪声平均取得[严格负幂](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/ExternalField/BandPower.lean#L28)，再逐层放大，才能把特殊共形响应局域化。XY 尚缺相应的屏蔽估计。[有号背景](../ising-ii/background.md)阻止直接套用逐背景比较。另有 [H 下的镜奇估计](smoothing/visible.md)、[单盒方向试验](entropy/compass.md)和[自然半径内的后验预测](witten/reveal.md)。H 也仍待证明。
 
 * [确定真号表](coboundary/grid.md)在每个体积约为 $X_R$ 的胞内读两位。按事先选定的位置，双镜整移和三次抽腿使体积特征函数及固定阶导数的误差至多 $C R^{-1/6}$。[单步反演响应](coboundary/summation.md)趋零就给各聚点共形，二进可和再给全格距唯一和竞争单位分类。另可只在[普通增长纪录](coboundary/record.md)上作[一格移动](coboundary/motion.md)。尚缺实际响应的消失和可和性。
-* 对[自由相对单位的两张原格](kelvin/blind.md)，若没有 W，[真实磁报告的重合](kelvin/superlinear.md)会在一批格距对上按严格超一次的指数下降。已有伸缩协变场时，非共形会导致[只损二重对数的重合上界](kelvin/rough.md)。仍缺排除这种下降的原格下界。
+* 对[自由相对单位的两张原格](kelvin/blind.md)，若没有 W，[真实磁报告的重合](kelvin/superlinear.md)会在一批格距对上按严格超一次的指数下降。已有严格维数的伸缩协变场时，非共形会导致[一次指数的重合上界](kelvin/bilateral.md)。反向估计只对额外加噪的表成立。另有[实际四点有号累加](coboundary/offset.md)的共同平移差恒等式，尚缺对平移不变部分的控制。
 
 * 全格距选择需要控制长区间的增长和等式情形。[真余图行和](endpoint/uniform.md)将一致非高斯及普通超三半增长归到首越和两次换端，其中迟返已可用[遍历段上的实际估计](row/return.md)处理，尚缺首越平均和首入。沿 Ising II 的角熵方法已有[平带起步](action/start.md)、[圆角变分](modular/fillet.md)、[角输运](modular/angle.md)与[多边形估计](action/polygon.md)。它们按真实压强计费。在[维三响应秩至多一等条件](isolation/criterion.md)下可由[单场试验](isolation/weak.md)闭合晚期访问。角势比较和所需局部估计尚缺。
 * 在正下密度的[二荷纪录尺度](winding/prefix.md)，[面上带噪磁报告](winding/layer.md)与整张真半空间之间的预测谱可随磁场列收敛，不要求标准柱曲率。[无噪声的逐点函数和](winding/additive.md)及[任意互离点对的二次词](winding/square.md)可用全部半径。任意真层函数的恢复仍待证明。
