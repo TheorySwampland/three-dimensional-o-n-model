@@ -50,6 +50,8 @@
 | F44 | F43、[普通路旋转](../onset/seam.md)、[整根耦合](../../uniform-phase-diagram/center/hamming.md) | [整面流乘积](double.md)以两份梯度和一份实路矩阵读出条件流。[薄方柱压强判据](slim.md)只需中间一段条件流的一次绝对矩 |
 | F45 | F43、[隔离面交比](../../ising-ii/center.md) | [真实长侧壁](wall.md)下两张端面的额外似然梯度平方总成本 $O((L^2/d+L\log d)\log^2 d)$，去掉原 $Ld$ |
 | F46 | F44、F45、[条件角得分](../nullcone/speed.md) | [单侧旋转延拓](speed.md)只付 $O(L\log L)$ 平方费用。矩阵判据可分别按两张端面条件 Fisher 矩阵估价 |
+| F47 | [整根耦合](../../uniform-phase-diagram/center/hamming.md)、[条件角得分](../nullcone/speed.md) | [低熵标签](probe.md)逐点预测平方有幂下降。用[强度鞅](heat.md)只在真信号条件协方差与测试梯度的条件协方差间计价 |
+| F48 | F45、F47、[整步梯度](../nullcone/kinetic.md) | [双报告与二进位随机精度](extra.md)由互信息的二阶公式压低任意不同小方间的后验协方差平方。速度判据可删去相距 $L^\alpha$ 以上的矩阵块 |
 
 F2 至 F7、F13、F21 至 F23、F29 的发散结论用某有界区间内有无穷多个磁质量。回归幂小于二时这项自动满足。F27、F28 使用典型回归的正比例条件。当前可用的充分条件包括下列任一项。
 
