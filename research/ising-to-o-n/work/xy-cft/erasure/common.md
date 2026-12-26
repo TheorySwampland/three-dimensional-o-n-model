@@ -22,7 +22,7 @@ $$
       \quad}                                                        \tag{1}
 $$
 
-$C,c,\gamma$ 与外图及两种端点概率无关。W 与 H 可用[次幂费用](positive.md#余图)。若有固定剂量正场输入则 $L=1$。式 (1) 的加性误差在 $L=1$ 时仍存在。它不同于 [Ising II 的无误差结论](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/Erasure/Contact.lean)。
+$C,c,\gamma$ 与外图及两种端点概率无关。W 与 H 可用[对数幂费用](positive.md#余图)。若有固定剂量正场输入则 $L=1$。式 (1) 的加性误差在 $L=1$ 时仍存在。它不同于 [Ising II 的无误差结论](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/Erasure/Contact.lean)。
 
 外图、实场、$x,J$ 可由 $Q_{cs}$ 内部以外的振幅、$Q_{bs}$ 内部以外的全部真实角和独立随机数共同指定。按实际外部观测选场也可以。原有振幅表的抽样先于这些选择，不按任一推断配分重抽。若只给一般根的后验而不在根处固定翻号，令 $p_\pm$ 为其两种后验概率，则给定振幅与参数后有
 
