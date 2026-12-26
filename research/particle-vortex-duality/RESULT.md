@@ -1117,6 +1117,9 @@
 | U23 | [球内真空键接到有孔外区](work/match/collar.md) | U3、U11、U18、U21 | 固定停止高度，真空主面有上限。仅给内球弱星极限的序列，对任一保留该内场的有界余场目标，都有圆周背景在任意薄层内侧精确保留原键，外区实现指定弱极限及每个整数周期 |
 | U24 | [球内测度和有孔外区的真实接合](work/match/seam.md) | U11、U13、U17–U18、U21–U23、P26 | 固定停止高度后任意联动 $N,L$。贴壁下界与自由外壁上界共用一份未知的单点测度。以薄层重取给有内球的连续极限下界，保留有限窗开事件，对格网原点一致 |
 | U25 | [单点大磁荷与去格距的任意联合极限](work/match/pointlaw.md) | U3、U11、U13、U15–U24、P26、G110、G124、L84、D22 | 真实齐次 GG 任意固定物理质量 $t_N\to t$。每层先送任意正方偶周期，格距和 $L\to\infty$ 任意联动。各点一枚整数荷 $n_i/L^2\to b_i\ne0$，位置除以 $L$ 互离，参考为同模反荷对。以 $L^3$ 为速度，未归一配分主项、全部 Schwartz 实倾斜和强缓增分布好大偏差均由 U21 给出。也允许先去格距。无需小源幂律，未给固定荷的对偶 |
+| U26 | [小曲率终点的全环面标量积分](work/localcost/lift.md)、[近恒定磁场的粗标量行列式](work/localcost/gaussian.md)及[大磁密度的三半次修正](work/localcost/magnet.md) | U1、U5–U6、U10–U14、D22、G24、G45、G110、L72–L73 | 齐次无荷原 GG，实质量平方增量在紧段，逐层先热力学再连续。令 $b=\lvert B\rvert$、$\lambda=\sqrt{4\pi}\alpha$。U14 的 Maxwell 余项满足 $J_t(B)=\lambda b^{3/2}+O((b/\log b)^{3/2})$，$b\to\infty$ 时对方向及质量一致。径向场 $g_q(x)=qx/(4\pi\lvert x\rvert^3)$ 在 $r<\lvert x\rvert<R$ 的余项积分减 $\alpha\lvert q\rvert^{3/2}\log(1/r)$ 有有限极限 $\mathcal R_t(q,R)$ |
+| U27 | [Maxwell 高斯平均下的回路误差](work/localcost/average.md)及[格距和磁密度联动的常磁费用](work/localcost/mesh.md) | U26、U10、U12、U14、D9 的共同反项、D32 的高斯平移、D39、D45、G99 | 同 U26，格距 $\epsilon=a_N$，$b_\epsilon=\operatorname{dist}(B,\epsilon^{-2}\mathbb Z^3)$。充分细的每层对全部 $B$ 有 $\lvert J_{N,t}(B)-\epsilon^{-3}d_*(\epsilon^2B)\rvert\le K\min(\epsilon^{-2},1+b_\epsilon^{4/3}\log^m(2+b_\epsilon))$，$d_*$ 为格步常场回路级数。$b_\epsilon\to\infty$ 且 $\epsilon^2b_\epsilon\to0$ 时余项除以 $b_\epsilon^{3/2}$ 趋于 $\lambda$，连续余项的误差降至 $O(b^{4/3}\log^m b)$ |
+| U28 | [径向单点费用与原格逐荷常数](work/localcost/radial.md) | U2、U5、U14、U26–U27、G124、P21 的点核记号 | 固定层先大荷长波，再去格距，$t_N\to t$ 任意。$\int_{B_R}J_{N,t_N}(g_q)$ 减 $\lvert q\rvert^{3/2}[\alpha\log(1/\epsilon)+b_\infty]+c(q)$ 后趋于 $\mathcal R_t(q,R)$，$b_\infty$ 取 U2 极限，$c(q)$ 来自时长改空间截断。加无散 $L^2$ 修正并计其 Maxwell 费用后取下确界，球壁自由或近壁固定均同极限，对 $R,\lvert q\rvert$ 的正紧段一致 |
 
 ## 交接
 
