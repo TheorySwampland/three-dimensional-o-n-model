@@ -41,7 +41,7 @@ $$
 $$
                    w_D=\lambda c_0 s_D^\Delta f_D .
 $$
-若 $e_D=\max_{i\in D}E_H X_i^{(D)}\le1$，(1) 中横核折扣还原成
+若 $e_D=\max_{i\in D}E_H X_i^{(D)}\le1$，[单窗折扣 (1)](source.md#只用行和的有限图估计)还原成
 $$
  K_{a,H+w_D}(f_D,y)\le
      (1-\delta)K_{a,H}(f_D,y)+C e_D^2 G_a(f_D,y).                    \tag{3}
