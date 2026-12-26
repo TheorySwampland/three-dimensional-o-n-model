@@ -958,3 +958,14 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X395 | [镜点对](hitting/fold.md)把响应化为对折图中的访问量。[真实角流](hitting/ward.md)在 W 下有唯一的全格距相位源极限，二点常数严格为正 | X334、[极向量的平面通量](stress/onlycurrent.md)、[角源](screen/source.md) | 不假设磁核共形。保留文中相位源及分离核的归一 |
 | X396 | [全矩伸缩系数](hitting/coefficient.md)给球面芽代表。[守恒极向量的重数](hitting/unique.md)及[小球模板](hitting/relocate.md)分别给出角流的识别及角流、应力的任意阶精度恢复 | X391、X395、[离散谱](separated/spectrum.md) | W。重数限原文的内部扇区和成本。模板在球外预测及双热隙上使用 |
 | X397 | [整面的一阶逼近](hitting/margin.md)识别局部量子激发的稀有平方尾。[两片的条件振幅](hitting/product.md)将磁空间完备性降到条件边缘积对真实联合律的一致绝对连续 | X334、[真角分隔](transmission/notch.md)、[磁场芽](entropy/domain.md) | W。平方根振幅能以有限个有界张量逼近。反向绝对连续仍缺 |
+
+## 正二次场和整层白报告的变化
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X398 | [一次磁化的分盒熵](pulse/entropy.md)与[纯二次场上盖](surplus/neutral.md)、[同迹两次转向](surplus/turn.md)控制混合剂量。[有场偶极](surplus/dipole.md)及[四腿转向](surplus/branch.md)使[混合场压强](surplus/record.md)适用于每个二荷近纪录 | X206、X362、X367、[壳三点](../embedding/association/harmonic-bridge.md) | 最后一路无需 W。$h/H_s,\lambda\Gamma_s$ 有界时相对一荷、二荷及 $s^3$ 倍增压有界，双剂量趋零给一致小量 |
+| X399 | [全部实色路](pulse/alltime.md)和[齐次横路](surplus/range.md)给全程时间与不同盒数的联合指数矩。[弱轴的质量](surplus/mass.md)在两剂量至少一项达自然量级时为 $1/s$ 量级 | X398、X334、[固定剂量时间下尾](screening/time.md) | W，保留原文上盖。纯二次场的横向结论不等于强轴无序 |
+| X400 | [强轴自发磁化](surplus/order.md)在每个 $\lambda>0$ 有 $m_+(\lambda)\gtrsim\min(1,\lambda^{p/(4-2p)})$，可取某个 $p<3/2$ | [普通二点的严格下界](axis/strict.md)、[混合场](surplus/record.md)的定义 | 先取热力学极限再令正一次场趋零。对称自由态的一荷期望仍为零。无需 W |
+| X401 | [整层棱柱](sampling/prism.md)、[重心剖分](sampling/flag.md)与[逐孔的幂等链映射](sampling/restore.md)把不发生迁移的项保留为一次真实条件平均 | X336–337、[星形积](sampling/star.md) | 棱柱需新增精度比随规模减小，留下交换孔与活动槽的项。整层反复迭代的总费用尚未控制 |
+| X402 | [有限个光滑报告](sampling/window.md)保留局部钉扎下的分隔。[同时改变各胞后验](pulse/perturb.md)仍有多盒估计 | X337、[逐盒的真场转移](transmission/finite.md)、[贴边协方差](separated/raw-touch.md) | 使用所选格架与小局部势条件。允许按全部资料选小势，不任意变权资料的联合边缘 |
+| X403 | [稠密表的平面配对](pulse/dense.md)和[移动交点](pulse/anchor.md)在固定格架按参数均方指数趋于应力迹。[可改整胞的三形式](pulse/gaussian.md)给[无限格架上的局部闭三形式](pulse/tail.md) | X402、X334、[三扇区](isolation/sector.md) | W。非共形会留下非零平移配对。还需与该配对相容且保持局部性的原函数 |

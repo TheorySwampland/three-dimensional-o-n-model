@@ -12,5 +12,13 @@
 | S6 | [只算所动场端的剂量](window.md)时，半径比平方的预算仍使内区二荷响应均方趋零 | S2、S3、S5、[内区局部矩](../pulse/local.md)。完整 $Q_{10R}$ 内的场至多 $C/(s^3 a_s)$、$W_R\lesssim a_s$ |
 | S7 | [角斜率与实际贯穿](angle.md)。两组场端之间的贯穿删路后，同点二荷的平均损失不超过该点的平均实际时间。另有贯穿交点和条件协方差的精确分解 | 有限图。[同点实路](../arm/pairing.md)、[双层贯穿](../amplitude/share.md)、[四腿补配](../conductance/contact.md) |
 | S8 | [带荷分配](allocation.md)。任意带号词在一组角速度下的余图损失等于实际分配方差减去双层条件均值方差。分处两点的同号、异号矩损失都由两腿各去一端的质量控制 | 有限图。[全部场端计费](../wire/marker.md)、[有荷流模长支配](../charge/domination.md)、[有号二次变分](../arm/pairing.md)。两腿应用要求所选两组覆盖全场 |
+| S9 | [纯二次场的局部二荷上盖](neutral.md)。在一荷二点有零场量级上界、二荷磁化为弱量时，所有固定分离词按各自单位控制 | W、[弱磁化平面](../amplitude/layer.md)、[同表双标签交换](../../non-gaussianity/radiallaw/charge.md)、坐标及面对角反射 |
+| S10 | [同一条迹的两处转向](turn.md)。$0\le\lambda\lesssim 1/(s^3 b_s),\ 0\le h\lesssim1/(s^3a_s)$ 时，全格齐次混合场的二荷、一荷磁化及单位点增压分别至多 $C b_s,C a_s,C/s^3$。纯二次场在天然剂量达二荷及增压的同阶下界 | W、S2、S9、[纯二次场的熵估计](../pulse/entropy.md)、[三点下界](../../embedding/association/harmonic-bridge.md)、[局部倾斜](../pulse/tilt.md) |
+| S11 | [齐次场横路的全程指数矩](range.md)。访问的不同 $s$ 格盒数及累计时间除以 $\Gamma_s$ 联合有指数上界。时间指数减一以后，同根路付 $b_s$，一般端对付 $b_s/d_{\min(s,1\vee\lvert x-y\rvert_\infty)}$ | W、S10、[多盒激活](../pulse/alltime.md)、[柱曲率](../comparison/entry.md)、[固定剂量](../twoleg/grid.md)、[局部横色穿越](../screening/single.md) |
+| S12 | [纯二次场及混合场的弱轴](mass.md)。$0\le h\lesssim h_s,\ 0\le\lambda\lesssim 1/\Gamma_s$，若有一项达到同阶，横向指数质量为 $1/s$ 量级，横向磁化率为 $s^3 g_s$ 量级，仍有 S11。二次场下的局部 FK 穿越在给定外表后按 $R/s$ 指数衰减 | W、S10–11、[纯二次熵估计](../pulse/entropy.md)、[时间下尾](../screening/time.md)、[正交端](../smoothing/orthogonal.md) |
+| S13 | [有场完整偶极](dipole.md)。混合场二荷磁化至多 $\epsilon_0 b_s$ 时，局部二荷二点和任意固定分离词可按二荷历史上界估计。只要求零场的跨中心普通直配小 | 无 W。S9、[补奇偶](../pulse/tilt.md)、[短偶极](../../non-gaussianity/radiallaw/charge.md)及[零场轴值](../../continuity/prediction.md) |
+| S14 | [含一次场的四腿转向](branch.md)。S13 条件和一荷单盒均值上界下，$U/b_s$ 由任一同号二点 $\langle z_x z_y\rangle/g_s$ 的 $1-1/p$ 次幂控制，要求距离与 $s$ 同阶 | 无 W。S10 的双份迹、S13、[合格壳三点](../../embedding/association/harmonic-bridge.md) |
+| S15 | [二荷纪录的混合场压强](record.md)。二荷历史落差有界的全部半径，可得 S10 及双剂量趋零时两种磁化一致趋零的相对估计 | 无 W。S13–14、[全部一次场纪录](../operator/uniform.md)、[分盒熵测试](../pulse/entropy.md)、[振幅](../amplitude/patch.md)及[锥稳定性](../../continuity/cone-source.md) |
+| S16 | [强轴自发磁化](order.md)。任意正二次场有 $m_+(\lambda)>0$。若 $G_0(x)\gtrsim (1+\lVert x\rVert)^{-p}$，则 $m_+(\lambda)\gtrsim\lambda^{p/(4-2p)}$ 于小场。另在 W 下 $m_+(1/(s^2g_s))\gtrsim a_s$ | 无 W 的部分用[三半下界](../axis/strict.md)、[实锥](../../continuity/cone-source.md)和有限图行列式。另一个剂量下界用[正规变化](../normalization.md) |
 
-这些推导没有使用标准柱曲率或固定剂量正场检验。S2 不直接涉及横向二阶矩长度，也没有把有限场上界传到全正边界。S5、S6 中的磁化指数用 $2\Delta$ 表示，避免与本页的正场参数 $q$ 混用。
+S1 至 S10 的推导没有使用标准柱曲率或固定剂量正场检验。S11 与 S12 使用了这两项由 W 推出的结论。S2 不直接涉及横向二阶矩长度，也没有把有限场上界传到全正边界。S5、S6 中的磁化指数用 $2\Delta$ 表示，避免与本页的正场参数 $q$ 混用。
