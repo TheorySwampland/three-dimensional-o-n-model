@@ -387,3 +387,30 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X108 | [固定三次预测](ports/cubic.md)保留四阶累积量的熵主项，给出[局部四次参考](ports/quartic.md)。一组[纯四阶导数](ports/corner.md)还区分开壳条件独立和平板预测等距 | [消矩几何](ports/ratio.md)、[带根条件张量](ports/cluster.md)、[平移高矩](winding/translate.md) | W、H，高消矩且与外端有文中间隔。纯导数仅为辅助高斯模型，非 XY 反例 |
 | X109 | [去首荷](witten/gap.md)及[整张白表](witten/reading.md)给完整真外壁下的[二阶余项](witten/density.md)。[一次两维后验](witten/statistic.md)保留对任意外部历史的条件信息至 $O(B^{-2(D_2-\Delta)})$ | X79、X81、[真角谱](separated/raw-wall.md)、[混合输入比较](transmission/compare.md) | W、H。先固定倍率 $B$ 及剂量再送格距，不要求 (P) |
 | X110 | [自由硬角的非首谐波](winding/sector.md)按精度多项式上盖。[单盒信息](pin/single.md)可在强白表上[按位置平均](pin/average.md)，也允许[交错稀疏真角](pin/interleave.md) | [任意壁角](winding/axial.md)、[自由角](winding/stellar.md)、[固定位置预测](witten/lattice.md) | W、H，平均版有长度比及强度平均条件 |
+
+## 普通桥的命中与正场检验
+
+本节的 $g_r$ 是复点积轴值，$a_r=\sqrt{g_r}$ 是一荷磁单位，$\Gamma_r=r^3 b_r$ 是二荷时间单位。沿用 [W、H](#三维自由-xy-的结果与依赖)。**U** 记[有限自由环的固定剂量检验 (1)](winding/replace.md)，**$\Lambda_L(r)$** 记[外部可任意削弱时的普通桥命中常数 (1)](wire/hard.md)。$\Lambda_{\le t}$ 表固定 $L$ 下至半径 $t$ 的上包络。$H_0$ 表以 $\Gamma_r$ 除过的十倍盒停留时间积分，按未归一桥计。以下仍为研究推导，待复核。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X111 | [双弱端高矩](wire/pair.md)与[一访的空间分布](wire/root.md)给[相对低阶矩](wire/low.md)和[双窗磁损失](wire/loss.md)。归一时间 $Z$ 有 $\int Z^p\lesssim_p\int Z$，$p>1-\kappa$，某个 $\kappa>0$ | [双窗合并](fractal/diagonal.md)、[单端低阶](wire/anchor.md)、[严格二荷指数](endpoint/coincidence.md) | W。小窗留足完整邻域，不要求外端有绝对下界 |
+| X112 | [先抽场路的保护](wire/field.md)允许把 X111 用于带非负纵场的横向路。[加一枚同向窗](wire/dose.md)使真实横向核的下降至少为归一一访乘剂量平方的常数倍 | X111、[正交场切线](arm/orthogonal.md)、[真实横路](arm/vacuum.md) | W，保护率有正下界，后一项还需当前磁化充分小。H 和适当局部场上界足够 |
+| X113 | [中间正场的换端剂量](arm/nearly.md)至多 $(\log(2+r))^{2+\epsilon}$。[普通桥](fractal/series.md)给 $\Lambda_L(r)$ 的对数幂上界。[最大子盒时间](kelvin/budget-hit.md)给常数上界的充分条件 | X87、X111、[多窗接触](arm/array.md)、[删圈保护](fractal/protect.md) | W、H。充分条件可用相对矩阶 $p<1/(3-D_2)$，X111 暂未达到 |
+| X114 | [逐档正锥占据](arm/cone.md)及[完整窗到弱端](arm/weakcone.md)给端部的真实时间幂下尾。[单侧迟返](arm/weaktail.md)在任意删弱外图只付一次对数幂，[未动管](arm/onepanel.md)允许预读前段后再测一层 | X111、X113、[固定端](arm/fixed.md)、[三点下界](amplitude/point.md) | 最初两项只用 W。迟返及有场或薄层应用加 H。未由带标记下尾得到全部贯穿的下尾 |
+| X115 | [两臂共同命中](kelvin/twin.md)及[多盒](kelvin/constellation.md)在时间切口的两侧保留一份外端联合响应。[两枚辅助角](report/terminal.md)与[共同场点](kelvin/field-cut.md)处理同场的两个指定配对 | [普通桥多盒访问](report/route.md)、[硬端换窗](wire/hard.md)、[先到场点](pressure/ghost.md) | 共访幂用 H，时间单位及普通内点的额外一荷因子加 W。两条路径须保留真实配偶 |
+| X116 | [按同向响应选阶](marked/aperture.md)和[逐层选盒](marked/layers.md)给一荷硬端换窗费用 $\lesssim_\epsilon\Lambda_{\le\theta r}^{1/2+\epsilon}$。[依次保留两条横路](tilt/mixed.md)给 $C_{Q_r}(x+y)\lesssim_\epsilon\Lambda_{\le\theta r}^{1+\epsilon}H_0$ | X112、X115、[高阶接线](smoothing/ladder.md)、[硬端换窗](wire/hard.md) | W、H，固定 $\theta>0$ 和充分大的完整邻域。双端幂若严格低于一即可在纪录上吸收 |
+| X117 | [未钉端分别停下](erasure/stop.md)给[整端号表的条件总变差](erasure/pair.md)。[两处正场的互配](erasure/mixed.md)、[强轴多盒访问](report/orthant.md)和[初入余图](erasure/entrance.md)允许每端取一次 $\Lambda_{\le\theta r}$ | X61、X95、[未标号两端](kelvin/paired-end.md)、[有孔壳](report/cut.md)、[普通换端](wire/hard.md) | W、H。保留全部振幅和文中的实际同色记录，未得任意后验比较 |
+| X118 | [逐层逐窗加场](screening/layer.md)给带宽 $R$、中间场 $(r^3a_r)^{-1}$ 下的透射上界 $C\exp[-cR/(r\Lambda_L(r))]$。在 W 下，U 等价于 H 和 $\sup_r\Lambda_L(r)<\infty$ 同时成立 | X112、[正场推柱曲率](surface/warm.md)、[两腿硬端替换](winding/replace.md)、[双腿合并](fractal/diagonal.md) | 指数界用 W、H。等价式未证明任一侧 |
+| X119 | [未作时间加权的单环检验](screening/time.md)。在 W、H 下，U 等价于两端同强硬化、带内无场的横向贯穿在 $\Gamma_R$ 单位无零时间原子。成立时弱端也有相对伸展指数下尾 | X118、[中间场总时间](axis/transit.md)、[删圈保护](fractal/protect.md)、X111 | 先送端强，后送盒宽，再缩短时间门槛。无标记下尾仍缺 |
+
+## 从同一份报告到共形响应
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X120 | [有限自由图的分隔](transmission/finite.md)允许先删远边，在各自参考盒中得任意指定负幂。不同半径的互离盒在同一真样本上有局部误差乘积界 | X100、[有限图的局部稀释](fractal/local.md)、[分支删边](../ising-ii/annulus/twist.md) | W、U。私有壳参数独立。未涵盖嵌套盒或多时刻分别后验补样 |
+| X121 | [同一张近常数平稳精度表](paths/height.md)在各尺度有任意次幂分隔。[局部卷积](paths/shrink.md)只改得分中被微分的信号，[整区增读](paths/increment.md)及其固定阶数据导数可裁去远报告 | X98、X100、X105、[两根估计](entropy/long.md) | 卷积仅用 W。分隔和裁剪用 W、H 及文中对数长度比，W、U 下可先送格距。按计划平均 |
+| X122 | [恒定振幅整盒](gradient/uniform.md)的特殊共形得分满足 $\|S_N\|_p\le C_p N^{3/2}$，允许整张表任意线性收缩后加噪 | X103、X121、[逐次升阶](gradient/volume.md) | W、U。降级只传递得分上界，未消去第一轮得分与真磁词的配对 |
+| X123 | [确定稀疏真角](winding/needle.md)可与整张白表同时用于[预测外壁的高次谐波](winding/porous.md)，保留原有精度幂 | X110、[同号导数正权](winding/polar.md)、[错配预测](witten/mismatch.md) | W、H，间距至少 $c\chi_r^{1/3}$。未给反向下界 |
+| X124 | [三维消矩](entropy/axis.md)在每轴次数均小于固定数的矩为零时，给整表与同协方差高斯的熵界 $C n\lambda^{3+\epsilon}$ | X107、[一侧资料](entropy/shade.md) | W。同一尺度，旧资料满足文中单侧反射与间距条件 |
+| X125 | [稀疏整角表](fold/raw.md)的[一格位移](fold/step.md)与[后验磁根](fold/root.md)给[两枚原格自旋的反演检验](fold/angle.md)。可在同一份基准数据上求导 | X20、X106、[星形覆盖](channel/angle.md) | W。非共形时有宏观分离的两根检出响应。未给响应消失 |
