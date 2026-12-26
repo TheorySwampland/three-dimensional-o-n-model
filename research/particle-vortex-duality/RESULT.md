@@ -222,6 +222,8 @@
 | I81 | [全格旋转给出的球面变分](work/thermal/orientation.md)及[两条路线](work/thermal/array-index.md) | I80、S12–S15、I75、I79 的几何及端权积分、I59 | 同 S12。闭球两两不交或两张同心球面，给各球严格正光滑方向概率，任一渐近该概率、点距至少 $c/\sqrt k$ 的平衡阵列，给出完整实倾斜增压、独立端权容量及归一净流好大偏差。无需额外热假设或有限自由域旋转夹逼 |
 | I82 | [实际温度的可见柱与消端](work/thermal/warmwire.md)及[临界和升温列的全空间净流大偏差](work/thermal/warmflow.md) | M13、M84–M85、M105、I3–I5、I37、I59–I62、I73、I75–I76、I79–I81、G123、G140、S11，充分条件见 M91–M92、M99 | 临界标准柱有界，临界磁单位满足上指数 $\sigma<3/4$，$\beta_\chi/2\le b_R\le\beta_\chi$，$Rm_{\rm ax}\to\mu<\infty$，当温磁矩有分离非零极限且磁流共同选列。若 $I_{\rm mag}=G^*$，先连续再长波，真空、指定多面体和球面点阵的未归一净流测度按速度 $L^3$ 满足强弱缓增分布好大偏差，率为 $\operatorname{div}V=\rho$ 下的 $\int G^*(\lvert V\rvert)$，允许压强折点 |
 | I83 | [面积增长的单位荷点阵](work/thermal/frostman.md)与[有界整数磁荷点阵](work/thermal/integer.md) | I82、I75、I80、S11–S12、S31、G130–G131、同号融合 | 同 I82，单位荷中性点表有共同正物理间距，缩放后位于固定紧集，任意半径 $r$ 的球内点数为 $O(1+r^2)$，缩放有号测度趋于 $\rho$。实增压及好率公式保持，允许两符号在宏观重叠。临界 S12 下按本荷二点单位可用固定有界整数荷，增长按总变差计，费用为 $\kappa\int\lvert V\rvert^{3/2}$。未认定与规范侧费用相同 |
+| I84 | [体窗中两份磁场消端](work/bound/couple.md)、[对数权控制](work/bound/coercive.md)、[沿轴开柱与偏置旋转](work/bound/calibrate.md)及[平面费用取等的真空大偏差](work/bound/vacuum.md) | I3、I5、I7–I8、I15、I37、I40、I61、I72–I73、I75–I76、I80、M84–M85、S14、S27–S28、S31，充分条件见 M91 | 临界自由 XY，标准柱界、非零全格距磁极限，任一磁流共同列。若 $I_{\rm mag}=G^*$，则含接触净流的真空长波压强为 $\inf_{\phi\in C_c^\infty}c_*\int\lvert F+\nabla\phi\rvert^3$，强弱缓增分布均有速度 $L^3$ 的好大偏差，率为无散场上的三半次费用。无需单盒预测、自由域旋转或高荷点核 |
+| I85 | [横向贯穿的逐层二荷势](work/insertion/sheath.md) | H17、XY 严格指数、局部裁剪入口、横向路与二荷势、层访问分数矩 | 临界自由 XY 有非零全格距磁极限。若 $W_{\lfloor R/1000\rfloor}\le A a_R$，在补横向周期的柱中按条抽取贯穿，曲率发散时除期望比例趋零的中层外，各层全部路点的截断二荷势至少为曲率对数的固定正倍。若至少固定正概率有中段不同路点数 $N\le C R/(D b_D)$，$D$ 取指定小幂尺度，则原柱曲率有界，未证此概率条件 |
 
 ## A 稀疏选列
 
