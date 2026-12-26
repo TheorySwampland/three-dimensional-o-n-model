@@ -151,6 +151,8 @@
 | B93 | [六次接触的角平均](work/separation/homogeneous.md)、[单实窗的三个倍率](work/separation/three-scale.md)及[两次减除的协方差](work/separation/finite-part.md) | B92、B91、M34、S4、B88、B10 | 同 B91。$RD_3(R)$ 有界等价于任一固定有旋实窗和 $s>1$ 的 $s^2V_R(h_{s^2})-(1+s^{-2})sV_R(h_s)+s^{-2}V_R(h)$ 上侧有界，亦等价于所有窗可统一扣二、四次接触后方差有界。沿轴谱列有全旋转的温和分布极限，保留质量向无穷逃逸的六次项。减后未必是随机流协方差 |
 | B94 | [多平均一根动量的任意阶接触减除](work/separation/line-symbol.md)及[单轴路线的十次障碍](work/separation/obstruction.md) | B91、H36、B8、M1、B79、B86、XY 同面符号及联合谱锥 | 自由 XY，$\beta_\chi/2\le b\le\beta_\chi$。平均沿切向流方向的动量，另一横向动量为零，则每个固定 $s>0$ 的 $D_s^\sharp(R)$ 与 $\sum_l\min(1,(l/R)^{2s})\,l U(l)$ 同阶，控制 $R^2$ 乘距原点至少 $R$ 的完整协方差上确界，无需柱界。另有连续离点反例使 B91 八次消元的增长幂不能直接放到十一，未否定原格加强 |
 | B95 | [轴向频率矩与同轴真流的带权和](work/separation/radial-sum.md) | B94、B91–B92、M18、B8、XY 原格红外界 | 同 B94，$R\ge1,1\le s<4$ 时 $D_s(R)\asymp_s R D_{s+1/2}^\sharp(R)\asymp_s\sum_{1\le l\le R}(l/R)^{2s}l^2U(l)+R\sum_{l>R}lU(l)$。最左端由后两项控制对所有固定 $s\ge1$ 成立，不用柱界及质量窗口 |
+| B96 | [任意动量球的流质量矩阵](work/separation/motion.md) | B81、B79、M34、R49、XY 红外界 | 自由 XY，$Rm_{\rm ax}\to\mu>0$，法向谱对数积分 $S_R$ 有界。三枚 $R^2$ 定标单键联合谱的任一模糊极限，在 $2\mu\le M\le2\mu+\delta$、$\lvert p-p_*\rvert<r$ 内，$M^2$ 的 $n$ 次向量多项式矩阵至少为 $\exp[-C(n+1)\delta^{-1/2}\log(e/\delta)\log(e/r)]$ 倍单位阵，$0<r,\delta\le1$、中心有界。无需全旋转 |
+| B97 | [原格窄窗的增长阶数](work/separation/polynomial.md)及[运动壳的纵横极化](work/separation/boost.md) | B96 的谱记号、B81–B82、B79、B78、B29、M34、M36、XY 复快度 | 无序自由 XY，$R=1/m_{\rm ax}\to\infty$。在 $\big(\sqrt{4+\lvert p_*\rvert^2},p_*\big)$ 的任一固定有界开邻域，$s=E^2-\lvert p\rvert^2$ 的三分量多项式矩阵及原格纵横投影各自的矩阵按 $R^4$ 定标，均至少为 $e^{-C(n+1+S_R)}$ 倍单位阵。$n\le A\log R$，$A$ 任意固定，无需假设 $S_R$ 有界 |
 
 ## I 多流与局域性
 
