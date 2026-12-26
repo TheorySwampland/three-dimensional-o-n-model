@@ -25,7 +25,7 @@ $$
 
 ## 固定分量数的阈值与重入
 
-* [真实长键](work/response/criterion.md)对所有固定 $N$ 统一检验两种失败。增压 $P$，最近邻增量 $d$，距离 $R\asymp P^{-1/3}$ 的长键最小增量 $Y$。只在 $Y>0$ 处，若 $d+C(\beta)P\gtrsim Y/R$ 且 $C$ 局部可积，就可证明阈值重合并排除重入。还缺短键的反向控制。[负部预算](work/pressure/budget.md)允许对数级损失。已有[低频谱场导数](work/response/band.md)和[长键首项](work/response/distance.md)不提供高频符号。
+* [真实长键](work/response/criterion.md)对所有固定 $N$ 统一检验两种失败。增压 $P$，最近邻增量 $d$，距离 $R\asymp P^{-1/3}$ 的长键最小增量 $Y$。只在 $Y>0$ 处，若 $d+C(\beta)P\gtrsim Y/R$ 且 $C$ 局部可积，就可证明阈值重合并排除重入。[等增压场带](work/pressure/strip.md)另给阈值差下的有符号比值上界 $C R^{-9/8}$，不需先压住负部。还缺短键的反向控制。[负部预算](work/pressure/budget.md)允许对数级损失。已有[低频谱场导数](work/response/band.md)和[长键首项](work/response/distance.md)不提供高频符号。
 
 * 对 $N=2,3,4$，$\beta\in\mathcal D_N$ 可用任意小的单轴增键或单点易轴使纵向有序来判别。见[单轴](work/disorder/axis.md)、[四分量](work/disorder/four.md)和[可和区](work/disorder/stable.md)。$N=2,3$ 的下界可取线性。完整旋转对称的[增程判据](work/anisotropy/handoff.md)适用于所有有限 $N$，但作用范围随扰动变小而增长。[每点至多六条增边](work/contraction/permutation.md)已能保留各向同性，有序的固定匹配环境一般非周期。两条路线都还缺传回原模型的一步。
 * 对有序分支，令 $a_L$ 为零场周期盒的最近邻点积，$\rho$ 为体刚度。[周期能量差](work/thermal/excess.md)给出沿二次幂 $L$ 的极限 $L^3(a_L-a_{2L})\to 7(N-1)\rho'/(48\rho)$。收敛在分支内部紧区间上一致。若有有限右端，该极限函数在趋向右端时积分将降至负无穷。不能直接把紧区间误差积分到端点。
@@ -34,7 +34,7 @@ $$
 
 ## 任意临界边界
 
-* 对所有 $N$ 的任意外界，[带权采样](work/sampling/surface.md)把任一固定偏差的异常点数压至 $O(R^{2-1/1439})$，[长臂](work/sampling/cluster.md)允许各中心预先取不同投影轴。仍可能在指定点异常。另见[无无穷开簇的方向](work/sign/subspace.md)与[平方投影亏量](work/sign/plane.md)。[消去配对余项](work/sign/sweep.md)已使[三分量一根轴无共存](work/sign/hemisphere.md)及[四分量两轴条件](work/sign/partial.md)足够。三分量剩下的异纯态必须对每根预定轴几乎必然有异号无穷簇共存。
+* 对所有 $N$ 的任意外界，[带权采样](work/sampling/surface.md)把任一固定偏差的异常点数压至 $O(R^{2-9/12241})$，[长臂](work/sampling/cluster.md)允许各中心预先取不同投影轴。仍可能在指定点异常。另见[无无穷开簇的方向](work/sign/subspace.md)与[平方投影亏量](work/sign/plane.md)。[消去配对余项](work/sign/sweep.md)已使[三分量一根轴无共存](work/sign/hemisphere.md)及[四分量两轴条件](work/sign/partial.md)足够。三分量剩下的异纯态必须对每根预定轴几乎必然有异号无穷簇共存。
 
 * 普通自由盒固定中心的全列收敛，已有 $N\le4$，本单元[推进到 $N\ge12$](work/center/deficit.md)。此子问题尚余 $5\le N\le11$。在零场可逼近态中，[一个平移周期](work/rod/line.md)足以确定参考态。两者都没有覆盖任意外自旋。
 * XY 任意外角下，见[边界交接](work/center/status.md)及[条件核索引](work/interface/README.md)。若有互奇态，按独立均匀角固定某些无限稀疏集后仍有互奇态。[真实外墙](work/interface/wall.md)给出固定厚度薄层的条件尾平凡。还缺从薄层到原全格的控制。[相位导数](work/center/phase.md)中须控制记录概率随转角的重新分配，[两臂前段](work/interface/gram.md)中须控制相交修正。

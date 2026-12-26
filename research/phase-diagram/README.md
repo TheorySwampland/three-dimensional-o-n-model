@@ -72,7 +72,7 @@ $$
 * [沿单臂的负曲率](work/erosion/ray.md)可改为只检验[加权最高点](work/erosion/relay.md)，需避开[长弧反例](work/xy/arch.md)。[振幅观测](work/xy/observe.md)、[整面带噪记录](work/xy/sparse.md)及[精确稀疏记录](work/xy/thin-axis.md)控制单源记录的密度，仍须转到真正削弱耦合的图。
 * [首达面](work/xy/aperture.md)、[擦圈](work/xy/erased.md)、[截面分格](work/xy/tiling.md)与[净流的周长律](work/xy/perimeter.md)给出[局部正态近似](work/xy/local-limit.md)、[余数](work/xy/residue.md)及[同时指定多处整数通量](work/xy/prescribe.md)。另见[双向读箭熵](work/xy/backward.md)。净通量不指定实际开迹的经过位置。
 
-**端点和首根。** [稀疏匹配上的条件磁化](work/response/radius.md)给[XY 磁化起点的场上界](work/response/planar.md)，可取严格高于 $1/23$ 的幂。[发散点的首根](work/rootwave/scale.md)、[长键的移根](work/rootwave/bond.md)与[无序时的低频下降](work/rootwave/window.md)分别控制温度未定、已在分支内及小场时的响应。
+**端点和首根。** [稀疏匹配上的条件磁化](work/response/radius.md)给[XY 磁化起点的场上界](work/response/planar.md)，[按同号二荷截断](work/response/cut.md)后可取严格高于 $3/67$ 的幂。[三步绕路](work/response/detour.md)另给跨温度比热上界。[发散点的首根](work/rootwave/scale.md)、[长键的移根](work/rootwave/bond.md)与[无序时的低频下降](work/rootwave/window.md)分别控制温度未定、已在分支内及小场时的响应。
 
 **温度积分。** 取增压 $P$，$R\asymp P^{-1/3}$，$Y$ 是距离 $[R,2R]$ 上各点积增量的最小值，$d$ 是最近邻增量。[有序区的连通谱](work/response/band.md)给出[所有长键的小场首项](work/response/distance.md)，$Y\sim(N-1)m^3 hR/(8\pi\rho^2)$。若 $m=0$ 则 $Y\ge M^2/2$。[两种失败的区别](work/response/criterion.md)在同一尺度上只读 $Y>0$ 的温度。重入要求 $[-d]_+/P$ 的温度积分无界。若该积分在正紧区间上一致有界而阈值分开，则在两阈值之间任一内紧区间上，$R[d]_+/Y$ 的温度积分为 $O(h^{2/33})$。
 
@@ -213,7 +213,7 @@ $$
 
 [XY 中性荷的统一间隙](work/neutrality/marked.md)允许荷量无上界。[定量空间旋转](work/neutrality/rotation.md)适用于全部 $N$ 的零场无磁化周期极限。[空间差分](work/neutrality/difference.md)将 XY 异态中一处删星代价的下界传到其它位置，按距离至多损失八次幂。
 
-**任意外界。** 对每个固定有限 $N\ge2$，在 $m_*=0$ 时，[稀疏输运](work/sampling/sparse.md)和[带权采样](work/sampling/surface.md)给出某个 $\sigma>0$，可统一取 $1/1439$。任意两份 $Q_{4R}$ 的 Gibbs 核混合在 $Q_{2R}$ 的相对熵至多为 $C R^{2-\sigma}$。在 $Q_R$ 内任取远多于 $R^{2-\sigma}$ 个中心，固定窗总变差的平均以及[给定投影后的正号磁化和实际长臂概率](work/sampling/cluster.md)均趋零。没有排除孤立异常。
+**任意外界。** 对每个固定有限 $N\ge2$，在 $m_*=0$ 时，[稀疏输运](work/sampling/sparse.md)和[带权采样](work/sampling/surface.md)给出某个 $\sigma>0$，可统一取 $9/12241$。任意两份 $Q_{4R}$ 的 Gibbs 核混合在 $Q_{2R}$ 的相对熵至多为 $C R^{2-\sigma}$。在 $Q_R$ 内任取远多于 $R^{2-\sigma}$ 个中心，固定窗总变差的平均以及[给定投影后的正号磁化和实际长臂概率](work/sampling/cluster.md)均趋零。没有排除孤立异常。
 **符号簇。** [无无穷开簇的投影方向](work/sign/subspace.md)构成线性子空间。[平方投影亏量](work/sign/plane.md)与[有限标记核](work/sign/sweep.md)给[三分量的一根轴判据](work/sign/hemisphere.md)。实际符号图一根轴没有异号无穷簇共存就能识别任意态。一个闭半球内的外自旋可随盒变化，中心固定窗仍一致收敛。[四分量](work/sign/partial.md)可用一根无无穷簇的轴加另一根不平行的无共存轴。[中性删点](work/sign/neutral.md)也能识别三、四分量，四分量外界可在某三维子空间中取一个闭半球。另见[逐点削弱的均值张成空间](work/sign/mean.md)。缺口是没有轴假设的任意态。
 
 任意外角的后续结果汇于[固定中心与任意边界](work/center/status.md)及[界面分析](work/interface/README.md)，包括[无限稀疏点的真实角度](work/center/holes.md)、[薄层的条件尾平凡](work/interface/wall.md)和[相位改权](work/center/phase.md)。

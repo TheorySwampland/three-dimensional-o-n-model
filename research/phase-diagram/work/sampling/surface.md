@@ -4,7 +4,7 @@
 $$
      \sigma=\frac{b}{1-b},\qquad B_R=R^{2-\sigma}.
 $$
-若只用共同的 $\theta=1/24$，即可取 $\sigma=1/1439$。
+若只用共同的 $\theta=3/70$，即可取 $\sigma=9/12241$。
 
 ## 结论
 
