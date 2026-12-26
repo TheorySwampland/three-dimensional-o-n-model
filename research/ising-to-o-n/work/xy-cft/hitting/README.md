@@ -1,6 +1,6 @@
 # 普通桥的停后时间与同号配偶
 
-三维最近邻自由 XY 在 $\beta_\chi$。Ht1 至 Ht5 在零外场，Ht6 至 Ht8 及 Ht10、Ht11 允许非负纵场，Ht9 单独是有限零场图比较，Ht12、Ht13 讨论保留端响应的诱导图。W 指[非零全格距磁极限](../normalization.md)，H 指[标准柱曲率界](../../os/vector/twist.md)。以下为研究推导，待复核。全格轴值用 $g_s=a_s^2=G_\infty(0,se_1)$ 和真二荷二点平方根 $b_s$。
+三维最近邻自由 XY 在 $\beta_\chi$。Ht1 至 Ht5 在零外场，Ht6 至 Ht8 及 Ht10、Ht11 允许非负纵场，Ht9 单独是有限零场图比较，Ht12、Ht13 讨论保留端响应的诱导图，Ht14 只用 W 讨论平板，Ht15 起转向不预设共形性的伸缩极限和角流。W 指[非零全格距磁极限](../normalization.md)，H 指[标准柱曲率界](../../os/vector/twist.md)。以下为研究推导，待复核。全格轴值用 $g_s=a_s^2=G_\infty(0,se_1)$ 和真二荷二点平方根 $b_s$。
 
 | 编号 | 结论 | 依赖与范围 |
 | --- | --- | --- |
@@ -17,8 +17,15 @@
 | Ht11 | [到真实纵场的一条路](maximum.md)。用弱根的撤场体窗响应除以 $a_s$ 作单位，半径 $s/K$ 的小盒归一时间最大值的一阶矩至多 $C_\epsilon K^{-(3-D_2)+\epsilon}$，整带短时间部分的一阶矩至多 $C_\epsilon u^{1-\epsilon}$ | Ht8 至 Ht10、[保留真实到场路的一访](../wire/field.md)、[单镜到壳](../twoleg/shell.md)。先固定 $K,u$，再送 $s$ |
 | Ht12 | [内部覆盖与预定分散表](content.md)。两端角曲率有正下界时，传递子图在分隔带上支撑任意低于二维指数的分散表。若正场检验失效，预定表给出的绝大部分质量仍可在下一次分区时避开 | H、[体积净流界](../smoothing/volume.md)。次段另用 W、[双端余图](../pruning/bilateral.md)、[有号源分区](../kelvin/bond.md) |
 | Ht13 | [逐径首达](radial.md)。同一支持在每个指定层有任意 $\sigma<\lambda_2$ 的正分散指数，整带有 $1+\sigma$，可严格大于二。整带点数至少为 $cl/b_l$ | W、H、[实际触及](../winding/replace.md#实际触及)、[二荷预测](../crown.md)。[连通子弧](../interior/content.md#保有正曲率的诱导环)还可把整带额外的一次幂提高 |
+| Ht14 | [反对称磁点对](fold.md)。两端相反半角转动后，镜点对正弦的响应是对折图上远端标记的非负访问量。原图最近邻响应等于角流密度除以耦合。H 等价于在某层前者对后者有 $s^2g_s$ 量级的放大 | W、[硬端时间上界](../column/clock.md)、[实际配对](../arm/pairing.md)、[平板曲率](../column/middle.md)。$s=\lfloor R/(T_R^*)^{1/3}\rfloor$ |
+| Ht15 | [真实角流的全列极限](ward.md)。不假设共形性，得到角流与磁场联合相位源的唯一性、伸缩律及分离核，二点为 $C_J(\delta-2\widehat x\widehat x^t)/|x|^4$，$C_J>0$ | W、H、[单盒 (P)](../entropy/grid.md)、[横移网](../stress/shift.md)、[平面消去](../stress/onlycurrent.md)、[整壳高矩](../mirror/ordered.md) |
+| Ht16 | [伸缩系数的全矩代表](coefficient.md)。条件预测的整个有限谱展开可在 $L^r\to L^p$ 算子范数中作，$1<p<r<\infty$。各系数在球面芽上有所有固定阶矩 | W、H、[离散伸缩展开](../separated/spectrum.md)。球面芽另用 (P) 和[开壳分隔](../entropy/domain.md) |
+| Ht17 | [内部守恒极向量的重数](unique.md)。在内部行列式扇区，局部全矩代表成本低于某个严格大于二的幂且在磁窗外守恒的空间极向量，均为真角流的常数倍 | Ht15、Ht16、[奇词首项](../separated/spectrum.md)、[外窗延拓](../locality/exterior.md)。反对称磁对一般还未证分离守恒 |
+| Ht18 | [指定小球内的模板](relocate.md)。支在 $B_{rh}(x+ha)$ 的固定有限磁表，以 $O(h^{-d}r^{-d-k})$ 的振幅恢复 $x$ 点的真角流与应力。球外条件预测及双热隙算子误差均为 $O(h^{k+1})$，对 $0<r\le1$ 一致 | Ht15、Ht16、[带迹应力](../separated/sensor-ward.md)、[板算子展开](../pairsector/slab.md) |
+| Ht19 | [局域量子插入的一阶逼近](margin.md)。给定面圈真角，内片对远端全角的条件总变差随半径比趋零。$\mathcal K_{\rm loc}$ 中与磁空间正交的部分恰为整面平方质量的稀有尾 | W、U、[穿带已知真角的分隔](../transmission/notch.md)、[真面孔](../separated/aperture.md)、[压缩生成的空间](../modular/reset.md) |
+| Ht20 | [两片条件振幅](product.md)。给定其余整面角，两个远片相对条件边缘积的密度平方根可用固定有限个有界张量逼近。若边缘积相对原律一致绝对连续，则 $\mathcal K_{\rm loc}=j\mathcal H$ | Ht19、[矩形包含](../modular/duality.md)。后一项反向检验未证 |
 
-[完整窗的无零原子检验](../pruning/window.md)仍须控制整条普通桥在指定分隔带上的短时间。Ht5 控制的是给定前缀的均值，计入所有后来的返回。即使到达带的内侧才停，Ht3 仍成立，故不能直接逐层作为首次穿越的成功率相乘。
+[完整窗的无零原子检验](../pruning/window.md)仍须控制整条普通桥在指定分隔带上的短时间。[按首次损失停止](../twoleg/clock.md)已有另一份候选证明。Ht5 控制的是给定前缀的均值，计入所有后来的返回。即使到达带的内侧才停，Ht3 仍成立，故不能直接逐层作为首次穿越的成功率相乘。
 
 Ht7 在实际终点周围取随 $Y$ 逼近该端的时间标记，未把标记限定在与终点保持固定正距离的带中。其幂降对任意已给定的有限阶集可一致，尚未对所有阶给出统一增益。
 

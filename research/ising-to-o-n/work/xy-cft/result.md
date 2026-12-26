@@ -946,3 +946,15 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X388 | [等距半群的归纳极限](weakform/onto.md)恢复满射及自伴核心。故 **W 与 $\mathcal R\le P_u$ 推出 C**。等价地，只须在任一非空开形状上给 $F[w]\ge-K_0\Vert w\Vert^2$ | X370、X385–387、X300 的单侧等价 | 仅在文中指定的光滑域上检验。方向与 X300 相反，两边尚未取得任一。[单窗非正交](modulus/overlap.md)另给零半径重数约束 |
 | X389 | [角向不变的等价质量形式](copy/equivalent.md)及[能量平均](copy/uniform.md)给双向判据。[固定向量与平均谱紧性](copy/mean.md)和[一份概率的平均收缩](copy/barycenter.md)给单向判据 | X287、X386–387 的分裂方法、X370 | W。保留自伴与图域条件。一份概率的支撑须生成实轴，不逐时刻要求收缩 |
 | X390 | [动量极点](weakform/pole.md)使一腿由局域标量 $\chi=4[p,[J,\phi]]$ 替换的高阶截断全零。[数值交换子](weakform/central.md)及面压强再迫使 $\chi=0$ | X207、[磁场的谱条件](../os/time.md) | W。另需 $J$ 的平移与能量界、后裔局域标量性质。没有对一般余项取得后者 |
+
+## 应力、角流及反射空间的局部读数
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X391 | [两份反射态间的伸缩系数](pairsector/slab.md)及[实时间带迹应力](pairsector/wightman.md)给出原磁 Hilbert 空间上的局域场，对称、守恒、伸缩维数三 | X334、[自由预测到整面](stress/sandwich.md)、[外幂](smoothing/visible.md) | W。分布意义的局域交换，未假设四点共形或给出一般测试的本质自伴 |
+| X392 | [同域从属](pairsector/affiliation.md)及[局部平移荷](pairsector/charge.md)使应力产生磁场及自身的平移。[整时间薄板](pairsector/slice.md)及其紧支光滑类空弯曲的磁代数为全体有界算子 | X391、[原磁代数](modular/local.md) | W。尚未得到有限双锥的局部时间片条件 |
+| X393 | [光面应力](pairball/null.md)在剖面位移下按 $v$ 的平移作用。由[楔制备高矩](pairball/moment.md)和[局域推进荷](pairball/boost.md)，$P_h$ 的相反楔制备矩阵元是 $h(y)T_{vv}$ 的光面积分极限 | X391–392、[平移算子笔](modular/pencil.md) | W，$h$ 为实光滑紧支。未断言积分在全域强收敛 |
+| X394 | [角帽筛选](pairball/cap.md)及[逐自旋 Beta 权](pairball/ladder.md)分离自旋二通量。[两种螺旋度配平](pairball/balance.md)给出[没有补项的双角恒等式](pairball/joint.md) | X302–303、X347–348 | 另取四点共形和 $B=0$ 等原文条件。无补项仅指指定的谱组合，不是消迹证明 |
+| X395 | [镜点对](hitting/fold.md)把响应化为对折图中的访问量。[真实角流](hitting/ward.md)在 W 下有唯一的全格距相位源极限，二点常数严格为正 | X334、[极向量的平面通量](stress/onlycurrent.md)、[角源](screen/source.md) | 不假设磁核共形。保留文中相位源及分离核的归一 |
+| X396 | [全矩伸缩系数](hitting/coefficient.md)给球面芽代表。[守恒极向量的重数](hitting/unique.md)及[小球模板](hitting/relocate.md)分别给出角流的识别及角流、应力的任意阶精度恢复 | X391、X395、[离散谱](separated/spectrum.md) | W。重数限原文的内部扇区和成本。模板在球外预测及双热隙上使用 |
+| X397 | [整面的一阶逼近](hitting/margin.md)识别局部量子激发的稀有平方尾。[两片的条件振幅](hitting/product.md)将磁空间完备性降到条件边缘积对真实联合律的一致绝对连续 | X334、[真角分隔](transmission/notch.md)、[磁场芽](entropy/domain.md) | W。平方根振幅能以有限个有界张量逼近。反向绝对连续仍缺 |
