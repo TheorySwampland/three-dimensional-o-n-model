@@ -105,11 +105,11 @@ $$
 在[背景开迹 (1)](../../switch/background.md#定理)中用 $B$ 及 $x\to y$，按总质量归一，写 $p(v)$ 为访问 $v$ 的概率，$N_r=\sum_{v\in S_r}p(v)$。在有限盒定义开迹，单点访问及 $N_r$ 均取自由穷竭极限。则
 $$
  \boxed{\qquad
-       \gamma_{4R}\lesssim\theta_y(u)\lesssim1,\qquad
+       g_r\gamma_{4R}\lesssim\theta_y(u)\lesssim1,\qquad
        \theta_y(u) N_r\lesssim X_r E(r,R) .
  \qquad}                                                          \tag{5}
 $$
-第一组界见[一枚反号标签 (3)](../winding/third.md#只有一枚反号标签留在内端)。第二组从精确的一访
+第一组按[一枚反号标签](../winding/third.md#只有一枚反号标签留在内端)的两端反射。该处 $I_3\lesssim(d_r\gamma_{4R})^{-1}$，$J_2=L_y(u)/k_2(4R)\ge J_3$。用 $I_3J_3\ge G(u)^2\gtrsim g_r^2$ 得 $J_2\gtrsim g_r b_r\gamma_{4R}$，另由 $J_2\le J_1$ 得上界。若 $u$ 有法向分量，反射所需的两团直径仍至多 $r$，同一双端裂腿界适用。第二组从精确的一访
 $$
             p(v)=\frac{F_y(u,v)\, C(2x+v-u-2y)}
                                {L_y(u) H(u,y)}
@@ -124,7 +124,7 @@ $C(2y-x-v)\lesssim k_2(4R)/d_r$，以及 $H(u,y)\lesssim g_R b_r$，同样足够
 
 因而，在 $d_t/d_r\lesssim(r/t)^\delta$ 的区间，若能在上述背景下证明 $N_r\gtrsim X_r$，则
 $$
-       \gamma_{4R}\lesssim\max_{r\le t\le R}
+       g_r\gamma_{4R}\lesssim\max_{r\le t\le R}
                           (r/t)^{\delta/2}\gamma_{t^-}.
 $$
 背景在两个有限端不对称，且含有一枚额外的近负腿。零背景的同一壳求和确实与 $X_r$ 可比，因为一访为 $G(x-v)G(v-y)/G(x-y)$。一般背景仅凭开迹连通性立刻有 $N_r\ge r$，这尚未达到需要的下界。
