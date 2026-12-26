@@ -157,6 +157,12 @@
 | T16 | [局部增量](work/thermal/increment.md)、[体压强](work/thermal/bulk.md)与[零场磁化率](work/thermal/equation.md) | T14–T15、同向场 Ginibre | 升温且有柱界和热尺度。在同列减去一阶和单胞真空二次，磁增压可交换体积与格距极限 |
 | T17 | [任意稀疏受控环带](work/thermal/annular.md) | T14–T15 | 有号整空间热表，远端的降温正部在所列环带内服从热尺度条件 |
 | M13 | [自由横宽的一荷能量](work/thermal/strip.md)与[化学势压强的零区](work/thermal/chemical.md) | H2 的柱条件、扇区转移、M1 | 仅需临界柱曲率一致有界。压强零区读原格缩放质量。磁流合成空间的谱底下界不假定最小谱权可见 |
+| B14 | [触面总权的三阶一致可积](work/bound/three.md)及[高斯分离磁核](work/bound/gaussian.md) | B12、触面三标、磁谱 | 无磁接触。谱总重无穷时只用分离二四六磁腿，有限时附加平方和或分带内闭迹二阶矩 |
+| B15 | [同层源在总方向开迹的双访](work/bound/inside.md) | 折叠开迹及复 Wick | 两团内部可分别重合。尚未从中推出 B14 的内闭迹条件 |
+| H6 | [任意外角的大整数荷](work/shell/charge.md)与[磁荷谱底](work/shell/spectrum.md) | H1 的 Gram 比较、角零点、共形磁荷凸性 | 格点环带在好尺度有指数损失。在所述好柱比例的共形磁词空间，荷谱底与荷数的三半次幂同阶 |
+| R14 | [用实际磁双锥作 Casimir 有限带检验](work/radial/wave.md) | R12–R13 | 去掉根 Casimir 全谱尾条件，保留文中的带内检验 |
+| R15 | [温度短距误差与总谱重](work/radial/thermal.md)、[频率和算子](work/radial/contrast.md)及[只比较流差](work/radial/matching.md) | T14–T15、R8、B4、P5 的谱比较 | 真实升温可去全局温表截断。正距热差匹配时，临界谱下达零与热正隙已经限制规范参数 |
+| R16 | [热态纯磁生成](work/radial/purity.md)与[磁双锥](work/radial/continuation.md) | R15、I14、临界维二磁代表及投影取等 | 在这些临界输入及热尺度假设下，对升温后互离多流不必逐温度另验投影取等 |
 
 ## 交接
 

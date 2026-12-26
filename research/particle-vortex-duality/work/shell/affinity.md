@@ -39,7 +39,7 @@ $$
 $$
                       E\exp(c T|U-V|^2)\le C .                          \tag{5}
 $$
-事实上相对角 $\alpha$ 的密度正比于 $F(\cos\alpha)$。按[相对转角乘积](../../../ising-to-o-n/work/lee/phase/angle.md#相对转角零点)，$F(\cos\alpha)/F(1)$ 为 $\prod_j(1-p_j(1-\cos\alpha))$ 的极限，$0\le p_j\le1/2$，$\sum p_j\to T$。故比值至多 $\exp(-T(1-\cos\alpha))$，在 $|\alpha|\le(1+T)^{-1/2}$ 时至少 $1/2$。积分归一后即得 (5)。有限图先证，再送自由极限，固定的两个接线可用局部角积分表示。
+事实上相对角 $\alpha$ 的密度正比于 $F(\cos\alpha)$。按[相对转角乘积](../../../ising-to-o-n/work/lee/phase/angle.md#相对转角的零点)，$F(\cos\alpha)/F(1)$ 为 $\prod_j(1-p_j(1-\cos\alpha))$ 的极限，$0\le p_j\le1/2$，$\sum p_j\to T$。故比值至多 $\exp(-T(1-\cos\alpha))$，在 $|\alpha|\le(1+T)^{-1/2}$ 时至少 $1/2$。积分归一后即得 (5)。有限图先证，再送自由极限，固定的两个接线可用局部角积分表示。
 
 取 $F_1=E[U\mid\eta]$，$G_1=E[V\mid\xi]$。由各道局部壳分隔，$F_1=E[U\mid\eta,\xi,V]$，$G_1=E[V\mid\eta,\xi,U]$。条件 Jensen 使 (5) 对 $|F_1-V|,|G_1-U|$ 同样成立。取 $f=F_1/|F_1|, g=G_1/|G_1|$，零值时选本壳一枚预定自旋。这确实是 (3) 所需的一荷读数，内核对全部外角可用有限 Gibbs 积分给出。由 $|f-V|\le2|F_1-V|$ 及另一端同式、三角不等式和 Hölder，有
 $$
