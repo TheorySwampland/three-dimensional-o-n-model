@@ -90,7 +90,7 @@ $$
 $$
 不能对有号项直接作分母 Jensen。用独立性，上式右边等于
 $$
- \iint L_z L_{z'}(K_z-K_{z'})F_{z,y}
+ \iiint L_z L_{z'}(K_z-K_{z'})F_{z,y}
         \ w(y,z,z')\,d\mu(z)d\mu(z')\,dP_Y(y),
 \qquad
  w=E_{z_3,\ldots,z_m}\frac{m-1}{L_z+L_{z'}+\sum_{j=3}^m l_j}.
