@@ -52,6 +52,7 @@ P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正�
 | D3 | [二荷指数](pole/exponent.md)存在，$K(x)=\lvert x\rvert^{-2D_2+o(1)}$，$2\Delta<D_2=2\Delta+\alpha\le3/2$。长区间上 $d_R/d_r=(r/R)^{\alpha+o(1)}$ | G6、D1、D2、[一访平方和](../embedding/association/arm-square.md) | W |
 | D4 | [连续场双端](exact.md)在固定正距处，宽度 $u,v$ 独立，四点正窗平均 $\asymp(uv)^\alpha$。上界允许每腿定点 | D2、D3 | W |
 | D5 | [双荷 Gram](pole/gram.md)使[单端四点首项](pole/asymptotic.md)精确存在，$\epsilon^{-\alpha} F(\epsilon A,B)\to\lvert a_1-a_2\rvert^\alpha h(B)$，不假设共形 | D3、D4 | W，另一端保持分离 |
+| D6 | [各整数荷扇区的径向谱底](convex.md)由同号纯磁词决定，$L_{k+1}+L_{k-1}\ge2L_k$。若 $k\ge2$ 且 $L_k=k\Delta$，则该点没有谱原子 | G1、G7、F3、[共同背景折叠](../embedding/association/harmonic-fold.md) | C，$1<q<2$。不要求 W 或离散谱 |
 
 D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数本身不给唯一的融合系数。
 
