@@ -30,17 +30,17 @@ $$
 $$
 上界由[均值等式](../xy/logline.md#全格上的条件角律)和 Markov 即得。该结论加强了[轴上给定距离列](axis.md#固定轴上的端点)。
 
-对固定时间图的平方泡图，存在固定 $D<\infty$，使 $P_t$ 几乎必然对全部根 $x$，
+对固定时间图，$P_t$ 几乎必然对全部根 $x$，
 $$
  \boxed{\begin{aligned}
-       B_x(R)&=\sum_{y\in x+Q_R} G_u(x,y)^2,\\
-       \limsup_{R\to\infty}\frac{B_x(R)}{(\log R)^2}&=\infty,
-                 \qquad
-       \lim_{R\to\infty}\frac{(\log\log R)^D B_x(R)}
-                               {(\log R)^2}=\infty .
+       \sum_{j\ge1}\left(\sum_{2^j\le |y-x|<2^{j+1}}
+                                      G_u(x,y)^2\right)^{-1}
+                                                  &<\infty ,\\
+       \lim_{R\to\infty}\frac{\sum_{y\in x+Q_R}G_u(x,y)^2}
+                                  {(\log R)^2}&=\infty .
  \end{aligned}}                                                    \tag{3}
 $$
-这给出[逐根磁化率](../xy/root.md#结论)之外的平方不可和性。这里没有把第一项的上极限换为极限。
+这是[逐根磁化率](../xy/root.md#结论)之外的平方不可和性。此项可由原有[两端分解](../xy/factor.md#结论)直接证明，然后将普通参数从分解适用的满测集移到任意更大值。无需使用新负矩。
 
 ## 从小正阶到负矩
 
@@ -81,30 +81,16 @@ $$
 
 ## 逐根泡图
 
-先在耦合中取一个固定格点 $x$，在它属于 $\mathcal I(H)$ 的事件上工作。写 $R_j=2^j$，$S_j=\{y:R_j\le |y-x|<2R_j\}$，令
+在 $r,t$ 之间取任一[两端分解 (1)](../xy/factor.md#结论)适用的 $s$。先在 $P_s$ 中工作，记 $L_z$ 为该文的单臂密度。写 $R=2^j$，$S_j=\{y:R\le |y-x|<2R\}$。有
 $$
-     W_j=R_j^3 g_r(8R_j)^2,\qquad
-     Z_j=R_j^{-3}\sum_{y\in S_j}
-        \mathbf1_{\{x,y\in\mathcal I(H)\}}
-           \left(\frac{g_r(8R_j)}{G_u(x,y)}\right)^m .
+        \frac1{|S_j|}\sum_{y\in S_j}
+             \left|\frac{G_u(x,y)}{G_s(x-y)}-L_x L_y\right|^2
+                    \longrightarrow0\qquad P_s\text{ 几乎必然}.
 $$
-[全格倒数和 (1)](../../../ising-to-o-n/work/infrared/inverse.md#结论)和 (1) 分别给
+事实上按该分解左边的期望沿 $j$ 可和。$L_y$ 是平移协变的，时间律遍历，$0<L_x<\infty$ 几乎必然且 $\mathbb E L_x^2<\infty$。对 $L_y^2$ 应用遍历定理并对两个盒取差，得到
 $$
-                \sum_{j\ge1}W_j^{-1}<\infty,\qquad
-                                \sup_j\mathbb E Z_j<\infty.
+       \lim_{j\to\infty}\frac{1}{|S_j|}\sum_{y\in S_j}
+                     \left(\frac{G_u(x,y)}{G_s(x-y)}\right)^2
+                          =L_x^2\,\mathbb E_{P_s} L_0^2>0 .          \tag{4}
 $$
-后者还用到位置比较 $G_r(x-y)\ge g_r(8R_j)$。由遍历定理，$\mathcal I(H)$ 在各个充分大的壳内都有至少 $c R_j^3$ 个点。因此 Jensen 给
-$$
-           \sum_{y\in S_j}G_u(x,y)^2
-                                \ge c' W_j Z_j^{-2/m}.             \tag{4}
-$$
-
-由 Fatou，几乎必然存在无穷多个 $n$ 使 $n^{-1}\sum_{j=1}^n Z_j$ 被某个有限的样本常数控制。对这样的 $n$，区间 $[n/2,n]$ 里至少 $n/4$ 项不超过四倍该常数，记这些指标集为 $J_n$。Cauchy 给
-$$
-          \sum_{j\in J_n} W_j
-                     \ge \frac{|J_n|^2}{\sum_{j\ge n/2} W_j^{-1}}
-                     \gg n^2
-$$
-此处比值除以 $n^2$ 趋于无穷。用 (4) 得 (3) 的上极限。另在 $n=2^k$ 上，均值超过 $k^2$ 的概率至多 $C/k^2$。因此同样论证给 $B_x(2^{n+1})/n^2$ 乘 $k^{4/m}$ 后趋于无穷。泡图单调，两个相邻取样的 $\log R$ 至多差一固定倍数，故 $D=4/m$ 给出 (3) 末式。
-
-对可数个 $x$ 同取满概率，先得无穷分支上的结论。几乎必然全部实际时间有限，从任意点到该分支任一点都有严格正的给定时间点积。由三角乘积并将球心移动一个固定距离，遂对全体根成立。结论只涉及时间表，故也在其边缘律 $P_t$ 上成立。
+因 $G_s(x-y)\ge g_s(8R)$，由[全格倒数和 (1)](../../../ising-to-o-n/work/infrared/inverse.md#结论)即得 (3) 第一行。对任意尾段用 Cauchy，倒数和可以任意小，遂得第二行。该事件在时间坐标 $u$ 上递增，故由[时间表的随机序](../xy/quenched.md#先验条件尾与增大图)传到 $P_t$。最后对可数个 $x$ 同取满概率。
