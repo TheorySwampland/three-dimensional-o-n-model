@@ -11,4 +11,4 @@
 * [双角内积](../../continuity/winding.md)、[端角谐波](../../os/terminal.md)与[角余弦第三中心矩](../deficit/terminal.md) → [三段闭合](close.md)。用新边闭合三段任意网络时，四个接点处三种异色亏损的初始导数都非负。
 * [已有旁路的内桥](bridge.md)与[四枚环上标号](cycle.md) → [对边比较](opposite.md)。对面一段为普通直边时，在另一段的两个端点间任意增边使实分量四点亏损不减，给出两个二点乘积增量的余量。
 * [同号弧](cycle.md)、[对边计算](opposite.md)与[已有旁路的内桥](bridge.md) → [环上弱弧与仙人掌图](cactus.md)。每边至多在一个简单圈上且圈边强不超过 $1/2$，则任意四个位置的实分量亏损逐边单调。单边版本只需环上两条未改弧较弱，圈外可接任意图。
-* [单位移荷](../../../../phase-diagram/work/fieldpower/oriented.md)与[两端首根公式](../../non-gaussianity/zeroedge/terminal.md) → [谐波响应](frequency.md)。允许串联与加端点直边的任意嵌套，包含所选边的每一步端点关联不超过 $(\sqrt5-1)/2$ 时，每阶响应都有一阶控制，给出四点与首根比较。
+* [单位移荷](../../../../phase-diagram/work/fieldpower/oriented.md)与[两端首根公式](../../non-gaussianity/zeroedge/terminal.md) → [谐波响应](frequency.md)。由[行和次序](row.md)及[有理数展开](row.py)，允许串联与加端点直边的任意嵌套，每阶响应都有一阶控制，给出四点与首根比较。
