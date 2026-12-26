@@ -232,6 +232,9 @@
 | G28 | [局部改权耗尽](work/gauge/exhaustion.md) | G27 | 每个给定基线上的单调极限可复合，保留反射正性。未认同为每个目标质量的齐次周期构造 |
 | G29 | [活动区二次型](work/gauge/coercivity.md)及[全实轴二次压强](work/gauge/quadratic.md) | G27、D13–D14、D18 | 指定中心。$t=0$ 的热场对平方可和窗次高斯，一般质量另按压强切线分档 |
 | G30 | [跨层提升](work/gauge/lifting.md)、[内盒](work/gauge/interior.md)、[边带](work/gauge/boundary.md)和[两种改温次序](work/gauge/limit.md) | G28–G29、D23–D24、G26 | 全部实质量的耗尽压强等于齐次压强差，压强可微点给热场完整边缘的唯一性 |
+| G31 | [有隙回归](work/gauge/return.md)、[异质量正核](work/gauge/pair.md)及[全轴联合唯一性](work/gauge/unique.md) | G30、G28、D23、G21 | 指定 GG 处方。压强可微点的全部周期近似和改权耗尽给同一份热场磁通联合律。折点的左右联合律唯一，未排除其它均值 |
+| G32 | [逐窗斜率下界与压强强凸](work/current/strict.md) | G31、G22、D20、G27 | 任意紧质量段上的全部周期聚点。每个横向非零的固定窗，二点和实特征各有严格的增量下界。未给电荷或观察尺度一致的常数 |
+| G33 | [联合遍历](work/gauge/ergodic.md)、[标量无接触](work/gauge/atom.md)和[全轴的局部中性场](work/gauge/local.md) | G31–G32、G29、D15、G18 | 含可微点及两侧真空，未加质量隙。热场无接触及所有有旋窗的磁通严格四阶也适用于折点中间周期聚点 |
 
 ## D 反项与连续极限
 
@@ -261,6 +264,10 @@
 | D22 | [逐站极限](work/diagonal/site.md)、[高斯标记](work/diagonal/probe.md)、[高层截断](work/diagonal/cut.md)和[磁通律唯一性](work/diagonal/unique.md) | D21、D18、D5、末层气体 | 固定所述参数、反项和周期耗尽，在有隙窗口的全格聚点唯一类别中取磁通连续极限。未知跨正则化唯一性 |
 | D23 | [局部质量插入](work/diagonal/insertion.md)、[一步实核](work/diagonal/kernel.md)、[插入的局部化](work/diagonal/localize.md)及[联合律唯一性](work/diagonal/reconstruct.md) | D22、D12、D18、G27 | 同 D22 两个有隙区间。含固定中心的热场与磁通、任意有界紧支质量改动，允许质量参数随层收敛 |
 | D24 | [高层小场事件](work/diagonal/guard.md)与[全质量压强唯一性](work/diagonal/bulk.md) | G27、D21–D23、反射棋盘 | 固定配平处方、小物理电荷、先热力学后去格距。仿射减除压强局部一致收敛 |
+| D25 | [多盒有限熵估计](work/diagonal/entropy.md)与[局部倾斜压强](work/diagonal/tilted.md) | D23–D24、G27 | 有界 Lipschitz 联合局部源反射复制后的二参数压强唯一 |
+| D26 | [磁通平方周期源](work/diagonal/quadratic.md)与[折点斜率](work/diagonal/endpoint.md) | D25、G31 | 小实源。压强的两侧源斜率是两个单侧真空的磁通方差除以盒体积。可微点的联合唯一性允许趋零的额外周期源 |
+| D27 | [折点选择](work/diagonal/coexist.md)、[次梯度](work/diagonal/face.md)和[端值事件](work/diagonal/selection.md) | D26、G31、G33 | 若有折点。允许有限环面上质量随体积逼近每层质量，能实现整个热密度均值区间。二维次梯度另准许趋零的周期平方源 |
+| D28 | [联合空间的偶扇区隙判据](work/diagonal/even.md) | G31 的正核、G30 的径向序 | 具反射正性的联合真空。联合正隙等价于热场和磁通平方的两类正指数率，未在任意质量证明两者成立 |
 
 ## L 格点对偶
 

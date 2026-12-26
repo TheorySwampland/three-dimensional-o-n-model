@@ -45,7 +45,9 @@ $$
 
 ## 标准规范模型的窗口
 
-[原 Maxwell 积分的精确变换](../work/lattice/maxwell.md)给带涡线权的 Villain 角模型。固定半径也会留下涡线代价。[规范侧导读](../work/gauge/README.md)列明深 Higgs 构造中两套量词。[D22](../work/diagonal/unique.md) 在指定周期耗尽、反项校准、格距序列及有隙窗口内给连续磁通律唯一性的推导。[D23](../work/diagonal/reconstruct.md) 在同一窗口加入真实质量导数场。两项均使用新增的逐层估计，超出已形式化声明。沿[全部实质量](../work/gauge/thermal.md)可同取联合聚点，另有从给定基线[逐块改权至全空间](../work/gauge/exhaustion.md)的极限。两种顺序的[压强相同](../work/gauge/limit.md)，在[压强](../work/diagonal/bulk.md)可微点还给热场的完整边缘相同。一般质量处磁通的联合律仍须比较。
+[原 Maxwell 积分的精确变换](../work/lattice/maxwell.md)给带涡线权的 Villain 角模型。固定半径也会留下涡线代价。[规范侧导读](../work/gauge/README.md)列明深 Higgs 构造中两套量词。[D22](../work/diagonal/unique.md) 在指定周期耗尽、反项校准、格距序列及有隙窗口内给连续磁通律唯一性的推导。[D23](../work/diagonal/reconstruct.md) 在同一窗口加入真实质量导数场。两项均使用新增的逐层估计，超出已形式化声明。沿[全部实质量](../work/gauge/thermal.md)可同取联合聚点，另有从给定基线[逐块改权至全空间](../work/gauge/exhaustion.md)的极限。两种顺序有[同一份压强](../work/gauge/limit.md)。在[压强](../work/diagonal/bulk.md)可微的每一点，**热场与磁通的[全部联合律](../work/gauge/unique.md)唯一**。所有有限实质量至多留下可数个可能折点，在折点向左或向右逼近各有唯一联合律。尚未证明折点确实存在，也未认定不同相的分界必是折点。
+
+[全轴严格响应](../work/current/strict.md)给压强在紧区间上强凸，每个非零横向窗的方差有正斜率下界。每个这样的窗在全部周期聚点都有严格四阶。压强可微点与折点的两侧真空有[共同局域热场与守恒流](../work/gauge/local.md)，未假设这些质量下有正隙。这里的反射空间由中性场生成，仍缺缩放带荷单极和与 XY 的同列识别。
 
 **普通齐次模型的固定层。** [L37](../work/lattice/gap.md) 从两个方向的中性磁通隙推出非零磁荷的指数率下界。[L38](../work/lattice/condensation.md) 在另一端给裸单极长程序，再由 [L39](../work/lattice/stiffness.md) 推得全横向响应。横向响应阈值与单极长程序阈值有相同的首阶裸质量，现有误差在物理质量单位下仍发散，两个阈值是否相等也未知。
 
