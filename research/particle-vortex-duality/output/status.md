@@ -29,6 +29,7 @@ $$
     $$
     的二进步 $j$ 在原点前缀中下密度严格大于 $3/4$。这一比例使用[临界磁轴值的严格三半幂下界](../../ising-to-o-n/work/xy-cft/axis/strict.md)。在每份无磁接触且正距可见的极限上，[一次短边碰撞](../work/bound/collision.md)直接给某个固定比例距离的严格流下界，允许变温。另一条证明分别以[触面双访](../work/bound/visit.md)和[高斯磁场上的总向探针](../work/bound/probe.md)处理非高斯复返点及高斯点。若 $\limsup X_{\lfloor R/2\rfloor}/X_R<1$，下界覆盖全部充分大距离。仍须排除只见磁白噪声的长区间。
 * **多流和局域实现**　一个充分条件是临界[标准柱曲率](../../ising-to-o-n/work/os/vector/twist.md#把三维环带压到一个标准柱体) $\sup_R\mathcal T_R<\infty$。取 $[-R,R]\times[-4R,4R]^2$，自由侧壁，两端面施强度 $\beta_\chi$ 的同向场。$\mathcal T_R$ 是两端横向自旋的跨面相关和乘 $\beta_\chi^2$。[I8](../work/insertion/period.md) 也可改检周期绕数为零的概率或一个横向正弦模。由[全阶响应](../work/insertion/limit.md)、[共同重构](../work/insertion/reconstruction.md)及[局部酉旋转](../work/insertion/strong.md)可得非零局域流。[压到磁空间](../work/insertion/projection.md)保留单次插入，保全部有序多流另看反射范数是否取等。只沿稀疏列也有[单剂量波形判据](../work/insertion/peak.md)。
+* **长区间上的稀疏条件**　[H40](../work/shell/banach.md) 允许只在任意长的一批平移区间中有正比例的二进步满足同一柱界。选列得到有序重构，普通磁场可见还需同批磁盒和的比例增长。[H41](../work/shell/fourth.md) 给分离四流非 Wick，[压缩流](../work/shell/magnetic.md) 保留单次有序插入，未给这种稀疏条件下的任意重叠接触或自伴性。
 * **单窗的非高斯性**　有正距磁见证时，[一枚有旋窗方差有界](../work/insertion/dipole.md)可推出每枚光滑紧支有旋窗的净流四阶累积量有严格正下极限，允许磁接触。未假设全部流矩有界，故不从该结论直接认定任意弱聚点的四阶累积量。
 * **共形磁场的荷谱**　若单条磁子列已共形且 $1/2<\Delta<1$，无需标准柱条件就有[荷谱底](../work/shell/local.md) $L_q\le C|q|^{3/2}$ 及[固定荷态数](../work/shell/count.md) $\log N_q(E)\ge cE^{2/3}$，后者取 $E$ 充分大且 $|q|\le cE^{2/3}$。再加一个[可比周期的波形增压界](../work/shell/packet.md)可得 $L_q\asymp |q|^{3/2}$。识别维二局域初级的额外假设见[径向推导](../work/radial/README.md)。
 
@@ -36,6 +37,20 @@ $$
 
 * [S11](../work/current/exponential.md) 和 [S12](../work/current/harmonic.md) 取 $u_k(R)=\langle z_0^k\bar z_{R e_1}^k\rangle^{1/2}$。全部固定整数荷 $z^k/u_k(R)$ 在互异位置能与任意重叠流窗、全部固定阶接触及有限复源同读，沿全格距收敛。任一 $k$ 荷和反荷的单流三点式由通量 $k$ 确定。单位荷和二荷还可彼此重叠涂抹。
 * [S13](../work/current/sphere.md) 给上述处方包括接触的共形协变，可直接在 $S^3$ 读取每个外荷表的净流正测度。另在较弱假设下，[S10](../work/current/gram.md) 给实流的条件密度。若若干窗的旋度在一开集线性无关，即使给定外部净流，它们仍有处处为正的整密度。
+
+* [S19–S21](../work/current/fusion.md) 对真谐波另给一套条件。保留全格距共形磁极限和标准柱界，以有限自由环的正场检验、磁谱底实现和逐荷严格凸性代替单盒预测。可用磁应力四点 $B>0$ 和全格距单流投影余量为零。带接触流时按所用的单流实现读取。
+
+**平面压强、球面能量和大荷流。** 用正时间键偏移 $-iu/R$，$g$ 为原格相对零偏移的单位体积增压，先送周期时间再送两横宽，可用自由或周期横截面。设 $G_{\rm X}(u)$ 为 $R^3g(u/R)$ 的同列极限。以 $L_k$ 表磁场径向空间中荷 $k$ 的能量底。
+
+* [S14](../work/current/rung.md) 和 [S16](../work/current/carpet.md) 只取临界标准柱界与一条共形磁子列，$1/2<\Delta<1$。$\sqrt{4\pi}L_k/k^{3/2}$ 的下极限至少为 $2/(3\sqrt{3\underline c})$，其中 $\underline c$ 是任一同列压强聚点 $G_{\rm X}(u)/u^3$ 向零的对数平均下极限。上极限不超过普通磁窗的[宽板费用](../work/thermal/planar.md) $I_{\rm mag}(1)$。
+* [S15](../work/current/stereo.md) 取 S13 的假设。[S18](../work/current/projection.md) 另只需一条共形磁子列、临界柱界和单流由维二磁初级实现且反射范数取等。两种情形均有
+    $$
+      G_{\rm X}(u)=c_*|u|^3,\qquad
+      \lim_{k\to\infty}\frac{L_k}{k^{3/2}}
+                     =\frac{2}{3\sqrt{12\pi c_*}}.
+    $$
+    S18 单独使用时不认同 $z^k$ 的真实格点极限。
+* [S17](../work/current/flux.md) 回到 S13，先对每个固定 $k$ 取连续极限。给定两点 $a,b$ 的出流 $k\delta_a-k\delta_b$，归一正律下 $X/k$ 以速度 $k^{3/2}$ 指数集中到 $|\nabla p|\nabla p/(4\pi)$，其中 $p(x)=\log(|x-a|/|x-b|)$。允许窗穿过端点。偏离费用已有整个球面强对偶的闭集上界。
 
 ## 质量取极限的三种次序
 
@@ -46,6 +61,8 @@ $$
 | 极限磁空间中的一流两磁 | [M15](../work/current/threshold.md) 从分离三点读出投影谱底 $2M_{\rm vis}$ | 有非零磁二点、谱锥、型局域性和单位荷交换子。$M_{\rm vis}$ 是单磁场在极限中可见的谱底，可能高于 $\mu$ |
 
 后两行使用[因果交换子的谱界](../work/thermal/commutator.md)。M16 另在原格用[带荷平面片](../work/thermal/plate.md)保住阈值附近的谱权。[M19](../work/current/filter.md) 允许发散系数的短支撑读数时，可无柱条件选出各荷的低能向量。这类序列能看见的阈值未必由固定磁窗取得。
+
+[M84–M85](../work/thermal/planar.md) 用每对一枚正负普通磁窗组成面积阶阵列。纵距 $L$，横宽 $AL$，先在每个固定阵列上取连续极限，再送 $L$，最后送 $A$。每体积负对数极限 $I_{\rm mag}(b)$ 为面密度 $b$ 的凸函数，原点右导数为 $M_{\rm vis}$，且 $I_{\rm mag}\ge G_{\rm X}^*$。[M91](../work/thermal/ladder.md) 在 S18 条件下给等号。[M92](../work/thermal/warmplate.md) 另加 [R16](../work/radial/purity.md) 的实际升温条件，紧热剂量列也保留该等号和 $M_{\rm vis}=\mu$。这一步沿固定物理横宽先制备每个整数荷的柱底，不需要柱能级在连续极限中不简并。
 
 **从 Ising 迁来的温度形变。** [T19](../work/thermal/sparse-flow.md) 只假设临界柱曲率超过大门槛的下密度足够小。由磁增长纪录、单键热预测和积分热对选出一条共同列及单位 $T_R$。每个有限 $t\ge0$ 取 $\beta_R(t)=\beta_\chi-t/T_R$，临界磁单位不变，保留非高斯磁场、非零局部流、接触和连续不减的 $\mathfrak m(t)=\lim Rm(\beta_R(t))$。两流谱底为 $2\mathfrak m(t)$。尚缺真实临界柱条件，也未证有有限 $t$ 使 $\mathfrak m(t)>0$。逆质量选温可以预设 $\mu$，不能据此推断热剂量有限。若有统一柱界与热尺度，某个 $1<y<2$ 使 $(Rm)^y$ 在每个紧剂量段[一致 Lipschitz](../work/thermal/lipschitz.md)，且质量本身的剂量导数在 $L^p$ 中强收敛，$1\le p<y/(y-1)$。另有[正质量磁场的无零盘](../work/mass/zero.md)，仅用实际磁化率与相关长度，无须柱条件。各档条件见[温度形变](../work/thermal/README.md)和[磁质量](../work/mass/README.md)。
 
@@ -112,7 +129,16 @@ $$
              h_*(t)=\lim_{b\to\infty}m_b(t)/b
                          =\inf_{b\ge1}m_b(t)/b
 $$
-的闭球，其中 $m_b$ 是先去格距后的磁荷谱底。两份热端点给同一半径。圆环的剂量半宽正是 $h_*/\|u\|_\infty$，可与 XY 的 I41 直接比较。尚未认定半径等于 $m_1$。此外 [G128](../work/guard/physical.md) 给出的零源 Hessian 为 $c_e^2 W(t)$ 倍单位矩阵，已知 $\limsup_N U_{N,t_N+}\le w_{t+}\le W(t)$。大偏差的次序可交换，零动量留数尚不能据此交换。
+的闭球，其中 $m_b$ 是先去格距后的磁荷谱底。两份热端点给同一半径。圆环的剂量半宽正是 $h_*/\|u\|_\infty$，可与 XY 的 I41 直接比较。尚未认定半径等于 $m_1$。此外 [G128](../work/guard/physical.md) 和 [G139](../work/guard/equality.md) 将零源 Hessian 精确识别为 $c_e^2w_{t+}$ 倍单位矩阵，包含热折点。仍只有 $\limsup_N U_{N,t_N+}\le w_{t+}$，格距与零动量留数尚未交换。
+
+[G135–G137](../work/convex/survey.md) 给固定物理平滑热场与磁场的平移经验律。实恒源或指定三向磁密度下，体积率由有方向的局部增压读出。[G143–G145](../work/convex/isotropy.md) 给平移不变混合上的仿射性与全正交协变。[G152–G154](../work/insertion/zero.md) 另给光滑有旋窗复零点的分布检验。固定非零观察长度时，GG 单窗矩母函数为二阶，XY 在柱界和有限缩放质量下为三阶。
+
+**面积阶单极与一般流窗。** [G129–G133](../work/current/transport.md) 将给定点荷的散度留在大偏差中。每个物理半径 $r$ 的球内荷量至多 $C(1+r^2)$，点间有统一正物理距离。对 $L^{-2}\sum b_i\delta_{x_i/L}\rightharpoonup f$ 的中性阵列，真实点定标后的配分比给
+$$
+     \lim -L^{-3}\log \Xi_q[1]=D_t(f)
+                   =\min_{\operatorname{div}v=f}\int A(t,v).
+$$
+带荷归一律的率就是上式中散度约束的积分减 $D_t(f)$。可与格距同时或先连续。相同点数与标号的两表可直接取距离配分比。[G132](../work/current/dilution.md) 的稀释一次项是 $h_*$ 乘最小总运输距离，二次比值为 Newton 能除以 $2c_e^2 w_{t+}$，允许无穷。[G134](../work/current/concentric.md) 以两张同心球壳读出整条磁密度代价。
 
 ## 磁荷质量和线性磁通隙
 
@@ -134,7 +160,7 @@ $$
                     m_J<2\inf_{b\ne0}m_b.
     $$
     在 $s\le -A_+ e^4$ 时，两种质量都为零，单位荷有正平台。因此若以同一长度比匹配一份满足两倍质量等式的无序 XY 磁场和单流，必要条件为 $|s|\le C e^4$。若只知 M16，还须认同缩放磁质量与可见磁质量，方可使用这项排除。
-* **经典涡旋的主项。** [M80](../work/mass/vortex.md) 在 $t=0$ 先取指定的连续族再令 $e\downarrow0$，得到 $\sup_{b\ge1}|e^2m_b-E_b|/b\to0$，$E_b$ 是[二维经典涡旋能量](../work/mass/classical.md#连续的变分数)。$0<\kappa\le1/8$ 时，$e^2h_*(0)\to2\pi\sqrt{2\kappa}$。这个主项没有给出有限电荷下的精确公式。
+* **经典涡旋的主项。** [M80](../work/mass/vortex.md) 在 $t=0$ 先取指定的连续族再令 $e\downarrow0$，得到 $\sup_{b\ge1}|e^2m_b-E_b|/b\to0$，$E_b$ 是[二维经典涡旋能量](../work/mass/classical.md#连续的变分数)。$0<\kappa\le1/8$ 时，$e^2h_*(0)\to2\pi\sqrt{2\kappa}$。[M82](../work/mass/binding.md) 在 $0<\kappa<1/8$ 时给 $m_1-h_*(0)\ge c_\kappa/e^2$。此处比较同一连续族的单位荷与大荷斜率。[M88](../work/mass/mesh.md) 允许格距与弱电荷联动。[M97–M98](../work/mass/heavy.md) 的先固定格距深冻结则有另一种量词，不能由其二倍质量等式推回连续配平点。
 
 **匹配的必要条件。** 在观察长度 $L_l$ 下，设带单位荷的局部单极可按所述端点整饰，支持缩为一点，匹配同一 XY 列的分离二、四点，并有正距磁见证。由 [L20](../work/lattice/scale.md)，
 $$
@@ -152,6 +178,14 @@ $$
 * **无序与有限横向系数。** [P10](../work/match/finite.md) 取固定 $0<\beta<\beta_\chi$ 的自由净流，或在标准柱界下取 $Rm\to\mu\in(0,\infty)$ 的连续净流。与 GG 中 $\chi_t<\infty$ 的连续单侧律比较。各以自己的横向二次系数 $\chi$ 取 $L=\lambda\chi$，再乘 $\sqrt\lambda$，两侧的有限组读数都在二阶 Wasserstein 距离下趋于 $W(\operatorname{curl}h)$。只匹配一枚有旋窗的非零有限方差也能确定长度比。极限协方差仅含对角项。
 * **有序与正 Maxwell 留数。** [P11](../work/match/ordered.md) 取有正磁化的自由 XY 和 $t\ge t_0$ 的充分细固定 GG 层，各取 $L=\lambda/\sigma$。$\sigma$ 分别是自旋刚度和单位电荷磁通的零动量横向系数。再除以 $\sqrt\lambda$，两侧均得 $W(P_T h)$。同时插入相距趋于无穷的任意有限个整数荷，以各自远距二点振幅定标，极限为一枚独立的均匀圆周相位的相应幂。该对应保留流窗与端点重叠及全部固定阶流插入。[L94](../work/match/exchange.md) 使质量门槛对所有固定整数荷相同。
 * **有序侧先去格距。** [P16](../work/match/phase.md) 将同一联合对应传给原 GG 的两份连续热端点，只需逐点定标后的单位单极平台为正，这在所有充分大固定质量均成立。长度取 $L=\lambda/(c_e^2w_t)$，磁通按 $J=*F/(2\pi)$，其源为 $h(\cdot/L)/(\sqrt\lambda L)$。[P14](../work/match/plateau.md) 和 [P15](../work/match/remote.md) 还允许点距、波长趋于无穷同时格距趋零，任意相对速度下均有相位因子化。这个次序中，真空极限同为上述高斯律当且仅当定层零动量系数趋于 $w_t$。
+
+* **有序角涨落。** [D67–D68](../work/diagonal/compare.md) 按两侧刚度换算，以真实整数外荷的有限符号和测角源。一次角源导数与全部固定阶流导数的联合响应相同，整份公式匹配还要 GG 角系数等于一。[D72–D74](../work/diagonal/pointwise.md) 单列无平台荷的 $L$ 倍远点对与重叠磁通，允许首项为零。
+
+## 宏观带荷检验与红外极限
+
+[P17](../work/match/sheet.md) 对照两张宽板。在 XY 的一个长度对应 GG 的 $\lambda$ 个物理长度时，GG 给每面积每长度费用 $\lambda^3 A(t,b e_0/\lambda^2)$。若同时匹配两个模型的单位荷谱底和稀释后每单位荷的费用，就要有 $m_1=h_*$。在前述 M82 的区间与配平点，这两项不能同时成立。
+
+先求每个固定 $\lambda$ 的长波体积率，再送 $\lambda\to\infty$。[P18](../work/match/conformal.md) 在此顺序将一种固定正密度的临界宽板检验等价地化为 $G(t,H)\sim c_*|H|^3$ 于 $H\to0$，并等价地给出完整的宏观散度与实窗费用。[P19](../work/match/ends.md) 随后把两张球壳缩向两点，GG 的完整大偏差率与 S17 的 XY 闭集上界相同，两侧指数集中到同一确定场。规范侧仍是多枚单位荷。小源三次渐近、XY 对应的一般开集下界、固定窗的红外极限交换均未得到。
 
 ## 可实现的格点对应
 
