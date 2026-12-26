@@ -2,7 +2,7 @@
 
 [证明路线](route.md)分开说明全格距选择和给定唯一性后的共形证明。[结果与依赖清单](result.md)按上游结论、推导入口和外加条件排列。
 
-近期入口为[所有尺度上的普通单根和二荷增长](result.md#普通单根的整段损失和二荷增长历史)、[四阶亏损及自由环检验](result.md#全尺度增长与原格正场压强)、[周期压强和角误差](result.md#周期压强与平面比较的可用误差)以及[中面投影与法向变分](result.md#中面给定后的真角比较和法向交换子)。
+近期入口为[全尺度增长](result.md#全尺度增长与原格正场压强)、[平面几何和量子空间](result.md#保护切分全尺度几何费用及平面物理空间)、[白报告的后验尾](result.md#后验尾局部改值和等时单腿)及[单磁热损失和局部时间片](result.md#热损失光面最低扭率与局部时间片)。
 
 固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**全格距唯一性、无条件共形和无条件应力构造仍待证明。**
 
@@ -17,13 +17,13 @@ $$
 
 **每份磁聚点上的共同结论。** 给定任意一条磁场收敛列，可用[联合重构](companion.md)和[内在二荷](drift/intrinsic.md)的历史条件。[正场局部限律及压强](operator/field.md)由同一份零场磁律决定。[单盒磁恢复 (P)](aperture/cube.md)、[多盒强投影及开区 Markov 分隔](aperture/local.md)均无需 W。对两只充分远的真盒，[二阶预测](multiplication/uniform.md)还可用不依赖格距的有限秩逼近。极限之间的识别仍待证明。
 
-**从 W 接到应力。** 给定 W，[小盒命中](twoleg/grid.md)与[柱纪录排除](comparison/entry.md)给出[标准柱曲率界 H](../os/vector/twist.md)，再推得正场检验 U，进而有[单盒磁恢复 (P)](tilt/iterate.md)、[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。此时共形只缺一枚迹二点为零。若成立，自动有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
+**从 W 接到应力。** 给定 W，[小盒命中](twoleg/grid.md)与[柱纪录排除](comparison/entry.md)给出[标准柱曲率界 H](../os/vector/twist.md)，再推得正场检验 U，进而有[单盒磁恢复 (P)](tilt/iterate.md)、[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。由[实时间应力](pairsector/wightman.md)及[环带耗散](pairsector/damping.md)还得到有限双锥的局部时间片。此时共形只缺一枚迹二点为零。若成立，自动有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
 
 ## 从原格比较接两项目标
 
-**全列选择。** [压强前缀与圆盘上界](cofinal/bound.md)和[阶梯转矩](selection/torque.md)已给角档可和性所需的费用。当前缺[闭口项与固定臂下界](secant/README.md)，以及沿平静段的[复热投影检验](fixed/quarter.md)。[固定矩形与完整条带](modular/partition.md)和[异侧薄带](selection/same.md)两处旧的链式方向已撤回，适用范围见[结果清单](result.md)。后续仍需同场的势差和[实际访问中的相对漂移](relative/metric.md)。
+**全列选择。** [上半壳振幅](guard/amplitude.md)与[带保护的四项切分](guard/strip.md)在每个固定方向恢复完整条带率。[方环开缝](guard/ring.md)及[局部费用求和](selection/bootstrap.md)给各档几何费用和方环闭口信息的一致上盖，[扣周长圆盘熵](secant/exponential.md)有指数矩。原来的两处链式方向问题见[结果清单](result.md)。仍需比较物理和磁读数的条带率，取得局部时间窗内的有号下界和[平静时的取等检验](fixed/quarter.md)，再处理同场势差及[局部访问](isolation/passage.md)。
 
-**从 W 推共形。** 在光面上令 $P_u$ 为平移，$\mathcal R$ 为反向曲率。给出 $\mathcal R\ge(\Delta-1/2)P_u$ 可沿[正振子](copy/harmonic.md)推共形。给出 $\mathcal R\le P_u$ 也可由[单向等距半群](weakform/onto.md)和[横向切分](copy/row.md)推共形，压强输入已有[原格推导](cofinal/bound.md)。两者都是全域的形式比较，尚未取得任一。另一条路线用[整面生成元](membrane/generator.md)，[二阶及更高阶的端点差](membrane/triple.md)为 $o(s)$，[一阶差除以间距后的极限](membrane/crossing.md)只依赖中面上的乘积。还未证明这一极限消失或生成元为零。
+**从 W 推共形。** 在光面上令 $P_u$ 为平移，$\mathcal R$ 为反向曲率。给出 $\mathcal R\ge(\Delta-1/2)P_u$ 可沿[正振子](copy/harmonic.md)推共形。给出 $\mathcal R\le P_u$ 也可由[单向等距半群](weakform/onto.md)和[横向切分](copy/row.md)推共形，压强输入已有[原格推导](cofinal/bound.md)。单一输入可用[短时的模共轭比](modulus/short.md)。在[完整齐次白报告](sampling/continuum.md)上，也可检验后验协方差前四特征值和的时间积分，在一列中间尺度证明一次严格超过一的上尾指数。尚未取得这些比较。另一条路线用[整面生成元](membrane/generator.md)，[二阶及更高阶的端点差](membrane/triple.md)为 $o(s)$，[一阶差除以间距后的极限](membrane/crossing.md)只依赖中面上的乘积。还未证明这一极限消失或生成元为零。
 
 [比较及依赖 X1–X110](result.md#磁场唯一性与共形性的原格比较)、[普通桥与正场 X111–X119](result.md#普通桥的命中与正场检验)和[真实报告 X120–X125](result.md#从同一份报告到共形响应)把已取得的估计与条件检验分开。
 

@@ -19,5 +19,7 @@
 | [A13 共同标签](label.md) | W、U、[两片条件振幅](../hitting/product.md)、[面角投影局域性](../hitting/support.md)、磁楔对偶 | 给定余面后，半面和远小片相对条件边缘积的极限密度的零区恰为两份共同离散标签不等之处。排除这一标签足以消去 A8 的熵率差 |
 | [A14 单份上半壳](hemisphere.md) | A13、[穿带真角](../transmission/notch.md)、整面及盒壁的 Markov 性、[固定真盒的远端增益](../hitting/support.md) | 余面加一份上半壳可以任意精确地恢复每个共同标签事件。可改用一道无限竖直半平面。两份边界下上半壳预测的亲和系数下尾检验足以消去标签 |
 | [A15 对角投影](pinching.md) | A8、A13、[稀有尾](../hitting/margin.md)、[固定真盒的远端增益](../hitting/support.md) | 对任意正离方窗，磁期望是按反楔内可数标签所作的对角投影，标签熵由原面条件信息控制。磁空间投影属于物理空间上全局磁代数的中心 |
+| [A16 极大交换](masa.md) | A13、A15、[半面及其内孔](../hitting/support.md#半面及其内孔) | 有界面片的全部磁乘子在物理空间生成极大交换代数。故全局磁网的对易代数等于其中心 |
+| [A17 每个聚点](subsequence.md) | [原格分隔](../twoleg/ramp.md)、[平稳计划](../twoleg/stationary.md)、[单盒恢复](../aperture/cube.md)、[两侧幂](../twoleg/design.md) | 对[整面一阶逼近](../hitting/margin.md)、[条件振幅](../hitting/product.md)、[面角投影](../hitting/support.md)及 A13–16 全部去掉 W。给定余面后远端增益的幂可取严格大于 $1/2$ |
 
 A1 只控制平直切面，仍需证明运动剖面的局部费用。A2、A3 使用同一张带符号表，需验证该表对实际磁网的构造和切口替换。A4、A5 与原格角预算之间还缺 $Z(a)$ 的相应下界，或磁臂初斜率的直接上界。

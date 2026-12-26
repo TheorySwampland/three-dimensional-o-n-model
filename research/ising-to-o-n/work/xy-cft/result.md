@@ -1,6 +1,6 @@
 # 三维自由 XY 的结果与依赖
 
-**平面比较的适用范围。** X26 的固定矩形上盖完整条带率方向已撤回，X245 末节的相应用法须补前提。X371 保留闭口代价及直臂结论。X243 的[异侧薄带](selection/same.md)式 (7) 也有链式方向问题。X372–373 已用[阶梯转矩](selection/torque.md)独立恢复 X244、X278–279 的消角和有号比较，并给角档求和。X473 又以[异侧长斜翼](selection/band.md)恢复 X243 所需的异侧平均小量。X284、X304 的更快下降及 X318 的正幂仍暂停。X305 所用加权费用未证，X427 已绕过这项。下表保留相关原尝试及条件，采用新证明时按 X372–373 的速率和上游。
+**平面比较的适用范围。** X26 的固定矩形上盖完整条带率的原证撤回。X484 已由[带保护的四项切分](guard/strip.md)恢复该方向，X485 得到一致的方环上盖。X245 的物理条带率与磁条带率仍须比较。X243 的[异侧薄带](selection/same.md)式 (7) 也有链式方向问题。X372–373 已用[阶梯转矩](selection/torque.md)独立恢复 X244、X278–279 的消角和有号比较，并给角档求和。X473 又以[异侧长斜翼](selection/band.md)恢复 X243 所需的异侧平均小量。X284、X304 的更快下降及 X318 的正幂仍暂停。X305 所用加权费用未证，X427 已绕过这项。下表保留相关原尝试及条件，采用新证明时按 X372–373 的速率和上游。
 
 固定零场最近邻铁磁模型在磁化率端点 $\beta_\chi$ 的全格自由态。不识别 $\beta_\chi$ 与磁化阈值。除注明的已有定理外，以下均为研究推导，待复核。**非高斯重构子列已知。格距全列收敛、共形子列存在、从原格无条件构造应力尚未得到。**
 
@@ -1093,3 +1093,17 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X480 | [偏心点对的光面密度](pairball/profile.md)确定正剖面。[纯自旋二的光线积分](pairball/abel.md)与[有限自旋](pairball/finite.md)限制活跃自旋只有二。[远端上盖](pairball/tail.md)及[最低扭率](pairball/minimum.md)给一般情形 $1<\tau_*\le2\Delta$，$w_{2+\tau_*,2}<0$ | X434、X394 | W。除光面密度外另取磁四点共形、$B_{\rm mag}=0$。最低扭率只指与真实螺旋度二配对活跃的谱，未排除该分支 |
 | X481 | [两列有号谱](pairsector/mixture.md)可满足所列中点式，正剖面亦可与[质量和形状](pairsector/model.md)在同一模型实现 | X434、[质量方程](atlas/pencil.md) | 仅为约束的局部模型。没有实现交叉对称四点或局域 Lorentz 网 |
 | X482 | **[环带耗散实现局部时间片](pairsector/damping.md)**。双锥内任意正厚中心时间片的磁代数等于双锥磁代数。平坦权插值给共同光滑域的收缩半群，局部交织再以短时平移去掉像空间限制 | X391–392、X435 的[几何加长](pairsector/advance.md) | W。不要求截断荷有一次相对下界或本质自伴。抽象步骤要求对实际局域对易代数的从属、局部平移及多项式图界 |
+
+## 保护切分、全尺度几何费用及平面物理空间
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X483 | [上半壳振幅的对数截断](guard/amplitude.md)将测后平均纯态熵上盖为 $C[1+I(X:Y\mid M)+I(XY:T\mid M)]$，$T$ 只读上半图。由[矩形及圆盘](guard/square.md)与[有限尖端](guard/cone.md)得 $C(1+R/w)$ 及对数尖端费用 | X411、[双圈测量](entropy/collar.md)、[上半图](../ising-ii/screen.md) | 原格，允许预读平面真角任意子表，按实际概率平均 |
+| X484 | **[固定方向的完整条带](guard/strip.md)** 给 $i_\nu(w)\le C/w$，$\lvert R i_\nu(zR)-D^{-2}J_\nu(DR,D^2R,zR)\rvert\le C_z/D$。原格轴向极限等于 $Z_{\rm p}(z)$ | X483、X320 的物理率、[Ising 四项切分](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Entropy/Partition/Sum.lean#L59) | 原格，$zR\ge2$，$D\ge100(1+z)$。另证 X26 撤回的方向，未把物理率换成磁率 |
+| X485 | [方环开缝](guard/ring.md)给 $N(a)\le C(1+a/s)+4G(a/16,2s)$。按[局部增量求和](selection/bootstrap.md)得**各档几何费用及 $N(a)$ 一致有界**，$R^2B_0(R)=O(1)$、$J-2A=O(1)$。每个前缀的有号平均满足平衡界 | X483–484、X370、X372–373、[直边薄口](armmotion/window.md) | 原格。不能仅用有号平均去掉时间抵消 |
+| X486 | [扣周长圆盘熵的指数矩](secant/exponential.md)给 $\int_0^T\exp(c\sup_{\lvert u\rvert\le1}\lvert D_*(e^{s+u})\rvert)ds\le C(1+T)$ 及 $-C\log(2+t)\le D_*(e^t)\le C$ | X485、X372–373 | 原格平均，固定宽度窗。下界未达常数级 |
+| X487 | [磁乘子的极大交换性](armmotion/masa.md)使物理空间上全局磁网的交换子恰为其中心。[两种原格指数和双白环](armmotion/subsequence.md)去掉 X397、X444 的面角部分及 X447–448 的 W | X364–368、X411–413、X415、X447–448 的同列论证 | 每一磁聚点。尚未证明中心平凡 |
+| X488 | [条件秩一投影](cofinal/reset.md)及[方片上全部量子压缩](cofinal/generate.md)都可由任意小片代数生成。[小开盒真空循环](cofinal/open.md)使漏任一固定开片的磁乘子有唯一相应物理提升 | X445、X487、[同层对偶](modular/duality.md) | 各磁聚点。允许任意固定正余量。X445 的开缝和小网格也已去 W |
+| X489 | [有限格形的局域投影](cofinal/shape.md)和[条件振幅](cofinal/collar.md)允许有界端为有限个轴向矩形之并。[双尺度远端](fixed/relay.md)及[矩形面芽](fixed/sheet.md)在任意正余量内识别真角与局部磁记录 | X487–488、X412–413、X447 的[提升](hitting/lift.md) | 无 W，保留正则参数及近似几何 |
+| X490 | [共同漏片时不再给出该片](screening/third.md)仍有反向一致绝对连续。[两孔乘积坐标](armmotion/product.md)将整个物理空间识别为条件积 $L^2(q)$，磁投影即密度正区指标 | X446–448 的标签、X487–488 | 任一磁聚点，互离正则方孔。没有把全余面下的密度零区排除 |
+| X491 | [重复有限读数的共同编号](comparison/orbit.md)使一侧保真空自同构的混合可在长条上无损。若共同不动空间为磁空间，并保持局域物理代数及时空平移，则 $Z_{\rm p}=Z$ | X320、X487、[物理复制](armmotion/physical.md) | 条件判据，不需有限指数。尚缺有局域性及不动空间要求的作用，或文中的一侧实现 |
