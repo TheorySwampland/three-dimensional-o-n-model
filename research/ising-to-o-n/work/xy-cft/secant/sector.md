@@ -14,18 +14,18 @@ $$
 $$
  \boxed{\begin{aligned}
   \int_0^{k\ell}|C_{j+1}(t)-C_j(t)|\,dt
-                             &\le C e^{-c j^{1/3}} P_k,\\
+                             &\le C 2^{-c j} P_k,\\
   \int_0^{k\ell}|D_*(e^t)-C_j(t)|\,dt
-                             &\le C e^{-c j^{1/3}} P_k,\\
+                             &\le C 2^{-c j} P_k,\\
   \int_0^{k\ell}|D_*(e^t)+N(2e^t)/2|\,dt
                              &\le C P_k.
  \end{aligned}}                                                     \tag{1}
 $$
-$N$ 是[方环的闭口条件信息](ring.md#方环只剩闭口)。最后一行使[任意一批末端 (1)](balance.md#有号公式和取等)两式中的 $m^{-\delta}$ 都可换为 $1/m$。再将该处末行的 $\int_0^t(Y-F_v)$ 用[可和的割线估计 (5)](../selection/shift.md#直臂和力可省去全部额外级数)上盖，有
+$N$ 是[方环的闭口条件信息](ring.md#方环只剩闭口)。最后一行使[任意一批末端 (1)](balance.md#有号公式和取等)两式中的 $m^{-\delta}$ 都可换为 $1/m$。再将该处末行的 $\int_0^t(Y-F_v)$ 用[割线幂界 (8)](../selection/power.md#直臂作功和有限割线)上盖，有
 $$
  \mathbb E_I\left|\int_0^t(F_v-X)
        +\frac{N(2e^t)}{2\pi}+\frac{D_*(1)}\pi\right|
-           \lesssim \left[m^{-1}+e^{-c(1+|\log v|)^{1/3}}\right]P_k
+           \lesssim \left[m^{-1}+v^c\right]P_k
 $$
 对 $0<v\le1/16$ 成立。不要求压强均值上界，也不需要读取 $k$ 之后随边数增长的一段压强。
 
@@ -84,6 +84,11 @@ $$
                     m_b((k-j+i+C_2)\ell) ,
                                                                     \tag{4}
 $$
-$C_2$ 为固定整数。取 $i\le j/2$，若指标非正，用 $m_b(0)\lesssim b$，这是[角的总积分](corner.md#局部式)。否则用[可和的角度估计 (1)](../selection/shift.md#多读一段较短的压强前缀可换得可和的角度误差)。该处的额外级数仅 $O(j^{2/3})$，而本角矩的上端至少已向左移 $j/2-C_2$ 级。因此在充分大的 $j$ 上，所用压强至多为 $P_k$，角矩至多为 $C e^{-c j^{1/3}}P_k$。对 $i>j/2$ 则用 $m_b\le C P_{k+i+C_2}$，由 $P_{k+i+C_2}\lesssim 2^{\sigma i}P_k$，这一尾部的和至多为 $C2^{-(1-\sigma)j/2}P_k$。
+$C_2$ 为固定整数。若指标非正，用 $m_b(0)\lesssim b$，这是[角的总积分](corner.md#局部式)。否则按[角矩幂界 (1)](../selection/power.md#近展开角的幂次收缩)，
+$$
+  m_b((k-j+i+C_2)\ell)
+       \lesssim b^\rho P_{k+i+C_2}\lesssim 2^{-\rho j+\sigma i} P_k .
+$$
+乘 $2^{-i}$ 求和仍保留 $2^{-\rho j}$，因为 $\sigma<1$。
 
 将 (4) 代入 (3)，$L$ 向负时间延为常数，得 (1) 第一行。有限多个较小的 $j$ 用[固定边数的变分](balance.md#每次将边数加倍)即可。对固定 $R$，正多边形与内切盘的对称差面积趋零，扣周长项也收敛。且 $2n A_b(z_j)\lesssim d^2$，由单点界。故 $C_j(t)\to D_*(e^t)$。直接对 (1) 第一行求和，减小 $c$，即得第二行。最后 $C_1(t)-C(t)$ 只是一段固定倍数的角矩，仍付可用费用，用[方形基准 (4)](ring.md#方环只剩闭口)即得末行。

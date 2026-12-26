@@ -791,3 +791,13 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X315 | [两种高荷的三半主幂](multiplication/power.md)给 $c j^{3/2}\le\lambda_j\le p_j\le C j^{3/2}$，且 U 等价于 $\limsup_j\lambda_j/p_j=1$ | X198、X294、[逐壳估计](../../../particle-vortex-duality/work/shell/charge.md)、[中介](hitting/median.md) | W、H。尚未将两个主幂的最高阶系数作同一物理读数 |
 | X316 | [逐径首达](hitting/radial.md)与[逐路分散](interior/content.md)使正接线的删弱环支持 $1+\sigma+\xi$ 阶 Frostman 概率，$\sigma>0$ 固定、$\xi<\lambda_2$。点数至少 $c l^{1+\sigma}/b_l$ | X236、X273、[小硬端](smoothing/ladder.md) | 逐路只用 H，合成用 W、H。已严格高于二维，未到体积阶 |
 | X317 | [只读边观测的半径](pruning/radius.md)得到铁磁细分图，半径分布满足 FKG，增边给原半径的随机支配 | X291 | 有限图。剩余固定半径下的半边角差协方差未定号 |
+
+## 平面主项和单个复热准备
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X318 | [近展开角的收缩](selection/power.md)把 X284 的前缀费用改进到 $C b^\rho P_k$，$\rho>0$。[全部短边的求和](secant/sector.md)将 X304 的有号误差进一步压到 $C(m^{-1}+v^c)P_k$ | X278 的薄带和双折点、X284 的[两翼选线](selection/shift.md)、X304 的凸帽 | 原格，无压强均值前提。误差在初始时刻到所选末端的积分中，仍缺所有晚期窗口的比较 |
+| X319 | [全时间柱](secant/slab.md)在四个周期象限精确保留自由角过程，每步相对熵至多 $\delta_n$。[多时量子词](secant/word.md)在同一周期低能态上同时逼近一象限内的全部 $m$ 步收缩词，误差 $O(\sqrt{m\delta_n})$ | X280、[空间复制](../ising-iii/tile.md)、[热迹](../ising-ii/thermal.md) | 原格。$\delta_n\le\Pi_n/n$，量子版要求 $m\delta_n$ 小。两种态分别构造，未识别跨象限的物理信息 |
+| X320 | [物理平带率](armmotion/physical.md)与 X306 磁平带率之差是[单侧磁条件期望](armmotion/residual.md)的每长度相对熵，非负且随间隙不增 | X182、X306、[局部分离](action/information.md) | 同列带权压强界、分离核性。先按同一超滤取格距极限，再送矩形长深。尚未证明余项为零 |
+| X321 | [整块微移](cofinal/shift.md)与[非负加边](cofinal/gain.md)给磁平方和严格幂增益。X309 的[奇绕圈段](cofinal/light.md)访问次数可降至 $C\chi_h A_n^{-\epsilon}$，仍至少有 $cA_n$ 条 | X281、X309、[有号两腿](arm/pairing.md) | 假定周期压强余项有无界二进纪录。可取零场或所选正场，尚未排除 |
+| X322 | [有号窄窗](fixed/signed.md)可进一步换成[一枚复热准备](fixed/quarter.md)。取 $x=(1+e^{i\pi/4}H)^{-3/2}\phi^1(0)\Omega$。每一整段平静场若有 $B_{E_-}(x)\ge\|x\|^2$，即给严格单调量及非白不动场的全阶共形 | X182、X246、X307、[复时间热隙](stress/heat.md) | $H$ 为时间能量。$B$ 是实图预解式的分数次积分。可逐次只加一个自伴磁词。此不等式、X307 中的实际势、端点和访问条件仍缺 |

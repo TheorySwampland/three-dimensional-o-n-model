@@ -13,3 +13,5 @@
 | C7 | [发散剂量和小片](patch.md)在 $Q=\Pi_n/2\to\infty$ 时，三只周期盒磁化均可比全格，其中一只任意投影在自然片至对面有失败概率 $\le\exp(-cQ^{1/3})$ | C6、[Ward 求和和纵横比较](../../lee/partner.md)。仍需排除这种小片远臂 |
 | C8 | [两段间磁二点的平方和](square.md)由 $C\chi_h^2 A_{n/4}$ 支付，使用同一周期盒的横向磁化率 $\chi_h$，允许任意齐次纵场 | C6、[纵横比较](../../lee/partner.md)、实转移幂的迹及相对熵 |
 | C9 | [短的奇绕圈段](fast.md)在无界压强纪录上以固定正概率同时出现至少 $c A_n$ 条，时间宽度 $n/4$ 内原始访问次数各至多 $C\chi_h$ | C7、C8、[有场稀释](../../walsh/finite/route/thinning.md)、[两片访问](../../walsh/finite/mass.md)。未能排除这样的线族 |
+| C10 | [整块联合位移](shift.md)和[加边检验](gain.md)将 C8 中的压强损失降至 $O(A^{1-\delta})$，其中 $A=1+\Pi_{n/1024}$，$Vhm\lesssim A$。零场同样成立 | C6、C8、[面对角热迹](../../uniform-phase-diagram/cylinder/heat.md#四面对角周期)、[横核边导数](../../large-charge/derivative.md) |
+| C11 | [严格短的奇绕闭圈段](light.md)将 C9 的原始访问数上界降至 $C\chi_h A_n^{-\epsilon}$，仍有至少 $cA_n$ 条。零场也可取 $C\chi_0 A_n^{-\epsilon}$ | C9、C10、[指定两条腿](../arm/pairing.md#一次有号的横场检验)。只用闭圈才能去掉开路背景 |

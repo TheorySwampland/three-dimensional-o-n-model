@@ -4,10 +4,10 @@
 
 ## 一份可和的局部费用
 
-取 $j\ge4$，$b_j=2^{-j}$。在[累计角度估计 (5)、(6)](shift.md#直臂和力可省去全部额外级数)中取 $c_1>0$ 足够小。给定紧支试验，取 $d>2$ 大于时间核和标签支撑半径之和再加二。用[局部压强](transport.md#读数)的 $Q$，定义
+取 $j\ge4$，$b_j=2^{-j}$。在[累计角度估计 (7)、(8)](power.md#直臂作功和有限割线)中取 $0<\xi<\rho/(3+3\rho)$。给定紧支试验，取 $d>2$ 大于时间核和标签支撑半径之和再加二。用[局部压强](transport.md#读数)的 $Q$，定义
 $$
  \begin{aligned}
- Q^\sharp(t)=Q(t)+\sum_{j\ge4} e^{c_1 j^{1/3}}\Big[
+ Q^\sharp(t)=Q(t)+\sum_{j\ge4} 2^{\xi j}\Big[
         &Y(t)-F_{b_j}(t)+\int_0^{b_j} J_\infty(e^t,\theta)\,d\theta\\
         &+e^t I_{b_j}(e^t,e^t)\Big],\\
         B(t)&=1+\int_{t-d}^{t+d} Q^\sharp(s)\,ds .
@@ -19,7 +19,7 @@ $$
            \int_0^{k\ell}B(t)\,dt\lesssim_d P_k,\qquad \ell=\log2 .
        \qquad}                                                     \tag{1}
 $$
-事实上上述 (5)、(6) 对所有角档同时可和，固定正时间延伸只把 $P_k$ 放大常数倍。负时间的角带和力分别用 $J_\infty\lesssim e^{2t}\theta$ 和 $I_b\lesssim b^2$。对有限割线可把 (5) 的第二项时间下端从零改成 $-2d$。具体地取[全前缀割线比较 (4)](tip.md#有限割线)的平滑上盖在 $[-2d,k\ell]$ 为一，其左端再延伸一单位。负时间的 $\mathcal B$ 可积，$Z$ 在所加固定段有常数上盖，单肩原始函数和远端权仍按[正割线的证明](shift.md#直臂和割线)处理。
+事实上上述 (7)、(8) 对所有角档同时可和，覆盖全部负时间，固定正时间延伸只把 $P_k$ 放大常数倍。
 
 取[未作开角平均的势](transport.md#读数) $U_b$，令 $\mathcal R(t,b)$ 为 $[U_{hb}]_t$ 关于任意固定 $h\in[1/4,1/3]$ 的读数，或在该段上的任一固定概率平均。对 $t$ 充分大，逐中心有
 $$
@@ -30,7 +30,7 @@ $$
   &\quad+\int_{t-d}^{t+d}\!\left[
           Y(s)-F_{b_j}(s)+\int_0^{b_j}J_\infty(e^s,\theta)\,d\theta
                  \right]ds
-               \lesssim_d e^{-c_1 j^{1/3}} B(t).                    \tag{2}
+               \lesssim_d 2^{-\xi j} B(t).                    \tag{2}
  \end{aligned}
 $$
 势差和作功只须上盖 $(e^x+e^y)I_{b_j}(e^x,e^y)$。把两半径都减至较小者，按[力单调](../secant/join.md#两种力)，只付一个固定的半径比常数。对任意标签，较小者的对数只平移时间核，故 (2) 由定义即得。作功同样允许把角换为任一较小的实角。
