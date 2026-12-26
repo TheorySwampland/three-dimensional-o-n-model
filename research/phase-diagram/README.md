@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**真实温度的一处变化。** [过点亏量](work/neutrality/deficit.md)与[两分量的补充](work/resample/neighbor.md)用一段有界绕路，给全分量的过点开迹权相对两段二点乘积的严格上界。[相邻两端](work/doubling/odd.md)在发散点给一条指定边对远二点的正响应。[两端标签的空间和](work/doubling/pair.md)只处理过点部分，尚缺绕行贡献。$N\le4$ 还可用[两窗偶部](work/resample/parity.md)和[内窗条件](work/resample/window.md)控制局部改变。
+
 **保留真实开边的符号喷洒。** [两次时钟](work/response/mixture.md)的指数尾适用全分量，证明用[同一开半球](work/response/sector.md)和[随机场强](work/response/product.md)。四分量以内可以去掉对任意扩大集合取的最小值，用[标记律变换](work/response/tilt.md)直接给条件体积的拉普拉斯上界。XY 在整个候选温区得到旧长路的[严格容量幂](work/response/record.md)和[同阶盒内体积](work/response/volume.md)。这里只改变固定记录上的符号图。
 
 记 $s_i=(X_i,V_i)$。用三个实参数表示每条边的 $JX_iX_j+K V_i\cdot V_j$ 及每点的 $uX_i^2$，$m_X$ 是平移不变 Gibbs 态中纵向均值的最大值。原问题读 $(J,K,u)=(\beta,\beta,0)$。
@@ -19,7 +21,7 @@
 
 **有序点的真实质量。** 固定任意有限 $N$，在有序集的紧区间上，[正场横向质量](work/rootwave/pole.md)满足 $\tau_h\sim\sqrt{m h/\rho}$，并有幂次误差。[全部固定偶阶角流](work/rootwave/power.md)与[逐块实场](work/rootwave/expense.md)给 $N\ge3$ 时 $g(\mu)-\rho\mu^2/2$ 的对数指数恰为三，[逐块熵](work/rootwave/equator.md)将下界提高到严格三次，尚未确定系数。XY 上界可取 $O_\epsilon(|\mu|^{13/4-\epsilon})$。[同面两参数](work/rootwave/dyad.md)还给 XY 在 $|\mu|\le K\sqrt h$ 的联合压强中 $h^{3/2}$ 项。另有[单荷与磁化的过渡](work/rootwave/tangent.md)。
 
-**有序点的横向条件图。** 保持抽表温度为 $\beta$。在相应纯态中，[冻结横轴绝对值](work/doubling/speed.md)及[冻结横向平面半径](work/doubling/radius.md)后，条件图的指数质量在 $\gamma<\beta$ 时几乎处处至少为 $c_\epsilon(\beta-\gamma)^{2+\epsilon}$。[质量上界](work/doubling/ceiling.md)也以正幂趋零。横向平面需要 $N\ge3$，其条件自由 XY 在 $\gamma>\beta$ 的齐向边界磁化为正。这不表示原球面模型已经排除重入。
+**有序点的横向条件图。** 保持抽表温度为 $\beta$。在相应纯态中，[冻结横轴绝对值](work/doubling/speed.md)及[冻结横向平面半径](work/doubling/radius.md)后，条件图的指数质量在 $\gamma<\beta$ 时几乎处处至少为 $c_\epsilon(\beta-\gamma)^{2+\epsilon}$。[质量上界](work/doubling/ceiling.md)也以正幂趋零。横向平面需要 $N\ge3$，其条件自由 XY 在 $\gamma>\beta$ 的齐向边界磁化为正。在有序点齐次场由 $h$ 降至 $ah$ 时，[相对熵分配](work/rootwave/entropy.md)给出平面外记录和条件角的首项之比 $N-2$ 比一。[同面倾斜](work/rootwave/yukawa.md)给 $\mu/\sqrt h$ 有限时剩余轴的三维 Yukawa 极限。变温仍缺对实际抽表律改变的控制。
 
 **改变作用范围的判据。** 任意 $N\ge2$。$\beta\in\mathcal D_N$ 当且仅当对每个 $t>0$，能在原最近邻模型上加平移不变、每点总强度至多 $t$ 的**有限程单轴铁磁键**使纵向有序。见[有限程增键](work/anisotropy/compact.md)与[按每行总强度的稳定性](work/anisotropy/row.md)。作用范围允许依赖 $t$。保留完整 $O(N)$ 对称时可用[三向几何分布的积](work/anisotropy/range.md)，衰减尺度 $R\ge C t^{-8/9}$、总强度 $0<t\le1$ 给出 $m_R(t)\ge c t^{5/6}$。两类都得到固定 $t$、$R\to\infty$ 的磁化极限，正值的充要条件为 $t>a^{-1}$，其中 $a=\lim_{h\downarrow0}M(h)/h$。尚缺把范围缩回最近邻的步骤。
 
