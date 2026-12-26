@@ -5,7 +5,7 @@
 ## 零场与增长
 
 * [块二次倾斜](block.md)证明对每个固定有限 $N\ge3$，$\neg\mathrm W$ 等价于块二次倾斜在临界剂量的方差放大倍数有有限下极限。条件高斯自由场定理的 $L^{-5}$ 方差正极限前提在指定态不成立。[相对平坦的磁谱](../newton/slice.md)给出用自身方差时一种高斯子列的充分条件。
-* [两处首交](../returnpath/power.md)和[两种门槛](../returnpath/peak.md)给全部分量 $p\ge13/12$，[近点对](../returnpath/gap.md)和[两次调号](../newton/tenth.md)进一步给 $p>1.112$，[打包割](../returnpath/packing.md)和[保住跨距](../returnpath/switch.md)给 $x,p>1.12$，[可见旋转流](../fock/border.md)在三、四分量给 $p\ge9/8$，[正向截断](../newton/cap.md)给 $25p\ge 9+12x$，当 $x=2$ 时[真迹算子](../newton/trace.md)给 $p\ge4/3$。都不用 W。W 下[回归纪录](recurrent.md)可在两个尺度方向取同一增长幂。[镜像窗](gap.md)给三、四分量的充分条件，只需比较真实触面和单层线性预测。
+* [两处首交](../returnpath/power.md)和[两种门槛](../returnpath/peak.md)给全部分量 $p\ge13/12$，[近点对](../returnpath/gap.md)和[两次调号](../newton/tenth.md)进一步给 $p>1.112$，[打包割](../returnpath/packing.md)和[保住跨距](../returnpath/switch.md)给 $x,p>1.12$，[可见旋转流](../fock/border.md)和[同一配法](../returnpath/midpoint.md)在全部分量给 $p\ge9/8$，[正向截断](../newton/cap.md)给 $25p\ge 9+12x$，当 $x=2$ 时[真迹算子](../newton/limit.md)给 $p\ge15/11$。都不用 W。W 下[回归纪录](recurrent.md)可在两个尺度方向取同一增长幂。[镜像窗](gap.md)给三、四分量的充分条件，只需比较真实触面和单层线性预测。
 * [首达点前方](../continuation/first.md)已将 W 下的归一近场上界压至 $O(r/\sqrt{\Phi(r)})$，同时给出连续换时反例。[真实前缀和面终点](../overlap/prefix.md)在 $\rho<2$ 时保留首达入步，给出联合密度比较。[面终点的幂尾](../overlap/face.md)改用独立面积作参照。[跨面桥的两阶占时](../fock/clock.md)恰好读出线性预测方差。[首达报告及面格点终端](../nullcone/conditional.md)可同时保留未动侧的占用。[指定次序](../nullcone/shuffle.md)与[分段抽样](../nullcone/interval.md)允许联合读出更多真访。尚无匹配的近场下界。
 
 * [弱报告复原](noisy.md)把真面预测写成薄带上的光滑函数，给全部微分阶数的合计费用。[回归积分](pulse.md)把多质量的必要条件压到小实场下扣去二次项的后验四阶。[预定带外窗](../overlap/outside.md)可撤去回归，[停读](../overlap/pass.md)给出异常点的长连通段。
@@ -20,6 +20,9 @@
 
 * [半格首穿](landing.md)用只穿一次的原图质量控制一半，允许在两侧使用不同强度的高斯割。[首段产生算子](create.md)可在同一桥上从两头读取任意前缀。[真面加荷](translate.md)允许变动一份预定磁窗选中的真实角端，另见[同总荷移位](../schur/rotation.md)。如何换成首达权尚未解决。
 * [直角盒的越面超额](../overlap/excess.md)在磁谱总质量无穷时给跨越正深度而定标时间为零的真路。[旧时间](../blocktilt/side.md)靠近首达位置时，可作单侧换窗。
+
+* [全空间续接](../overlap/land.md)和[联合前缀](../largefield/joint.md)保留入口以前的占用，允许给两条桥独立加势。[多条桥的逐格估计](../largefield/mesh.md)允许同时选择每条桥上的实际位置。
+* [槽上的开路](slot.md)可改用[整组禁槽](ban.md)，不改任何边权。[一根共同方向](bundle.md)给跨组秩一的证明。[多份方向](mode.md)同时删步时只需报告维数小于 $N$，且每块共用一份磁窗。[高斯回归](score.md)给解除维数限制的一条充分条件。
 
 ## 余图与压力
 
