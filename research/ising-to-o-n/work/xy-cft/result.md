@@ -1251,3 +1251,17 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X578 | [点值的表面读数](membrane/boundary.md)把 $\Gamma$ 消失等价于去掉额外的孔外整面记录。[时间负阶](mask/order.md)严格低于半阶，[法向积分](mask/volume.md)在所列范围有强极限 | X511、X507、X462 | W。法向积分另需 $\Delta<2m/(1+2m)$，$m>1$ 如文中，含 $\Delta\le2/3$ |
 | X579 | [两平面的中分反射](mask/rotation.md)将平移模转成角度模，给[三维外部点值的正幂连续](mask/axis.md)；[迹势与等时次数](membrane/euler.md)给两份时间差乘积的极限 | X578、X513 | W。前项一般模量不需已知球面局域。未得到法向独立或可微 |
 | X580 | [薄壁的高阶导数](pruning/order.md)与[预测平方的斜率](pruning/slope.md)给[法向对称型 $Q$ 的正性](pruning/positive.md)。[平滑法向位移的共形坐标](pruning/jet.md)可逐阶选择 | X513、X436、X507 | W，正高度磁词域。还缺与平移热流的无缺损交换 |
+
+## 真实步长、四次同伦与光面形状
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X581 | [带限再平均](relative/filter.md)放宽相对互易的误差。[对数二点作几何平均](column/mean.md)后，固定有限个小窗检测多项式折扣峰。[单个实读数的单侧差分](column/crest.md)在上极限附近给 W 的充分判据 | X529–530、X420、X527 | 尚缺实际二阶下界。对二点的有限窗检测在平均后成立 |
+| X582 | [实稳定次数表的协方差](column/loewner.md)满足 $e^{-\operatorname{osc}u}L_\psi\preceq L_{\psi+u}\preceq e^{\operatorname{osc}u}L_\psi$，指数常数一最优 | 非负系数齐次实稳定多项式。应用于 X465 | 含给定次数后的余表，允许正外权，未扩至任意有号观测 |
+| X583 | [自由端稀有低能](relative/rare.md)若存在则可取全对称正能级、负部消失的单位向量，自由端谱相对真空有至少一的原子 | X532 | 仅有限自由横截面，未排除这种原子 |
+| X584 | [近极大标签的分散](interior/scatter.md)允许小高斯扰动以固定正概率分别命中两组。[二值后验占据律](interior/balance.md)在临界尾率下为 $\operatorname{Beta}(2,2)$ | X459、X521、X457 | 前项在 W 和不共形下使用。后项对固定标签，尚未由二值量控制整组大的特征值 |
+| X585 | [删方盒和内胞小位移](sampling/grid.md)及[只留网格薄壁](sampling/wall.md)保留非零三形式配对，$O(l^2\log^2 l)$ 枚窗足以使外微分小于任意负幂 | X521、X454 | W 且不共形。网距 $r$ 壁宽 $w$ 时误差至多 $e^{-c l w/r}$ |
+| X586 | [Witten 热流的传播](multiplication/radius.md)及[平移后的热余项](multiplication/heat.md)在短时间段保持空间分离。[磁概率空间的共形群谱隙](multiplication/orbit.md)给[群轨道的四次有界同伦](multiplication/compact-group.md) | X416、X454、[全尺度积分](isolation/period.md) | 群论部分限于共形磁聚点的半周偶、均值零二阶空间。未控制两非紧端的边界项 |
+| X587 | [大截面的实际半径坐标](weakform/lens.md)给两模共轭的渐近交织。[圆周动量](weakform/circle.md)在整锥有全 Lorentz 协变，条件于偏移的静止形状均值推至实轴为 $2\,dz/[\pi(1+z^2)^2]$ | X552、X557 | W，用磁外网识别几何切口。未排除标准部分之外的重数 |
+| X588 | [标准类时方向的反向算子](modulus/matrix.md)给实边 Gram 和能量线的形式恒等式，[角重数的谱读取](modulus/simulate.md)渐近交织整锥偏移的有界连续函数 | X553、X552 | W。反向算子正规且标准占满是额外充分条件 |
+| X589 | [两条切线](pairball/tangent.md)提高一次半径边缘的幂下界。[二磁初级的局域实现](pairball/field.md)把磁对可见的径向本征态提升为原磁网内的点场 | X554、X391 的板展开 | W 加磁四点共形。未排除全部非标准份额 |

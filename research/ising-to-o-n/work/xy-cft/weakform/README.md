@@ -44,3 +44,7 @@
 | Wf38 | [一枚磁点的光面方差](variance.md)。$\ker R\cap\operatorname{ran}I=0$。在 $g$ 上 $\operatorname{Var}(Q)\ge (\mathbb E Q)^2/d$，取等即共形。一次任意参数 $e^{-uQ}g\propto g_s$ 也足够。物理模中点有精确横向修正 | W、[单点高斯场](../modular/weyl.md)、[本质自伴磁场](../modular/local.md)、[切开式](../copy/harmonic.md)。不要求压强。未证反向方差比较 |
 | Wf39 | [整锥辛补与反向支撑](reverse.md)。整锥模共轭磁腿去掉相位后，实部加虚部乘半径平方变量的 Hilbert 变换，不再把半径向内移动。允许同时施以任意实参数的模偏移 | W、Wf34、[实楔形](../coboundary/real.md)、[一次 Hankel 表示](../atlas/causal.md)。未将模共轭腿认作实向量 |
 | Wf40 | [模偏移权的解析插值](poisson.md)。把外整锥偏移律转成一次解析向量范数的显式 Poisson 下盖，由此 $\lim_{\lvert t\rvert\to\infty}\lvert t\rvert b_o(t)=\gamma_o/\pi$，包含无穷。实边漏失另受退化份额与偏移尾概率控制 | Wf39、[整锥谱律](../atlas/spectrum.md)、[逐频下极限](../atlas/lower.md)。未证 $\gamma_o=0$ |
+| Wf41 | [标准磁通道的等距渐近](channel.md)。整锥偏移谱上的每个平方可积参数在大频率实窗上趋于同一近等距族的乘相位像，和一次贴边解析向量一致 | Wf39–40、[贴边联合律](../atlas/spectrum.md)。不假设标准部分占满 |
+| Wf42 | [全部类时角重数的大频率极限](timelike.md)。对任一标准角向量 $v$，实频乘子 $U(-Lt)v$ 在正紧 $t$ 段的平方平均趋于 $W_L t^{-iB_\infty}v$，$W_L$ 渐近等距且强交织探测器形状。非标准向量的每个频窗平均趋零 | W、[外整锥](../atlas/detector.md)和[贴边换元](../atlas/cone.md)，不在输入端删去负半轴。与 Wf41 的标准标量结论相容 |
+| Wf43 | [实际半径坐标的渐近](lens.md)。大截面酉的逆经纤维伸缩后，把标准类时波包送至 $k=2Y,m=2r$ 及一份整锥偏移相位。两模共轭也由同一角等距族渐近交织 | Wf34、Wf42、[一次 Hankel 高斯](../atlas/causal.md)。不要求角等距族本身有极限 |
+| Wf44 | [圆周能量的全 Lorentz 协变](circle.md)。一般连续切口就是相应磁外网代数。无固定方向原子，归一形状二阶矩不漏到无穷。条件于每一偏移的休止圆周分布旋转不变，实轴形状均值为 $2\,dz/(\pi(1+z^2)^2)$ | W、[Ap37](../aperture/quadratic.md)、[磁外网](../pulserow/join.md)、[整锥探测器](../atlas/detector.md)。未假定外网等于原磁网 |
