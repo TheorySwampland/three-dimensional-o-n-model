@@ -41,6 +41,8 @@
 | P10 | [末端二荷费用](virial/charge.md)、[全历史荷比幂降](virial/slope.md)和[正密度复返](recurrent/power.md)给 P9 的正密度子集上 $R^3 K(Re_1)\gtrsim1$，故 $Y_R\gtrsim\log R$。若 P7 的同列结论失败，必有 $Y_R=R^{o(1)}$ 且 $Y_R/\log R\to\infty$ | P1、P7、P9 | 无 |
 | P11 | [正场同号响应](amplitude/source.md)给邻点 $\langle z_i z_j\rangle_h\lesssim M(h)^{2+\eta}$。由[横向核削弱](amplitude/thermal.md)得 $M(h)\gtrsim h^{1/(3+\eta)}$、$\chi(\beta_\chi-t)\gtrsim t^{-1-\kappa}$，$\eta,\kappa>0$ | P2、P3、[交替环](amplitude/cycle.md) | 无，指数存在性另问 |
 | P12 | [原格单层局部三次复原](virial/plane.md)在平面盒和单位下逼近磁窗，同时压低真实一步的均方变化 | G7 的两端格点估计、G3 | 无，联合非高斯实现可取 P9 |
+| P13 | [实源最佳分区](kelvin/bond.md)。给定实源 $f$，逐点减半径、逐边减耦合及逐腿减幅后，二次型最大值恰为 $\max_D[G^D(f_+,f_+)+G^{D^c}(f_-,f_-)]$ | [普通桥](../non-gaussianity/interior/damping.md)、[同号 Gram](../embedding/gram.md) | 零场任意有限铁磁 XY 图 |
+| P14 | [多张薄板](kelvin/barrier.md)可同时只留严格负幂比例的点而保留远窗二点。[大横截面一刀](axis/layer.md)使多质量时的留域上界严格小于分区上界 | P3、P5、P13 | $D_R=X_R^2/R^3$ 小于指定正幂，后一项另需分离核谱至少两个质量 |
 
 P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正密度集合未必相交，不能据此删掉 P7 的条件。
 
@@ -90,6 +92,7 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | C15 | [伸缩遍历律的平均四点](ergodic.md)使整份概率集中于一条非高斯共形磁场律，实际格点可实现 | G1、G7、C1 的双团论证、C14 | 倍率二遍历，平均四点反演协变，$1<q<2$，平均核 $B>0$ |
 | C16 | [相邻差商同号计数](surface/count.md)可压成[一次抽取的非负外场](surface/source.md)下两枚原格自旋的检验，几乎处处零一二分 | G4、[相位传播](surface/propagation.md)、C9 | 振幅同时返回的典型样本。需同号比例的正下界 |
 | C17 | [截断镜奇读数](concentration/clamp.md)使非共形报告的双向相对熵至少为 $c/r$。[分层实标记](concentration/detect.md)用一项相邻尺度风险的小量给共形 | G1、[有界谱](packing.md)、[信息迭代](concentration/fisher.md) | S，$1<q<2$。需一向熵 $o(1/r)$ 或指定风险消失，无需 H |
+| C18 | [真实报告的重合](concentration/power.md)在非共形时至多 $2\exp(-c r^{-\alpha})$，某个 $\alpha>1/2$。另有[每格一个镜奇噪声位](concentration/letter.md)的定性判据 | C17 的读数、[镜奇谱](packing.md) | S，$1<q<2$。前者给必要后果，后者仍需指定的一次风险小量 |
 
 ## 全格距与其他正单位
 
@@ -113,6 +116,10 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | L5 | [对数荷尾](charge/sparse.md)检验二进平均柱曲率，导向[条带热迹](charge/strip.md)及[角域熵](entropy/mean.md)。另见[周期双消边](winding/read.md) | [柱角矩](charge/mean.md)、有限图反射 | 需相应荷尾或平均界 |
 | L6 | [横向核性](action/rank.md)。整板转移在能量精度 $L$ 上可由 $\exp(C L^{(2+\gamma)/(3+\gamma)})$ 个坐标控制 | [整板拼接](action/width.md)、[平面核](energy/plane.md) | 选定尺度 $n$ 上 $\max_{m\le n}(m/n)^\gamma\Pi_m$ 有界，$m$ 二进，$\Pi_m=\log Z(m,m,m)-p m^3$ 为周期压强余项 |
 | L7 | [实色正交比较](arm/orthogonal.md)和[正场刚度](intersect/stiff.md)给 $\rho(h)\lesssim h^a$、$\mathcal T_R\lesssim R^{1-\delta}$，$a,\delta>0$ | G3、[刚度](../lee/stiffness.md) | 无。仍弱于 H |
+| L8 | [四孔反射](equality/four.md)、[开口时间段](action/defect.md)、[量子八点图](modular/quantum.md)给真平面上小方窗对整个补因子及辅助空间的[单位传播速度](action/unit.md)。低能双投影与高斯时间平均后，锥外交换子范数指数小 | L7、[内积界](modular/array.md)、[同层取样](modular/touch.md) | 无 |
+| L9 | [正则算子强实现](action/compact.md)、[磁矢量的经典面制备](action/source.md)、[紧矩形的全部类空方向](equality/box.md)和[内外对偶](modular/duality.md) | L1、L2、L8 | 真面制备无附加条件，磁代数实现按 L2 的条件 |
+| L10 | [共同局部时间生成元](energy/generator.md)。闭对称 $T_r$ 受 $(1+rH)^4/r$ 控制，产生内双锥磁代数的物理时间导数，与外面因子对易 | L6、L8、L9、[正时间核分解](energy/warm.md) | 带权压强条件的磁复返列。未得可加密度 |
+| L11 | [任意空间权的单侧磁矩](charge/riesz.md)给 $\lVert M_f^k\Pi_E\rVert^{2/k}\lesssim k A_f+E D_f$，$A_f,D_f$ 分别为仅在本层和沿时间求和的绝对二点型 | G3、L4 的投影 | 任意有限自由横截面 |
 
 ## 从删边到应力和 Ward 恒等式
 
@@ -130,6 +137,8 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | T8 | [径向谱带](stress/radial.md)给[六对面对角模板](stress/diagonal.md)的单、双分离极限。若 $B>0$，得单应力 Ward 等式和 $C_T=9\Delta^2/(64\pi^2 B)$ | G1、G7 | C，$1<q<2$。原格模板半径按格步可增长 |
 | T9 | [径向能级数](stress/volume.md)有指数上界。[多应力模板](stress/multiple.md)可各自独立缩宽 | T2 的外幂、T8 | C，$1<q<2$，H。多槽本身只需偶谱有界能带有限维，标准单位仍需 $B>0$ |
 | T10 | [固定格步模板](stress/fixed.md)及[内切口尾](stress/trim.md)给多槽和磁窗 Ward。仅问分离核可用[两侧留白算子界](stress/time.md)替换自由预测和柱曲率 | T1、T8、[单轴比较](stress/axis.md) | W、C、$B>0$、反射检验 (R)。完整版本另需 H 与盒预测 (P) |
+| T11 | [共同背景](stress/background.md)和[偶词整层估计](stress/even.md)。尺度 $M$ 上归一偶磁词扣均值后，两侧留 $L\ge4M$ 步的转移范数至多 $C b_L/b_M$ | D1、D10、[原格整层](stress/sandwich.md) | W，无需 H、C |
+| T12 | [自由薄层](smoothing/strip.md)的相关长度至多是厚度的常数倍，允许斜薄层之并和任意子图。[局部和](smoothing/sum.md)给[逐点换形的镜奇读数](smoothing/parity.md)体积级亚高斯矩 | T1、[镜奇性](../ward/parity.md) | H，无需 W、S |
 
 ## 屏蔽检验的局部输入
 
@@ -140,3 +149,6 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | R3 | [红外信息界](risk/infrared.md)、[稀疏问询](risk/dilute.md)及[确定二值函数](risk/code.md)将高斯表的平均条件总变差与条件互信息转到稀疏表 | G6、P8、[逐格交换](risk/interchange.md) | W，端与报告区域的互信息增长指数小于 $2-\Delta$ |
 | R4 | [同场镜像重叠](channel/overlap.md)有任意正剂量的指数矩，给[共享报告](entropy/shared.md)的固定精度上界 | G6、P8、[严格尾界](arm/power.md) | W |
 | R5 | [固定门槛](smoothing/threshold.md)及[有限有噪掩膜](smoothing/mask.md)将尺度迭代输入压到一次平均条件总变差 | [单环比较](smoothing/report.md) | H 及相应磁场、测量前提，门槛未证 |
+| R6 | [确定 Boolean 表](risk/packet.md)只公开 $O(tL^3/X_L)$ 位，即可在内外条件总变差中替换整份磁高斯表，误差有严格负幂 | R2、[交错号](../embedding/association/bit.md) | 无，$1\le t\le L^{1/42}$ |
+| R7 | [一侧全部真记录下的后验替换](entropy/known.md)保留固定有限份后验样本。另有[截断格缝](entropy/gap.md)给连续壳分隔和真面等距性 | R2、R4 的矩估计、T1 的比较 | 前者需超三半全历史，无需 H。后者用 H、W 及两立方体检验 |
+| R8 | [正场局部差的横向矩控制](pressure/transverse.md)允许盒内任意有界函数。[单点多项式红外界](channel/polynomial.md)另适用于任意固定有限 $N$ | 有限图副本展开、反射正性 | 前者正场 XY。后者平移不变 Gibbs 态，扣除平移不变条件均值 |
