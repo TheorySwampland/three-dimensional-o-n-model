@@ -1207,6 +1207,8 @@
 | U39 | [以压缩对校准逐点乘法定标的大荷核](work/determinant/absolute.md) | U25、L83、U36–U38、L45、U5、U21、U28、L93 | 同 U25，取消参考点对，逐点乘 $e^{n^2G(0)/(2c_N)+b[n]}\epsilon^{-\Delta_n}$，全用准确整数荷常数。速度 $L^3$ 的未归一强缓增分布好率为 $\mathcal I_{\rho,t}+\sum_i\Theta_t(b_i)$，可为负，任意实 Schwartz 窗有对应对数矩极限。允许先取实际连续点单极，无需小源幂律 |
 | U40 | [内球的有界能量与开块标量积分](work/step/cell.md)及[内球回路的局部常场](work/step/loop.md) | U24、U6、U11、U18、U10、U23、U8、L125、U26、U13、G108、U38、U5、L72、G24 | 原 GG 的 U24 内球，$\sigma=a^{3/4}\ell^{-3}$、$R=\sigma/a$，$n/L^2\to b\ne0$。在指定窗口且真空面平方和不超过站数乘 $\ell^4$ 时，开块带荷及真空标量行列式的对数比除以 $L^3$，距 U38 的半径 $R$ 球积分的误差上极限至多 $C(\ell^{-5/2}+a^{1/4}\ell^C)$。固定停止高度先送 $L,N$，对分块平移及真空表一致 |
 | U41 | [从内球权直接计算逐点定标的真实大荷极限](work/step/absolute.md) | U40、U38、U25、U21–U24、U13、U18、U1、U5–U6、U26、L45、L93、D24、G110、P26 | 同 U25，固定原模型的小电荷处方，任意实极限质量。用内球开块磁高斯及原真空积分直接得到 U39 的逐点乘子和绝对费用 $\mathcal I_\rho+\sum_i\Theta_t(b_i)$，给强缓增分布上下界及实 Schwartz 倾斜。此推导不依赖压缩对校准 |
+| U42 | [低总长度整数弦的搬动](work/localcost/filament.md)与[宏观碰撞的单点大荷律](work/localcost/collision.md) | U25、U39、U5、U36–U37、U14、U27、U21、U8、U2–U4、U6、U10–U11、U16、U18–U20、L44、L72、G24、G124 | 同 U25，标签数有界，$O(L^2)$ 的中性整数荷支于固定宏观紧集，允许同胞、抵消及次面积荷。按全表乘 $\exp[(q,Gq)/(2c_N)+\mathcal D(q)]$，速度 $L^3$ 的真实磁通强缓增分布好率只读合并后的极限荷测度 $\rho$，保留实 Schwartz 窗。搬动比较只需物理距离乘搬移荷量之和为 $o(L^3)$ |
+| U43 | [整表定标费用对一般荷测度的连续性](work/localcost/measure.md) | U42、U36、U27、U14、U21 | 固定紧集内总变差有界的任意中性实测度 $\rho$，$V$ 为其 Coulomb 场，$C=e^2/(4\pi^2)$。$v=V+w$、$w\in L^2$ 无散时取 $\mathcal E^\#_{\rho,t}(v)=\lVert w\rVert_2^2/(2C)+\int[J_t(V+w)-\lambda\lvert V\rvert^{3/2}]$，差整体积分。固定 $t$，随荷测度弱收敛有等紧强缓增分布 $\Gamma$ 收敛。实窗共轭值的连续模至多 $Kd^{1/4}(1+\lvert\log d\rvert)^m$，$d$ 为 Lipschitz 对偶距离 |
 
 ## 交接
 
