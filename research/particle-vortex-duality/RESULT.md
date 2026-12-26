@@ -149,6 +149,7 @@
 | B91 | [切向层和消去八次各向异性](work/separation/octave.md)及[三轴向动量的离点流检验](work/separation/sextic.md) | B8、R49、M34、H36、B79–B80、M1、XY 同面符号与谱锥 | 零场自由 XY，$0<b\le\beta_\chi$。$K$ 为完整真空净流协方差，$D_s(R)$ 为轴向 Stieltjes 因子的 $s$ 次幂积分，$x_R=2-2\cos(1/R)$。每个固定 $1\le s<4$ 有 $R^3\sup_{\lvert y\rvert_\infty\ge R,i,j}\lvert K_{ij}(y)\rvert\le C_s[D_s(R)+x_R^s]$，每阶差分多一反幂。$s=3$ 时只读同轴三个动量并消去二、四次接触，无需柱界 |
 | B92 | [三轴频率与全旋转离点极限](work/separation/third.md)及[六次加权和](work/separation/sixth.md) | B91、B8–B10、B79、B86 | 同 B91。$\sum_{\lvert y\rvert\le R}\lvert y\rvert^6\lvert K_{ij}(y)\rvert\le C R^6 d_3(R)$。若 $RD_3(R)$ 有界，沿三次加权轴谱收敛列，离点核及各固定阶重标差分有全旋转 Yukawa 表示。$Rm_{\rm ax}\to\mu>0$ 时真实流谱底恰为 $2\mu$，亦有一荷片紧性，无需柱界或磁可见性 |
 | B93 | [六次接触的角平均](work/separation/homogeneous.md)、[单实窗的三个倍率](work/separation/three-scale.md)及[两次减除的协方差](work/separation/finite-part.md) | B92、B91、M34、S4、B88、B10 | 同 B91。$RD_3(R)$ 有界等价于任一固定有旋实窗和 $s>1$ 的 $s^2V_R(h_{s^2})-(1+s^{-2})sV_R(h_s)+s^{-2}V_R(h)$ 上侧有界，亦等价于所有窗可统一扣二、四次接触后方差有界。沿轴谱列有全旋转的温和分布极限，保留质量向无穷逃逸的六次项。减后未必是随机流协方差 |
+| B94 | [多平均一根动量的任意阶接触减除](work/separation/line-symbol.md)及[单轴路线的十次障碍](work/separation/obstruction.md) | B91、H36、B8、M1、B79、B86、XY 同面符号及联合谱锥 | 自由 XY，$\beta_\chi/2\le b\le\beta_\chi$。平均沿切向流方向的动量，另一横向动量为零，则每个固定 $s>0$ 的 $D_s^\sharp(R)$ 与 $\sum_l\min(1,(l/R)^{2s})\,l U(l)$ 同阶，控制 $R^2$ 乘距原点至少 $R$ 的完整协方差上确界，无需柱界。另有连续离点反例使 B91 八次消元的增长幂不能直接放到十一，未否定原格加强 |
 
 ## I 多流与局域性
 
@@ -544,6 +545,8 @@
 | T38 | [固定腿数的磁场逼近热态流](work/crossover/push.md)及[真净流方差的全空间温度导数](work/crossover/flow.md) | T32、T34–T37、R15–R16、R20、M41、T18 | 同 T37。两枚互离真实欧氏角流，可另加一枚互离热标，用最高磁腿数固定的磁包同时替换，误差为任意预给的缩距幂。实际净流协方差在正紧剂量段满足 $-\partial_t K_t(A,B)/3=\mathscr L_t(\chi_L;A,B)+O(L^{-\eta})$，保留重叠及同键接触。有旋窗方差的负导数严格正，无需正质量 |
 | T39 | [零质量支的粗幂下界](work/crossover/infrared.md)及[真实热态局部磁词的宽度外推](work/crossover/extrapolation.md) | T32、T36、M41、T38、M17、M22、R16、T16、R20、XY 径向能带和磁模板 | T32 单盒条件，$t$ 在非负紧段，$r\ge1$、$\mathfrak m(t)r\le C$ 时 $G_t(r)\gtrsim_{\epsilon,C}r^{-2-\epsilon}$。另对宽 $\rho$ 的局部磁团及间距至少 $C_0\rho^{1/4}$ 的外词，按任意固定最高腿数可用有限二进递推将误差降为 $O_A(\rho^A(bc)^{-K})$，内部及外部相对分离度的损失幂 $K$ 与精度 $A$ 无关 |
 | T40 | [正热预算下的中性磁词](work/crossover/interior.md)及[零质量时的三半次幂下界](work/crossover/half.md) | T39、T32–T33、T35、T37–T38、I80、T12、XY 双角平方和定向数 | 同 T32，固定 $t>0$，先取格距极限。若连续远距列上 $G_t(R)\ge R^{-3}$ 且磁对归一后全空间热响应有界，则远离两端且最小间距至少 $R^{-D}$ 的固定局部中性磁词，其归一响应至多 $C_{\epsilon,D,n} R^{-3+\epsilon}\prod_i d_i^{-\Delta}$。若 $\mathfrak m(t)=0$，则 $G_t(R)\gtrsim_{\epsilon,t}R^{-3/2-\epsilon}$ 对全部 $R\ge1$ 成立。未排除零质量支 |
+| T41 | [四点径向能级给出的热标量上界](work/crossover/crossing.md)及[单盒恢复下的球心能带](work/crossover/scale.md) | XY 径向谱、融合、单盒恢复、磁分箱与小接线界、T34 | 非零三维 $O(2)$ 共形磁场，$1/2<\Delta\le3/4$，去真空中性及二荷能量至少一。内部单态去真空底 $d<\min(4\Delta,11/4)$，$\Delta\le11/20$ 时 $d<2$。另在临界或正剂量再放大的共形磁极限中，标准柱和本尺度单盒恢复下，预测幂 $p<4\Delta_*$ 的指定缩点读数由 $D\le p$ 球心向量表示 |
+| T42 | [正剂量再放大的共形磁律与单盒恢复不相容](work/crossover/second.md) | T32、T41、T40、T37 | 同 T32，固定任意正剂量，先去格距再将距离放大 $S$，用 $G_t(S)^{1/2}$ 定标。全部 $S\to\infty$ 的互离磁矩收敛至非零共形磁律和新尺度上真实格点的单盒恢复不能同时成立。未排除不具这两项性质的零质量形变 |
 
 ## R 径向识别
 
@@ -1002,6 +1005,7 @@
 | D103 | [宏观热压强与浓缩](work/diagonal/boil.md)及[大正质量热场的奇异增量](work/diagonal/spike.md) | D102、D101、G30、G21、G61、G8、L2、D98–D99 | 同 D102，另送 $L\to\infty$，无外荷及实倾斜，$V_x$ 在正紧段且宏观局部一致趋于连续 $V$。热场 $T_L$ 有速度 $L^3$ 的强缓增分布好大偏差，率为 D99 零外场的热项，非负奇异增量 $\xi_s$ 另付 $\tfrac12\int V\,d\xi_s$。联合磁目标为零时下界也成立，一般非零磁目标另见 D105 |
 | D104 | [随尺度移动质量下端的多盒守卫](work/diagonal/telescope.md)及[正质量内区的磁通方差](work/diagonal/rim.md) | D24、G50、D18、D12、D17、D23、G34、G44、G54、D102–D103、G21、G45–G46、G51–G53、G56、G61、G8、G59 | 同 D102 且 $\epsilon=o(r^2)$、$L\to\infty$，无外单极。在宏观开集 $O$ 内物理质量平方增量至少 $\gamma/r^2$，全格至少 $-\delta/r^2$，$\gamma>0$ 固定、$\delta$ 充分小。支在 $O$ 内光滑紧支窗的旋度 $k$，其质量尺度归一的真实磁通二阶矩趋于 $\int\lvert k\rvert^2$，域外允许负质量平方 |
 | D105 | [任意慢增质量的热磁联合好率](work/diagonal/joint.md) | D102–D104、D98、D101、D99、G8、G21、L2、G30 | 同 D103，固定模型参数、每层先取冻结中心的任意正方偶周期热力学聚点。$(T_L,R_L)$ 在强缓增分布空间之积上有速度 $L^3$ 的完整好大偏差，率为 D103 的热项加无散磁目标 $\lVert j\rVert_2^2/2$。允许奇异非负热增量与非零磁目标同时出现，未及固定有限物理质量 |
+| D106 | [有限细化比下物质流矩和联络分解](work/diagonal/refine.md) | D102、D11、G48、L72、L48、G40、G44、D13、G58 | 原 GG 每层先热力学，允许逐站任意非负质量平方增量，亦可用无质量自由复标量整数流。$\epsilon\le a_h\le r\le r_0$，联络满足至三阶的尺度差分和衰减界，则真实整数物质流对整窗及扣去 Maxwell 粗提升后余窗的固定 $L^p$ 范数分别至多 $C_p M,C_p M a_h/r$，对细化比一致 |
 
 ## L 格点对偶
 
