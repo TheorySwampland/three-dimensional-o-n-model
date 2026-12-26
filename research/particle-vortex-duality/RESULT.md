@@ -150,6 +150,7 @@
 | B92 | [三轴频率与全旋转离点极限](work/separation/third.md)及[六次加权和](work/separation/sixth.md) | B91、B8–B10、B79、B86 | 同 B91。$\sum_{\lvert y\rvert\le R}\lvert y\rvert^6\lvert K_{ij}(y)\rvert\le C R^6 d_3(R)$。若 $RD_3(R)$ 有界，沿三次加权轴谱收敛列，离点核及各固定阶重标差分有全旋转 Yukawa 表示。$Rm_{\rm ax}\to\mu>0$ 时真实流谱底恰为 $2\mu$，亦有一荷片紧性，无需柱界或磁可见性 |
 | B93 | [六次接触的角平均](work/separation/homogeneous.md)、[单实窗的三个倍率](work/separation/three-scale.md)及[两次减除的协方差](work/separation/finite-part.md) | B92、B91、M34、S4、B88、B10 | 同 B91。$RD_3(R)$ 有界等价于任一固定有旋实窗和 $s>1$ 的 $s^2V_R(h_{s^2})-(1+s^{-2})sV_R(h_s)+s^{-2}V_R(h)$ 上侧有界，亦等价于所有窗可统一扣二、四次接触后方差有界。沿轴谱列有全旋转的温和分布极限，保留质量向无穷逃逸的六次项。减后未必是随机流协方差 |
 | B94 | [多平均一根动量的任意阶接触减除](work/separation/line-symbol.md)及[单轴路线的十次障碍](work/separation/obstruction.md) | B91、H36、B8、M1、B79、B86、XY 同面符号及联合谱锥 | 自由 XY，$\beta_\chi/2\le b\le\beta_\chi$。平均沿切向流方向的动量，另一横向动量为零，则每个固定 $s>0$ 的 $D_s^\sharp(R)$ 与 $\sum_l\min(1,(l/R)^{2s})\,l U(l)$ 同阶，控制 $R^2$ 乘距原点至少 $R$ 的完整协方差上确界，无需柱界。另有连续离点反例使 B91 八次消元的增长幂不能直接放到十一，未否定原格加强 |
+| B95 | [轴向频率矩与同轴真流的带权和](work/separation/radial-sum.md) | B94、B91–B92、M18、B8、XY 原格红外界 | 同 B94，$R\ge1,1\le s<4$ 时 $D_s(R)\asymp_s R D_{s+1/2}^\sharp(R)\asymp_s\sum_{1\le l\le R}(l/R)^{2s}l^2U(l)+R\sum_{l>R}lU(l)$。最左端由后两项控制对所有固定 $s\ge1$ 成立，不用柱界及质量窗口 |
 
 ## I 多流与局域性
 
@@ -264,6 +265,8 @@
 | I109 | [两条单调弧与平面闭流](work/bound/bridge.md) | I104、I68、I93、I67 | 同 I104，先连续再送长度。两条沿共同方向单调的空间弧合成的闭路、严格星形横截投影的闭折线及任意可求长平面闭路都有 $-\mu$ 乘实走总长度的开集下界。允许平面自交、不同平面的闭路相加，亦可另付平方费用加入旋度。无需磁场极限 |
 | I110 | [磁端附近的分级格网](work/thermal/whitney.md)、[短直段与精确总绕数](work/thermal/route.md)及[稀薄端表的完整真实净流律](work/thermal/diffuse.md) | I99、I90、S10、I107–I108、I87、I7、I35、I103、I101–I102、I105、I92 | 无序 XY 同 I99，$R,L\to\infty$ 同时。$O(n)$ 对单位腿满足 I107 的局部面积计数，$n\to\infty,nw^2=o(L^2)$。取 I107 的磁单位第一组或裸点第二组，两组都要柱界。经验散度趋于 $\rho$，斜环面可指定精确整数绕数使总流量趋于 $h$。净流除以 $nL$ 在该速度有强弱好率 $\mu\lVert v\rVert_{\rm TV}$，约束为 $\operatorname{div}v=\rho,\int dv=h$。全格宏观紧支端表删总量约束亦成立 |
 | I111 | [避开其余盒的普通桥重抽](work/insertion/bypass.md)及[中尺度分散支撑的二荷占据](work/insertion/packing.md) | I86、I96、H21、XY 非零全格距磁极限、桥命中及局部重抽 | 临界自由 XY，柱曲率上包络、一臂及普通桥损失因子的指数分别为 $\tau,-\Delta q,\chi$ 所给上界。$1<d<D_2$，取 $D=\max(2,\lfloor r^\eta\rfloor)$，$0<\eta<(d-\Delta)q/[d(1+\chi/D_2)+\tau/2]$。场路在 $Q_r$ 的截断 $d$ 维覆盖量至少为固定正常数时，未归一质量至多 $C U_* r^{3-d}D^d b_D$，普通桥以 $V$ 代 $U_*$ |
+| I112 | [两张正交平面中的弦转动](work/bound/corner.md) | I104、I66 | 同 I104 的无序连续真空。两正交面分出一开象限，闭折线的有限批弧仅端点在交轴、内部严格在该象限，余段避开该象限且无正长面段，动静段无正长重合。若原闭路达到长度率，则各弧绕轴一同转动、保持严格入内的同一连通角区间均达到长度率 |
+| I113 | [斜周期图的 Maxwell 项与标号上盖](work/thermal/torque.md) | I110、I99、T7、S10、I94、I93、I73、XY 回路比较 | 同 I110 的斜环面，任一固定实光滑周期窗有 $\operatorname{Var}_0(LY(F))=LQ_R(F)+o(L)$，$Q_R(F)=a_{2,R}\int\lvert\operatorname{curl}F\rvert^2$。$\lVert F\rVert_\infty<\mu$ 时有界数目的裸标号或分组磁单位满足 $\log Z(P;F)\le LQ_R(F)/2+o(L)$，无腿无约束时取等。无需磁极限可见性 |
 
 ## A 稀疏选列
 
