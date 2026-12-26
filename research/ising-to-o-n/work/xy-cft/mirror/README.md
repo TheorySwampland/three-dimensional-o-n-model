@@ -35,3 +35,4 @@
 * [端点标记](marked.md)保留删柱混合差的二阶空间矩。[磁窗上的作用](moments.md)只留零阶和一阶两项，平移定标仍缺。
 * [长段双副本](column.md)、[两份低能空间](identification.md)与[远磁插入](pulse.md)先处理固定有限个改动。[一份真空酉](transport.md)和[同一酉下的磁窗](magnetic.md)允许改变强度总和 $M=o(R^\eta)$，其中 $1+\eta$ 是原格二点严格上幂。真空精确搬动，热时间及归一磁矩误差为 $O(M R^{-\eta})$。
 * [分段插值](ramp.md)、[整段移动](slide.md)给出[真实方窗内的酉实现](local.md)。[逐步改动](incremental.md)与[配分代价](cost.md)将其适用范围提至 $M=O(R^\theta)$，任意 $\theta<\eta$。[同层相遇](contact-band.md)与[生成元外部交换](derivative.md)不需要改动幅度小，后者只在原图求导。
+* [一道真实交界面](interface.md)给真空酉在原低带上的标量重叠和复时间交织。每步变化量绝对和 $M$ 有界时，[单切口围道](join.md)将改动后整份量子外部的变化控制在 $C M R^{-\eta}$，局部酉误差取其平方根。
