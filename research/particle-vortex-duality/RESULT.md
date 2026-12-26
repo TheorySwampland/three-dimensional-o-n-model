@@ -1341,6 +1341,8 @@
 | U76 | [临界净流阵列中增长的整数荷](work/localcost/packet.md) | U73、S30、S25、S15、I75、S11、I83、S31、S26 | 临界 XY 同 U73，保留非对角四次根 Dini 条件，改取 $J_k=\max(1,\max_i\lvert n_i\rvert)$、$\log(2k/d_k)+J_k\log(2+J_k)=o(k^{1/6})$。逐点仍用各荷真二点单位，先去格距，未归一好率、实压强及归一倾斜不变，未称指数最优 |
 | U77 | [非面积点阵的未归一对应](work/localcost/array.md)及[线荷的对数费用](work/localcost/line.md) | U64、U73、U76、U48、U61、U14 | 原 GG 假设 $G(t,H)\sim c_*\lvert H\rvert^3$ 于零，先送 $N,L$ 后送 $T$。紧支中性表总变差 $O(L^2)$、最大荷 $o(L^2)$，每个 $T$ 有非对角三次根 Dini 小量，极限 Coulomb 场随 $T$ 强收敛于 $L^{3/2}$。逐点定标另扣 Maxwell 交叉费后，同 $c_*$ 及散度的 U76 与 GG 有相同的未归一好率。互离正则弧单位点阵可有交叉费 $\Gamma=H_\rho\log(1/\delta)/(4\pi CT)+O(1/T)$，单点定标不足 |
 | U78 | [格点阵列实现指定荷测度](work/localcost/placement.md)及[奇异荷表共用确定自能](work/localcost/common.md) | U73、U77、U48、U64、U61、U60、U43、U58 | 同 U77。有四次根 Dini 小量的紧支中性实测度可由两侧同一组单位荷实现，最小宏观间距至少 $c k^{-1/2}$。绝对 Newton 能有限时只需逐点定标。任意紧支中性实测度可先以适当慢趋零的共同长度磨光，固定 $T$ 先送内层，后送 $T$。两边逐点定标的实压强绝对差趋零，减去同一确定自能后有共同相对费用，允许原子 |
+| U79 | [二次正则变化的两份横向流](work/dilution/logarithm.md) | U72、U74 的双端读数 | 同 U72，假设 $F$ 严格正且在零点正则变化指数为二，谱边积分发散。选 $t^2F(r(t)^{-2})\to a>0$、$tr'(t)/r(t)\to1/2$，$L_D=\int_1^D r(t)^2t^{-2}\,dt$。先送 $N,L$ 再送 $D$，按两端各自的轴向及横向变换，扣首项后速度 $L^3 L_D$ 的好率为两份 $\int(h\lvert u\rvert^2/(2\rho)+a\rho^2)$ 之和。各片 $\rho$ 为平面概率密度且 $\operatorname{div}_z(u-z\rho/2)=0$，保留双份实窗倾斜 |
+| U80 | [原格余弦 XY 的三向恒源与开盒](work/determinant/xy.md) | L1、I90、G84、XY 累积量、自旋刚度及体荷能量 | 三维最近邻余弦 XY，任意固定 $0<\beta<\infty$。开盒只查内点散度与全周期的三向恒源压强同极限，在实紧集上一致收敛。若最大磁化严格正，增压 $G(h)\ge\rho_\beta\lvert h\rvert^2/2$ 且在零点二阶取等。共轭 $A$ 处处可微，$\operatorname{Lip}(\nabla A)\le1/\rho_\beta$ |
 
 ## 交接
 
