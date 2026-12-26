@@ -285,6 +285,9 @@
 | H44 | [高荷之间的同号球面腿](work/shell/ladder.md)及[固定轻荷的点态下界](work/shell/satellite.md) | H43、S12、S24–S25、S28、差荷交换 | 同 H43，固定正整数 $q_i$，$q=\sum q_i$、$\sigma=\sum L_{q_i}$、$R_j=1+L_j$。两高荷 $j-q,-j$ 之间的 $q$ 条单位球面腿平均至少 $c_\eta R_j^{-q(q-h)-\eta}$。球面点间距至少 $\delta>0$ 时，轻荷 $q_i$ 的点态核在 $cR_j^{-q^2-\sigma-\eta}$ 与 $CR_j^\sigma$ 之间，$j\ge q$，任意 $\eta>0$。无需一致高荷谱隙 |
 | H45 | [真二荷的体积分与圆柱强场](work/shell/bulk.md)及[球面二次型的最优跃迁](work/shell/potential.md) | S12、S15、S30、H44、真二荷严格端点及磁芽分隔 | 同 S12，$q=1,2$、$\rho=(1-L_q/3)^{-1}$。真荷体窗在原磁场中局部实现，圆柱单位长度压强 $P_q(\lambda)\sim A_q\lvert\lambda\rvert^\rho$。球面概率平均在 $\operatorname{Dom}D^{1/2}$ 上为连续二次型，平均能量至多 $E$ 的单位态上其模的上确界渐近为 $C_q^* E^{L_q/3}$，$C_q^*=\rho(\rho-1)^{1/\rho-1}A_q^{1/\rho}$，无需二荷平方可积球面迹 |
 | H46 | [窄能带和小荷窗口的最优球面磁型](work/shell/band.md) | H45 | 任取 $w(E)\to\infty$，可选 $\epsilon(E)\downarrow0$。限制到空间旋转标量、$\lvert D-E\rvert\le\epsilon(E)E$、$Q\in q\mathbb Z$ 且 $\lvert Q\rvert\le w(E)E^{1/3}$ 时，H45 的渐近常数不变，硬截能 $D\le E$ 亦同。可选相差 $q$ 的两个荷块中单位向量达到相应下界，未要求为单独本征态 |
+| H47 | [强场中缝的荷分布](work/shell/seam.md)与[指定整数荷块的窄带跃迁](work/shell/block.md) | H44–H46、S24–S25、S30、正场相位及界面估计 | 同 H45，强一荷场中缝的荷数满足局部高斯渐近。固定 $0<\delta<1/2$，在空间自旋零、$\lvert D-E\rvert\le\delta E$ 的带内，对 $\lvert m\rvert\le c_\delta E^{2/3}$、$1\le q\le c_\delta E^{4/9}$，可逐荷选同一组单位向量，使荷 $m$ 至 $m+q$ 的球面跃迁至少 $e^{-C L_q}E^{L_q/3}$ |
+| H48 | [一荷球面迹的模](work/shell/modulus.md)、[径向实时间交换](work/shell/commutator.md)与[一、二荷的最优算子常数](work/shell/normal.md) | H45–H47、S30、磁芽分隔 | 同 H45，$q=1,2$。球面平均压缩到径向能量至多 $E$ 的算子范数和两端单位态分别受平均能量约束的最优矩阵元均渐近于 $C_q^* E^{L_q/3}$，故 $f_{j,q}\le(C_q^*+o(1))L_j^{L_q/3}$。一荷球面迹取模后保留平均能量最优常数，未保证高荷基态取等 |
+| H49 | [所有整数荷球面平均的截能幂次](work/shell/growth.md) | S30、H44–H46、H48、真谐波谱 | 同 S30，每个固定 $q\ge1$ 的球面平均截能范数与 $E^{\max(L_q/3,L_q-1)}$ 同阶。$q\ge3$、$E\ge L_q$ 时相对于 $(E/L_q)^{L_q-1}$ 的比值介于 $e^{-C L_q}$ 和 $e^{C L_q}$ 之间，常数对荷数一致 |
 
 ## M 质量与阈值
 
