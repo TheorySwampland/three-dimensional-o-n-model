@@ -11,7 +11,9 @@
 
 **发散集上的化学势。** 令 $g$ 为单平面沿一根格轴的化学势体增压。对每个 $\beta\in\mathcal D_N$，[真实半径的零场棋盘](work/neutrality/tile.md)给 $g(\mu)\gtrsim|\mu|^3/\log^2(1/|\mu|)$，共轭定荷能 $e(v)\lesssim |v|^{3/2}\log(1/|v|)$。[自由内盒](work/response/screen.md)还给小增压时一段距离上的指数下降。小增压的区段还须满足[实场磁化率平台](work/neutrality/plateau.md)和[异号源的逐向限制](work/response/return.md)。[同号荷与实际二阶矩](work/response/scale.md)在 $N\ge3$ 给正场刚度 $\rho(h)\gtrsim\sqrt h$，[XY 窗口](work/secondaxis/window.md)将其补至 $N=2$ 且幂次严格小于 $1/2$。这仍允许零场刚度为零。[实场分割](work/neutrality/divide.md)及[全部距离的下界](work/contraction/threshold.md)已去掉[两窗递推](work/contraction/recursion.md)的双对数，在 $N\ge3$ 给零场盒和与化学势增压的乘积下界。[真温度质量](work/neutrality/interval.md)另由压强在发散点的二阶差控制。
 
-**有序点的横向条件图。** 保持抽表温度为 $\beta$。在相应纯态中，[冻结横轴绝对值](work/doubling/speed.md)及[冻结横向平面半径](work/doubling/radius.md)后，条件图的指数质量在 $\gamma<\beta$ 时几乎处处至少为 $c_\epsilon(\beta-\gamma)^{2+\epsilon}$。横向平面需要 $N\ge3$，其条件自由 XY 在 $\gamma>\beta$ 的齐向边界磁化为正。这不表示原球面模型已经排除重入。
+**冻结记录的幂次。** 任意有限分量的无磁化发散点，先在 $Q_{2R}$ 按任意外自旋取一根轴或一个平面的投影长度 $r$。令 $C^r$ 为同盒内耦合 $\beta r_i r_j$ 的自由方向点积。[有符号磁场的行列式](work/resample/determinant.md)与[多尺度磁窗](work/doubling/critical.md)给出某个 $\eta>0$，使 $\log\mathbb E\max_{x\ne y\in Q_R}(r_xr_y/C^r(x,y))^p\le C_p R^{1-\eta}$，其中 $0<p<3\dim P$，$P$ 是所取子空间。另有[高磁化点密度](work/resample/hot.md)和[原温的符号桥](work/resample/visit.md)。尚未证明增加冻结耦合后有磁化。
+
+**有序点的横向条件图。** 保持抽表温度为 $\beta$。在相应纯态中，[冻结横轴绝对值](work/doubling/speed.md)及[冻结横向平面半径](work/doubling/radius.md)后，条件图的指数质量在 $\gamma<\beta$ 时几乎处处至少为 $c_\epsilon(\beta-\gamma)^{2+\epsilon}$。[质量上界](work/doubling/ceiling.md)也以正幂趋零。横向平面需要 $N\ge3$，其条件自由 XY 在 $\gamma>\beta$ 的齐向边界磁化为正。这不表示原球面模型已经排除重入。
 
 **改变作用范围的判据。** 任意 $N\ge2$。$\beta\in\mathcal D_N$ 当且仅当对每个 $t>0$，能在原最近邻模型上加平移不变、每点总强度至多 $t$ 的**有限程单轴铁磁键**使纵向有序。见[有限程增键](work/anisotropy/compact.md)与[按每行总强度的稳定性](work/anisotropy/row.md)。作用范围允许依赖 $t$。保留完整 $O(N)$ 对称时可用[三向几何分布的积](work/anisotropy/range.md)，衰减尺度 $R\ge C t^{-8/9}$、总强度 $0<t\le1$ 给出 $m_R(t)\ge c t^{5/6}$。两类都得到固定 $t$、$R\to\infty$ 的磁化极限，正值的充要条件为 $t>a^{-1}$，其中 $a=\lim_{h\downarrow0}M(h)/h$。尚缺把范围缩回最近邻的步骤。
 
@@ -217,7 +219,7 @@ $$
 
 ## 临界边界
 
-[实际接触的条件矩](work/sign/tail.md)在三分量及 XY 中允许先揭示一号无穷簇。[单号开边再喷洒](work/sign/directed.md)进一步只保留同号有限簇作为中间通道。另一方面，[冻结自由盒磁化率](work/resample/box.md)在任意外界的无序发散点给全部有限分量的体平均下幂。两类读数仍未排除固定原点的异常。
+[实际接触的条件矩](work/sign/tail.md)在三分量及 XY 中允许先揭示一号无穷簇。[单号开边再喷洒](work/sign/directed.md)进一步只保留同号有限簇作为中间通道。也可只在[预定稀疏匹配](work/sign/pivotal.md)上借用[另一轴的二点正簇](work/sign/rotate.md)。另一方面，[冻结自由盒磁化率](work/resample/box.md)在任意外界的无序发散点给全部有限分量的体平均下幂。两类读数仍未排除固定原点的异常。
 
 自由盒结果与任意 Gibbs 态的结果分列。此处均可在 $m_*(\beta)=0$ 使用，特别包括 $\beta_*$ 与 $\beta_c$。
 
