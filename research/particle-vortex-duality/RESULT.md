@@ -277,6 +277,8 @@
 | I117 | [固定绕数的有向弧圈费用与体积压强零区](work/thermal/action.md) | I115、I113、I110、I87、I35 | 同 I115 的完整输入。令 $d_0(F)=\inf_{a,\psi}\lVert F+a+\nabla\psi\rVert_\infty$，$a$ 为常向量。$d_0(F)<\mu$ 时长度阶未归一压强为 $Q(F)/2-\mathcal A_F(\rho,h)$，$d_0(F)>\mu$ 时为正无穷。体积阶压强在 $d_0(F)\le\mu$ 时趋零，严格外区乘 $w^2$ 后下极限严格正，磁单位取 $w=1$、裸点取 $w=\log(2+R)$ |
 | I118 | [边界角导数与硬孔接触](work/insertion/port.md)及[真实横核的四阶亏损](work/insertion/differential.md) | XY 两源稳定、硬孔转角、线场响应、磁场归一与重抽 | 有限各向异性图，强轴耦合 $J\ge B\ge0$、强轴单点二次系数非负，弱轴场 $h$ 任意实。非负横向测试 $v$、非负外端 $x$ 的强轴二点 $k=K_h(x,v)>0$，记 $\kappa=\langle Y_xY_v^3\rangle_h-3kK_h(v,v)$。则 $K_{h+sv}(x,v)\ge k/(1+\lvert s\rvert\sqrt{-\kappa/(6k)})^2$，$\sum_{v_i>0}v_i(\partial_i k)^2/K_h(x,i)\le-2\kappa/3$，零分母项取零 |
 | I119 | [增长荷接线端与中间速度下盖](work/bound/freight.md) | I103、I109、I104–I105、M13、B90、I99、I112、I114、I93、I92、XY 角接线和整数谐波 | 自由 XY 临界标准柱上界，$Rm_{\rm ax}\to\mu>0$。先取任一真空流极限，再取 $n\to\infty,n=o(L^2)$。I109 的单调双弧、平面可求长、凸或严格星形投影闭路作有限实权和，真空流除以 $nL$ 的强弱开集下界在该速度为 $-\mu$ 乘绝对加权实走长度，无需磁场极限。原格同列的单菱形版本另需 $n=o(R)$ |
+| I120 | [单圈有向面积与自由域的 Maxwell 项](work/thermal/area-moment.md) | I99、I113、I42、XY 圈计数 | 自由 XY，$\beta_\chi/2\le b_R<\beta_\chi$、临界标准柱界、$Rm_{\rm ax}\to\mu>0$。有界 Lipschitz 域 $\Omega$ 可有孔，取 $L\Omega$ 内点诱导图，$R,L$ 同时大。任一固定全空间实光滑紧支窗满足 $\operatorname{Var}(LY(F))=L a_{2,R}\int_\Omega\lvert\operatorname{curl}F\rvert^2+O_{\Omega,F}(1)$，允许穿过边界 |
+| I121 | [自由域改点与孔洞整数周期](work/thermal/passage.md) | I107、I89、I93、I90、I87、M84、I101 | 同 I120 取连通域，用 I107 前两组中任一组，两组均加柱界。$n=1$ 或 $n\to\infty$，$nw^2=o(L^2)$，中性 $O(n)$ 枚端腿有局部计数和间距，距边界至少 $d_0 w$。给定整周期的闭一形式组，实际端点修正后的整数行属于域内周期群即为大格图可行条件。若配对宏观总距为 $o(n)$ 且归一周期趋零，未归一质量对数除以 $nL$ 下极限非负 |
 
 ## A 稀疏选列
 
