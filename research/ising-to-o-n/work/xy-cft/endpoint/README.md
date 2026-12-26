@@ -4,6 +4,7 @@
 
 ## 主结论与短路线
 
+* **[单臂一访和磁盒平方的严格相对幂](quotient.md)**。大端 $g_R\gtrsim a_R$ 即有 $a_R^2/P_R\lesssim(s/R)^\eta a_s^2/P_s$，$P$ 为普通无限臂一访。由[单臂两种比较](../../non-gaussianity/ratio/arm.md)、[磁二点的质量谱](../../non-gaussianity/spectrum/rank.md)及[牛顿核四点检验](../../continuity/free.md)排除两项同时接近等号。[本地腿和停后小集](localarm.md)把弱外端及固定两端的体积控制推进至单个指数 $2+\delta$ 的二荷近纪录，无须普通超一次增长或 Wick 假设。
 * **[未删图的普通贯穿](flat.md)**。在轴值有下界的外端，普通桥穿层时间均值以厚度单位有统一正底，恰好等价于指数二的二荷历史。此时若磁盒无超一次增长，必有任意长区间的磁场聚点全部高斯，核在全空间与平方倒数可比。此步用[一访壳平均](../../non-gaussianity/twoplane/regular.md)、[分离解析图](../../embedding/association/harmonic-array.md)和[复返点裂消失](../kelvin/orbit.md)。
 * **[贯穿薄层的两种时间](plate.md)**。若无超一次历史，由[负源分区](../kelvin/weighted.md)和[历史最大值之比](../drift/ratio.md)同时选出厚度 $s\le r$ 的两层，$s$ 为指数二的二荷纪录。只在厚层内删点即可保留整个远窗的二点，普通桥在薄层与双副本开迹在厚层的时间却分别是 $o(\Gamma_s),o(X_r)$。若 $X_R/R$ 对历史最大值的跌幅无界，两项在未删图已有定量上界。尚需反向控制。
 * **[独立稀疏真角表](gate.md)**。在任意削弱图上，每点以 $t/X_r$ 独立选取时，远窗预测已满足[球中判据](projection.md)的上界。这里只用当前半径大于四分之三的普通历史、[全部半径的绝对下界](../growth.md)、[多副本匹配](replica.md)和[高频角中的两条圈](loop.md)。尚不能改为整球全部真角。
