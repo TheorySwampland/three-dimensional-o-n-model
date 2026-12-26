@@ -62,7 +62,7 @@ P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正�
 | D3 | [二荷指数](pole/exponent.md)存在，$K(x)=\lvert x\rvert^{-2D_2+o(1)}$，$2\Delta<D_2=2\Delta+\alpha\le3/2$。长区间上 $d_R/d_r=(r/R)^{\alpha+o(1)}$ | G6、D1、D2、[一访平方和](../embedding/association/arm-square.md) | W |
 | D4 | [连续场双端](exact.md)在固定正距处，宽度 $u,v$ 独立，四点正窗平均 $\asymp(uv)^\alpha$。上界允许每腿定点 | D2、D3 | W |
 | D5 | [双荷 Gram](pole/gram.md)使[单端四点首项](pole/asymptotic.md)精确存在，$\epsilon^{-\alpha} F(\epsilon A,B)\to\lvert a_1-a_2\rvert^\alpha h(B)$，不假设共形 | D3、D4 | W，另一端保持分离 |
-| D6 | [各整数荷扇区的径向谱底](convex.md)由同号纯磁词决定，$L_{k+1}+L_{k-1}\ge2L_k$。若 $k\ge2$ 且 $L_k=k\Delta$，则该点没有谱原子 | G1、G7、F3、[共同背景折叠](../embedding/association/harmonic-fold.md) | C，$1<q<2$。不要求 W 或离散谱 |
+| D6 | [各整数荷扇区的径向谱底](convex.md)由同号纯磁词决定，$L_{k+1}+L_{k-1}\ge2L_k$。若 $k\ge2$ 且 $L_k=k\Delta$，则该点没有谱原子 | G1、G7 的径向构造、F3 的点裂、[共同背景折叠](../embedding/association/harmonic-fold.md) | 无接触纯幂二点、全分离核共形，$1<q<2$。仅谱原子排除用 F3 和非高斯 |
 | D7 | [两团反号上界](pole/neutral.md)及[双端强点裂](pole/strong.md)给 $\Psi=\lim_{h\to0}\lvert h\rvert^{-\alpha} Z(x)Z(x+h)$ 的反射向量与正二点 $c_2\lvert x-y\rvert^{-2D_2}$ | D3 至 D5、[六面预测](../continuity/prediction.md) | W |
 | D8 | [任意多槽强插入](several.md)。$\Psi,\bar\Psi$ 与普通磁腿的分离混合核各自独立缩宽，含所有中心导数。若另有 C，则 $\Psi$ 为标量初级 | D7、[反射折叠](../embedding/association/harmonic-fold.md) | W，无需 H 或 C |
 | D9 | [一条增长纪录上的二荷初级](primary.md)使 $D_*=q+\alpha$ 成为二荷最低能量本征值，$0<\alpha\le1$，$L_k\ge k\Delta+(k-1)\alpha$。若另有 W 则 $D_*=D_2$ | D2、D6、P9 的历史类型 | C，$1<q<2$，实现母尺度有超一次全历史。若只取 S 则仍有双窗幂律比较 |
@@ -71,7 +71,7 @@ P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正�
 | D12 | [各自按最近距离定标的多点界](row.md)允许一荷、二荷任意碰撞 | [行和](../embedding/association/harmonic-row.md)、[六面预测](../continuity/prediction.md) | 二荷全尺度近纪录和两核固定倍率可比，W 足够 |
 | D13 | [欧氏随机分布与混合全矩](integrated.md)。$D_2<3/2$ 时真二荷由普通磁场的局部平方在 $L^2$ 中给出。取等时按盒方差单位是独立复白噪声，按分离单位不紧 | D7、D10、D12 | W，尚未排除取等 |
 | D14 | [高次谐波的独立白噪声](white.md)。$d$ 维坐标子格上最低绝对荷至少 $d$ 的任意局部平方可积函数，按体积平方根定标得联合白噪声，与任意体积或平面磁场聚点独立 | G1、G3、P3、D13 的最近点图计数 | 无。$d=1,2,3$ 均适用，不用 D13 的全列假设 |
-| D15 | [差荷行列式](surface/determinant.md)给荷 $k$ 的次低变分能量 $M_k$ 满足 $0\le L_{k-1}+L_{k+1}-2L_k\le M_k-L_k\le1$。严格凸处必有单重标量基态 | D6、[双副本定向](../switch/identity.md) | 有限图行列式无附加条件。谱结论取 C 和 $1<q<2$ |
+| D15 | [差荷行列式](surface/determinant.md)给荷 $k$ 的次低变分能量 $M_k$ 满足 $0\le L_{k-1}+L_{k+1}-2L_k\le M_k-L_k\le1$。严格凸处必有单重标量基态 | D6、[双副本定向](../switch/identity.md) | 有限图行列式无附加条件。谱结论同 D6 的凸性，允许高斯 |
 
 D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为唯一的融合系数，D10 将其与单格真二荷的放大极限识别。
 
