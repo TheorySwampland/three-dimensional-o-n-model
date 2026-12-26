@@ -11,6 +11,8 @@
 
 **只读外壳。** [盒外概率核](work/response/channel.md)把小场下的整盒律恢复到任意逆幂的全变差误差，零场对任意 Gibbs 态精确。可把长短键的温度积分检验放到四处薄壳，计算同一个与场无关的有界函数。[读出未知参数](work/response/parameter.md)后可让函数也不依赖温度，允许任意外自旋，恢复半径为 $R^a$，$a<1/3$。[有限周期检验](work/response/finite.md)只需计算同一张有限图的增压、磁化及壳上读数。[分情况选周期](work/response/alternative.md)可让温度积分完全不带权。
 
+**远盒中的真桥。** [镜面到达与占时](work/occupation/mirror.md)在二荷纪录上允许桥端重合，或端距远小于观测距离。盒边长与外距同阶时无需 Wick 假设就有全部正矩的双边界。[局部改键](work/occupation/operation.md)还要控制余图的能量差。
+
 **真实短键。** [同增压检验](work/response/contour.md)给阈值差和有限有序右端下的有号温度积分下界，可只用有限零场条带做预测。[每个距离一次盒边界预测](work/response/sphere.md)还可以在全格用零场立方盒的中心均值，略去半径 $\sqrt r$ 内的自旋。 以中心层和[两臂的稀疏记录](work/response/predict.md)预测零场自旋，在每个倍距段统一控制熵误差。若阈值分离，在离 $\beta_*$ 至多 $C h^{2/33}$ 的右侧有[所有这些规则共同的大响应](work/response/partition.md)。
 
 **冻结符号的严格平层有序。** 在每个有序点及所有固定有限 $N\ge2$，[任意非横向投影](work/percolation/incline.md)的冻结符号图都可同时扣去固定振幅和逆温余量，仍在有限厚平层内有无穷簇。二、三分量的[平层半厚与两项余量](work/percolation/width.md)有定量界。实际记录仍由原有序点抽取。[纵轴平层](work/percolation/order.md)与[方向不变性](work/percolation/tube.md)还使完全横向记录在左邻域的退火指数质量为零，尽管典型记录上的质量严格为正。

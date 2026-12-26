@@ -12,6 +12,8 @@
 
 读[同增压检验](work/response/contour.md)、[两处定厚外壳](work/response/channel.md#同时检验最近邻与长键)与[未知温度版](work/response/parameter.md)。后者可取固定 $a<1/3$，在每个半径得到一张不随温度和磁场改变的有界标量函数 $W_R^\circ$，只读两处相距 $R$ 的薄壳组。相同函数在两份实际外部律上的期望差除以 $hM$，若阈值分离，在 $P_\beta(h)=u$、$R\asymp L u^{-1/3}$ 时有 (1) 的加权积分下界。若有序分支有有限右端，在 $R\asymp u^{-1/2}$ 有 (4)。两种检验均已吸收条件重构的误差。下一步可试按给定近壳后的单边条件似然分解此差，须保留远壳观察点的响应。一般的全变差数据处理仅给相反方向。
 
+[真桥的远盒到达](work/occupation/mirror.md)在 $t\asymp R$ 已无需 Wick。用在[局部改键 (4)](work/occupation/operation.md#真实温度的余项)时，显式步数项已有双边。合点时余图能量差恰好完全抵消它。应研究相隔两端在哪些条件下不能这样抵消。
+
 保留热导数的另一路见下节后的[邻温传递](work/fieldpower/reach.md)及[可变观测盒](work/pressure/modulus.md)。需在临界零场证明二荷比的衰减，或在无衰减的纪录上直接得到真实最近邻响应下界。
 
 ## XY 的有限盒问题
