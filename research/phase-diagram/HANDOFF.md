@@ -35,7 +35,7 @@ $$
 
 全分量可从[正权公式 (2)、(4)](work/doubling/calibrate.md)接续。记录在场下取样时，冻结响应非负，另有几乎完整的过点项。仍需对同一记录上的零场读数给出单侧漂移界。[仅改变冻结核](work/doubling/tilt.md)已给零磁化时的双向熵二次界，估计中用的[高阶矩匹配](work/doubling/screen.md)会消去单次过点项，不能直接代入 (4)。化学势另有[绕圈积分条件](work/threshold/winding.md)和[两根估计](work/threshold/pencil.md)，三至十分量要控制正交钉点差。另可在[一荷贯通路](work/threshold/cylinder.md)的温导中控制绕开根部分，过点部分已有严格正余量。
 
-若要改进全分量磁化下幂，[两端同时活跃](work/fieldpower/scale.md)已强制 $5/11$ 幂同阶时有一批压强尺度位移保留不消失的二荷、三荷比。对任意 $N\ge3$ 另有[局部场窗](work/fieldpower/window.md)和[零场真迹下界](work/fieldpower/origin.md)。若在 $\beta_*$ 假设全部小场上 $M(h)=h^{5/11+o(1)}$，则[这些条件必须同时出现](work/fieldpower/record.md)。单列齐次场的撤场仍只到三、四分量。可在同窗两条角桥上压低[公共占用](work/fieldpower/overlap.md)，或用[两枚标记](work/fieldpower/marked.md)在更高分量分开正交补的权。
+若要改进全分量磁化下幂，在 $9/8$ 等号列上可先读[大角响应点截断](work/fieldpower/cut.md)。直接流中可去掉这些点，分部后的热项仍可集中在那里，(4) 的末项须另控。[两端同时活跃](work/fieldpower/scale.md)已强制 $5/11$ 幂同阶时有一批压强尺度位移保留不消失的二荷、三荷比。对任意 $N\ge3$ 另有[局部场窗](work/fieldpower/window.md)和[零场真迹下界](work/fieldpower/origin.md)。若在 $\beta_*$ 假设全部小场上 $M(h)=h^{5/11+o(1)}$，则[这些条件必须同时出现](work/fieldpower/record.md)。单列齐次场的撤场仍只到三、四分量。可在同窗两条角桥上压低[公共占用](work/fieldpower/overlap.md)，或用[两枚标记](work/fieldpower/marked.md)在更高分量分开正交补的权。
 
 最新的[双窗矩阵 (1)](work/doubling/twin.md#结论)对全分量控制改键导数。[逐项导数 (1)](work/doubling/inverse.md)含三份二点的平方根。早先少计一个平方根，已经撤回全分量一次倒数 Lipschitz 推论。[正场逐边式 (1)](work/doubling/ward.md#结论)在 $N\ge3$ 给出真实改键导数与纵横响应的联合界。可保留真实的同号亏损，尝试在空间平均后确定两端窗响应的符号，避免先以两份二点乘积估计。
 
