@@ -9,7 +9,7 @@
 
 **临界零场二荷与真实邻温。** [两枚外腿](work/fieldpower/outer.md)和[场与温度的应用](work/fieldpower/thermal.md)给全分量的磁化下界改进因子及二至四分量真实磁化率倒数的连续模。因子只用 $\beta_*$ 的二荷比。[真实倒数界](work/pressure/envelope.md)把该因子在磁化下界中的次数提到一。$N\ge3$ 时还可用[任意盒连续模](work/pressure/modulus.md)，所需观测尺度由真实磁化定标。若该比可任意小，$M(h)/h^{5/11}$ 趋于无穷。若仅在一列场上同阶，[邻温零场盒和](work/fieldpower/single.md)在全部 $N\ge3$ 也至多损失四次对数。保留原表时，[留盒步数](work/percolation/envelope.md)及[轴向质量](work/percolation/time.md)另给全分量的弱侧界。
 
-**真键的方向差。** [方格上两对边的能量差](work/pressure/plaquette.md)在全温区、任意有限分量及齐次场有五次衰减。零场下[每条键的共同标量](work/pressure/trace.md)留给立方体能量，交叉误差也可和。
+**真键的方向差。** [方格上两对边的能量差](work/pressure/plaquette.md)在全温区、任意有限分量及齐次场有五次衰减。[每条键的共同标量](work/pressure/trace.md)留给立方体能量。[交错转移](work/thresholdshell/alternate.md)与[实表估计](work/thresholdshell/contrast.md)使任意加权方向差、标量梯度为次高斯。[真实改键](work/pressure/tilt.md)的角矩比和[逐键平方和](work/pressure/gradient.md)中只有剩余的标量项读取压强二阶商。这里还用了 [XY 全温区的撤场幂](work/response/fan.md)。
 
 **真实局部改键。** [全分量实改键](work/targetclock/coarse.md)在 $c/(t^3 D(t))$ 内保持各固定阶多点权，另有[复键窗口](work/targetclock/tube.md)。 [三个短表](work/targetclock/chart.md)和[逐键窗口](work/targetclock/reserve.md)在二至四分量给出边长 $t$ 的盒中各键独立改动 $c/(t^3 B(t))$ 后的多点界，允许改向。三、四分量的[两枚远端](work/targetclock/distant.md)从盒外任意远处读取，过点量仍有双边。
 

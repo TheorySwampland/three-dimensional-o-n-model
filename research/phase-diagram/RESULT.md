@@ -1052,6 +1052,11 @@
 | H150 | [复键多点窗](work/targetclock/tube.md)给稀疏实键与虚部的联合判据及固定阶混合导数 | H149 |
 | H151 | [方格上的方向能量差](work/pressure/plaquette.md)对所有有限分量、所有逆温度及齐次实场有 $O(r^{-5})$ 两点和二次谱降幅 | A1，F164，[全联合谱锥](work/erosion/cone.md)，原单元的转移测度 |
 | H152 | [逐真键的标量项](work/pressure/trace.md)把不可和部分还原到立方体能量。三分量以上的协方差误差为 $O(r^{-3-1/24})$，虚改键只需二范数与标量方差 | B110，H151，[三向压强模](work/thermal/entropy.md)，原单元的反射预测、能量比较与指定配对重数 |
+| H153 | [交错高斯转移](work/thresholdshell/alternate.md)给任意有限分量、齐次场的三向压强在零和方向上的二次上界，有限周期上横向键能差为次高斯 | H151 的斜面反射思路，独立推导 |
+| H154 | [实键表的费用](work/thresholdshell/contrast.md)把方向差与标量梯度都放入二范数，任意剩余表只读共同增温的二阶商 | H152 的定义，H153 |
+| H155 | [任意支撑的角矩比](work/pressure/tilt.md)对计数作熵控制，给实改键双向对数界和各阶复导数窗口，可有正场 | H154，[泊松观测](work/thermal/entropy.md)，原单元的指定配对重数 |
+| H156 | [逐层分配磁腿](work/response/fan.md)给 XY 全温区的撤场误差。三向不同有 $h^{1/33}$，各向同性有 $h^{1/21+\epsilon}$ | A13，A15，D7，D8，原单元的红外、四腿配对、强场方差与严格上幂 |
+| H157 | [逐键对数响应](work/pressure/gradient.md)的无迹项及标量梯度平方和仅付初态角矩的负对数与常数。全分量、全温区的能量混合误差一致可和 | H152，H154–H156，[斜轴的撤场](work/anisotropy/oblique.md) |
 
 ## 尚未闭合的目标
 
