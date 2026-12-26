@@ -91,3 +91,9 @@
 
 * [两条弱臂与内桥的各阶占时](limb.md)在[两团逐点界](../onset/pin.md)后沿用[同号交换](../../xy-cft/endpoint/two.md)和[带窗递推](../offdiagonal/window.md)，保留[小盒放大](../frame/zoom.md)的四点单位。直接桥至少带一次标记时也可另加固定条内桥。
 * [一格点的极点](pole.md)在[磁链](../tensor/apply.md)与[单侧热源](heat.md)后把两次插入沿格点表微分。双臂各一访与一次直连标记后的新桥一访增量之和有严格正底，若后一增量可去则由上述高矩得双臂均有正时间。
+* [固定直接桥的一处标记](pinned.md)在双臂高矩后给小格控制。[第三色的一次导数](azimuth.md)由[直接桥的磁矩](../frame/direct.md)和[真实双臂恢复](../frame/rare.md)取得。再插一次给[新桥一访](passive.md)，在稀疏反设下消去前述增量。[两个独立终窗](discriminant.md)给两臂各一枚标记的乘积下界。
+* [两臂末图的圈与内桥](ordered.md)从上述第三色公式、末图一访及[单弱端的平面表](../arrival/passive.md)恢复。[一侧热源的两根](center.md)给同一臂的有序二访，再由[终点壳](shell.md)给 $C\le4\alpha$ 的局部平均界。这两项不需要预设 $C=A$。与[三位置相容性](../frame/tiling.md)合用可得[整核饱和](../frame/saturation.md)。
+
+## 饱和核
+
+* [两处以外全部同向](parallel.md)由整核饱和、[混色磁链](../duplicate/mixed.md)和实锥给出任意长度磁源多项式的精确判据，联合约束三点与平面四点亏损。三点的单独常数上界仍是[半空间目标](../frame/half.md)的四倍。
