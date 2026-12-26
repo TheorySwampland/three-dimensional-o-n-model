@@ -60,3 +60,7 @@
 * [两侧热隙的混色镜奇](sandwich.md)用[压力泛函](pressure.md)、倾斜时间及[中心化推开](multicolor.md)得到 $q+1-\epsilon$，两端均可取任意单位重构向量。适用于无接触伸缩协变磁极限 $1<q<2$。
 * [同高匹配的五半幂](height.md)用三维立方树和无标号高度计数延长[投影估计](../concentration/paired.md)的幂次范围，允许任意小幂损失。
 * [双侧真实磁报告检验](overlap.md)用[混色热隙](sandwich.md)、[同高五半幂](height.md)及[可逆板和](../concentration/resolvent.md)。非共形时重合至多 $\exp(-c r^{-\alpha})$，可取某个 $\alpha>\gamma_*=(\sigma_*-1/2)/(\sigma_*+1/2)>3/5$，$\sigma_*=\min(1+q,5/2)$。将局部窗缩得比噪声尺度更小，保留首个非零磁响应的阶数。不用柱条件，尚缺反向重合下界。
+
+## 真实报告的近一次指数
+
+* [分段换形与法向积分](interval.md)从[可逆板的数值半径](../concentration/resolvent.md)给任意法向上一串互离区间的联合自归一指数，允许在各段更换模板、切向掩膜和指数参数。
