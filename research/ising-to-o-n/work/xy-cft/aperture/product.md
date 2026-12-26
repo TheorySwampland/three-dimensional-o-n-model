@@ -16,12 +16,12 @@ $$
 
 有限原格删弱图，$Q_{Ls}$ 内保留全部普通边及振幅，$x,y$ 在该盒以外，$L$ 取充分大固定整数。外端可以重合。除全格输入外，$G,C$ 均在这张图上计算，$\mu_{xy}$ 是质量 $G(x,y)$ 的零场普通桥。记 $F$ 为 $Q_{3s}$ 上均匀概率，$T_D$ 为实际路在 $D$ 上的停留时间总和。则
 $$
- \boxed{\begin{aligned}
-     \mu_{xy}\{\pi\cap Q_s\ne\varnothing\}
-         &\lesssim G(x,F)G(y,F)/g_s,                              \tag{1}\\
-     \mu_{xy}\{\pi\cap Q_s\ne\varnothing\}
-         &\lesssim \Gamma_s^{-1}\int T_{Q_{10s}}\,d\mu_{xy}.       \tag{2}
- \end{aligned}}
+ \boxed{\quad \mu_{xy}\{\pi\cap Q_s\ne\varnothing\}
+         \lesssim G(x,F)G(y,F)/g_s .\quad}                          \tag{1}
+$$
+$$
+ \boxed{\quad \mu_{xy}\{\pi\cap Q_s\ne\varnothing\}
+         \lesssim \Gamma_s^{-1}\int T_{Q_{10s}}\,d\mu_{xy}.\quad}  \tag{2}
 $$
 因而[普通桥命中常数](../wire/hard.md)一致有界。没有假设标准柱曲率、正场上界、真二荷磁化率下增长或全格距极限。以下用[按第一份前缀选窗](../twoleg/grid.md)的磁矩损失，并在网格上减轻过于密集的选取。第二枚弱端的响应可以高度不均匀。
 

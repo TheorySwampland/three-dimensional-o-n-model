@@ -2,6 +2,8 @@
 
 **研究推导，待复核。** 三维最近邻铁磁 XY 取零场自由态的磁化率端点 $\beta_\chi$。W 指[非零全格距磁场极限](../normalization.md)，H 指[标准柱曲率一致有界](../../os/vector/twist.md#把三维环带压到一个标准柱体)。这里不预设 H，也不识别有序阈值。
 
+当前路线见 C20–C25。[长段首越](height.md)、[普通增长纪录](ordinary.md)、[全尺度单根界](../twoleg/complete.md)和[相遇](meeting.md)依次接到全尺度超三半增长及无高斯聚点。再用[真二荷增长](../aperture/interval.md)、[齐次场上界](../aperture/history.md)和[标准柱换端](../comparison/entry.md)，得到 H，不需 W。C1–C19 的未决项注明各自论证当时的限制，特别是早期无界柱纪录的推论只供分析反设使用。
+
 | 编号 | 结果 | 依赖与范围 |
 | --- | --- | --- |
 | C1 | [任意阶同号荷](packing.md)按相近位置逐个加入，每次附加一根普通腿或一对邻腿都得到荷数的负幂。可有任意同号背景，允许原格削弱 | W、[同号比](../axis/shift.md)、[添加小窗](../amplitude/split.md)及[严格二荷指数](../pole/exponent.md)。幂次在一格处截断 |
@@ -28,3 +30,4 @@
 | C22 | [两个二荷近纪录](pair.md)间的荷比下降到小常数就有 C21 的损失。允许任意二荷历史指数 $3/2<\rho<3$ | 真实辅助偶极逐枚消去，普通行和做两次开迹。适配[跨尺度比较](../twoleg/jump.md) |
 | C23 | [真实场路上的首越筛选](height.md)在所有半径给单根命中上界，只损任意小幂 $s^\epsilon$。从普通超一次历史的起点到任一大端只损尺度比的任意小幂 | C22、[跨档](../twoleg/jump.md)、[高斯长段保留率](../virial/record.md)。无需全列极限 |
 | C24 | [普通磁化率超一次回看](ordinary.md)时单根命中只损常数。若回看有误差，代价为任意小的误差指数 | [三尺度时间比较](../twoleg/time.md)、C22、C23 和[跨档比较](../twoleg/jump.md)。时间段与损失段分别选大端 |
+| C25 | [逐次首入与相遇](meeting.md)在全尺度普通超一次增长和单根上盖后，给不等远端的命中界 $C g_S b_R/b_r$。直接推出全尺度超三半增长及无高斯聚点，再接全尺度真二荷增长和 H | [所有半径的单根估计](../twoleg/complete.md)、[两次线性化](../screening/linear.md)、[高斯区间](../aperture/height.md)、[亏损放大](../recurrent/chain.md)。严格二荷下幂另用[交点重拼](../aperture/interval.md) |

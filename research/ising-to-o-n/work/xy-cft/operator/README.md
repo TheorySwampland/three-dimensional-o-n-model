@@ -23,3 +23,11 @@
 | O17 | [一列格距上的全深度回推](density.md)给单盒 (P)、带真角的分段分隔及任意多盒乘积，共用一条子列 | W、H、O16、[单段分隔](../transmission/notch.md)。另需在长度 $c\log\log R$ 的一列二进段中有正比例的质量好档，尚未证明 |
 | O18 | [一座自由环的一次小压强](pivot.md)给 $r m_T(b)\ge c$，只需一份 $0\le w\le b\mathbf1_{A_r}$。指定混合曲率与横号相关同阶，其平方不超过压强的常数倍 | H、[两份定向配对](../../lee/partner.md)、[正交端](../smoothing/mass.md)，再由 O16 放大至任意外半径。未给自然剂量的首次小压强 |
 | O19 | [任意集中源的总量判据](average.md)给 $F_r(w)$ 一次小即 $r m_T(C r^{-3}\sum_i w_i)\ge c$。普通桥坏纪录的一整段上，所需相对总剂量至少是纪录的固定正幂 | H、O16、O18、[三组相位](../../lee/phase/rayleigh.md)。后句另用 W、[整段质量](../aperture/mass.md)。不需最大剂量或对数加权 |
+| O20 | [二荷纪录上的正场磁矩](envelope.md)给 $M(h)\le\epsilon_0 a_s$ 时的逐腿上盖，若还与 $a_s$ 可比则 $U(h)\asymp b_s$ | [首个倍增距离](../../non-gaussianity/twoplane/envelope.md)、[场端标记](../amplitude/layer.md)、[合格三点](../../embedding/association/harmonic-bridge.md)。只需 $b_l\lesssim(s/l)^{\rho_0} b_s$ 对 $l\le s$，$\rho_0<3/2$ |
+| O21 | [一次近档比较给二荷响应](record.md)在 $q=hM s^3\le1$ 时给 $\Theta_h\lesssim1$，$q\to0$ 时二荷相对斜率消失 | O20、[两枚弱端](../pulse/pair.md)、[停时估计](../pulse/bound.md)、[局部方差](../surplus/local.md)。要求一档距 $s$ 固定倍率的同号二点比较，不需要全历史荷比幂降 |
+| O22 | [不假设全格距极限的齐次压强](pressure.md)给任意紧正剂量的自然压强、一荷、二荷、两种导数及二荷横向行和 | O20–21、[联合纪录](../companion.md)、[复返矛盾](../drift/power.md)。可从正下密度的二荷盒和纪录集只舍去任意小上密度。未排除稀少坏档 |
+| O23 | [空盒命中给指数尾](absorb.md)使 O22 同类指标有 $s m_T(tH_s)\asymp1$、横核按自然单位指数紧、化学势 $g_\beta(c/s)\lesssim s^{-3}$ | O22、[单根纪录](../twoleg/density.md)、[首入重拼](../comparison/entry.md)。一路逐盒开洞和两次吸收 |
+| O24 | [柱曲率与自由环检验](cylinder.md)在保留指标的所有固定倍率邻域成立 | O23、[扇区比较](../../lee/spectrum.md)、O16。上自然密度损失仍可任意小，未达所有半径 |
+| O25 | [正场和压强由零场律确定](bulk.md)。压强局部盒误差 $O(1/R)$，磁窗误差指数小，真二荷仍可恢复，正场全局部反射空间有谱隙 | O23–24、[三组场](../risk/background.md)、[真二荷的内在性](../drift/intrinsic.md)。只对保留列中的任意零场聚点，不断定不同聚点相等 |
+| O26 | [一次好尺度以后的长度预算](relative.md)。由有场质量给全部更大半径的二荷正边界相对幂降。对数场长度只付区段长度乘固定常数及起点常数 | O20、O23–24、[磁谱与二荷同时增长](../../large-charge/chargedrop.md)、[真二荷局部压强](../../non-gaussianity/radiallaw/charge.md)。不需 W |
+| O27 | [全部二荷纪录的统一结论](uniform.md)把 O22–25 的密度损失全部去掉。任意固定二荷历史落差下均成立，包含固定倍率的柱曲率和环检验 | O20–26、[联合纪录](../companion.md)、[单根命中](../twoleg/density.md)。对无界历史落差只给最后好起点的距离上界 |

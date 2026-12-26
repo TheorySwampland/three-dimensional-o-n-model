@@ -19,7 +19,7 @@
 
 将 Ap7 的选盒用到 Ap6 可以把[时间零原子的下界 (7)](short.md#用三半覆盖和原图行和改善幂)加强为 $c_b K^{-(3/2-\Delta)b^2}$。
 
-在 W、H 下，[普通桥命中常数一致有界](../screening/layer.md)等价于 U。Ap4、Ap5 排除了只有有限个额外斜率的失效情形。Ap6 和 Ap7 对新增荷数的费用仍是二次，尚未从两项假设排除无限多个额外斜率或时间零原子。
+在 W、H 下，[普通桥命中常数一致有界](../screening/layer.md)等价于 U。Ap4、Ap5 排除了只有有限个额外斜率的失效情形。Ap6 和 Ap7 对新增荷数的费用仍是二次。后来的[单根网格估计](../twoleg/grid.md)与[柱纪录的入口](../comparison/entry.md)直接由 W 推出 H、U，故此处失效情形只保留为方法记录。
 
 ## 全尺度增长
 
@@ -32,3 +32,9 @@
   合并[大响应窗的分类](../screening/potential.md)和[高斯列的亏损放大](../recurrent/chain.md)，真二荷磁化率全尺度正下幂、普通盒和全尺度超三半增长、普通盒和全尺度超一次增长且磁场没有高斯弱聚点三者等价。
 
 * Ap16 [两弱端的真时间](thin.md)。单个真二荷近纪录处，普通响应乘积小于放大盒命中质量时，桥的平均时间有相对幂降。依赖[单个近纪录的两弱端矩](../column/pair.md)、[稀疏集估计](../../non-gaussianity/fourarm/sparse.md)及[同号三角](../../large-charge/collisionlimit.md)。不要求其它尺度有正下增长。
+
+* Ap17 [首越筛选与命中常数](height.md)。在任意对数区间比较单根命中常数的增量和普通盒和增长。全高斯区间满足历史紧性、右端合格及命中常数无负漂移时，普通增长率为二。依赖[多层首越](../column/height.md)、[一次倾斜](../../non-gaussianity/recurrence/repeat.md)和[高斯保留率](../virial/record.md)。
+
+* Ap18 [近纪录的全部长后缀](record.md)。右端接近单根命中纪录时，普通增长率有统一严格超三半下界。依赖 Ap17、[两次单根线性化](../screening/linear.md)、[跨档比较](../twoleg/jump.md)、[两个近纪录](../column/pair.md)、[区间小幂](../column/height.md)、[荷比与非高斯](../virial/slope.md)及[同号点裂](../kelvin/orbit.md)。
+
+* Ap19 [同盒亏损修正的纪录](drift.md)。Ap18 及[高斯聚点的亏损放大](../recurrent/chain.md)给单根命中常数一致有界、普通盒和全尺度超三半增长以及磁场无高斯弱聚点。接 Ap14、Ap15、Ap13 得真二荷全尺度正下幂、齐次场的自然尺度和[柱曲率上界](../column/history.md)。不需要先给全列极限。

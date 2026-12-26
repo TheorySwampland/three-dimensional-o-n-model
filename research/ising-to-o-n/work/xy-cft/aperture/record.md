@@ -71,7 +71,7 @@ $$
 $$
                     C(x+y-2F)\lesssim g_R^2 d_R/d_r .
 $$
-实际应用中取 $k=8t$，由 $r$ 合格及固定倍率比较仍合格；外端的单臂比至多 $C d_R$，真二荷三点至多 $C b_R g_R$，由[合格半径的臂](../../embedding/association/residence-power.md)及[两腿同时远离](../../large-charge/pointmirror.md)。若 $d_R/d_r$ 未低于单段要求的固定门槛，直接用普通 Wick。合并 (4) 后对 $x,y$ 按 $\mathbf1_{Q_R}/(R^3\sqrt{u_R})$ 的端权求和，只取所述端距的部分，得命中质量至多
+实际应用中取 $k=8t$，由 $r$ 合格及固定倍率比较仍合格。外端的单臂比至多 $C d_R$，真二荷三点至多 $C b_R g_R$，由[合格半径的臂](../../embedding/association/residence-power.md)及[两腿同时远离](../../large-charge/pointmirror.md)。若 $d_R/d_r$ 未低于单段要求的固定门槛，直接用普通 Wick。合并 (4) 后对 $x,y$ 按 $\mathbf1_{Q_R}/(R^3\sqrt{u_R})$ 的端权求和，只取所述端距的部分，得命中质量至多
 $$
                   C 2^{5a_i/2}\,(g_R/g_r)\sqrt{d_R/d_r}.
 $$

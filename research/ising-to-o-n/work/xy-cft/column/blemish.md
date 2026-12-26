@@ -42,7 +42,7 @@ $$
 
 ## 有许多次穿越可用
 
-取 $n=\lfloor R/32\rfloor$，在 $Q_{4n}\setminus Q_n$ 的完整图上，内外全正，纵场 $h=u+v$。由[标准柱分片 (5)](annulus.md#一次求和给-H)，两端间真实横向路 $\mu=\mu_{uv,h}$ 的质量至少 $c T$。取步长 $t$ 格网的半径 $t$ 盒族 $\mathcal B$，覆盖半径 $[7n/4,9n/4]$ 的方环，只留与该环相交的盒。$|\mathcal B|\lesssim (R/t)^3$，$10B$ 的重叠有界。全部 $100L$ 倍盒都在距纵场至少 $cR$ 的完整区，每个 $D$ 也有半径 $cR$ 的完整邻域。置
+取 $n=\lfloor R/32\rfloor$，在 $Q_{4n}\setminus Q_n$ 的完整图上，内外全正，纵场 $h=u+v$。由[标准柱分片 (5)](annulus.md#一次求和给-h)，两端间真实横向路 $\mu=\mu_{uv,h}$ 的质量至少 $c T$。取步长 $t$ 格网的半径 $t$ 盒族 $\mathcal B$，覆盖半径 $[7n/4,9n/4]$ 的方环，只留与该环相交的盒。$|\mathcal B|\lesssim (R/t)^3$，$10B$ 的重叠有界。全部 $100L$ 倍盒都在距纵场至少 $cR$ 的完整区，每个 $D$ 也有半径 $cR$ 的完整邻域。置
 $$
                    A=\sum_{B\in\mathcal B}\mu\{\gamma\cap B\ne\varnothing\}.
 $$

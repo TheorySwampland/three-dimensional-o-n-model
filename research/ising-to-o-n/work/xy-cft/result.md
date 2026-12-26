@@ -893,3 +893,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X360 | [普通历史的单根上盖](column/ordinary.md)将 X356 推到每个 $X$ 超一次增长纪录。另一方面[带首越的区间增量](aperture/height.md)在 $x_j-x_i\ge(j-i)/2$ 时有 $a_j-a_i\le x_j-x_i-(1+\delta)(j-i)+C$，另一支直接下降 | X355–356、X359、[短波筛选](endpoint/band.md) | $a_j=\log_2 A_L(2^j)$，$x_j=\log_2 X_{2^j}$。普通历史的时间输入由 X359 提供。两法均为原格 |
 | X361 | [选择此前的最大值](twoleg/complete.md)给**全部尺度的单根命中常数一致有界**及 $X$ 全尺度超一次增长 | X360、X359 | 不假设 W。取 $m$ 最大化 $x_i-(1+\delta/2)i$，先从普通历史得 $a_m=O(1)$，再用区间增量，不要求另一端有任何纪录 |
 | X362 | [接近单根纪录的任意长后缀](aperture/record.md)有统一超三半增长。由 X361，**$X_t/X_R\lesssim(t/R)^{3/2+c}$，$Y_t/Y_R\lesssim(t/R)^\gamma$ 于全部 $1\le t\le R$，且 H 成立** | X355–356、X358、X360–361、[点裂与复返](kelvin/orbit.md) | 原格候选证明，待复核。因 $a_i$ 一致有界，长度超过固定门槛后均满足近纪录条件。排除全部高斯弱聚点，尚未唯一化不同非高斯极限 |
+
+## 全尺度增长与原格正场压强
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X363 | [修正单根纪录](aperture/drift.md)用 $a_j+\epsilon\log_2(1/D_j)$ 的历史最大值同时压住 $A_L$ 和同盒四阶亏损 $D_j$ 的倒数。[逐次首入](column/meeting.md)另从一致命中给出远端两根到小盒的二荷单位上盖 | X356、X360 的区间增量、X362 的近纪录增长、[尺度放大](recurrent/chain.md) | 第一法不使用 X359 的三尺度时间。第二法用 X361，在非高斯遍历分量上得严格斜率，亦可接 X358 |
+| X364 | [区间的上幂缺口](operator/drop.md)和[一格增量](screening/step.md)给 $(R/r)^{3/2+\epsilon}\lesssim X_R/X_r\lesssim(R/r)^{2-\epsilon}$，单步 $r(X_{r+1}-X_r)/X_r\le2-\epsilon$。二点的离散拉普拉斯有一致正下界，单位为 $G(x)/\lvert x\rvert^2$ | X362–363、[牛顿核四点检验](../continuity/free.md)、[锥内差分](../large-charge/conedrop.md) | 大半径的原格结论。相对幂不等于确定指数，单步下界未提高到三半 |
+| X365 | [齐次磁矩](operator/envelope.md)、[相邻档比较](operator/record.md)给出[正场压强和响应](operator/pressure.md)。在二荷纪录集上舍去任意小上密度后，[空盒吸收](operator/absorb.md)有指数质量，[柱与环](operator/cylinder.md)有固定倍率的 H、U | X356、[联合纪录](companion.md)、[横向行和](pulse/bound.md)、[扇区比较](../lee/spectrum.md) | 不假设 W 或全尺度相对增长。固定剂量在单位 $H_R=(R^3\sqrt{G(Re_1)})^{-1}$ 下取正紧区间 |
+| X366 | [正场的局部极限](operator/bulk.md)和归一压强由同一列的零场磁律决定，压强的有限盒误差 $O(1/R)$，局部误差指数小。正场全局部反射空间有谱隙 | X365、[真二荷的内在性](drift/intrinsic.md)、[三组场](risk/background.md) | 先沿保留指标的聚点，尚未证明不同零场磁律给相同的响应 |
+| X367 | [相对长度预算](operator/relative.md)和[末段选取](operator/uniform.md)使 X365–366 对所有 $D_n^\sigma$ 有统一上盖的指标成立。由 X362 取 $\sigma$ 小于二荷下幂，**H、正场检验 U、自然剂量的压强及正场重构均不需 W** | X365–366、X356、X362、[二荷上幂](../large-charge/chargedrop.md) | 原格推导待复核。U 是同一自由环的正场检验。把单盒恢复传到每一份聚点还须保持所用格距与同一极限律的对应 |
