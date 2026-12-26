@@ -5,7 +5,8 @@
 ## 实际格点
 
 * [内段](interval.md)、[短弦](return.md)及[任意时间矩形](rectangle.md)控制两条独立普通桥的近接分布。[固定座数远盒](island.md)排除全部相遇都落在有限个相互远离的幂小盒中。
-* [两侧裂腿](envelope.md)把任意短偶极背景下同号两腿的费用按历史比相乘。[四荷生成树](forest.md)给每个连接标记保留二荷增益。[任意间距有限盒](cluster.md)在不预设路径下尾时迫出一段少于 $r^{3/2-\nu}$ 步的跨盒连接，待接[远三角和](../drift/triangle.md)。
+* [变长删除](variable.md)得全半径 $Y_T\ge\exp(c(\log T)^{1/3})$。主要输入为[多偶极误差](size.md)、[管道占据](length.md)、[定量跨段](../axis/tally.md)及[有序稀疏叶](../leaf.md)。还缺正的上增长幂。
+* [两侧裂腿](envelope.md)、[四荷生成树](forest.md)和[各标记完整增益](long.md)给[单侧删除的历史乘积](gap.md)。先前[任意间距有限盒](cluster.md)已由[稀疏二访](../drift/short.md)闭合。[真相遇点双侧总停留](residence.md)和[第三真切口](thirdcut.md)给有历史增长的区间上另一条直接推导。
 * [三次幂比较](critical.md)、[稀疏窗](thin.md)、[独立质量](resolvent.md)及[正分解](subtract.md)只需 $X$ 有严格超三半的全部过去界。结合[同组接触的消除](../recurrent/chain.md)，高斯聚点仍满足[四阶亏损的尺度放大](spread.md)。
 
 * [同一批非高斯纪录](record.md)在正下对数密度上同时给出四阶亏损与 $X_l/X_R\lesssim(l/R)^{1+\eta}$ 对全部 $l\le R$，故原格单层磁迹可随体场收敛到同一份非高斯双向复返极限。关键是[同号短偶极](dipole.md)保留坏点与一访的联合费用，[自选小集](adaptive.md)可删去首越长段所需的单臂历史。
