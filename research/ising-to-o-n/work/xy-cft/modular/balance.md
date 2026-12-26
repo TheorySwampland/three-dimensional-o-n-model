@@ -9,19 +9,19 @@ $$
        X\otimes Y\ \longmapsto\ P[[K,X],Y]P,
        \qquad X\in\mathcal B_A,\quad Y\in\mathcal B_B
 $$
-在整个 $\mathcal B_{AB}$ 上有正规延拓，完全有界范数至多 $\epsilon$。具体地，有任意辅助空间 $Z$ 时，允许输入在 $ABZ$ 上联合，算子范数仍至多 $\epsilon$。另假设在 $A,B$ 两边都有正规展开
+在整个 $\mathcal B_{AB}$ 上有正规延拓，完全有界范数至多 $\epsilon$。具体地，有任意辅助空间 $Z$ 时，允许输入在 $ABZ$ 上联合，算子范数仍至多 $\epsilon$。另假设只在 $A$ 侧有正规展开
 $$
-       P' X P=\sum_\nu f_\nu(X)T_\nu,\qquad
+       P' X P'=\sum_\nu f_\nu(X)T_\nu,\qquad
        \sum_\nu\|f_\nu\|\,\|T_\nu\|\le N,\qquad N\ge1.               \tag{1}
 $$
-两侧展开可以不同。则对任何迹类自伴 $D=PDP$，$\|D\|_1\le1$，写
+$B$ 可以是整个无界外区。则对任何迹类自伴 $D=PDP$，$\|D\|_1\le1$，写
 $$
         s=\|\operatorname{Tr}_A D\|_1+\|\operatorname{Tr}_B D\|_1 ,
 $$
 有
 $$
  \boxed{\qquad
-       |\operatorname{Tr} DK|\le \epsilon+C k N s^{1/8}.
+       |\operatorname{Tr} DK|\le \epsilon+C k\sqrt N s^{1/8}.
        \qquad}                                                       \tag{2}
 $$
 若只考虑 $s=0$，可以去掉 (1)，只需双交换子的联合界。
@@ -30,10 +30,10 @@ $$
 $$
  \begin{split}
    \|P(K-K_{\bar A}-K_{\bar B})P\|&\le \epsilon+\eta,\\
-       \max(\|K_{\bar A}\|,\|K_{\bar B}\|)&\le C'(kN)^8\eta^{-7}.
+       \max(\|K_{\bar A}\|,\|K_{\bar B}\|)&\le C'k^8 N^4\eta^{-7}.
  \end{split}                                                         \tag{3}
 $$
-取正数标量极大值便有 $CkNs^{1/8}\le\eta+C'(kN)^8\eta^{-7}s$。在 $P$ 上半径 $\epsilon+\eta$ 的自伴球，加上两份局部自伴球压缩后的和为超弱紧凸集，支撑函数恰为上式右边相应的迹范数和。对实部迹类作分离，(2) 排除严格分离，得到 (3)。
+取正数标量极大值便有 $Ck\sqrt N s^{1/8}\le\eta+C'k^8 N^4\eta^{-7}s$。在 $P$ 上半径 $\epsilon+\eta$ 的自伴球，加上两份局部自伴球压缩后的和为超弱紧凸集，支撑函数恰为上式右边相应的迹范数和。对实部迹类作分离，(2) 排除严格分离，得到 (3)。
 
 ## 精确边缘
 
@@ -71,19 +71,38 @@ $$
 
 ## 近似边缘的两个检验
 
-现给定 (1)。对任意 $L$ 及 $E\in\mathcal B_{AZ}$，将 $Y$ 通过 $P'YP$ 展开。在第一交叉项中，$P'$ 可放在 $K$ 右边，而 $P$ 固定 $\Psi$。因 $E$ 与 $Y$ 交换，得到
+现给定 (1)。先说明为何只须在一侧展开。将
+$\beta(X)=P'XP'$ 视为 $P'\mathcal H$ 上的映射。存在 $A$ 上的正规态 $\omega$ 使
 $$
-  \lambda_1(EL)
-   =\sum_\nu\langle E^*\Xi,\,
-                    (\operatorname{id}_{AZ}\otimes f_\nu)(L)
-                                     K T_\nu\Psi\rangle .
+                     0\le_{\rm cp}\beta
+                          \le_{\rm cp} N\omega(\cdot)I .
 $$
-先按有限张量验证，再由正规延拓到全部算子。由此两个 $\lambda_i$ 分别给出迹类矩阵 $T_i'$，约定 $\lambda_i(L)=\operatorname{Tr} T_i' L$，满足
+确实，对正矩阵 $[X_{ij}]$ 及一个正规泛函 $f$，将其迹类矩阵按奇异值分成向量泛函之和。于是可选质量为 $\|f\|$ 的两个正泛函 $f_1,f_2$，使 $[f(X_{ij})]$ 作为非对角块，两对角块为 $[f_1(X_{ij})],[f_2(X_{ij})]$ 的二乘二分块矩阵正。将非对角块张量 $T_\nu$，对角块各张量 $\|T_\nu\|I$ 后此性质保持。逐项相加、测试两个分量互为相反数的向量，即得上述支配，正泛函取两对角所用泛函的半和再归一。
+
+用 $\omega$ 在一份额外 $A_0 A_1$ 上的纯化 $\zeta$，$A_0$ 是 $A$ 的拷贝，记 $V\xi=\zeta\otimes\xi$。有 $0\le D_0\le NI$ 作用于 $A_1\otimes P'\mathcal H$，满足
 $$
-          \|T_1' E\|_1\le kN\|E^*\Xi\|,\qquad
-          \|T_2' F\|_1\le kN\|F^*\Xi\|\quad(F\in\mathcal B_{BZ}).    \tag{5}
+               \beta(X)=V^*(X_{A_0}\otimes D_0)V .
 $$
-这里正是近似情形中用到另一侧压缩核性的位置。
+具体地，在 $\sum_i X_i V\xi_i$ 上用
+$\sum_{i,j}\langle\xi_i,\beta(X_i^*X_j)\xi_j\rangle$
+作二次型。上述支配保证它介于零和 $N$ 倍原范数平方之间。代表算子与 $A_0$ 上全部矩阵对易，在闭包外补零即得。下文也将 $D_0$ 在 $P'$ 正交补上补零，$V$ 仍按原公式作用于任意向量。
+
+对 $L\in\mathcal B_{ABZ}$，以 $\widetilde L$ 表将 $A$ 换成 $A_0$ 后的同一算子。则
+$$
+   \lambda_1(L)=\langle V\Xi,D_0 K\,\widetilde L V\Psi\rangle,\qquad
+   \lambda_2(L)=\langle V\Xi,\widetilde L K D_0 V\Psi\rangle .
+$$
+对简单张量第一式先在 $X$ 的两侧加 $P'$，用上面的表示。此时 $X_{A_0}$ 可以越过物理的 $K$ 和 $Y$。第二式同理。故两者都给正规泛函。对 $E\in\mathcal B_{AZ}$，第一式用于 $EL$ 时 $D_0$ 与 $\widetilde E$ 交换，且
+$$
+  \|D_0^{1/2}\widetilde E^* V\Xi\|^2
+      =\langle\Xi,(\beta\otimes\operatorname{id})(EE^*)\Xi\rangle
+      =\|E^*\Xi\|^2 .
+$$
+第二式用于 $FL$，$F\in\mathcal B_{BZ}$，直接用 $\|D_0V\Psi\|\le\sqrt N$。记 $\lambda_i(L)=\operatorname{Tr} T_i' L$，得到
+$$
+       \|T_1' E\|_1\le k\sqrt N\|E^*\Xi\|,\qquad
+       \|T_2' F\|_1\le k\sqrt N\|F^*\Xi\|.                           \tag{5}
+$$
 
 以下 $s\le1$，$k>0$，其它情形由范数界即可。对正迹类 $R,Q$ 写
 $\mathrm{F}(R,Q)=\|\sqrt R\sqrt Q\|_1$。未必归一。有投影 $E$ 使
@@ -101,7 +120,7 @@ $\|\operatorname{Tr}_{AZ}|\Psi\rangle\langle\Xi|\|_1
 $$
          \|(1-E)\Psi\|^2+\|E\Xi\|^2\le s .
 $$
-同样在 $BZ$ 上有投影 $F$。二者无需对易。记 $Q_i=|T_i'|/(kN)$，则 $\operatorname{Tr}Q_i\le1$。由 (5) 和极分解，
+同样在 $BZ$ 上有投影 $F$。二者无需对易。记 $Q_i=|T_i'|/(k\sqrt N)$，则 $\operatorname{Tr}Q_i\le1$。由 (5) 和极分解，
 $$
        \operatorname{Tr}Q_1 E\le\sqrt s,\qquad
        \operatorname{Tr}Q_2 F\le\sqrt s.
@@ -123,10 +142,10 @@ $$
 $$
        \|T_i'\Pi\|_1
              \le \sqrt{\|T_i'\|_1\operatorname{Tr} |T_i'|\Pi}
-             \le C kN s^{1/8}.
+             \le C k\sqrt N s^{1/8}.
 $$
 合并得 (2)。这里保留了两端共享的纯化指标，并未把两份同时纯化得到的局部酉当成彼此对易。
 
 ## 用于原格时的量词
 
-可在能量截断 $K=h(H)-h(\infty)$、$H=-\log A$ 上使用 (2)，取 $h$ 在低端为恒等，在固定高能以上恒常。于是 $P'$ 只需一个固定原始能带。取 $A$ 为充分小内方窗、$B$ 为大方窗外的任意子因子时，[联合双交换](../intersect/joint.md#结论)恰给出这样的 $K$ 与 $epsilon=e^{-cR}$。若 $A,B$ 均在固定物理盒内，[低能压缩的次指数展开](../action/rank.md#无一致压强时的次指数版本)及[整层转向](../intersect/amplify.md#一块的坐标)可供 (1) 使用；具体地，在[逐层展开](../intersect/amplify.md#从算子范数到完全有界范数)中，秩乘以算子范数的界已经控制 Auerbach 分解的系数范数和。以充分大的固定倍数 $L_0$ 的物理格长为第一截点，使后续各差的核范数之和在撤去两份低能热隙后仍指数小。首项压缩 $P' Q_{L_0}(X) P$ 直接取该页 (3) 的 $e^{o(R)}$ 项，系数范数乘对应算子范数至多二。若只知 $N=e^{o(R)}$、$\epsilon=e^{-cR}$，(3) 允许以很小的固定指数增长代价换取严格的指数精度，或以次指数代价换取任意预设的固定负幂误差。这尚未给出[圆盘判据](disk.md)所需的多片加和及部分和能带增长。
+可在能量截断 $K=h(H)-h(\infty)$、$H=-\log A$ 上使用 (2)，取 $h$ 在低端为恒等，在固定高能以上恒常。于是 $P'$ 只需一个固定原始能带。取 $A$ 为充分小内方窗、$B$ 为大方窗外的任意子因子时，[联合双交换](../intersect/joint.md#结论)恰给出这样的 $K$ 与 $\epsilon=e^{-cR}$。对 $A$ 所在的固定物理盒，[低能压缩的次指数展开](../action/rank.md#无一致压强时的次指数版本)及[整层转向](../intersect/amplify.md#一块的坐标)可供 (1) 使用；具体地，在[逐层展开](../intersect/amplify.md#从算子范数到完全有界范数)中，秩乘以算子范数的界已经控制 Auerbach 分解的系数范数和。以充分大的固定倍数 $L_0$ 的物理格长为第一截点，使后续各差的核范数之和在撤去两份低能热隙后仍指数小。首项压缩 $P' Q_{L_0}(X) P'$ 直接取该页 (3) 的 $e^{o(R)}$ 项，系数范数乘对应算子范数至多二。若只知 $N=e^{o(R)}$、$\epsilon=e^{-cR}$，(3) 允许以很小的固定指数增长代价换取严格的指数精度，或以次指数代价换取任意预设的固定负幂误差。这尚未给出[圆盘判据](disk.md)所需的多片加和及部分和能带增长。
