@@ -22,3 +22,4 @@
 | Z16 | [有向窗的全程上升量](ordered.md)在 Wick 列消失。保留整数背景的全部固定阶带荷读数沿任意历史一致逼近当前有向配对和 | [单层删圈](../current/background.md)、[带荷稳定](../../loop/charge.md)、[带荷配对上盖](../../sector/chain.md) | 不限制步数，不要求半径增长历史。对固定有限组窗，或配对误差由一个总窗统控 |
 | Z17 | [原图单圈触面](gate.md)等于 $\sum_bG(i,b)^2h_i(b)$，$h_i(b)$ 是两份带 $i-b$ 源的合向流从指定起点首次到达 $b$ 的概率 | [单层删圈](../current/background.md)、[镜面荷向量](../../ising-i/mirror.md) | 可把所需出界量直接放在第一枚到达点上。各个 $b$ 使用的流律不同 |
 | Z18 | [直接补回外部半径](exterior.md)给确定删图的有号预测上界，无需估计整圈越界概率 | Z3、[有向行逼近](../current/flow.md)，固定剂量另见[预解式误差](../separated/stability.md) | 无接触 Wick 列且 $X_R B_\rho(R)\to0$。特别允许 $X_R\le R^{3/2+\kappa}$、$\kappa>0$ 充分小 |
+| Z19 | [小圈交叉时间](light.md)在正概率事件任意小。由[大圈不选、小圈补半径](limited.md)得有号预测比较 | Z18、[实色时间](component.md)、[交叠平方极限](../recurrent/bubble.md) | Wick 列，实际二点平方的局部积分有界，允许平方接触。预测只需 $X_R B_\rho(R)=O(1)$，确定删图侧截在任意固定倍数的大盒 |
