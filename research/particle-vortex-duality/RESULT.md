@@ -279,6 +279,8 @@
 | I119 | [增长荷接线端与中间速度下盖](work/bound/freight.md) | I103、I109、I104–I105、M13、B90、I99、I112、I114、I93、I92、XY 角接线和整数谐波 | 自由 XY 临界标准柱上界，$Rm_{\rm ax}\to\mu>0$。先取任一真空流极限，再取 $n\to\infty,n=o(L^2)$。I109 的单调双弧、平面可求长、凸或严格星形投影闭路作有限实权和，真空流除以 $nL$ 的强弱开集下界在该速度为 $-\mu$ 乘绝对加权实走长度，无需磁场极限。原格同列的单菱形版本另需 $n=o(R)$ |
 | I120 | [单圈有向面积与自由域的 Maxwell 项](work/thermal/area-moment.md) | I99、I113、I42、XY 圈计数 | 自由 XY，$\beta_\chi/2\le b_R<\beta_\chi$、临界标准柱界、$Rm_{\rm ax}\to\mu>0$。有界 Lipschitz 域 $\Omega$ 可有孔，取 $L\Omega$ 内点诱导图，$R,L$ 同时大。任一固定全空间实光滑紧支窗满足 $\operatorname{Var}(LY(F))=L a_{2,R}\int_\Omega\lvert\operatorname{curl}F\rvert^2+O_{\Omega,F}(1)$，允许穿过边界 |
 | I121 | [自由域改点与孔洞整数周期](work/thermal/passage.md) | I107、I89、I93、I90、I87、M84、I101 | 同 I120 取连通域，用 I107 前两组中任一组，两组均加柱界。$n=1$ 或 $n\to\infty$，$nw^2=o(L^2)$，中性 $O(n)$ 枚端腿有局部计数和间距，距边界至少 $d_0 w$。给定整周期的闭一形式组，实际端点修正后的整数行属于域内周期群即为大格图可行条件。若配对宏观总距为 $o(n)$ 且归一周期趋零，未归一质量对数除以 $nL$ 下极限非负 |
+| I122 | [光滑严格凸闭曲面上的线流](work/bound/sphere.md) | I109、I119、I104、I93 | 同 I119，先连续。光滑紧凸体边界的两个主曲率均严格正，面上任意可求长有向闭路 $T$ 在长度阶有 $-\mu$ 乘实走长度的开集下界。中间速度可用任意实权，费用乘绝对权。可作不同曲面的有限和，长度阶另可付平方费用加入旋度 |
+| I123 | [有孔自由域的细线与旋度好率](work/thermal/terrain.md) | I121、I73、I110、I103、I113、I93–I94、I120、I115、I89 | 同 I121，采用完整磁输入或裸点输入，经验散度和给定的可行周期收敛。速度 $nL$ 的强弱未归一好率在 $n\to\infty$ 时为闭域内指定散度及周期下的 $\mu\lVert U\rVert_{\rm TV}$。$n=1$、固定枚数端点逐个收敛、$a_{2,R}\to a_2>0$ 时，对 $U=N+\operatorname{curl}(B\mathbf1_\Omega)$ 最小化 $\mu\lVert N\rVert_{\rm TV}+\lVert B\rVert_2^2/(2a_2)$，$N$ 取指定整数弧圈，先延零再取旋度 |
 
 ## A 稀疏选列
 
