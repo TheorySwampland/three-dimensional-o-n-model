@@ -1117,6 +1117,8 @@
 | L163 | [冻结流的局部温度导数](work/uniform/energy.md)及[一倍相关长度的普通磁窗](work/uniform/magnetic.md) | L147–L149、L41、M98、G8、XY 跨组配对 | 自由 Villain，$c_0\le c<c_\chi$，$M=M(c)$。边长至多 $C/M$ 盒内流函数的温度导数有中心化密度，$L^p$ 范数至多 $C'p^4 M^{-2}$，$p\ge2$。L149 规则格上若 $RM$ 在正紧段、$v/R\to\infty$，则按冻结盒和单位的固定阶普通磁矩与冻结值之差为 $O((vM)^{-2})$，允许重叠 |
 | L164 | [一倍相关长度的真实复相位](work/uniform/phase.md) | L163、L147、L162 | 同 L163 的规则格，$v\ge C_0/M$、$\lambda v^2\ge L_0$。对支于 $Q_{CR}$ 的任意实边表 $h$，真实及冻结磁通特征函数的真空差至多 $Cv^{-2}(M^{-2}+\lVert T^{\mathsf T}h\rVert_2^2)$，按固定阶普通磁窗权求和的带荷绝对差至多 $C_jv^{-1}(M^{-1}+\lVert T^{\mathsf T}h\rVert_2)$。固定幅度线积分只需 $v/R\to\infty$ |
 | L165 | [消角区旋度平方的涨落](work/uniform/variance.md)及[积分小角后的整窗律](work/uniform/projected.md) | L163、L162、L154、L2、L147–L148、G8 | 同 L163，$\lambda\ge a_0/R$、$v/(R(\log R)^{3/4})\to\infty$，不作实倾斜。先送周期，$Q_{CR}$ 内舍入磁通或原整数表与冻结流的带荷真空归一测度，在普通磁窗权下的全变差和至多 $C_j(L^{3/2}/(v^2\sqrt M)+1/(Mv))+R^{-D}$，$L=\lceil AM^{-1}\log(2+R)\rceil$，按 $D$ 取足够大 $A$。真空可去第二项 |
+| L166 | [真实法向磁通的总荷测试](work/lattice/sumcharge.md)及[类空补调整的精确真空代价](work/lattice/causalcharge.md) | P35、G22、M64 | 任意实质量单侧，固定时间窗时存在覆盖空间、真空噪声趋零的张量窗当且仅当 $\int_0^1 dr/(rD(r))=\infty$，$D(r)=\int(M^2+r^2)^{-1/2}d\rho(M)$。若允许在半径 $R$ 双锥的类空补任意调整法向测试，真空平方范数下确界为 $2c_e^2wR$，$w$ 为 Maxwell 留数。$w=0$ 时可令总荷算子强预解收敛，酉群局部一致强收敛 |
+| L167 | [单极平台与整数磁荷表示等价](work/lattice/invariant.md) | P35、P34 的中性等式、P16、P32、M65、M63、L166 | 单侧 GG，假设局部换荷和所列中性等式。以 $\mathcal P=\{d:\lim_{r\to\infty}S_d(r)>0\}$ 记单极平台子群。已构造的点词扇区对中性网的表示不可约，$\pi_b\simeq\pi_c$ 当且仅当 $b-c\in\mathcal P$，等价时可同时交织平移。总荷相位属于全局中性代数当且仅当该特征标在 $\mathcal P$ 上平凡，未分类一般扇区 |
 
 ## P 两侧比较
 
