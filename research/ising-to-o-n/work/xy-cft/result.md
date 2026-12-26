@@ -1,5 +1,7 @@
 # 三维自由 XY 的结果与依赖
 
+**平面比较的适用范围。** X26 的固定矩形上盖完整条带率方向已撤回，X245 末节的相应用法要补前提。另因[异侧薄带](selection/same.md)式 (7) 的条件信息链式方向问题，暂停使用 X243 的异侧项及 X244、X278–279、X284、X304–305、X318 中依赖它的消角与选择结论。下表保留原来推导的目标和依赖。X306、X320 的内禀平带率和首次磁矩损失证明不使用这两处上界。
+
 固定零场最近邻铁磁模型在磁化率端点 $\beta_\chi$ 的全格自由态。不识别 $\beta_\chi$ 与磁化阈值。除注明的已有定理外，以下均为研究推导，待复核。**非高斯重构子列已知。格距全列收敛、共形子列存在、从原格无条件构造应力尚未得到。**
 
 按编号前后排列有向无环图。每行的箭头从「上游」各项指向本行，只列本表所用的主要数学输入，细部见各行链接。「外加条件」写明该行结论适用的情形，条件判据本身不证明条件成立。沿用上游的证明方法时以本行所列适用范围为准。几种证明分行列出。
@@ -302,7 +304,7 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X23 | [两网格反演](kelvin/blind.md)允许看设计后选择相对单位及维数。无 W 时扩充表的[重合负对数严格超一次](kelvin/superlinear.md) | [宏观相似律](kelvin/thin.md)、X22 | 不限两原格距的比例。单独排除超一次损失尚不足以给共形 |
 | X24 | [真单层局部函数和](winding/neighborhood.md)、[固定分窗多线性词](winding/word.md)和[所有互离点对的二次词](winding/square.md)的无噪预测谱。二次词平方奇异值至多 $C e^{-c j^{1/4}}$ | X6、[近零系数](winding/annular.md)、[迹类正则性](winding/inverse.md)、[双切口](winding/slice.md) | 二次词在每对内相距至少 $cR$，对间可重叠。全部半径，不假定 W、H。任意整层函数尚开 |
 | X25 | [两端场的配偶与开迹](conductance/partner.md)、[齐次场的频率比较](conductance/frequency.md)及[贯穿消圈后的真余圈](conductance/spine.md) | [固定端双流](../large-charge/ghost.md)、[简单路枚举](../ising-i/injection/spine.md) | 后者在固定方向表下逐配对成立。标准柱 H 仍缺 |
-| X26 | [长条分割](modular/partition.md)将[条带率](modular/rate.md)归到一对固定矩形。[互信息极限](action/information.md)、[真能带纯度](action/purity.md)及[同一测区的混合对偶](action/refine.md)用于互补读数 | X8、[局部正能量](modular/clip.md)、[秩一记录](action/record.md) | 条带按转动平移平均及真压强计费，连续识别另需输入 |
+| X26 | [长条分割](modular/partition.md#分成保留段)的链式上界撤回。[固定矩形与条带率](modular/rate.md)只保留 $J/D^2\le R i+O(D^{\rho-1}V^\sharp)$。[互信息极限](action/information.md)、[真能带纯度](action/purity.md)及[同一测区的混合对偶](action/refine.md)用于互补读数 | X8、[局部正能量](modular/clip.md)、[秩一记录](action/record.md) | 条带按转动平移平均及真压强计费，连续识别另需输入 |
 | X27 | [一坐标和另一色符号奇偶](action/sign.md)给[完整两点记录的条件互信息](action/pairing.md)上界 $C G(i,j)$ | [同轴背景](../ising-ii/signed.md)、[实色配对](../os/cluster.md) | 先前任意同类测量，按其真实记录平均。尚未去掉大面片的求和费用 |
 | X28 | [格差次高斯](arm/gradient.md)经[逐键移动](arm/volume.md)、[少量任意改接](arm/island.md)推出[全格改强](arm/extent.md)不改变磁窗的非零极限及正单位分类 | [镜像响应](arm/background.md)、[单键位移](arm/marker.md) | 增量是同轴键流的格散度，满足该文局部平方和的弱幂界，改后仍铁磁 |
 | X29 | [有噪声整球](endpoint/noise.md)、[独立稀疏真角](endpoint/gate.md)预测保留实际远腿。[终点首入后](row/after.md)与[遍历段的迟返](row/return.md)消去 X2 的第二次换端条件。 | X2、[多副本](endpoint/replica.md)、[高频角短圈](endpoint/loop.md) | 稀疏读数用文中的普通历史和小剂量。X2 尚缺首越平均和首入 |
@@ -322,7 +324,7 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X43 | [第二区块行](coboundary/matrix.md)在纪录中断时有任意多对非零谱量。[一格反演的有号累加](coboundary/chord.md)把选择和共形联系到实际长区间的秩 | X18–X21、[一格倒像](coboundary/grain.md)、[矩阵](coboundary/spectrum.md) | 纪录检验有候选维数范围。未证秩上界 |
 | X44 | [两侧分别中心化](coboundary/paired.md)后，[共同平移差](coboundary/offset.md)按迹范数归到两端真过去的预测核，误差与区间长度无关 | X43、[平移交换子](../ising-ii/mesh.md) | 无需纪录、W 或 H。共同平移不变的部分仍须控制 |
 | X45 | [平滑位置报告](isolation/position.md)与[同宽比较](isolation/integral.md)把[任意秩的选择](isolation/rank.md)降到等式场各自的一列[普通匹配](isolation/single.md)和极限场上的原函数 | X34、[维三共振](isolation/countable.md) | 角势输入、三点识别、匹配及极限场上的谱隙仍是条件 |
-| X46 | [圆周扫掠](modular/anchor.md)按实际压强给[固定开角上界](modular/top.md)。[单臂矩阵](modular/matrix.md)及[直臂接触](modular/contact.md)把保留项下界接到连续磁测试 | X8、X26、[强实现](action/compact.md) | 上界无需磁识别。下界保留实现列及磁代数条件，尚缺与真条带率的比较 |
+| X46 | [圆周扫掠](modular/anchor.md)按实际压强给[固定开角上界](modular/top.md)。[单臂矩阵](modular/matrix.md)及[直臂接触](modular/contact.md)把保留项下界接到连续磁测试 | X8、X26 的互信息极限和互补读数、[强实现](action/compact.md) | 上界无需磁识别。下界保留实现列及磁代数条件，尚缺与真条带率的比较 |
 | X47 | [整数角动量记录](action/flow.md)的换向给两片总变差界，[反复换向](action/iterate.md)给互信息上界。[分段四孔权](action/duo.md)控制任意远测量后分离磁腿的平方均值 | X27、[错层取样](action/moving.md) | 实际测量，互信息的对数估计有小量前提 |
 | X48 | [原格预解式](arm/resolvent.md)经[复相位](arm/phase.md)、[横距矩](arm/between.md)给[未滤波的实时间比较](arm/time.md) | X28、[单角比](arm/ratio.md)、[横键](arm/horizontal.md) | 固定原格带。整体低能臂的比较仍缺 |
 | X49 | [两种穿层时间](endpoint/plate.md)和[长区间](endpoint/flat.md)刻画指数二附近的历史。[一访商](endpoint/quotient.md)控制[指定外半径的臂](endpoint/localarm.md)。[首次入盒](row/entry.md)后，[放回实桥](row/join.md)的[开边增量](row/edge.md)可由同号远腿控制 | [原格命中](endpoint/power.md)、[删时](row/loss.md) | 首入用普通超一次历史，增量在命中的长段。任意相对尺度上的增长仍缺 |

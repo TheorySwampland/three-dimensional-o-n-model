@@ -1,6 +1,8 @@
 # 条带率由一对固定矩形读取
 
-**原格定理，研究推导待复核。** 自由 XY，取 $\beta_\chi$。在[长条分割](partition.md)的转动平移平均下，两块矩形只需一个正间隙，取格点时两块始终同向同位移。下面给出 Ising II [固定矩形到条带率](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Model/Strip.lean)的定量版本，允许逐尺度的真压强代价。固定矩形互信息在连续理论中的识别属于另外的输入。
+**原格双侧比较改为单侧。** 因[长条分割 (3) 的符号错误](partition.md#分成保留段)，(2) 第一行和 (1) 中 $R\,i(zR)\le J/D^2+O_z(D^{\rho-1}V^\sharp_{\ell(R)})$ 的方向尚未建立。故末节的极限识别 (3) 及[平带恢复 (8)](../armmotion/line.md#仍需从原格验证的一向)的充分性暂时都要另加该方向。仍可用 (2) 第二行和 (1) 的 $J/D^2\le R\,i(zR)+O_z(D^{\rho-1}V^\sharp_{\ell(R)})$。另有独立的[磁平带率](../armmotion/rate.md)及[轴向物理平带率](../armmotion/physical.md)。
+
+以下保留原推导，固定自由 XY 的 $\beta_\chi$。在[长条分割](partition.md)的转动平移平均下，两块矩形只需一个正间隙，取格点时两块始终同向同位移。目标是 Ising II [固定矩形到条带率](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Model/Strip.lean)的定量版本，允许逐尺度的真压强代价。
 
 ## 一对长矩形
 

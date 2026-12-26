@@ -105,7 +105,7 @@ $B/d$ 有只依赖 $D,a$ 的上界。先选 $K$ 充分大使 $zB/W\le\beta$，�
 
 ## 仍需从原格验证的一向
 
-取 $z=X_*(\log(a/2))/(a/2)$，如[移动直臂](../fixed/kernel.md#每个半径的有限磁读数)。由[两矩形的原格近似 (1)](../modular/rate.md#一对长矩形)，在 (1) 下只须沿一列 $D\to\infty$ 有
+取 $z=X_*(\log(a/2))/(a/2)$，如[移动直臂](../fixed/kernel.md#每个半径的有限磁读数)。**因[分割错误](../modular/partition.md#分成保留段)，此处还须另证[两矩形的原格近似 (1)](../modular/rate.md#一对长矩形)中完整缺额的上界。** 若已给出这个方向，则在 (1) 下只须沿一列 $D\to\infty$ 有
 $$
  J_{\rm mag}(D,D^2,a)\ge
         \liminf_{j\to\infty} J(DN_j,D^2N_j,aN_j)-o(D^2)             \tag{8}

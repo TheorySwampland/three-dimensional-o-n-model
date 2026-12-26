@@ -1,6 +1,8 @@
 # 只在一边逐段开口的长条分割
 
-**原格定理，研究推导待复核。** 在 $\beta_\chi$ 自由 XY 的[转动平移平均熵](mean.md)下，用同一对长条的实际量子互信息。目标是 Ising II [长条上侧比较](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Entropy/Strip/Upper.lean)。先只切上条，把各个保留段分开以后，再在下条对每一段单独留窗。两次开口都先从接触面背后加一根横梁。这使局部条件只需一条平边和单调阶梯，不必对两个同时贯通的条件条或测过任意角的背景估计。间隙保持原宽。
+**撤回原格上界 (1)。** [保留段的比较 (3)](#分成保留段)错用了条件互信息的符号，因此[条带率](rate.md)中由一对有限矩形从上控制完整缺额的一向仍缺证明。三种局部操作、切口 (2) 和单段的下条比较可分别使用。保险的替代是[条带率 (2) 第二行](rate.md#先让条数趋于无穷)的反向比较，或用[轴向物理矩形率](../armmotion/physical.md)先取格距极限，再送长深。
+
+以下保留三维自由 XY 在 $\beta_\chi$ 的[转动平移平均熵](mean.md)及原推导。目标是 Ising II [长条上侧比较](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Entropy/Strip/Upper.lean)。先只切上条，再在下条对每一段单独留窗。两次开口都先从接触面背后加一根横梁。
 
 ## 定量式
 
@@ -58,6 +60,13 @@ $$
 这一步从始至终只留一条完整横梁。
 
 ## 分成保留段
+
+**错误所在。** 令 $B_{<i}$ 表此前保留段的并。实际恒等式为
+$$
+  I(A:B'\mid D)=\sum_i I(A:B_i\mid D)
+       +\sum_{i>1}\big[I(B_i:B_{<i}\mid AD)-I(B_i:B_{<i}\mid D)\big].
+$$
+若 $D$ 为空，$B_1,B_2$ 独立均匀二元，$A$ 为两者异或，则左侧为一比特，下面 (3) 右侧为零。此例只否定链式推法。要修复下式，须处理额外给定整条 $A$ 时的读数，或改变分割方式。
 
 由链式公式，
 $$
