@@ -145,6 +145,7 @@
 | B87 | [大方片与远层的近等距](work/separation/isometry.md)及[原格层原子与一荷壳重数](work/separation/multiplicity.md) | M1–M2、M54–M55、B77、B86 的片映射 | 无序自由 XY，$m\le1$、$mr\ge1$，$J_r/r$ 的平方范数至多 $1+C(1+\log(1+mr))/(mr)$，其伴随近保全部归一远层向量的内积，含原子。$Rm\to\mu>0$，有 B86 的层和极限。若原格谱底原子定标份额沿子列严格小于极限在 $\mu$ 的原子，则两枚有界角片在 $\mu$ 壳检出至少两重。无需柱界或真空流输入 |
 | B88 | [局部荷一投影的 Schatten 估计](work/separation/schatten.md)与[有限个正指数项逼近远层](work/separation/envelope.md) | B86–B87、B81、B77、M2、M55 | 同 B86 的真空谱预算、$Rm\to\mu>0$。局部荷一片到整层及归一零横动量空间的能量 $\le d\mu$ 投影超积属 Schatten $p$ 类，$1\le d<2$、$p>2(2d-1)/(1-d/2)$。若 $v_{n_0}$ 在某个 $D<2\mu$ 以上的部分趋零，则任意给定相对精度可用一致有限项正指数和逼近全部 $n\ge2n_0$ 的整层点积，保留首项真实原子 |
 | B89 | [可见质量和真实质量之间的远层过渡](work/separation/staircase.md) | B86–B87、B85 的单磁球外上界 | 同 B86，层和极限底 $M<2\mu$。固定共同超滤，$n_R/R\to\infty$ 的归一层能谱极限中仅有限个单点分布，其能量从 $\mu$ 到 $M$，均有有界角片检出的一荷壳。每对相邻能量间恰一族指数倾斜过渡，两端皆有正原子。未排除过渡分布在区间内部有谱 |
+| B90 | [原格局部读数的欧氏距离指数率](work/thermal/isotropy.md)与[整数谐波和键流的角片](work/thermal/radius.md) | M1–M2、M4、M9、M34、M36、B28、XY 谱锥及反射 | 各向同性零场自由 XY，$0<b\le\beta_\chi$。有界局部读数沿六轴的交叉谱下界 $h$ 充分小且近镜距为分离距离的充分小比例时，任意方向配对至多为反射范数乘积上界乘 $C_\epsilon e^{-(1-\epsilon)h\lvert x\rvert}$。无序侧单点整数谐波的轴率恰为 $qm$，先固定 $q,b$ 送距离，再送 $qm\to0$，任意方向的欧氏率除以 $qm$ 趋一。无需柱界 |
 
 ## I 多流与局域性
 
@@ -246,6 +247,7 @@
 | I96 | [普通桥的小盒命中与任意孔的计费](work/insertion/arrival.md) | I86 的局部重抽、XY 普通桥损失与开边增量、远腿分裂、二荷势 | 临界自由 XY 非零全格距磁极限。真空普通桥两端距盒心的较小距离 $L\ge100r$，不限两端距离比。命中 $Q_r$ 的归一概率至多 $C_p A(r)b_L/b_r$，$A(r)=r^{\lambda+o(1)}$、$0<\lambda<2-D_2$，$p$ 及内部小幂取指定范围。任意孔可按覆盖盒相加，未证所有实际贯穿的覆盖代价可控，无需柱界 |
 | I97 | [实际温度下的硬角读数比较](work/thermal/shield.md) | T12、T14、I3、I35、I37、I55、I73、I75、I87、R18、S12、S31、临界单盒预测或 M94 整格检验 | 自由 XY 临界柱界及指定热磁流共同列，$d_0<2,\Delta_*<1$，$b_R=\beta_\chi-t_R/T_R$、$0\le t_R\to t<\infty$。再有非零全格距磁极限及单盒预测，或临界整格中间正场检验。$Q'\Subset Q$，实流窗严格内置，$Q$ 的全正钉实指数矩上极限不超过任意刚性移动后 $Q'$ 对应下极限，可插固定个正权单位磁窗。纯临界可免热尺度，未给自由域磁核比较 |
 | I98 | [实际升温的同时极限与三向绕数](work/thermal/season.md) | I97、I80、I82–I83、I87–I90、I34、I37、T4、T14、M85、G131，充分条件见 M89、M92、M99 | 同 I97，$\Delta_*<3/4$，加可见宽板费用 $I_{\rm mag}=I$，$I$ 为当温净流压强共轭。只用单位磁腿，沿共同列任意同时送 $R,L\to\infty$。全空间、Lipschitz 自由域及斜平坦三环面在 I88–I90 的几何和散度约束下均有速度 $L^3$ 的未归一强弱好大偏差，率为 $\int I(U)$，允许压强折点。真空环面 $q/L^2\to w$ 时三向精确绕数 $-L^{-3}\log\Pr(W=q)\to V_0 I(Bw/V_0)$ |
+| I99 | [两个尺度联动的原格 Maxwell 二次型](work/bound/wave.md)及[任意斜向及全正外壁的长度阶](work/bound/slant.md) | B2、I43、M17、S31、B83、B90、I46、I42、I35、S10 | 自由 XY 临界柱界，$\beta_\chi/2\le b_R\le\beta_\chi$、$Rm_{\rm ax}\to\mu>0$。任意光滑紧支窗的全格真空方差距 $a_{2,R}\lVert\operatorname{curl}U\rVert_2^2$ 至多 $C\lVert\nabla\operatorname{curl}U\rVert_2^2$。$R,L$ 任意同时趋于无穷，$\lVert F\rVert_\infty\le S<\mu$ 且全正外壁距窗至少 $gL$ 时，$F(\cdot/L)$ 的对数矩等于无壁方差之半加 $o(L)$，允许有孔外壁 |
 
 ## A 稀疏选列
 
