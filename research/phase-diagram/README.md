@@ -114,7 +114,7 @@ $$
 * [双荷块磁化](work/thermal/two.md)将三、四分量在任意正紧区间上的撤场上界改进为 $C h^{1/1152}M_\beta(h)^{19/1152}$，$m_*$ 的温度 Hölder 指数可取 $1/961$。[横向表输运](work/thermal/transport.md)同时处理至多 $N-2$ 根横轴。
 * 在任意有序点，按纵向纯态先取横向半径，再对条件方向图求压强。[冻结横向记录](work/thermal/frozen.md)给出加横场 $h$ 的压强增量为 $h^{6/5}$ 阶，[条件律](work/thermal/law.md)的任一块极限几乎处处有六次方指数尾。见[冻结变温](work/thermal/window.md)。冻结前的有序起点仍未能从这些指数识别。
 * [斜轴冻结](work/thermal/oblique.md)区分条件 Ising 和更高维方向的响应。[三阶相消](work/thermal/third.md)给实际变温时各阶[归一化球谐](work/thermal/ratio.md)在有序紧区间上的 Lipschitz 界，尚缺靠近有序集边界时的控制。
-* [简单圈分解](work/inequality/circuit.md)给有限多重图的系数正首项。[自避路](work/inequality/polygon.md)将每条路的修正写成同一随机图上的无边概率，其中每对顶点的连边概率恰为二次球谐。
+* [简单圈分解](work/inequality/circuit.md)给有限多重图的系数正首项。[自避路](work/inequality/polygon.md)将每条路的修正写成同一随机图上的无边概率，其中每对顶点的连边概率恰为二次球谐。[首次返回](work/inequality/return.md)给出三分量 $\beta_*>0.6453$、七分量起 $\beta_*/N>0.2173$，可和侧的指数衰减对[任意诱导子图](work/inequality/exit.md)一致。
 * [任意有限图的二次球谐](work/inequality/harmonic.md)给 $g^2\le (2\sqrt q+(N-2)q)/N$，$g,q$ 为一次和二次带状球谐的均值。特别 $q\ge g^4$。另有[直接边的谐波比](work/anisotropy/direct.md)及[四点交叉段](work/inequality/corner.md)。
 * [擦圈后的禁配概率](work/inequality/erase.md)、[一个子格的度数表](work/thermal/side.md)和[稀疏随机点集](work/thermal/seed.md)给宏观圈的条件分拆及有限点抽样的极限。另见[弥散抽样](work/thermal/spread.md)和[稠密点集](work/thermal/dense.md)。
 * [三分量定向图](work/thermal/spinor.md)及[宏观分拆](work/thermal/directed.md)给出与单次自旋相联的两向箭头表示，有[高分量投影版](work/thermal/projection.md)。[无限轨迹](work/thermal/trajectory.md)、[两次返回](work/thermal/return.md)、[局部切开](work/thermal/cut.md)得到[沿途占用](work/thermal/clock.md)与[容量](work/thermal/capacity.md)。

@@ -24,6 +24,11 @@
 | A14 | [各向同性的终点幂](work/anisotropy/combine.md)在 $N\ge3$、$m=0$ 时给 $M(h)\lesssim h^{1/d}$，任意 $d>135/7$ | A9 |
 | A15 | [临界 XY 逐点下界](../ising-to-o-n/work/xy-cft/axis/strict.md)在 $\beta_\chi$ 给 $G(x)\gtrsim (1+\lvert x\rvert)^{-3/2+\delta}$，由 Ginibre 传至 $\beta_c$，无须先认定两个端点相等 | A8 |
 | A16 | [临界 XY 等温线](../ising-to-o-n/work/xy-cft/amplitude/thermal.md)在 $\beta_\chi$ 有 $M(h)\gtrsim h^{1/(3+\eta)}$，$\eta>0$，由 Ginibre 传到 $\beta\ge\beta_\chi$ | A1 |
+| A17 | [简单圈与禁配图](work/inequality/polygon.md)给自避路的精确权，[擦圈的主子式](work/inequality/erase.md)给条件于骨架的访问概率 | A3 |
+| A18 | [Bethe 比较](work/inequality/bethe.md)、[单球面响应比](work/inequality/ratio.md)及[对称共端点比较](work/inequality/triangle.md)给发散点近邻能量的严格余量 | 旧稿 |
+| A19 | [球形模型上界](work/erosion/spherical.md)给零磁化时 $u_N\le1-1/(6g_0)$，[格林值区间](work/erosion/gain.md)给 $0.2526<g_0<0.25275$ | A1 |
+| A20 | [大分量能量](../ising-to-o-n/work/phase-diagram/mass.md)与[共同窗口](work/large/beyond.md)给 $\beta_*$ 和全体相界位置，误差 $O(N^{-1/2-\eta})$ | A1，A3 |
+| A21 | [九步记忆](work/xy/directed.md#带弦的自避路计数)按当前格路的弦修正后继数 | 旧稿 |
 
 ## 真实格点上的阈值和重入
 
@@ -72,7 +77,7 @@
 | B41 | [零场整盒模长](work/rootwave/shape.md)在有序紧区间、二次幂边长给磁化模长一阶修正的分布及各阶热导数矩 | A7，A12 |
 | B42 | [线性多个根和驻点](work/rootwave/envelope.md)给 B41 同一条件下的相位和振幅，小序号还给热导数 | B30，B41 |
 | B43 | [同一场腿桥](work/fieldpower/bridge.md)在弱场幂取到同阶时给相反激活次序及反向费用紧性，前向变化尚无所需控制 | B34，B35 |
-| B44 | [擦圈的净流](work/resample/erase.md)在实际自避骨架上给条件协方差和访问上界，度数六、键强至多 $0.253N$ 时保留统一正项 | B22，B36 |
+| B44 | [擦圈的净流](work/resample/erase.md)在实际自避骨架上给条件协方差和访问上界，度数六、键强至多 $0.253N$ 时保留统一正项 | A17，B22，B36 |
 | B45 | [任意边界下冻结振幅](work/resample/mass.md)在发散点给一轴或一平面上另取的自由二点次指数负矩，带两端半径的尖锐范围是 $0<p<3a$（活动维数 $a<N$）。在可和点，平移不变记录有正质量 | A1，A4，A6 |
 | B46 | [实稳定四圈](work/contraction/cycle.md)给最优常数 $2$，并控制投影壳的两种导数 | A6，B38 |
 | B47 | [固定磁化水平的释放](work/pressure/cross.md)在交换权下控制角增量相对二次谐波的比，趋零的水平间尚缺求和 | B20，B21，B35，B43 |
@@ -213,6 +218,8 @@
 | B182 | [全部固定偶阶总角流](work/rootwave/power.md)给联合压强的首个涨落项和 $N\ge3$ 超二次余项的近三次下界 | A7，B172，B176，B181 |
 | B183 | [块模长亏损的负矩](work/rootwave/shortage.md)在有序零场给出压强上界所需的坏块估计 | A7，A12 |
 | B184 | [逐块实场](work/rootwave/expense.md)给有序区化学势和定荷能量扣除二次项后 $N\ge3$ 的对数指数三，XY 余项为 $O_\epsilon(t^{13/4-\epsilon})$ | B170，B182，B183 |
+| B185 | [首次返回](work/inequality/return.md)逐步扣除骨架之前的访问，$\beta_*/N$ 在 $N=3,4,5,6,\ge7,\ge10$ 分别严格超过 $.2151,.2159,.2164,.2169,.2173,.2180$。附[整数证书](work/inequality/return.py) | A17，A18，A21，B44 |
+| B186 | [短出口](work/inequality/exit.md)使 B185 的可和侧指数界同时适用任意删点的诱导子图。附[出口计数](work/inequality/exit.py) | B185 |
 
 ## 改动模型和条件记录
 
@@ -382,6 +389,9 @@
 | F90 | [稀疏无限点列](work/sign/sample.md)的完整自旋与簇位置条件律 | B72，F11，F67，F86，F89 |
 | F91 | [任意三分量 Gibbs 记录](work/sign/giant.md)在零磁化发散点增强冻结符号后，自由图几乎必有下密度至少为温差正幂的无穷簇 | E2，F78，F80，F82 |
 | F92 | [定点的多点下幂](work/sign/anchor.md)对任意有限域、真实外自旋和指定有限集 $T$，冻结后正边界连接乘振幅均值至少 $(cs^A)^{\#T}$ | F36，F78，F80，F82，F87，F88，F91 |
+| F93 | [三分量单轴的极小振幅](work/doubling/cavity.md)在两个温区给超过整份温度增益的逐点损失和熵下界。附[删直边计算](work/doubling/cavity.cpp) | A19，A21 |
+| F94 | [余维一投影](work/response/flat.md)在任意有限分量零磁化发散点附近都不能逐点增加。$N\le7$ 或充分大时覆盖 $\beta_*\le b<b'$ 且 $m_*(b')=0$，大分量允许秩至少 $N/4$。附[自由管计算](work/response/tube.py) | A1，A18–A20，B185，F93 |
+| F95 | [三分量支撑扩张](work/resample/vacancy.md)可把新孔移到旧图中的叶点或孤点，任意多项式窗口的错误可压到任意幂，整表的标签次序仍失败 | B72，F51 |
 
 ## 普通自由盒定心
 
