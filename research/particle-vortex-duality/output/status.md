@@ -28,6 +28,7 @@ $$
     $$
     的二进步 $j$ 在原点前缀中下密度严格大于 $3/4$。这一比例使用[临界磁轴值的严格三半幂下界](../../ising-to-o-n/work/xy-cft/axis/strict.md)。在每份无磁接触且正距可见的极限上，[一次短边碰撞](../work/bound/collision.md)直接给某个固定比例距离的严格流下界，允许变温。另一条证明分别以[触面双访](../work/bound/visit.md)和[高斯磁场上的总向探针](../work/bound/probe.md)处理非高斯复返点及高斯点。若 $\limsup X_{\lfloor R/2\rfloor}/X_R<1$，下界覆盖全部充分大距离。仍须排除只见磁白噪声的长区间。
 * **多流和局域实现**　一个充分条件是临界[标准柱曲率](../../ising-to-o-n/work/os/vector/twist.md#把三维环带压到一个标准柱体) $\sup_R\mathcal T_R<\infty$。取 $[-R,R]\times[-4R,4R]^2$，自由侧壁，两端面施强度 $\beta_\chi$ 的同向场。$\mathcal T_R$ 是两端横向自旋的跨面相关和乘 $\beta_\chi^2$。[I8](../work/insertion/period.md) 也可改检周期绕数为零的概率或一个横向正弦模。由[全阶响应](../work/insertion/limit.md)、[共同重构](../work/insertion/reconstruction.md)及[局部酉旋转](../work/insertion/strong.md)可得非零局域流。[压到磁空间](../work/insertion/projection.md)保留单次插入，保全部有序多流另看反射范数是否取等。只沿稀疏列也有[单剂量波形判据](../work/insertion/peak.md)。
+* **单窗的非高斯性**　有正距磁见证时，[一枚有旋窗方差有界](../work/insertion/dipole.md)可推出每枚光滑紧支有旋窗的净流四阶累积量有严格正下极限，允许磁接触。未假设全部流矩有界，故不从该结论直接认定任意弱聚点的四阶累积量。
 * **共形磁场的荷谱**　若单条磁子列已共形且 $1/2<\Delta<1$，无需标准柱条件就有[荷谱底](../work/shell/local.md) $L_q\le C|q|^{3/2}$ 及[固定荷态数](../work/shell/count.md) $\log N_q(E)\ge cE^{2/3}$，后者取 $E$ 充分大且 $|q|\le cE^{2/3}$。再加一个[可比周期的波形增压界](../work/shell/packet.md)可得 $L_q\asymp |q|^{3/2}$。识别维二局域初级的额外假设见[径向推导](../work/radial/README.md)。
 
 ## 质量取极限的三种次序
@@ -40,11 +41,13 @@ $$
 
 后两行使用[因果交换子的谱界](../work/thermal/commutator.md)。M16 另在原格用[带荷平面片](../work/thermal/plate.md)保住阈值附近的谱权。[M19](../work/current/filter.md) 允许发散系数的短支撑读数时，可无柱条件选出各荷的低能向量。这类序列能看见的阈值未必由固定磁窗取得。
 
-**从 Ising 迁来的温度形变。** [T19](../work/thermal/sparse-flow.md) 只假设临界柱曲率超过大门槛的下密度足够小。由磁增长纪录、单键热预测和积分热对选出一条共同列及单位 $T_R$。每个有限 $t\ge0$ 取 $\beta_R(t)=\beta_\chi-t/T_R$，临界磁单位不变，保留非高斯磁场、非零局部流、接触和连续不减的 $\mathfrak m(t)=\lim Rm(\beta_R(t))$。两流谱底为 $2\mathfrak m(t)$。尚缺真实临界柱条件，也未证有有限 $t$ 使 $\mathfrak m(t)>0$。逆质量选温可以预设 $\mu$，不能据此推断热剂量有限。各档条件见[温度形变](../work/thermal/README.md)和[磁质量](../work/mass/README.md)。
+**从 Ising 迁来的温度形变。** [T19](../work/thermal/sparse-flow.md) 只假设临界柱曲率超过大门槛的下密度足够小。由磁增长纪录、单键热预测和积分热对选出一条共同列及单位 $T_R$。每个有限 $t\ge0$ 取 $\beta_R(t)=\beta_\chi-t/T_R$，临界磁单位不变，保留非高斯磁场、非零局部流、接触和连续不减的 $\mathfrak m(t)=\lim Rm(\beta_R(t))$。两流谱底为 $2\mathfrak m(t)$。尚缺真实临界柱条件，也未证有有限 $t$ 使 $\mathfrak m(t)>0$。逆质量选温可以预设 $\mu$，不能据此推断热剂量有限。若有统一柱界与热尺度，$Rm$ 在每个紧剂量段有[统一平方根连续模](../work/thermal/length.md)。另有[正质量磁场的无零盘](../work/mass/zero.md)，仅用实际磁化率与相关长度，无须柱条件。各档条件见[温度形变](../work/thermal/README.md)和[磁质量](../work/mass/README.md)。
 
 ## 标准规范模型的窗口
 
-[原 Maxwell 积分的精确变换](../work/lattice/maxwell.md)给带涡线权的 Villain 角模型。固定半径也会留下涡线代价。[规范侧导读](../work/gauge/README.md)列明深 Higgs 构造中两套量词。[D22](../work/diagonal/unique.md) 在指定周期耗尽、反项校准、格距序列及有隙窗口内给连续磁通律唯一性的推导。[D23](../work/diagonal/reconstruct.md) 在同一窗口加入真实质量导数场。两项均使用新增的逐层估计，超出已形式化声明。沿[全部实质量](../work/gauge/thermal.md)可同取联合聚点，另有从给定基线[逐块改权至全空间](../work/gauge/exhaustion.md)的极限。一般尚未证两种质量形变次序相同。
+[原 Maxwell 积分的精确变换](../work/lattice/maxwell.md)给带涡线权的 Villain 角模型。固定半径也会留下涡线代价。[规范侧导读](../work/gauge/README.md)列明深 Higgs 构造中两套量词。[D22](../work/diagonal/unique.md) 在指定周期耗尽、反项校准、格距序列及有隙窗口内给连续磁通律唯一性的推导。[D23](../work/diagonal/reconstruct.md) 在同一窗口加入真实质量导数场。两项均使用新增的逐层估计，超出已形式化声明。沿[全部实质量](../work/gauge/thermal.md)可同取联合聚点，另有从给定基线[逐块改权至全空间](../work/gauge/exhaustion.md)的极限。两种顺序的[压强相同](../work/gauge/limit.md)，在[压强](../work/diagonal/bulk.md)可微点还给热场的完整边缘相同。一般质量处磁通的联合律仍须比较。
+
+**普通齐次模型的固定层。** [L37](../work/lattice/gap.md) 从两个方向的中性磁通隙推出非零磁荷的指数率下界。[L38](../work/lattice/condensation.md) 在另一端给裸单极长程序，再由 [L39](../work/lattice/stiffness.md) 推得全横向响应。横向响应阈值与单极长程序阈值有相同的首阶裸质量，现有误差在物理质量单位下仍发散，两个阈值是否相等也未知。
 
 **匹配的必要条件。** 在观察长度 $L_l$ 下，设带单位荷的局部单极可按所述端点整饰，支持缩为一点，匹配同一 XY 列的分离二、四点，并有正距磁见证。由 [L20](../work/lattice/scale.md)，
 $$

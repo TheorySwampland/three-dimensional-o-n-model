@@ -1,16 +1,15 @@
 # 热标度极限的长波四阶系数严格为正
 
-**条件定理，研究推导待复核。** 取三维最近邻 XY 的无序自由态，格距 $a=1/m\downarrow0$，实际逆温 $\beta_a<\beta_\chi$ 可变。使用[尖峰条件和全部重叠](union.md)，也可用能激活它的[带权列](activate.md#与带权条件的关系)。固定磁单位 $z_a=z(a)$，磁测试系数 $q_a=a^3 z_a$，满足 $m^3 X_m q_a^2\le C$，$X_m$ 是实际温度的磁盒和。采用以下附加条件。
+**条件定理，研究推导待复核。** 取三维最近邻 XY 的无序自由态，格距 $a=1/m\downarrow0$，实际逆温 $\beta_a<\beta_\chi$ 可变。使用[尖峰条件和全部重叠](union.md)，也可用能激活它的[带权列](activate.md#与带权条件的关系)。固定磁单位 $z_a=z(a)$，磁测试系数 $q_a=a^3 z_a$，满足 $m^3 X_m q_a^2\le C$，$X_m$ 是实际温度的磁盒和。假设有实际物理质量下界 $\liminf m\,m(\beta_a)>0$，磁场极限有一对非零的分离磁二点。此处括号内的 $m(\beta)$ 为[原格磁质量](../mass/threshold.md)。
 
-* 有实际物理质量下界 $\liminf m\,m(\beta_a)>0$，磁场极限有一对非零的分离磁二点。此处括号内的 $m(\beta)$ 为[原格磁质量](../mass/threshold.md)。
-* 对每个固定 $D<\infty$，实位置上的原格归一磁核有
-  $$
-        a^3\!\!\sum_{\substack{x\in a\mathbb Z^3\\ |x|\le D}}
-                          \widetilde G_a(x)^2\le C_D,\qquad
-        \widetilde G_a(x)= z_a^2\langle z_x\bar z_0\rangle,\quad
-                            z_x=e^{\mathrm i\theta_x}.                 \tag{1}
-  $$
-  例如临界端有[盒和纪录 (5)](../bound/selection.md#只测标准柱的充分条件)，再沿用临界磁单位升温（降低逆温）即可。需要的是原格一致界，单说极限核平方可积还不够。
+对每个固定 $D<\infty$，磁盒和条件及固定倍盒比较给
+$$
+      a^3\!\!\sum_{\substack{x\in a\mathbb Z^3\\ |x|\le D}}
+                        \widetilde G_a(x)\le C_D,\qquad
+      \widetilde G_a(x)= z_a^2\langle z_x\bar z_0\rangle,\quad
+                          z_x=e^{\mathrm i\theta_x}.                   \tag{1}
+$$
+临界磁单位升温（降低逆温）时亦由 Ginibre 保留上界。不需要局部平方积分一致有界。
 
 令 $X$ 是完整欧氏净流极限。对每个实光滑紧支向量窗 $h$，有同一个有限数 $a_4>0$ 满足
 $$
@@ -36,7 +35,7 @@ $$
                  \lim_{a\to0}\operatorname{cum}_4 Y_a
                        =\operatorname{cum}_4 Y=O(L^{-1}).              \tag{3}
 $$
-$V_a$ 本身无需对 $L$ 一致有界。要点是扣去它以后，有限荷表的若干矩仍有与 $L$ 无关的界。
+$V_a$ 本身无需对 $L$ 一致有界。此时[只用磁输入的长波四阶下界 (2)](lower.md#结论)已给 $\liminf_a\operatorname{cum}_4Y_a\ge c L^3$，与 (3) 矛盾。该短证只调用下节的 (4) 和正负配对。下面另保留有隙时用扣除真空后的多次带荷插入直接证明的办法。
 
 ## 含荷的和差 Gram
 
@@ -70,11 +69,11 @@ $$
 $$
        B_a(u)=\sum_{\pi}\prod_{(i,j)\in\pi}\widetilde G_a(x_i-x_j)
 $$
-遍及部分配对。则对 $0\le n\le4$，
+遍及正负相配的部分配对。则对 $0\le n\le4$，
 $$
                          z_a^d |W_n(u)|\le C B_a(u),                   \tag{6}
 $$
-常数与 $a$ 和 $L\ge1$ 无关。
+常数与 $L\ge1$ 及充分小的 $a$ 无关，格距门槛可依赖 $L$。
 
 先将 $W_n$ 换成
 $$
@@ -120,16 +119,16 @@ $$
 $$
 故积分只需 $W_l(u(\mathbf x)+u(\mathbf y))W_{2j-l}(u(\mathbf x)-u(\mathbf y))$，$0\le l\le2j$，没有额外方差。由 (6)，乘过 $z_a^{4d}$ 后绝对值至多
 $$
-             C\prod_{i=1}^d(1+\widetilde G_a(x_i-y_i))^2 .
+             C\prod_{i=1}^d(1+\widetilde G_a(x_i-y_i)) .
 $$
-不同球之间的因子有界，同一球仅有 $x_i,y_i$ 两个点。由 (1) 对两个位置表可积，证毕。
+不同球之间的因子有界，同一球仅有 $x_i,y_i$ 两个点。在荷表的和中这两个点同号，按[正负部分配对 (1)](point.md#两种磁输入)不能配对，只有荷表之差会出现这一项。由 (1) 对两个位置表可积，证毕。
 
 因此在 (5) 用 Cauchy，再取 $\varphi$ 为误差符号，有
 $$
          \int z_a^{2d}|E_j(u(\mathbf x))|\,d\mathbf x_a
                       \le C\sqrt{\operatorname{cum}_4 Y_a}.           \tag{8}
 $$
-这一步若对单个双荷标签先取范数，再乘其归一化，会涉及 $C_{2u}$ 的不合适单位。先积分才得到 (1) 的平方可积代价。
+这一步若对单个双荷标签先取范数，再乘其归一化，会涉及 $C_{2u}$ 的不合适单位。先积分才只付 (1) 的一次可积代价。
 
 ## 随荷表的漂移必须可加
 
