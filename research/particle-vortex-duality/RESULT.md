@@ -140,6 +140,8 @@
 | B82 | [单键两流的距离下界](work/separation/distance.md) | B77–B79、B81、B28、法向红外估计 | 无序自由 XY，轴向质量 $m>0$ 充分小，任意固定 $C,\epsilon>0$。$1\le n\le C/m$ 时，$m^{-4}\min(N_b(n),U_b(n))\ge c_\epsilon\exp[-(4/\pi+\epsilon)mn\log\log(1/m)]$，无需柱界、磁标度或流矩输入，未定最优常数 |
 | B83 | [两色贯通与真流近阈值谱](work/separation/channel.md) | H1、I2、T7、P5、M1、M16、M27、M34、R49–R50、B79、XY 两色开边及接线比较 | 无序自由 XY，临界标准柱界，$Rm_{\rm ax}\to\mu\in(0,\infty)$。真空净流完整二点的任一极限有 $0<\rho([2\mu,2\mu+d])\le Cd$，$0<d\le1$。$U(L)\lesssim L^{-2}e^{-2\mu L}$，$N(L)\lesssim L^{-3}e^{-2\mu L}$。若另有离点质量表示，上界只需当温接线界和单窗预测一阶界，未得开区间内绝对连续 |
 | B84 | [反号偶局部角读数](work/separation/even.md)与[球面衰减给出的质量窗](work/separation/rapidity.md) | B83 的接线比较、M34、M59、M69、R49–R50、XY 两色簇估计 | 同 B83 的正质量列，只加当温 $T(Q_R,\partial Q_{5R})$ 一致有界。固定大小局部角读数在扩大自由盒中一阶绝对矩至多一，若一端共同反号偶，则任意方向分离协方差上极限至多 $C_aL^{-2}e^{-2\mu L}$。一般六图正谱制备若有 $O(L^{-k}e^{-gL})$ 球面界，$k>1$、$g>0$，则有限动量窗在 $[g,g+d]$ 的质量至多 $C_{P,\epsilon}d^{k-1-\epsilon}$，无端点壳 |
+| B85 | [联合扇区的阈值质量窗](work/separation/window.md) | M4、B71、B84、M59、R50、XY 配对与活跃簇计数 | 自由 XY，$Rm_{\rm ax}\to\mu>0$，普通磁矩收敛，分离磁二点非零，记其谱底为 $M$。纯磁空间无需柱界，中性去真空两型及 $\lvert q\rvert\ge2$ 的质量底为 $kM$，$k$ 分别取 $2,\lvert q\rvert$，底端无壳。B71 联合空间高荷同前，中性另用当温接线界，得下界 $2\mu$ 且此处无壳，此项无需磁底可见。局部改温用临界柱界。严格正时间紧支词在相应底端上方 $d$ 宽有限动量窗的谱权为 $O_\epsilon(d^{k-1-\epsilon})$ |
+| B86 | [法向真空流与带荷片的低能紧性](work/separation/compact.md)及[零横动量的谱底原子](work/separation/species.md) | B81、B79、B78、B77、M16、I47、M58、M1、R49、M4、M49、M55 | 无序自由 XY，$Rm_{\rm ax}\to\mu>0$，B81 对数积分有界，无需柱界。固定物理方片上上确界至多一的任一固定非零荷角乘子作用真空，投到 $H\le D<2\mu$ 在共同有限能量空间相对紧。若零横动量普通一荷层和经共同定标在全部充分大整数时距收敛到非零有限 Laplace 读数，则可见谱底 $M<2\mu$ 时有底端原子，未得 $M=\mu$ |
 
 ## I 多流与局域性
 
