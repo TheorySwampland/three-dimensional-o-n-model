@@ -532,3 +532,19 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X184 | [两次排除下降](fixed/order.md)只在真正伸缩不动场上要求同场端点和局部访问。结合 X183 得 W 和全阶共形的条件路线 | X129、X152、X183、G2、[完美集访问](isolation/passage.md) | 要求整段平静集上的两项轴窗输入及该文的势函数、端点和访问条件。允许非复返过渡 |
 | X185 | [一只镜像盒的奇分量](relative/step.md#一枚奇分量就足够)可给实际尺度步。[基准实后验](relative/chart.md)把解析紧更新限于一张边界的累积量，实际访问只在入口要求强规格 | X130、X154、[Ising 实际更新](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/PolymerActual.lean) | 保留共同谱隙、零阶相容性等条件。辨认同规格终点可另给反向后验误差。未证原格后验估计、单位圆谱分类及驻定互易 |
 | X186 | [预定格点起点](current/outer-point.md)仍有正体积比例的终点给余图行反转。[厚壳弱报告](current/outer-signal.md)在每个紧内点上严格胜过任意漏一只盒外球的线性预测 | X155、[有噪预测](../continuity/noisy-path.md)、[预测的 Ward 式](../continuity/predict-ward.md) | X155 的高斯备选列且磁谱非单质量，报告强度 $A/R$ 中 $A$ 充分大。尚未排除这些列 |
+
+## 从 W 探索柱曲率
+
+采用 W 及轴上点单位 $a_s^2=G(se_1)$，这一组尚不要求 H。前五行中，$h$ 为齐次正场，$m=M(h)\asymp a_s$，$m\le\epsilon_0a_s$。$U_h=E_h z_0^2$ 是二荷读数，与正场检验 U 分开。写 $q_h=hms^3$，$\chi=m/h$。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X187 | [实际交点的总时间](antibubble/tail.md)、[四次交替](conductance/alternate.md)和[分支下尾](conductance/branch.md)控制交点的四条分支。过大磁化率下，两次配对的同终点量趋零 | X71、X94、[同盒两迹](conductance/block.md)、[净荷](pressure/net.md) | 四条分支各自的下尾无需 $q_h\to0$，同终点消失需要 |
+| X188 | 按条数抽场端开迹，[归一总时间](antibubble/exponential.md)趋均值一的指数分布。[同一标号的两次配对](antibubble/difference.md)在相同配偶下时间差趋零，配偶不同时为双边指数 | X71、X94、[配偶概率矩](../lee/partner.md) | 平方和小量，$q_h\to0$ 足够。时间差取磁化斜率的聚点，未定两条时间的联合律 |
+| X189 | [横向余量](conductance/excess.md)给 $\Theta_h=hm\sum_i E_h[\sin(2\theta_0)\sin(2\theta_i)]/U_h^2\ge4$。磁化对数斜率有正下界时严格超过四。[同层和跨层接合](conductance/crossing.md)在 $\Theta_h$ 有界时二次接近 | X187–188、[远端响应](antibubble/remote.md) | $q_h\to0$。尚未由接合量的比较消除严格超额 |
+| X190 | [纯荷匹配](pulse/matching.md)与[纵向中心化](pulse/center.md)处理双层耦合。[实际交点的两条交替弧](pulse/arc.md)都趋长，且[加铁磁竖边的同点二荷](pulse/vertical.md)横向解耦 | X187–189、[单层配对](arm/pairing.md)、[逐段撤边](../dimer-hit/bulk.md) | 匹配为有限图。交替弧和解耦用 $q_h\to0$，竖边强度乘 $\chi$ 限在 $[0,1)$ 的紧子集 |
+| X191 | [单端交换](pulse/exchange.md)在任意余振幅上处理稀疏时间。[一份实色场路](pulse/path.md)在按时间取样后，总时间均值至多 $C U_h/(hm)$ | [场端分数阶时间](conductance/duration.md)、[实际标记](arm/pairing.md) | 同上齐次场，$q_h\le1$。与 X188 的两份图不同，还缺根圈贡献 |
+| X192 | [同号多项式的真空范数](column/norm.md)和[无界曲率纪录的低能投影](column/projection.md)排除一类低能见证。荷 $k\asymp T$、能量 $\le Ck/R$ 时，相对投影范数至多 $e^{-c k\log k}$ | X142、[单臂](charge/soft.md)、[留盒二点](arm/transfer.md)、[柱传递](../lee/spectrum.md) | $T$ 为标准柱曲率的无界纪录。稀疏表用 W，整层另需尺度 $R/T^{1/3}$ 附近的单侧齐次磁化输入 |
+| X193 | [两组场的开路计数](column/terminal.md)用撤去一侧后的同号矩上盖下降阶乘。[一层真实场](column/field.md)在一段剂量范围保留 X192 的低能上界 | X142、X192、[逐荷鞍点](../large-charge/terminal.md) | 计数在有限图。自然剂量结论保留 X192 的齐次磁化条件 |
+| X194 | [分散面窗](column/plane.md)给各阶矩，允许[非负径向级数](column/radial.md)上所有剂量保留 X192 的界。[混合腿](column/mixed.md)可加 $o(k\log T)$ 枚反号腿 | X192–193、[硬层归一化](../lee/spectrum.md) | 混合真空范数下界仅需 W。整带分散估计另用全尺度齐次磁化上界。尚未得到相对中性压强的反向谱权 |
+| X195 | [低能带间的同号算子](column/spread.md)控制平稳双流在逐层变化的预定集合上的到访。附加齐次磁化输入后，面层平均点数为 $o(T^{1+\alpha/3}/a_{R/T^{1/3}}^2)$ 时到访的平均比例趋零 | X142、X192、[两层反转](../large-charge/spread.md) | W 及该文的无界纪录条件，$\alpha$ 为同号增益指数。双流与 X193 的单份场路不同 |
