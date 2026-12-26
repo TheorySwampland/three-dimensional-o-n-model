@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**全分量的温度界。** [双窗同号亏损](work/doubling/twin.md)控制一条真实边的点积响应，容许有符号的测试。由此[周期磁化率倒数](work/doubling/inverse.md)在全部正逆温度上 Lipschitz，包含每个发散点。有限图中先把响应逐边逐端点取绝对值，所有 $\ell^p$ 算子范数仍有最大磁化率平方上界。尚缺足够的单侧符号。
+
 **虚场首根的温度导数。** [全分量的单槽删除](work/doubling/vacancy.md)给每枚球面因子的有符号留数。改变一处辅助方差对应[两条跳链](work/doubling/jump.md)。[连通窗](work/doubling/pin.md)和[球内表示](work/doubling/dirichlet.md)给可和的留数尾，其首项由两步邻点响应决定。排除重入仍差一次根模长或单侧符号。
 
 **真实温度的一处变化。** [过点亏量](work/neutrality/deficit.md)与[两分量的补充](work/resample/neighbor.md)用一段有界绕路，给全分量的过点开迹权相对两段二点乘积的严格上界。[相邻两端](work/doubling/odd.md)在发散点给一条指定边对远二点的正响应。[两端标签的空间和](work/doubling/pair.md)只处理过点部分，尚缺绕行贡献。$N\le4$ 还可用[两窗偶部](work/resample/parity.md)和[内窗条件](work/resample/window.md)控制局部改变。
@@ -21,7 +23,7 @@
 
 **冻结记录的幂次。** 任意有限分量的无磁化发散点，先在 $Q_{2R}$ 按任意外自旋取一根轴或一个平面的投影长度 $r$。令 $C^r$ 为同盒内耦合 $\beta r_i r_j$ 的自由方向点积。[有符号磁场的行列式](work/resample/determinant.md)与[多尺度磁窗](work/doubling/critical.md)给出某个 $\eta>0$，使 $\log\mathbb E\max_{x\ne y\in Q_R}(r_xr_y/C^r(x,y))^p\le C_p R^{1-\eta}$，其中 $0<p<3\dim P$，$P$ 是所取子空间。另有[高磁化点密度](work/resample/hot.md)和[原温的符号桥](work/resample/visit.md)。三分量的[冻结符号临界逆温](work/resample/order.md)几乎必等于抽表逆温 $\beta$，这里用零场平移不变态抽表，固定记录增加逆温 $s$ 后的自发磁化平均至少为 $c s^A$（$0<s\le1$）。关键是[易轴的自由穿越](work/doubling/interface.md)、[局部旋转耦合](work/resample/coupling.md)及[长簇粘接](work/doubling/gluing.md)。尚缺把抽表律同时改到 $\beta+s$。
 
-**偏移和慢变源。** 任一有序点上，[同面两荷源](work/rootwave/characteristic.md)的非线性变分式允许严格正的连续周期表及有限阶导数。[不同偏移的记录熵](work/rootwave/compare.md)给 $N\ge3$ 时[三次余项](work/rootwave/cubic.md)的系数下界 $(N-2)/(12\pi)$。这里尚无匹配的上界。
+**偏移和慢变源。** 任一有序点上，[同面两荷源](work/rootwave/characteristic.md)的非线性变分式允许严格正的连续周期表及有限阶导数。[不同偏移的记录熵](work/rootwave/compare.md)给[三次余项下界](work/rootwave/cubic.md)，再借[仅在条件圆周撤偏移](work/rootwave/withdraw.md)得到[联合增压精确三次项](work/rootwave/coefficient.md)，零场系数为 $(N-2)/(12\pi)$。
 
 **有序点的真实质量。** 固定任意有限 $N$，在有序集的紧区间上，[正场横向质量](work/rootwave/pole.md)满足 $\tau_h\sim\sqrt{m h/\rho}$，并有幂次误差。[全部固定偶阶角流](work/rootwave/power.md)与[逐块实场](work/rootwave/expense.md)给 $N\ge3$ 时 $g(\mu)-\rho\mu^2/2$ 的对数指数恰为三，[逐块熵](work/rootwave/equator.md)将下界提高到严格三次，尚未确定系数。XY 上界可取 $O_\epsilon(|\mu|^{13/4-\epsilon})$。[同面两参数](work/rootwave/dyad.md)还给 XY 在 $|\mu|\le K\sqrt h$ 的联合压强中 $h^{3/2}$ 项。另有[单荷与磁化的过渡](work/rootwave/tangent.md)。
 
@@ -232,6 +234,8 @@ $$
 [四轴二部行列式](work/center/determinant.md)、[双平面绕数](work/center/winding.md)及[两槽删除](work/interface/minor.md)保留场角及化学势响应。[辅助方阵](work/interface/reservoir.md)可读一般图上任意有限分量的中性荷。
 
 ## 临界边界
+
+[张满全部坐标的实场](work/sign/solid.md)也可隔离任意外界，只要求隔离层各处有局部共同正投影。回到零场 $m=0$，[交叉两份外界](work/sign/layer.md)把完整内盒逐点对数密度比限制在 $O(R^{2-\alpha})$，其中全分量可取 $\alpha=3/61$。这仍是增长的界。[一轴投影](work/sign/shadow.md)另需外号可用。
 
 [实际接触的条件矩](work/sign/tail.md)在三分量及 XY 中允许先揭示一号无穷簇。[单号开边再喷洒](work/sign/directed.md)进一步只保留同号有限簇作为中间通道。也可只在[预定稀疏匹配](work/sign/pivotal.md)上借用[另一轴的二点正簇](work/sign/rotate.md)。另一方面，[冻结自由盒磁化率](work/resample/box.md)在任意外界的无序发散点给全部有限分量的体平均下幂。两类读数仍未排除固定原点的异常。
 

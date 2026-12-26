@@ -27,6 +27,8 @@ $$
 
 ## 固定分量数的阈值与重入
 
+最新的[双窗矩阵 (1)](work/doubling/twin.md#结论)对全分量控制改键导数。[磁化率倒数 (1)](work/doubling/inverse.md)在全温区给 Lipschitz，尚不能从任一发散点推出单侧发散。可保留真实的同号亏损，尝试在空间平均后确定两端窗响应的符号，避免先以两份二点乘积估计。
+
 [单槽温度式 (7)](work/doubling/vacancy.md#温度与极限)在 $y=h^2/4$ 的首根 $-s$ 处，若有 $\sum_{i,b}c_{ib}\ge-Cs$，就能沿温度积分排除重入。现在[闭星尾项 (4)](work/doubling/dirichlet.md#无辅助方差的尾项)给每点 $O(\sqrt s/V)$ 的可和界。可继续比较两步和一步的点积留数，保留两种两步位移。只在有序紧区间算出的导数不足以控制区间端点。
 
 * 对真实变温，$N\ge3$ 可先看[垂直圆周公式](work/neutrality/thermal.md)。正项是各格点不同开路的数目，需控制条件圆周配分的径向导数随磁场的下降。[真实根的二荷增速](work/neutrality/bisector.md)现让所有固定分量数都可在小磁化段只估计[正交钉根差](work/neutrality/coefficient.md)。[星伸缩上界](work/doubling/upper.md)与之合用，在大磁化率区给严格的双侧余量。另见[全部分量的射影重抽](work/rootwave/refresh.md)与[逐表实场增益](work/rootwave/radius.md)。另一路在[最近邻系数](work/doubling/charge.md)下抵消取向，按[横向记录](work/doubling/balance.md)分离标量和环境项。[读有限个位](work/doubling/bit.md)已能保证每张表的标量增益，剩余两份环境的差。
