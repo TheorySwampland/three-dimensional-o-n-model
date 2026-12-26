@@ -587,3 +587,14 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X211 | 取 $H'=P_u$、$Q=P_{y^2}$，[二阶差](weakform/curvature.md) $Q[H'\xi]-\Re\langle(H')^2\xi,Q\xi\rangle$ 与 $H'[\xi]$ 之比的下确界，可只在一个光面小盒的高均值能量上读取。若至少为一，则得共形 | X171、X208、[图差](coboundary/mellin.md) | 指定非空谱盒。无需先给算子核心，单侧下界未证 |
 | X212 | [漂移的对数平均](modulus/average.md)在弱极限保持全部形状谱。[角能量与零径的总和](modulus/sumrule.md)给出形式积分有限的充要条件 | X171–173、X176、[楔的区域包含](modular/drift.md) | 弱极限未必酉。总和等式允许两边无穷 |
 | X213 | [形状测量](modulus/resolution.md)及[逐输出选相位](modulus/phase.md)用整档平均实方向误差和零半径漏失读出外楔交的贴边损失。两项趋零即得共形 | X171–173、X175 | 形状平方分割的总梯度有频率预算。无需图范数误差，仍缺实方向逼近 |
+
+## 真面配对与两腿空间
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X214 | 在原格给定一张真整面后，$R^2$ 个贴面磁窗的[条件协方差算子](mask/covariance.md)期望范数至多 $C_\epsilon R^{3/4+\epsilon}$。[增读远表](mask/far.md)使单个局部预测的平均变化至多 $C_\epsilon R^{-9/8+\epsilon}$ | X111、[平板串联](separated/plate.md)、[真角旁的白表](separated/raw-touch.md) | W、H。报告为相对距离 $R$ 的逐点白表或法向分离时的真角，保留整面条件 |
+| X215 | [源板抽样的双向条件增量](mask/current.md)与[平移公共外框](mask/frame.md)使单板项之和为 $o(N)$。每条缝只用同一份两真面反对称核，配两侧磁词的交错乘积 | X164–165、X214、[镜面预测](separated/plane.md) | W、U。核可先于测试选定。在含源的两侧上的有号总和仍须压到 $o(N)$ |
+| X216 | [每格一枚互离窗](membrane/point.md)及[每格一位](membrane/bit.md)检测第一轮响应。非共形时一位表的 Fisher 信息为 $m^{(3-\beta q)/(3-q)+o(1)}$，$q=2\Delta$，窗宽 $m^{-\beta}$。[临界剂量](membrane/walsh.md)与整盒白表得到同一常数 | X122、X146、X164、[打包](packing.md)、[全阶位置差](gradient/regular.md) | W、U。间距 $1/m$，一位版 $1<\beta<3/q$，常数比较取足够小的对数幂剂量 |
+| X217 | [两磁窗的 Casimir 余弦传播](pairball/wave.md)使平移端点泛函在一段非零时间上保持常值 | [原格平移检验](energy/casimir.md)、X7 的热隙 | W、H、分离四点共形。有效时段受两磁窗的可移动范围限制 |
+| X218 | [平面最低权分解](pairsector/plane.md)把带迹应力与两磁腿的混合三点写成[双变量指数和](pairsector/endpoint.md)。一枚单侧极限归一化后仅取零或一，取一恰为 C | X97 的单盒条件、[带迹应力](separated/sensor-ward.md)、[四点升级](mirror/scalar.md)、[外幂](stress/volume.md) | W、H、(P) 及分离四点共形。不使用高阶反演。未排除零值 |
+| X219 | [平面 Gram](pairball/plane.md)给混合系数的二进块上界。[实线段条件](pairsector/segment.md)与[一枚平移通量](pairball/flux.md)给原函数的 $q\,t\log(t)/(2\pi)$ 项 | X218、[刚性通量](separated/sensor-ward.md) | 同 X218。两文的原函数相差一个总负号。未将对数系数传到单侧极限 |
