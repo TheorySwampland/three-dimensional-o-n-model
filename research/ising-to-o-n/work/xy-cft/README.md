@@ -12,29 +12,29 @@
 
 **同一列的磁场。** 在一批正下密度的二进指标上，[联合重构](companion.md)同时取得非高斯磁场、真二荷和固定半周偶局部读数，普通二点局部强 $L^2$ 收敛，普通盒和对全部较小半径的相对增长幂严格超过三半。还可取双向复返。按该文的历史界，[真二荷由磁场律唯一决定](drift/intrinsic.md)，不须复返。这里仍可能有不同的磁场律。固定普通桥切口的[停后小集估计](arm/sparse.md)只用超一次普通历史。
 
-**从单盒接到应力。** 已有非零全格距极限时，[标准柱曲率界](../os/vector/twist.md)与[单盒磁恢复 (P)](entropy/grid.md)给[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。此时共形只缺一枚迹二点为零。若成立，自动有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
+**从单盒接到应力。** 给定 W 和[标准柱曲率界 H](../os/vector/twist.md)，[首次磁矩损失](twoleg/clock.md)给出正场检验 U，进而有[单盒磁恢复 (P)](tilt/iterate.md)、[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。此时共形只缺一枚迹二点为零。若成立，自动有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
 
 ## 从原格比较接两项目标
 
-**全列选择。** [可和的原格角费用](secant/sector.md)把平均割线缺额归到方环闭口。[窄能窗](fixed/poisson.md)将平静场的二点单调量和高阶取等合为一次投影检验。[全部有限盒坐标](relative/metric.md)允许只在实际访问中寻找有限维漂移。这些步骤可以在 W 之前使用。平静条件、投影上界、同场端点和相对漂移仍缺。
+**全列选择。** [可和的原格角费用](secant/sector.md)把平均割线缺额归到方环闭口。[一枚复热准备](fixed/quarter.md)将平静场的二点单调量和高阶取等合为一次投影检验。[全部有限盒坐标](relative/metric.md)允许只在实际访问中寻找有限维漂移。这些步骤可以在 W 之前使用。平静条件、投影上界、同场端点和相对漂移仍缺。
 
 **从 W 推共形。** 一条路线不需柱曲率和正场比较。只要在[一片非空光面形状](weakform/return.md)上取得一次项和常数项的单侧交换子界，就能由[正振子的局部零能方程](copy/harmonic.md)和[单磁点的谱底](copy/oscillator.md)给出共形。另一条路线用单盒恢复和真角分隔。其上游已有[齐次纵场的一荷及二荷单位](surplus/selection.md)，还要控制硬壳之间的实际贯穿。
 
 [比较及依赖 X1–X110](result.md#磁场唯一性与共形性的原格比较)、[普通桥与正场 X111–X119](result.md#普通桥的命中与正场检验)和[真实报告 X120–X125](result.md#从同一份报告到共形响应)把已取得的估计与条件检验分开。
 
-**正场检验的等价条件。** 设 W 成立，以 U 表示[有限自由环的固定剂量检验](winding/replace.md)。[逐层加场](screening/layer.md)给出
+**给定 W 后，H 与 U 等价。** [首次磁矩损失](twoleg/clock.md)在 W、H 下排除了单根比较的无界纪录。由[单根检验](screening/single.md)、[逐层加场](screening/layer.md)及[正场推柱曲率](surface/warm.md)，得到
 $$
-   \mathrm U\quad\Longleftrightarrow\quad
-   \mathrm H\ \text{且}\ \sup_r\Lambda_L(r)<\infty .
+   \mathrm H\quad\Longleftrightarrow\quad\mathrm U,\qquad
+   \mathrm H\quad\Longrightarrow\quad\sup_r\Lambda_L(r)<\infty .
 $$
-$\Lambda_L(r)$ 衡量普通桥命中半径 $r$ 的盒时，命中质量能否由十倍盒内的平均停留时间按二荷单位控制。允许任意削弱完整邻域外的格边。已有[对数幂上界](fractal/series.md)，[一荷选阶](marked/layers.md)与[两条实际横路](tilt/mixed.md)给双端换窗费用 $\lesssim_\epsilon\Lambda_{\le\theta r}^{1+\epsilon}$，尚未降到严格低于一次。若已有 H，只需考察[一个固定形状的自由环](screening/time.md)，两端同强硬化，带内无场。贯穿路不作时间加权，实际时间除以 $\Gamma_R=R^3\sqrt{K(Re_1)}$ 后的任一极限在零处无原子，恰好等价于 U。
+$\Lambda_L(r)$ 比较普通桥命中半径 $r$ 的质量和十倍盒内按二荷单位归一的平均停留时间。这里已允许完整邻域以外任意删弱。关键是对许多首入层改接到同一体窗，第一次磁矩损失达到门槛后，所有已选的窗沿一维排列，二点行和可以求和。见[依赖与推论](result.md#首次磁矩损失与正场比较)。这些结论待复核，W 推 H 仍开。
 
 [Ising 的条件共形证明](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)从一条伸缩协变子列和分离磁矩表示出发。[两种步向的局部替换](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/ObservationBoundReduction.lean#L26)用到[带上费用的负幂](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Lattice/ExternalField/BandPower.lean#L28)。XY 的对应目标是在实际观测后控制远处对局部预测的影响。这里的 W 比给一条伸缩子列强。在同一有限图上把任意钉扎下的横向协方差与无场二点逐一比较，XY 有[反例](../ising-ii/background.md)，下列两种做法分别使用磁窗的镜奇估计和原格真角的条件分隔。
 
-**只留一枚弱外端。** 在 W 下，[同一张自由环](column/clock.md)的未归一短路质量在某个固定正阈值下一致有界，等价于 H。阈值降到零时质量上极限趋零，等价于 U。另可只验[保留正场的单根比较](column/annulus.md)。先有 H 时可换成[零场的单根](screening/single.md)或[一端为完整体窗的普通桥](pruning/window.md)。还可只比较[两种高荷指数](multiplication/power.md)，两者都按荷数的三半次幂增长，若比值沿某列趋于一就有 U。
+**怎样继续证 H。** 在 W 下，可在[同一张自由环](column/clock.md)上控制未归一短路质量，或在两端全钉正的平板上证明[中面平均贯穿时间下界](column/middle.md)。另可只验[保留正场的单根比较](column/annulus.md)。柱曲率无界纪录已给出[小损伤余图](column/blemish.md)和[单侧首入孔](column/front.md)的必要性质，尚未排除。
 
 * **局部反射与求和。** 在 W 下，[偏移镜面的单色估计](fold/offset.md)给 $s^{2\Delta+1-\epsilon}$ 镜奇增益，允许小端有任意固定强度，外侧双色测试覆盖小端。[分区单色的求和](gradient/color.md)把共形性归到两种确定次序下的[双根条件](gradient/ward.md)。不需柱曲率和单盒恢复。实际前缀上的充分高幂衰减尚未证明。
-* **从真角到磁观测。** W 和标准柱曲率 H 给[对数幂精度的屏蔽](fractal/series.md)。若有 W 和[固定剂量正场检验](winding/replace.md)，则得 [H](surface/warm.md)、[格距无关的精度与单盒恢复 (P)](tilt/iterate.md)及[多段分隔](transmission/ramp.md)。在后一结论中，预先给定的长方体真角和各点带噪读数都可贯穿两端，独立微调各段强度后，平均条件互信息小于强度的任意指定负幂。
+* **从真角到磁观测。** W、H 经 U 得[格距无关的精度与单盒恢复 (P)](tilt/iterate.md)及[多段分隔](transmission/ramp.md)。在后一结论中，预先给定的长方体真角和各点带噪读数都可贯穿两端，独立微调各段强度后，平均条件互信息小于强度的任意指定负幂。
 * **从分隔到共形。** [独立参数](isolation/mark.md)可用于[三扇区证明](isolation/sector.md)。W、U 下，[有限自由盒](transmission/finite.md)给同一真样本上不同半径互离盒的误差乘积。[平稳精度表](paths/height.md)给[整区增读得分的局部化](paths/increment.md)及[恒定表上的 Fisher 信息体积上界](gradient/uniform.md)。还须控制[局部试验门槛](isolation/full.md)随胞宽的变化，或消去[第一轮得分](gradient/latent.md)。原格正场检验也还没有从 W 推出。
 * **单点检验。** 若一条磁子列有无接触纯幂二点，$1/2<\Delta<1$，只需证明[一枚正欧氏时间点的两次实投影上界](coboundary/heat.md)即可得到这条子列的共形性。尚缺该上界。
 
