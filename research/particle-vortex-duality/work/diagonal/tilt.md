@@ -46,7 +46,7 @@ $$
 
 **关键的几何事实。** 采用 GG 的真空展开，即两个预留的观测标记均不选用。记第一步被判违反的元素集为 $V$。只要一个结构的原积分因子非零，所有不在 $V$ 中的细格面都满足 $F_p\in(-\pi,\pi]$。这来自 [\(\mathrm{thZ}\) 的 \(\mathrm{lz}\) 条件](https://github.com/marikgoldstein/qed3-mass-gap/blob/ae798153b56caf21b5efdfac843fa8aeece07744/lean/Paper/PaperModG.lean#L69-L86)，它是整个第一步的乘数。由于没有已移除的盒，此时 $\mathrm{EE}$ 是全体元素。不能仅从第一项截断函数为零推此结论，因为远端的截断还会作一次有符号展开。
 
-所以，若 $Y_x\ne0$，$B_x$ 中每个指定面均在 $V$ 中。调用[首步的几何定义](https://github.com/marikgoldstein/qed3-mass-gap/blob/ae798153b56caf21b5efdfac843fa8aeece07744/lean/Paper/PaperThree.lean#L26-L74)及[逐步铺分](https://github.com/marikgoldstein/qed3-mass-gap/blob/ae798153b56caf21b5efdfac843fa8aeece07744/lean/Paper/PaperStrc.lean#L101-L168)。同一 $5^3$ 块属于一个铺分胞，违反的面使此胞连同十一层邻居进入保留区。各块所有细格点遂都在第一步的保留集内，其逐次粗化像一直保留到最后的单位格。由[分离分量的并](https://github.com/marikgoldstein/qed3-mass-gap/blob/ae798153b56caf21b5efdfac843fa8aeece07744/lean/Paper/PaperStrSumProof.lean#L103-L138)，一个合法结构由成对分离的分量 $c$ 组成，各步违反集、保留集、末端区域分别取并。不同分量的单位区域 $W(c)$ 距离大于 $r\ge1$，相邻块的末端像距离至多一，故以上指定面及全盒站点同属一个分量。
+所以，若 $Y_x\ne0$，$B_x$ 中每个指定面均在 $V$ 中。调用[首步的几何定义](https://github.com/marikgoldstein/qed3-mass-gap/blob/ae798153b56caf21b5efdfac843fa8aeece07744/lean/Paper/PaperThree.lean#L26-L74)及[逐步铺分](https://github.com/marikgoldstein/qed3-mass-gap/blob/ae798153b56caf21b5efdfac843fa8aeece07744/lean/Paper/PaperStrc.lean#L101-L168)。同一 $5^3$ 块属于一个铺分胞，违反的面使此胞连同十一层邻居进入保留区。各块所有细格点遂都在第一步的保留集内，其逐次粗化像一直保留到最后的单位格。由[分离分量的并](https://github.com/marikgoldstein/qed3-mass-gap/blob/ae798153b56caf21b5efdfac843fa8aeece07744/lean/Paper/PaperStrSumProof.lean#L103-L127)，一个合法结构由成对分离的分量 $c$ 组成，各步违反集、保留集、末端区域分别取并。不同分量的单位区域 $W(c)$ 距离大于 $r\ge1$，相邻块的末端像距离至多一，故以上指定面及全盒站点同属一个分量。
 
 ## 在真空积分公式中插入
 

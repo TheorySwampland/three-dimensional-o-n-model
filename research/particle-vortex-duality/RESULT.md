@@ -99,6 +99,12 @@
 | D8 | [固定格步的局部联合极限](work/diagonal/ultraviolet.md)及[常量模长变分式](work/diagonal/variation.md) | G1 的原格定义、L2 的拓扑分解，逐层另用 D6 | $e_f,\rho_f\to0$，裸反项比收敛及体积条件。只读固定格步 |
 | L11 | [压强导数识别余项](work/lattice/pressure.md)及[整体角窗与任意铁磁改动](work/lattice/spin.md) | L5、L7 | 识别依赖热力学导数和参数量词。角窗结论可越过端点作局部升温或降温 |
 | L12 | [增盒实现与原 GG 余项的整份联合律](work/lattice/box.md) | L1–L2、L5、L11 的钉角比较、临界一访幂降 | 仅在扩大的有限盒内改面权，外用原 Maxwell。无须 L8，余项用同列原模型的真空，含裸单极 |
+| D9 | [小场压力误差](work/diagonal/window.md)、[层树计算](work/diagonal/tree.md)与[共同反项的线性发散系数](work/diagonal/counterterm.md) | D1 的参数窗口、D8、GG 逐层递推 | 所选 $\kappa,\delta_0,\ell$ 固定，固定格步的标量共同常模为零。未求对数系数 |
+| M10 | [有限温度前缀的二荷严格幂降](work/mass/drift.md)与[指数长度内的热通道](work/mass/warm.md) | M3、M5、临界首越及复返的长段论证 | 真实热图，结论在 $\xi$ 的固定倍以内。柱条件下另有简化路线 |
+| B6 | [轴向两磁点之间的单流局域核与整面通量](work/bound/axis.md) | B4 的两方向延拓、折叠正性 | 当前逆温的 $D_R+J_R$ 有界，例如 P5 的假设 |
+| H1 | [正场外壳的整数流指数矩](work/shell/wire.md)与[任意整壳角的复相位比较](work/shell/gram.md) | I1–I2、I8、幽灵开迹 | 复相位比较为有限图恒等框架。光滑窗指数估计用柱曲率有界 |
+| T10 | [温度单位](work/thermal/unit.md)、[匹配报告的自由盒判据](work/thermal/report.md)与[自由盒单胞检验](work/thermal/island.md) | T7–T8、二荷幂降、自由盒反射 | 分开给定一阶检验与质量检验，所需定量比较尚未证明 |
+| T11 | [低能带上的点流及真空能量测度](work/thermal/band.md) | I2 或 A2 的流板、M1，真空另可用 P5 | 全低能态与真空单腿的估计各用不同输入，适用实际热图 |
 
 ## 交接
 
