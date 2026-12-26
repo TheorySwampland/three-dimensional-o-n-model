@@ -51,7 +51,7 @@ flowchart TD
 
 若能直接比较[一根正欧氏时间柱](fixed/resolvent.md)，还有更短的取等检验。先只用过去时间轴的实窗逼近该柱，再逐个加读过去锥内自伴的总荷 $\pm1$ 磁词。要求第一次的平方距离为正，且第二次不再降低。这个条件给出所有分离磁矩的共形律。要辨认整份场还须控制接触项，应用时可用[平静集的局部二点质量条件](fixed/README.md)。
 
-只在压强前缀均值下极限有限的分支，[相反折点](selection/straight.md)已消去平均零角质量。平均条带率与有限割线极限之差还剩方环闭口条件信息的增长率。由平均到全部时间窗还须排除局部起伏。
+[相反折点](selection/straight.md)与[转动远翼](selection/shift.md)已给每段原格前缀的定量小角上界，按实际周期压强费用计。在压强前缀均值下极限有限的分支，平均条带率与有限割线极限之差还剩[方环闭口条件信息的增长率](secant/balance.md)。[周期面精确纯化](secant/transfer.md)已控制占满整面的四条带，还不能去掉内孔和外区。由平均到全部时间窗另须排除局部起伏。
 
 ## 两个无需再建的终点
 
@@ -66,7 +66,21 @@ $$
 $$
 本节的 $C$ 只是常数项。[两个充分条件](modulus/criterion.md)分别能推出全阶磁矩共形。其一是 $\lvert B[w]\rvert\le K\|w\|^2$，其二是 $B,C$ 有符合[共同域约定](modulus/gamma.md)的强交换自伴实现。目前只有 $\lvert B[w]\rvert\le 2\|w\|\sqrt{C[w]}$ 和[保持形状的形式交换](modular/shape.md)。这条路线不经过正场比较。
 
-[光向复制](copy/README.md)允许把第一条换成一片光面形状上的高能检验。只在一组有内点的形状读数附近，限 $\|w\|=1$、$C[w]\le T^2$，证明 $\sup\lvert B[w]\rvert=o(T)$ 沿一列 $T\to\infty$ 成立即可。第二条可换成[弱交换子的相对形式界为零](weakform/README.md)。这两个小量均未证。
+[光向复制](copy/README.md)允许把第一条换成一片光面形状上的高能检验。只在一组有内点的形状读数附近，限 $\|w\|=1$、$C[w]\le T^2$，证明 $\sup\lvert B[w]\rvert=o(T)$ 沿一列 $T\to\infty$ 成立即可。
+
+第二条可以显著放宽。取 $b=B/2$，只须在 $C$ 的有界谱段上有统一的 $K_1<\infty$ 使
+$$
+     \lvert i\{b(w,Cw)-b(Cw,w)\}\rvert
+                  \le (3-2\Delta)C[w]+K_1\|w\|^2 .
+$$
+[弱交换子](weakform/operator.md)给自伴实现。[向外传播](copy/bottom.md)将正振子 $K_*=\mathsf M^2/4+R^2$ 的低谱压到局部零能解。这里 $\mathsf M$ 是物理质量，$R$ 是外楔交半径。由[一枚磁点上读不到低于 $\Delta-1/2$ 的谱](copy/oscillator.md)即可得共形。此链只用 W 和上式，尚缺上式。
+
+还可只验[一个方向的光面二阶差](copy/curvature.md)。以 $H'=P_u$ 为另一光向平移，$Q=P_{y^2}$ 是外楔交给出的二次矩。在[任一非空光面小盒](weakform/curvature.md)中取单位测试向量 $\xi\in\operatorname{Dom}(H')^2$，令
+$$
+    r(E)=\inf_{E<H'[\xi]<2E}
+       \frac{Q[H'\xi]-\Re\langle(H')^2\xi,Q\xi\rangle}{H'[\xi]}.
+$$
+若 $\limsup_{E\to\infty}r(E)\ge\Delta-1/2$，则[局部零能方程](copy/harmonic.md)也给同一无低谱结论。光面精确速度给的是交换 $Q,H'$ 后的二阶差。反向下界还没有。
 
 ## 正场比较的同一困难
 
@@ -98,7 +112,7 @@ $$
 * U 成立时，每一荷都满足 $\lambda_j=p_j$。
 * 若 U 失效，硬端下凸包除全部 $d_j$ 外会[多出无限多个斜率](comparison/extra.md)，且 $\liminf_j(p_j-\lambda_j)/d_j^2\ge 1/[4(2-\Delta)]$。关键是[实际路的三半覆盖](screening/translate.md)和[一次命中升任意多荷](aperture/cover.md)。
 
-另一必要现象是存在[稀疏诱导环](pruning/dilute.md)。两道等比例硬壳之间，每处保留概率都趋零，每份诱导图的两端响应却都大于固定正数。[分数打包](pruning/packing.md)能在给定两色振幅后控制这种情形，尚缺两种振幅律的比较。
+另一必要现象是存在[稀疏诱导环](pruning/dilute.md)。两道等比例硬壳之间，每处保留概率都趋零，每份诱导图的两端响应却都大于固定正数。[分数打包](pruning/packing.md)能在给定两色振幅后控制这种情形，尚缺两种振幅律的比较。[整数高斯流](screening/theta.md)则能直接打包相位读数，缺子图曲率到该读数的下界。
 
 令 $N_j(h,t)$ 为宽度 $t$ 的均匀磁窗的 $j$ 次幂到距离 $h$ 的反射面范数。也可只找[一个高荷](twoleg/profile.md)，使 $N_j^2/(N_{j-1}N_{j+1})$ 在原格联合大尺度上比 $\log(h/t)$ 增长得快。固定倍率先取磁场仍不足以控制此项。
 
