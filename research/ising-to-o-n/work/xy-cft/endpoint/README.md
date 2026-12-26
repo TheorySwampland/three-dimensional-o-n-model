@@ -1,0 +1,16 @@
+# 同号点裂与磁场维数
+
+三维零场最近邻自由 XY 固定 $\beta_\chi$。以下为研究推导，待复核。不假设其等于磁化阈值。
+
+## 主结论与短路线
+
+* [非零全格距极限](strict.md)给 $1/2<\Delta<3/4$，且全部二次及以上同号点裂消失。一般的[复返场](../kelvin/orbit.md)无需格点的全历史幂界。无条件的[真二荷严格幂降](../drift/power.md)还给 $\limsup\log_R X_R>3/2$。
+* [同号平方](square.md)、[远腿](leg.md)、[两腿转移](pair.md)、[有限次数](degree.md)之后，用[最高荷](../kelvin/top.md)及[平均降阶](../kelvin/descent.md)。互补正端的[转移公式](transfer.md)可用[每组抽一枚环](sample.md)证明。其余只需[实色删路的有限图界](finite.md)、[一块小剂量](../kelvin/dose.md)、[开迹的一阶余量](perturb.md)和[零配对](../kelvin/one.md)。
+* 排除三半时，[两枚宏观远腿](ordinary.md)调用既有普通桥二阶矩。[双端证明](fusion.md)另保留一个真二荷。关于典型场见[单侧频率](frequency.md)和[返回半径](recurrent.md)。
+* [两枚标签共同交换](exchange.md)与[正反次序之差](sphere.md)适用于任意固定有限 $N\ge2$ 的周期磁化率端点。[两团的下界](two.md)保留两处二荷比，不用一般分量的增边单调性。
+
+## 另一种响应估计
+
+若原格点子列具有任意正的普通历史增长率，用[奇数标记分格](moment.md)可直接给任意有限次带号响应界。另见[三近一远](local.md)、[临界插值](closing.md)、[带号表示](signed.md)和[正图比较](positive.md)。[同号常数相等时的二阶核](null.md)及[余图返回](return.md)保留其它传递式。
+
+[条件磁窗](conditional.md)、[分离累积量](cluster.md)、[连续噪声](report.md)、[掩膜](mask.md)给出白噪声报告的估计及所需附加假设。
