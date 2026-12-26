@@ -13,3 +13,4 @@
 | B7 | [四条分支与删圈记录](affinity.md)把交点四臂计时的负指数估计化到两个二荷背景的 Hellinger 亲和度，补配后的续段只付磁化平方 | [不同开迹](../../large-charge/ghost.md)、[双份删圈](../separated/erasure.md) | 有限图。W 用于末节。尚缺反号背景的区分及第二长分支 |
 | B8 | [整层同号二点的双向比较](split.md)给出 $H(x,y)\asymp U/d_r$，保留实际同点值。背景为一荷的场端开迹在环带有自然一阶与二阶时间 | [净荷](../pressure/net.md)、[小目标占据](../pressure/visit.md)、[背景开迹](../../switch/background.md) | W，弱磁化整层或齐次场。未得[三条与一条](../conductance/contrast.md)的时间差下界 |
 | B9 | [同号二荷与普通腿的分离平均](mixed.md)在磁化半径的任意固定间隙内有 $Um$ 级下界，允许任意横向偏移 | B4、[整层定标](../arm/calibrate.md)、反射正性 | W，齐次场 $m\asymp a_s$。未得间隙缩小时的速率 |
+| B10 | [实际交点的四分支在各内环带的时间](annulus.md)逐点与普通二点同阶，各环带内有自然时间的一致正概率。同一分支先远后近另有幂降 | B7、B8、[相邻荷比较](../conductance/contrast.md)、[根圈不对称](../conductance/asymmetry.md)、[任意背景两访](../../switch/background.md) | W，齐次场 $m\asymp a_s$。尚缺总时间的下尾及第二长分支 |
