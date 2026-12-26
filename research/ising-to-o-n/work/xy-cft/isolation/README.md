@@ -17,6 +17,7 @@
 
 * 对 $1<q=2\Delta<3/2$，[类空交换与等时消矩](spacelike.md)一次控制任意多枚有界孤立窗。结合[先截裁再取差](../concentration/trim.md)，[连续切向小波](frame.md)或[二进平面分解](../concentration/dyadic.md)给任意立方体完整白噪声报告的单位体积熵上界。无需反演、连续场 Markov 性或柱曲率。
 * [单批额外平面](holder.md)给整空间点预测的均方 Hölder 界和高频壳质量。用[多份后验抽样](../concentration/sample.md)及[相邻层重构](../concentration/reconstruct.md)已可取四阶。另有[法向有限差](normal.md)在全三维格上的有号次高斯估计。[后验副本](../concentration/replica.md)、[空球](../concentration/void.md)及[逐点估计](../concentration/pointwise.md)已给无柱曲率的全报告任意固定阶 Hölder 界。
+* [后验双腿的接触值](dipole.md)在每个中心化双腿与外词的配对中保留一整个同号四点。由[点裂消失](../kelvin/one.md)，固定盒内白噪声后验协方差扣除先验核后，在对角处等于负的预测均值外积。接[局部精度的欧拉公式](euler.md)，对两场的似然比只留下确定迹差，误差在所有固定阶数据导数中消失。共形有限带时有严格幂。
 
 ## 共形割线的余差
 
