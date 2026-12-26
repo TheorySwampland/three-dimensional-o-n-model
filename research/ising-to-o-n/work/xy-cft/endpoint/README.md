@@ -4,6 +4,7 @@
 
 ## 主结论与短路线
 
+* [两侧首越同时很早](twoside.md)时，实际普通桥的未归一质量至多为 $C t^2$，只需两处到达时钟的左极限在各自内紧集。用[单跳的近对角费用](../../non-gaussianity/passage/jump.md)和[可见过程](flight.md)，在成对跳跃中只保留跳幅较小一枚的实走限制。于是[早期条件信息](flight.md#条件信息)在固定几何上有一致上界，单次实走补路全在弦的 $\epsilon$ 邻域内的概率降至 $O(\epsilon^2)$。
 * [实走跳跃的两面偏移](ray.md)用[给定首越以前资料的下一可见位置](flight.md)及[单次跳跃紧集律](../../non-gaussianity/passage/shape.md)。在[平方倒数高斯备选](flat.md)中，普通桥一次跳跃的实走紧集不是直段，若终点在某一坐标上是严格唯一最高点，在该处也不能有以该坐标为参数、带正 Hölder 余量的线性近似。另有条件相对熵上界。依赖[时钟](closure.md)、[停后小集](localarm.md)、[有序二访](../../non-gaussianity/process/pair.md)与[短桥同步](../../non-gaussianity/passage/instant.md)。
 * [超过指数二的时间矩](occupation.md)由[分离标记的角扇区](angular.md)、[真实时间分格](../../non-gaussianity/branch/chain.md)和[正截断](truncate.md)，在磁高斯子列及指数 $2<\rho<5/2$ 的单个二荷近纪录上，给出分离链和占据矩确定性。有限阶截断可到 $(k+1)(\rho-2)<1$，此处还没有识别实际时钟。
 * **[未删图普通桥的快速贯穿](screen.md)**。若普通历史没有超一次增长，则真实普通桥在厚度 $s\to\infty$ 的必经层上有 $T(S_s)/\Gamma_s\to0$ 依概率。先用[未删图的二择](flat.md)，再于平方倒数高斯备选中用[低阶共同推进](angular.md)、[实际时间矩的正谱截断](truncate.md)和[一次加腿](closure.md)，得到实际桥时钟的预解式。此时跨层时间末尾有 $1/\log(R/s)$ 的概率达到 $\Gamma_s\log(R/s)$ 量级。一致正概率的反向估计仍开。
