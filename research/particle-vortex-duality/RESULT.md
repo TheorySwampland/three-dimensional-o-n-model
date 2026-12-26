@@ -387,6 +387,9 @@
 | M117 | [大间隔三项二点检验](work/mass/long-shape.md) | M115、M106、M108、M60、M16、M71、M18、M80、M59、M13、B2、R16 | 自由 XY 柱界及正有限缩放磁质量，净流有分离质量表示，按流隙一计。对任意固定 $\kappa>0$ 的弱电荷 GG 深窗，取空间积分非零的指定法向窗，在一个充分大间隔比较原窗及其 Laplace 导数的三个镜像二点，即可排除任意长度比和非零共同实振幅下的匹配。未处理临界参数共同变化 |
 | M118 | [双矢量阈下离散质量](work/mass/pair-spectrum.md) | M115–M116、M114、M106–M108、M95 | 同 M106，$\mu>1$ 且物理电荷充分弱而非零。全中性点词共轭偶部在 $(0,2m_J)$ 只有孤立的有限重数质量原子，每个紧子段至多有限个。低于 $2m_J-\exp(-C/e^2)$ 的总重数至少三，$1<\mu<2$ 时扣除轻标量至少还剩二 |
 | M119 | [内部正场穿越与自由柱奇隙](work/guard/edge.md) | M90、M111、I71、正交端穿越比较 | 临界 XY 标准柱界下，正场 $h$ 中完整 $Q_{8L}$ 的第二色 FK 从 $Q_L$ 到外层的穿越率对所有外记录一致充分小，则任意矩形横截面的时间无限自由柱原格奇隙至少 $c/L$。有非零全格距磁极限时，$H_s=1/(s^3a_s)$ 给所有 M111 的 $\nu$ 以 $s\,m_T^{\rm fr}(H_s)\ge c_\nu(\log(2+s))^{-\nu}$，未得固定剂量同阶下界 |
+| M120 | [双矢量传播的对数奇性](work/mass/pair-log.md)及[静止壳的核常数](work/mass/pair-vertex.md) | M118、M116、M114、M107–M108、M95、G14 | 同 M118，$\mu=\sqrt{8\kappa}>1$，总平面动量零。$\delta=2m_J-z\downarrow0$ 时带权双线算子为秩三项乘 $\log(1/\delta)$ 加有界余项，后者距阈值为 $O(\sqrt\delta)$。$\mu\ne2$ 时约化矩阵在迹及无迹上的二阶系数分别为 $c_0=(\mu^{-2}+(\mu^2-4)^{-1})/(4\pi)$、$c_2=1/(4\pi\mu^2)$。重合时另保留站槽 |
+| M121 | [站线重合的三个极点](work/mass/pair-resonance.md)与[双矢量结合能的指数常数](work/mass/pair-rate.md) | M120、M118、M115、M108 | 同 M120，先连续后弱电荷。共轭偶部 $0<M<2m_J$，$\mu<2$ 时扣除轻标量。写 $\delta=2m_J-M$，两份满足 $\log(1/\delta)=1/(c_2 e^2)+O(1)$。另在 $1<\mu<\sqrt2$ 或 $\mu>2$ 恰有一份按 $c_0$ 同式，$\sqrt2<\mu<2$ 无其余，$\mu=\sqrt2$ 至多再一份且 $\delta\le\exp(-c/e^4)$。$\mu=2$ 另有一份 $\delta=e^2(2\log(1/e)-\log\log(1/e)+O(1))/(16\pi)$ |
+| M122 | [静止二流的 Gram 矩阵](work/mass/pair-plane.md)及[阈下极化与真实二流可见性](work/mass/pair-spin.md) | M120–M121、M116、M118、M106、M115、D15、D18、G13 | 同 M121，以实际磁通的中心化二流读数检出扣除轻标量后的全部阈下质量。按 $c_2$ 的两份为同一质量的权 $\pm2$ 两重极化，其余若有均为单重、权零。$\mu=\sqrt2$ 的额外浅壳存在当且仅当迹方向 Schur 补 $\chi_e>0$，此时 $1/\log(1/\delta)\sim\chi_e$，已知 $\chi_e=O(e^4)$，符号未定 |
 
 ## T 温度形变
 
@@ -910,6 +913,11 @@
 | L134 | [非驻定联络的一步比较](work/lattice/stationary.md)、[小盒外的标量边界代价](work/lattice/harmonic.md)、[零增量小盒内的跳跃角](work/lattice/interior.md)与[任意位置合并](work/lattice/interface.md) | L125、L127、L2、L44、L72–L73、L80、G30、G34、G44–G45、G51、G76、D9 | 原 GG，跳跃角支在 $O(r)$ 小盒，质量平方增量在半径 $10Rr$ 内为零，盒外任意非负。先共同周期热力学、再去格距、最后缩盒，带相位对数加无质量行列式的余项至多 $CR^{-1/2}$。同一质量表上任意位置列有相同重标极限荷表时余项之差趋零，允许合并抵消 |
 | L135 | [非负质量表的紧支角相位](work/lattice/switch.md)与[有质量三场短距律](work/lattice/massive.md) | L134、L126–L127、L130、L132–L133、L44–L46、G41–G42、G58、G64、G76、D11 | 质量平方增量 $r^{-2}w$，$0\le w\le M$，重标后局部 $L^1$ 趋于 $v$。依次送体积、去格距、缩窗，绝对荷一至八的涡线角、热场及物质流联合收敛并保留固定阶混合矩。极限由强度 $e^{-O_v/2}d\Lambda$ 的同一布朗回路集及共同均匀角给出，$O_v$ 为回路对 $v$ 的占时 |
 | L136 | [近似反射正性的低频谱界](work/lattice/rigidity.md)、[大正质量角场的反射估计](work/lattice/reflection.md)与[单极平台的精确常数](work/lattice/plateau.md) | L135、L126–L127、L105、L82、L93、L102、G58、G67、P16 | 连续 GG 在可微点或任一单侧，$t=m^2\to\infty$。低荷重标角场的非零低频谱质量在半径 $1/s$ 内至多 $C_\alpha s^{-\alpha}$，$0<\alpha<1/8$。$1\le\lvert d\rvert\le8$ 时先取远距，真单极平台平方根 $a_d(t)\sim e^{\Delta_d(\gamma_{\rm E}-\log2)/2}t^{\Delta_d/2}$，固定物理分离的二点另保留 Coulomb 因子 |
+| L137 | [整组平移与分离点的导数](work/lattice/atlas.md)及[大正质量的多单极和真实磁通](work/lattice/maximal.md) | L82、L93、L105、L126、L136、G27、G57 | 连续 GG 可微点或任一单侧，$t=m^2\to\infty$。互离中性表 $1\le\lvert d_i\rvert\le8$ 按 $m^{-\sum_i\Delta_{d_i}}$ 缩放后趋于 L136 的单腿常数之积乘 Coulomb 因子，带荷 $(T_t/m,J_t)$ 趋于 $(-c_e,u_q+c_eP_T W)$，含源导数和混合矩的位置导数。另加紧支光滑实质量平方改动 $\lVert v_t\rVert_\infty=o(t)$ 时仍有源结论，未含位置导数 |
+| L138 | [带荷磁通的密度及相对熵](work/lattice/densityflux.md) | L137、L64、L70、L75、G1、G21、G81、D23、S10 | 同 L137，含所述质量改动。固定有限组旋度线性无关的三维光滑紧支窗，真实带荷磁通的正密度及各固定阶导数在任意指数权下统一趋于相应高斯值，双向相对熵及以真实密度积分的相对 Fisher 信息趋零。允许固定实倾斜，未比较全分布空间上的熵 |
+| L139 | [远隔质量窗口的共同角](work/lattice/separated.md) | L135–L136、L126–L127、L105 | 齐次连续 GG 同 L136，有限个中心 $m\lvert y_i-y_j\rvert\to\infty$，允许物理距离趋零。各中心在 $1/m$ 尺度读绝对荷数一至八的角场、热场和物质净流，极限各取独立的 $e^{-u/2}d\Lambda$ 有向 Poisson 回路，共享同一枚独立均匀角，含全部固定阶混合矩。角场按窗读取 |
+| L140 | [正质量轮廓的逐点磁荷系数](work/lattice/surround.md)与[单极附近的局部热场](work/lattice/cloud.md) | L137–L139、L93、L105、L135、G21、G27、G48–G49、G58、G64、S10 | 同 L137 的互离中性表，质量平方 $m^2a_m$，$a_m$ 有共同正上下界、逐份盒外常值。各端 $1/m$ 尺度有局部一致极限 $v_j$ 时，单腿常数改为各自的 $C_{d_j}[v_j]$，带荷局部热场趋于独立的单极联络下复高斯场的中心化模平方加确定均值，与物理磁通极限独立。归一磁通及 L138 仅需轮廓正上下界 |
+| L141 | [大质量的热斜率向各端集中](work/lattice/saturate.md) | L140、L136–L137、L139、L93、G88、G95、G97 | 齐次 $t=\lambda m^2$，$\lambda$ 在正紧段内，$m\to\infty$。固定互离中性表配分比或单腿平台平方根 $A$，绝对荷数一至八，右连续值的 $d_\lambda\log A(\lambda m^2)$ 按总变差趋于 $\sum_j\Delta_{d_j}\,d\lambda/(2\lambda)$。真实热响应在各端 $1/m$ 尺度上按 $\lambda$ 的一范数取尽此量，未要求逐个 $\lambda$ 的全空间响应有限 |
 
 ## P 两侧比较
 
