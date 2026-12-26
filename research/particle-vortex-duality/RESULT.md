@@ -32,6 +32,7 @@
 | S13 | [保留接触的共形变换与球面净流](work/current/sphere.md) | S11–S12、I5 的局部引理、近反射控制远预测 | 同 S12。真实指数源的一形式协变包括所有接触。圆球上有按各固定互异外荷分别定义的实净流有限正测度，散度是指定点荷，保留全共形律及整函数界 |
 | S14 | [多尺度球壳净流上界](work/current/adaptive.md)与[磁径向大荷谱底的下界](work/current/rung.md) | I61、I37–I38、I40、I44、M13、XY 共形子列的纯荷词检测 | 自由临界 XY，标准柱曲率一致界和一条共形磁子列，$1/2<\Delta<1$。任一同列真流的平面压强给 $\liminf_{k\to\infty} L_k/k^{3/2}\ge 2/(3\sqrt{12\pi\underline c})$，$\underline c$ 是 $G(u)/u^3$ 向零的对数平均下极限。不需径向谱紧或投影取等 |
 | S15 | [正场方片与球壳传播](work/current/cap.md)和[磁径向大荷的精确主项](work/current/stereo.md) | S12–S14、I37–I38、M16 的方片、XY 单盒预测与荷底凸性 | 同 S13。纯磁径向荷底满足 $L_k\sim a_* k^{3/2}/\sqrt{4\pi}$，其中 $a_*=2/(3\sqrt{3c_*})$，$c_*$ 为同列实际净流的平面三次压强系数。相邻谱底差和对偶主项亦确定，不给下一阶 |
+| S16 | [一条共形磁子列的径向大荷量级](work/current/carpet.md) | S14、S15 的几何、M84–M85、XY 荷底凸性 | 同 S14，无单盒预测。$L_k\asymp k^{3/2}$ 且相邻差 $\asymp\sqrt{k}$，$\sqrt{4\pi}L_k/k^{3/2}$ 上极限不超过单位面密度的可见宽板费用 |
 
 ## B 正距两点
 
@@ -311,6 +312,7 @@
 | M86 | [指定三个周期的绕线代价](work/mass/strand.md) | G86–G87、G8、G22、G59、D37、D39、D42、L2、L9、L74、L84 | 固定 GG 层，另两向周期固定为零或求和。相对零周期的负对数代价满足 $\limsup_n d_n(b)/n\le M_{b,N}(t-)$，$b$ 固定。冻结质量且 $b_n/n\to\infty$、$b_n=o(n^2)$ 时 $d_n(b_n)/(n b_n)\to h_{*,N}(t)$，未断言固定荷下的线张力存在 |
 | M87 | [整数荷表与周期的低温变分估计](work/mass/network.md) | G1、L84 | 任意偶边长 $n\ge6$，任意整数外荷表及周期同态约束，$0<a\le1$，$s\ge2$，$L_0=\log(2s/a)$。若 $sa^{14}\ge C_\kappa L_0^4$，则相对无荷同约束配分的负对数为最小能量 $sJ_a$ 乘 $1+O_\kappa(L_0^4/(sa^{14}))$，无总体积余项 |
 | M88 | [细格至冻结格的全荷主项](work/mass/mesh.md) | M86–M87、M78–M81、D9 | 固定 $\kappa,d$ 和 $t_+<4\kappa$，$\lambda^2=1-t/(4\kappa)$，$a=\lambda\epsilon$。$e\downarrow0$ 时 $e^2m_{b,N}(t)\sim\lambda^2 E_{a,b}$ 对 $N\ge1,t\le t_+,b\ge1$ 一致。绕线代价按物理长度归一后先取体积上极限再缩周期密度窗，也有同一主项。$a\downarrow0$ 时 $E_{a,b}\sim E_b$，$a\to\infty$ 时 $a^2E_{a,b}/b\to2\pi^2$ |
+| M89 | [将单盒预测传给自由柱](work/current/column.md) | M84–M85、M16 的方片、I38、XY 整壳恢复与反向删边 | 非零全格距临界磁极限，柱界和单盒预测。宽度 $K$ 的可见荷底至多是任一较小固定宽度的真能量下极限，故宽板 $I_{\rm mag}=G^*$。不需另加磁场共形性 |
 
 ## T 温度形变
 
