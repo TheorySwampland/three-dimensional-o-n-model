@@ -6,5 +6,6 @@
 |---|---|---|
 | T1 | [两通道的平方响应](compare.md)由条件密度到仿射项的 Hellinger 距离控制。可在任意输入下积分，双向保留主系数 | [混合输入](../replica/entropy.md#在所有好输入上同时比较相对熵)，一般概率核 |
 | T2 | [真盒的磁窗替换](magnetic.md)仅用一枚两色磁窗的四种输出，另按小概率读外壁。主项的信息比可从两次单边接线取得，余项幂可任意接近 $2(D_2-\Delta)$ | T1、[首荷主积](../report/wire.md)、[正常磁窗](../replica/block.md)、[整盒误差](../replica/entropy.md)。W、H，半径比至少为原格半径的固定正幂 |
+| T3 | [单盒恢复与两道硬端](radius.md)给 $\lambda_2=D_2$。仅 $\lambda_2>2\Delta$ 即有全部倍率 $W_1(s,R)\asymp a_R/a_s$ | W、H，[分离密度强收敛](../pressure/kernel.md)、[偶部算子界](../witten/even.md)、[两枚普通腿](../smoothing/ladder.md)。第一步用 (P)，末步不需要 |
 
-[高剂量穿带](../fractal/screen.md)还须退回固定磁化率剂量。最外层之外的任意已有资料都可保留。多级代换要处理各次缓冲内留下的早先报告。
+在 W、H 下，[缓冲内保留弱磁窗](../fractal/block.md)及[逐带稀释](../fractal/series.md)已给对数幂精度的屏蔽。在 W 下另有[自由环的正场压强检验](../winding/replace.md)时，[柱曲率推论](../surface/warm.md)和[两端逐层回推](../tilt/iterate.md)给固定精度逼近及 (P)。正场检验仍待证明。
