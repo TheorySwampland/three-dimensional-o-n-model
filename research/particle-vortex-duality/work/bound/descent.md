@@ -17,7 +17,7 @@ $$
       \ge c''\exp[-C''\sqrt{\log R}].
  \end{aligned}}                                                       \tag{1}
 $$
-与[原有全半径下界](../../../ising-to-o-n/work/ward/peak.md#结论)及[按历史磁和计费的下界](../../../ising-to-o-n/work/non-gaussianity/contact/sum.md)相比，这里根号中只须一次对数。估计 (1) 尚有次幂损失。若 $Y_R$ 有界，单独保留 $V_R$ 也能用。这一条只计算当前及向外半径所需的磁下降，与[向内对数对数判据](majorant.md)可择优使用。
+与[原有全半径下界](../../../ising-to-o-n/work/ward/peak.md)及[按历史磁和计费的下界](../../../ising-to-o-n/work/non-gaussianity/contact/sum.md)相比，这里根号中只须一次对数。估计 (1) 尚有次幂损失。若 $Y_R$ 有界，单独保留 $V_R$ 也能用。这一条只计算当前及向外半径所需的磁下降，与[向内对数对数判据](majorant.md)可择优使用。
 
 ## 从一枚法向键控制外面全部频率
 

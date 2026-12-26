@@ -88,6 +88,11 @@
 | I11 | [欧氏净流各方向的严格四阶与指数比较](work/insertion/fourth.md) | I10、I3–I6 或 A2、和差正性 | 任意非零均方闭线性方向，含接触。真空谱分布与欧氏律分开 |
 | B5 | [双对数平均的单键判据](work/bound/majorant.md)及[全半径次幂下界](work/bound/descent.md) | B4、S5、临界磁反射与流乘子上界 | 前者允许调温。临界全半径至少 $c\exp(-C\sqrt{\log R})$，仍有损失 |
 | M9 | [质量环带磁比与中点访问](work/mass/annulus.md)及[两类谱反例](work/mass/example.md) | M5–M6 | 同温度判据。反例为格点 Green 函数混合，未实现为 XY |
+| P5 | [单一方差与分离流二点的无限总谱重](work/match/pair.md) | B2 的逐温度转移、B4、S5 的磁见证 | 只须一个非梯度窗实际方差有界。在正下密度短尺度累积质量至少线性。分离二点匹配已要求 $e^2L\to\infty,ML=O(1)$ |
+| P6 | [一对平坦镜像与分离二点的计数](work/match/flat.md) | B4、P5 的磁计数及单键传递、联合谱锥 | 只检验一对沿平面接触且各阶平坦的窗有界，无需方差界。另用严格分离窗的匹配得到 P5 的长度限制 |
+| R7 | [径向局部制备](work/radial/packet.md)、[传递到磁词](work/radial/transport.md)与[空间截断荷](work/radial/charge.md) | R5–R6 的共形方法、I2–I7 的局域输入、磁应力四点量 | 在磁场空间作应力对易，不以已有应力板界为前提 |
+| R8 | [从磁应力识别原格流的全部分离磁词](work/radial/weak.md)与[复返列版本](work/radial/return.md) | R7、I2 或 A3、同列磁共形与 $B>0$ | $1/2<\Delta<1$，有维二初级和法向二点下界，未断言磁投影饱和 |
+| R9 | [磁双锥代数中的从属](work/radial/algebra.md) | R8、I9 | 纯磁场内压缩的流，不用双锥 Haag 对偶 |
 
 ## 交接
 
