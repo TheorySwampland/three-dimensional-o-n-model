@@ -42,7 +42,7 @@ $$
 $\mathcal B_\rho(j)\le C_* b_j$，$j=r,R$，$3/2<\rho<3$，写 $a_j=X_j/j^3,\ b_j=\sqrt{k_{2,j}},\ d_j=b_j/a_j$。则
 $$
  \boxed{\qquad
-     J_3(u)\ \gtrsim\ \gamma_{2,4R}\,b_r,\qquad
+     J_3(u)\ \gtrsim\ \gamma_{2,4R}\,a_r b_r,\qquad
      J_3(u)\le J_2(u)\le J_1(u)\lesssim b_r .
  \qquad}                                                          \tag{3}
 $$
@@ -56,12 +56,19 @@ $$
       \le \frac{2 k_{2,4R} T_2}{k_{1,4R} k_{3,4R}}
       \lesssim\frac{1}{d_r^2\gamma_{2,4R}^2}.
 $$
-由 (2) 及 $G(x-u)\asymp a_r$ 得下界。$J_1$ 的上界用[近腿估计 (1)](../../embedding/association/residence-power.md)，两端固定倍可比。$u$ 可换到任一固定比例的 $r$ 壳内，只需保持几何分离。两端若都有超一次的普通纪录，可由[双向传递 (1)](record.md#两方向的纪录传递)选共同 $\rho$。
+由 (2) 及 $G(x-u)\asymp a_r$ 得下界，实际代入是 $G(x-u)^2 d_r\gamma_{2,4R}\asymp a_r b_r\gamma_{2,4R}$。$J_1$ 的上界用[近腿估计 (1)](../../embedding/association/residence-power.md)，两端固定倍可比。$u$ 可换到任一固定比例的 $r$ 壳内，只需保持几何分离。两端若都有超一次的普通纪录，可由[双向传递 (1)](record.md#两方向的纪录传递)选共同 $\rho$。
 
-因此若能在这些两端上把 $J_2(u)$ 或 $J_3(u)$ 的上界压到 $C b_r\gamma_{2,r}$，便得到 $\gamma_{2,4R}\lesssim\gamma_{2,r}$。只在 $R/r$ 有界时，第一项可直接从分离反射得到。具体地在 $x$ 与 $\{u,y\}$ 之间取镜，以 $r$ 的小固定倍 $r_0$ 作 $x$ 与镜像的距离，取整至正整数。按[反射后再加一枚标签](../../embedding/association/harmonic-chart.md)或[分离多荷上界](../../embedding/association/harmonic-array.md)得
+因此若能在这些两端上把 $J_2(u)$ 或 $J_3(u)$ 的上界压到 $C b_r\gamma_{2,r}$，仍只得到 $a_r\gamma_{2,4R}\lesssim\gamma_{2,r}$。只在 $R/r$ 有界时，第一项可直接从分离反射得到。具体地在 $x$ 与 $\{u,y\}$ 之间取镜，以 $r$ 的小固定倍 $r_0$ 作 $x$ 与镜像的距离，取整至正整数。按[反射后再加一枚标签](../../embedding/association/harmonic-chart.md)或[分离多荷上界](../../embedding/association/harmonic-array.md)得
 $$
            J_2(u)\lesssim
           \frac{\sqrt{k_{3,r_0}\,G(r e_1)\,k_{2,r}}}{k_{2,4R}}
                 \lesssim b_r\,\gamma_{2,r_0}.
 $$
-这里常数依赖 $R/r$ 的上界。对相隔任意长的两端尚缺同样的比较，(3) 本身只使远端三荷比成为近端分离读数的下界。
+这里常数依赖 $R/r$ 的上界。对相隔任意长的两端尚缺同样的比较。
+
+要去掉 (3) 下界的 $a_r$ 损失，一个充分条件是在 $2P$ 背景中从 $x$ 到 $y$ 的[差向开迹](../../switch/background.md#定理)访问 $u$ 的概率有 $c a_r$ 下界。该概率为
+$$
+      \frac{C(3x-u-2y)C(2x+u-3y)}{k_2 k_3}
+                        = J_2(u) I_3(u).
+$$
+这会给出 $J_2(u)\gtrsim b_r\gamma_{2,4R}$。目前只从普通乘积下界得到 $c a_r^2$ 的访问概率。另见[含一枚反号腿的有限远端比较](../virial/third.md#只剩一条有背景的开迹)。
