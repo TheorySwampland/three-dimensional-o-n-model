@@ -147,6 +147,8 @@
 | B89 | [可见质量和真实质量之间的远层过渡](work/separation/staircase.md) | B86–B87、B85 的单磁球外上界 | 同 B86，层和极限底 $M<2\mu$。固定共同超滤，$n_R/R\to\infty$ 的归一层能谱极限中仅有限个单点分布，其能量从 $\mu$ 到 $M$，均有有界角片检出的一荷壳。每对相邻能量间恰一族指数倾斜过渡，两端皆有正原子。未排除过渡分布在区间内部有谱 |
 | B90 | [原格局部读数的欧氏距离指数率](work/thermal/isotropy.md)与[整数谐波和键流的角片](work/thermal/radius.md) | M1–M2、M4、M9、M34、M36、B28、XY 谱锥及反射 | 各向同性零场自由 XY，$0<b\le\beta_\chi$。有界局部读数沿六轴的交叉谱下界 $h$ 充分小且近镜距为分离距离的充分小比例时，任意方向配对至多为反射范数乘积上界乘 $C_\epsilon e^{-(1-\epsilon)h\lvert x\rvert}$。无序侧单点整数谐波的轴率恰为 $qm$，先固定 $q,b$ 送距离，再送 $qm\to0$，任意方向的欧氏率除以 $qm$ 趋一。无需柱界 |
 | B91 | [切向层和消去八次各向异性](work/separation/octave.md)及[三轴向动量的离点流检验](work/separation/sextic.md) | B8、R49、M34、H36、B79–B80、M1、XY 同面符号与谱锥 | 零场自由 XY，$0<b\le\beta_\chi$。$K$ 为完整真空净流协方差，$D_s(R)$ 为轴向 Stieltjes 因子的 $s$ 次幂积分，$x_R=2-2\cos(1/R)$。每个固定 $1\le s<4$ 有 $R^3\sup_{\lvert y\rvert_\infty\ge R,i,j}\lvert K_{ij}(y)\rvert\le C_s[D_s(R)+x_R^s]$，每阶差分多一反幂。$s=3$ 时只读同轴三个动量并消去二、四次接触，无需柱界 |
+| B92 | [三轴频率与全旋转离点极限](work/separation/third.md)及[六次加权和](work/separation/sixth.md) | B91、B8–B10、B79、B86 | 同 B91。$\sum_{\lvert y\rvert\le R}\lvert y\rvert^6\lvert K_{ij}(y)\rvert\le C R^6 d_3(R)$。若 $RD_3(R)$ 有界，沿三次加权轴谱收敛列，离点核及各固定阶重标差分有全旋转 Yukawa 表示。$Rm_{\rm ax}\to\mu>0$ 时真实流谱底恰为 $2\mu$，亦有一荷片紧性，无需柱界或磁可见性 |
+| B93 | [六次接触的角平均](work/separation/homogeneous.md)、[单实窗的三个倍率](work/separation/three-scale.md)及[两次减除的协方差](work/separation/finite-part.md) | B92、B91、M34、S4、B88、B10 | 同 B91。$RD_3(R)$ 有界等价于任一固定有旋实窗和 $s>1$ 的 $s^2V_R(h_{s^2})-(1+s^{-2})sV_R(h_s)+s^{-2}V_R(h)$ 上侧有界，亦等价于所有窗可统一扣二、四次接触后方差有界。沿轴谱列有全旋转的温和分布极限，保留质量向无穷逃逸的六次项。减后未必是随机流协方差 |
 
 ## I 多流与局域性
 
