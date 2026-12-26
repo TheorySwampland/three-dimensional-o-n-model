@@ -93,6 +93,12 @@
 | R7 | [径向局部制备](work/radial/packet.md)、[传递到磁词](work/radial/transport.md)与[空间截断荷](work/radial/charge.md) | R5–R6 的共形方法、I2–I7 的局域输入、磁应力四点量 | 在磁场空间作应力对易，不以已有应力板界为前提 |
 | R8 | [从磁应力识别原格流的全部分离磁词](work/radial/weak.md)与[复返列版本](work/radial/return.md) | R7、I2 或 A3、同列磁共形与 $B>0$ | $1/2<\Delta<1$，有维二初级和法向二点下界，未断言磁投影饱和 |
 | R9 | [磁双锥代数中的从属](work/radial/algebra.md) | R8、I9 | 纯磁场内压缩的流，不用双锥 Haag 对偶 |
+| G9 | [末层四阶误差](work/gauge/expansion.md)与[径向交换公式](work/gauge/classical.md) | G2、G6–G7 的粗面和驻点计算、GG 末层局部权输入 | 所选反项的弱电荷窗，粗格四面直径至多 $\ell^2/100$。新增的统一估计 |
+| G10 | [弱耦合的长波四阶系数](work/gauge/coefficient.md)与[全动量误差控制](work/gauge/harmonic.md) | G9、G8、P4、D3 | 固定 $\kappa,d$，$a_4/(e/(2\pi))^4\sim3e^2/(2\kappa)$。联合长波极限取 $L/(1+\ell)\to\infty$ |
+| G11 | [二流态逼近径向质量](work/gauge/radial.md) | G7、G9、D4 | $d$ 取文中更小范围，$\ell\to\infty$。逼近 $\sqrt{8\kappa}$，未证明粒子原子或谱底相等 |
+| D8 | [固定格步的局部联合极限](work/diagonal/ultraviolet.md)及[常量模长变分式](work/diagonal/variation.md) | G1 的原格定义、L2 的拓扑分解，逐层另用 D6 | $e_f,\rho_f\to0$，裸反项比收敛及体积条件。只读固定格步 |
+| L11 | [压强导数识别余项](work/lattice/pressure.md)及[整体角窗与任意铁磁改动](work/lattice/spin.md) | L5、L7 | 识别依赖热力学导数和参数量词。角窗结论可越过端点作局部升温或降温 |
+| L12 | [增盒实现与原 GG 余项的整份联合律](work/lattice/box.md) | L1–L2、L5、L11 的钉角比较、临界一访幂降 | 仅在扩大的有限盒内改面权，外用原 Maxwell。无须 L8，余项用同列原模型的真空，含裸单极 |
 
 ## 交接
 
