@@ -12,7 +12,7 @@ $$
         \delta&=\eta^2+\sqrt{4-\eta^2+\eta^4}-2 .
  \end{aligned}}                                                     \tag{1}
 $$
-[磁二点严格幂](../../large-charge/magneticpower.md)已给某个这样的 $\eta$，无需全格距极限。小 $\eta$ 时 $\delta=3\eta^2/4+O(\eta^4)$。本页用[带正场的平面流](stiffness.md)并让一臂估计反复利用当前曲率的幂次，改进[一次传递](../intersect/stiff.md)。$\delta$ 仍小于一，尚未给柱曲率的有界性。
+[磁二点严格幂](../../large-charge/magneticpower.md)已给某个这样的 $\eta$，无需全格距极限。小 $\eta$ 时 $\delta=3\eta^2/4+O(\eta^4)$。这是[带场轴和](stiffness.md)配合一臂的直接推论，强于[总谱差法的一次传递](../intersect/stiff.md)。只用普通二点时，[正场行和](../arm/stiffness.md#由行和返回柱体)的 $3\eta^2/(4-\eta)$ 更强。以下保留一臂中可单独改进的指数。$\delta$ 仍小于一，尚未给柱曲率的有界性。
 
 ## 统一参数
 
@@ -61,3 +61,19 @@ $$
                  M(h)\le C h^b,\qquad
                  \rho(h)\le C h^{pb}\qquad (0<h\le1).
 $$
+
+## 同时保留相邻二荷
+
+若另有 $U_h=\langle\cos(\theta_0+\theta_{e_0})\rangle_h\le C M(h)^\kappa$，取 $2\le\kappa<(1+\eta)/\eta$，可将 (3) 替为
+$$
+ p'=\frac{\kappa\eta}{1+\eta},\qquad
+ d_*(x)=\min\left(p'b(x),\frac{\eta(1+b(x))}{2+\eta}\right),\qquad
+     \delta=\frac{3d_*(\delta)}{2-d_*(\delta)}.                       \tag{5}
+$$
+采用[放开镜面约束 (6)](../arm/orientation.md#在临界谱中的改进)的
+$\rho\le C(M^{p'}+(hM)^{\eta/(2+\eta)})$ 即可。确实按上节的择距，
+$$
+     M(h)\le C B^{\theta(1-b)+b/2} R^{-(3+\delta)b/2},
+             \qquad h=B^{1/2}R^{-(3+\delta)/2}.
+$$
+在 $\rho$ 的两项中，$B$ 的幂分别至多 $p'/2$ 及 $\eta/(2+\eta)$。$R$ 的幂都至多 $-(3+\delta)d_*(\delta)/2=-\delta$，故 (4) 的第一步仍给 $B\le C$。方程右端是两个递增凹函数的最小值且在一处小于一，故解唯一。若只要求最强幂上界，可将该值与[只取行和的二荷界](../arm/orientation.md#在临界谱中的改进)取大。两种递推可在同一 $\eta,\kappa$ 下比较，前者允许随一臂折扣变强。
