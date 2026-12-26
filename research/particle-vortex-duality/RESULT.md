@@ -1151,6 +1151,8 @@
 | L165 | [消角区旋度平方的涨落](work/uniform/variance.md)及[积分小角后的整窗律](work/uniform/projected.md) | L163、L162、L154、L2、L147–L148、G8 | 同 L163，$\lambda\ge a_0/R$、$v/(R(\log R)^{3/4})\to\infty$，不作实倾斜。先送周期，$Q_{CR}$ 内舍入磁通或原整数表与冻结流的带荷真空归一测度，在普通磁窗权下的全变差和至多 $C_j(L^{3/2}/(v^2\sqrt M)+1/(Mv))+R^{-D}$，$L=\lceil AM^{-1}\log(2+R)\rceil$，按 $D$ 取足够大 $A$。真空可去第二项 |
 | L166 | [真实法向磁通的总荷测试](work/lattice/sumcharge.md)及[类空补调整的精确真空代价](work/lattice/causalcharge.md) | P35、G22、M64 | 任意实质量单侧，固定时间窗时存在覆盖空间、真空噪声趋零的张量窗当且仅当 $\int_0^1 dr/(rD(r))=\infty$，$D(r)=\int(M^2+r^2)^{-1/2}d\rho(M)$。若允许在半径 $R$ 双锥的类空补任意调整法向测试，真空平方范数下确界为 $2c_e^2wR$，$w$ 为 Maxwell 留数。$w=0$ 时可令总荷算子强预解收敛，酉群局部一致强收敛 |
 | L167 | [单极平台与整数磁荷表示等价](work/lattice/invariant.md) | P35、P34 的中性等式、P16、P32、M65、M63、L166 | 单侧 GG，假设局部换荷和所列中性等式。以 $\mathcal P=\{d:\lim_{r\to\infty}S_d(r)>0\}$ 记单极平台子群。已构造的点词扇区对中性网的表示不可约，$\pi_b\simeq\pi_c$ 当且仅当 $b-c\in\mathcal P$，等价时可同时交织平移。总荷相位属于全局中性代数当且仅当该特征标在 $\mathcal P$ 上平凡，未分类一般扇区 |
+| L168 | [弱四次势下的径向块指数矩](work/uniform/radial.md)及[消角后的整窗比较](work/uniform/weak.md) | L149、L142、L165 | 普通规则格 $v,\lambda v^2$ 足够大，任意站集 $S$ 上真空及真空归一带荷积分有 $[q;\exp(a\lambda\sum_{i\in S}(r_i^2-v^2)^2)]\le e^{C\lvert S\rvert}$。同 L165 的其余参数及半径条件，只取 $\lambda v^2\ge L_0$ 即保留整盒舍入流的普通磁窗加权总变差估计，无需 $\lambda\ge a_0/R$ |
+| L169 | [和差正核的实阶矩控制](work/uniform/moment.md)、[带荷整数窗的温度总变差](work/uniform/window.md)及[单个冻结温度下的复源传递](work/uniform/source.md) | L147、L149、L163–L165、L1、M98 | 和差正核给上下端任意正实阶绝对矩比较。冻结 Villain 在 $RM$ 正紧段，固定阶磁窗加权的整盒总变差随 $0\le c'-c\le aM^2$ 至多增加 $C_j(c'-c)M^{-2}$。真实模型取 $c=b-\delta$，$\delta$ 为指定 $v^{-2}$ 量级，$v/R\to\infty$、$\lambda v^2\ge L_0$。若目标冻结端 $b$ 有所列双倍实源的至多 $4j$ 腿矩界，则实源、复源的加权误差分别为 $O((R/v)^2),O(R/v)$ |
 
 ## P 两侧比较
 
