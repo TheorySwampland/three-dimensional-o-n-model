@@ -1379,6 +1379,9 @@
 | U78 | [格点阵列实现指定荷测度](work/localcost/placement.md)及[奇异荷表共用确定自能](work/localcost/common.md) | U73、U77、U48、U64、U61、U60、U43、U58 | 同 U77。有四次根 Dini 小量的紧支中性实测度可由两侧同一组单位荷实现，最小宏观间距至少 $c k^{-1/2}$。绝对 Newton 能有限时只需逐点定标。任意紧支中性实测度可先以适当慢趋零的共同长度磨光，固定 $T$ 先送内层，后送 $T$。两边逐点定标的实压强绝对差趋零，减去同一确定自能后有共同相对费用，允许原子 |
 | U79 | [二次正则变化的两份横向流](work/dilution/logarithm.md) | U72、U74 的双端读数 | 同 U72，假设 $F$ 严格正且在零点正则变化指数为二，谱边积分发散。选 $t^2F(r(t)^{-2})\to a>0$、$tr'(t)/r(t)\to1/2$，$L_D=\int_1^D r(t)^2t^{-2}\,dt$。先送 $N,L$ 再送 $D$，按两端各自的轴向及横向变换，扣首项后速度 $L^3 L_D$ 的好率为两份 $\int(h\lvert u\rvert^2/(2\rho)+a\rho^2)$ 之和。各片 $\rho$ 为平面概率密度且 $\operatorname{div}_z(u-z\rho/2)=0$，保留双份实窗倾斜 |
 | U80 | [原格余弦 XY 的三向恒源与开盒](work/determinant/xy.md) | L1、I90、G84、XY 累积量、自旋刚度及体荷能量 | 三维最近邻余弦 XY，任意固定 $0<\beta<\infty$。开盒只查内点散度与全周期的三向恒源压强同极限，在实紧集上一致收敛。若最大磁化严格正，增压 $G(h)\ge\rho_\beta\lvert h\rvert^2/2$ 且在零点二阶取等。共轭 $A$ 处处可微，$\operatorname{Lip}(\nabla A)\le1/\rho_\beta$ |
+| U81 | [三维整数流的宏观拼接](work/determinant/weave.md)与[固定格距 XY 的带号磁表](work/determinant/flow.md) | U80、U36、S34、L1、I90、U19、P24 | 固定格距一及任意固定 $0<\beta<\infty$ 的零场全格自由余弦 XY。整数点表中性、共同宏观紧支、总变差 $O(L^2)$，位置除以 $L$、荷除以 $L^2$ 后弱趋于 $\rho$。真实净流在速度 $L^3$ 的强缓增分布未归一好率为散度 $\rho$ 下的 $\int A(v)$，保留实 Schwartz 倾斜，无需最小点距或荷量逐点上界 |
+| U82 | [有序单荷的远处场](work/determinant/radial.md)及[多点的远距离费用](work/determinant/goldstone.md) | U80–U81、U34、G132、U21 | 同 U81 且最大磁化为正，$\sigma=\rho_\beta$。单荷费用 $\psi_\beta(b)=\lvert b\rvert^{3/2}\psi_\beta(1)$。真实中性固定有限点表 $n_i/L^2\to b_i\ne0$、$x_i/(LT)\to z_i$ 互离，先送 $L$ 再送 $T$。扣单点费用后速度 $L^3/T$ 的好率为 $P_\rho/\sigma+\lVert v-U\rVert_2^2/(2\sigma)$，$U$ 为总 Coulomb 场、$P_\rho$ 为点对交叉能，$v-U$ 无散。未假设原格密度全旋转 |
+| U83 | [合并端球的有序外部费用](work/determinant/wire.md) | U81、U63、I90、U80、XY 有序态 | 同 U82，将互离的半径 $R$ 格球或各自含球的互离连通集内角逐组认同，角值自由。固定各有限集合后作自由耗尽。端团总荷 $q_i$ 中性，分子分母同样合并，则配分比下极限至少 $\exp[-K_\beta(\sum_i\lvert q_i\rvert/2)^2/R]$，$R$ 充分大，常数与球数、距离和荷量无关 |
 
 ## 交接
 
