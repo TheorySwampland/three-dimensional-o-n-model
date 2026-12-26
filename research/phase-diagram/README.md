@@ -9,7 +9,7 @@
 
 **临界零场二荷与真实邻温。** [两枚外腿](work/fieldpower/outer.md)和[场与温度的应用](work/fieldpower/thermal.md)给全分量的磁化下界改进因子及二至四分量真实磁化率倒数的连续模。因子只用 $\beta_*$ 的二荷比。[真实倒数界](work/pressure/envelope.md)把该因子在磁化下界中的次数提到一。$N\ge3$ 时还可用[任意盒连续模](work/pressure/modulus.md)，所需观测尺度由真实磁化定标。若该比可任意小，$M(h)/h^{5/11}$ 趋于无穷。若仅在一列场上同阶，[邻温零场盒和](work/fieldpower/single.md)在全部 $N\ge3$ 也至多损失四次对数。保留原表时，[留盒步数](work/percolation/envelope.md)及[轴向质量](work/percolation/time.md)另给全分量的弱侧界。
 
-**只读外壳。** [盒外概率核](work/response/channel.md)把小场下的整盒律恢复到任意逆幂的全变差误差，零场对任意 Gibbs 态精确。可把长短键的温度积分检验放到四处薄壳，计算同一个与场无关的有界函数。[读出未知参数](work/response/parameter.md)后可让函数也不依赖温度，允许任意外自旋，恢复半径为 $R^a$，$a<1/3$。[有限周期检验](work/response/finite.md)只需计算同一张有限图的增压、磁化及壳上读数。
+**只读外壳。** [盒外概率核](work/response/channel.md)把小场下的整盒律恢复到任意逆幂的全变差误差，零场对任意 Gibbs 态精确。可把长短键的温度积分检验放到四处薄壳，计算同一个与场无关的有界函数。[读出未知参数](work/response/parameter.md)后可让函数也不依赖温度，允许任意外自旋，恢复半径为 $R^a$，$a<1/3$。[有限周期检验](work/response/finite.md)只需计算同一张有限图的增压、磁化及壳上读数。[分情况选周期](work/response/alternative.md)可让温度积分完全不带权。
 
 **真实短键。** [同增压检验](work/response/contour.md)给阈值差和有限有序右端下的有号温度积分下界，可只用有限零场条带做预测。[每个距离一次盒边界预测](work/response/sphere.md)还可以在全格用零场立方盒的中心均值，略去半径 $\sqrt r$ 内的自旋。 以中心层和[两臂的稀疏记录](work/response/predict.md)预测零场自旋，在每个倍距段统一控制熵误差。若阈值分离，在离 $\beta_*$ 至多 $C h^{2/33}$ 的右侧有[所有这些规则共同的大响应](work/response/partition.md)。
 
