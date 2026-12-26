@@ -87,3 +87,7 @@
 ## 终图的活动方向
 
 * [条件信息与候选空间](geometry.md)允许在[有场铁磁终图](../marked/line.md)的全部补充记录后选方向。对给定真样本所需噪声信息为 $o(t)$ 的方向，剂量 $t$ 的真实磁报告已压低投影的条件方差。W 下用[整盒轨道](../isolation/trajectory.md)及[逐点预测](../concentration/dyadic.md)得到两份独立终图响应的重合平方为 $O(t^{q/(3-q)-1})$。仍缺[贴面贯穿](../marked/relay.md)的低信息方向。
+
+## 有限符号预测
+
+* [真场给定后的次数](walsh.md)用条件独立位的正交展开估计[平均删位](../isolation/erase.md)与[补偿范数](../witten/compensate.md)所需的一枚预测方向。[极点五次闭源](../isolation/symbol.md)的高次尾按映射的 Hilbert–Schmidt 范数任意次衰减，可以先确定性地选留 $O(N^{-\eta})$ 比例的有效位置，$\eta<5/16$。重复删位后的次数未控。
