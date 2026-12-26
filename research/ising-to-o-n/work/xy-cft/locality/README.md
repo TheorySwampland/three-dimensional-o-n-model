@@ -16,3 +16,10 @@
 * 对上述二点的非高斯尺度协变场，[三次预测](cubic.md)严格改善单枚离面腿的最优线性预测。[任意可积扰动下恢复](recovery.md)使磁迹的加性梯度任意小。
 * 再加[奇磁离散伸缩展开](../separated/spectrum.md)，[三次读数](fraction.md)截获光滑窗法向增量的正比例方差，[递归恢复](hierarchy.md)使误差和梯度均有幂次衰减。目前幂次只在连续极限内取得。
 * 标准柱曲率有界时，[单层](slice.md)到有隙整半空间有真实边缘的平方可积密度。[三处稀有读数](triple.md)控制三维球到远半空间的本质范数，尚未得到固定正距时的紧性。[周期小片](period.md)给小环面极限中的解析性和法向增量矩。
+
+## 原格整层与高斯接缝
+
+* [无限辅助层](gaussian.md)给任意 $N$ 的两侧条件独立。$W=u X+v Y+G$、$uv=\beta$、$X,Y$ 为相邻整层。按 $\log u$ 积分的条件预测梯度由真实一步能量控制。此处的缝有全套原格读数。
+* [切向标签](label.md)、[原格反集中](atom.md)给真实有隙预测的取值复杂度下界。再加标准柱曲率有界，[单层带噪](dimension.md)达到一步均方精度至少要正幂个任意实线性方向，[两层](compression.md)至少要 $c\log L/\log\log L$ 个。未限制任意慢趋零的逼近。
+* [有号小簇](signed.md)用[平面低频局部化](frequency.md)和[各盒独立反号](sign.md)，接[协方差椭球](ellipsoid.md)及[可变阶矩](moment.md)。[共同噪声](aperture.md)与[留域权](weighted.md)可[冻结低频](coherent.md)。剩余高频峰用[两层读数的高斯替换](replacement.md)，基于[有留白的分部积分](steinline.md)和[行对集中](stripmoment.md)。
+* [真实乘积比较](product.md)也见[平行全格试验](../screen/parallel.md)。[任意扭角](orbit.md)适用于有荷读数。[有限阶噪声逆向比较](reverse.md)及[一般单层的障碍](obstruction.md)与[二次读数](low.md)、[齐次型](rank.md)、[互离一维窗](axis.md)分别处理较小子类。
