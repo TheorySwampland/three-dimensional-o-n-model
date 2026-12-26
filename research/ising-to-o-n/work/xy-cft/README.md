@@ -12,34 +12,33 @@
 
 **同一列的磁场。** 在一批正下密度的二进指标上，[联合重构](companion.md)同时取得非高斯磁场、真二荷和固定半周偶局部读数，普通二点局部强 $L^2$ 收敛，普通盒和对全部较小半径的相对增长幂严格超过三半。还可取双向复返。按该文的历史界，[真二荷由磁场律唯一决定](drift/intrinsic.md)，不须复返。这里仍可能有不同的磁场律。固定普通桥切口的[停后小集估计](arm/sparse.md)只用超一次普通历史。
 
-**从单盒接到应力。** 给定 W 和[标准柱曲率界 H](../os/vector/twist.md)，[首次磁矩损失](twoleg/clock.md)给出正场检验 U，进而有[单盒磁恢复 (P)](tilt/iterate.md)、[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。此时共形只缺一枚迹二点为零。若成立，自动有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
+**从 W 接到应力。** 给定 W，[小盒命中](twoleg/grid.md)与[柱纪录排除](comparison/entry.md)给出[标准柱曲率界 H](../os/vector/twist.md)，再推得正场检验 U，进而有[单盒磁恢复 (P)](tilt/iterate.md)、[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。此时共形只缺一枚迹二点为零。若成立，自动有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
 
 ## 从原格比较接两项目标
 
-**全列选择。** [可和的原格角费用](secant/sector.md)把平均割线缺额归到方环闭口。[一枚复热准备](fixed/quarter.md)将平静场的二点单调量和高阶取等合为一次投影检验。[全部有限盒坐标](relative/metric.md)允许只在实际访问中寻找有限维漂移。这些步骤可以在 W 之前使用。平静条件、投影上界、同场端点和相对漂移仍缺。
+**全列选择。** [条带分割](modular/partition.md)和[异侧薄带](selection/same.md)各有一个条件信息方向需要修复。[一枚复热准备](fixed/quarter.md)将平静场的二点单调量和高阶取等合为一次投影检验。[全部有限盒坐标](relative/metric.md)允许只在实际访问中寻找有限维漂移。这些步骤可以在 W 之前使用。平静条件、投影上界、同场端点和相对漂移仍缺。
 
-**从 W 推共形。** 一条路线不需柱曲率和正场比较。只要在[一片非空光面形状](weakform/return.md)上取得一次项和常数项的单侧交换子界，就能由[正振子的局部零能方程](copy/harmonic.md)和[单磁点的谱底](copy/oscillator.md)给出共形。另一条路线用单盒恢复和真角分隔。其上游已有[齐次纵场的一荷及二荷单位](surplus/selection.md)，还要控制硬壳之间的实际贯穿。
+**从 W 推共形。** 一条路线不需柱曲率和正场比较。只要在[一片非空光面形状](weakform/return.md)上取得一次项和常数项的单侧交换子界，就能由[正振子的局部零能方程](copy/harmonic.md)和[单磁点的谱底](copy/oscillator.md)给出共形。另一条路线用单盒恢复和真角分隔。由下文的柱曲率与正场比较，这条路线的上游只需 W。
 
 [比较及依赖 X1–X110](result.md#磁场唯一性与共形性的原格比较)、[普通桥与正场 X111–X119](result.md#普通桥的命中与正场检验)和[真实报告 X120–X125](result.md#从同一份报告到共形响应)把已取得的估计与条件检验分开。
 
-**给定 W 后，H 与 U 等价。** [首次磁矩损失](twoleg/clock.md)在 W、H 下排除了单根比较的无界纪录。由[单根检验](screening/single.md)、[逐层加场](screening/layer.md)及[正场推柱曲率](surface/warm.md)，得到
+**W 后的正场比较。** [齐次场的一荷与二荷磁化](surplus/selection.md)和[到全部正场的命中上界](twoleg/grid.md)都只用 W。若柱曲率有无界纪录 $T=J^3$，在半径 $R$ 的硬环中取 $s=\lfloor R/J^{1+\epsilon}\rfloor$，$0<\epsilon<1/2$。到场路在中间带的[总命中上界](comparison/entry.md)与每条贯穿至少走过 $cR/s$ 座小盒矛盾。于是有
 $$
-   \mathrm H\quad\Longleftrightarrow\quad\mathrm U,\qquad
-   \mathrm H\quad\Longrightarrow\quad\sup_r\Lambda_L(r)<\infty .
+   \mathrm W\quad\Longrightarrow\quad
+   \mathrm H,\quad \mathrm U,\quad
+   \sup_r\Lambda_L(r)<\infty,\quad\text{单盒恢复 (P)} .
 $$
-$\Lambda_L(r)$ 比较普通桥命中半径 $r$ 的质量和十倍盒内按二荷单位归一的平均停留时间。这里已允许完整邻域以外任意删弱。关键是对许多首入层改接到同一体窗，第一次磁矩损失达到门槛后，所有已选的窗沿一维排列，二点行和可以求和。见[依赖与推论](result.md#首次磁矩损失与正场比较)。这些结论待复核，W 推 H 仍开。
+$\Lambda_L(r)$ 比较普通桥的命中质量和十倍盒内按二荷单位归一的平均停留时间。[逐层加场](screening/layer.md)与[单根检验](screening/single.md)还给出横向质量及硬壳比较。见[完整依赖](result.md#从磁场全列收敛到正场比较)。这条条件证明待复核。
 
 [Ising 的条件共形证明](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)从一条伸缩协变子列和分离磁矩表示出发。[两种步向的局部替换](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/ObservationBoundReduction.lean#L26)用到[带上费用的负幂](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Lattice/ExternalField/BandPower.lean#L28)。XY 的对应目标是在实际观测后控制远处对局部预测的影响。这里的 W 比给一条伸缩子列强。在同一有限图上把任意钉扎下的横向协方差与无场二点逐一比较，XY 有[反例](../ising-ii/background.md)，下列两种做法分别使用磁窗的镜奇估计和原格真角的条件分隔。
 
-**怎样继续证 H。** 在 W 下，可在[同一张自由环](column/clock.md)上控制未归一短路质量，或在两端全钉正的平板上证明[中面平均贯穿时间下界](column/middle.md)。另可只验[保留正场的单根比较](column/annulus.md)。柱曲率无界纪录已给出[小损伤余图](column/blemish.md)和[单侧首入孔](column/front.md)的必要性质，尚未排除。
-
 * **局部反射与求和。** 在 W 下，[偏移镜面的单色估计](fold/offset.md)给 $s^{2\Delta+1-\epsilon}$ 镜奇增益，允许小端有任意固定强度，外侧双色测试覆盖小端。[分区单色的求和](gradient/color.md)把共形性归到两种确定次序下的[双根条件](gradient/ward.md)。不需柱曲率和单盒恢复。实际前缀上的充分高幂衰减尚未证明。
 * **从真角到磁观测。** W、H 经 U 得[格距无关的精度与单盒恢复 (P)](tilt/iterate.md)及[多段分隔](transmission/ramp.md)。在后一结论中，预先给定的长方体真角和各点带噪读数都可贯穿两端，独立微调各段强度后，平均条件互信息小于强度的任意指定负幂。
-* **从分隔到共形。** [独立参数](isolation/mark.md)可用于[三扇区证明](isolation/sector.md)。W、U 下，[有限自由盒](transmission/finite.md)给同一真样本上不同半径互离盒的误差乘积。[平稳精度表](paths/height.md)给[整区增读得分的局部化](paths/increment.md)及[恒定表上的 Fisher 信息体积上界](gradient/uniform.md)。还须控制[局部试验门槛](isolation/full.md)随胞宽的变化，或消去[第一轮得分](gradient/latent.md)。原格正场检验也还没有从 W 推出。
+* **从分隔到共形。** [独立参数](isolation/mark.md)可用于[三扇区证明](isolation/sector.md)。W、U 下，[有限自由盒](transmission/finite.md)给同一真样本上不同半径互离盒的误差乘积。[平稳精度表](paths/height.md)给[整区增读得分的局部化](paths/increment.md)及[恒定表上的 Fisher 信息体积上界](gradient/uniform.md)。还须控制[局部试验门槛](isolation/full.md)随胞宽的变化，或消去[第一轮得分](gradient/latent.md)。
 * **单点检验。** 若一条磁子列有无接触纯幂二点，$1/2<\Delta<1$，只需证明[一枚正欧氏时间点的两次实投影上界](coboundary/heat.md)即可得到这条子列的共形性。尚缺该上界。
 
-* **从 W 推共形。** [严格维数和碰撞](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Collision/Result.lean#L18)已从 W 给出伸缩律及 $1/2<\Delta<3/4$。沿 [Ising 的条件证明](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)，先在一层内用[命中转体积](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/Erasure/Contact.lean#L38)和噪声平均取得[严格负幂](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/ExternalField/BandPower.lean#L28)，再逐层放大，才能把特殊共形响应局域化。XY 尚缺相应的屏蔽估计。[有号背景](../ising-ii/background.md)阻止直接套用逐背景比较。另有 [H 下的镜奇估计](smoothing/visible.md)、[单盒方向试验](entropy/compass.md)和[自然半径内的后验预测](witten/reveal.md)。H 也仍待证明。
-* **屏蔽的原格输入。** W 加全正边界单臂上界给[两个格距的条件似然正负矩](witten/mesh.md)和[小盒擦场](witten/erase.md)。在 W 下，[两方向弱报告](tilt/shell.md)已能在一片中将真实磁腿响应按严格比例压低。若单盒恢复 (P) 失败，[典型半径处的两枚端位](tilt/step.md)会保留正的条件协方差，而任何固定精度的新增壳报告都只需付壳宽量级的信息。这里尚缺连接两端相关与局部磁响应的比较。[给定两色开闭](erasure/belt.md)后的穿带阈值没有去掉开闭记录。
+* **从 W 推共形。** [严格维数和碰撞](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Collision/Result.lean#L18)已从 W 给出伸缩律及 $1/2<\Delta<3/4$。沿 [Ising 的条件证明](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)，先在一层内用[命中转体积](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/Erasure/Contact.lean#L38)和噪声平均取得[严格负幂](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/ExternalField/BandPower.lean#L28)，再逐层放大，才能把特殊共形响应局域化。XY 尚缺相应的屏蔽估计。[有号背景](../ising-ii/background.md)阻止直接套用逐背景比较。另有 [H 下的镜奇估计](smoothing/visible.md)、[单盒方向试验](entropy/compass.md)和[自然半径内的后验预测](witten/reveal.md)。
+* **屏蔽的原格输入。** 给定 W，[全正边界单臂](crown.md)及[两个格距的条件似然正负矩](witten/mesh.md)可直接使用。仍须区分一次给定真角的几何分隔和多时刻分别补全报告的联合估计。
 * **伸缩律的用途。** W 和 H 下可把[任意有界中圈插入](replica/space.md)放入同一个可见空间。用[两圈专门选择的磁报告](replica/filter.md)，每种输出都能将预选的有限谱压成秩一，给任意预定幂的内外条件总变差。此处各圈之间必须留空，尚未取得平坦观测表上的同类结论。
 * **转动与反演。** [任意固定阶的复旋转拼接](coboundary/vertical.md)在每个格长给出盒单位下分离磁矩的幂次旋转误差，无需 W。[远腿的球谐](atlas/sphere.md)用它将实际反演响应压到球平均与一次球谐。
 
