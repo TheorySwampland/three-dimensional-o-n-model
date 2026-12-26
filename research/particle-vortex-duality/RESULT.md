@@ -320,6 +320,8 @@
 | H54 | [高荷最低态上的超额能量尾](work/shell/excitation.md)及[谱底上方的初级计数](work/shell/rank.md) | H53、H10、H12、H43、H48、XY 荷凸性及磁预测 | 同 H53，$J=1+\lvert j\rvert$。半径 $s\le c/\sqrt J$ 的固定长度磁窗词按球冠单位作用于 $\Omega_j$，扣去基态能和支撑斜率的能量高于 $T\ge1/s$ 部分的范数平方至多 $C_k(Ts)^{2\Delta-2}$。纯磁空间荷 $j$ 在 $[L_j,L_j+T]$ 的初级维数 $P_j(T)\ge c_d T^d$，每个固定 $d>0$ 取 $T\ge C_d\sqrt J$ |
 | H55 | [二值标签与局部幺正操作的秩](work/shell/letter.md)及[高荷底端的熵下界](work/shell/binary.md) | H53–H54 | 同 H54，$C\sqrt J\le T\le J^{3/2}$ 时 $\log P_j(T)\ge c(T/\sqrt J)\log(eJ^{3/2}/T)$，$T\ge\max(C\sqrt J,J^{3/2})$ 时至少为 $cT^{2/3}$，去掉转动重数后仍成立 |
 | H56 | [相邻基态跃迁的总平方下界](work/shell/slope.md)及[高荷球态在自然尺度的磁核](work/shell/tangent.md) | H53–H54、S15、S24、XY 带荷预测 | 同 H54。固定 $1\le A<B$，相邻荷基态的一磁跃迁有 $\sum_{Ak<i\le Bk}f_i^2\gtrsim_{A,B}k^\Delta$。$j\to+\infty$、$r\sqrt j\to a<\infty$，在球面放大并扣基态能及相邻荷能差后，有序磁核沿共同子列收敛，含部分等时，得时间反射正且二点非零的平移不变核。$a=0$ 时等时矩为临界真空平面迹矩，未得非等时唯一性 |
+| H57 | [高荷上方宽二能窗的指定自旋重数](work/shell/slice.md) | H55、H53、H12、XY 径向生成元 | 同 H55，$J=1+\lvert j\rvert$。$C\sqrt J\le T\le J^{3/2}$、整数 $0\le l\le T/2$，能量在 $[L_j+T,L_j+T+2)$ 且空间自旋为 $l$ 的表示重数满足 $\log m_{j,l}(T)\ge c(T/\sqrt J)\log(eJ^{3/2}/T)$。可来自彼此正交的不同初级表示，窄窗计数包括后裔 |
+| H58 | [高荷背景的混合轻荷与同号跃迁](work/shell/mixed.md) | H44、H53、H56、H43、H52、XY 换表恒等式 | 同 H44、H53，$R=1+L_j$，固定正整数表 $q_i$、$q=\sum_i q_i$、$\sigma=\sum_i L_{q_i}$。每个 $\eta>0$ 有 $B_{j,q}\ge c_\eta R^{-q(q-1)(1-2\Delta/3)-\eta}\prod_{a=0}^{q-1}f_{j-a}$。单位球上固定正距的轻荷点表在 $j-q$ 与 $j$ 基态间的混合核至少为 $c_\eta B_{j,q}R^{-\sigma+q\Delta/3-\eta}$ |
 
 ## M 质量与阈值
 
