@@ -906,6 +906,7 @@
 | G240 | [换扇区且保留磁通观测的能动量代价](work/gauge/recoil.md)及[固定楔内的荷质量距离](work/gauge/detector.md) | P34–P35、M63、L114、P32、L167、G122 | 齐次 GG 可微点或单侧，采用中性等式、楔对偶、强交换及局部换荷。以荷 $c$ 态保持荷 $b$ 单位向量 $\psi$ 在增长楔中的每个固定磁通观测，能动量概率的所有弱概率极限恰为 $\mu_\psi$ 与支在荷 $c-b$ 闭谱的任意概率的卷积。固定楔非零正收缩两侧各取传播时间 $\tau>0$，$b,c$ 范数比的上确界为 $e^{2\tau m_{b-c}}$ |
 | G241 | [方涡反射阵列](work/failure/fold.md)、[带空隙的真空磁窗](work/failure/gap.md)及[单窗的面积阶能带](work/failure/record.md) | L93、G124、I40、D3、L2、G139、G114 | 固定质量的单侧 GG，任一固定实光滑紧支磁窗的 $M_R$ 有界。若 $\limsup_{h\downarrow0}g(h)/h^3=\infty$，可固定单位胞模板 $\chi$ 和空带参数，使 $R,j\to\infty,s\downarrow0$ 的某列上，$D=2^{j/3}$、$v=s\chi e_1$，有 $(j+1)^2D^{-3}\log(1+\lVert\mathbf1_{K_R\le CD^2(j+1)^2}\psi_{R,j}\rVert^2)\to\infty$。前一步及其无空带镜像成双的每胞对数矩均至多一，未证所需能带上界 |
 | G242 | [固定中性探针的多处阈值](work/gauge/coincidence.md)与[接近谱底的局部换荷](work/gauge/preparation.md) | G240、P29、P32–P33、P35、G122 | 同 G240。对每个 $b\ne0,\delta>0,0<\eta<1$，有同一中性正收缩。每个固定 $k$ 的远隔复制在总荷 $c$ 及单次总能量截止下，令 $L=km_b+m_{c-kb}$，低于 $L-k\delta$ 的联合范数平方趋零，截到 $L+k\delta$ 下极限至少 $(1-\eta)^k$，对 $c$ 一致。放宽双锥直径可局部制备荷 $b$，真空成功率至少 $1-\eta$，任意有限平均能量正规态的平均增量与 $m_b$ 乘成功概率相差至多 $\eta$ |
+| G243 | [平均一荷的局部制备与荷方差](work/gauge/variance.md) | G242、G122、M63 | 同 G242，双锥大小不限，局域操作有有限个确定整数荷的 Kraus 元，真空输出总荷 $Q$ 满足 $E Q=1$。任一 $\lambda\ge0$，平均能量加 $\lambda\operatorname{Var}Q$ 的下确界为 $\inf_{n\ge1}(m_n/n+\lambda(n-1))$。零惩罚得平台半宽，若限定方差小于一的固定上界，则零费用等价于单位荷零隙 |
 
 ## D 反项与连续极限
 
@@ -1019,6 +1020,7 @@
 | D106 | [有限细化比下物质流矩和联络分解](work/diagonal/refine.md) | D102、D11、G48、L72、L48、G40、G44、D13、G58 | 原 GG 每层先热力学，允许逐站任意非负质量平方增量，亦可用无质量自由复标量整数流。$\epsilon\le a_h\le r\le r_0$，联络满足至三阶的尺度差分和衰减界，则真实整数物质流对整窗及扣去 Maxwell 粗提升后余窗的固定 $L^p$ 范数分别至多 $C_p M,C_p M a_h/r$，对细化比一致 |
 | D107 | [同列热场与物质流](work/diagonal/localtime.md) | D106、D102、G48、L127、G5、G44、L42、G58、G64 | 同 D106，$r,\epsilon/r\downarrow0$ 任意联动，质量平方增量 $r^{-2}v_N$，$0\le v_N\le M$、$v_N\to v$ 于 $L^1_{\rm loc}$。有限组有界紧支热窗及 Schwartz 联络的热场和整数物质流联合律、全部固定阶矩趋于同一强度 $e^{-O_v/2}d\Lambda$ 的布朗回路补偿 Poisson 积分及确定热位移。允许保持非负的紧支变号质量改权，未联合真实面磁通 |
 | D108 | [移动小盒的面守卫与硬边值](work/diagonal/pivot.md) | L134、L2、L127、G44、L80 | 同 D107 的尺度次序，物理质量平方增量在半径 $10Rr$ 内为零、盒外任意非负。L134 的紧支跳跃角有 $\limsup\lvert\log H_\nu(A)+\mathcal D(A)\rvert\le CR^{-1/2}$。同一增量、切口、相合附势及相同极限点表时两份余项差趋零，允许任意相对合并速度和反号消去 |
+| D109 | [涡线角、热场和整数物质流同列极限](work/diagonal/triple.md) | D107–D108、L126、L135、L45、G76、D106、D11、L127、D102、G27、G59、G58 | 同 D107，任意正方偶周期热力学聚点。$1\le\lvert d\rvert\le8$ 的涡线角测试场与热场、物质流的联合律及全部固定阶混合矩由同一加权 Poisson 回路和共同均匀角给出。涡线角完整扣除 Maxwell 因子，未及任意离散点列的相对误差 |
 
 ## L 格点对偶
 
