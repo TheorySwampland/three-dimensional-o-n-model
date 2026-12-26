@@ -176,6 +176,11 @@
 | H7 | [固定荷的径向态数和大荷配分](work/shell/entropy.md) | H6、薄环外幂上界 | 同一共形子列，所述好尺度比例。荷数不超过小常数乘能量的三分之二次幂时的上下界 |
 | I17 | [正磁源 Sobolev 界](work/insertion/source-norm.md)与[混合词法向高频](work/insertion/normal.md) | I15–I16 | 单周期波形，法向消失另要无二次接触、磁单位界与等时无质量 |
 | R17 | [热磁向量和剩余总谱重](work/radial/lift.md) | R15、R16 的磁包方法 | 无须取等。起点为给定的临界维二磁初级。一般未证迁移向量自身守恒 |
+| H8 | [单个自由盒的一个流窗](work/shell/pulse.md)及[一条闭迹的尾部](work/shell/loop.md) | H1、I8 的柱曲率判据、删路 | 全尺度标准柱有界等价于所定自由窗在一枚充分大参数的指数矩有界。单圈尾仍须估计 |
+| M16 | [有限场强平面片](work/thermal/plate.md)和[原流谱底](work/thermal/edge.md) | M13–M14、T11、H1 | 只加临界标准柱曲率一致有界。沿 $Rm\to\mu<\infty$ 的每份分离流二点聚点，两种流阈值均为 $2\mu$，不要求磁极限可见 |
+| M17 | [全距离与连续剂量质量](work/thermal/rate.md)及[带权列](work/thermal/weighted.md) | M16、A2，升温表另用 T14 | 全柱条件下给原格双边界及同列剂量下的质量连续。小幂带权只传所选列的阈值与化学势零区 |
+| I18 | [从分离核恢复接触](work/insertion/identify.md) | I17、相位 Ward、聚簇 | 同一坐标架的重叠响应唯一。转角另用文中的二点幂界及分离旋转 |
+| R18 | [热标能带](work/radial/probe.md)、[磁空间的热标量](work/radial/scalar.md)及[两流响应系数](work/radial/coefficient.md) | T14、R8、R15，热态磁阈值另由 R16、M16 | 磁共形和应力见证下的单热标识别。两流处方另须临界饱和，未自动给非零系数 |
 
 ## 交接
 
