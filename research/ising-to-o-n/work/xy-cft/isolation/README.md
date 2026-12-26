@@ -18,9 +18,13 @@
 * 对 $1<q=2\Delta<3/2$，[类空交换与等时消矩](spacelike.md)一次控制任意多枚有界孤立窗。结合[先截裁再取差](../concentration/trim.md)，[连续切向小波](frame.md)或[二进平面分解](../concentration/dyadic.md)给任意立方体完整白噪声报告的单位体积熵上界。无需反演、连续场 Markov 性或柱曲率。
 * [单批额外平面](holder.md)给整空间点预测的均方 Hölder 界和高频壳质量。用[多份后验抽样](../concentration/sample.md)及[相邻层重构](../concentration/reconstruct.md)已可取四阶。另有[法向有限差](normal.md)在全三维格上的有号次高斯估计。[后验副本](../concentration/replica.md)、[空球](../concentration/void.md)及[逐点估计](../concentration/pointwise.md)已给无柱曲率的全报告任意固定阶 Hölder 界。
 
-## 真实报告的局部原函数
+## 共形割线的余差
 
-* 对两份共形场，[一次共形移动](transit.md)和[极点尺度积分](flux.md)将全局匹配的割线余项压到第二图一枚近闭四形式。只须处理这一个局部配对，可从[空胞四片边带](../exit/puncture.md)继续。其余单纯形及终面均已在原有双侧预测条件下压小，未使用加权外微分估计。
+* 对共形的两份候选场，先按有限表选定维三方向。[有噪声密度](density.md)、[两道真端环上的加法](additive.md)、[共形换图及再生](coordinate.md)允许在高精度报告中减去它。[余差吸收](absorb.md)只需相对减去后的距离有任意趋零因子，另有绝对高阶的余项，就得到相对原距离的严格幂次误差及有限表辨认。
+* [一次共形移动](transit.md)和[极点积分](flux.md)将未定部分压到第二图一枚局部四形式。[精度微分](precision.md)及[真实精度转移](transfer.md)给第一种处理。[空胞四片边带](../exit/puncture.md)是另一条精确公式。
+* [单盒归约](reduced.md)结合[单场降幅](../exit/coarse.md)、[对数幂的导数代价](logarithm.md)、[极点区域截断](trim.md)及[同阶低剂量原函数](energy.md)，只在一个平坦小盒上降低精度。仍缺真实屏蔽及二阶投影增量，普通指数衰减的充分尺度与低剂量界之间还差二重对数的幂。结论为条件结果。
+
+## 真实报告的局部原函数
 
 * [共形前的判据](conformal.md)在标度协变场上用普通胞的四级原函数、保留一枚外圈形式，换得磁场的特殊共形恒等式。所需匹配梯度可从原格[双切自由环](../smoothing/report.md)检验，另需标准柱曲率。共形后与[两场比较](../exit/assemble.md)接合。
 * [热流](transport.md)、[高噪末段](broad.md)、[例外概率](truncate.md)与[随机删点](quantile.md)、[分位连续子串](flag.md)是两种方案。现用[创新旋转](innovation.md)，四级只检验真实布朗测量的一枚终点导数。另有[三阶中心矩判据](third.md)。
