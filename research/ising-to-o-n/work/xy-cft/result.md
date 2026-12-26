@@ -562,3 +562,15 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X200 | U 失效时，[重设硬壳](aperture/charge.md)与[首入避让](interior/entrance.md)给 $\lambda_{j+1}\le p_j+2-\Delta-\kappa$，某个固定 $\kappa>0$。[命中反向](screening/charge.md)与[中性两窗](screening/neutral.md)给 $\lambda_{j+2}\le p_j+2$ | X156–157、X196、X198、[两窗位置比较](comparison/lag.md#两种磁窗与原格接线) | $j\ge1$。只在固定倍率取磁矩极限。首入的软二点增益要求先切到同阶距离 |
 | X201 | [平移磁团的镜面行列式](comparison/lag.md)给 $0\le d_{j+1}-d_j\le1$，$d_j=p_j-p_{j-1}$。U 等价于所有 $\lambda_j=p_j$，亦等价于 $\liminf_j (p_j-\lambda_j)/d_j<2$ | X198、X200、[两端软替换](wire.md#各换一端)、[差荷行列式](surface/determinant.md) | 不用反演。失败时 $p_j-\lambda_j\ge2d_j-3$ 对每个 $j\ge3$ 成立，差必趋无穷 |
 | X202 | [移动中窗的多枚磁腿](aperture/slope.md)使 $\lambda$ 的下凸包按重数保留全部磁团增量。若只有[有限个额外斜率](comparison/extra.md)，数为 $r$、和为 $S$，则原指数最终满足 $\lambda_{j+r}=p_j+S$ | X198、X200–201、[硬端上的普通腿](report/increment.md) | U 失效必有至少两枚额外斜率。恰有两枚时 $S\le2$。未排除有限或无限的额外斜率 |
+
+## 齐次小场的磁化尺度
+
+以下只假设 W。仍取 $a_s^2=G(se_1)$、$b_s^2=K(se_1)$，$h_s=1/(s^3a_s)$，$U(h)=E_h\cos 2\theta_0$ 表齐次场下二荷磁化。$q_h=hM(h)s^3$，$\Theta_h$ 见 X189。X203–206 中取 $M(h)\asymp a_s$、$M(h)\le\epsilon_0 a_s$，$\epsilon_0$ 是固定小常数。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X203 | [两弱端的标记交换](pulse/pair.md)与[稀疏时间](pulse/sparse.md)将任意余图上的实桥时间归到低磁化体积、二点受损体积及三项指定配偶余量 | X191、[带标记的两端换序](../non-gaussianity/fourarm/pair.md)、[二荷严格上端](endpoint/coincidence.md) | $q_h\le1$。选阶使用 $2\Delta+D_2<3$ 的严格余量 |
+| X204 | [普通桥与根圈的两种停时](pulse/damage.md)控制加权损失。结合[真实单桥的各阶时间](pulse/path.md#任意固定阶矩)与[根圈的吸收](pulse/bound.md)，得 $\Theta_h\le C$ | X191、X203、[同根触面](../continuity/real-wick.md)、[点积差](../lee/energy.md) | $q_h\le1$。先在固定场取周期极限。得到常数界，未取到四的等号 |
+| X205 | [同层与跨层接合的方差差](surplus/response.md)在按 $\Theta_h$ 控制后，检验两层的重复配偶数，得到 $h\,\partial_h\log U(h)\to0$ | X187、X189、X190 的纯荷匹配、X204、[计数投影](conductance/variance.md) | 假定 $q_h\to0$ 的反例列。无需一荷磁化斜率有正下界 |
+| X206 | [降场选择](surplus/selection.md)排除 X205 的反例列。$M(h_s)\asymp a_s$、$U(h_s)\asymp b_s$，两种齐次磁化的对数指数分别为 $\Delta/(3-\Delta)$、$D_2/(3-\Delta)$ | X205、[二荷定标](arm/calibrate.md)、[齐次小场幂](../large-charge/pinnedcharge.md)、[正场次可加](../lee/response.md) | W。X192–195 中齐次磁化的单侧条件随之满足。未给横向指数质量或硬壳响应 |
+| X207 | [强场压强及最优积分上盖](comparison/source.md)在体磁场和单面磁迹上只需 W。对 $n=3,2$ 及 $\rho=n/(n-\Delta)$，有 $\log E e^{\Phi_n(f)}\le c_n\int\lvert f\rvert^\rho$，放大窗值后主项即右侧 | X206、X194 的[面场](column/plane.md)、[同向及转角](screen/tail.md)、[正场响应](../lee/response.md) | 允许 $L^\rho$ 双色窗。有限张不同面的主项可相加。未交换全格热力学极限与格距极限 |

@@ -12,7 +12,8 @@ flowchart TD
     B --> G
     G --> W["W"]
     W --> J["伸缩律、严格维数与正单位分类"]
-    W -. "原格曲率" .-> H["柱曲率界 H"]
+    W --> L["齐次场磁化的双向尺度界"]
+    L -. "传到硬端的角响应" .-> H["柱曲率界 H"]
     H -. "离开端窗后仍有足够时间" .-> M["单根比较"]
     J --> K["两项输入同时成立"]
     M --> K
@@ -62,6 +63,13 @@ $$
 本节的 $C$ 只是常数项。[两个充分条件](modulus/criterion.md)分别能推出全阶磁矩共形。其一是 $\lvert B[w]\rvert\le K\|w\|^2$，其二是 $B,C$ 有符合[共同域约定](modulus/gamma.md)的强交换自伴实现。目前只有 $\lvert B[w]\rvert\le 2\|w\|\sqrt{C[w]}$ 和[保持形状的形式交换](modular/shape.md)。这条路线不经过正场比较。
 
 ## 正场比较的同一困难
+
+设 W 成立。取 $a_s^2=G_\infty(0,se_1)$，$b_s^2$ 为同距的真二荷点积，$h_s=1/(s^3a_s)$。[两类接合的方差](surplus/response.md)与[横向二荷的行和](pulse/bound.md)给出了[齐次磁化](surplus/selection.md)的双向估计
+$$
+           E_{h_s}\cos\theta_0\asymp a_s,\qquad
+           E_{h_s}\cos 2\theta_0\asymp b_s .
+$$
+这里尚未取得硬端的柱曲率界 H。已能用这一步控制[整层磁窗](column/plane.md)及[体窗与面窗的强场压强](comparison/source.md)。
 
 在 W 下，U 是[有限自由环](winding/replace.md)的中间纵场在固定剂量上能把两硬端混合压强压到任意小。U 已蕴含 H。因此证明 U 可以一起解决这两项。若先有 H，下列检验等价，任选其一即可。
 
