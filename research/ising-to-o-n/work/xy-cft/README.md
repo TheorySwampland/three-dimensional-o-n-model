@@ -8,7 +8,7 @@
 
 ## 先取条件共形场
 
-由[二进环倒序相对熵](arrow.md)次线性可取非高斯共形子列，不预设指数。另见[两层正耦合的一阶响应](coboundary/coupling.md)，可同时问全列。
+只在一只小球内测[反演差乘总磁化的符号](coboundary/imbalance.md)，一向平均判据已可在经验支撑上逐份给出全阶共形。另由[二进环倒序相对熵](arrow.md)次线性可取非高斯共形子列，不预设指数。另见[两层正耦合的一阶响应](coboundary/coupling.md)，可同时问全列。
 
 [两项平均四点检验](coboundary/filter.md)可从一份二进前缀极限同时取出非高斯共形子列和非零格点应力。只用近正四面体的一向换边与三个相邻倍率的剪切读数，不先定维数。两项格点检验尚缺。
 
@@ -24,10 +24,10 @@
 
 [条件唯一共形极限](transfer.md)按 Ising II 的量词分类所有正竞争单位。[非零全格距弱极限](normalization.md)已给伸缩律、实解析分离核、单层原格磁迹。结合盒和严格上极限得 **$1/2<\Delta<3/4$** 及二点局部平方收敛。另有[互补高荷端证明](endpoint/strict.md)。另有[原格半径对合](coboundary/bare.md)的两格距充要判据。仅有一个非高斯伸缩协变子列时，[单块微扰](kelvin/one.md)已使全部高荷同号点裂消失，不需原列增长率。
 
-全格距收敛还给[真二荷指数](pole/exponent.md) $2\Delta<D_2\le3/2$ 、[两团独立宽度的四点融合](exact.md)、[单格真二荷正规变化](pole/harmonic.md)和[二荷随机分布的两种极限](integrated.md)。加共形即有[三荷严格谱隙](endpoint/gap.md)。再加标准柱曲率界可用[前三荷全正边界](crown.md)。若另有[匹配环](third.md)或[一项正场混合压强](wall.md)则得 $D_2<3/2$，只余局部平方。用 $B>0$ 替代这项附加检验时，[可见能量上界](visitor.md)使端点情形必产生[独立的非高斯场](pole/random.md)。唯一性等价于[两个非负荷源的首根逐窗收敛](pole/direct.md)。加[反演比较](pole/inversion.md)等价于全部共形。可合成[单球内的单侧比较](pole/ball.md)、[固定有限点的一次因子](kelvin/marked.md)或[零点计数](zeros.md)。另见[首出与进入](exit/README.md)、[等式场的尺度漂移](isolation/README.md)。只问二点可用[一枚真层预测方差](axis/plane.md)或[无权正和](axis/trace.md)。
+全格距收敛还给[真二荷指数](pole/exponent.md) $2\Delta<D_2\le3/2$ 、[两团独立宽度的四点融合](exact.md)、[单格真二荷正规变化](pole/harmonic.md)和[二荷随机分布的两种极限](integrated.md)。加共形即有[三荷严格谱隙](endpoint/gap.md)。再加标准柱曲率界可用[前三荷全正边界](crown.md)。若另有[匹配环](third.md)或[一项正场混合压强](wall.md)则得 $D_2<3/2$，只余局部平方。用 $B>0$ 替代这项附加检验时，[可见能量上界](visitor.md)使端点情形必产生[独立的非高斯场](pole/random.md)。唯一性等价于[两个非负荷源的首根逐窗收敛](pole/direct.md)，可用[一份聚点的单侧平方](affine.md)识别。也可只读[一只球内的绝对磁化比](coboundary/zonoid.md)。加[反演比较](pole/inversion.md)等价于全部共形。可合成[单球内的单侧比较](pole/ball.md)、[固定有限点的一次因子](kelvin/marked.md)或[零点计数](zeros.md)。另见[首出与进入](exit/README.md)、[等式场的尺度漂移](isolation/README.md)。只问二点可用[一枚真层预测方差](axis/plane.md)或[无权正和](axis/trace.md)。
 
 ## 格点缺口与模板
 
 * [柱曲率](charge/README.md)、[周期热迹](winding/read.md)、[条带及圆盘熵](entropy/README.md)尚待实际界。已有[柱曲率次线性幂界](intersect/stiff.md)与[低能带磁窗界](charge/band.md)，另有[真平面单位速度](action/unit.md)。[真实局部酉群](modular/flow.md)、[带压强代价的正能量](modular/clip.md)和[逐边熵](action/edge.md)不需一致热迹界。在热迹条件下有[横向核性](action/rank.md)、[局部时间平移](energy/flow.md)和[两份正能量](energy/split.md)。
 * [匹配单环](smoothing/mask.md)可压到固定门槛。[白噪声报告的体积熵](concentration/dyadic.md)在严格维数的伸缩极限中已无需柱曲率。另见[逐点删减的非负能量](risk/energy.md)、[符号表的正负矩](channel/erasure.md)及[等概率事件](shell.md)。[交替分色的负相关](risk/opposition.md)限制了直接迁移 Ising 正关联的范围。
-* 磁场共形且四磁腿读数 $B>0$ 时，[六对面对角自旋](stress/diagonal.md)给 $C_T=9\Delta^2/(64\pi^2B)$，允许格步半径增长。此时各荷谱底都由[唯一](surface/simple.md)的[标量初级态](surface/atom.md)实现。同一条件已给[每荷严格凸及余谱隙](surface/single.md)。标准柱曲率下，[单镜到六面](screen/crossbox.md)使固定一圈只须再验[反射取等](stress/gate.md)。另见[径向谱计数](screen/trace.md)和[真实局部角的整带估计](charge/chiral.md)。见[应力索引](stress/README.md)、[固定格步的两项检验](stress/trim.md)与[小洞删边](stress/hole.md)。
+* 磁场共形且四磁腿读数 $B>0$ 时，[六对面对角自旋](stress/diagonal.md)给 $C_T=9\Delta^2/(64\pi^2B)$，允许格步半径增长。此时各荷谱底都由[唯一](surface/simple.md)的[标量初级态](surface/atom.md)实现。同一条件已给[每荷严格凸及余谱隙](surface/single.md)。全格距共形、$B>0$、标准柱曲率和匹配单环下，[固定有限格步模板](stress/ratio.md)付一份慢变定标即给全部分离核和重叠磁窗单应力 Ward。若指定最近邻一圈，在全格距共形、$B>0$ 和标准柱曲率下，[单镜到六面](screen/crossbox.md)使固定一圈只须再验[反射取等](stress/gate.md)。另见[径向谱计数](screen/trace.md)和[真实局部角的整带估计](charge/chiral.md)。见[应力索引](stress/README.md)、[固定格步的两项检验](stress/trim.md)与[小洞删边](stress/hole.md)。

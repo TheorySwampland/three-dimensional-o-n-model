@@ -57,6 +57,8 @@
 | P26 | [多偶极](virial/size.md)、[变动步数](virial/length.md)及[变长乘积](virial/variable.md)先给 $Y_T\ge\exp(c(\log T)^{1/3})$，再由[开缝](drift/window.md)给[平方根对数下界](drift/root.md) $Y_T\ge\exp(c\sqrt{\log T})$ | P9、P16、P24、P25、[可变阶磁响应](drift/response.md)、[三角成圈](arm/cycle.md) | 无，所有充分大半径。P25 的统一费用已付到此精度，仍缺正上幂 |
 | P27 | [任意时间矩形](drift/patch.md)、[局部有序交点](drift/order.md)、[近宏观平移](drift/carry.md)、[交替相遇](drift/alternating.md)。在联合纪录上，全部 $\lvert w\rvert\le R^{1-\theta}$ 的平移同时有超对数个交点的质量至少为四阶亏损减幂小量 | P21、P23、P24、[局部长度表](axis/gap.md) | $Y_R=R^{o(1)}$，任意固定 $\theta>0$ |
 | P28 | [径向阶乘](virial/radial.md)、[两路位置和](virial/position.md)、[实际停留切口](virial/clock.md)消去稀疏壳条件下的排列和度数损失 | P25、P26、[实际时间](../non-gaussianity/interior/damping.md) | 接续 P26，仍有各个标记的振幅损失 |
+| P29 | [固定标记密度](virial/density.md)、[有效半径](virial/effective.md)与[任意半径的变长荷表](virial/general.md)。每个增长段上负二荷数有固定上界时，去掉 P28 的合格半径限制 | P28、[四腿信号](virial/signal.md) | 按该页的径向间隔和标记数。尚未去层内限制 |
+| P30 | [单圈末尺度](winding/mass.md)和[二荷白噪声](winding/white.md)。若 $R^{3/2}b(R)/\sqrt{Y_R}\to0$，真二荷用 $\sqrt{R^3Y_R}$ 定标后与所有磁场聚点独立且高斯 | [二荷闭圈](../large-charge/chargecriterion.md)、G1 | 仅需所写振幅条件，无需 W |
 
 P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正密度集合未必相交，不能据此删掉 P7 的条件。
 
@@ -97,6 +99,9 @@ P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正�
 | D29 | [两种流的短边角项](surface/curvature.md)使所有荷 $k\ge1$ 都有 $0<L_{k+1}+L_{k-1}-2L_k\le1$，且该差给本荷余谱间距下界 | D15 至 D17、D20 的实色近对、[内部流](pole/current.md) | C，$1<q<2$，$B B_J>0$。可用 $B>0$ 与 H 经[原格单流](../../../particle-vortex-duality/work/radial/weak.md)得到 |
 | D30 | [同号托勒密不等式](surface/ptolemy.md)与[短边第一角模](surface/single.md)以应力信号单独给 D29 的全部谱结论 | D15 至 D17、D29 的微分式 | C，$1<q<2$，$B>0$。无需 $B_J$、H、W |
 | D31 | [正场穿越](pole/crossing.md)、[簇的覆盖](pole/cover.md)及[真实横向质量](pole/field.md)。若 $\liminf_R R m_T(1/(R^3\sqrt{G(Re_1)}))>0$，则排除 D27 的端点 | D26、D27、[横向轴质量](../lee/slit.md) | W、C、H、$B>0$，所写临界小场质量下界尚缺 |
+| D32 | [临界小场的部分频率](pole/density.md)。$y=D_2$，$h=\Delta$，若 D31 中 $Rm_T$ 在二进上密度超过 $(y-h-1/2)/(L_3-y-1/2)$ 的位置有正下界，得 $y<3/2$。下密度版本还给 $\gamma_R$ 严格幂降 | D26、D27、D31 | W、C、H、$B>0$，该频率尚缺 |
+| D33 | [正场混合正弦](sine.md)的同一质量与[一条普通桥两端的长尾](bridge-tail.md)。若三荷不可见，两侧近区二荷余图读数各自一阶趋零，同时在任意大阈值上仍有正乘积平均 | D27 的分解、[横向实色路](../lee/screen.md) | 正弦比较只需有限铁磁图、非负同向场。长尾需 W 及 D27 的不可见列 |
+| D34 | [远区磁矩](passive.md)与[近路贴靠](smoothing/shadow.md)。在 D33 的五路配对下，删完整组路后固定分离的普通磁词不受影响，近路若进入中段只能贴近直通路 | D33、[真空中的配对](../dimer-hit/chain.md) | D33 另加 C，贴靠另需 H。先送格距再缩近区，尚未排除稀有直通路 |
 
 D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为唯一的融合系数，D10 将其与单格真二荷的放大极限识别。
 
@@ -130,6 +135,7 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | C22 | [仅两项平均四点检验](coboundary/filter.md)给正概率的原格非高斯共形场，$1<q<2$ 且各有非零应力。无需先选指数、排除接触或假定遍历 | C19 的换边、C21、[双腿能量投影](mirror/six.md) | 同一倍率二不变律。近正四面体的 $1221$ 一向换边和三个相邻二进倍率的剪切组合 (1) 为正 |
 | C23 | [一枚反演奇腿](coboundary/parity.md)消掉全部反演缺损，给[两层正耦合的一阶响应](coboundary/coupling.md) $V_{bb}$ 判据 | G1、G4、[分离紧片](average.md) | 单一格距聚点上的一奇其余偶矩为零。非高斯严格复返列可只验该响应的最小值下极限为零 |
 | C24 | [正二次型的稀疏行配分与倒序相对熵](arrow.md)。一张二进前缀每行随机一对窗、回答一位即可选出非高斯共形子列 | G1、P9、[两图二点差](../non-gaussianity/newton/duhamel.md) | 含窗号的表相对于倒序反演表有次线性的加性变分值 (3)。整表相对熵次线性足够 |
+| C25 | [一枚反演奇窗乘总磁化的符号](coboundary/imbalance.md)。反演不变小球中，正双窗的首绝对矩相对响应在同一前缀平均下极限非负，给经验支撑上逐份全阶共形及非高斯共形子列，$1/2<d<3/4$ | G1、G4、C23 的一奇腿、[绝对矩](coboundary/absolute.md) | 取候选维数 $0<d<3/2$。可限制到[真磁标记的小扰动](coboundary/germ.md)，仍缺该不等式 |
 
 ## 全格距与其他正单位
 
@@ -144,6 +150,8 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | U7 | [半径几何平均的对合](coboundary/radius.md)和[仅取一条普通边作分母](coboundary/bare.md)。同一 $2m$ 阶在两格距间的单侧通过率严格超过一半，给出全列至本阶收敛并共形 | G1、G5、G7、P8 | 公式 (1) 的双格距极限条件。无界多阶时等价于全列非高斯共形及竞争单位分类 |
 | U8 | [固定径向窗](coboundary/sphere.md)与[一次两层响应 (4)](coboundary/coupling.md)，分别给无界多阶及一次方向导数的全列共形充要判据 | G5、C23、U7 的配对识别 | 各文所列的角帽比较或正耦合响应 |
 | U9 | [任意倍增表的倒序](arrow.md#判据)。逐行加法的熵变分值为 $o(N)$ 等价于全列共形及任意正单位分类 | G5、C24、U2 的全列分类 | 对全部倍增半径表，参数由一对方差自选 |
+| U10 | [固定主窗加小增量](pole/bounded.md)的首参数识别另有[单侧同号平方](affine.md)证明。只要一份聚点的平方零值，在一个窗处首根就须单重，能传给任意另一份聚点 | G1、G4、F4、U1 的二点恢复 | W 的等价判据，不假定首根简单或伸缩 |
+| U11 | [小球里的绝对磁化](coboundary/zonoid.md)。实双窗首绝对矩与同球固定窗的比值逐窗收敛等价于 W | G1、G5、[正源的第一绝对矩](coboundary/absolute.md) | 双窗各分量均非负，合起来非零 |
 
 ## 原格转移和热迹
 
@@ -170,6 +178,10 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | L19 | [逐荷的板插入](charge/harmonic.md)、[中性偶部](charge/neutral.md)、[两色奇部](charge/chiral.md)给固定物理能带内任意单位向量的半径 $r$ 小窗角分布到真空的总变差 $\lesssim (r/R)^\sigma$，$\sigma>1/2$。半周不变读数指数加倍 | [真实振幅](entropy/tube.md)与[异色同时伸展](entropy/cross.md) | H，仅中央真角层。同荷奇偶性的向量也有加倍界 |
 | L20 | [切口圆柱的中线](kelvin/cylinder.md)。全空间联合谱有 $\cosh E+\cos p_x\ge4\sqrt{1+\sin^2(p_y/2)}-2$ 及其换轴式，故 $\lvert p\rvert\le E(1+CE^2)$ 于 $E\le1$ | [粗谱锥](../ward/flux/cone.md)、[斜镜](modular/tilt.md) | 平移混合的零场最近邻各向同性全格自由态，含 XY 与 Ising |
 | L21 | [原格量子边缘](modular/contig.md)。分离有界矩形中真空联合态与边缘乘积双向一致绝对连续，可作联合量子测量 | L12、[局部真空](modular/reset.md) | 带权压强界 |
+| L22 | [复转角](kelvin/radial.md)及[横向动量宽度](kelvin/aperture.md)使 $G(x)-g(\lvert x\rvert)$ 为 $O_\epsilon(\lvert x\rvert^{-3+\epsilon})$，任意固定阶格点差分再降同阶。另有[整层 Yukawa 叠加](kelvin/yukawa.md)和[逆核分解](kelvin/inverse.md)，逆核余项三阶矩绝对可和且逐层零和 | L20、[能量矩](../ward/flux/cone.md) | 无。磁单点旋转界同样适用 Ising |
+| L23 | [真流二点](kelvin/transverse.md)、[低频正谱](kelvin/flux.md)、[任意三角形](kelvin/triangle.md)。真角流配两磁腿的全方向旋转误差 $O(R^{-7/2-\delta})$，$R$ 为最小边，固定阶差分再降同阶 | L20、L22 的复转角、[中间算子](kelvin/middle.md) | 无。未得两流的四次幂上界 |
+| L24 | [内外两组能量动量](energy/constant.md)在全部低能输入上以伸缩指数精度拼回格点生成元。由[矩形环](energy/ring.md)给[移动的积分 Ward](energy/ward.md)和磁平移 | L14、L15、[真实磁酉](energy/radius.md) | 内外能量保留带权压强余项。积分式取 G4 的非高斯复返磁极限，不需共形或一致热迹 |
+| L25 | [高频磁包](surface/ballistic.md)与[光锥边缘](surface/half-wave.md)。在固定能动量差轮廓下，局部能量动量在单磁腿空间按半波传播读出，误差控制全部输出 | L24、[物理带](energy/bandwidth.md) | H 及幂律磁二点和相应局域磁代数，先送格距再升频，尚未给低能局部应力 |
 
 ## 从删边到应力和 Ward 恒等式
 
@@ -197,6 +209,10 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | T18 | [六条短方臂](screen/crossbox.md)把单镜消失传至整壳，得[任意幂的预测比较](stress/gate.md)。[反足二磁腿定标](stress/meter.md)及 T14 从固定轴 (R) 到完整核不再要匹配报告 | T12、[细棱删边](smoothing/pin.md)、[六面迂回](stress/door.md) | 预测比较只需 H。定标另用 W、C、$B>0$ 和该页单轴六次上界 |
 | T19 | [固定盒的外球界](stress/cap.md)、[双向绝对连续](stress/outside.md)和[两张真壳的共同事件](stress/common.md)，把一圈 (R) 压到一对反足磁腿和两壳不能读出共同非平凡事件 | T18、[应力填充](stress/packing.md)、[匹配下的真空外壳](stress/vacuum.md) | W、C、H、$B>0$，共同事件判据仍用匹配 |
 | T20 | [穿越后合并](stress/merger.md)、[异号贯通](stress/opposite.md)和[共同事件三次曲率代价](stress/third.md)压低 T19 所需排除的事件的少数侧概率 | [未标号交比](stress/label.md)、[小接线](smoothing/pin.md) | H。固定大倍率时尚可有正概率 |
+| T21 | [不可见部分的次数与伴随](stress/grading.md)、[维二向量分类](stress/class.md)及[两切消去](stress/closure.md)给 $m_n(X)=O_\epsilon(n^{-3+\epsilon})$。对一圈，(R) 等价于反足三点 $L_X(n)$ 趋于正常数 | T14、T18 至 T20、[磁外部零值](stress/vacuum.md) | W、C、$B>0$、H、[匹配环 (3)](stress/gate.md) |
+| T22 | [统一空隙](stress/gap.md)和[固定格步](stress/ratio.md)。两个立方无迹型各有固定六对模板 $U$，以最终为正的慢变三点 $w(n)$ 定标，$-n^3 U/w(n)$ 给全部分离核、位置差商及重叠磁窗单应力 Ward。同型内部单态固定局部 $X$ 减唯一 $\lambda_X U$ 后有共同严格 $3+\eta$ 幂降 | T21、[反足六对](stress/diagonal.md) | 同 T21。未证 $w$ 趋于正常数，未定最近邻 $\lambda$ 的严格正性 |
+| T23 | [任意增长的模板宽度](stress/moving.md)。$R\to\infty$、$R/n\to0$ 时用 $-n^3 w(R) U_R/w(n)$，得 T22 相同的全部极限 | T22 | 同 T21，两型可用不同的 $w$ |
+| T24 | [贴壁切盒](channel/rim.md)、[复零点间隙](channel/disk.md)及[形变补偿](channel/thermal.md)。距盒正比例处给定全部真角，在任意固定复紧集及各阶导数，$1/n$ 的二阶无迹扰动与 $1/n^2$ 的一般偶扰动扣除三阶以内指定接触后不改磁窗配分 | T12、T15、[有壁的预测](channel/collar.md) | H，任意位置依赖的固定半径有界模板，未达常量应变 |
 
 ## 屏蔽检验的局部输入
 
@@ -219,3 +235,6 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | R15 | [完整内端](concentration/full.md)把 R14 升至先见外表再选内端真角测试，亦适用于稀疏真角报告 | R14、[两份条件样本](concentration/joint.md) | 同 R14。未得不加噪的完整外端 |
 | R16 | [封闭分隔壳的低秩近似](concentration/rank.md)与[旋转光滑性](concentration/turn.md)。对伸缩磁场由[联合密度](concentration/expansion.md)得[开方密度及熵](concentration/hellinger.md)的任意阶展开 | [双权分解](smoothing/collar.md)、[磁谱](separated/critical.md) | 低秩格上界仅用 H。伸缩展开另用各文的场条件 |
 | R17 | [单轴真角接线](risk/wiring.md)、[加读另一色开边](risk/uncolored.md)及[截断同色多簇](risk/truncated.md)，给远端自由改图下单色联合记录的双向逐点界 | [横色下界](risk/axis.md)、[垂直向钉扎](../ising-ii/prism/hyperplane.md) | 有限零场铁磁 XY。环上 $\exp(-c k^{3/2})$ 多簇尾另需 H |
+| R18 | [闭合立方壳](entropy/close.md)。一对镜像真盒的 (P) 已等价于任意闭合壳的完整有号屏蔽 (S) | T18、[连续磁分隔](entropy/domain.md)、[内侧转移](screen/inside.md) | W、H。尚未证明 (P) |
+| R19 | [稀疏真角](concentration/screen.md)替代高斯表，给 R18 中 (S) 积分后的后验乘积 | R14、R15、P8 | 只需 W，未把绝对值放进报告积分内 |
+| R20 | [定量短方臂](concentration/wall.md)和[整盒差商](concentration/wall-motion.md)。完整真盒给定远处全部真外部的条件律有任意阶格步位置差分的 $L^p$ 总变差界 $O_{k,p}(R^{-k})$ | T18、R15 的逐位置处理 | H，无需 W、真磁报告或加噪 |
