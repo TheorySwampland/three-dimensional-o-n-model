@@ -15,7 +15,7 @@ $$
          F_{ij}=s_i s_j^{\mathsf T}-\tfrac12 G(i-j) I_2,\qquad
                      h=1\vee|i-j|_\infty\le R .
 $$
-对任意 $1\le p<\infty$ 和 $0\le\eta<3/2-2\Delta$，存在 $\delta=\delta(p,\eta)>0$，使
+对任意 $1\le p<\infty$ 和 $0\le\eta<3/2-2\Delta$，可选只依赖 $\eta$ 及模型的 $\delta>0$，使
 $$
   \boxed{\begin{aligned}
       \|E[F_{ij}\mid V,Y]\|_p
@@ -135,4 +135,12 @@ $$
                                     -\lambda\delta_p'-\eta>0.
 $$
 因此取损失 $(|v|/t)^\eta$ 后，仍有严格正幂可求和。由
-$L_t\le 1+\log(R/h)+\log(R/t)$ 以及预留的正幂可吸收全部对数，取 $0<\delta<\lambda\delta_p'$ 便得到所需的两式。再按开头的换测度和压缩给 (1)。$\delta$ 仍依赖所取矩阶、位移指数及所需换测度的矩阶。
+$L_t\le 1+\log(R/h)+\log(R/t)$ 以及预留的正幂可吸收全部对数，取 $0<\delta<\lambda\delta_p'$ 便得到所需的两式。再按开头的换测度和压缩给 (1)。
+
+最后将 (3) 的先验矩改用[每阶共同的短距因子](split.md#磁对的平移平均在每阶矩中保留同一个短距因子)。由正则变化，可在全部 $p$ 上同时选 $\delta_p'=\xi$，其中 $0<\xi<D_2-2\Delta$。其余指数不依赖 $p$。例如取 $\alpha$ 充分接近一、$\nu$ 充分接近 $\Delta$、$\xi$ 充分接近 $D_2-2\Delta$，便允许
+$$
+           0<\delta<
+             \frac{(D_2-2\Delta)(3/2-2\Delta-\eta)}
+                               {3/2+D_2-2\Delta}.
+$$
+这里 $D_2$ 是真二荷维数。常数仍可依赖所用的每个固定矩阶。
