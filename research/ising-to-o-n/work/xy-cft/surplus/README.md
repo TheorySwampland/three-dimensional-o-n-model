@@ -31,5 +31,9 @@
 | S25 | [任意外角与小盒四荷](guard.md)。弱的一、二次场可填至外壁。内部局部窗有自然指数矩，在任意更小盒先平均真二荷再平方，其条件均值仍按外半径的 $b_r^2$ 计 | S20、[两端接线](../aperture/kernel.md)、[共同旋转](../wire.md)和[全正壳增压](../screening/wall.md) |
 | S26 | [两表的全正角密度比](ratio.md)。同二次场下 $B\lesssim_\epsilon A^{1/2-\epsilon} D_*^{1/2+\epsilon}$，其中 $D_*$ 为一次剂量差加一盒全正角密度相对差。若轴上有间断，后者至少达到 $A\log^{2-\eta}(1/A)$ | S20–21、S24–25、[有序振幅](../amplitude/patch.md)及[补奇偶标记](../pulse/tilt.md)。尚缺相对差上界 |
 | S27 | [一张壳的总变差](variation.md)。S26 的 $D_*$ 可换成壳上总变差加剂量差 $E$，上界改为 $B\lesssim\sqrt{A E}\,\log^{5\beta_0/6}(2+E/A)$，$\beta_0<3/4$ | S25–26。间断迫使总变差至少达到 $A\log^2(1/A)$ 除以一个双重对数幂，尚缺反向严格改进 |
+| S28 | [伸缩不变律的直臂平衡](balance.md)。任意伸缩不变概率下 $\int\alpha=\int z$，二进割线的平均损失可和。几乎每条轨道可任意早晚选一处有正权积分精确取等的场 | 无 W。[直臂极限](../selection/contact.md)、[正反两向输运](../selection/near.md)及[固定开角估计](../secant/local.md)。含 W 时有 $\alpha=z$ |
+| S29 | [一段向前运动中的多点改动](packet.md)。长词 $X^n Y^{2n}X^n$ 首段中部同时抬高任意多个小平台，按全长计的有号费用增量至多 $C\sqrt\epsilon/R$ | 无 W。[单侧积分](../screening/rail.md)、[交叉增量](../armmotion/balance.md)和[脉冲间隔](../armmotion/period.md) |
+| S30 | [一份低费试验](trial.md)。把首段以后的全部运动臂放入探针，在首段选一点加给定帐篷。若 $\alpha_R=z_R$，按步长正幂达到零费 | S29、[实际运动表](../selection/pulse.md)、[运动管](../armmotion/tube.md)、[带帽对偶](../pulserow/capped.md)、[相对闭性](../pulserow/complement.md)和[内矩阵](../screening/matrix.md) |
+| S31 | [物理网射线等式](ray.md)。在任一伸缩不变概率支集上，真截锥与任意正高度的管生成同一代数 | S28、S30、[真实物理群律](../armmotion/boost.md)、[物理剖面](../pulserow/profile.md)和 Ising 的通用四角模群定理。使用同一实际运动表 |
 
 S1 至 S10 的推导没有使用标准柱曲率或固定剂量正场检验。S11 与 S12 使用了这两项由 W 推出的结论。S2 不直接涉及横向二阶矩长度，也没有把有限场上界传到全正边界。S5、S6 中的磁化指数用 $2\Delta$ 表示，避免与本页的正场参数 $q$ 混用。

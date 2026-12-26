@@ -241,3 +241,46 @@ $$
                     N(i_1,i_3)=N(i_1,i_2)+N(i_2,i_3).
 $$
 在右边先把第一对的第二步与第二对的第一步交换，涉及的最大两端为 $U_{g_3}$ 与 $V_{k_2}$，它们有 $i_3$ 的严格间隔。再对各自固定的测试代数用增量链式即得。这里的相加使用了另外的交叉计算，单侧上界和有限性独立成立。
+
+## 测量端另含远离标记点的有限臂
+
+以下版本用于[一只开臂的局部费用](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/Pressure/Budget/Arm.lean#L19)。固定一份有肩部的 $(g_0,k_0)$，标记点 $p=(0,x_0,g_0(x_0))$，$0<x_0<L$。令 $E$ 为有界时空开集，满足
+$$
+             [\mathcal F(E),U_{g_0}]=0,\qquad
+             \overline E\ \text{与 }p\text{ 严格类空}.
+$$
+$E$ 可为两只有限臂的并。置 $Y=V_{k_0}\vee Z\vee\mathcal F(E)$。存在 $x_0$ 的开邻域 $J$、$\xi>0$ 和 $C_p<\infty$，使得对有界 Lipschitz $g_-\le g_+$，若
+$$
+       \operatorname{supp}(g_+-g_-)\subset J,\qquad
+       g_+\le g_0\ \text{于 }J^c,\qquad
+       g_+\le g_0+\xi\ \text{于 }J ,
+$$
+则
+$$
+       \boxed{\qquad
+                Y\subset U_{g_+}',\qquad
+                c(U_{g_-},U_{g_+};Y)
+                     \le C_p\int(g_+-g_-).
+               \qquad}                                              \tag{12}
+$$
+特别在 $J$ 内可先给标记点加一个小闭邻域，再允许有统一上界的少量竖直抬高。若 $\overline E$ 都在同一与 $p$ 严格类空的紧集中，且有上述对易，$J,\xi,C_p$ 可对这批 $E$ 一致。下侧按同一反射得到。
+
+先取含 $p$ 的小开盒 $O$，其闭包仍与 $\overline E$ 严格类空。若 $b_1\ge g_0$ 为 Lipschitz，且全部增加的竖段连同闭包
+$$
+       \{(0,x,v): x\in\operatorname{supp}(b_1-g_0),\,
+                              g_0(x)\le v\le b_1(x)\}
+$$
+都在 $O$ 内，则 $U_{b_1}\subset U_{g_0}\vee\mathcal F(O)$。确实取严格类空图 $q=\lambda^2(v-g_0(x))$，令 $L_*$ 上盖两份 Lipschitz 常数。与 $\Gamma_-(b_1)$ 因果相连的图上点在 $q<0$ 时属于 $\Gamma_-(g_0)$，其余满足
+$$
+            0\le v-g_0(x)<(b_1-g_0)(x)/(1-\lambda^2L_*^2/4)
+$$
+如上面的开口计算。故对充分小的 $\lambda$ 它们均在 $O$ 内，包括零缝。用[整图传播](../armmotion/graph.md)即得包含。这一步只须原来与 $U_{g_0}$ 对易，无须把这个对易改写为额外的几何包含。
+
+在 (9) 取切向参数 $B=0$，即不用零旋转，仍保留横移和推进。先取 $s$ 充分小，再取 $\rho$ 充分小，使上侧余量成立，如第一节所证。平台 $b$ 的整个改动横宽至多 $2\rho/C_*$，高度至多 $s/(2C_*)$。还可要求其抬升以及再加任意 (10) 后的竖段都在上述开盒内，因 $g_0$ 连续。归一化后 $\{0\}\times\overline K_r$ 的原像也在此开盒内，因为原坐标中
+$$
+       0\le q\le 2r\rho/s,\quad |x-x_0|\le4r,\quad
+       |v-g_0(x_0)|\le s/(4C_*)+2rs/\rho .
+$$
+这样 $\mathcal F(E)$ 同 $U_{b+f}$ 对易，且在新系满足 (8) 的闭片几何要求。故 (11) 在测试端加上 $\mathcal F(E)$ 后仍成立。
+
+最后 $b(x_0)-g_0(x_0)=s/(4C_*)$。缩小 $J$，使 $J$ 严格含在 (10) 的横段内并使 $b-g_0\ge\xi=s/(8C_*)$ 于 $J$。于是 $g_+\le b$，按 (3) 及竖直等分得 (12)。若在更长的紧支改动中每一处都满足标记点的条件，可取有限子盖和同一份单位分解，得到总增量有限。这里单侧局部估计也先于交叉增量使用。
