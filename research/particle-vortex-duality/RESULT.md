@@ -423,6 +423,7 @@
 | D43 | [块条件比较](work/diagonal/bath.md)、[逐站解除钉扎](work/diagonal/release.md)、[孔团相位积分](work/diagonal/orbital.md)及[零周期守卫](work/diagonal/zero.md) | G50–G54、G44–G45、D12、D23、D39、G40 的改窗 | G54 的大质量选数。零磁通周期保留坏盒联合尾与标量四阶矩。积分后的局部作用可跨周期比较，局部差及混合角导数有平均指数尾，速率可依赖固定两层 |
 | D44 | [绕孔的单位周期联络](work/diagonal/seam.md)、[最低频率的对称差](work/diagonal/harmonic.md)与[有限物理质量下的贯穿磁通](work/diagonal/penetration.md) | D43、G52–G54、G46、D19、D21、D39–D40、D42 | 固定充分大 $t_h=2Be^2/a_h$，$t\ge t_h$，各 $N>h$ 层先送共同容许边长。全部周期配分比有离散高斯双边界。单位周期代价线性增长、逆边长衰减和恒源平台三个阈值均在有界物理质量段，未证相等或唯一收敛 |
 | D45 | [谐和代价以上的周期余项](work/diagonal/quantum.md)和[指定三向磁密度的自由能](work/diagonal/magnet.md) | D39、D42、D8、L2、G44 | 每个固定层。任意 $k_n/n^2\to q$ 的单个扇区有每站点代价 $I(q)$，与恒磁源压强互为凸共轭。减去 $2\pi^2\lvert q\rvert^2/g^2$ 后余项在格点为零，在其余点严格正。未给物理磁密度下的连续极限 |
+| D46 | [单极核外的逐层小角细化](work/diagonal/collar.md)与[永久核心的有限代价比较](work/diagonal/core.md) | D43、G50–G54、G30 的链映射、L2 | 固定 $N>h$ 与有限个互离物理核，原无荷真空变到指定细胞荷表。核心及外围标签的变更代价可依赖层数，远处逐中心作用仍有指数尾 |
 
 ## L 格点对偶
 
@@ -490,6 +491,7 @@
 | L60 | [时间零磁通的能量双交换子](work/lattice/commutator.md) | L59、L54、L57，无穷远荷另用 L55 | 实 $H^1$ 空间窗，Weyl 群保持能量型域，按型导数有 $[Q(f),[H,Q(g)]]=c_e^2(\nabla f,\nabla g)I$。L55 的酉乘子在能量图范数中也强收敛 |
 | L61 | [带荷空间的真实热场板](work/lattice/thermal.md)与[薄板二阶矩](work/lattice/thin.md) | L54、L59、G27、G29–G30、G34、D23 | GG 配平点，热场磁通板可取复 $L^2$ 源，实静态质量改动给强连续自伴半群。正带荷端点留固定外带，对固定光滑空间窗先取连续上极限，宽 $t$ 的热场二阶矩为 $o(t)$。未给等时热场算子 |
 | L62 | [带荷表示上的静态质量平方变化](work/lattice/potential.md) | L61、L60、L55、L54，定位另用 L56–L58 | 原配平有隙族，实 $u\in L^2(\mathbb R^2)$。同一型域上 $H(u)=H+V(u)$，$V$ 实线性且在时间零磁通酉群下不变。小扰动保留简单有隙基态，未处理空间常量耗尽 |
+| L63 | [带单极联络避开冻结区](work/current/frame.md)与[固定物理质量下的单极长程序](work/current/ordered.md) | L38 的整数串、G53–G54、D43、D46、G8、G59、L39–L40、G61 | 原 GG 存在有限 $t_0$，全部充分细层及 $t\ge t_0$，任意有界荷数中性表在先送体积的次序有与端距无关的正下界。下界可依赖层数。$t_{N,\mathrm H}\le t_{\mathrm C,N}\le t_{\mathrm{mon},N}\le t_0$，未证聚并或单极的连续极限 |
 
 ## P 两侧比较
 
