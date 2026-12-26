@@ -699,3 +699,16 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X267 | [内区磁矩](pulse/local.md)和[真路上倾斜](pulse/tilt.md)控制[两座远窗的二荷平方和](surplus/distance.md)。[删场的均方响应](surplus/window.md)除以 $b_s$ 后至多 $C_\eta J^{-\Delta+\eta}\mathcal A^{1/4}$，其中 $\mathcal A=\sum_x d_x m_x(h)$，$0\le d\le h$ | X206、X266、[一枚远端](../large-charge/onefar.md) | W 和局部场条件。$\mathcal A=O(J^2)$ 时已有严格幂余量。也可测沿 $d$ 的导数 |
 | X268 | [全格补场](pulse/budget.md)把 X267 的均方根上界换成 $C_\eta J^\eta(\mathcal A/J^3)^{1/16}$。另有[内区的两次计时](pulse/row.md)可用于任意小的场下界 | X204、X206、X267、X191 | 第一式为全格图，$d$ 支在 $O(J^3)$ 个 $s$ 盒内。取消支撑条件时将 $m_x$ 换为 $m_x+a_s$、幂次换为 $1/10$。计时式要求内区一荷下界 |
 | X269 | [加回真实贯穿后的簇合并](column/merge.md)允许见整条路和余振幅后逐壳择窗。无界柱曲率纪录 $T$ 下，$J=T^{1/3}$、$s\asymp R/J$ 时，壳平均根簇质量相对 $a_s$ 的二次矩至多 $C(1/L+L^4/J)$ | X192、X206、[两端 Ward 分解](amplitude/ward.md)、[局部接合](arm/vicinity.md) | W。$L$ 是壳数。要推出 H 仍缺对一条真实路的沿线接合下界 |
+| X270 | [内区补场与逐对撤除](pulse/volume.md)消去 X268 的 $J^\eta$ 损失。对 $O(J^3)$ 个 $s$ 盒支撑，全格上的均方根响应除以 $b_s$ 后至多 $C(\mathcal A/J^3)^\nu$，某个固定 $\nu>0$ | X267–268、[非均匀倾斜](pulse/tilt.md)、[计时的补场版](pulse/row.md) | W 和同一局部场条件。取消支撑条件仍可将 $m_x$ 换成 $m_x+a_s$。没有在此预算内计入硬正面 |
+| X271 | [两处硬孔](column/contact.md)按体窗质量与内孔接触权的乘积抽簇。无界纪录上至少有一处接触权几乎都大于 $J^\nu$，任意 $\nu<\Delta/(2+2\Delta)$ | X269、[线场](channel/filament.md)、[余图补开](arm/tunnel.md) | W。若能对这批孔控制接触权二阶与一阶的比即可排除，尚无所需的增长上界 |
+
+## 子图的稀疏性和余图的磁腿
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X272 | [整数高斯流的相位信息](screening/theta.md)在任意有限图给逐边分数打包。若在有界全图曲率下子图曲率的正下界传给相位边缘的 Fisher 信息，则 W、H 推出 U | X234、[断开费用](pruning/packing.md) | 由平行边束取 XY 极限。信息下界已给秩一子格，一般秩尚缺混合比较 |
+| X273 | [混尺度覆盖](hitting/content.md)给硬端曲率正下界所需的任意 $d<2$ 的 Frostman 质量。允许在预删处的固定宽邻域外取支撑 | X234、[平滑体积流](smoothing/volume.md) | 曲率覆盖只用 H。反设应用用 W、H 且 U 失效。保留磁窗的分区可以依赖所测分散表 |
+| X274 | [首入小盒的方向](multiplication/outlet.md)允许在负半面有损伤的弱根上，切到小盒后仍向正半面传递一份固定比例的硬响应 | X156–157、[路后换端](erasure/entrance.md) | W、H 且 U 失效。小盒宽度可取任意小的固定比例，正向距离可依赖该比例 |
+| X275 | [体窗同位二荷](interior/fusion.md)和 $j$ 条普通腿一起有 $p_{j+2}$ 的上界。[时间标记](interior/mark.md)保留大荷响应时有任意幂稀少性。[联合倍率](interior/uniform.md)改用同宽镜窗并选择镜距 | X162、X198、[真二荷识别](pole/harmonic.md)、[共同背景](../embedding/association/harmonic-fold.md) | W、H。首项先固定倍率。末项只用一个增量，允许逐点标记，荷数随幂次选择 |
+| X276 | [远团的导数公式](twoleg/derivative.md)把同号背景下的一枚局部光滑函数化为实路余图上的有限阶导数积分。扣 $k$ 条路后同起点窗二点的余图均值至少为原值的 $1/(k+1)$ | X260 的[同号扣路](twoleg/external.md)、[配偶换序](../os/vector/suffix.md) | 有限图。未将带同号背景的读数当作正泛函 |
+| X277 | [好质量尺度的提取](operator/density.md)只要求在一列末档 $b$ 前的 $c\log b$ 个二进档中，正比例满足 $r m_T(h_r)\ge\lambda$，即可沿同一子列取得 (P)、穿带分隔及任意多盒的乘积估计 | X257、X120–122、[对数换端](fractal/series.md) | W、H。该条件仍缺，未要求全尺度 U。仅有正上 Banach 密度时尚未取得所需的深度 |
