@@ -624,3 +624,19 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X231 | [多尺度四臂的指数矩](density/forest.md)给[共同删边图的密度插值](clock/patch.md)，改动数的局部增长维数不超过 $2\gamma$ 时，远真角边缘有逆密度 $1+\epsilon$ 阶矩 | [多处四臂](charge/core.md)、[小接线](smoothing/pin.md)、[删边比较](smoothing/collar.md) | H，$\gamma>1/2$ 为小接线指数。每片最细改动需有界，尚未覆盖完整二维切口 |
 | X232 | [多源预算](operator/sparse.md#多源只需检查到对数幂)只需在严重度 $n$ 上测至多对数幂个源。[星形链](sampling/star.md)擦去旧胞后单次移动在二阶收缩，[逐胞填充](sampling/chain.md)只检验四维上端及一阶面 | X169–170、[多段分隔](transmission/ramp.md) | 星形链为有限表。共形应用用 W、U。尚缺跨层保留保护圈的分支数及所弃移动误差 |
 | X233 | [相邻阶增量保序](twoleg/order.md)、[局部计时](twoleg/local.md)及[混合两窗](twoleg/mixture.md)把坏纪录的夹角损失限到有限个折点。[共同背景](operator/corner.md)给单次改腿的内积下界 | X162、X198–199、[双向定向数](pole/gram.md) | 保序为有限图。坏纪录分析用 W、H。仍须在多次换向后保持足够大的内积 |
+
+## 稀疏环与多根同时命中
+
+以下以 W、H 为共同前提，只用到其中一项时另列。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X234 | [两端同弱的余图](pruning/bilateral.md)和[最佳分区](pruning/dilute.md)表明，U 失效会产生稀疏诱导环。每个位置的保留概率上界趋零，每一实现的硬端响应都至少为同一个正数 | X159、[最佳分区](kelvin/bond.md)、[两枚幽灵](../lee/phase/angle.md) | 先定稀疏度再增大格长。没有给稀疏度相对格长的固定幂 |
+| X235 | [Ising 断开代价的分数打包](pruning/packing.md)给定振幅时适用于各色。X234 的图必须在两种振幅律下给出很不相同的传递 | X234、[条件符号](../embedding/gram.md) | 打包为有限图。按全图断开条件取振幅，与诱导图自身取振幅，二者还需比较 |
+| X236 | [内点与平均的尺度比](interior/growth.md)无统一常数时至少有对数增长。[实际路的连通子集](interior/arc.md)在删弱图上仍有严格超一次的覆盖下界 | X158、X161、[尺度比](saddle/average.md) | 覆盖只用 H，排除一份按硬端计的伸缩指数小量 |
+| X237 | [同图多根命中](screening/multiple.md)以 $\lambda_{2k}$ 以下任意幂控制 $k$ 条指定路共同进入一盒的质量。[独立平移拼接](screening/translate.md)使完整盒中实路的覆盖数在三半维单位有一致下尾 | X115、X200、[高阶接线](smoothing/ladder.md)、[接线保护](stress/hole.md) | H。另有 W 时可在多根命中中保留净 $j$ 荷，指数改为 $\lambda_{j+2k}$。三半仍小于 $3-D_2$ |
+| X238 | U 失效时，[三半覆盖](screening/area.md)及[任意多荷的升阶](aperture/multiple.md)合入[同一根的行和](aperture/cover.md)，给 $\lambda_{j+b}\le p_j+\Delta+(3/2-\Delta)(b-1)^2$，$j\ge0,\ b\ge2$。[同一缩点的多条路](aperture/short.md)可同时有零时间原子 | X198–202、X230、X237、[预删](pruning/field.md) | 所加荷数任意固定。只增加一荷时有 $\lambda_{j+1}\le p_j+3/2-\Delta$。仍允许无限多个额外斜率 |
+| X239 | [每一高荷的二次差额](comparison/extra.md#多荷增量迫使每一高荷都有二次差额)给 U 等价于硬端下凸包只多有限个斜率，亦等价于 $\liminf_j(p_j-\lambda_j)/d_j^2<1/[4(2-\Delta)]$ | X201–202、X238 | $d_j=p_j-p_{j-1}$。还没有上盖指数差额 |
+| X240 | [典型中介窗](hitting/median.md)允许任意删弱图中的同号团作乘积下界。[两窗间的中介](twoleg/mediate.md)给折点两侧的夹角费用上界 | X198、X233、[整数背景](winding/quorum.md) | 前者仅需中介窗的二点及行和条件。后者未给跨过所有折点的内积下界 |
+| X241 | U 失效时，[任意强的标度场柱](multiplication/cylinder.md)仍有横向响应下界 $c\exp(-Cn/R)$，同一列半宽 $6R$，全部 $n\ge4R-1$。[多段同时拉长](multiplication/stretch.md)可一次支付全部接缝 | X118、[背景纵场](risk/background.md)、[同向压强](../lee/phase/angle.md) | 拉长只用 H 及切口两侧的平直对称条件。宽度列随场值选择 |
+| X242 | [同时反转末段](column/suffix.md)给带标号的平稳贯穿迹联合落点上界及中段长度几何平均的指数上尾 | X195、X206、[边副本](../large-charge/trajectory.md) | W、假定无界柱曲率纪录。不是 H 下的断言 |

@@ -1,0 +1,15 @@
+# 同场配偶与硬端斜率
+
+三维最近邻自由 XY 在磁化率端点 $\beta_\chi$。W 为[全格距非零磁极限](../normalization.md)，H 为[标准柱曲率一致界](../../os/vector/twist.md)，U 为[固定剂量正场环检验](../winding/replace.md)。下列研究推导待复核。$\lambda_j$ 是[两硬端的一致指数](../smoothing/ladder.md)，$p_j$ 是[在磁场极限内得到的同号团主幂](../multiplication/exponent.md)。
+
+| 编号 | 结论 | 条件与依赖 |
+| --- | --- | --- |
+| Ap1 | [保留同号配偶的一访](visit.md)。给原场再加按弱端二点安排的外环场，带真实时间权的换端误差有严格次一次幂 | W、H、[同场取阶](../marked/aperture.md)、[一访与两窗](../wire/field.md)、[真实场路换序](../tilt/mixed.md)。无时间权的改进见[近端标记](../hitting/mark.md) |
+| Ap2 | [单条路的访问阶乘界](factorial.md)。用场配分比的有序下降计算同一路访问多目标的各阶矩，保留阶数常数 | 有限图用[正交场](../arm/orthogonal.md)、[相对角](../../lee/phase/angle.md)及[绝对时间切口](../../os/vector/suffix.md)。格盒版用 H，普通端因子加 W |
+| Ap3 | [同图重设硬壳](charge.md)。U 失效时，全格零场的同号内团和外团磁矩必须服从增加一荷的界 | W、H、[随机首入面](../screening/face.md)、[有孔壳](../report/cut.md)、[共同转角](../wire.md)。[首入避让](../interior/entrance.md)把面积费用进一步压低固定正幂 |
+| Ap4 | [增量与重数](slope.md)。硬端下凸包的斜率按横向长度计，包含每项物理增量 $p_m-p_{m-1}$ 及其重数。两离散凸共轭之差 $D$ 为非负凸函数 | W、H、[移动外腿](../report/increment.md)、[单端磁主幂](../multiplication/lower.md)、[定向数 Gram](../pole/gram.md)、[单镜到整壳](../screen/period.md) |
+| Ap5 | [一座命中盒加入多荷](multiple.md)。U 失效时每个 $j\ge0,b\ge2$ 有 $\lambda_{j+b}\le p_j+\lambda_1+(2-\lambda_1)(b-1)^2$，故 $D$ 至少二次增长 | W、H、Ap3 的有限图损失、Ap4、[缩点的反向两荷](../screening/charge.md)、[双份 Ginibre](../../infrared/charged.md)、[磁团留盒](../twoleg/shell.md) |
+| Ap6 | [任意条数的短场路](short.md)。U 失效时每个固定 $b$ 都有从同一缩点到实际场的 $b$ 条路，在指定厚环的合计归一时间有零点原子，质量下界是半径比的幂 | W、H、[一荷纪录](../screening/half.md)、[场路预删](../pruning/field.md)、[真实命中](../report/gate.md)、Ap5 的单荷估计 |
+| Ap7 | [三半覆盖与弱端行和](cover.md)。U 失效时 $\lambda_{j+1}\le p_j+3/2-\Delta$，且 $\lambda_{j+b}\le p_j+\Delta+(3/2-\Delta)(b-1)^2$ 于 $b\ge2$ | W、H、Ap5、[独立平移给出的覆盖下界](../screening/translate.md)。两荷版另见[三半门槛](../screening/area.md) |
+
+在 W、H 下，[普通桥命中常数一致有界](../screening/layer.md)等价于 U。Ap4、Ap5 排除了只有有限个额外斜率的失效情形。Ap6 和 Ap7 对新增荷数的费用仍是二次，尚未从两项假设排除无限多个额外斜率或时间零原子。

@@ -17,7 +17,7 @@ $$
   于是 $e_j/d_j\to r$。特别地，若 $r=2$，则 $S\le2$。
 * 若 $r=\infty$，则 $\limsup_j e_j/d_j=\infty$。
 
-没有排除任何 $r\ge2$ 的分支。式 (1) 指原来每个整数荷的最优指数，即使预先没有 $\lambda$ 的凸性。
+以上只用两荷增量。式 (1) 指原来每个整数荷的最优指数，即使预先没有 $\lambda$ 的凸性。文末用多荷增量进一步排除 $2\le r<\infty$。
 
 ## 从最后的最小点读出各项
 
@@ -48,3 +48,30 @@ $$
                   e_k\ge a d_k-a(a-1)/2-S_a .
 $$
 沿这些 $k$ 令 $x\to\infty$，再令 $a\to\infty$ 即可。
+
+## 多荷增量迫使每一高荷都有二次差额
+
+用[三半覆盖及升阶](../aperture/cover.md#结论)时，结论变成
+$$
+       \boxed{\qquad
+         \mathrm U\quad\Longleftrightarrow\quad
+             r<\infty\quad\Longleftrightarrow\quad
+        \liminf_{j\to\infty}\frac{p_j-\lambda_j}{d_j^2}
+                    <\frac1{4(2-\Delta)} .
+             \qquad}                                                \tag{3}
+$$
+事实上设 U 失效。任取整数 $b$ 满足 $2\le b\le j$。以 $a=b-1$，由[相邻增量至多增加一](lag.md#平移两格窗宽)，
+$$
+ \begin{aligned}
+       p_j-\lambda_j
+          &\ge p_j-p_{j-b}-\Delta-(3/2-\Delta)(b-1)^2\\
+          &\ge d_j-\Delta + (d_j-1/2)a-(2-\Delta)a^2 .
+ \end{aligned}
+$$
+取 $a$ 为距 $(d_j-1/2)/(2(2-\Delta))$ 最近的整数。由 $d_j\to\infty$ 和 $d_j\le j-1+\Delta$，充分大的 $j$ 均允许此选择。故
+$$
+         p_j-\lambda_j
+               \ge d_j-\Delta+\frac{(d_j-1/2)^2}{4(2-\Delta)}
+                        -\frac{2-\Delta}4 .                        \tag{4}
+$$
+这就给出失效时对全部大荷的下界，且排除 (1) 中有限个额外斜率的情形。反之 U 使每个 $e_j=0$，故 (3) 成立。这里的二次下界以磁增量 $d_j$ 为自变量，不能把它当成荷数 $j$ 的二次下界。

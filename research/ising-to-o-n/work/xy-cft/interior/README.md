@@ -11,5 +11,7 @@
 | I5 | [窗口前缀](window.md)。按体窗或面窗的真实质量选起点后，I4 的费用可完全去掉。另有同一窗上的相对平移平均幂界 | W、H、I4 的换端步骤、[弱窗矩](../arm/weak.md)。不用 I1–I3。平移平均单独只需 W |
 | I6 | [迟返与首达前时间](return.md)。体窗及面窗的两项均不付硬端费用。固定起点亦有 $M_1(s)^\epsilon$ 版本，下尾指数不随 $\epsilon$ 变化 | I4 或 I5、[全格迟返](../amplitude/first.md)、[全格方向时间](../arm/cone.md)、[双弱端上矩](../wire/pair.md) |
 | I7 | [首入避让](entrance.md)。若 U 失效，单根纪录首入面上可令所有硬壳的增长指数至多 $2-\Delta-\kappa$，$\kappa>0$ 固定。固定入口层也可用。自由切到同阶距离的软响应还有 $1/A$ 增益 | I6、[删圈保护](../fractal/protect.md)、[重拼](../erasure/entrance.md)、[面窗传递](../arm/plane.md)、[局部覆盖](../screening/face.md)、[有孔壳](../report/cut.md)。末段另用[重设硬壳](../aperture/charge.md) |
+| I8 | [尺度比增长](growth.md)。若统一内点比较失败，则每个充分大的尺度比均有 $M(K)\ge c\log K$ | W、H、[远处一次标记](../saddle/average.md)、[删圈保护](../fractal/protect.md)。不依赖 I1–I7 |
+| I9 | [连通子集的覆盖](arc.md)。一条路支撑内任何宏观连通子集都需要至少 $K^{1+\sigma}$ 座相对尺度 $1/K$ 的小盒，例外质量相对硬端至多 $C\exp(-c\sqrt K\log K)$。允许所计区域也任意删弱 | H、[任意阶命中](../aperture/factorial.md)、[小接线](../smoothing/pin.md)。不依赖 I1–I8 |
 
 [尺度比上的增长下限](../saddle/average.md)取遍全部原格半径。I1 尚不能把只依赖 $s$ 的任意小对数幂费用换成只依赖尺度比的费用。[无标记的单端检验](../pruning/window.md)要求给定分隔带与终端窗留出固定正间隙。I6 的方向时间允许根到观测区有截断，但截断与盒半径之比仍进入误差，因此尚不能推出该检验。

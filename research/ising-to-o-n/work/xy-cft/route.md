@@ -91,7 +91,9 @@ $$
 另一条路线比较[同号磁团与硬接线](comparison/lag.md)。同号磁团的指数 $p_j$ 先固定倍率取极限，硬端谐波的指数 $\lambda_j$ 对原格所有倍率一致。两者均已定义，且 $\lambda_j\le p_j$。令 $d_j=p_j-p_{j-1}$，则 $d_j\to\infty$，$0\le d_{j+1}-d_j\le1$。有二择一。
 
 * U 成立时，每一荷都满足 $\lambda_j=p_j$。
-* 若 U 失效，每个 $j\ge3$ 必有 $p_j-\lambda_j\ge2d_j-3$，且硬端下凸包的斜率除全部 $d_j$ 外[至少多出两枚](comparison/extra.md)。
+* 若 U 失效，硬端下凸包除全部 $d_j$ 外会[多出无限多个斜率](comparison/extra.md)，且 $\liminf_j(p_j-\lambda_j)/d_j^2\ge 1/[4(2-\Delta)]$。关键是[实际路的三半覆盖](screening/translate.md)和[一次命中升任意多荷](aperture/cover.md)。
+
+另一必要现象是存在[稀疏诱导环](pruning/dilute.md)。两道等比例硬壳之间，每处保留概率都趋零，每份诱导图的两端响应却都大于固定正数。[分数打包](pruning/packing.md)能在给定两色振幅后控制这种情形，尚缺两种振幅律的比较。
 
 令 $N_j(h,t)$ 为宽度 $t$ 的均匀磁窗的 $j$ 次幂到距离 $h$ 的反射面范数。也可只找[一个高荷](twoleg/profile.md)，使 $N_j^2/(N_{j-1}N_{j+1})$ 在原格联合大尺度上比 $\log(h/t)$ 增长得快。固定倍率先取磁场仍不足以控制此项。
 
