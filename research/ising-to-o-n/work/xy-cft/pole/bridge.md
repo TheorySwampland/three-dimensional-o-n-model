@@ -21,12 +21,13 @@ $$
 $$
 两极限均对单位方向 $e$ 和形状紧集一致。$Y$ 是真格点二荷极限。式 (1) 的原格极限不要求先固定远近尺度比。特别由[三荷裂一腿 (1)](../virial/split.md#单点下界)，对 $|b|=1$，$0<|a|<c_0$，
 $$
+   \limsup_{R\to\infty}\gamma_R^2\lesssim
    \limsup_{r\to\infty,\ R/r\to\infty}
     \frac{C(3x-[rb]-2Re_1)}{b_r b_R^2}
                  \lesssim |a|^{-\alpha} L(a,b)\lesssim 1 .
                                                                   \tag{2}
 $$
-这里并未断言中项在 $a\to0$ 时为小量。要把左端换成三荷比 $\sqrt{k_3(R)g_R}/b_R^2$，尚需额外下界。[背景两核的乘积](../winding/third.md#两侧各挪一枚标签)只给普通二点平方，单独使用会多留下一个 $g_r$。
+这里 $\gamma_R=\sqrt{k_3(R)g_R}/b_R^2$。首个比较采用[经远端的一访 (1)](../endpoint/shell.md#经另一端的一访)，只保留经过 $Re_1$ 的背景开迹。这给出三荷比的平方，未断言可以改成一次幂，也未证明右侧在 $a\to0$ 时为小量。
 
 ## 内部两腿的相对连续性
 
