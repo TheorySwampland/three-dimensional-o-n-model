@@ -21,7 +21,7 @@ $$
 
 [保留全盒温度预算](work/solid/layer.md)进一步使原二点相对损失和局部双向熵均至多 $R^{-1+o(1)}$，两组可在薄层内外分别选。
 
-**还缺三维实心盒的反向界。** 可以只研究一条键 $e$ 的有向流。按条件平均净流平方除以重数改权后，另一组远键上的合计重数相对两份真空会产生无界的总亏量。把这一总亏量界到常数就足够。应利用弱区在横向均匀、其余为原格子以及端点的真实连通结构。[一般图的平行链](work/fidelity/parallel.md)已否定仅从小平方行和与间距出发的统一比较。该反例的两个公共端度数发散。[有向重数披露](work/solid/weight.md)控制少量略过后的双流记录，尚缺流平方改权后的似然估计。另一条检验见[任意偶数条轮廓](work/solid/real.md)，需控制真空配分比。[低斜率次序](work/secondaxis/coincidence.md)在实心盒已有指数障碍。也可用[单轴翻边的热响应](work/solid/hinge.md)，注意前后两张表不同，且[规范协变本身](work/response/ground.md)不足以迫使总变化发散。独立的[删星试验](work/secondaxis/test.md)把单臂与独立删星的差归到非线性余项。
+**还缺三维实心盒的反向界。** 可以只研究一条键 $e$ 的有向流。按条件平均净流平方除以重数改权后，另一组远键上的合计重数相对两份真空会产生无界的总亏量。把这一总亏量界到常数就足够。应利用弱区在横向均匀、其余为原格子以及端点的真实连通结构。[一般图的平行链](work/fidelity/parallel.md)已否定仅从小平方行和与间距出发的统一比较。该反例的两个公共端度数发散。[有向重数披露](work/solid/weight.md)控制少量略过后的双流记录，尚缺流平方改权后的似然估计。另一条检验见[任意偶数条轮廓](work/solid/real.md)，需控制真空配分比。[厚方环](work/secondaxis/annulus.md)给出正下密度尺度的奇通量下界，[线性长轮廓](work/secondaxis/length.md)与[近一维曲线](work/secondaxis/granular.md)在相应几何条件下仍有指数障碍。保留完整桥时钟后，有[净流协方差](work/solid/clockgain.md)与[稀疏改键](work/neutrality/deletion.md)的不同控制。也可用[单轴翻边的热响应](work/solid/hinge.md)，注意前后两张表不同，且[规范协变本身](work/response/ground.md)不足以迫使总变化发散。独立的[删星试验](work/secondaxis/test.md)把单臂与独立删星的差归到非线性余项。
 
 独立的同温度路线见[等长与短键的平移平均](work/erosion/reach.md)。即使再用平移不变性和反射正性，也要避开文末一维例子。若转回[单臂削弱](work/erosion/ray.md)，可让[中间点承接响应](work/erosion/relay.md)。[两条长弧](work/xy/arch.md)排除了任意图上直接提出两点函数平方的做法。单轴振幅的[稀疏精确记录](work/xy/thin-axis.md)与真正降低各向同性耦合是不同操作。
 

@@ -353,6 +353,31 @@
 | D68 | [两种荷的比例](work/solid/hinge.md)翻一键的损失受前后两张表各自的整键热响应控制 | D45，D51，D67 |
 | D69 | [连续权基态反例](work/response/ground.md)在三维实心盒实现规范协变、整割变号及有界逐表总变化 | D67 |
 | D70 | [稀疏反射的反向预算](work/resample/cube.md)在单反号背景给出双荷总敏感度下幂。单荷从全正表出发已读出普通开迹的访问数 | A8，D45，D51，D66–D69 |
+| D71 | [单键反射](work/solid/meeting.md)在普通背景下等价检验同一份流中所有源迹都到达此处 | A8，D45，D68 |
+| D72 | [两块不交奇方格](work/solid/routing.md)使反向键费用可用原键热响应的任意略低于一次幂支付 | D45，D68，D70，D71 |
+| D73 | [固定大小的一组反射](work/solid/packet.md)把相遇比较推广到固定局部支撑 | D66，D71，D72 |
+| D74 | [斜率不受盒宽限制](work/solid/rough.md)的随机切面与次序 | D59，D60 |
+| D75 | [沿随机线小幅削弱](work/solid/tube.md)给保持正号的平均损失界 | A8，D5，D59，D60，D71，D74 |
+| D76 | [Koch 曲线](work/solid/snow.md)在翻动同一真键的条件下给全尺度接触的指数矩 | A8，D59，D60，D65 |
+| D77 | [稀疏真反射组](work/solid/seed.md)在原一荷行和小时可同时放入多组，并给带反射图的导数上界 | A8，D29，D67，D68，D72，D73，D76 |
+| D78 | [厚方环奇通量](work/secondaxis/annulus.md)从 $\beta_\chi$ 起在同一批正下密度尺度上有统一正概率 | A8，D5，D26 |
+| D79 | [共同子图的符号](work/secondaxis/common.md)把实乘数检验的下界从共同圈推广到共同子图 | D58，D60，D65，D78 |
+| D80 | [线性长轮廓](work/secondaxis/length.md)在相应几何条件下必使实乘数检验指数增长 | D59，D60，D74，D78，D79 |
+| D81 | [接近一维的双向 Hölder 曲线](work/secondaxis/granular.md)在固定距离常数后仍有同一障碍 | D76，D78–D80 |
+| D82 | [成组翻转](work/neutrality/jump.md)用无源概率表刻画多键同时反号的响应 | D54，D57，D60，D62，D63，D78，D79 |
+| D83 | [绕孔电流](work/secondaxis/circulation.md)在假设温带内给净流记录的承载约束 | A8，D54，D78 |
+| D84 | [两温度的实际绕孔圈](work/secondaxis/conceal.md)要求同一记录下有指数多个低重叠候选，未要求同次配对出现 | D78，D83 |
+| D85 | [独立随机读有向次数](work/secondaxis/thinning.md)后残余相位特征函数的矩由降温支付 | D78，D79 |
+| D86 | [全图桥半径](work/solid/holonomy.md)可与局部有向窗口联合检验绕孔奇偶 | A8，D1，D63，D64，D72，D73，D78，D79，D85 |
+| D87 | [按时钟标记](work/solid/clockmark.md)允许优先揭示净流大的键 | D78，D85，D86 |
+| D88 | [每键高斯报告](work/solid/gaussian.md)加全图时钟仍可有固定绕孔误判率，固定精度函数允许读该键时钟 | A8，D78，D85–D87 |
+| D89 | [净流协方差平方](work/solid/clockgain.md)由同一键的方差导数支付，可先给全图时钟 | D83，D85–D88 |
+| D90 | [稀疏高谐波](work/neutrality/harmonic.md)在普通背景上限制同号端点矩 | A8，D5，D68，D71 |
+| D91 | [中板确定性删弱](work/neutrality/deletion.md)控制每个固定荷点积的相对损失 | A8，D71，D75，D77 |
+| D92 | [适应性披露](work/neutrality/adaptive.md)允许按先前有向记录决定下一批读数，保留中板强度预算 | D40，D91 |
+| D93 | [独立平均反射轴](work/neutrality/filter.md)给高倍频核的单调性和稀疏线的同号估计 | D68，D90，D91 |
+| D94 | [一次谐波反射](work/neutrality/first.md)控制任意固定阶两端荷的比例 | D67，D77，D90，D91 |
+| D95 | [薄板反射复制](work/neutrality/repeat.md)在稀疏组条件下保留任意固定荷的上界 | A8，D71，D77，D91，D94 |
 
 ## 任意零磁化边界
 
@@ -639,7 +664,7 @@
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，F59–F65，F71–F82，F91，F92，F99–F106，F110–F145，C2，C6，C10–C18，H7–H31。XY 另有 D4–D6、D10–D17、D31–D70 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，F59–F65，F71–F82，F91，F92，F99–F106，F110–F145，C2，C6，C10–C18，H7–H31。XY 另有 D4–D6、D10–D17、D31–D95 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
 | 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，F129–F138，C4，C6，C7，H7–H16 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G87 | 提高放大偏移允许范围或增强平面合并的收益 |
