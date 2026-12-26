@@ -19,7 +19,7 @@ $$
 
 [保留全盒温度预算](work/solid/layer.md)进一步使原二点相对损失和局部双向熵均至多 $R^{-1+o(1)}$，两组可在薄层内外分别选。
 
-**还缺三维实心盒的反向界。** 可以只研究一条键 $e$ 的有向流。按条件平均净流平方除以重数改权后，另一组远键上的合计重数相对两份真空会产生无界的总亏量。把这一总亏量界到常数就足够。应利用弱区在横向均匀、其余为原格子以及端点的真实连通结构。[一般图的平行链](work/fidelity/parallel.md)已否定仅从小平方行和与间距出发的统一比较。该反例的两个公共端度数发散。
+**还缺三维实心盒的反向界。** 可以只研究一条键 $e$ 的有向流。按条件平均净流平方除以重数改权后，另一组远键上的合计重数相对两份真空会产生无界的总亏量。把这一总亏量界到常数就足够。应利用弱区在横向均匀、其余为原格子以及端点的真实连通结构。[一般图的平行链](work/fidelity/parallel.md)已否定仅从小平方行和与间距出发的统一比较。该反例的两个公共端度数发散。[有向重数披露](work/solid/weight.md)控制少量略过后的双流记录，尚缺流平方改权后的似然估计。独立的[删星试验](work/secondaxis/test.md)把单臂与独立删星的差归到非线性余项。
 
 独立的同温度路线见[等长与短键的平移平均](work/erosion/reach.md)。即使再用平移不变性和反射正性，也要避开文末一维例子。若转回[单臂削弱](work/erosion/ray.md)，可让[中间点承接响应](work/erosion/relay.md)。[两条长弧](work/xy/arch.md)排除了任意图上直接提出两点函数平方的做法。单轴振幅的[稀疏精确记录](work/xy/thin-axis.md)与真正降低各向同性耦合是不同操作。
 
@@ -43,5 +43,5 @@ $$
 
 * 对所有 $N$ 的任意外界，[带权采样](work/sampling/surface.md)把任一固定偏差的异常点数压至 $O(R^{2-9/10231})$，[长臂](work/sampling/cluster.md)允许各中心预先取不同投影轴。仍可能在指定点异常。另见[无无穷开簇的方向](work/sign/subspace.md)与[平方投影亏量](work/sign/plane.md)。[消去配对余项](work/sign/sweep.md)已使[三分量一根轴无共存](work/sign/hemisphere.md)及[四分量两轴条件](work/sign/partial.md)足够。三分量剩下的异纯态必须对每根预定轴几乎必然有异号无穷簇共存。定量地，见[逐边选桥](work/sign/scale.md)和[两份开边](work/sign/double.md)，尚须控制实际接触边。[XY 的壁探针](work/sign/probe.md)及[三分量含洞外墙](work/sign/hole.md)只需某一预选轴的实际接触边数一阶矩有限，就能推出该 Gibbs 态等于参考态。
 
-* 普通自由盒固定中心的全列收敛，已有 $N\le4$，另有[形式化的 $N\ge12$](input/README.md#任意临界边界)。[五平面研究推导](work/centerstep/center.md)在任一零磁化点再给 $N=10,11$，待复核。尚余 $5\le N\le9$。现有对数幂的可由[一、二次代价](work/centerstep/rate.md)推进到 $\log\lfloor N/2\rfloor/\log(1/0.2155)$，需越过一。在零场可逼近态中，[一个平移周期](work/rod/line.md)足以确定参考态。两者都没有覆盖任意外自旋。
-* XY 任意外角下，见[边界交接](work/center/status.md)及[条件核索引](work/interface/README.md)。若有互奇态，按独立均匀角固定某些无限稀疏集后仍有互奇态。[真实外墙](work/interface/wall.md)给出固定厚度薄层的条件尾平凡。还缺从薄层到原全格的控制。[相位导数](work/center/phase.md)中须控制记录概率随转角的重新分配，[两臂前段](work/interface/gram.md)中须控制相交修正。
+* 普通自由盒固定中心的全列收敛，已有 $N\le4$，另有[形式化的 $N\ge12$](input/README.md#任意临界边界)。[五平面研究推导](work/centerstep/center.md)在任一零磁化点再给 $N=10,11$，待复核。尚余 $5\le N\le9$。现有对数幂的可由[一、二次代价](work/centerstep/rate.md)推进到 $\log\lfloor N/2\rfloor/\log(1/0.2155)$，需越过一。在零场可逼近态中，[一个平移周期](work/rod/line.md)足以确定参考态。另有[条件圆周奇函数](work/oneaxis/angular.md)的谱判据，尚缺足够好的奇函数方差上界。这些定心结论都没有覆盖任意外自旋。
+* XY 任意外角下，见[边界交接](work/center/status.md)及[条件核索引](work/interface/README.md)。若有互奇态，按独立均匀角固定某些无限稀疏集后仍有互奇态。[真实外墙](work/interface/wall.md)给出固定厚度薄层的条件尾平凡。还缺从薄层到原全格的控制。$N=2,3$ 已能[只留下正号开边](work/sign/directed.md)，外加任意小独立喷洒仍会连接两号无穷簇。下一步要压住正号有限簇在中途的作用。[相位导数](work/center/phase.md)中须控制记录概率随转角的重新分配，[两臂前段](work/interface/gram.md)中须控制相交修正。

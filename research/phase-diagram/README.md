@@ -217,6 +217,8 @@ $$
 
 ## 临界边界
 
+[实际接触的条件矩](work/sign/tail.md)在三分量及 XY 中允许先揭示一号无穷簇。[单号开边再喷洒](work/sign/directed.md)进一步只保留同号有限簇作为中间通道。另一方面，[冻结自由盒磁化率](work/resample/box.md)在任意外界的无序发散点给全部有限分量的体平均下幂。两类读数仍未排除固定原点的异常。
+
 自由盒结果与任意 Gibbs 态的结果分列。此处均可在 $m_*(\beta)=0$ 使用，特别包括 $\beta_*$ 与 $\beta_c$。
 
 [XY 中性荷的统一间隙](work/neutrality/marked.md)允许荷量无上界。[定量空间旋转](work/neutrality/rotation.md)适用于全部 $N$ 的零场无磁化周期极限。[空间差分](work/neutrality/difference.md)将 XY 异态中一处删星代价的下界传到其它位置，按距离至多损失八次幂。
