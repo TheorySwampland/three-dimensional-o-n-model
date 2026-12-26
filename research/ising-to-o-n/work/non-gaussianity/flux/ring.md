@@ -1,107 +1,92 @@
-# 单点转动的交换子与逐环预测
+# 只在一段尺度上用真空二次过环费用
 
-**研究推导，待复核。** 在[小旋度判据](curl.md)所用的局部方形 $D$ 上，取整色报告或双报告，$L$ 为边长，$A=L^2$，$-1\le t\le0$。固定任意有界的报告系数，$\sigma$ 为该盒的一步真外界，$p$ 是给定 $\sigma$ 后的实际报告律。这里用 $N\ge3$，取两个基本转动 $K,H$ 使 $J=KH-HK$。以下 $\mathbb E$ 包括真实外界。
+**研究推导，待复核。** 三维最近邻零场单位球面，固定有限 $N\ge3$，取偶周期磁化率端点及该温度的周期热力学极限。沿用[一级弦](chord.md)的无色真空圈，$N_l(\gamma)$ 是圈 $\gamma$ 从 $Q_{4l}$ 外向 $Q_l$ 内的一向完整过环次数。先固定二进 $R$，取二进 $s$ 满足 $\sqrt R\le s\le R$。以下在同一批充分大偶周期图上取
+$$
+        B_l^{\rm vol}=1+\mathbb E_0\sum_\gamma N_l(\gamma)^2,\qquad
+        B_R^*=\liminf_{\rm vol}
+                \sum_{s\le l\le R,\ l\ {\rm dyadic}}
+                                (l/R)^\eta B_l^{\rm vol},
+                    \qquad 0<\eta<1 .                              \tag{1}
+$$
+不需要无穷体积中已确定的整圈接合。只在格距极限中考虑 $B_R^*$ 有界的子列。下面构造支撑半径 $C s$、能保留原磁源的角流读数，控制正深度反射范数。此页尚不用 Wick 假设。
 
-## 结论
+## 平移对称的点读数
 
-在每份外界下取可测选择的光滑紧支向量场 $G=G(Y,\sigma)$，满足
+置 $\epsilon=s/R$。取立方对称非负光滑函数 $\phi$，积分一，支在单位球内。令 $\phi_\epsilon(w)=\epsilon^{-3}\phi(w/\epsilon)$。按[以格盒选点](../angular/cell.md#以格盒作选点)在 $s$ 尺度连弦，网格平移取遍模 $s$ 的整格余类，作等权平均。以 $X$ 计格点单位，$w$ 为物理坐标，$Rw$ 是整格点。对每一正轴 $i$ 取线性读数
 $$
-       \mathbb E_p |G|^2\le1,\qquad
-       \mathbb E_p\|\nabla G-(\nabla G)^{\mathsf T}\|_{\rm HS}
-                                               \le L^{-b},
-           \qquad b>1.
+       Q_i(w)=\operatorname{avg}\sum_{\text{有向弦}}
+                   \int_{\text{弦}}\phi_\epsilon(X/R-w)\,dX_i/R .    \tag{2}
 $$
-对横点 $i$，以 $Q_r^i$ 表水平最大距离至多 $r$、时间到层 $\{0,1\}$ 最小距离至多 $r$ 的小盒。记 $\mathcal F_r^i$ 为外界 $\sigma$、该小盒内的自旋和该小方内的报告。取 $h=\lfloor L^{1/2}\rfloor$，定义
-$$
-   d_r(G)=\sum_{i:\,\operatorname{dist}(i,D^c)>h}
-       \mathbb E\Big|
-          \mathbb E[G_i\mid\mathcal F_{2r}^i]-
-          \mathbb E[G_i\mid\mathcal F_r^i]\Big|^2 .
-$$
-可选固定 $a,\epsilon>0$，使任意 $2\le r\le L^a$ 有
-$$
-  \boxed{\quad
-     A^{-1}\mathbb E_\sigma
-          |\mathbb E_p[JY\cdot G]|^2
-                  \lesssim L^{-\epsilon}+r\, d_r(G).
-     \quad}                                                         \tag{1}
-$$
+在源图上还保留开链两端作标记。若磁端离 $Rw$ 足够远，则 (2) 完全是[局部箭头和配对读数](mask.md#保留局部配对的板估计)，支在 $Rw+Q_{C s}$，$C$ 为固定常数。有限周期图只需在当前有限区域内指定网格，其余区域可另补中心保持覆盖。
 
-若报告系数还取随机数，每份都用同一参数，不改变 (1)。在二进半径上有 $\sum_r d_r(G)\le1$，由各个条件期望的正交增量。因 $\sum_{\rm 二进}1/r$ 有限，这一条本身没有推出幂下降。由[分组及增压](curl.md#两次替换)，若对所用测试在上述半径内总能找到某个 $r$ 使 $r d_r(G)$ 有统一幂下降，就得到体化学势增压的严格幂改进。反之，若左端不小，则**每一环**都须有相应的增量。增量只读真实自旋与报告，不涉及荷态的额外取样。
+写 $T_F$ 表插入箭头测试 $F$ 的自旋函数，插入标在辐角展开
+$e^{\mathrm i(a-b)(\theta_x-\theta_y)}$
+的项上，正向为 $x\to y$。以
+$$
+            A_i(w)=\mathrm i T_{Q_i(w)}
+$$
+为实值角流。它是 $A_i(0)$ 的平移，对空间反射为极向量，因读数关于全表箭头反向为奇而为实数。支撑不交的两个 $A$ 的自配对等于相应 $Q$ 的真空配对乘负号，因而一个读数的正间隙反射范数至多是其箭头二阶范数。对 $N>2$ 这一计算先固定末 $N-2$ 个坐标，再作平面展开。固定 $R$ 时所有局部箭头多项式矩都可按阶乘尾取极限。
 
-## 单点与一张平滑表
+使用时将每个 $Q_i(w)$ 都截到 $[-R^{10},R^{10}]$。这个更改在下文的普通格点配对与真空二阶范数中只给任意负幂小的误差。事实上在固定大物理盒内，若总重数不超过 $R^5$，则各读数已在截断内，因每条弦的长度至多 $8s+2$。总重数的一次指数矩至多 $e^{C R^3}$，在有固定数目的有向源时只除真空配分也如此，可将有关平面耦合乘 $\mathrm e$。有限个格差的系数和及磁定标至多为固定幂，读数本身至多是总重数乘 $C\epsilon^{-2}$，所以误差可忽略。截断后 (2) 在任一坐标的整板转移上有算子范数上界 $R^{10}$，由[局部测试的板估计](mask.md#保留局部配对的板估计)。这个界不要求对应的自旋函数有多项式上确界。
 
-令 $\chi_i=\min(1,\operatorname{dist}(i,D^c)/r)$，外面取零。取 $\zeta:[0,\infty)\to[0,1]$，在 $[0,1]$ 为一，在 $[3/2,\infty)$ 为零，中间线性。记
-$$
-        c_{ij}=\chi_i\chi_j\zeta(|i-j|_\infty/r),
-                     \qquad c_{ij}=c_{ji}.
-$$
-令 $D_{H,j}$ 为仅在 $Y_j$ 各份报告上转 $H$ 的导数，$D_{H,c_i}=\sum_j c_{ij}D_{H,j}$。相应负对数导数为 $s_{H,c_i}(Y)=-D_{H,c_i}\log p$。同理定义 $K$ 的读数。用
-$$
-     D_{H,c_i}[(KY_i)\cdot G_i]-
-          D_{K,i}\left[\sum_j c_{ij}(HY_j)\cdot G_j\right]
-$$
-对 $i$ 求和。导数打在显式报告上给 $\sum_i\chi_i^2(JY_i)\cdot G_i$，打在 $G$ 上只给旋度。
+## 光滑平均
 
-先乘径向截断，它在 $|Y|\le C_0L$ 为一，$|Y|\ge 2C_0L$ 为零，$C_0$ 足够大。所有转动都不微分它。分部后在第二项交换 $i,j$，有
+先不作截断。设 $s\le n\le R$，$a$ 支在固定物理盒内且有固定的二阶光滑界。在同一 $s$ 尺度多边形上取
 $$
- \begin{aligned}
-    \mathbb E_p[JY\cdot G]
-       &=\sum_i \mathbb E_p\big[
-        ((K Y_i)s_{H,c_i}-(H Y_i)s_{K,c_i})\cdot G_i\big]
-              +O\big(\sqrt{L r}+A L^{-b}+e^{-c A}\big).
- \end{aligned}                                                      \tag{2}
+           Q(a;n)=\operatorname{avg}\sum_{\text{有向弦}}
+                        \int a(X/n)\cdot dX/n .
 $$
-确实旋度在截断内只乘至多 $C |Y|^2$，去掉 $1-\chi_i^2$ 只付 $O(Lr)$ 个点的平方根。余部由高斯尾和 $\mathbb E_p|G|^2\le1$ 控制，两个得分有下节的一致矩估计。这里必须使 $c$ 对称，否则第二个得分未必也是平滑表的得分。
+则
+$$
+                     \|Q(a;n)\|_{2,0}^2
+                                  \lesssim_a (R/n)^\eta B_R^* .     \tag{3}
+$$
+这里范数在真空箭头和配对的局部极限下取。说明[局部多边形估计](../angular/cell.md#面积项和余项)在当前情形的使用。
 
-## 真实盒上的读数
+在 $s\le l\le n$ 间取二进层，固定同一网格平移，粗网在细网内。各次 $l$ 与 $2l$ 层差由直径 $C l$ 的局部闭折线给出。在每个 $2l$ 网点 $c$ 附近的一批折线，积分差是
+$$
+        (l/n)^2\sum_{i\ne j}\partial_i a_j(c/n) F_c^{ij}
+                          +(l/n)^3 H_c .
+$$
+$F_c^{ij}$ 为有向面积除以 $l^2$，$H_c$ 为 Taylor 余量的定标值。关于箭头反向皆奇，$F_c^{ij}$ 还在空间第 $i$ 坐标反射下为奇、第三个坐标反射下为偶。由[闭折线的标记数 (2)](../angular/cell.md#相邻层的闭折线)及[逐圈赋向](chord.md#真空四次费用)，条件于无色圈后各圈角向系数独立、均值零、绝对值至多一。故在有限体积
+$$
+          \|F_c^{ij}\|_{2,0}^2+\|H_c\|_{2,0}^2
+                                  \lesssim B_l^{\rm vol}+B_{2l}^{\rm vol}.
+$$
+只让局部二次矩传到极限。对上述反向奇读数用实自旋函数 $\mathrm i T_F$，在距 $C' l$ 的反射面上范数至多为箭头二阶范数，取 $C'$ 足够大。故[正间隙奇偶界](../../ward/gap-parity.md#定理)在相距 $D\gg l$ 时分别给相关系数上界 $C(l/D)^3$ 及 $C l/D$，即配对绝对值除以两者的箭头二阶范数。其混合性假设由[端点选态](../../continuity/sphere.md)及[遍历态的尾平凡性](../../continuity/glue.md)保证。近处用箭头 Cauchy。对全部中心求和，当前层的方差上界为
+$$
+            C(B_l^{\rm vol}+B_{2l}^{\rm vol})
+                                   (l/n)(1+\log(n/l))
+$$
+在取体积极限的意义下。最粗层只用固定多个中心，以相同的逐圈条件平方处理。由 (1) 可取同一列有限图让各 $B_l^{\rm vol}$ 都有极限，再对标准差求和，用 $0<\eta<1$ 及 Cauchy 即得 (3)。网格平移最后用 Jensen。此证明不涉及 $s$ 以下各层。
 
-把 $c_{ij}$ 从报告层向上下继续，在横点 $j$、时间 $k$ 取
+取任意固定光滑小盒窗 $h$，非负、积分一、每个坐标反射为偶。令 $h_n$ 为 $n^{-3}h(z/n)$ 在整格上的归一化值，$\psi_n=h_n*h_n$。则
 $$
-    \phi_i(j,k)=\chi_i\chi_j
-        \zeta\!\left(
-         \max\big\{|i-j|_\infty,\operatorname{dist}(k,\{0,1\})\big\}/r
-             \right).
+       \left\|\sum_z\psi_n(z) Q_i(z/R)\right\|_{2,0}^2
+                                  \le C_h(R/n)^{4+\eta}B_R^*.      \tag{4}
 $$
-它在给定外界上为零，非零梯度的边端都在 $Q_{2r}^i$，梯度平方和至多 $C r$。在真自旋上按这张表转动 $H$，记负对数导数为 $T_{H,i}$，它仅由相关边的真流给出。两层的转动与报告同时进行时条件噪声核不变，于是
+确实该平均等于 $(R/n)^2 Q(a;n)$，其中
 $$
-     s_{H,c_i}=\mathbb E[T_{H,i}\mid Y,\sigma],\qquad
-          \mathbb E[e^{vT_{H,i}}\mid\sigma]\le e^{C v^2 r}
-               \quad(v\in\mathbb R).
+        a_i(X/n)= n^3 \sum_z\psi_n(z)s^{-3}\phi((X-z)/s),\qquad
+                              a_j=0\quad(j\ne i).
 $$
+$a$ 有一致二阶界。可用 Poisson 求和将 $z$ 的和换成积分，$h_n*h_n$ 以第二份 $h_n$ 的连续延拓定义，在空间变量上每阶导数有 $C_k n^{-3-k}$ 界。变为积分后导数落在此延拓上。对至二阶导数的求和误差，分部积分 $k$ 次给上界 $C_k(n/s)^2 s^{-k}$，取 $k\ge6$ 即可。此处用了 $s\ge\sqrt R$。对截断读数 (4) 同样成立。
 
-第二步用改变变量不改总质量，并将对数密度的二阶余项按边能量控制即可。所以上式得分的四阶范数至多 $C\sqrt r$，支持 (2) 的去截断。在 (2) 内把得分换成 $T_{H,i},T_{K,i}$ 后，先对所有距侧面不超过 $h$ 的横点直接用 Cauchy，两项绝对值之和至多 $C\sqrt{L h r}$。
+## 从平均回到正深度
 
-## 给定内区后的小量
-
-对剩余各点，$Q_r^i$ 上 $\phi_i$ 恒为一。因此
+设 $M(d)$ 是 $A_i(0)$ 关于相距 $d$ 格的坐标格点面的反射范数，$K s\le d\le R$，$K$ 为足够大的固定数。则有
 $$
-        T^{\rm in}_{H,i}=\mathbb E[T_{H,i}\mid\mathcal F_r^i]
+                 \boxed{\quad M(d)^2\lesssim
+                           (R/d)^{4+\eta}B_R^* .\quad}               \tag{5}
 $$
-正是给定外界后 $Q_r^i$ 自旋边缘关于共同转动的负对数导数。给定小盒自旋后，它内部的报告只加独立噪声。置 $d_i(\sigma)$ 为此自旋边缘距原无条件自旋边缘的总变差。则
+证明时以该坐标为时间。先取 $d\ge2K s$，在 $d$ 处用 (4) 平滑，$n=\lfloor\lambda d\rfloor$，$\lambda>0$ 固定充分小且 $K$ 使 $n\ge s$。在正间隙反射空间作联合谱分解，记步能量为 $E$，两维切动量为 $\mathbf p$。相对于中心未移动的向量，平滑的谱乘子为
 $$
-          \mathbb E_\sigma d_i(\sigma)
-                              \le C r^3 h^{-\kappa},                 \tag{3}
+      \left(\sum_z h_n(z)e^{-z_0 E+\mathrm i z_{\rm tan}\cdot\mathbf p}
+             \right)^2 .
 $$
-$\kappa$ 取自[整根耦合](../../uniform-phase-diagram/center/hamming.md#结论)。具体地，在任一半边长 $\lfloor h/8\rfloor$ 的立方体中同时比较给定其外界和未给外界的两份律，经相同周期参考可使平均不等点比例至多 $C h^{-\kappa}$。对立方体中央半区所有小盒位置平均，耦合中小盒有任何一点不同的概率至多 $C r^3 h^{-\kappa}$。在每个小盒中心，只给以该点为中心、半边长 $\lfloor h/2\rfloor$ 的立方体以外的真自旋时，已知信息更少，总变差的平均不增。后一种平均由平移不变性不依赖中心。最后减至只给 $\sigma$ 得 (3)。
-
-记 $\rho_\theta$ 为条件小盒边缘的旋转密度。$L^1$ 中 $\|\rho_\theta-\rho_0\|_1\le4d_i(\sigma)$，因为无条件边缘旋转不变。另有 $\|\rho_\theta''\|_1\le C r$，只需在 $\theta=0$ 验证。用上述 $\phi_i$ 在真盒转动后投到小盒，密度二阶导数的绝对积分至多为 $T_{H,i}$ 的条件二次矩加对数密度二阶导数的绝对上界，两者均至多 $C r$。因此
+严格地说先在比 $d$ 小 $O(n)$ 的距离放基准向量，以全部非负步实现该等式。由每坐标反射偶，$n|\mathbf p|\le c_h$ 时内和至少为 $1/2$，时间方向的实指数可先平均为双曲余弦。由谱锥，$E\le c'_h/n$ 的部分满足此条件。其余用从 $\lfloor d/2\rfloor$ 到 $d$ 的正转移，故
 $$
-     \mathbb E[|T^{\rm in}_{H,i}|\mid\sigma]
-            =\|\rho'_0\|_1\lesssim\sqrt{r\, d_i(\sigma)}.
+          M(d)^2\le C_h (R/n)^{4+\eta}B_R^*
+                       +C e^{-c'_h/\lambda} M(\lfloor d/2\rfloor)^2 .
 $$
-这是取任意步长 $v>0$ 时 $4d_i(\sigma)/v+C r v$ 的上界。再与四阶矩插值，得
-$$
-      \mathbb E[(T^{\rm in}_{H,i})^2\mid\sigma]
-                    \lesssim r\, d_i(\sigma)^{1/3} .
-$$
-乘 $|Y_i|^2$ 后同阶，因为所有真自旋给定后，报告的条件二次矩有界。另一轴同理。
-
-回到 (2)，在给定外界下把 $G_i$ 换成其在 $\mathcal F_{2r}^i$ 上的条件均值。减去 $\mathcal F_r^i$ 上的分量所得之差用 Cauchy，保留项则把真得分投影成 $T^{\rm in}$。再对外界取平方平均并除以 $A$，由 (3) 得
-$$
-       A^{-1}\mathbb E_\sigma|\mathbb E_p[JY\cdot G]|^2
-           \lesssim
-             L^{2-2b}+\frac{h r}L+
-                   r^2 h^{-\kappa/3}+r\,d_r(G).
-$$
-例如取 $0<a<\kappa/16$ 即得 (1)。
+先取 $\lambda$ 小，使第二项的系数足以迭代。起步 $K s\le d\le 2K s$ 直接由 (2) 及 (3) 在 $n=s$ 的界，完成 (5)。对于更大的 $d$，只取到 $R$ 的压缩界即可。
