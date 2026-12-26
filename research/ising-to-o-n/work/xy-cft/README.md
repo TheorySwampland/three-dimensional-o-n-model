@@ -4,11 +4,11 @@
 
 固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**全格距唯一性、无条件共形和无条件应力构造仍待证明。**
 
-**无条件的原格估计。** 由[有号源最佳分区](kelvin/bond.md)、[有孔图浅层表](axis/hole.md)和[外壳界](axis/mask.md)，对普通二点盒和的[倒数求和](growth.md)得到全部半径 $X_R\gtrsim R^{3/2+\tau}$，某个 $\tau>0$。关键输入是[真二荷幂降](drift/power.md)和[全方向三点](drift/cone.md)。[超一次的全历史](virial/record.md)已能与非高斯、原格单层磁迹同时选取。三半以上仍须[同列选择](slope.md)。另见[全反射空间的低能谱锥](modular/vector.md)。
+**无条件的原格估计。** 由[有号源最佳分区](kelvin/bond.md)、[有孔图浅层表](axis/hole.md)和[外壳界](axis/mask.md)，对普通二点盒和的[倒数求和](growth.md)得到全部半径 $X_R\gtrsim R^{3/2+\tau}$，某个 $\tau>0$。关键输入是[真二荷幂降](drift/power.md)和[全方向三点](drift/cone.md)。[超一次的全历史](virial/record.md)已能与非高斯、原格单层磁迹同时选取。三半以上仍须[同列选择](slope.md)，已有[高斯聚点处的亏损尺度比较](recurrent/chain.md)。另见[全反射空间的低能谱锥](modular/vector.md)。
 
 ## 先取条件共形场
 
-[四点共形与非零自旋二信号](mirror/scalar.md)已足以推出全阶共形和单应力 Ward。复返场中可只验[四阶一张平衡荷表的单腿展开](mirror/charge.md)与该信号。也可在[伸缩遍历律](ergodic.md)中只验平均四点。
+[四点共形与非零自旋二信号](mirror/scalar.md)已足以推出全阶共形和单应力 Ward。复返场中可只验[四阶一张平衡荷表的单腿展开](mirror/charge.md)与该信号。也可在[伸缩遍历律](ergodic.md)中只验平均四点，降到[近正四面体的一次换边](coboundary/tetrahedron.md)。带谱条件时可从[非遍历平均](mixture.md)选出带应力样本。
 
 [每阶只展开一枚远磁腿](mirror/annulus.md)即可由长复环带得到全部共形，见[两段射线上的交替和](surface/gap.md)。在复返场上还可[逐阶平均对数尺度](mirror/logarithm.md)，不先取伸缩律。
 
@@ -18,12 +18,12 @@
 
 ## 全格距与竞争单位
 
-[条件唯一共形极限](transfer.md)按 Ising II 的量词分类所有正竞争单位。[非零全格距弱极限](normalization.md)已给伸缩律、实解析分离核、单层原格磁迹。结合盒和严格上极限得 **$1/2<\Delta<3/4$** 及二点局部平方收敛。另有[互补高荷端证明](endpoint/strict.md)。仅有一个非高斯伸缩协变子列时，[单块微扰](kelvin/one.md)已使全部高荷同号点裂消失，不需原列增长率。
+[条件唯一共形极限](transfer.md)按 Ising II 的量词分类所有正竞争单位。[非零全格距弱极限](normalization.md)已给伸缩律、实解析分离核、单层原格磁迹。结合盒和严格上极限得 **$1/2<\Delta<3/4$** 及二点局部平方收敛。另有[互补高荷端证明](endpoint/strict.md)。另有[原格半径对合](coboundary/bare.md)的两格距充要判据。仅有一个非高斯伸缩协变子列时，[单块微扰](kelvin/one.md)已使全部高荷同号点裂消失，不需原列增长率。
 
 全格距收敛还给[真二荷指数](pole/exponent.md) $2\Delta<D_2\le3/2$ 、[两团独立宽度的四点融合](exact.md)、[单格真二荷正规变化](pole/harmonic.md)和[二荷随机分布的两种极限](integrated.md)。唯一性等价于[两个非负荷源的首根逐窗收敛](pole/direct.md)。加[反演比较](pole/inversion.md)等价于全部共形。可合成[单球内的单侧比较](pole/ball.md)、[固定有限点的一次因子](kelvin/marked.md)或[零点计数](zeros.md)。另见[首出与进入](exit/README.md)、[等式场的尺度漂移](isolation/README.md)。只问二点可用[一枚真层预测方差](axis/plane.md)或[无权正和](axis/trace.md)。
 
 ## 格点缺口与模板
 
-* [柱曲率](charge/README.md)、[周期热迹](winding/read.md)、[条带及圆盘熵](entropy/README.md)尚待实际界。已有[柱曲率次线性幂界](intersect/stiff.md)与[低能带磁窗界](charge/band.md)，另在热迹条件下有[横向核性](action/rank.md)。
+* [柱曲率](charge/README.md)、[周期热迹](winding/read.md)、[条带及圆盘熵](entropy/README.md)尚待实际界。已有[柱曲率次线性幂界](intersect/stiff.md)与[低能带磁窗界](charge/band.md)，另有[真平面单位速度](action/unit.md)。在热迹条件下有[横向核性](action/rank.md)、[局部时间平移](energy/flow.md)和[两份正能量](energy/split.md)。
 * [匹配单环](smoothing/mask.md)可压到固定门槛。另见[逐点删减的非负能量](risk/energy.md)、[符号表的正负矩](channel/erasure.md)及[等概率事件](shell.md)。[交替分色的负相关](risk/opposition.md)限制了直接迁移 Ising 正关联的范围。
 * 磁场共形且四磁腿读数 $B>0$ 时，[六对面对角自旋](stress/diagonal.md)给 $C_T=9\Delta^2/(64\pi^2B)$，允许格步半径增长。见[应力索引](stress/README.md)、[固定格步的两项检验](stress/trim.md)与[小洞删边](stress/hole.md)。
