@@ -27,3 +27,5 @@
 [短时间可积](integrable.md)将增压节省传到触面算子。固定磁窗有 $\|M P_d\|\lesssim d^{-1/2}e^{-c\sqrt{\log(1/d)}}$、$\|Y P_d\|\lesssim d^{-1}e^{-c\sqrt{\log(1/d)}}$，余项算子对 $H$ 的相对界为零。
 
 [耦合导数](differential.md)进一步取得相对正场折扣。处理实际开放路径后的配分比只用横向核的一阶下界和 Ginibre 超模性，去掉四次迹与零场加性误差。
+
+[固定幂增压](power.md)在任意非高斯尺度协变磁子列上取得 $\log E e^{t\sum_j F_j}\lesssim n |t|^{2-\omega}$。平面与体窗均可，且对 $p=(2-\omega)/(1-\omega)>2$ 有等时乘子 $|M|^p\lesssim1+H$ 的型界。
