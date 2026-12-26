@@ -16,9 +16,11 @@
 ## 不用柱曲率的报告估计
 
 * 对 $1<q=2\Delta<3/2$，[类空交换与等时消矩](spacelike.md)一次控制任意多枚有界孤立窗。结合[先截裁再取差](../concentration/trim.md)，[连续切向小波](frame.md)或[二进平面分解](../concentration/dyadic.md)给任意立方体完整白噪声报告的单位体积熵上界。无需反演、连续场 Markov 性或柱曲率。
-* [单批额外平面](holder.md)给整空间点预测的均方 Hölder 界和高频壳质量。用[多份后验抽样](../concentration/sample.md)及[相邻层重构](../concentration/reconstruct.md)已可取四阶。另有[法向有限差](normal.md)在全三维格上的有号次高斯估计。
+* [单批额外平面](holder.md)给整空间点预测的均方 Hölder 界和高频壳质量。用[多份后验抽样](../concentration/sample.md)及[相邻层重构](../concentration/reconstruct.md)已可取四阶。另有[法向有限差](normal.md)在全三维格上的有号次高斯估计。[后验副本](../concentration/replica.md)、[空球](../concentration/void.md)及[逐点估计](../concentration/pointwise.md)已给无柱曲率的全报告任意固定阶 Hölder 界。
 
 ## 真实报告的局部原函数
+
+* 对两份共形场，[一次共形移动](transit.md)和[极点尺度积分](flux.md)将全局匹配的割线余项压到第二图一枚近闭四形式。只须处理这一个局部配对，可从[空胞四片边带](../exit/puncture.md)继续。其余单纯形及终面均已在原有双侧预测条件下压小，未使用加权外微分估计。
 
 * [共形前的判据](conformal.md)在标度协变场上用普通胞的四级原函数、保留一枚外圈形式，换得磁场的特殊共形恒等式。所需匹配梯度可从原格[双切自由环](../smoothing/report.md)检验，另需标准柱曲率。共形后与[两场比较](../exit/assemble.md)接合。
 * [热流](transport.md)、[高噪末段](broad.md)、[例外概率](truncate.md)与[随机删点](quantile.md)、[分位连续子串](flag.md)是两种方案。现用[创新旋转](innovation.md)，四级只检验真实布朗测量的一枚终点导数。另有[三阶中心矩判据](third.md)。
@@ -26,5 +28,7 @@
 * [逐级增广](extend.md)把人工交叠上的条件减至单场完整白噪声的创新导数尾。共形前取平坦径向强度，共形后只在[完整球面](sphere.md)上检验。双侧比较时两份辅助报告各自选取。尚缺创新导数尾及原始格表的匹配屏蔽。
 * [混合后验矩与精度微分](block.md)、[高频逐槽小量](hermite.md)把完整球面的[协方差空间加权矩](flat.md)归到[单一有限格宽](grid.md)的平坦匹配环。此处得任意固定阶，尚不足以直接控制长时间乘积。
 * 有限表可改用[分块创新同伦](sequence.md)和[随机排列](order.md)。[贴边真外部的平方指数](whitney.md)使[有限秩分层报告](packet.md)的各个混合进度对角费用都有可加指数界。[分片嵌入](carry.md)准确保留全部原标签。除原始预测条件外，尚缺归一协方差沿每级不重复到达位置的空间乘积界，见[最小树选环](../risk/forest.md)及[短阶段](../exit/phase.md)。
+
+* [条件方差分支](projection.md)每步永久条件化已穿过的坏连通块，[外壳传递](shell.md)给一组可以控制完整球面创新导数的条件。还需好胞的逐样本投影收缩和坏胞联合尾。
 
 与 [Huang 更正版第 40–43 章](https://hexagonmath.org/2612.02399v2)和 [Ising II 的局部选择](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/tree/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Selection)的对应，在于先分类双向差商，再把长度估计局限在一个等式场附近。这里的降维不使用全空间可逆的尺度步。格点尚需导出双向递推、紧性和变分分类，尤其要识别哪些余核系数或单步能量可以由连续角的正性控制。
