@@ -38,6 +38,12 @@
 | L4 | [有活动标量的特制格点规范实现](work/lattice/soft.md) | L1、M1 | 固定非二次面权和协变角截断，额外有隙因子的旋度按 $O(\sqrt a)$ 退出。未把作用量改成 L2 |
 | M3 | [热侧整层二荷幂降和严格磁化率增益](work/mass/plane.md) | M2、T1、临界增长纪录 | 原格估计，指数为某个正数 |
 | M4 | [热磁可见质量与各荷谱底](work/mass/limit.md) | M1、M2、按荷配对 | 需保住宏观二阶矩。可见磁质量与原格缩放质量的等号另有判据 |
+| I3 | [全阶响应、重叠 Ward、共同反射正性](work/insertion/limit.md) | S3、I1，充分输入 I2 | 在所选磁矩列内共同再抽。原角流直接相乘要求流窗互离 |
+| I4 | [互离点的解析核与差商](work/insertion/chart.md) | I3 的矩估计、原格解析图 | 连同 S2 的分离见证，推出共同空间有非零流态 |
+| I5 | [有间隙的板算子](work/insertion/slab.md)、[互离联合旋转](work/insertion/rotation.md)、[含接触的旋转](work/insertion/contact.md) | I2、I3、I4、G5 的局部引理 | 需要两类镜面、聚簇，含原格临界和无序侧 |
+| I6 | [共同的 Wightman 重构](work/insertion/reconstruction.md)和[局部电荷交换子](work/insertion/charge.md) | I5、I3、OS 重构 | 条件 (S) 下磁场与流相互局域。未断言流作用于仅由磁场生成的空间 |
+| R3 | [楔形四分之一转动](work/radial/quarter.md)和[法向流的磁投影](work/radial/normal.md) | R1、三点解析与两点幂界如 I2–I4 | 再加磁对的角范数检验，给规范三点和法向二点下界 |
+| R4 | [饱和时的全部互离槽识别](work/radial/equality.md) | R3、联合反射正与解析核 | 一处法向二点达到下界，强于只定电荷 |
 
 ## 交接
 
