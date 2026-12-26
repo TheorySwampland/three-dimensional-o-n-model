@@ -48,7 +48,7 @@ $$
 
 ## 任意临界边界
 
-* [可和温区](work/response/summable.md)已得到任意确定外自旋下的一致指数短臂及 Gibbs 唯一性，限 $\beta\notin\mathcal D_N$。进一步有[整个内盒的指数比较](work/response/interior.md)和[非零场下的统一尺度](work/response/reach.md)，后者随撤场发散。核心是[多变量边界比较](work/sign/julia.md)、[先同号再按外端计费](work/response/animal.md)和[一根轴的对角识别](work/response/diagonal.md)。在临界点，[正场横核比较](work/response/insulate.md)仍适用于一轴无异号共存或普通自由盒极限。若与参考态不同，则[指定根的两项增长](work/response/rooted.md)必须同时出现。一般临界边界还缺消除冲突和加权和的上界。自由盒可另用[固定位置场反向下降](work/oneaxis/reverse.md)与[原图低谱变号](work/oneaxis/alternation.md)的限制。
+* [可和温区](work/response/summable.md)已得到任意确定外自旋下的一致指数短臂及 Gibbs 唯一性，限 $\beta\notin\mathcal D_N$。进一步有[整个内盒的指数比较](work/response/interior.md)和[非零场下的统一尺度](work/response/reach.md)，后者在齐次场用[已达簇的转角](work/sign/revolve.md)将起始距离降到 $C h^{-1}\log(2/h)$，仅已知横核指数尾时可用[长分量的方差](work/sign/trunk.md)。撤场时两者仍发散。核心是[多变量边界比较](work/sign/julia.md)、[先同号再按外端计费](work/response/animal.md)和[一根轴的对角识别](work/response/diagonal.md)。在临界点，[正场横核比较](work/response/insulate.md)仍适用于一轴无异号共存或普通自由盒极限。若与参考态不同，则[指定根的两项增长](work/response/rooted.md)必须同时出现。一般临界边界还缺消除冲突和加权和的上界。自由盒可另用[固定位置场反向下降](work/oneaxis/reverse.md)、[多枚相对角零点](work/centerstep/pole.md)在[远处](work/centerstep/residue.md)的反向响应与[原图低谱变号](work/oneaxis/alternation.md)的限制。
 
 * 自由柱可将[所有切口同时减到迹三](work/centerstep/posterior.md)或用[完整报告](work/centerstep/fourth.md)。同强端场的[一阶响应](work/response/capacity.md)及[减弱跨块键判据](work/response/propagator.md)都还须控制增益沿高斯记录的累积。直接在真实球面用[空间块内平滑](work/oneaxis/witten.md)已经控制全部大谱。以 $X,Y$ 记公共柱中部的位移二、四次量，[内部估计](work/oneaxis/interior.md)要求中心异常时 $X^4Y\gtrsim L^{10}\log^5L$，尚缺位移尾的独立上界。
 
