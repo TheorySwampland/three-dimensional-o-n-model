@@ -166,3 +166,38 @@ $$
 这给出 (8)。去掉支撑分离时，$\mathcal M$ 的近对角质量由[真实双访](../nullcone/full.md#结论)趋于可任意小，因为极限两刀密度只有局部可积的 $G(x-i)$ 一份奇性。余部用有限个分离盒覆盖。最后 $N=3,4$ 的[双端比较 (4)](../fock/reserve.md#两条指定桥)逐图给 $0\le A_{ix}\le S_{ix}$，遂有 (9)。
 
 在 (5) 中，若按两刀单位衡量，尚多出一份 $m_R D_i$；而且还要在正剂量的随机初图上使用。因此 (8)–(9) 没有消去 (5) 的异号项。
+
+## 全时段的补偿鞅
+
+另有不要求 W 的有限图推论。允许每处速率 $v_x(s)$ 为有界非负可预测量，按所用速率计算 (5) 的 $C_-$。令
+$$
+   J_s=\sum_x v_x(s) S_{xx}(q(s-)),\qquad
+   M_r=V(q(r))-V(q(0))+\int_0^r J_s ds,\qquad
+   \eta=d(q(0))+2\mathbb E\int_0^t C_-(q(s-))ds .
+$$
+初图确定，记 $V_0=V(q(0))$。则
+$$
+   \boxed{\quad
+    \mathbb E\sup_{r\le t}\sqrt{d(q(r))}\le 2\sqrt\eta,
+       \qquad
+    \mathbb E\sup_{r\le t}|M_r|^2\lesssim \eta+V_0\sqrt\eta .
+         \quad}                                                    \tag{11}
+$$
+特别当 $N=2$ 时可直接取 $\eta=d(q(0))$，常数不依赖总剂量和点数。一般 $N$ 下，若 $V_0$ 有界且初图亏损趋零，全时段亏损上确界依概率趋零的充要条件为 $\mathbb E[M]_t\to0$，$[M]_t$ 为跳差平方和。
+
+为证 (11)，由 (2)，在 $d(q(r))$ 上加
+$2\mathbb E[\int_r^t C_-(q(s-))ds\mid\mathcal F_r]$
+即非负上鞅。最大不等式给首项，且 $\|\sup_{r\le t}\sqrt{d(q(r))}\|_{3/2}\lesssim\sqrt\eta$。取 $V$ 的任意正整数次幂 $k$，由 Jensen 它不超过真实磁矩 $\langle (X_f^1)^{2k}\rangle$。这个上界由多桥生成元是非负上鞅，初值至多 $(2k-1)!!V_0^k$，见[实源乘积](../traceaxis/tilt.md#与普通源相同的交错)。取 $k=4$ 可得 $\|\sup_{r\le t}V(q(r))\|_3\lesssim V_0$。写 $H_r=\int_0^r J_sds$，对 $H_t^3$ 用补偿鞅 $M$ 及分部积分，
+$$
+    \mathbb E H_t^3=-3\mathbb E\int_0^t H_r^2 dV(q(r))
+       \le 3\mathbb E[H_t^2\sup_{r\le t}V(q(r))],
+$$
+故 $\|H_t\|_3\lesssim V_0$。
+
+最后 (4) 第一项介于零与 $2 S_{xx}\sqrt d$ 之间。确实在固定负荷源 $\bar z_f$ 下，于正源 $u f$ 依次插入两枚 $z_x$，每行按其常数项归一。三行在 $u=0$ 的一阶导数分别为 $V$、一臂后的方差均值及两臂后的方差均值。按[同号腿的交错](../traceaxis/exchange.md#全部负腿取真实终点窗)，每步之差在零和初始最大根参数之间，后者至多 $\sqrt d$。零质量时无需相除。因此由 (4) 和 Hölder，
+$$
+    \mathbb E[M]_t\le \mathbb E d(q(t))
+                    +4\mathbb E[H_t\sup_{r\le t}\sqrt{d(q(r))}]
+              \lesssim \eta+V_0\sqrt\eta .
+$$
+由二阶极大不等式得 (11)。同一式得到必要性，其中若全时段亏损上确界依概率趋零，按前述磁矩高阶上界可升到所需范数。充分性则由 (4) 将 $C_-$ 换成二次跳差率的一半，重复非负上鞅证明即可。
