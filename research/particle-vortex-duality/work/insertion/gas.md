@@ -87,3 +87,40 @@ $$
 令 $r_k\le\min(1,\xi_k/2)$，在多项式各根上展开以零为基点的对数。$j$ 阶系数绝对值至多 $2kv(\omega/\xi_k)^j/j$，前 $k$ 阶内为 $\kappa_j(Z)/j!$，其中 $1\le j<k$。从第 $k$ 阶起求和并取实部，即得 (1)。在只关心固定低阶累积量的场合，也可先用任意更高阶的多项式，再独立地让测试幅度趋零。
 
 这里没有声称真面指数本身在半径 $\xi_k/\omega$ 内解析无零。大盘内无零的是**特制的多项式**。这个区分允许极小的非零贯穿概率和随 $M$ 缩短的虚周期共存。
+
+## 纯虚源只需变化量小
+
+若把 $Z$ 换成 $\mathrm iZ$，(1) 的左边改为 $\log E e^{\mathrm i Z}$ 与相应累积量多项式之差的模，则**只需 $\omega\le r_k$，无需幅度条件**。的确
+$$
+       |e^{\mathrm i w}-\sum_{j=0}^{k-1}(\mathrm i w)^j/j!|
+                                   \le |w|^k/k!\qquad(w\in\mathbb R).
+$$
+所以多项式证明中 $\exp(Cb\Delta_c)$ 可换成一，只用 (3) 第二式。为识别 $D_k(1)$ 和原点的导数，直接用实际历史的有界相位，并在纯虚轴上取实参数导数。各阶矩在固定有限环面按[分量费用](terminal.md#插入和估计)可积，允许直接微分。原特征函数严格正，故取对数实部的证明不变。特别
+$$
+        \left|\log E e^{\mathrm i Z}
+                       +\tfrac12\operatorname{Var} Z\right|
+                              \le C_4 v\,\omega^4 .               \tag{4}
+$$
+
+## 取回单个好键的弱耦合因子
+
+纯虚源的可用区和误差还可改进。令 $g=g_0,\ \ell=\ell_0,\ \sigma=g\ell^4$。对每个固定 $k$，$\ell$ 充分大时，若 $\sigma\omega\le c_k$，则对纯虚偏移有
+$$
+  \boxed{\quad
+   \left|\log E e^{\mathrm i Z}
+                -\sum_{j=1}^{k-1}\mathrm i^j\kappa_j(Z)/j!\right|
+                      \le C_k v\,(\sigma\omega)^k .
+       \quad}                                                     \tag{5}
+$$
+$c_k,C_k$ 可与 $\ell,N,M$ 无关。即使 $\omega$ 大于一也可用。作如下两处修改。
+
+* 在 $W(\sigma_{\rm fam})$ 外，每个末层键的实主角至多 $gP_w=g\ell^4$，故单站 $|u_y|\le C\sigma\omega$。在该站标签不满足窗口时将单站乘子定义为一即可，实际外部权已含窗口。对 $P_k(z,\mathrm i u_y)$ 只用纯虚 Taylor 余项，故可取 $|z|\le c'_k/(\sigma\omega)$ 而仍有 $\sup|P_y-1|\le\gamma$。
+* 每个 $W(c)$ 内，把所有单站的 $u_y$ 与 $U_c$ **先相加**，然后只用一个多项式。所得 $w_c=U_c+\sum_{y\in W(c)}u_y$ 满足 $|w_c|\le C\omega\Delta_c^2$，因各主值角至多 $\pi$。对同一个 $z$ 盘，
+$$
+       |P_k(z,\mathrm i w_c)|
+                   \le\sum_{j=0}^k (C c'_k\Delta_c^2/\sigma)^j/j!
+                   \le \exp(\Delta_c/16).
+$$
+最后一步使用[末层分量的实际扩大](https://github.com/marikgoldstein/qed3-mass-gap/blob/ae798153b56caf21b5efdfac843fa8aeece07744/lean/Paper/PaperStrc.lean#L169-L204)和[几何常数](https://github.com/marikgoldstein/qed3-mass-gap/blob/ae798153b56caf21b5efdfac843fa8aeece07744/lean/Paper/PaperAdmF.lean#L76-L84)。任一非空 $W(c)$ 含半径 $4r$ 的整球，$r\ge K_{\rm win}\ell_1$，$M\ge100r$。故 $\Delta_c\ge|W(c)|\ge c\ell^3$，而上面有限和的对数仅为 $O_k(1+\ell+\log\Delta_c)$。这里若在大分量内逐站单独取多项式，就不能如此吸收。
+
+非零分量多项式的个数和外部单点个数仍分别至多 $v$，因为分量支撑互离且多计一圈已包括所有单站项。重复根展开证 (5)。若还限制原来的实幅度 $\|A\|_\infty\le b\ell$，同一改进也适用于实源，只需把 $b$ 及 $\omega$ 的旧上界取小，给 $e^{|w_c|}$ 留出一半分量费用。以下主要使用不限制幅度的纯虚式。
