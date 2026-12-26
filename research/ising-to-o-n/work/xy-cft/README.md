@@ -6,9 +6,11 @@
 
 **无条件的原格估计。** 由[有号源最佳分区](kelvin/bond.md)、[有孔图浅层表](axis/hole.md)和[外壳界](axis/mask.md)，对普通二点盒和的[倒数求和](growth.md)得到全部半径 $X_R\gtrsim R^{3/2+\tau}$，某个 $\tau>0$。[逐点严格下界](axis/strict.md)还给 $G(x)\gtrsim(1+|x|)^{-3/2+\delta}$，$\delta>0$。关键输入是[真二荷幂降](drift/power.md)和[全方向三点](drift/cone.md)。[超一次的全历史](virial/record.md)已能与非高斯、原格单层磁迹同时选取。三半以上仍须[同列选择](slope.md)，已有[高斯聚点处的亏损尺度比较](recurrent/chain.md)。[相遇时序选段](leaf.md)和[变长标记](virial/variable.md)已使[二荷和](drift/root.md)在所有大半径满足 $Y_R\ge\exp(c\sqrt{\log R})$，仍缺正上幂。另见[全反射空间的低能谱锥](modular/vector.md)。
 
+**从单盒接到应力。** 已有非零全格距极限时，[标准柱曲率界](../os/vector/twist.md)与[单盒磁恢复 (P)](entropy/grid.md)给[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。此时共形只缺一枚迹二点为零。若成立，自动有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
+
 ## 先取条件共形场
 
-只在一只小球内测[反演差乘总磁化的符号](coboundary/imbalance.md)，一向平均判据已可在经验支撑上逐份给出全阶共形。另由[二进环倒序相对熵](arrow.md)次线性可取非高斯共形子列，不预设指数。另见[两层正耦合的一阶响应](coboundary/coupling.md)，可同时问全列。
+见[一条解析曲线上的翻号概率](coboundary/binary.md)和[两个固定小窗的一轴平移](locality/signal.md)。只在一只小球内测[反演差乘总磁化的符号](coboundary/imbalance.md)，一向平均判据已可在经验支撑上逐份给出全阶共形。另由[二进环倒序相对熵](arrow.md)次线性可取非高斯共形子列，不预设指数。另见[两层正耦合的一阶响应](coboundary/coupling.md)，可同时问全列。
 
 [两项平均四点检验](coboundary/filter.md)可从一份二进前缀极限同时取出非高斯共形子列和非零格点应力。只用近正四面体的一向换边与三个相邻倍率的剪切读数，不先定维数。两项格点检验尚缺。
 
@@ -24,7 +26,7 @@
 
 [条件唯一共形极限](transfer.md)按 Ising II 的量词分类所有正竞争单位。[非零全格距弱极限](normalization.md)已给伸缩律、实解析分离核、单层原格磁迹。结合盒和严格上极限得 **$1/2<\Delta<3/4$** 及二点局部平方收敛。另有[互补高荷端证明](endpoint/strict.md)。另有[原格半径对合](coboundary/bare.md)的两格距充要判据。仅有一个非高斯伸缩协变子列时，[单块微扰](kelvin/one.md)已使全部高荷同号点裂消失，不需原列增长率。
 
-全格距收敛还给[真二荷指数](pole/exponent.md) $2\Delta<D_2\le3/2$ 、[两团独立宽度的四点融合](exact.md)、[单格真二荷正规变化](pole/harmonic.md)和[二荷随机分布的两种极限](integrated.md)。加共形即有[三荷严格谱隙](endpoint/gap.md)。再加标准柱曲率界可用[前三荷全正边界](crown.md)。若另有[匹配环](third.md)或[一项正场混合压强](wall.md)则得 $D_2<3/2$，只余局部平方。用 $B>0$ 替代这项附加检验时，[可见能量上界](visitor.md)使端点情形必产生[独立的非高斯场](pole/random.md)。唯一性等价于[两个非负荷源的首根逐窗收敛](pole/direct.md)，可用[一份聚点的单侧平方](affine.md)识别。也可只读[一只球内的绝对磁化比](coboundary/zonoid.md)。加[反演比较](pole/inversion.md)等价于全部共形。可合成[单球内的单侧比较](pole/ball.md)、[固定有限点的一次因子](kelvin/marked.md)或[零点计数](zeros.md)。另见[首出与进入](exit/README.md)、[等式场的尺度漂移](isolation/README.md)。只问二点可用[一枚真层预测方差](axis/plane.md)或[无权正和](axis/trace.md)。
+全格距收敛还给[真二荷指数](pole/exponent.md) $2\Delta<D_2\le3/2$ 、[两团独立宽度的四点融合](exact.md)、[单格真二荷正规变化](pole/harmonic.md)和[二荷随机分布的两种极限](integrated.md)。加共形即有[三荷严格谱隙](endpoint/gap.md)。再加标准柱曲率界可用[前三荷全正边界](crown.md)。若另有[匹配环](third.md)或[一项正场混合压强](wall.md)则得 $D_2<3/2$，只余局部平方。用 $B>0$ 替代该检验时，[独立桥同步](endpoint/packet.md)也排除等号。全荷识别另有[中间正场证明](surface/all.md)。唯一性等价于[两个非负荷源的首根逐窗收敛](pole/direct.md)，可用[一份聚点的单侧平方](affine.md)识别。也可只读[一只球内的绝对磁化比](coboundary/zonoid.md)。加[反演比较](pole/inversion.md)等价于全部共形。可合成[单球内的单侧比较](pole/ball.md)、[固定有限点的一次因子](kelvin/marked.md)或[零点计数](zeros.md)。另见[首出与进入](exit/README.md)、[等式场的尺度漂移](isolation/README.md)。只问二点可用[一枚真层预测方差](axis/plane.md)或[无权正和](axis/trace.md)。
 
 ## 格点缺口与模板
 
