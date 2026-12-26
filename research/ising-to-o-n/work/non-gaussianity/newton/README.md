@@ -12,5 +12,6 @@
 | N6 | [上指数路线](cap.md)、[平坦尺度](edge.md)、[去重迹下界](trace.md)、[合并上界](../returnpath/midpoint.md) | [磁上指数二](limit.md)时 $p=\limsup\log_R(R^3 b_R)\ge15/11$。较早的次数改进与一般 $x$ 的结果见总表 B10、B15、B22 起的条目 |
 | N7 | N1、N4 的逐项平方、[可变阶数](../continuation/alternative.md) | [截去大矩阵元](truncation.md)在 $2\le\rho<12/5$ 给 $b_s/g_s^2\gtrsim Y^{6/\rho-2}[1+\log(2+Y/u)]^{-C}$，其中 $Y=b_r/g_r^2$ |
 | N8 | [有向反平均值](../schur/report.md)、[两端窗同号亏损](../../../../phase-diagram/work/doubling/twin.md)、[一根弱腿](../unmarked/extra/weak.md)、N1 内端 | [固定一枚远腿](directed.md)跨两个普通磁尺度。长步付距离比平方，短步只要求末半径的同窗亏损足够小 |
+| N9 | N8、[分离格差](../continuation/visits/lattice.md)、[相对平坦判据](slice.md) | [长短步合计](relay.md)不假设 W 即给 $x=2\Rightarrow p=2$。加 W 后有 $v\gtrsim_\epsilon(s/r)^{1-\epsilon}u^2$，内端允许 $3/2<\rho<3$ |
 
-N4 要越过指数二，仍缺可保留固定正比例且条件磁相关达到 $\sqrt u$ 量级的筛选。N5 的留侧比较还须覆盖实际弱桥的足够质量。N6 尚不能给出 $p>3/2$ 所需的可积纪录。
+N9 在 W 下直接越过了指数二。N4 尚缺保留固定比例并有磁相关正下界的筛选，N5 尚缺留侧质量。两者若能补齐，可望省去 W。
