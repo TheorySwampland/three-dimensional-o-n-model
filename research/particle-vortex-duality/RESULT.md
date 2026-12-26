@@ -1255,6 +1255,7 @@
 | L184 | [正链角展开](work/uniform/mark.md)、[未动边的指定配对](work/uniform/pairing.md)、[奇根双路](work/uniform/route.md)及[逐分量求和](work/uniform/chain.md) | L149、L2、L168、L41、L148、XY 有标号删路比较 | 普通软标量立方格，$g=2\pi\sqrt c$、$c_0\le c<c_\chi$、站势 $\lambda(r^2-v^2)^2$，$v,\lambda v^2$ 充分大。定支撑、由固定次整数多项式控制的两份局部反号奇读数，按 $e^{2\alpha d_t}$ 加权的二点绝对值至多 $C\sum_{j\ge0}(C'\Phi_c(\alpha)/v^2)^j$，$0\le\alpha<M(c)$，偶周期充分大。两路不共标签配对，允许几何相交 |
 | L185 | [冻结无序区的真实磁通谱底](work/uniform/gap.md)与[局部反号奇空间](work/uniform/odd.md) | L184、L149、M98、L148、L154、L9、L147、L163、L54 | 同 L184，任一正方偶周期聚点，$v^2\ge C\Phi_c(\alpha)$ 则真实单面磁通二点至多 $C e^{-2\alpha\lvert x-y\rvert_\infty}$。$m=\min(1,M(c))$、$v\ge C/m$ 时，全部有界局部反号奇磁通函数合并谱底满足 $2M-C'/(mv^2)\le\Delta_X^-\le2M_{1,v}\le2M$。未证单一线性面总能达到该底 |
 | L186 | [原 Maxwell 的角乘子与真实流板](work/uniform/dual.md) | I47、B78、L2、L9、G59、L54、L39、L19、XY 面对角谱锥与解析图 | 普通齐次软标量格，$0<c=g^2/(4\pi^2)\le c_1$、逐层 $\lambda>0$，二次项任意。角侧 $Y$ 与真实磁通 $X$ 在异边的二点反号，同边另有 $c$ 接触。法向一步插入 $B$ 和切向乘子 $C$ 有 $\lVert B\rVert\lesssim\sqrt c\lVert\chi\rVert_2$、$\lVert CT\rVert\lesssim\sqrt c\lVert D_\perp\chi\rVert_2$ 和 $TB-BT=TCT$，允许转移有零空间。低能谱锥常数一另用面对角反射 |
+| L187 | [小时间荷跃变](work/uniform/local.md)与[单位传播锥内的真空交换子](work/uniform/cone.md) | L186、I47、B78、B28、XY 小盒截断 | 同 L186，加坐标和面对角反射。真空与两枚相隔 $L$ 的单位反荷读数，空间切口在两点附近分别为一、零，梯度距两点均严格超过 $dL$。对固定 $0<d<1/2$，缩放时间 $[-d,d]$ 内高斯平滑的真空局部荷交换子等于对应两点加 $O(L^{-\infty})$，未推广到任意实时间外态 |
 
 ## P 两侧比较
 
