@@ -79,7 +79,7 @@ $$
 
 ## 最小幂包络
 
-令 $h(1)=1$。取 $0<D\le7/4$，设
+令 $h(1)=1$。取 $0<D<2$，设
 $$
              p_R=\max_{1\le s\le R} (s/R)^D h(s),\qquad
              \lambda_R=p_R^{-1},\qquad
@@ -87,13 +87,13 @@ $$
 $$
 于是有 $c\le p_s/p_R\le(R/s)^D$ 对 $1\le s\le R$ 成立。上界来自保留历史极大项。下界只需 $h(R)\le C h(s)$。在 $Q_{4R}$ 中用两道整壳的条件 Jensen，再切断 $Q_{4s}$ 出边，$\partial Q_s$ 的边缘由[单向删边比较](collar.md#整块与整壳的总变差)至多为 $Q_{4s}$ 自由边缘的常数倍，正给此式。若 $s=1$ 直接用有界性。(7) 在满足 $p_R\ge h(R),\ p_s/p_R\le(R/s)^D$ 的所有单位中逐点最小。
 
-现在另假设各格点尺度 $v_s/v_R\lesssim (R/s)^{\Delta_*}$，$1/2<\Delta_*<1$。则[自由盒单标判据](collar.md)的**热输入已齐**。对 $\beta_c+\lambda_R b_R(e)/R^3$ 可共同选列作[紧支形变](volume.md)和[整空间升温](hot.md)，包括任意有界局部弱收敛非正表。若 $\Delta_*<7/8$，选 $2\Delta_*<D\le7/4$，由 (6) 还有
+现在另假设各格点尺度 $v_s/v_R\lesssim (R/s)^{\Delta_*}$，$1/2<\Delta_*<1$。则[积分热对判据](block.md)的**热输入已齐**。$D\le7/4$ 还可用[逐位置的自由盒单标判据](collar.md)。对 $\beta_c+\lambda_R b_R(e)/R^3$ 可共同选列作[紧支形变](volume.md)和[整空间升温](hot.md)，包括任意有界局部弱收敛非正表。选 $2\Delta_*<D<2$，由 (6) 还有
 $$
               p_R\lesssim A_R R^{-\min(\delta,D-2\Delta_*)},
         \qquad
              \frac1{T_R}\gtrsim
                          R^{\min(\delta,D-2\Delta_*)}/X_R .         \tag{8}
 $$
-例如[全格距非零的情形](../../../ising-to-o-n/work/xy-cft/normalization.md)可选 $\Delta_*<3/4$。真实均匀升温 $\beta_R(t)=\beta_c-t/(3T_R)$ 的质量满足 $m(\beta_R(t))\lesssim_t R^{-1}$，二点在每个固定物理距离仍有临界量级。流结论另需相应的流输入。
+例如[全格距非零的情形](../../../ising-to-o-n/work/xy-cft/normalization.md)可选 $\Delta_*<3/4$。真实均匀升温 $\beta_R(t)=\beta_c-t/(3T_R)$ 的质量满足 $m(\beta_R(t))\lesssim_t R^{-1}$，二点在每个固定物理距离仍有临界量级。标准柱曲率给出[单键整壳预测](../shell/edge.md)和[光滑流窗](../shell/gram.md)，故还可取[带积分热对的多流紧支形变](blend.md)和[整空间升温](background.md)，包括相位微分中的接触项。
 
-**这还没有证明热差可见。** (7) 可能长期由小半径决定。即使 $h(R)$ 与 $p_R$ 同阶，达到该一阶范数的壳测试也未必能在极限中由磁场读取。检验真形变仍可用[非零一阶磁响应](hot.md#怎样确认是真形变)或[周期小盒的质量下界](cell.md)。
+**这还没有证明热差在磁场上可见。** (7) 可能长期由小半径决定。即使 $h(R)$ 与 $p_R$ 同阶，[热二点非退化及等价的全格单位](pin.md)也未保证该非零热读数能在极限中由磁场读取。[纪录尺度的热检验](witness.md)给出全正壳与原格热响应的联系。检验真形变也可用[非零一阶磁响应](hot.md#怎样确认是真形变)或[周期小盒的质量下界](cell.md)。

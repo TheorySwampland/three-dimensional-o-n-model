@@ -133,6 +133,11 @@
 | I14 | [孤立尺度的投影取等](work/insertion/saturation.md) | I13 | 一次正时间范数相等即保留全部互离多流 |
 | I15 | [三线与带源指数矩](work/insertion/interpolation.md)、[等温线](work/insertion/pressure.md)和[自由波形压强](work/insertion/wave.md) | I12–I14 的构造、S3、层转移与镜像复制 | 稀疏尺度 $m^3\Gamma_m(s_0)$ 有界即可得含接触的指数矩和纯磁强局域流，仍需同列磁输入。此判据未证 |
 | B11 | [三点联合解析图](work/bound/chart.md)与[磁管集中](work/bound/tube.md) | B4、B6、B7、P6 | 前者需对数控制，后者只用分离流衰减和磁见证 |
+| M12 | [实频与加倍虚频](work/mass/response.md)、[边界弱导数](work/mass/pole.md)、[逆层核](work/mass/jump.md)和[中心窗](work/mass/center.md) | M2、M4–M6、M11 的尺度比较 | [质量导读](work/mass/README.md)分列非退化、质量等号与原子。比较条件未证。M8 可用 I15 的带源输入 |
+| T13 | [传入自由盒](work/thermal/reflection.md)、[热方向见证](work/thermal/witness.md)与[留缝正壁](work/thermal/pin.md) | T10、T12、删边与整壳预测 | 热预测达到包络比例时，分离热二点非零。传到磁场另需匹配检验 |
+| T14 | [积分热对归纳](work/thermal/block.md)与[全部流接触](work/thermal/blend.md) | H1–H2、T10、T12 | 柱曲率与磁尺度条件下，允许热尺度上指数严格小于二，推广紧支和整空间热响应 |
+| R12 | [双锥实现旋转的真空代价](work/radial/collar.md) | 磁共形输入 M，构造上界另用 I9 或 I12–I13 | 下界只需 M。柱条件或复返下上下同阶，未假设磁应力 |
+| R13 | [磁对 Casimir 的零投影](work/radial/casimir.md)和[质量乘子](work/radial/weight.md) | R1 的磁模板、I9 或 I13、R10 谱法 | 另需投影后的内外荷关系，根 Casimir 指数矩是未证的充分条件 |
 
 ## 交接
 

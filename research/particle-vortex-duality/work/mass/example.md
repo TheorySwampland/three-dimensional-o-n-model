@@ -83,3 +83,25 @@ $$
 $$
 由 (1)，$H_0-H_1\lesssim1$，对数凸给 $H_{j+1}/H_j\in[1-C/H_0,1]$。再用 $H_j\le H_0 e^{-mj}$，右端至多 $C R^{1/8} n e^{-mn}$。左端只保留第一组导数，至少为
 $cR^{3/2}m^{\gamma-1}(1+nm)e^{-nm}$。这里 $\partial_s\log D_s(0)$ 一致有界，因 $s\int_{|k|\le1}(s^2+|k|^2)^{-2}\,d^3 k\lesssim1$，故在小 $s$ 不影响 $\coth s+n$ 的下界。另一组导数非负。这些只验证二点及导数的标量约束，没有构造符合 XY 换源恒等式的四点张量。
+
+## 分开检验实频与虚频
+
+用上述例子检验[热响应的两项充分条件](response.md#命题)，只涉及 $G$ 和 $\partial_\beta G$。记 $p=2-\eta$、$q=2-\gamma$，且 $m=1/R$。两组分别贡献整格和
+$$
+                    \asymp m^{-q},\qquad \asymp l^{-p}.
+$$
+在一段 $R\in[T,2T]$ 上比较实频 $1/T$，用[实频 (7)](response.md#一枚频率把磁化率加倍)，
+$$
+        m^2\xi_2^2\asymp
+           \frac{m^{-q}+(m/l)^2 l^{-p}}{m^{-q}+l^{-p}} .
+$$
+这由 (1) 的几何层谱直接积分，也可用每组截断原子各占本组磁化率的固定比例。
+
+* 若 $l=\log(R)/R$，则 $\chi\asymp l^{-p}$，$m^2\xi_2^2\asymp(\log R)^{-2}$，故 $P_T\asymp(\log T)^{p-2}\to0$。然而 $\chi(2T)/X_T\to0$，所以按[加倍频率的无条件估计 (2)](response.md#命题)必有 $Q_T\to\infty$。该估计对本例可直接使用，因为谱表达、绝对可和的温度导数和逐点正热序都成立。
+* 若 $l=m^{1/2}$，则 $\chi\asymp m^{-q}$，$m^2\xi_2^2\asymp1$，因此 $P_T\asymp T^{p-q}\to\infty$。第一组截断原子在整格和中占固定正比例，故 $s_\beta\le c m$，某个 $c<1$，用[加倍方程](response.md#一枚频率把磁化率加倍)的原子项即可。对 $b=m,l$，$P_b$ 的轴向指数和为
+  $$
+          \big[2 D_b(0)(\cosh b-\cosh s)\big]^{-1}.
+  $$
+  在 $|s|\le cm$ 对 $b$ 求导时，其负导数与 $b^{-3}$ 可比，使用上节的 $\partial_b\log D_b(0)$ 一致界。各积分组的温度偏导只在截断点付这项负导数乘 $b^\alpha |b'|$，故 $\dot L_\beta(s_\beta)\asymp\chi'$，即 $Q_T$ 有界。甚至 $-m'/a\asymp \chi'/\chi^2$，因 $a\asymp m^{\gamma-1}$ 及 $\chi'\asymp |m'|m^{-q-1}$。但 $\chi(2T)/X_T\to0$ 仍成立。
+
+因此在这些二点正谱条件下，实频一项与虚频一项分别允许磁化率相对临界单位消失。第二个例子只用来检验频率条件，前节取 $l=\log(R)/R$ 的导数幂次并未转用于 $l=m^{1/2}$。
