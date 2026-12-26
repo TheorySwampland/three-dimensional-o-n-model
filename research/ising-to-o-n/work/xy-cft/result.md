@@ -712,3 +712,15 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X275 | [体窗同位二荷](interior/fusion.md)和 $j$ 条普通腿一起有 $p_{j+2}$ 的上界。[时间标记](interior/mark.md)保留大荷响应时有任意幂稀少性。[联合倍率](interior/uniform.md)改用同宽镜窗并选择镜距 | X162、X198、[真二荷识别](pole/harmonic.md)、[共同背景](../embedding/association/harmonic-fold.md) | W、H。首项先固定倍率。末项只用一个增量，允许逐点标记，荷数随幂次选择 |
 | X276 | [远团的导数公式](twoleg/derivative.md)把同号背景下的一枚局部光滑函数化为实路余图上的有限阶导数积分。扣 $k$ 条路后同起点窗二点的余图均值至少为原值的 $1/(k+1)$ | X260 的[同号扣路](twoleg/external.md)、[配偶换序](../os/vector/suffix.md) | 有限图。未将带同号背景的读数当作正泛函 |
 | X277 | [好质量尺度的提取](operator/density.md)只要求在一列末档 $b$ 前的 $c\log b$ 个二进档中，正比例满足 $r m_T(h_r)\ge\lambda$，即可沿同一子列取得 (P)、穿带分隔及任意多盒的乘积估计 | X257、X120–122、[对数换端](fractal/series.md) | W、H。该条件仍缺，未要求全尺度 U。仅有正上 Banach 密度时尚未取得所需的深度 |
+
+## 原格直臂余量与周期纯化
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X278 | [两侧薄带](selection/same.md)、[相反折点](selection/straight.md)与[直臂作功](selection/tip.md)将角宽 $v$ 的预算压至 $C P_k(1+\lvert\log v\rvert)^{-q}$，$q=(1-\sigma)^3/64$ | X243–244 的几何、[单侧转动](secant/line.md)、[等半径变分](secant/work.md) | 现对每个原格前缀成立，除数为实际费用 $P_k$。识别普通时间均值仍需选列 |
+| X279 | [有号比较](secant/balance.md)在任意长 $m$ 的可测末端集上，将 $\int_0^t(F_v-X)$ 与 $-N(2e^t)/(2\pi)-D_*(1)/\pi$ 的平均绝对差控制到 $O(P_k[m^{-q/(1+q)}+(1+\lvert\log v\rvert)^{-q}])$ | X278、X150 的[方环](secant/ring.md)、[相切圆角](secant/cap.md) | 原格。$N$ 是闭口条件信息。尚须从有号前缀转到局部时间窗 |
+| X280 | [四个象限的精确自由边缘](secant/period.md)可同嵌入一份周期纯态。[后选熵](secant/tail.md)使[整周期带的闭口](secant/transfer.md)在合适的周期上为 $o(\log n)$ | [空间棋盘](../ising-iii/tile.md)、[窄隙](action/narrow.md)、[方块分数幂](action/volume.md)、[真实平面](../ising-ii/plane.md) | 纯化及后选界无压强均值条件。小量用 $\liminf P_k/k<\infty$。X279 的方环有内孔和外区，还不能作整带处理 |
+| X281 | [圆盘的三方上界](cofinal/credit.md)扣去一次交叉行。[正场反射缝](cofinal/field.md)在周期压强发散时给[小片远臂](cofinal/patch.md)，三盒中有一盒的自然尺度横片到对面失败率至多 $\exp(-cQ^{1/3})$ | X220–221、[反射缝](../walsh/finite/route/torus.md)、[纵横比较](../lee/partner.md) | 原格，$Q=n^3 h M(h)$ 取周期压强余项之半。尚未排除此种高概率连接 |
+| X282 | [贴楔薄口](fixed/edge.md)的条件信息消失只需固定深度有一次有限初值。保持底片的双副本交换给能量型充分条件 | X224、[有限输出](fixed/matrix.md)、[楔推进](action/pair.md) | 取磁代数的紧内有限矩阵逼近和薄口递降条件。初值及该交换尚未得到 |
+| X283 | [真实格胞截面](relative/section.md)用有限表上的预测和两向对数似然取实际坐标。可只在真实尺度步上作余差比较 | X130、X227、X247、[格胞求和](isolation/adaptive.md) | 仍缺错配预测收敛、实际余差、谱分类、严格正性和互易 |
+| X284 | [转动远翼的两次比较](selection/shift.md)把 X278 的右端提高到 $C\exp(-c t^{1/3})P_{k+\lceil C t^{2/3}\rceil}$，$t=1+\lvert\log v\rvert$。允许在选出的前缀极限作角上的任意对数幂求和 | X278、[两肩截角](secant/cap.md)、[前缀选择](selection/prefix.md) | 原格，向后多取一段压强预算。没有断言任意一次晚期访问都有该上界 |

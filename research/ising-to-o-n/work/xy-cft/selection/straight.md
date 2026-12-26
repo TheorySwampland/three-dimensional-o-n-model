@@ -1,13 +1,19 @@
 # 两个相反折点拉开后消去近展开角的右导数
 
-**条件定理，研究推导待复核。** 取三维自由 XY 在 $\beta_\chi$ 的[共同转角和格胞平均](../modular/mean.md)。假设[压强前缀均值下极限有限](prefix.md#选择前缀)，取该页的共同子列，并把下文有限几种可用费用纳入末端选取。不需要对数时间均值的一致可积性。则
+**原格定理及条件推论，研究推导待复核。** 取三维自由 XY 在 $\beta_\chi$ 的[共同转角和格胞平均](../modular/mean.md)。沿用[薄带](same.md)中的记号 $\ell=\log2,\ \chi=1-\sigma>0$，写 $q=\chi^3/64$。对任意 $k\ge1$、$0<b\le1/16$，有
 $$
   \boxed{\qquad
-     \alpha=0,\qquad j_0=p_*=0,\qquad
-              x-f(0+)=x-y=n_* .
+        m_b(k\ell)=\int_0^{2^k} l K(\pi-b,l)\,dl
+                 \lesssim (1+|\log b|)^{-q} P_k .
      \qquad}                                                       \tag{1}
 $$
-这里 $\alpha=a'_+(0)$，$a(b)$ 是无限凸角积分 $A_b(T_i)/T_i$ 的极限。$n_*$ 是[方环闭口](../secant/ring.md#有号的完整前缀)的增长率除以 $2\pi$。$j_0$ 是[直臂角测度](prefix.md#选择前缀)在零角的质量，$p_*$ 是[双肩力](work.md#前缀上的三项分解)的归一化末端值。后三个等式由 $\alpha=0$ 和该分解直接推出。这里没有消去 $n_*$，也没有把前缀取等换成全时间窗的下界。
+这里不假设压强前缀均值有界。由此还得到[直臂零角和有限割线的估计](tip.md)。
+
+若再假设[压强前缀均值下极限有限](prefix.md#选择前缀)，则在该页所选前缀上
+$$
+          \alpha=j_0=p_*=0,\qquad x-f(0+)=x-y=n_* .                \tag{1a}
+$$
+确实由 (1) 得 $a(b)/b\lesssim (1+|\log b|)^{-q}$，故 $\alpha=a'_+(0)=0$，其余由[双肩力的分解](work.md#前缀上的三项分解)直接推出。$n_*$ 是[方环闭口](../secant/ring.md#有号的完整前缀)的增长率除以 $2\pi$。$j_0$ 是[直臂角测度](prefix.md#选择前缀)在零角的质量，$p_*$ 是归一化的双肩力末端值。这里没有消去 $n_*$，也没有把前缀取等换成全时间窗的下界。
 
 ## 一段折线的双侧截断
 
@@ -36,79 +42,112 @@ $$
 
 ## 共线起步
 
-取 $R=e^T$，在 $Q_{4R}$ 内工作。给 $0<b\le1/16$、$0\le u\le2R$，用
+给 $0<b\le1/16$、$u\ge0$，用两条无限折线
 $$
    d_u(x)=\tan b\, (x-u)_+,\qquad
    e_u(x)=\tan b\,\min(x,0)+d_u(x).
 $$
-记 $D_u,E_u$ 为两图形的下侧在方框内的部分。令 $A=D_u\setminus E_u$，即左边的下侧翼，与 $u$ 无关。对 $u<v$ 定义
+记 $p_{e_u}(x)$ 为给定 $e_u$ 的下侧、在 $(x,e_u(x))$ 读出的根增量，$p_{d_u}$ 类似。两图在 $x>u$ 处共用一条射线。令
 $$
  \begin{aligned}
- C_Q(u,v)&=I(A:D_u\setminus D_v\mid E_v)\\
-         &=S(D_v)+S(E_u)-S(E_v)-S(D_u).
+ F_b(u)&=\tan b\int_u^\infty[p_{e_u}(x)-p_{d_u}(x)]\,dx,\\
+ C_b(u,v)&=\int_u^v F_b(w)\,dw,\qquad v\ge u .
  \end{aligned}
 $$
-关于中间参数可加且非负。在 $u=0$，$e_0$ 是一条直线，在 $u=R$ 出现两个相反的折点。由此
+在右射线上以离折点的距离 $l$ 作参数。由[凹角互补与总积分](../secant/corner.md#局部式)，$p_{d_u}=-K_b(l)$，写 $c_b=\int_0^\infty K_b(l)\,dl=(s_*/2)\tan(b/2)$。图形 $e_u$ 的下侧在 $d_u$ 下侧以内，又含有过根的切线半平面，所以
 $$
-             C_Q(0,R)=2A_b(T)+O(b L(T)).                           \tag{3}
+       -K_b(l)\le p_{e_u}\le0,\qquad
+                 0\le F_b(u)\le c_b\sin b\lesssim b^2 .
 $$
-确实四个区域的周长在上式的有号和中抵消，左右两段各自只含一个参数。取 $u=0,R$ 固定，让倾角从零增加到 $b$。每张图都有固定比例的局部角余量，对 $e_0$ 用一条整边。按[含凹角的变分](../secant/corner.md#角度变分)，外框四角及两处截线角的项两两相消，$D_R,D_0$ 各有一个转角 $-b$，也相消。$E_R$ 的两个内折点各留一个 $A_b(T)$，因为角积分为偶函数。零倾角时四个区域相同。积分误差为 $O(bL(T))$，得 (3)。
 
-再固定角度移动右折点。置 $p_{Q,e_u}(x)$ 为给定 $E_u$ 的根增量，$p_{Q,d_u}$ 类似。按右翼的格点进入次序展开，格胞平均给出
+$u=0$ 时 $e_0$ 是一直线，拉到 $u=R$ 时中间出现长 $R$ 的水平段。用[凸角积分](polygon.md#结论) $A_b(t)=\int_0^b m_s(t)\,ds$，有不付末端费用的原格下界
+$$
+             \boxed{\qquad C_b(0,R)\ge A_b(\log R).\qquad}         \tag{3}
+$$
+
+### 转平两端
+
+把 $e_u$ 绕原点顺时针转 $b$，在新坐标 $(X,Y)$ 中成为
+$$
+ f_{b,u}(X)=
+  \begin{cases}
+      0 & X<0,\\
+     -X\tan b & 0\le X\le u\cos b,\\
+     -u\sin b & X>u\cos b .
+  \end{cases}
+$$
+在 $Q_H$ 内取下侧相对于水平下半面的熵差，扣去周长差乘 $s_*/2$，再取负号，记为 $D_H(b,u)$。周长差是 $u(1-\cos b-\sin b)$。令 $H\to\infty$，所得 $D(b,u)$ 在固定一参数后关于另一参数局部绝对连续。写 $p_{\rm m}(x)$ 为原图 $e_u$ 在 $0<x<u$ 处的根增量，$p_{\rm r}(l)$ 为右射线读数，则
 $$
  \begin{aligned}
-  C_Q(u,v)&=\int_u^v F_Q(w)\,dw,\\
-  F_Q(w)&=\tan b\int_w^{4R}
-          [p_{Q,e_w}(x)-p_{Q,d_w}(x)]\,dx\ge0 .                    \tag{4}
+ \partial_u D(b,u)&=\sin b\int_0^\infty p_{\rm r}(l)\,dl+
+                                       \tfrac12s_*(1-\cos b)=F_b(u),\\
+ \partial_b D(b,u)&=\int_0^u x p_{\rm m}(x)\,dx+
+             u\cos b\int_0^\infty p_{\rm r}(l)\,dl+\tfrac12 s_*u\sin b .
+ \end{aligned}                                                     \tag{4}
+$$
+
+说明截断。有限框按格点进入或离开次序展开，再对格胞平移积分，移动面积权是 $-\partial f\,dX$。在活动的直段，并列只排除零测转角和平移。两段交点的运动不另给面积项。中央段 $-\partial_b f\,dX=X\sec^2 b\,dX=x\,dx$，另一参数的速度为零。右端水平段的速度取负后分别为 $\sin b,u\cos b$。固定参数紧区间上，中央及右段任一固定有限长度按穷竭和单点界取极限。右段的剩余直线中部用半圆盘可积尾。右截点处有直角，在长 $H/2$ 的端段按[局部角式 (2)](../secant/corner.md#局部式)，积分留下 $s_*/2$，误差为 $O(H^{\gamma-1})$，$\gamma<1$。和周长项合并后得 (4)。这些上界在所取参数紧区间上可积，故先沿一条路径从 $b=0$ 或 $u=0$ 积分，得到极限存在，两式均按积分意义成立。亦可参照[双肩转平](../modular/fillet.md#转平两端)。
+
+第一式给 $D(b,R)=C_b(0,R)$。在中央段同样有 $p_{\rm m}(x)\ge -K_b(u-x)$，只须把条件放大到单个 $d_u$ 的下侧。由此和右射线的下界，有
+$$
+ \begin{aligned}
+   \partial_b D(b,u)
+       &\ge-\int_0^u x K_b(u-x)\,dx-u c_b\cos b+\tfrac12 s_*u\sin b\\
+       &= m_b(\log u)+u\int_u^\infty K_b(l)\,dl .
  \end{aligned}
 $$
-积分中的两个根都在 $(x,d_w(x))$。并列进入只排除零测转动和平移。因而对 $R>2$，
-$$
-           C_Q(0,R)\le C_Q(0,2)+
-                    \frac1{\log 2}\int_1^R C_Q(r,2r)\frac{dr}{r}.
-                                                                    \tag{5}
-$$
-这里每个 $2\le w\le R$ 都读了 $\log 2$ 长度，故不用在稀疏二进点上套用连续前缀结论。
+用 $(1+\cos b)c_b=s_*\sin b/2$。从零积到 $b$ 得 (3)。
 
 ## 只留下两个有界的翼
 
-令 $M\ge 16$ 为固定二进数，$K=8M$。对 $1\le r\le R/K$ 取两个整面测试区
+以下取 $R=2^k$。因 $F_b\ge0$，有
+$$
+           C_b(0,R)\le C b^2+
+                    \frac1{\ell}\int_1^R C_b(r,2r)\frac{dr}{r}.     \tag{5}
+$$
+事实上每个 $2\le w\le R$ 都读了 $\ell$ 长度，前段用 $F_b\lesssim b^2$。
+
+令 $N\ge16$ 为二进数，$K=8N$。对 $1\le r\le R$ 取整面测试区
 $$
  \begin{aligned}
  A_r &=\{-K r<x<0,\ x\tan b<y<0\},\\
  B_r &=\{r<x<K r,\ 0<y<(x-r)\tan b\}.
  \end{aligned}
 $$
-给定 $P=\{y<0\}$，记 $J_b(r)=I(A_r:B_r\mid P\setminus A_r)$。由[两侧的薄带 (7)](same.md#直线两侧也能分离)，对每个固定 $K$ 有
+记 $P=\{y<0\}$，$J_b(r)=I(A_r:B_r\mid P\setminus A_r)$。有
 $$
-       \lim_{b\downarrow0}\limsup_i\frac1{b T_i}
-                  \int_1^{e^{T_i}}J_b(r)\,\frac{dr}{r}=0.          \tag{6}
-$$
-右侧是两块高至多 $K\tan b$ 倍 $r$、长至多 $K r$、间距至少 $r$ 的试验。
-
-有统一比较
-$$
- \begin{aligned}
- C_Q(r,2r)\le J_b(r)+C b\left[
+ C_b(r,2r)\le J_b(r)+C b\left[
       \frac{L(\log(Kr))}{K}
-       +\frac{L(\log(Mr))}{M}+\frac rR L(T)\right] .
- \end{aligned}                                                     \tag{7}
+       +\frac{L(\log(Nr))}{N}\right] .                              \tag{6}
 $$
-为证此式，在 (4) 取 $r\le w\le2r$，按横坐标分段。
+在 $F_b(w)$ 取 $r\le w\le2r$，按横坐标分段。
 
-* 在 $w<x<M r$，图形分别与整面 $P\setminus A_r$、$P$ 加上 $\{w<x<Kr,\ 0<y<d_w(x)\}$ 后的图形在 $Q_{K r}$ 内相同。注意 $K r\le R$。各自应用 (2)，将 (4) 中本段换成两张整面图形的读数，代价合计至多为 $C b L(\log(Kr))/K$。换后的差仍非负。把横坐标积分放大到 $K r$，再按进入次序合并，所得是 $J_b(r)$ 中先给上侧翼在 $w=2r$ 的那部分，再测其余部分的条件信息，至多为 $J_b(r)$。整面条件下仍只加入有限格点，按有限链式公式及穷竭即可。
-* 在 $M r\le x\le 3R$，共用的直线段在根两侧有半径 $c x$ 的直线余量。用两侧半圆盘，差的积分至多为 $C\int_{c M r}^\infty B_0(l)\,dl$，乘 $r\tan b$ 给 (7) 中第二项。
-* 在 $3R<x<4R$，两张图在截线角附近相同，且相合半径至少为固定倍数的 $R$。用局部角式，端点主项相消，中部余量用半圆盘，得到最后一项。
-
-对 $R/K<r\le R$，$C_Q(r,2r)\le C_K b L_K(T)$，$L_K$ 仍可用。事实上在 $w$ 右侧先取固定小倍数的 $R/K$ 的一段，两图在此有同一个角，余量按此尺度的局部角式。远处直到截线端也可逐段同样处理。最后 $C_Q(0,2)\lesssim b(1+L(T)/R)$，在 $x-w<1$ 用单点界，其后用半圆盘的可积性及截线端的共同局部式。当 $R$ 足够大时这些估计均成立。
+* 在 $w<x<N r$，两图分别与 $P\setminus A_r$、$P$ 加上 $\{w<x<Kr,\ 0<y<d_w(x)\}$ 后的图形在 $Q_{K r}$ 内相同。各自应用 (2)，将本段换成两张整面图形的读数，积分代价合计至多为 $C b L(\log(Kr))/K$。换后的差仍非负。把横坐标积分放大到 $K r$，再按格点进入次序合并，所得是 $J_b(r)$ 中先给上侧翼在 $w=2r$ 的那部分，再测其余部分的条件信息，至多为 $J_b(r)$。整面条件下仍只加入有限格点，按有限链式公式及穷竭即可。
+* 在 $x\ge N r$，根增量差至多为 $K_b((x-w)/\cos b)$。积分至多为 $C\int_{c N r}^\infty B_0(l)\,dl$，乘 $r\tan b$ 给 (6) 中第二项。
 
 ## 对数时间的合计
 
-在选择 $T_i$ 时，要求 $L(T_i),L_K(T_i)=o(T_i)$，对可数个 $K$ 同时安排。按 (3)、(5)、(7)，固定 $M$ 后有
+用[双侧薄带 (7)](same.md#直线两侧也能分离)的参数。取 $D=2K$，$h=2K b$ 充分小。由 (3)、(5)、(6)，有
 $$
- \frac{2 a(b)}b\ \le\,
-  \frac1{\log2}\limsup_i\frac1{b T_i}
-            \int_1^{e^{T_i}}J_b(r)\,\frac{dr}{r}
-                           +\frac C M .
+ \frac{A_b(k\ell)}{bP_k}\lesssim
+           b+N^{-\chi}
+        +K\big[M_0^{-\chi}+\eta+M F^{-\chi}+Q_k(2K b)\big] .        \tag{7}
 $$
-这里两份平移的费用只积到 $r=R/K$，所以所需的对数时间终点都至多为 $T_i$。末项 $(r/R)L(T_i)$ 在 $dr/r$ 下也只付一次末端费用。由 (6)，先令 $b\downarrow0$ 再令 $M\to\infty$，得到 $\alpha=0$。这也给出[近展开角两点测度](corner.md#不同距离的代价)在距离比趋零一端所需的消失，并由[延迟输运](../secant/delay.md#两张表)使该处的两张极限测度都为零。
+这里平移后的费用用 $P_{k+j}\lesssim 2^{\sigma j}P_k$，因而除以 $N$ 后留下 $N^{-\chi}$。$Q_k$ 是固定倍数之间的角带差加一个小余项，以下只用它的平均。
+
+取大整数 $n$，$b_j=2^{-j}$，$n\le j<2n$。固定本批几何参数，取 $\delta=1/n$。在任一角度上，区间 $[2\delta K b_j,128 K b_j]$ 的覆盖次数至多为 $C\log n$。用 $m_c$ 对角度的单调性，或直接将正差逐项相消，再用[一阶矩上界](polygon.md#结论)，得到
+$$
+    \frac1n\sum_{j=n}^{2n-1} Q_k(2K b_j)
+         \lesssim \log(F/\eta)\,\frac{\log n}{n}\,F^\sigma .        \tag{8}
+$$
+确实 $m_{128K b_n}(k\ell+\log F)\lesssim P_{k+\log_2 F}$，$n\delta=1$。另一方面，$m_{2^{-2n}}(k\ell)\le 2 A_{b_j}(k\ell)/b_j$ 对每个 $j$ 都成立。
+
+具体取 $p=\chi^2/64$、$w=4p/\chi$，按下列幂向上取二进数，固定倍数可调，
+$$
+       N\asymp n^p,\qquad M_0\asymp n^w,\qquad
+       M\asymp n^{2w},\qquad F\asymp n^{4w/\chi}=n^{1/4},
+       \qquad \eta=n^{-2p}.
+$$
+几何参数满足所需各比例，且 $2K b_n$ 趋零。此时 (7) 中 $N^{-\chi}\lesssim n^{-q}$，$K M_0^{-\chi}\lesssim n^{-3p}$，$K\eta\lesssim n^{-p}$，$K M F^{-\chi}\lesssim n^{p-2w}$，(8) 再乘 $K$ 至多为 $C n^{p+\sigma/4-1}(\log n)^2$。于是右侧的平均为 $O(n^{-q})$，常数与 $k$ 无关。对 $b$ 用单调性插值即得 (1)。
+
+由 (1) 回到[同侧和异侧的薄带](same.md#直线两侧也能分离)，固定 $D$ 后，两份 $h^{-1}\mathcal L_k$ 均一致于 $k$ 趋于零。确实先使 $M_0,M,F$ 足够大、$\eta$ 足够小，再把 $Q_k(h)$ 上盖成常数乘 $m_{64h}(k\ell+\log F)/P_k$ 即可。这里先用多角的差分得到 (1)，再回去估单个角度。

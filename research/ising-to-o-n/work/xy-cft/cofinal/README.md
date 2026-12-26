@@ -8,3 +8,6 @@
 | C2 | [相切盘](board.md)的扣周长熵由一只圆盘对一行分离圆盘的互信息上盖 | C1、[两张稀疏网格](../../ising-ii/area.md#两张稀疏网格)、平均方形的次面积熵 |
 | C3 | [一次加倍](trace.md)在同一边长给完整的立方压强余项及单个绕数原子判据 | [横向双盖](../../ising-ii/winding.md)、[曲率和绕数](../charge/mean.md)。一次加倍式只需逐轴正转移 |
 | C4 | [单一尺度的共终上界](scale.md)只付一只立方体的压强余项 | C2、C3、[热隙坐标](../action/direct.md)。还需一列有界压强余项或等价输入 |
+| C5 | [扣去交叉行的三方上界](credit.md) $D_*(R)\le2J(R)-\mathcal T(R)\le I_3(B:L:U)$，其中 $L,U$ 是两条正交盘射线 | C1、C2、[整个外部的次一次幂代价](../modular/mean.md)。未控有号冗余的正部 |
+| C6 | [横向反射缝](field.md)将共终压强改成齐次正场 $Q=n^3h M(h)$ 下三只周期盒的无奇绕 FK 概率，保留撤场费用 $Q$ | C3、[振幅格条件](../../switch/observation.md#振幅的偏序)、[有场反射缝](../../walsh/finite/route/torus.md) |
+| C7 | [发散剂量和小片](patch.md)在 $Q=\Pi_n/2\to\infty$ 时，三只周期盒磁化均可比全格，其中一只任意投影在自然片至对面有失败概率 $\le\exp(-cQ^{1/3})$ | C6、[Ward 求和和纵横比较](../../lee/partner.md)。仍需排除这种小片远臂 |
