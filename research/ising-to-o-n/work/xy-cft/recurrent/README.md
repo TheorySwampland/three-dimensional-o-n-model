@@ -6,8 +6,10 @@
 
 ## 高斯聚点处的四阶亏损
 
+* **[允许平方和无界的四阶一阶式](sign.md)**。只须 $X_s/X_R\lesssim(s/R)^{29/20}$、$D_R\to0$。真实双层单轴重叠加任意[小的变号势](signed.md)后，正交四阶量按两个相反的逆核变换。每个固定 $0<t<1/4$，$\limsup D_{\lfloor tR\rfloor} A_R/(D_R A_{\lfloor tR\rfloor})\lesssim1$，$A_R$ 为同盒单色方差。[嵌套的两组测试](nested.md)给完整的同组接触下界，[接触唯一性](diagonal.md)还允许任意缩小序列。仍缺两根腿共同加正质量。
+* [有序振幅和 FK 簇](ordered.md)在每个次数留两枚真实四阶腿，[高斯层收缩](reserve.md)和[任意固定阶范数](chaos.md)控制其余项，[只删标记簇的近腿](trim.md)消去原格平方和的损失。合用后[两个换层余项](sign.md#两份误差)均为 $O(D_R^{1+1/1000})$。
 * **[单轴重叠](matching.md)** 在平方和发散时仍给完整的高斯行列式和各阶宽窗极限。若归一化平方和乘 $D_R^{1/2}$ 有界，[首根传播](polebound.md)还给真实倾斜中的一致 $O(D_R)$ 四阶界。
-* [换掉一层](hybrid.md)后，超一次普通历史已能辨认按 $D_R$ 除的四阶量。[易轴配对](easy.md)及[双内边六阶估计](trace.md)在历史指数 $>9/7$ 时给出两份二阶误差乘积 $o(D_R)$。[换层的正余项](replacement.md)还须压第四次起的共同误差。
+* [换掉一层](hybrid.md)后，超一次普通历史已能辨认按 $D_R$ 除的四阶量。[易轴配对](easy.md)及[双内边六阶估计](trace.md)在历史指数 $>9/7$ 时给出两份二阶误差乘积 $o(D_R)$。[换层的正余项](replacement.md)在这一历史下给零到三次项。
 
 * **[允许平方和集中的尺度放大](escape.md)**。置 $\mathfrak B_R=X_R^2/R^3$。只要求 $\sum_{2^i\le R}\mathfrak B_{2^i}\lesssim\mathfrak B_R$，极限二点有任一严格小于三半的向内上幂。若相对亏损 $D_R\to0$，则每个固定 $0<t<1/4$ 有 $\limsup D_{\lfloor tR\rfloor}\mathfrak B_R/(D_R\mathfrak B_{\lfloor tR\rfloor})\lesssim1$，或在 $s/R\asymp D_R^{2/3}$ 有 $\mathfrak B_s\asymp\mathfrak B_R$ 且 $D_s\gtrsim1$。后一情形若有正频率，已得非高斯和超三半全部历史同列。
 * [多尺度磁矩分解](spacing.md)和[两层乘积](layer.md)把[重叠极限](bubble.md)的平方集中分离成独立白噪声。[相反势](opposite.md)恢复近距界，[正平方的反向变换](damping.md)和[带倾斜的接触](tilt.md)处理白噪声，[两壳扣除](resonance.md)及[部分重合的消去](escape.md#直接消去三位置测度的部分重合)给出四根普通腿。
