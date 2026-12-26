@@ -175,6 +175,17 @@
 | B144 | [小正场和等增压线](work/pressure/flat.md)上，在横向相关体积 $Q\le q$ 或 $\delta\le q$ 的温度集，$d^2/P$ 积分分别为 $O(q^{2/7})$ 或 $O(q^{1/2})$ | B11，B15，B24，B60，B78，B106，B138 |
 | B145 | [磁化趋平](work/pressure/saturation.md)的温度集 $(hM-P)/P\le q$ 给 $d^2/P$ 积分 $O(q\log(2/q))$ | B24，B110，B144 |
 | B146 | [穿面角响应](work/pressure/seam.md)在发散点给 $J(h)\gtrsim h$，$N\ge3$ 有 $\rho(h)\lesssim J(h)^{3/2}/h$ | A4，A11，B78，B111，B139 |
+| B147 | [局部虚角](work/contraction/lipschitz.md)将有限窗内的实场和任意 Lipschitz 虚角同时送进体压强 | A3，B118 |
+| B148 | [实场分割](work/neutrality/divide.md)在 $g(1/R)\le hM$ 时给 $\chi(h)\lesssim X_R$，无需两块格条件 | A4，B60，B118，B147 |
+| B149 | [同一距离与变温](work/contraction/threshold.md)去掉 B142 的双对数，$X_R g(1/R)^{3/8}\gtrsim1$，也控制相邻温度的实际质量 | A5，B143，B148 |
+| B150 | [两端相对角根](work/contraction/pencil.md)每个双曲角随两端场的对数均为一阶 Lipschitz，留空轴时两个场加权的自组及交叉横核随余弦完全单调 | B139 |
+| B151 | [冻结的单轴奇绕数](work/doubling/frozen.md)在有序点的二次幂立方上有宽度 $L^{-1/2}$ 的变温窗口 | B131 |
+| B152 | [真实角图上的横向二次矩集中](work/doubling/cone.md)在有限图 $hV\ge1$ 给全部固定阶矩及配对界 | A3 |
+| B153 | [小纵场间的冻结比较](work/doubling/sprinkle.md)在有序点的二次幂立方上取 $h=L^{-2}$ 至 $L^{-2+\delta}$，只需冻结耦合差 $L^{-1/2+\epsilon}$ | A7，B152 |
+| B154 | [横轴绝对值上的条件符号](work/doubling/distance.md)在有序选向纯态、冻结 $\gamma<\beta$ 时有退火任意幂下降和磁化率界 $C_\epsilon(\beta-\gamma)^{-4-\epsilon}$ | B151–B153 |
+| B155 | [相隔区域的振幅事件](work/doubling/record.md)给冻结表的递增事件加小量后的分离估计 | B152–B154 |
+| B156 | [冻结横向 Ising](work/doubling/speed.md)在有序纯态中几乎处处有指数质量下界 $c_\epsilon(\beta-\gamma)^{2+\epsilon}$，零质量起点为 $\beta$ | B45，B154，B155 |
+| B157 | [冻结横向 XY](work/doubling/radius.md)在 $N\ge3$ 有序纯态中也有该质量下界，冻结表的指数质量与磁化阈值均为 $\beta$ | B45，B152–B156 |
 
 ## 改动模型和条件记录
 
@@ -327,12 +338,21 @@
 | H9 | [表面压强的对偶上界](work/rootwave/upper.md)给 $e(\Sigma/9)\le32P/9$，$P$ 为同强度实场增压 | H5，H7 |
 | H10 | [撤去反荷](work/response/release.md)在任意有限图控制净流增压及导数。发散点有 $h\Sigma'(h)\gtrsim J(h)\gtrsim h$ 和面积谱负一阶矩发散，若 $m=0$ 则 $\Gamma_\beta([0,t])\gtrsim t^{90/61}$ | A4，A16，B62，B146，E1，H7–H9 |
 | H11 | [只沿接缝铺盒](work/response/face.md)在零磁化发散点以各尺度的零场二点下估 $\Sigma$。$N\ge3$ 给 $\Sigma(h)\gtrsim R\min(X_R^{-8/3},h^{16/11})$，XY 给 $\Sigma(h)\gtrsim h^{8/9-\epsilon}$ | A15，B118，B119，B142，F19，H10 |
+| H12 | [同一层上的转角与温导](work/pressure/kinetic.md)把最近邻点积差写成单点球面热核的正权积分，也给互补源在真实接缝变温时的公式 | B11，B146，H7 |
+| H13 | [相邻两半的矩阵束](work/rootwave/pencil.md)统一压缩普通虚根、接缝角根、互补单荷根及实场穿面曲率 | H1，H6–H8，H10 |
+| H14 | [近源和远源的反向比较](work/rootwave/reverse.md)给 $\Sigma\lesssim_\gamma J^\gamma (P/g^{-1}(P))^{1-\gamma}$，$0<\gamma<1/9$，发散点用小场 | B139，H7，H9，H13 |
+| H15 | [穿面曲率的常数及积分](work/rootwave/moment.md)给 $4J\le\Sigma$，可和及有序点的极限比分别为 $4$ 及 $16\sqrt2$ | H5，H7，H9，H13，H14 |
+| H16 | [共轭棋盘的八种条带](work/response/stripe.md)给任意正实场的局部窗每点增压误差 $C\Sigma(h/2)/L$，同阶控制各阶对数场导数、复场及平滑的根计数 | B62，B75，B147，B148，H7，H9 |
+| H17 | [体积谱与窗口首根](work/response/count.md)给 $\sigma([0,h])\lesssim\Sigma(h/2)^{3/2}$，$L^2\Sigma(h/2)$ 充分小时任一局部振幅表的首根大于 $h$。发散点有 $\limsup_{h\downarrow0}h^{-32/33}\Sigma(h)>0$ | A5，B29，H8，H11，H16 |
+| H18 | [同一零场半径的三个读数](work/response/ratio.md)给 $h_L=(L^3X_L)^{-1/2}$ 时 $(L^3P(h_L))^{3/2}\lesssim1+L^2\Sigma(h_L)\lesssim1+L^3g(1/L)$。四点全尺度 Wick 会使三者在正密度尺度上同时大 | A4，B3，B148，H9，H16 |
+| H19 | [实场镜像](work/rootwave/mirror.md)在任意对称图上以同强度两端横核的带权积分控制撤去一侧实场的代价 | H7，H9，H10，H13 |
+| H20 | [横核一次矩的实窗上界](work/rootwave/box.md)给体压强和局部窗每点误差的 Mellin 比较 | B113，B146，H9，H13，H15，H16，H19 |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B146，C2，C6，H7–H11。XY 另有 D4–D6 及 D10–D17 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
-| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B146，C4，C6，C7，H7–H10 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
+| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156，B157，C2，C6，H7–H20。XY 另有 D4–D6 及 D10–D17 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，C4，C6，C7，H7–H16 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le9$ 自由盒定心 | A2，G12–G16，G17–G23 | 提高放大偏移允许范围或增强平面合并的收益 |

@@ -25,7 +25,7 @@ $$
 
 ## 固定分量数的阈值与重入
 
-* [互补单荷的表面压强](work/rootwave/surface.md)用一个函数识别两种阈值。发散集上，[撤去反荷](work/response/release.md)给 $h\Sigma'(h)\gtrsim h$ 和[面积谱](work/rootwave/area.md)的负一阶矩发散。若 $m=0$，[对偶上界](work/rootwave/upper.md)及实场幂给 $\Sigma(h)\lesssim h^{32/61}$，仍允许两界之间的增长。下一步须利用温度变化，证明在任一发散点右方有 $\liminf_{h\downarrow0}\Sigma(h)/\sqrt h>0$，并处理可能的有序右端。
+* [互补单荷的表面压强](work/rootwave/surface.md)用一个函数识别两种阈值。发散集上，[撤去反荷](work/response/release.md)给 $h\Sigma'(h)\gtrsim h$ 和[面积谱](work/rootwave/area.md)的负一阶矩发散。若 $m=0$，[对偶上界](work/rootwave/upper.md)及实场幂给 $\Sigma(h)\lesssim h^{32/61}$，仍允许两界之间的增长。[共轭铺盒](work/response/stripe.md)把局部窗压强与体增压之差控制到 $C\Sigma(h/2)/L$，包括任意固定阶场导数。[体积谱](work/response/count.md)在 $[0,h]$ 的质量至多为 $C\Sigma(h/2)^{3/2}$。下一步须利用温度变化，证明在任一发散点右方有 $\liminf_{h\downarrow0}\Sigma(h)/\sqrt h>0$，并处理可能的有序右端。
 
 * [真实长键](work/response/criterion.md)对所有固定 $N$ 统一检验两种失败。增压 $P$，最近邻增量 $d$，距离 $R\asymp P^{-1/3}$ 的长键最小增量 $Y$。只在 $Y>0$ 处，若 $d+C(\beta)P\gtrsim Y/R$ 且 $C$ 局部可积，就可证明阈值重合并排除重入。[等增压场带](work/pressure/strip.md)另给阈值差下的有符号比值上界 $C R^{-9/8}$，不需先压住负部。还缺短键的反向控制。[负部预算](work/pressure/budget.md)允许对数级损失。已有[低频谱场导数](work/response/band.md)和[长键首项](work/response/distance.md)不提供高频符号。
 
@@ -34,6 +34,7 @@ $$
 
 * [有序长柱的谱](work/doubling/oscillator.md)现在可读到 $LE$ 有界的全部窗口，包括增长的内部次数和振子重数。固定阶温导仅在另有证明的范围使用。若有有限右端，[立方周期上逐圈绕数被 $N$ 整除](work/doubling/permutation.md)所给真实边数超额积分必须无界。
 
+* 在**已有序**的纯态按横向绝对值或平面长度抽一次表，此后只改变条件耦合。冻结的 [Ising](work/doubling/speed.md) 和 [XY](work/doubling/radius.md) 在 $\gamma<\beta$ 都有严格指数质量，后者的磁化阈值也已确定。这没有更换抽取半径表的温度，尚缺对真实重权的控制。
 * 对有序分支，令 $a_L$ 为零场周期盒的最近邻点积，$\rho$ 为体刚度。[周期能量差](work/thermal/excess.md)给出沿二次幂 $L$ 的极限 $L^3(a_L-a_{2L})\to 7(N-1)\rho'/(48\rho)$。收敛在分支内部紧区间上一致。若有有限右端，该极限函数在趋向右端时积分将降至负无穷。不能直接把紧区间误差积分到端点。
 * [两张切面](work/disorder/seam.md)把真实温度导数分成正项和两份协方差。尚缺后两项之和的负部除以 $\rho$ 后在右端附近的可积界。另一条[半格重采](work/inequality/half.md)保留较低逆温度的记录时有严格增益，尚缺换回较高逆温度的真实记录。$N=3,4,6$ 另见[首根留数](work/thermal/vacancy.md)。
 * [大分量窗口](work/large/beyond.md)把全部候选相界压至 $NG_0-\sigma$ 附近宽 $O(N^{-1/2-\eta})$ 的区间。[周期穿越](work/large/over.md)仍需 $L\le N^{1+10^{-6}}$。即使对每个固定幂都成功，也不允许先固定 $N$ 后送 $L\to\infty$。没有证明存在对所有 $N>N_0$ 的阈值重合或无重入。
