@@ -121,3 +121,64 @@ $$
 由 $Y=\sqrt\lambda u\cdot X+Z$，$r(Y)=-\mathbb E[Z\mid\mathcal D,Y]$，故二次均值至多一。$r(Y')$ 同样如此。除 $o(1)$ 概率外，两者模都至多 $k^{1/4}$。在上一段的事件上 $|Y-Y'|\ge\sqrt{kL_R/2}$，积分 $r'$ 得 (4) 末行。
 
 所以若能在这类报告中把条件标量律的 Poincaré 常数依概率控制在有界范围，即与 (3) 和四阶矩一致有界冲突。更弱地，只须排除 (4) 中同时发生的实场响应变化和方向方差等式。此处 $u$ 允许有号且随报告变化，尚不能用预定非负窗的秩一倾斜比较排除。
+
+## 只补读开头一小段
+
+仍在同一份 $\mathcal D$ 后工作。对 $k\ge2$ 定义
+$$
+     \sigma=\frac{2\lambda^2}{t k}\le\lambda,\qquad
+         Y_s=\sqrt s\,u\cdot X+Z_s,\qquad 0\le s\le\lambda .
+$$
+这里每个 $s$ 只用一枚独立于原图和 $\mathcal D$ 的标准正态噪声，$s$ 可由 $\mathcal D$ 选取。记 $\mathbb E^s$ 为给定 $(\mathcal D,Y_s)$ 的后验，$\operatorname{Cov}^s$ 同理。则
+$$
+  \boxed{\begin{aligned}
+     &\|\mathbb E^\sigma U-m_R^*\|_2\longrightarrow0,\qquad
+          \sigma\le 2t/k=O((\log R)^2/R),\\
+     &\mathbb E\left[\sigma\int_0^1
+                 \operatorname{Cov}^{a\sigma}(U,u\cdot X)^2\,da\right]
+                    \longrightarrow c_* .
+  \end{aligned}}                                                    \tag{5}
+$$
+特别由 (1) 的原后验到达这个响应时，即使 $\lambda>0$，所撤去的秩一二次作用也至多占 $2/k$。此外
+$$
+ \boxed{\quad
+    \lim_{L\to\infty}\liminf_R
+     \Pr\big\{\sigma\,\operatorname{Var}(u\cdot X\mid\mathcal D)>L\big\}>0 .
+     \quad}                                                         \tag{6}
+$$
+
+### 从部分标量模拟一份子带报告
+
+设 $\lambda>0$。给定 $\mathcal D$，至少半数的 $j$ 有 $\|u_j\|^2\le2/k$。对任一这样的 $j$，用 $Y_\sigma$ 产生
+$$
+    \widetilde W_j=
+      \frac{b|_{S_j}+(\lambda/\sqrt\sigma)u_jY_\sigma}{\sqrt{2t}}
+                            +Z'_j,\qquad
+       \operatorname{Cov}(Z'_j)=\tfrac12 I-
+                  \frac{\lambda^2/\sigma-\lambda}{2t}\,u_j u_j^\top .
+$$
+按 $\sigma$ 的选法，该矩阵半正定，$Z'_j$ 取独立的中心高斯。给定 $\mathcal D$ 与原图，$\widetilde W_j$ 的律和上面的 $W_j$ 一样。两者均值均为 $(b|_{S_j}+\lambda u_j(u\cdot X))/\sqrt{2t}$，协方差均为 $I/2+\lambda u_j u_j^\top/(2t)$。若 $\lambda=0$，则可直接以 $b|_{S_j}/\sqrt{2t}$ 加协方差 $I/2$ 的独立噪声。
+
+以 $\mathbb E[m_R^*\mid\mathcal D,Y_\sigma]$ 估计 $m_R^*$，其给定 $\mathcal D$ 的均方损失不超过任一可用的 $G_j(\widetilde W_j)$ 的损失。故可用
+$$
+        \frac2k\sum_j \mathbb E\left[
+                    |G_j(W_j)-m_R^*|^2\mid\mathcal D\right]
+$$
+控制。对全部报告平均趋零。这里先在给定资料后选取可用的子带，并未假设经过选择以后 $W_j$ 还有未筛选的普通报告律。又因 $\mathbb E[U\mid X]$ 与 $m_R^*$ 的二次均值误差趋零，且报告只用 $X$，就得到 (5) 首行。对 $\mathcal D$ 给定以后，沿一维精度从零到 $\sigma$ 用预测鞅括号，初始预测为零，得到次行。
+
+取给定 $\mathcal D$ 后原图的两个独立样本，读数分别写作 $(X_1,m_1),(X_2,m_2)$，$m$ 代表 $m_R^*$。由于 $\mathbb E[m_R^*\mid\mathcal D]\to0$ 于二次均值，$\mathbb E(m_1-m_2)^2\to2c_*$，四阶有界。故 $|m_1-m_2|>c$ 有固定的正概率下界，$c$ 充分小。给定这两个样本，以 $Y_\sigma$ 判别它们。用 (5) 的预测器，在这个事件上的平均误判质量趋零，故对任意固定 $L$，
+$$
+   \Pr\{|m_1-m_2|>c,\
+            \sigma |u\cdot(X_1-X_2)|^2\le L\}\longrightarrow0 .
+$$
+确实后一条件下两份标准噪声的最小误判概率至少为 $\Phi(-\sqrt L/2)$。在 $\sigma\operatorname{Var}(u\cdot X\mid\mathcal D)\le B$ 的部分，距离平方乘 $\sigma$ 超过 $L$ 的概率至多 $2B/L$。对每个固定 $B$ 送 $L\to\infty$ 即得 (6)。
+
+### 以真实自旋作中心
+
+在 (5) 的任一时刻 $s=a\sigma$，以 $X_*$ 表产生报告的真实自旋表，$x$ 表积分变量。后验相对原图的指数作用可写成
+$$
+          h_*\cdot x+\frac{\lambda-s}{2}
+                         (u\cdot(x-X_*))^2,\qquad
+          h_*=b+\lambda u(u\cdot X_*)+\sqrt s\,Z_s u .
+$$
+这是给定样本后的作用恒等式，不额外报告 $X_*$。$X$ 的总模长恒定已用去。可给所有 $a\in[0,1]$ 用同一份标准噪声，因 (5) 次行只取各时刻的期望。于是 $\sup_{a,i}|(h_*)_i|\le C\sqrt{t\log R}$ 的概率趋一，直接和 $s=\lambda$ 的完整场比较，差逐点至多 $\sqrt\lambda |Z_\lambda|$。这个弱场界没有去掉中心化平方，也没有把 $u$ 换成非负方向。
