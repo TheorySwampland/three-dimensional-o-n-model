@@ -1336,6 +1336,7 @@
 | U75 | [远距稀释的逐点乘子](work/step/travel.md) | U53、U49、U47、U43、U30、U52 | 同 U53，物理间距有统一正下界的中性有界整数荷表，总变差 $O(L^2)$，位置除以 $LT$ 后共同紧支，经验测度依次趋于 $\rho_T,\rho$。先送 $N,L$ 再送 $T$，若平滑能 $S_T/T^2\to S<\infty$，逐点定标在速度 $TL^3$ 比整表多付 $S/(2C)$。$h_*(t)>0$ 时强弱好率为散度 $\rho$ 下的 $h_*(t)\lVert v\rVert_{\rm TV}+S/(2C)$，归一律始终不变 |
 | U76 | [临界净流阵列中增长的整数荷](work/localcost/packet.md) | U73、S30、S25、S15、I75、S11、I83、S31、S26 | 临界 XY 同 U73，保留非对角四次根 Dini 条件，改取 $J_k=\max(1,\max_i\lvert n_i\rvert)$、$\log(2k/d_k)+J_k\log(2+J_k)=o(k^{1/6})$。逐点仍用各荷真二点单位，先去格距，未归一好率、实压强及归一倾斜不变，未称指数最优 |
 | U77 | [非面积点阵的未归一对应](work/localcost/array.md)及[线荷的对数费用](work/localcost/line.md) | U64、U73、U76、U48、U61、U14 | 原 GG 假设 $G(t,H)\sim c_*\lvert H\rvert^3$ 于零，先送 $N,L$ 后送 $T$。紧支中性表总变差 $O(L^2)$、最大荷 $o(L^2)$，每个 $T$ 有非对角三次根 Dini 小量，极限 Coulomb 场随 $T$ 强收敛于 $L^{3/2}$。逐点定标另扣 Maxwell 交叉费后，同 $c_*$ 及散度的 U76 与 GG 有相同的未归一好率。互离正则弧单位点阵可有交叉费 $\Gamma=H_\rho\log(1/\delta)/(4\pi CT)+O(1/T)$，单点定标不足 |
+| U78 | [格点阵列实现指定荷测度](work/localcost/placement.md)及[奇异荷表共用确定自能](work/localcost/common.md) | U73、U77、U48、U64、U61、U60、U43、U58 | 同 U77。有四次根 Dini 小量的紧支中性实测度可由两侧同一组单位荷实现，最小宏观间距至少 $c k^{-1/2}$。绝对 Newton 能有限时只需逐点定标。任意紧支中性实测度可先以适当慢趋零的共同长度磨光，固定 $T$ 先送内层，后送 $T$。两边逐点定标的实压强绝对差趋零，减去同一确定自能后有共同相对费用，允许原子 |
 
 ## 交接
 
