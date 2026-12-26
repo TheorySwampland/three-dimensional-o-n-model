@@ -80,7 +80,7 @@ $$
            \le 2\int w(x)(1-\|h_{\epsilon/2}(x)\|^2)dx
                                    +\epsilon\|w'\|_1 .
 $$
-可取 $w$ 支在 $(0,\infty)$。固定 $\epsilon$ 先令 $T\to\infty$，再令 $\epsilon\downarrow0$。所用开带平方范数极限由[联合律](../atlas/spectrum.md#结论)给出，在 $x>0$ 时随 $\epsilon$ 趋零收敛到 $\int e^{\pi\lambda}\,d\rho=\eta(1)=1$。支配收敛即得 (5)。这一步不需偏移有一阶矩。
+固定 $\epsilon$ 先令 $T\to\infty$，再令 $\epsilon\downarrow0$。所用开带平方范数极限由[联合律](../atlas/spectrum.md#结论)给出，在 $x>0$ 时随 $\epsilon$ 趋零收敛到 $\int e^{\pi\lambda}\,d\rho=\eta(1)=1$。支配收敛即得 (5)。这一步不需偏移有一阶矩。
 
 ## 互离原子附近可读更细的权重
 

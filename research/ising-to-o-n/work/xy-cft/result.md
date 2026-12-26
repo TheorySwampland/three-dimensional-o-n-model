@@ -650,3 +650,13 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X245 | [重复一段配平脉冲](armmotion/period.md)用端点的次线性费用替代大、小横宽的可和条件。[平带下界](armmotion/line.md)可只在一列宽 $D$ 长 $D^2$ 的两磁矩形上检验 | X181、X223–224、[Ising 平带](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Entropy/Pulse/Short/Line.lean#L19) | 各保留该文直臂及局部性条件。平带还需同列费用和磁侧信息下界 |
 | X246 | [半轴的实投影](fixed/projection.md)及[非幂二点的外因子](fixed/outer.md)将二点谱形状和全词共形识别合并为一枚轴窗的无增益及非饱和条件。[原格的一根正时间柱](fixed/resolvent.md)给有限 Gram 版本 | G1、X182–183、[过去锥相位](modular/causal.md) | 先取格距再精化。距离条件本身未证，只决定分离数据。要取伸缩场还需处理接触质量 |
 | X247 | [高斯报告的相对熵密度](relative/gaussian.md#稀疏格上的相对熵密度)严格区分不同伸缩场，至少有一个方向为正。也可只比较[两份实际历史的得分](relative/gaussian.md#只比较两份实际历史上的得分)。实际强规格可自行给出远壳上界 | X227、[有限盒增边](stress/hole.md) | 熵法只需 H 或同列远壳磁化条件，得分法保留该文的维数界。实际强规格的条件尚未得到，不能从有限盒高斯积分的解析性直接外推 |
+
+## 光面读数中的两种低频检验
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X248 | [质量嵌入的零频](copy/zero.md)若在一列实频率趋零时无零径漏失且常数项能量下极限至多 $(3/2-\Delta)^2$，就有 C | X171–172、X174 | W。H 足以给无漏失，能量条件尚缺。另有预解式的反向谱条件 |
+| X249 | [远端二次矩](copy/escape.md)将 X209 限到任一固定整数荷。只要一次项在一片开形状的一荷扇区中相对常数项的形式域为紧形式，即得 C | X208–209、[内部对称性](../os/field.md) | W。尚未排除高能量向量在远端保留正二次矩 |
+| X250 | [整片的能量界](weakform/energy.md)只要求弱交换子有有限相对界。[原点的磁场共轭](weakform/scalar.md)仍给维数 $\Delta$ 的 Lorentz 标量，各场相互强局域，楔代数不变 | X208、X210、[平衡能带](coboundary/boundary.md)、[单点向量](atlas/vector.md) | W 及有限相对界。尚未证明新点场必是原磁分量的线性组合 |
+| X251 | [单点高斯场与面压强](modulus/chaos.md)给零径漏失的必要条件。真实奇数原子数 $n\le N$ 中有投影的各阶，其 $1/n$ 之和至少为 $\tfrac14\log N-O(\log\log N)$ | X176、X207 | W。未排除这批高次形状 |
+| X252 | [实虚方向 Gram](modulus/rank.md)、[严格低谱的算子范数](modulus/band.md)与[分片取相位](modulus/real.md)给两套低谱检验。后者只在一片开形状上按 $1/T$ 分割，要求常数项谱 $\le T^2$ 的单位向量逐输出选相位后的虚部平方和一致趋零 | X209、X212–213 | W。Gram 极限要求标准部分占满，末项判据不要求此条件。逼近未证 |
