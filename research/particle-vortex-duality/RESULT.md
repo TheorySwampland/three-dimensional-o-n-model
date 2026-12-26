@@ -181,6 +181,9 @@
 | M17 | [全距离与连续剂量质量](work/thermal/rate.md)及[带权列](work/thermal/weighted.md) | M16、A2，升温表另用 T14 | 全柱条件下给原格双边界及同列剂量下的质量连续。小幂带权只传所选列的阈值与化学势零区 |
 | I18 | [从分离核恢复接触](work/insertion/identify.md) | I17、相位 Ward、聚簇 | 同一坐标架的重叠响应唯一。转角另用文中的二点幂界及分离旋转 |
 | R18 | [热标能带](work/radial/probe.md)、[磁空间的热标量](work/radial/scalar.md)及[两流响应系数](work/radial/coefficient.md) | T14、R8、R15，热态磁阈值另由 R16、M16 | 磁共形和应力见证下的单热标识别。两流处方另须临界饱和，未自动给非零系数 |
+| L23 | [自由块 Green 核与稀疏穿面流](work/lattice/neumann.md)及[齐次 Maxwell 作用](work/lattice/membrane.md) | L22、L2、S3 | 规则格、通常跳跃、齐次 Maxwell 与四次势。标量二次势分块取两值。所有固定阶单极与粗面实际磁通同列给 XY |
+| L24 | [全部细格变量的局部条件律](work/current/channel.md)及[局部读数和反射空间](work/current/equivalence.md) | L23、L1 | 允许文中增长类，分离期望和反射空间双向对应。域内乘积作一枚读数。全部读数版使用更快的细分 |
+| L25 | [局部改动块面](work/lattice/notch.md)与[统一加性质量方向](work/lattice/film.md) | L23 | 固定周期基准势、跳跃与 Maxwell。离散的大质量改动给所选温度。另有逐键温度版 |
 
 ## 交接
 
