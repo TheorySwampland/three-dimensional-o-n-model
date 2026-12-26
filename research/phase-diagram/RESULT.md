@@ -455,13 +455,23 @@
 | G50 | [带模长分母的预测](work/oneaxis/weighted.md)允许分母降到正幂的小截断值 | G40，G47，G49 |
 | G51 | [三轴绝对费用](work/neutrality/triplet.md)用三倍荷控制单轴倾斜与一张平面的转动 | G18，G38，G40，G47 |
 | G52 | [真实偏移的迹估计](work/response/trace.md)给逐边混合 Poisson 上界和细分边高斯尾，允许在正交平面上取不超过原偏移的条件图 | G9，转移算子 |
-| G53 | [窄门上的箭数](work/response/gatecount.md)说明任意小熵密度的半径表不能直接套用真实图高矩 | G52 |
+| G53 | [窄门上的箭数](work/response/gatecount.md)给任意确定半径表的最坏体平均高矩量级 $L^{2(p-1)}/\log L$，小熵密度不能排除汇流 | G52 |
 | G54 | [两段角边](work/centerstep/strand.md)用单向箭数对数凹性和合并重数互换，定量分离弱段与强段的斜率 | G1 |
 | G55 | [布朗运动的全部模长](work/centerstep/stream.md)使初始偏移在每个时刻有正确定律，并保留重采以后的增压下界 | G9，G52，G54 |
 | G56 | [有限角词的局部移荷](work/oneaxis/branch.md)将相位预测和有分母的版本转到细分支链 | G38，G47，G50，G55 |
 | G57 | [叶模长的演化](work/centerstep/drift.md)给放大偏移的角斜率平方与超大值的一次矩预算 | G52，G54，G55 |
 | G58 | [小模长的净流尾比较](work/response/passage-angle.md)在另一偏移下用提高四轴分量吸收两个模长倒数 | G9，G52，G54，G55 |
 | G59 | [四张平面的固定中心](work/centerstep/move.md)把换尺度指数提高到任意小于 $0.252414$ 的正数，给出 $N\ge8$ 任意零磁化点的自由定心，新增 $8,9$ | A1，A2，G6，G16，G38，G55–G58 |
+| G60 | [对数几率坐标](work/rootwave/logit.md)保留偏移表的二次费用幂 $0.50482$ | A9，G7，G9，G20，G38，G39 |
+| G61 | [高斯观测的熵耗散差](work/rootwave/dissipation.md)给对数几率表转移的等式 | A9，G15，G16，G60 |
+| G62 | [多段高斯桥](work/neutrality/relay.md)按有限阶消去桥上角传递变化，保留端键 | G49 |
+| G63 | [整条模长路径](work/neutrality/clock.md)用角时间的导数与净流尾直接恢复四平面结论 | G16，G54–G56，G58 |
+| G64 | [固定绝对坐标](work/centerstep/shell.md)在全部条件符号层上给跨壳互信息上界 $CR^2(d+1/R)^{3/64}$ | E1 |
+| G65 | [两层分别观察](work/oneaxis/observe.md)用两次高斯精度积分控制相位差预测 | G56，G59 |
+| G66 | [预测迹](work/oneaxis/rank.md)给单层 Ising 的加权界、两层的合成与实际模长下的二次迹估计 | G1，G38，G47，G64，G65 |
+| G67 | [双圆周外部预测](work/centerstep/horizon.md)用同时钉扎和 G66 的二次迹给普通记录的平均高谱尾 $O(k^{-0.602})$ | G47，G66 |
+| G68 | [最优场增压](work/oneaxis/envelope.md)与任意熵预算的平方预测幂互换，给逐表高谱迹下界 | G38，G47，G56，G66 |
+| G69 | [单层模长记录的相位差](work/oneaxis/reduce.md)足以传递角增压。三张平面还缺最优场增压严格超过 $3/2$ 的幂 | G47，G54–G59，G68 |
 
 ## 表面压强和两种阈值
 
