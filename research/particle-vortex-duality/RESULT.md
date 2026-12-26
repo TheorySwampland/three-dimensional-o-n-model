@@ -300,6 +300,8 @@
 | G45 | [大正质量下的粗标量强凸性](work/convex/action.md) | D13、D19、G29、G34、G40 的改窗、逐层余项衰减 | $t=2B e^2/a_h$，先定任意充分大 $B$。在小角规范和块平方界下，未移除作用有 $B g_h^2$ 量级的标量强凸性，允许块软惩罚 |
 | G46 | [积分标量后的角响应](work/current/shield.md)及[磁通有限层下界](work/current/heavy.md) | G44–G45、G30、G37–G38、D12、D23、G40 的改窗 | G45 选数，保留真实测度。复指数权与消梯度把长波角响应的方差损失控制至 $C/B+o(1)$，允许观察长度按任意预定幂增大 |
 | G47 | [大正质量连续极限的 Maxwell 律](work/current/photon.md) | G46、G21–G22、G31、D11 | 固定 $e$，每个实 $t$ 先取周期连续聚点再令 $t\to+\infty$。$0<L\le t^D$ 的三半次定标给横向白噪声。单侧真空的单流谱底小于任意逆幂，未证某一有限质量的 Maxwell 留数为正 |
+| G48 | [同一份布朗回路](work/gauge/soup.md)、[保留热槽](work/gauge/retain.md)、[带钉标量](work/gauge/pin.md)和[热场与物质流的联合短距律](work/gauge/joint.md) | G34、G37–G42、D32、G5 的接触恢复 | 同 G41，实质量紧段、任意有限组窗含重叠。热场和物质流趋于同一 Poisson 回路集的补偿占时和有向积分，含各阶矩。未把物质流与磁通置于同一正概率空间 |
+| G49 | [单极背景的热场和单点系数](work/gauge/monopole.md) | G48、G43、G39、L44–L45 | 互异整荷可非中性，按短距、细管、送远补偿荷的顺序取相对插入。单荷 $d\ne0$ 的热场为磁联络下的 Wick 平方加均值 $-\mathfrak a_d/(2\pi\lvert z\rvert)$，$\mathfrak a_d>0$。未得固定物理间隔的局域磁荷 |
 
 ## D 反项与连续极限
 
@@ -340,6 +342,11 @@
 | D33 | [热场与磁通耦合盒源](work/diagonal/coupled.md)和[第三态的单侧检验](work/diagonal/excess.md) | D25–D27、D29、G27、G31 | 盒权 $1+s\exp\{\sigma[\lambda Y(h)^2-T(f)]\}$，$s,f\ge0$，$\lambda$ 非负充分小。若有折点，指定方向导数严格超出两端内插等价于趋零盒源可选出读数在线段上方的内部周期遍历态 |
 | D34 | [全格平移压强](work/diagonal/translate.md)与[切态的有限环面选择](work/diagonal/tangent.md) | D24–D25、D27、G1、G27、G29 | 任意固定实质量，反射平均的有界 Lipschitz 局部读数可重叠。切态恰为所加局部读数的上确界范数趋零时的全部弱极限。允许读取半径随层增长，未保证扰动后反射正 |
 | D35 | [切态的遍历分解与内部相选择](work/diagonal/simplex.md) | D34、D24、D27、D5 | 全平移与坐标反射群下，切态集是面。若只调齐次质量所得折点周期候选超出两端混合，则可按 D34 选出热均值严格居中、平移遍历且三轴反射正的分量 |
+| D36 | [切态的热场序](work/diagonal/envelope.md)、[Poisson 核比较](work/diagonal/poisson.md)和[热斜率端点的联合唯一性](work/diagonal/anchored.md) | D34–D35、G30–G31、D26–D27、D29、D33 | 每个实质量，切态的热场边缘受两侧夹持，任一端点均值确定整份热场磁通联合律。可微点切态唯一，无须切态有反射正性 |
+| D37 | [周期扰动的熵稳定性](work/diagonal/robust.md)与[任意扰动的平均绝对误差](work/diagonal/pattern.md) | D36、D34、D24–D25、G33、D6 | 有限格相对熵密度趋零，负热密度均值趋于端点，后者在可微点自动成立。固定物理周期下局部联合律趋于对应端态，无周期时控制平移窗期望的平均绝对偏差 |
+| D38 | [固定磁通周期拼接](work/diagonal/shell.md)与[热密度和经验联合读数的大偏差](work/diagonal/deviation.md) | G1、D2、D6、D34、D36–D37 | 先热力学后去格距，每层指定 $\lVert\mathbf k_n\rVert=o(n^2)$ 的周期与不指定有同一好速率函数。经验负热密度的零代价区间为 $[P'_-(b),P'_+(b)]$ |
+| D39 | [贯穿磁通的质量序](work/diagonal/winding.md)和[高质量的离散高斯比较](work/diagonal/twist.md) | G1、D8、G8、G25，小周期局部律另用 D37 | 有限格逐站增加质量，各周期相对零周期的配分比不减。齐次裸质量达 G25 门槛，先送边长 $n$ 再令 $g\to0$，$2\pi K/(g\sqrt n)$ 趋于三维标准高斯，含各阶矩 |
+| D40 | [贯穿磁通的指数压低和两个阈值](work/diagonal/thread.md) | D39、D5、D9、D13、D19–D21、G1 | 固定充分细层的共同容许环面，$t\le t_{N,\mathrm H}$ 时非零周期概率随边长指数小。单位周期代价的线性增长阈值和逆边长衰减阈值有相同裸质量平方首项，未证两阈值相等 |
 
 ## L 格点对偶
 
@@ -397,6 +404,8 @@
 | L50 | [保留条件均值的试测度](work/lattice/trial.md)与[单极簇的距离范围](work/lattice/range.md) | L44–L45、L47–L48、D7、D14、G8 | 同 L48，固定有限中性荷表允许重合。$R=o(g^{-1})$ 时完整扣除 Maxwell 后为 $e^{-\mathcal D(q)}(1+o(1))$，L45 的合并与 L46 的角场相应延伸。$R=O(g^{-1})$ 仅得常数倍比较 |
 | L51 | [带源回路比较与角场独立性](work/lattice/factor.md) | L50、L47、L45–L46、G27、L2 | $R=o(g^{-1})$，带荷归一后 $X-u$ 与热场的联合指数矩同真空。另在 Poisson 律中，短距低荷角场独立于所列热场和涡线投影的共同极限，未认同两种磁读数 |
 | L52 | [单极长管比较](work/lattice/tube.md) | L42、L48、L50、L45 | 固定 GG 族，有界物理质量平移。固定磁荷的格步谱底上界改进为 $C g$，保留两端自能及幂次，物理单位仍可能发散 |
+| L53 | [闭管整数通量变换](work/lattice/winding.md)与[两份配置拼接的带荷物理质量上界](work/lattice/sewing.md) | G27、G30、G34、D19、D24、L2、L37、L40、G26 | 原 GG 有界物理质量平移，固定磁荷 $b\ne0$，每层先取热力学极限和谱底。任意正方偶周期聚点有 $M_{b,N}/\epsilon\le C_{b,T_0}$，有隙原族另有正下界。未给点单极的连续谱权 |
+| L54 | [带荷时间片的局部磁通](work/lattice/slice.md)与[连续磁通表示](work/lattice/sector.md) | L53、G26、L19–L20、L37、L39、D2、D5 | 原容许周期聚点，固定非零整荷。加面对角反射正性再抽列，有连续转移、时间零磁通酉群及磁通板。固定物理支撑的磁通在有限能带非零，未从无穷远荷算符识别扇区 |
 
 ## P 两侧比较
 
