@@ -9,7 +9,9 @@
 * [两路次序](radial.md)及[端点位置和](position.md)在稀疏叶上消去全局排列费用。[真时间标记](clock.md)和[局部选标](mouth.md)给标记费用的分拆。
 * [定向荷比](ratio.md)、[两侧四腿](signal.md)及[真实偶极](local.md)保留原格端点的荷比。[径向偶极](tower.md)通过[去掉外层](crossing.md)及[切口比较](factor.md)得到两向传递因子。
 * [穿层四腿](span.md)和[重合端](active.md)导出[径向任意阶荷表](source.md)。[固定密度](density.md)允许同壳多枚，[有效荷比](effective.md)给[任意半径](general.md)，[局部费用](price.md)进一步允许[任意重合型](unrestricted.md)。
-* [延拓真二荷纪录](chain.md)与[较短辅助端](strong.md)导出[任意阶强倾斜估计](cost.md)。外层自由根已得严格负幂。仍须处理真实选标、各平衡壳的二荷质量及不平衡次序。
+* [延拓真二荷纪录](chain.md)与[较短辅助端](strong.md)导出[任意阶强倾斜估计](cost.md)。外层自由根已得严格负幂。
+* [纪录倍增计数](tick.md)、[两路径向费用](balance.md)和[重复端点](reuse.md)给[全部真切口的加权期望](choice.md)。在 $Y_R=R^{o(1)}$ 的分支，稀疏叶上 $\max_o K_o/\Pi_o$ 的积分幂小。还须取得真实标记数对 $\Pi_o$ 的下界。
+* [两对前缀](palm.md)用[反向配偶标记](couple.md)保留同图双臂。[分数阶占据](portion.md)与[迟返及单侧首达](latency.md)给[每个内交点的环带](annulus.md)。同一分支的一批正下密度母尺度上，除幂小质量，每个宏观内交点在任意给定 $[R^{1-\delta},R^{1-\sigma}]$ 中有至少 $\nu\log R$ 个不同交点，其中 $\sigma$ 是 $\delta$ 的充分小倍数。尚缺远小于母尺度的内层版本。
 * [两侧裂腿](envelope.md)、[四荷生成树](forest.md)和[各标记完整增益](long.md)给[单侧删除的历史乘积](gap.md)。先前[任意间距有限盒](cluster.md)已由[稀疏二访](../drift/short.md)闭合。[真相遇点双侧总停留](residence.md)和[第三真切口](thirdcut.md)给有历史增长的区间上另一条直接推导。
 * [三次幂比较](critical.md)、[稀疏窗](thin.md)、[独立质量](resolvent.md)及[正分解](subtract.md)只需 $X$ 有严格超三半的全部过去界。结合[同组接触的消除](../recurrent/chain.md)，高斯聚点仍满足[四阶亏损的尺度放大](spread.md)。
 
