@@ -1,6 +1,6 @@
 # 三副本与删边
 
-研究推导，待复核。问题是将零场 XY 在原格上的四阶 Wick 性传给任意减弱图，以便使用 [Huang 第四章的删图比较](https://hexagonmath.org/2612.02399v2)。这里处理四点亏损的逐边单调性。一般图尚未解决。
+研究推导，待复核。问题是将零场 XY 在原格上的四阶 Wick 性传给任意减弱图，以便使用 [Huang 第四章的删图比较](https://hexagonmath.org/2612.02399v2)。一般图的确定性逐边单调尚未解决。以下另用[已有的单圈时钟](../separated/erasure.md)与[固定剂量预解式](../separated/stability.md)，直接研究带整数背景的随机削弱。
 
 * [双副本定向数](../../switch/identity.md) → [标边](marker.md)。给出逐 Taylor 系数的真空分割判据和三色配对判据，附两种过强条件化的反例。
 * [标边](marker.md)与[两端网络](../deficit/terminal.md) → [两端核心](terminal.md)。给出真空分割下的标量协方差判据。并行路径核心、森林底图可逐 Taylor 系数比较。一般核心的递增函数加强不成立。
@@ -14,4 +14,4 @@
 * [单位移荷](../../../../phase-diagram/work/fieldpower/oriented.md)与[两端首根公式](../../non-gaussianity/zeroedge/terminal.md) → [谐波响应](frequency.md)。由[行和次序](row.md)及[有理数展开](row.py)，允许串联与加端点直边的任意嵌套，每阶响应都有一阶控制，给出四点与首根比较。
 * [任意背景的开迹](../../switch/background.md)、[删环](../../ising-i/trace.md)与[实色时间](../zero/component.md) → [保留背景的删圈](background.md)。任意图只删一个角层时，保留变化的整数背景可同时得到秩一平均损失、行跳变二矩、逐标签四点亏损与单项二点平方的上鞅。核有向，仍须解决有号变分与出界控制。
 * [保留背景的删圈](background.md) → [有向行的集中与球壳预测](flow.md)。固定时间内在行或列首次过大时停止选该根，核逼近确定性正势预解式。只需初始磁四点亏损小和二点在相应单位下一致可积。原图的出界时间若有尺度上界即得反向删图，不另需余图上的越界估计。
-* [有向行的集中](flow.md)与[行平方](background.md) → [不停根的时间势](clock.md)。补做停掉的时钟即可给全部根的平均平方逼近，因而确定原图两份流合并后的实际开迹占时 Laplace 变换。无需出界假设。
+* [有向行的集中](flow.md)与[行平方](background.md) → [适应性略去时钟](clock.md)。补做停掉的时钟，将适应性选根与[原有固定势过程](../separated/stability.md)的实际末核耦合。略去的位置只须按体积平均为小量。
