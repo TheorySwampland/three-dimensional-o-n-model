@@ -1174,6 +1174,8 @@
 | U37 | [压缩中性大荷表的绝对配分](work/determinant/compact.md) | U15–U17、U19–U20、U8、U10、U2–U5、L44、L125、L72、G24 | 原齐次 GG 有界实质量，每层先送任意正方偶周期。点数有界、中性、各整数荷 $O(L^2)$，允许合并抵消。$N,L\to\infty$ 任意联动，对物理直径不超过 $\delta L$ 的表，扣完整格 Maxwell 项的负对数配分比距无限格无质量行列式的误差除以 $L^3$ 后上极限至多 $C\delta^{1/60}$，$\delta$ 充分小 |
 | U38 | [单荷球内时长、软钉与空间减除的常数换算](work/determinant/excision.md) | U5–U6、L136、U26、U21、U28、L44 | 单荷 $b\ne0$，时长余项减软钉局部迹的密度 $T$ 在半径 $R$ 球中按纯径向场积分为 $\alpha\lvert b\rvert^{3/2}\log R-\kappa_\infty\lvert b\rvert^{3/2}+c(b)+O((1+\log R)^k/R)$。给出逐端常数 $\Theta_t(b)=c(b)-b^2/(8\pi C)+\mathcal R_t(b,1)$，$C=e^2/(4\pi^2)$ |
 | U39 | [以压缩对校准逐点乘法定标的大荷核](work/determinant/absolute.md) | U25、L83、U36–U38、L45、U5、U21、U28、L93 | 同 U25，取消参考点对，逐点乘 $e^{n^2G(0)/(2c_N)+b[n]}\epsilon^{-\Delta_n}$，全用准确整数荷常数。速度 $L^3$ 的未归一强缓增分布好率为 $\mathcal I_{\rho,t}+\sum_i\Theta_t(b_i)$，可为负，任意实 Schwartz 窗有对应对数矩极限。允许先取实际连续点单极，无需小源幂律 |
+| U40 | [内球的有界能量与开块标量积分](work/step/cell.md)及[内球回路的局部常场](work/step/loop.md) | U24、U6、U11、U18、U10、U23、U8、L125、U26、U13、G108、U38、U5、L72、G24 | 原 GG 的 U24 内球，$\sigma=a^{3/4}\ell^{-3}$、$R=\sigma/a$，$n/L^2\to b\ne0$。在指定窗口且真空面平方和不超过站数乘 $\ell^4$ 时，开块带荷及真空标量行列式的对数比除以 $L^3$，距 U38 的半径 $R$ 球积分的误差上极限至多 $C(\ell^{-5/2}+a^{1/4}\ell^C)$。固定停止高度先送 $L,N$，对分块平移及真空表一致 |
+| U41 | [从内球权直接计算逐点定标的真实大荷极限](work/step/absolute.md) | U40、U38、U25、U21–U24、U13、U18、U1、U5–U6、U26、L45、L93、D24、G110、P26 | 同 U25，固定原模型的小电荷处方，任意实极限质量。用内球开块磁高斯及原真空积分直接得到 U39 的逐点乘子和绝对费用 $\mathcal I_\rho+\sum_i\Theta_t(b_i)$，给强缓增分布上下界及实 Schwartz 倾斜。此推导不依赖压缩对校准 |
 
 ## 交接
 
