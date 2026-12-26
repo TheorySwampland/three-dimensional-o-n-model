@@ -211,6 +211,14 @@
 | L30 | [物理质量线上的局部反射读数和精确谱底](work/current/space.md) | L24、L27–L29、M19 | 周期二次势。给定任意 $\mu\ge0$ 同列匹配，指定增长类的连续转移子空间给荷 $q\ne0$ 的 $\lvert q\rvert\mu$ 及中性去真空的 $2\mu$ |
 | L31 | [平移对称密度作用](work/lattice/density.md)与[固定邻域的构造](work/lattice/wave.md) | L23 | 可用高次密度相互作用选出全部平移的图案，未有细格两种反射正性 |
 | L32 | [相邻两次命中的反射算符](work/lattice/order.md) | 平移与两类反射正性 | 排除标准齐次势下的特定周期图案机制，对可能的均匀对偶本身不作否定 |
+| D22 | [逐站极限](work/diagonal/site.md)、[高斯标记](work/diagonal/probe.md)、[高层截断](work/diagonal/cut.md)和[磁通律唯一性](work/diagonal/unique.md) | D21、D18、D5、末层气体 | 固定所述参数、反项和周期耗尽，在有隙窗口的全格聚点唯一类别中取磁通连续极限。未知跨正则化唯一性 |
+| G25 | [短程桥](work/gauge/bridge.md)、[占时](work/gauge/occupation.md)、[符号链](work/gauge/chain.md)和[余项幂界](work/gauge/rate.md) | G24、D9、D20 | 改善 Coulomb 响应的质量门槛至 $O((e^2/\epsilon)g^{1/120})$ 余量，上界仍发散 |
+| G26 | [联合层律](work/gauge/layer.md) | G22、G21 | 每层除可数质量外径向与紧链角局部极限唯一。充分小格点电荷另含整数面 |
+| I22 | [由正弦模激活尖峰](work/insertion/activate.md)与[静态能量和单频四阶](work/insertion/static.md) | I21、A2，静态另用 I10–I11、I16 和正隙 | 激活只用部分历史。长时间四阶密度在非零旋度条件下严格正 |
+| H10 | [径向实时间的荷试探](work/shell/local.md)与[固定荷态数的下界](work/shell/count.md) | 共形磁场条件、I10 的局部收缩方法 | $1/2<\Delta<1$。去掉 H6 的谱底上界和 H7 的态数下界所需柱条件。其它方向未由此取得 |
+| T20 | [一枚方差检验](work/thermal/test.md)与[两块压强的热单位](work/thermal/dose.md) | M18、T14–T16 | 只加柱和热尺度界时质量函数仍紧，无须磁尺度。[温变导读](work/thermal/README.md)区分各档条件 |
+| M20 | [两端接线的有限阶检验](work/mass/certificate.md) | M13、T14 的热表 | 单一有间隔的几何可给正隙充分条件。按全部几何使判据充要，未检验所需严格不等式 |
+| R20 | [各剂量的严格热响应](work/radial/monotonicity.md) | R19、T18 | 分磁与流两类，各须任一温变见证。任意有限剂量段上有相应严格下界 |
 
 ## 交接
 

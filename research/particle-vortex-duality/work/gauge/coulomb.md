@@ -145,7 +145,7 @@ $$
           \le 4\kappa-\frac{d_{*,N}+(8/3-\eta)\kappa g^2}{\epsilon^2}.
  \quad}                                                            \tag{9}
 $$
-上界对所有充分细的层成立，固定任意层则取 $t$ 充分大仍可使 $q<1$。左端沿[参考中心的连续子列](../diagonal/crossover.md#选共同连续子列)趋于 $t^\diamond_e-4\kappa\lambda_K^2$。右端由[反项界](family.md#共同结论)只给 $4\kappa+O_{\kappa,d}(e^2/\epsilon)$，尚未控制在有限物理质量。这一定义也没有排除 $w_N=0$ 区间内另有无隙相。
+上界对所有充分细的层成立，固定任意层则取 $t$ 充分大仍可使 $q<1$。左端由[校准极限](../diagonal/calibration.md#结论)趋于 $t^\diamond_e-4\kappa\lambda_K^2$。右端由[反项界](family.md#共同结论)只给 $4\kappa+O_{\kappa,d}(e^2/\epsilon)$。[有限程规范涨落与符号链](chain.md#结论)已将它加强到 $o(e^2/\epsilon)$，尚未控制在有限物理质量。这一定义也没有排除 $w_N=0$ 区间内另有无隙相。
 
 ## 固定电荷下的一种 Maxwell 极限
 
