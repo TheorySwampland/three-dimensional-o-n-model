@@ -1222,6 +1222,8 @@
 | U49 | [有符号 Coulomb 能与微观聚集费用](work/step/residue.md) | U48、U47、U44、G149、G110、L44、G24、U26、U40、G76 | 同 U47。若最近邻格距所定 $\tau_L$ 与 $\Gamma_L^+$ 有界，U48 的标量极限不需 Dini 条件。另对有界整数荷、固定正物理间距及 $\rho\in\dot H^{-1}$，若固定物理尺度平滑后的荷差平方 $\dot H^{-1}$ 范数 $E_L\to E<\infty$，则逐点定标未归一好率为 $\operatorname{div}v=\rho$ 下的 $\int A(t,v)+E/(2C)$。$E_L\to\infty$ 时体积归一实窗对数积分除以 $E_L$ 趋于 $-1/(2C)$ |
 | U50 | [指定磁腿的开迹分组](work/dilution/tag.md)、[带荷单分量板](work/dilution/beam.md)及[任意位置保留全部单位磁腿](work/dilution/perforate.md) | I91、H1、I82、I73、I42、I35、I37、I34、I75–I76、I61、I46 | 同 I91，逐个 $L$ 先去格距。中性表 $m$ 枚互异单位磁腿在固定宏观紧集，不限团数和直径。$\lVert F\rVert_\infty<\mu$ 时 $\log Z_L(P;F)\le C[L+m\log(2+m)+m\log^3(2+L)]+\sigma\sum_i\log(1/d_i)$。无需一荷可见或宽板费用取等，未给长度阶的精确系数 |
 | U51 | [任意稀释速度的多端 XY 净流](work/dilution/sparse.md) | U50、I91–I92、I83、G132，充分条件见 B64 | 同 U50，$n\to\infty$、$n=o(L^2)$，$O(n)$ 枚单位腿保持正物理间距，按 $n$ 归一的有号经验测度弱趋于 $\rho$。净流除以 $nL$ 在速度 $nL$ 的强弱闭集上界为有限向量测度 $\operatorname{div}v=\rho$ 上的 $\mu\lVert v\rVert_{\rm TV}$。加面积增长及一荷可见 $M=\mu$ 得完整好大偏差，归一后减 $\mu W_1(\rho^+,\rho^-)$ |
+| U52 | [正平台下的局部 Coulomb 扣除](work/dilution/screen.md)及[任意带号宏观散度的稀释对应](work/dilution/compare.md) | U51、G122、G131、G124、U29–U31、U14、I79、U35、G129、I82、U50 | 原 GG 正平台 $h=h_*(t)$。共同紧支、总变差有界的中性 $\dot H^{-1}$ 源 $\rho_T\rightharpoonup\rho$，扣源附近 $1/T$ 的局部 Coulomb 费用后，$T^2A(t,v/T^2)$ 的约束积分等紧且 $\Gamma$ 趋于 $h\lVert v\rVert_{\rm TV}$。若 $h=\mu$，GG 面积增长单位阵列先取固定 $T$ 内极限再送 $T$，与 U51 在同一散度下有相同好率及严格内区倾斜公式。闭路阈值处 XY 任意稀释速度只给下界 |
+| U53 | [整表定标的远距运输](work/dilution/total.md) | U47、U52、U27、U30、U51、U43 | 固定 $T$ 按 U47 整表定标并取内极限，位置以 $LT$ 为单位，最后送 $T\to\infty$，$\rho_T\rightharpoonup\rho$，总变差有界、共同紧支，允许无限 Newton 能。速度 $TL^3$ 的实窗对数矩在 $r(F)\le h$ 为负有向运输费用，外部发散。$h>0$ 时强弱好率为散度 $\rho$ 下的 $h\lVert v\rVert_{\rm TV}$，与 $h=\mu$ 的 U51 对应。未把整表乘子分成逐点乘子 |
 
 ## 交接
 
