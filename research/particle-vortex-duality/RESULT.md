@@ -57,6 +57,10 @@
 | B24 | [一次磁增长给两流下界](work/current/band.md) | B23、S5 的磁窗换算、P6 的单窗估计 | 原格允许调温。任意磁可见列均有固定正距离带，包括 S2 原列。只比较严格分离两流就必须 $M_l L_l=O(1)$，电荷尺度另需输入 |
 | B25 | [磁盒和超过轴值时的定量两流下界](work/bound/rate.md) | B12、B16、B20–B21、B23 | 温度可变，仅假设固定倍率轴值可比。$\kappa=\max(1,X_R/(R^3g_R(R)))$ 可无界，某个固定比例上两流缩放下界为 $c\kappa^{-6}$，非零同号双碰撞时可到四次 |
 | B26 | [有限次幂](work/bound/power.md)和[任意大于六的幂](work/bound/ratio.md) | B21、B23–B25、部分 Wick 与短边预测 | 逆温可变，$K=2+X_R/(R^3g(R))\le R^B$ 即有一段固定比例距离的归一两流下界 $cK^{-6-\epsilon}$。临界时对所有充分大半径适用 |
+| B27 | [磁质量传递与无序侧及端点的两流下界](work/bound/transfer.md) | B26、M1、M6、磁轴首次切割 | $0<\beta\le\beta_\chi$ 一致，全部充分大半径去掉 B26 的 $K\le R^B$。小正磁质量时两种单键谱在 $[2m,Am]$ 至少有 $m^C$ 的质量 |
+| B28 | [单点磁端的近光锥估计](work/bound/causal.md)与[二倍磁质量的窄谱窗](work/bound/window.md) | B27、M1、M34、S6、T11 的一步插入、M26 的频谱传播 | 无柱条件。任意固定 $\epsilon>0$，$m\downarrow0$ 时两种单键谱在 $[2m,(2+\epsilon)m]$ 都至少有 $m^{C_\epsilon}$ 的质量。$mn/\log(1/m)\to\infty$ 时对数衰减率除以 $m$ 趋二 |
+| B29 | [二倍质量运动壳的单键矩阵谱权](work/bound/polar.md) | B28、M36、守恒与格方片 | $Rm\to\mu>0$，无柱条件，法向与切向三分量的 Gram 矩阵及两种空间动量极化在每个固定壳窗有多项式下界 |
+| B30 | [同侧偶极的四个镜像位置](work/separation/port.md)与[同号镜像荷的移动](work/separation/move.md) | B21、S6、带源配对 | 一类直连端口无需盒和，额外镜像荷的总变差连续另用同号双碰撞为零 |
 
 ## I 多流与局域性
 
@@ -94,6 +98,8 @@
 | I30 | [方环管绕数](work/insertion/annulus.md)与[三次增压及三半次尾](work/insertion/cubic.md) | M13、I1–I2、I8、荷能量比较 | 仅柱界和有界缩放质量，无需磁极限输入。欧氏净流任意光滑紧支有旋窗在连续极限有 $\log\mathbb E e^{sX}\asymp\lvert s\rvert^3$，原格到 $cR$。与 I10 的实时间荷分开 |
 | I31 | [单窗复零点与分离高阶连通流](work/insertion/order.md) | I30、I27 的等号方法、I18 的接触恢复 | 柱界且缩放质量有上界。任意有旋窗的每个象限零点数与半径三次幂同阶，无须磁极限可见 |
 | I32 | [从一枚全格窗重建自由盒脉冲](work/insertion/synthesis.md) | I8、I26、I2、H8 的脉冲检验 | 只要两份有符号坐标置换或固定二幂伸缩像的横向秩达到二，一枚足够大的固定剂量在二进格距上一致有界即等价于全柱条件 |
+| I33 | [自由方环管的一次绕数](work/insertion/pipe.md)与[长方环管的全格下界](work/insertion/rectangle.md) | I30 的管分解、M13、增边比较 | 临界柱界，$Rm$ 有界。管宽远大于 $R$、边长远大于管宽时，一次绕数的负对数按周长读出磁质量。任意 $s>\limsup Rm$ 有单分量光滑窗使全格长波增压密度下极限严格正 |
+| I34 | [全格真空流的长波增压阈值](work/insertion/threshold.md) | I33、M13、I15、I29、I30 | 同 I33，单分量实紧支光滑窗 $\lvert f\rvert\le1$。物理窗宽 $L\to\infty$ 且 $\log R=o(L^2)$，全窗增压消失与某窗正下界的阈值分别为 $\liminf Rm$ 和 $\limsup Rm$。仅正下界允许先取连续极限 |
 
 ## A 稀疏选列
 
@@ -125,6 +131,9 @@
 | H14 | [抽完全部场路的随机零场图](work/shell/bath.md)与[同时选出多条贯穿](work/shell/factorial.md) | H13、角度零点及相位比较 | 有限铁磁 XY。余振幅混合保留全部横向桥和绝对时间标，贯穿用阶乘矩选取 |
 | H15 | [指定整数通量](work/shell/sector.md)、[磁词的相对误差](work/shell/relative.md)及[一阶响应](work/shell/linear.md) | H13–H14、角度 Rayleigh | 两端曲率 $T$，固定词长及 $1\le\lvert Q\rvert\le(2-\delta)T$，对自由端值作一阶展开，误差为二次。词长增长另限范围 |
 | H16 | [重算端角的旋转公式](work/shell/form.md)、[线性词长鞍点](work/shell/saddle.md)和[端角 Fourier 偏置的高斯记录](work/shell/readout.md) | H14–H15、换向比较及高斯张量 | 有限图。通量与词长之和小于 $(2-\delta)T$ 时可比较系数比。余振幅的单臂导数仍须控制，未给柱界 |
+| H17 | [整路换色](work/shell/colour.md)、[单臂磁化](work/shell/palm.md)与[贯穿簇联合矩](work/shell/cluster.md) | 实色配对、横向 FK 表示、相对角 Bernoulli 乘积 | 有限铁磁 XY，非负纵场 $u+v$。按两端权取样的横向 FK 簇在 $T=K_h(u,v)\ge1$ 时满足 $\mathbb E_{uv}F_A\le C m_f/\sqrt T$，无加项。另得各阶联合矩及互异簇阶乘矩界 |
+| H18 | [任意集合的整簇触及](work/shell/reach.md)与[软探针](work/shell/probe.md) | H17 的换色与吸收、横向振幅正关联、接线曲率 | 同 H17 的有限图，$T>0$，任意非负探针，允许与端场重叠。$T\mathbb E_{uv}\tanh G_A\le2b(T)K_{h+g}(h,g)$，硬极限给整簇命中概率上界 |
+| H19 | [贯穿簇的指数矩和三荷接合](work/shell/contact.md) | H17、纵向配对与三荷标记 | 有限图 $T\ge1$，奇次矩母函数的系数上界给二次矩，以单臂磁化与撤场磁单位控制 |
 
 ## M 质量与阈值
 
@@ -163,6 +172,14 @@
 | M31 | [周期一荷有限宽度误差的两种指数](work/mass/width.md) | M28、M13、横向转移的绕数比较 | 临界柱界，$s=Lm$ 足够大。$L(E_1-m)$ 的上下误差分别至多多项式乘 $e^{-s}$ 和 $e^{-2s}$，下界对全部整数荷同时成立 |
 | M32 | [周期磁谱的指数精度](work/mass/torus.md)和[热力学李杨边](work/mass/edge.md) | M13、M21、M23、M28–M29 | 仅临界柱界。在实际磁化率和相关长度的单位下，周期最近根倒数平方误差为 $O(\log^2(2+n)/n^2)$，$n$ 为周期与相关长度之比。正质量列的边不逃逸 |
 | M33 | [真纵场的硬钉估计](work/mass/pinning.md)与[四阶状态方程判据](work/mass/fourth.md) | M21、M29、M32、磁场凹性 | 仅柱界。正零场缩放质量下界等价于一份缩放正场的横向屏蔽及零场四阶检验，不需临界共形与磁流投影取等，未证该检验成立 |
+| M34 | [原格带质量的低能谱锥](work/thermal/cone.md) | M1、M4 的荷隙比较、复快度拼接 | 无柱条件，$0<\beta\le\beta_\chi$。任意 $\eta>0$ 的统一低能截止内 $E^2\ge(1-\eta)(g^2+\lVert p\rVert^2)$，非零荷取 $g=\lvert q\rvert m$，中性去真空取 $2m$ |
+| M35 | [固定平面片的一荷质量壳](work/thermal/orbit.md)与[无柱条件的各荷色散支撑](work/thermal/dispersion.md) | M34、M1、全格聚簇与谱加法，固定片另用 M16、M26、T7、H1 | $Rm\to\mu<\infty$。低能联合谱中一荷含整张质量壳及不变质量至少 $3\mu$ 的区域，$\lvert q\rvert\ge2$ 和中性去真空两型各填满相应质量锥。固定片见证需临界柱界，未断言壳上有原子 |
+| M36 | [运动质量壳窗的单磁谱权](work/thermal/moving.md) | M34–M35、M9 的磁轴估计 | 无柱条件，$Rm\to\mu>0$。一荷质量壳每个固定点的任意开邻域内，未归一单磁谱权至少 $R^{-C}$。未给常规归一后的非零下界 |
+| M37 | [单流阈值谱权和长时间误差](work/thermal/sharpen.md) | M26、M34 | 临界柱界，$\mu$ 在非负紧段。两种点流在 $[2\mu,2\mu+\delta]$ 的谱权下界改为 $c\exp[-C\delta^{-1}\log(e/\delta)]$。长时间估计先取格距极限 |
+| M38 | [正纵场的横向李杨根](work/mass/perpendicular.md)与[全格小盒装箱](work/mass/packing.md) | M29 的割线、M23 的无零盘方法、横向屏蔽，装箱用 M32 的端点检测法 | 无柱条件。$h>0$ 允许 $\beta\ge\beta_\chi$，此时 $h\downarrow0$ 有 $m_T^3\le ChM$。文中长度场强条件下，横场盒最近根倒数平方到热力学边的误差为 $O(n^{-2}\log^4(2+n))$ |
+| M39 | [正场屏蔽和四阶压强的零场质量判据](work/mass/probe.md) | M38、M29、M23 | 任意 $0<\beta_R<\beta_\chi$，无柱条件。$\liminf Rm>0$ 等价于一份缩放正场的横向质量正下界及文中带六次对数的压强差检验。有同列压强极限时后者可换为原点四阶 Peano 展开 |
+| M40 | [两轴交域](work/thermal/axes.md)和[单点磁场的光锥谱权](work/thermal/light.md) | M19、M34–M36、有限带频谱传播 | $Rm\to0$，无柱界。整张一荷光壳的每个固定开窗有原格多项式权，含临界点 |
+| M41 | [由临界整壳预测得到零隙热磁尾](work/mass/sharp.md) | R16、M22、T18、临界镜面到整壳比较 | 保留临界共形及流识别条件，物理质量严格正等价于热磁场标度磁化率有限。零隙时磁二点有严格小于三的幂次下界 |
 
 ## T 温度形变
 
@@ -227,6 +244,10 @@
 | R23 | [余弦展开](work/radial/cylinder.md)、[高自旋数列](work/radial/ladder.md)与[不同维数计数](work/radial/density.md) | R21–R22 | 磁共形与正弦模条件，$1/2<\Delta<1$。双腿反对称通道若满足文中计数条件，则 $B_J>0$，伸缩平均的两腿三点为规范形状 |
 | R24 | [球面保持群](work/radial/orbit.md)、[球平均虚平移](work/radial/angular.md)、[全自旋系数](work/radial/helicity.md)与[取等选列](work/radial/attain.md) | R21–R23、R1 | M 与 (S)，系数绝对可和用 $\Delta<3/4$。对数平均达到磁模板常数时才由此选出完整的原流 |
 | R25 | [四次角差](work/radial/gap.md)及[偶自旋整列原子](work/radial/tower.md) | 非高斯磁共形列、相邻荷曲率与 $B_J>0$，可用 R23 | 无须柱界。任一荷曲率为零，迫使中性对称双腿对每个偶自旋 $l\ge2$ 有维数 $l+2$ 的可见初级。未排除整列 |
+| R26 | [紧化圆柱的 Casimir 传播](work/radial/compact.md)与[线段内的零层识别](work/radial/segment.md) | R1、R3、R13、R23 的余弦计数法、I9 或 I12 | 同列 M，$1/2<\Delta<1$，反对称双腿可见的正根 Casimir 谱满足文中计数条件。得 $B_J>0$，原流零层投影等于磁模板，$d\rho(M)\ge dM/(16\pi B_J)$ |
+| R27 | [等时双腿交换子](work/radial/geodesic.md)、[线段多项式](work/radial/polynomial.md)和[原键的整个双磁腿投影](work/radial/raw.md) | R26、R13、R22、R24 的初级谱计算 | 同 R26，未作伸缩平均即有 $P_2k^\mu(f)\Omega=P_0k^\mu(f)\Omega$，识别全部互离一流两磁三点。计数条件未证，未推广至任意磁词或多流 |
+| R28 | [荷曲率取等的中性奇自旋谱条件](work/radial/resonance.md) | R25、R13、R22、中性标量谱与相邻荷比较 | 非高斯共形磁列，$1<q=2h<2$ 且 $B_J>0$。取等迫使同一 $\beta$ 配出四层初级谱，$q\le3/2$ 时中性奇层必有维数 $2\beta+1$ 的自旋一。闭谱升级为原子另有条件 |
+| R29 | [任一整数荷底层的双腿检验](work/radial/charged.md) | R26–R27、R1、磁谱底单重及四同簇 | 同一共形列上，若荷 $k>0$ 谱底有原子，其维二自旋一方向为基本方向的 $k$ 倍。另可改用这对荷的根 Casimir 计数 |
 
 ## G 规范场与响应
 
