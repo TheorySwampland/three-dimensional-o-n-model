@@ -200,6 +200,7 @@
 | I72 | [多面体常流的独立方管](work/thermal/parcel.md)和[固定宽高比的两排磁窗](work/thermal/finiteplate.md) | M105、M85、M89、I62、单盒预测和自由域旋转夹逼 | 自由临界 XY 柱界，非零全格距非高斯共形磁律、$1/2<\Delta<1$，另用所列两项输入。先取连续极限再送尺度 $L$，边长 $AL$、间距 $L$、面密度 $b$ 的相对磁窗方阵，体积归一费用为 $\min_{\operatorname{div}V=\rho}\int I(\lvert V\rvert)$，$I(u)=\kappa u^{3/2}$。极小场唯一，费用严格介于 $0$ 与 $A^2I(b)$ 之间 |
 | I73 | [有隙轴柱闭合条带](work/thermal/rod.md)、[保留循环的铺管](work/thermal/circuit.md)与[任意实长波测试和全空间大偏差](work/thermal/flow.md) | I72、M105、M84–M85、I7、I15、I30、I62、整数荷隙及带源增边 | 同 I72，真空或两排磁窗的散度 $\rho$。对任意实光滑紧支向量测试 $F$，未归一长波压强为 $\max_{\operatorname{div}V=\rho}\{\int F\cdot V-\int I(\lvert V\rvert)\}$。归一律在强弱两种缓增分布拓扑均满足速度 $L^3$ 的好大偏差，率为约束下的积分费用减去最小值，真空下包括全部无散度 $L^{3/2}$ 场 |
 | I74 | [同心球面的单位磁荷积分](work/thermal/spherical.md)、[两端球面权的独立转动](work/thermal/carousel.md)与[磁窗阵列和自由柱的依赖清单](work/thermal/array-index.md) | I72–I73、M105、M85、M93、S12–S13、I15、I62 | 同 I72，采用共形带荷响应。两同心球面各积分 $k$ 枚反号单位磁点，限制经验分布逼近指定光滑概率时，$\sqrt k F$ 实源下 $k^{-3/2}$ 归一对数下极限至少为 I73 对相应面散度的变分值。半径分别趋于 $1$ 和 $D>1$，扣除两端对数权的球面均值后，对正端权一致有均匀面积散度的下界，未给一般匹配上界 |
+| I75 | [实偏置下严格磁点的上界](work/thermal/punctual.md)、[指定球面点阵的下界](work/thermal/bouquet.md)及[多个互离球面的容量](work/thermal/multipole.md) | I72–I74、M105、S11–S12、I7、I12、临界磁单位正则变化 | 同 I74，固定有限个两两不交的闭球。各球面同号单位荷数 $k_i/k\to b_i>0$，总荷逐次为零，球面经验概率趋于均匀且间距至少 $c/\sqrt k$。$\sqrt k F$ 实偏置的 $k^{-3/2}$ 归一对数下极限至少为 $\int F\cdot V-\kappa\int\lvert V\rvert^{3/2}$ 对指定试流的上确界，要求球内为零、近球外侧径向、球外光滑紧支无散。球面积分扣除各腿对数权均值后也有一致下界 |
 
 ## A 稀疏选列
 
