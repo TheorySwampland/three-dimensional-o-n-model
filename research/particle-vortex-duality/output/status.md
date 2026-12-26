@@ -82,7 +82,9 @@ $$
 * [L82](../work/current/puncture.md) 每层取任一单侧真空，再共同抽取格距。互异物理点的全部固定整数荷与热场、磁通的整函数有非零联合极限，包含任意重叠、反射正性和精确单位 Ward。这里另按[每点有限常数](../work/lattice/fusion.md#逐点常数和全表公式)定标。[L83](../work/lattice/monopole.md) 在配平点给改变扇区的算子。异号二点在物理间距 $r\downarrow0$ 按 $r^{-2\Delta_b}\exp(\pi b^2/(e^2 r))$ 增长，**不具备跨碰撞的普通分布延拓**。这限制了固定电荷处与 XY 的配对方式。分离联合聚点本身尚未给出临界红外匹配。
 
 * [L84–L85](../work/bound/sandwich.md) 在点单极两侧留固定正时间时给全扇区有界性。[L91](../work/bound/fusion.md) 在非负紧质量段的相应板上给算子范数合并。各簇需补回其内部 Coulomb 项和回路项。另见[大正质量的远距平台](../work/diagonal/lock.md)。
-* **[L93](../work/current/unique.md) 消去可微点的子列选择。** 在每个热压强可微点，包括 $t\le0$，任意选温 $t_N\to t$ 和逐层任意正方偶周期聚点给相同的带荷联合律。真实点单极只取互异位置。将每份律除以自己的带荷配分之后，热磁通联合律对任意整数荷的合并和抵消连续。关键是[零增量的带荷律](../work/lattice/background.md)、[两种质量的奇磁通测试](../work/current/swap.md)和[以无源反射平方恢复有源合并](../work/current/merge.md)。折点保留单侧读法，没有断言两端相同。
+* **[L93](../work/current/unique.md) 消去可微点的子列选择。** 在每个热压强可微点，包括 $t\le0$，任意选温 $t_N\to t$ 和逐层任意正方偶周期聚点给相同的带荷联合律。真实点单极只取互异位置。将每份律除以自己的带荷配分之后，热磁通联合律对任意整数荷的合并和抵消连续。关键是[零增量的带荷律](../work/lattice/background.md)、[两种质量的奇磁通测试](../work/current/swap.md)和[以无源反射平方恢复有源合并](../work/current/merge.md)。折点保留单侧读法。[L104](../work/convex/endpoint.md) 只需无荷热均值达到相应端点，允许每层任意偶正方周期。[L111](../work/convex/mixture.md) 给经验均值落在两个端点的相应部分，未排除有中间均值的遍历分量。
+
+**磁荷的局域实现。** 在配平的有隙基线，[L96](../work/lattice/real.md) 以带荷点词作实时间重构，[L99](../work/bound/beurling.md) 允许时间上的二阶 Beurling 测试。[L101](../work/bound/unitary.md) 在任意小实时间盒内给出酉换荷，并交织因果补区的磁通和热场。这些是有指定测试空间的算子结论，与点单极的欧氏碰撞奇性相容。带荷场之间的完整强局域性、任意参数上的旋转协变仍有缺口。
 
 **先取连续律的两端。** 设 $Y=J/c_e$，$c_e=e/(2\pi)$。左右单侧真空有[动能单位的质量谱](../work/gauge/spectrum.md)，协方差为 $\Pi_T(p)\int |p|^2/(|p|^2+M^2)\,d\rho_t(M)$。记 $w_t=\rho_t(\{0\})$，$\chi_t=c_e^2\int M^{-2}d\rho_t(M)$。下表的 $W$ 为三分量标准白噪声，$P_T$ 为横向投影。各项均在去格距后送 $L\to\infty$。
 
@@ -91,9 +93,30 @@ $$
 | $\chi_t<\infty$ | [G63](../work/guard/normal.md) 给 $L^{-1/2}J(h(\cdot/L))\Rightarrow\sqrt{\chi_t}\,W(\operatorname{curl}h)$ | 联合律和二阶矩。无需正隙，允许平方可积且旋度平方可积的窗 |
 | 任意 $t$ | [G55](../work/current/boost.md) 给 $L^{-3/2}Y(h(\cdot/L))\Rightarrow\sqrt{w_t}\,W(P_T h)$ | 每份单侧真空方差确定，任意平方可积窗，含联合矩与有限源整函数 |
 
-[G54](../work/current/coulomb.md) 给出两个有限的连续质量边界 $t_{\rm fin}\le t_{\rm C}$。前者以下 $\chi_t<\infty$，后者以上 $w_t>0$，任意周期连续聚点在后一开区间也有全横向方差下界。故 $L^{-1}J(h(\cdot/L))$ 的非退化有限二点匹配只可能发生在两界之间或端点。尚未证明边界重合，也未得临界流所需的 $\rho_t([0,M])\sim c M$。这些连续边界与上面的固定层边界尚不能互换。
+[G54](../work/current/coulomb.md) 给出两个有限的连续质量边界 $t_{\rm fin}\le t_{\rm C}$。前者以下 $\chi_t<\infty$，后者以上 $w_t>0$，任意周期连续聚点在后一开区间也有全横向方差下界。故 $L^{-1}J(h(\cdot/L))$ 的非退化有限二点匹配只可能发生在两界之间或端点。[G91](../work/guard/response.md) 在每个正动量给出随质量的严格增量，对开区间内的有限 $\chi_t$ 和正 $w_t$ 也分别给出严格增量。尚未证明边界重合，也未得临界流所需的 $\rho_t([0,M])\sim c M$。这些连续边界与上面的固定层边界尚不能互换。
 
 [大正质量的谱重](../work/convex/residue.md)给 $1-w_{t\pm}\sim e^2/(24\pi\sqrt t)$，并给全部动量的首项。热场与整数物质流的[联合短距律](../work/gauge/joint.md)共用一份布朗回路集，在短距 $r\downarrow0$ 与 $r\sqrt t\to m$ 的[有质量窗口](../work/gauge/crossover.md)中出现相应质量因子。[单极背景](../work/gauge/monopole.md)给出短距相对读数，未取代固定物理间隔的带荷极限。
+
+## 磁荷质量和线性磁通隙
+
+* **先送距离。** 固定 GG 层，$h_{*,N}$ 为时间向恒源的格步压强平台半宽，$M_{b,N}$ 为格步点单极质量。[G87](../work/current/chemical.md) 用[开口长柱](../work/insertion/prism.md)与[恒源平台的局部律](../work/current/tilted.md)，对每个质量、每份正方偶周期聚点给
+    $$
+       h_{*,N}=\inf_{b\ge1} M_{b,N}/b=\lim_{b\to\infty}M_{b,N}/b .
+    $$
+    未认定下确界在单位荷处取得。
+* **先送格距。** 取可微点或连续单侧律。以 $m_b$ 记总磁荷 $b$ 的点词空间谱底。[M62](../work/mass/packet.md)、[M65](../work/current/visible.md) 由每一张同总荷纯点表的镜像配对都可看见这个底。[R51](../work/radial/direction.md) 允许任意方向、不同端形以及补偿后的组内合点。在相应逐层单侧实现列上，
+    $$
+        \limsup_N\epsilon^{-1}h_{*,N}\le\inf_{b\ge1}m_b/b,
+                     \qquad
+        \limsup_N\epsilon^{-1}M_{b,N}\le m_b .
+    $$
+    两项都还缺反向界。
+* **同一长度单位的比较。** [M64](../work/mass/flux.md) 给线性真磁通的谱底 $m_J\le2\inf_{b\ne0}m_b$，删任意有限枚正质量后依然成立。[M66](../work/mass/tension.md) 与 [M67](../work/mass/boundary.md) 在 $t\le t_+<4\kappa$、充分弱电荷的深 Higgs 窗给出严格分离。设 $i=\max(0,\lceil\log_5\sqrt{1-t/(4\kappa)}\rceil)$，$d_i=d5^{-i}$，$\ell_i=-\log(e\sqrt{d_i})$，则
+    $$
+        m_J\asymp 1/d_i,\qquad
+        m_b\ge c\ell_i^5|b|/(e d_i^{3/2}).
+    $$
+    故该窗无法按同一长度比同时匹配一份具有两倍质量等式的无序 XY 磁场和单流。若只知 M16，要另认同缩放磁质量与可见磁质量，方可使用这项排除。
 
 **匹配的必要条件。** 在观察长度 $L_l$ 下，设带单位荷的局部单极可按所述端点整饰，支持缩为一点，匹配同一 XY 列的分离二、四点，并有正距磁见证。由 [L20](../work/lattice/scale.md)，
 $$
@@ -109,7 +132,8 @@ $$
 均从单位荷的源 $L^{-1}\mathcal I(h(\cdot/L))$ 出发，$L$ 按各自的长度单位计。以下 $\lambda\to\infty$，温度或质量在取长波前选定。两个极限用相反的附加因子。
 
 * **无序与有限横向系数。** [P10](../work/match/finite.md) 取固定 $0<\beta<\beta_\chi$ 的自由净流，或在标准柱界下取 $Rm\to\mu\in(0,\infty)$ 的连续净流。与 GG 中 $\chi_t<\infty$ 的连续单侧律比较。各以自己的横向二次系数 $\chi$ 取 $L=\lambda\chi$，再乘 $\sqrt\lambda$，两侧的有限组读数都在二阶 Wasserstein 距离下趋于 $W(\operatorname{curl}h)$。只匹配一枚有旋窗的非零有限方差也能确定长度比。极限协方差仅含对角项。
-* **有序与正 Maxwell 留数。** [P11](../work/match/ordered.md) 取有正磁化的自由 XY 和 $t\ge t_0$ 的充分细固定 GG 层，各取 $L=\lambda/\sigma$。$\sigma$ 分别是自旋刚度和单位电荷磁通的零动量横向系数。再除以 $\sqrt\lambda$，两侧均得 $W(P_T h)$。同时插入相距趋于无穷的任意有限个整数荷，以各自远距二点振幅定标，极限为一枚独立的均匀圆周相位的相应幂。该对应保留流窗与端点重叠及全部固定阶流插入。带荷时允许选充分慢的去格距对角列，尚未交换去格距与长波极限。
+* **有序与正 Maxwell 留数。** [P11](../work/match/ordered.md) 取有正磁化的自由 XY 和 $t\ge t_0$ 的充分细固定 GG 层，各取 $L=\lambda/\sigma$。$\sigma$ 分别是自旋刚度和单位电荷磁通的零动量横向系数。再除以 $\sqrt\lambda$，两侧均得 $W(P_T h)$。同时插入相距趋于无穷的任意有限个整数荷，以各自远距二点振幅定标，极限为一枚独立的均匀圆周相位的相应幂。该对应保留流窗与端点重叠及全部固定阶流插入。[L94](../work/match/exchange.md) 使质量门槛对所有固定整数荷相同。
+* **有序侧先去格距。** [P16](../work/match/phase.md) 将同一联合对应传给原 GG 的两份连续热端点，只需逐点定标后的单位单极平台为正，这在所有充分大固定质量均成立。长度取 $L=\lambda/(c_e^2w_t)$，磁通按 $J=*F/(2\pi)$，其源为 $h(\cdot/L)/(\sqrt\lambda L)$。[P14](../work/match/plateau.md) 和 [P15](../work/match/remote.md) 还允许点距、波长趋于无穷同时格距趋零，任意相对速度下均有相位因子化。这个次序中，真空极限同为上述高斯律当且仅当定层零动量系数趋于 $w_t$。
 
 ## 可实现的格点对应
 
