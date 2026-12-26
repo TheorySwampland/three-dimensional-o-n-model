@@ -9,6 +9,8 @@
 
 **两种温度变化。** 对[真实点积](work/dilation/minor.md)，$N\ge3$ 可在删去同一处行后比较两个不同阶的矩阵分布。[柱上开迹](work/threshold/bridge.md)还给[真空二次响应下界](work/threshold/susceptibility.md)。对[只改冻结核](work/percolation/slant.md)，有序点上退火指数质量在弱侧比温差的任意幂都小，方向通过[有限平层公式](work/percolation/tube.md)消去。
 
+**磁盒与零场真迹。** [方差一的局部磁窗](work/fieldpower/finite.md)给四次亏损上界。若端点磁化在全部小场取到 $h^{5/11+o(1)}$，[一至三荷的共同上指数](work/fieldpower/record.md)是 $9/8$。同一列上，[普通角桥的初始表](work/fieldpower/origin.md)在去重迹上有至少 $R^{3/8-o(1)}$ 的算子范数，$N=3,4$ 还有[同窗两桥公共占用](work/fieldpower/overlap.md)。这些零场条件也可从单列实窗亏损和盒和出发。
+
 **弱场下界的等号情形。** [指定跨线](work/fieldpower/coefficient.md)能保留真实横向荷矩。另见[横向两窗零点的总速度](work/fieldpower/speed.md)和[初始角图在桥迹上的算子下界](work/fieldpower/trace.md)。[同时读出桥的两端](work/fieldpower/scale.md)后，若 $N\ge3$ 且 $M(h)\asymp h^{5/11}$ 沿小场列出现，则在同阶场强、半径 $R\asymp h^{-16/33}$ 上，正比例位移的横向 $k$ 荷与 $R^{-15k/8}$ 同阶，$k=1,2,3$。$N=3,4$ 还可回到零场。
 
 **零场记录与真实换温。** [真键合并](work/doubling/carry.md)和[多份独立读数](work/doubling/power.md)给高阶同号荷的全格高斯尾。由此在 $m_*=0$，只看[一张平方表](work/doubling/screen.md)就能把任意加权星能量估计到高斯误差。[改动冻结核](work/doubling/tilt.md)的双向熵代价为温差平方阶。[条件圆周](work/percolation/exponential.md)的有限图版本允许同向场，在原温无磁化发散点给出[固定倍数盒的弱侧短连接](work/percolation/bridge.md)。真实场路可用[固定根的转动](work/dilation/anchor.md)和[单轴正权](work/doubling/calibrate.md)分开局部响应与记录漂移。
