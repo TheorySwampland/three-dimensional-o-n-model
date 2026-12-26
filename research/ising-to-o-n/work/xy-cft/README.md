@@ -4,7 +4,7 @@
 
 固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**全格距唯一性、无条件共形和无条件应力构造仍待证明。**
 
-**无条件的原格估计。** [真二荷幂降](drift/power.md)给 $\sqrt{K(Re_1)}\lesssim R^{-\delta} X_R/R^3$，其中 $X_R$ 是普通二点盒和，$\delta>0$。[全阶 Wick 误差](kelvin/tree.md)使每条非高斯实现列都满足 $X_R\gtrsim R^{3/2+\sigma}$。另有[每个前缀的完整增长纪录](drift/record.md)，足够使二点局部强 $L^2$ 收敛。[超一次的全历史](virial/record.md)已能与非高斯、原格单层磁迹同时选取。三半以上仍须[同列选择](slope.md)。另见[全反射空间的低能谱锥](modular/vector.md)。
+**无条件的原格估计。** 由[有号源最佳分区](kelvin/bond.md)、[有孔图浅层表](axis/hole.md)和[外壳界](axis/mask.md)，对普通二点盒和的[倒数求和](growth.md)得到全部半径 $X_R\gtrsim R^{3/2+\tau}$，某个 $\tau>0$。关键输入是[真二荷幂降](drift/power.md)和[全方向三点](drift/cone.md)。[超一次的全历史](virial/record.md)已能与非高斯、原格单层磁迹同时选取。三半以上仍须[同列选择](slope.md)。另见[全反射空间的低能谱锥](modular/vector.md)。
 
 ## 先取条件共形场
 

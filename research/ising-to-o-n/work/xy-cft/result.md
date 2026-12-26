@@ -43,6 +43,8 @@
 | P12 | [原格单层局部三次复原](virial/plane.md)在平面盒和单位下逼近磁窗，同时压低真实一步的均方变化 | G7 的两端格点估计、G3 | 无，联合非高斯实现可取 P9 |
 | P13 | [实源最佳分区](kelvin/bond.md)。给定实源 $f$，逐点减半径、逐边减耦合及逐腿减幅后，二次型最大值恰为 $\max_D[G^D(f_+,f_+)+G^{D^c}(f_-,f_-)]$ | [普通桥](../non-gaussianity/interior/damping.md)、[同号 Gram](../embedding/gram.md) | 零场任意有限铁磁 XY 图 |
 | P14 | [多张薄板](kelvin/barrier.md)可同时只留严格负幂比例的点而保留远窗二点。[大横截面一刀](axis/layer.md)使多质量时的留域上界严格小于分区上界 | P3、P5、P13 | $D_R=X_R^2/R^3$ 小于指定正幂，后一项另需分离核谱至少两个质量 |
+| P15 | [任意删边图的共同浅层表](axis/hole.md)与[各宽度的加权分区](kelvin/weighted.md)使[整外壳](axis/mask.md)满足 $\sup_{\lvert x\rvert_\infty\ge R}G(x)\lesssim a_R R^{-\tau}\sqrt{D_R}$，$\tau>0$ | P2、P3 的浅层估计、P13 | 无 |
+| P16 | [对倒数求和](growth.md)得所有 $R$ 上 $X_R\gtrsim R^{3/2+\tau}$。特别 $3/2<p_-\le p_+<2$ | P15、G3 | 无。由此 P5、P14 中的低振幅条件取足够小指数时只能在有界尺度上成立 |
 
 P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正密度集合未必相交，不能据此删掉 P7 的条件。
 
