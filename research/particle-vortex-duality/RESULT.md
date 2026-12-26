@@ -10,7 +10,7 @@
 
 [S 单流与荷](#s-单流与荷) · [B 正距两点](#b-正距两点) · [I 多流与局域性](#i-多流与局域性) · [A 稀疏选列](#a-稀疏选列) · [H 外壳与荷谱](#h-外壳与荷谱) · [M 质量与阈值](#m-质量与阈值) · [T 温度形变](#t-温度形变) · [R 径向识别](#r-径向识别) · [G 规范场与响应](#g-规范场与响应) · [D 反项与连续极限](#d-反项与连续极限) · [L 格点对偶](#l-格点对偶) · [P 两侧比较](#p-两侧比较)
 
-按问题查阅 [整壳与荷谱](work/shell/README.md) · [磁质量](work/mass/README.md) · [热形变](work/thermal/README.md) · [径向空间](work/radial/README.md) · [规范场](work/gauge/README.md) · [格点构造](work/lattice/README.md)
+按问题查阅 [全阶响应](work/insertion/README.md) · [整壳与荷谱](work/shell/README.md) · [磁质量](work/mass/README.md) · [热形变](work/thermal/README.md) · [径向空间](work/radial/README.md) · [规范场](work/gauge/README.md) · [格点构造](work/lattice/README.md)
 
 ## S 单流与荷
 
@@ -537,6 +537,9 @@
 | L69 | [缩回小盒的远处带荷态](work/thermal/far.md)与[固定测试的真空副本](work/thermal/copy.md) | L68、I57、M44、M52、M9、跨组配对 | 同 L68 且 $Rm\to\mu<\infty$。每个非零荷和所列动量均有连续统多个正交真空副本，$\mu=0$ 时这里只取零能动量。非平凡全局旋转不属于固定磁流测试生成的代数，扩大格点窗的 L67 另计 |
 | L70 | [等时磁通小窗平移](work/lattice/translate.md)与[允许终点的条件过渡](work/lattice/restart.md) | L64–L65、L59、G30、D12、D17、D23–D24 | 原 GG 配平点。任意固定有限组线性无关的水平光滑紧支窗，真空联合密度全局有界，具有任意小于 $1/3$ 的正 Hölder 指数，且每个紧集有正下界 |
 | L71 | [短时间板的条件概率与混合尺度复制](work/lattice/short.md) | L70 的小窗平移、D24、L61、L64 | 原 GG 配平点，先固定空带 $R=d5^{-J}$ 及所用高度。满足文中分层坏事件条件均值界的局部读数有 $\lVert K_{2R}(F)\rVert\le C'D$，保留系数 $D$ 的一次幂，允许各整数荷及带符号端点 |
+| L72 | [单极背景](work/convex/pole.md)、[磁核](work/convex/magnetic.md)及[软钉行列式](work/convex/pinned.md) | L2、L44–L45、D12、D19、D46 的树规范 | 固定物理盒中任意有限整数荷表，先送体积。停止于充分大固定高度 $h$，复标量磁 Hessian 各步行列式差之和等于无质量磁行列式加 $O_h(1)$，允许合点 |
+| L73 | [接合](work/convex/attach.md)、[外区移位](work/convex/join.md)、[一步比值](work/convex/ratio.md)、[带权历史](work/convex/edge.md)与[固定物理间隔的单极下界](work/convex/lower.md) | L72、D17、D23–D24、G44–G45、G50–G51、L45 | 原 GG 共同冻结中心，质量平方平移在固定非负紧段。物理紧盒内扣除完整 Coulomb 能后 $H_q\ge\exp(-C-\mathcal D(q))$，互异点紧集上至少 $c\epsilon^{\sum_i\Delta_{d_i}}$。未凭保留历史得到上界 |
+| L74 | [带荷理想标量和真面估计](work/guard/charge.md) | G8、G44、G50、L2、L52、L48 的全频极化 | 任意实磁通倾斜的带荷概率下，理想标量乘积的特征函数模由零荷真空控制。真面平均的对数矩有来自极化与相对配分的误差，配合 L52 先给深度随 $N$ 增长的真实守卫 |
 
 ## P 两侧比较
 
