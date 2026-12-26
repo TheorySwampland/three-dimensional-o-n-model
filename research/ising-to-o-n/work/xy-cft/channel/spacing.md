@@ -22,8 +22,9 @@ $$
 | $f-\mu f$ | $1/2+\epsilon$ |
 | $f-\mathcal A f$，$\mathcal A$ 为空间立方群平均 | $3/2$ |
 | 空间类别二投影 | $5/2$ |
+| $\frac12(f(s)+f(-s))-\mu f$，内部同时反号的偶部 | $1+2\epsilon$ |
 
-$\epsilon$ 取[反射对角](../entropy/decay.md)的小接线增益。类别二指[两次镜奇及第三面偶](../../ward/parity.md#三类块)，包括一切对称无迹二阶分量，不要求内部 $O(2)$ 不变。该投影取正交投影，有限群代数给出固定有界系数，见[整份角频率](derivative.md#同时对本盒所有函数取上确界)。各行在全格下等价于
+$\epsilon$ 取[反射对角](../entropy/decay.md)和[小接线](../smoothing/pin.md)可共用的正增益。类别二指[两次镜奇及第三面偶](../../ward/parity.md#三类块)，包括一切对称无迹二阶分量，不要求内部 $O(2)$ 不变。该投影取正交投影，有限群代数给出固定有界系数，见[整份角频率](derivative.md#同时对本盒所有函数取上确界)。各行在全格下等价于
 $$
         E\left[\sup_{|f|\le1}
               |E[\Delta^\nu(\mathcal P f)(X_x)\mid Y]|\right]
@@ -34,7 +35,7 @@ $$
 
 ## 有限分箱作为一张表
 
-给 $X$ 空间任选有限 Borel 划分 $\{D_j\}$，记 $f_j=\mathbf1_{D_j}$，置 $Z_j=(\mathcal P f_j)(X_0)$。所有四种投影均有 $\sum_j|Z_j|\le C$ 的逐样本上界。取 $h\ge 1024r$，以 $t_h$ 表[短方臂传递 (11)](../screen/crossbox.md#任意幂的传递)的单个坐标整面反射范数。先证
+给 $X$ 空间任选有限 Borel 划分 $\{D_j\}$，记 $f_j=\mathbf1_{D_j}$，置 $Z_j=(\mathcal P f_j)(X_0)$。所有五种投影均有 $\sum_j|Z_j|\le C$ 的逐样本上界。取 $h\ge 1024r$，以 $t_h$ 表[短方臂传递 (11)](../screen/crossbox.md#任意幂的传递)的单个坐标整面反射范数。先证
 $$
                        \sum_j t_h(Z_j)\le C(r/h)^\alpha .           \tag{3}
 $$
@@ -45,6 +46,13 @@ $$
       t_h(f_j(X_0)-\mu(D_j))^2=\|u_j\|_2^2-\mu(D_j)^2 .
 $$
 $\sum_j\|u_j\|_2\le 1+C(r/h)^{1+2\epsilon}$。将第二式右端写成和与差的乘积，对 $j$ 用 Cauchy 即得。
+
+新增的内部偶行由[内部字符界 (3)](character.md)的上游双端估计给出。令 $Z_j$ 在该行取内部同时反号的偶部减全格均值。以一枚本盒与其反射像作两端，则
+$
+              t_h(Z_j)\le C(r/h)^{2\gamma}m_{2r}(Z_j),
+                      \qquad \gamma=1/2+\epsilon.
+$
+这里 $m_l$ 为 $Q_{4l}$ 自由图中给定 $\partial Q_l$ 的一阶预测范数。逐样本 $\sum_j|Z_j|\le2$ 直接给 $\sum_jm_{2r}(Z_j)\le2$，得 (3)。
 
 第三、四行先在距本盒 $O(r)$ 的真壳上整体投影，取
 $$
