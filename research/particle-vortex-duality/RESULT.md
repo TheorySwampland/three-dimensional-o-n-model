@@ -153,6 +153,8 @@
 | B95 | [轴向频率矩与同轴真流的带权和](work/separation/radial-sum.md) | B94、B91–B92、M18、B8、XY 原格红外界 | 同 B94，$R\ge1,1\le s<4$ 时 $D_s(R)\asymp_s R D_{s+1/2}^\sharp(R)\asymp_s\sum_{1\le l\le R}(l/R)^{2s}l^2U(l)+R\sum_{l>R}lU(l)$。最左端由后两项控制对所有固定 $s\ge1$ 成立，不用柱界及质量窗口 |
 | B96 | [任意动量球的流质量矩阵](work/separation/motion.md) | B81、B79、M34、R49、XY 红外界 | 自由 XY，$Rm_{\rm ax}\to\mu>0$，法向谱对数积分 $S_R$ 有界。三枚 $R^2$ 定标单键联合谱的任一模糊极限，在 $2\mu\le M\le2\mu+\delta$、$\lvert p-p_*\rvert<r$ 内，$M^2$ 的 $n$ 次向量多项式矩阵至少为 $\exp[-C(n+1)\delta^{-1/2}\log(e/\delta)\log(e/r)]$ 倍单位阵，$0<r,\delta\le1$、中心有界。无需全旋转 |
 | B97 | [原格窄窗的增长阶数](work/separation/polynomial.md)及[运动壳的纵横极化](work/separation/boost.md) | B96 的谱记号、B81–B82、B79、B78、B29、M34、M36、XY 复快度 | 无序自由 XY，$R=1/m_{\rm ax}\to\infty$。在 $\big(\sqrt{4+\lvert p_*\rvert^2},p_*\big)$ 的任一固定有界开邻域，$s=E^2-\lvert p\rvert^2$ 的三分量多项式矩阵及原格纵横投影各自的矩阵按 $R^4$ 定标，均至少为 $e^{-C(n+1+S_R)}$ 倍单位阵。$n\le A\log R$，$A$ 任意固定，无需假设 $S_R$ 有界 |
+| B98 | [移动能差截断](work/separation/cutoff.md)与[两片真空局部荷](work/separation/contour.md) | I47、B78、B28、B82、XY 小盒截断 | 自由 XY，$0<b\le\beta_\chi$。可随格距分母 $D$ 选取有共同固定阶导数界的能差截断，固定低能带的局部荷交换误差为 $O(e^{-cD})$。在 B78 的两片分离几何内，两类时间高斯宽度取充分大的常数乘 $D^{-1/2}$，真空局部荷恒等式亦有此精度 |
+| B99 | [固定格距的全阶矩阵与正对数容量](work/separation/capacity.md) | B97–B98 | 同 B97，每个充分大 $R$ 的全部整数 $n\ge0$ 同时成立，无柱界及预算上界。任一固定单位极化或实际纵横投影的窗内自谱推至 $s$，支撑的对数容量有与温度无关的正下界。在任意 $k\ge1$ 个实数中心各删半径 $e^{-C'k}$ 的窗，余质量仍至少 $e^{-C''(k+1+S_R)}$，未证绝对连续 |
 
 ## I 多流与局域性
 
