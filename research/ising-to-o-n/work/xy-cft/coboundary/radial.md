@@ -60,7 +60,7 @@ $$
 在严格正欧氏点词核心上成立。具体地，拉回 $(du',dz'_1)=(z'_1,-u')$ 的速度场得到
 $(du,dz)=((1+u^2-|z|^2)/2,uz)$，即普通时间平移与特殊共形速度之半和；在反射空间其微分是 $(-H+C)/2$。由闭性，(4) 延至 $\operatorname{Dom}L$。
 
-压在 $O_1$ 内的实时间自伴磁词向量 $u$ 被 $T$ 送为相应实楔内的自伴词向量。这是[欧氏共形律的实时间延拓](https://indico.cern.ch/event/284433/contributions/1634863/attachments/525592/724834/Mack.pdf)的局部用法，文末给出只在上述坐标图中所需的论证。特别地 $T u\in\operatorname{Dom}K$，因为变换后的词仍用光滑紧支实时间测试。由[楔内磁词的模几何](../action/pair.md#同一切分的模群)或 [Bisognano–Wichmann 定理](https://arxiv.org/abs/0812.1511)，
+压在 $O_1$ 内的实时间自伴磁词向量 $u$ 被 $T$ 送为相应实楔内的自伴词向量。这是[欧氏共形律的实时间延拓](https://indico.cern.ch/event/284433/contributions/1634863/attachments/525592/724834/Mack.pdf)的局部用法，文末给出只在上述坐标图中所需的论证。特别地 $T u\in\operatorname{Dom}K$，因为变换后的词仍用光滑紧支实时间测试。由[楔内磁词的模几何](../action/pair.md#有序词的实闭包)或 [Bisognano–Wichmann 定理](https://arxiv.org/abs/0812.1511)，
 $$
                         \langle T u,K T u\rangle\ge0 .                \tag{5}
 $$
