@@ -22,7 +22,7 @@ $$
 $$
 $\Lambda$ 是[首参数](../source.md)。常数只依赖 $\rho,C_*,c_*$ 和模型。第一式特别允许 $Q_{3r}$ 的均匀概率窗。对上界不要求窗密度下界。若 $x$ 在距近团 $R$ 的固定倍率范围内，$u,v$ 在直径 $O(r)$ 的同一近团，与 $x$ 距离可比于 $R$，则逐点仍有 $H_{uv}(x)\lesssim B^2/d_r$，常数允许依赖这些几何界。
 
-假设按非零探针方差归一有[非零全格距磁场极限](../normalization.md)。则存在 $0<\alpha\le1$，使
+假设按非零探针方差归一有[非零全格距磁场极限](../normalization.md)。则存在 $0<\alpha\le3/2-2\Delta<1/2$，使
 $$
  \boxed{\quad
    d_R/d_r=(r/R)^{\alpha+o(1)}\quad (R/r\to\infty),\qquad
@@ -100,3 +100,25 @@ $$
                                      \qquad(0\le i\le k).
 $$
 用固定倍率比较填入整数半径，再由 $a_R=R^{-2\Delta+o(1)}$ 和[二荷方向比较](../../large-charge/pointmirror.md#反射和链)得 (2)。该论证允许 $e_j-\alpha j$ 有无界的次线性漂移。它未声称 (4) 中起点阈值对 $m$ 一致。
+
+## 二荷维数的上界及取等代价
+
+记 $D_2=2\Delta+\alpha$。由[普通单臂的一访平方和发散 (1)](../../embedding/association/arm-square.md)，
+$$
+       \sum_x A(x)^2=\infty,\qquad
+       A(x)=\lim_{|p|\to\infty} C(2x-0-p)/G_{0p}.
+$$
+所有半径都是二荷近纪录，故 $A(x)\asymp b_{|x|}$。由 (2) 立即有 $D_2\le3/2$，即 $0<\alpha\le3/2-2\Delta<1/2$，末步用[磁维数严格下界](../../large-charge/magneticpower.md)。
+
+若 $D_2=3/2$，则 $Y_R=\sum_{x\in Q_R}C(2x-2\cdot0)=R^{o(1)}$。令 $k_j(R)=C(j\cdot0-jRe_1)$。根据[三荷边界幂 (1)](../../embedding/association/third-boundary.md)，必有
+$$
+  \limsup_{R\to\infty}\frac{\log[k_3(R)k_1(R)/k_2(R)^2]}{\log R}=0,
+  \qquad
+  \liminf_{R\to\infty}\frac{-\log k_3(R)}{2\log R}=3-\Delta .
+$$
+另有不以取等为前提的发散式
+$$
+            \sum_{j\ge1}2^{3j}\sqrt{k_3(2^j)k_1(2^j)}=\infty .
+$$
+事实上 $P_R=R^3 g_R b_R$，$g_R=k_1(R)$，由 (2) 与二点正规变化有
+$P_R/P_r=(R/r)^{3-2\Delta-D_2+o(1)}$ 对 $R/r\to\infty$ 一致。因 $2\Delta<D_2\le3/2$，指数为正。故 $P$ 的二进前缀和至多为末项的常数倍，代入[三荷级数 (2)](../../embedding/association/third-series.md)即可。这里尚未排除 $D_2=3/2$。
