@@ -86,24 +86,24 @@ $$
 设 $\phi:[0,\infty)\to[0,\infty)$ 递增凸，$\phi(v)\le v$。定义
 $$
           H_\phi(m)=E\sum_{i\in\mathbb Z}
-                     \frac{T}{m}\phi\left(\frac{A|\gamma_{i+T}-\gamm\xi_i|}{T}\right).
+                     \frac{T}{m}\phi\left(\frac{A|\gamma_{i+T}-\gamma_i|}{T}\right).
 $$
 固定 $m\ge1$，令 $T,U$ 为均值 $m$ 的两枚独立几何步长，与路径独立。写
 $$
-   d_i=\gamma_{i+T}-\gamm\xi_i,\quad
+   d_i=\gamma_{i+T}-\gamma_i,\quad
    e_i=\gamma_{i+T+U}-\gamma_{i+T},\quad
    \xi_i=A d_i/T,\quad \zeta_i=A e_i/U,\quad
    \lambda=T/(T+U).
 $$
 令
 $$
-  \Delt\xi_i=\lambda\phi(|\xi_i|)+(1-\lambda)\phi(|\zeta_i|)
+  \Delta_i=\lambda\phi(|\xi_i|)+(1-\lambda)\phi(|\zeta_i|)
                         -\phi(|\lambda \xi_i+(1-\lambda)\zeta_i|)\ge0 .
 $$
 则
 $$
        H_\phi(m)-H_\phi(2m)
-                \ge \frac18 E\sum_i\frac{T+U}{m}\Delt\xi_i .         \tag{6}
+                \ge \frac18 E\sum_i\frac{T+U}{m}\Delta_i .         \tag{6}
 $$
 确实取均值二的正几何数 $K'$，相加 $K'$ 枚独立的均值 $m$ 几何步长，得到均值 $2m$ 的几何步长，由概率母函数直接验证。把 $K'$ 支连续位移的总速率写为按各自步数加权的向量平均，再用凸性。每段前的时间平移在全整数求和中不改变总和。按 $2m$ 除并取平均，所有子段之和给 $H_\phi(m)$。只保留 $K'=2$ 时的亏损，其概率为 $1/4$，便得 (6)。
 记
