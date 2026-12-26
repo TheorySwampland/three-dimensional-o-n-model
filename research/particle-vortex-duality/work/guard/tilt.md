@@ -53,7 +53,7 @@ $$
        \le C t^2/\rho+
               C |t|(\rho^{-1/2}+\sqrt{\Lambda(p)}).                \tag{5}
 $$
-这是按各档二阶上界的比例使用 Hölder，因 $\sum_R\rho R^{-3/2}\le C\rho^{-1/2}$，$\sum_R\rho/R\le C$。任一新荷位置在半径 $O(R)$ 立方上有 $\sum|U_p|\le C R\epsilon^{-3/2}$，由单极 Green 一阶差分求和，最坏只需把该荷放在立方内固定扩大处；若更远则逐点更小。故
+这是按各档二阶上界的比例使用 Hölder，因 $\sum_R\rho R^{-3/2}\le C\rho^{-1/2}$，$\sum_R\rho/R\le C$。任一新荷位置在半径 $O(R)$ 立方上有 $\sum|U_p|\le C R\epsilon^{-3/2}$，由单极 Green 一阶差分求和，最坏只需把该荷放在立方内固定扩大处。若更远则逐点更小。故
 $$
                    |(w',U_p)|\le C\sum_R \rho/R^2\le C/\rho .      \tag{6}
 $$
