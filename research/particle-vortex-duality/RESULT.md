@@ -1281,6 +1281,7 @@
 | U67 | [最细格移动单极的联合压强](work/step/mobile.md) | U66、U47、U49、G148、G110 | 原齐次 GG，逐层先热力学，$\epsilon L\to\beta\in(0,\infty)$。在物理盒 $LD$ 内对互异格点上 $\lfloor\lambda L^2\rfloor$ 对或至多此数的单位荷逐点定标并对配对表求和。配对经验测度 $\gamma$ 与真磁通的未归一联合好率在速度 $L^3$ 为 $\int A(t,v)-[2mG(0)-\mathcal B(\mu^+,\mu^-)]/(2C\beta)$，$m$ 是配对总质量，$v\in L^2$、散度为边际差，允许实配对权及磁窗倾斜 |
 | U68 | [小弱极限下的球壳接合](work/wallfield/annulus.md)和[带荷两端的逐层修复](work/wallfield/repair.md) | U18、U13、P24、G108–G109、L74、G44、G50、G40、D47、U17、U15 | 终点磁密度费用有二次上界，两壳满足主面窗、整数穿量相同、各宏观弱极限平方积分至多 $K/D$，可原样保留两侧壁键并接合，扣真空后体积归一损失至多 $O(K/D)+\eta_h\lvert\Omega\rvert$。真实两端 $O(L^2)$ 反荷相距至少 $9DL$、补偿后负对数至多 $K L^3/D+K$ 时，两端壳同时修复成功的概率至少 $e^{-C L^3/D}$，允许球内加非负质量 |
 | U69 | [开孔外部接回真实内球](work/wallfield/join.md) | U68、U63、G59、P14、U57 的连续估计、U21–U22、U24–U25、U39、U15、U17–U18、U20、U3、U11、P26、L72、D9、G44、G50–G51、D47–D48 | 原齐次 GG 逐层单侧，$t_N\to t$、$\liminf A_{1,N}>0$，$m/L^2\to b\ne0$。固定充分大 $D$、$N,L\to\infty$ 任意联动，远距平台平方及任意距离至少 $9DL$ 的逐点定标反荷二点，各除以轴距渐近 $10DL$ 的二点，取对数除以 $L^3$ 后下极限至少 $-C/D$。给出 U57 所需交换下界 |
+| U70 | [任意远距磁荷簇与局部磁通](work/determinant/packet.md)及[单簇的绝对振幅](work/determinant/isolated.md) | U69、U39、U63、G59、U57、P16、U21–U22、U59、U14、U38、G132、U19、U3、U24–U25、P14–P15、G8、L2、D50、L37、U55 | 同 U69，固定有限簇及簇内互离宏观点，逐荷除以 $L^2$ 趋于非零值，全表中性但各簇可带净荷。簇距除以 $L$ 任意趋于无穷。逐点定标的局部磁通在速度 $L^3$ 有强缓增分布乘积空间上的好率，各簇绝对费用相加，保留全部实 Schwartz 倾斜。固定层先送补偿荷至无穷亦给同一单簇好率，$\lim_{N,\lvert m\rvert\to\infty}-\lvert m\rvert^{-3/2}\log A_{m,N}=\Psi_t(1)$，未得有限荷独立性 |
 
 ## 交接
 
