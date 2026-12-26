@@ -227,6 +227,8 @@
 | I84 | [体窗中两份磁场消端](work/bound/couple.md)、[对数权控制](work/bound/coercive.md)、[沿轴开柱与偏置旋转](work/bound/calibrate.md)及[平面费用取等的真空大偏差](work/bound/vacuum.md) | I3、I5、I7–I8、I15、I37、I40、I61、I72–I73、I75–I76、I80、M84–M85、S14、S27–S28、S31，充分条件见 M91 | 临界自由 XY，标准柱界、非零全格距磁极限，任一磁流共同列。若 $I_{\rm mag}=G^*$，则含接触净流的真空长波压强为 $\inf_{\phi\in C_c^\infty}c_*\int\lvert F+\nabla\phi\rvert^3$，强弱缓增分布均有速度 $L^3$ 的好大偏差，率为无散场上的三半次费用。无需单盒预测、自由域旋转或高荷点核 |
 | I85 | [横向贯穿的逐层二荷势](work/insertion/sheath.md) | H17、XY 严格指数、局部裁剪入口、横向路与二荷势、层访问分数矩 | 临界自由 XY 有非零全格距磁极限。若 $W_{\lfloor R/1000\rfloor}\le A a_R$，在补横向周期的柱中按条抽取贯穿，曲率发散时除期望比例趋零的中层外，各层全部路点的截断二荷势至少为曲率对数的固定正倍。若至少固定正概率有中段不同路点数 $N\le C R/(D b_D)$，$D$ 取指定小幂尺度，则原柱曲率有界，未证此概率条件 |
 | I86 | [有场开边增量与未归一短路质量](work/insertion/rejoin.md) | I85、H21、XY 普通桥增量及指定配对 | 临界 XY 非零全格距磁极限，完整无场内盒 $Q_N$，$w=W_{\lfloor N/8\rfloor}\le\epsilon_0a_s$、$1\le r\le s\le N/1000$。有场横向路在 $Q_r$ 内横跨至少 $r/2$ 且在 $Q_{2r}$ 内至多访问 $Ar/(D b_D)$ 个不同点的未归一质量至多 $C e^{CA}w^2 b_s/(a_s^2 b_r)$，$D$ 取指定小幂，无需端角曲率上界 |
+| I87 | [原格多点实偏置上盖](work/thermal/sieve.md)、[点位调整](work/thermal/shuttle.md)、[自由斜板的留端估计](work/thermal/funnel.md)与[分层构造](work/thermal/stack.md) | S11–S12、S31、I35、I73、I80、I83、M84–M85 | 同 S12。有界开凸多面体 $\Omega$，常流 $be$，各面单位磁腿保持共同正物理间距，经验密度趋于 $-be\cdot n$。取 $I(be)=ab-c_*a^3$，任意同时送格距倒数 $R$ 和尺度 $L$ 到无穷，再令实偏置的光滑宏观窗在 $L^3$ 趋于 $ae\,1_\Omega$，则体积归一对数读数趋于 $c_* a^3\lvert\Omega\rvert$。无需斜自由域旋转比较 |
+| I88 | [临界格距与体积同时取限的带荷大偏差](work/thermal/diagonal.md) | I87、I73、I80、I82–I83、S12、S15、G130–G131 | 同 S12。逐荷定标的有界整数中性点表在宏观紧集内满足面积增长，$L^{-2}\sum b_j\delta_{x_j/L}\to\rho$，按格距截断的最近点距满足 $\sum_j\log(1/d_j)=o(L^3)$。$R,L\to\infty$ 任意相对速度，未归一净流在弱、强缓增分布拓扑按 $L^3$ 有好大偏差，率为 $\operatorname{div}V=\rho$ 下的 $\kappa\int\lvert V\rvert^{3/2}$，允许同点多个标号。未认同规范侧的密度费用 |
 
 ## A 稀疏选列
 
