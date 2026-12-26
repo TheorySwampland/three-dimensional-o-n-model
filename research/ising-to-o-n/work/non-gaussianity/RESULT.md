@@ -243,6 +243,7 @@
 | C105 | B57、C3 的切口 | [末图二荷高矩](overlap/remnant.md)和[同路连续两刀](overlap/double.md)保留真桥末图与壳分辨。其应用中 $v=o(u^{2+\eta})$ 的分支已由 B68 排除 |
 | C106 | C104、C85、[直接桥余量](duplicate/sourced.md) | [正根处的末图响应](duplicate/site.md)与[整批格点终端分离](duplicate/terminal.md)给出按一访强度的极限。五分量起的绝对连续性可允许真点起步和另一终窗 |
 | C107 | C106、C76、[低分量首根缺口](spur/lock.md) | [逐点后选子窗](duplicate/selected.md)在全部分量给一访等号。[整批后选](duplicate/table.md)允许在任意固定批新增桥每条报告一格点后，共同选择余下的磁窗。仅控制时间加权部分 |
+| C108 | C1 的删圈生成元、[正交亏损](traceaxis/exchange.md)、[空轴比较](schur/gram.md) | [根闭迹亏损漂移](duplicate/drift.md)对所有分量以半径与增键响应的异号项控制全程补偿鞅。XY 无需异号项。宽纪录和 W 下，若正剂量磁二点不集中，必有一张余图上增加某条铁磁键会降低所测方差。另有[原图取时中段](duplicate/drift.md#原图上两次取时的真实响应)的键响应极限 |
 
 ## 极点尺度与双层压力
 
@@ -343,6 +344,8 @@
 | D91 | B69、D81、D89、D90，可积时另用 D69 | [真桥小盒二访](frame/saturation.md)在 W 及内端可积纪录上给定时概率与各阶矩的双边比较。只需宽纪录时，若二访趋零则放大后 $K=4\alpha^2G^2$ 且 $\alpha=1/2$ |
 | D92 | B67、B69、[真面标记路](../continuity/real-wick.md#反射图和二阶球谐) | [实际入盒](frame/scale.md)在 $t\asymp R$ 给触盒和定时概率双边，允许合根，不用 W 或可积纪录 |
 | D93 | C3、C5、C9、[真面根闭迹](positive/gain.md#结论) | [半空间能量](frame/half.md)在 $\rho<2$ 下证明，若整核饱和则至少一组三点的单圈值严格超过磁场 Wick 平方的三点值 |
+| D94 | D93 的设定、[分离磁矩](duplicate/mixed.md)、[两份 Wick 平方](duplicate/square.md) | [同向多点判据](overlap/parallel.md)给任两枚以外同向时的磁源实根充要条件。[四个转角](overlap/square.md)联合约束四个三点值和三种平面四点亏损。正四面体的三点常数小于 $28$，仍未达到 D93 所需的 $8$ |
+| D95 | D87、D90、D91 | [二访取等](overlap/factorize.md)在直连稀疏下确定两臂各一访和同臂有序二访的逐格点平均绝对误差。[秩一限制](overlap/matrix.md)及[任意内磁平移](overlap/translate.md)恢复各实轴独立选窗时的同一个完全平方 |
 
 ## 尚缺的蕴含
 
