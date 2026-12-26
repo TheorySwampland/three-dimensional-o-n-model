@@ -51,7 +51,7 @@ $$
 $$
 将 $\theta=b-\phi$ 改为从外端量的圆心角，用 $2R^2 h_D=R s_*+g(t)$，即得 (2)。
 
-沿[一份好前缀](../selection/prefix.md#选择前缀)，使用 $T_i,R_i=e^{T_i},\langle\cdot\rangle_i$、$j_0$ 和[两种末端量](../selection/work.md#前缀上的三项分解) $p_*,\alpha$。这里和下文均需 $\liminf P_k/k<\infty$，尚未由模型证明。可把 $Y+X+\sum_j\sup_{\lambda\in I_j}U_\lambda$ 和下文需要的可数份可用费用一并加入末端 $o(T_i)$ 的要求。由 (2)，
+沿[一份好前缀](../selection/prefix.md#选择前缀)，使用 $T_i,R_i=e^{T_i},\langle\cdot\rangle_i$、$j_0$ 和[两种末端量](../selection/work.md#前缀上的三项分解) $p_*,\alpha$。这里和下文均需 $\liminf P_k/k<\infty$，此条件现由[全尺度压强](../cofinal/bound.md)保证。可把 $Y+X+\sum_j\sup_{\lambda\in I_j}U_\lambda$ 和下文需要的可数份可用费用一并加入末端 $o(T_i)$ 的要求。由 (2)，
 $$
  \boxed{\quad
  \lim_{b\downarrow0}\limsup_i\langle e^t F^+_{b,b}(e^t,e^t)\rangle_i

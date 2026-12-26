@@ -37,7 +37,7 @@ $$
  0<\delta<\min(1/64,c/100),\quad
  B(t)=1+\int_{\mathbb R} e^{-\delta|t-s|}Q(s)\,ds .                     \tag{1}
 $$
-本页假设 $B(0)<\infty$。这是关于 **$Q$** 的条件。二进压强的前缀均值有界足够，甚至 $\sum_{i\ge2} 2^{-\delta i}\Pi_{2^i}<\infty$ 就够，后者先将 $\delta$ 缩至小于定义 $P_n$ 的 $\sigma$，再按几何级数求和。已有的 $\Pi_{2^i}\lesssim 2^{\gamma i}$、$\gamma<1$ 未必满足。$B$ 属于 $C^1$ 且 $|B'|\le\delta B$，由对积分核求导及局部支配即得。
+本页只用 $B(0)<\infty$。[全尺度周期压强 (2)](../cofinal/bound.md)已给出 $P_n\lesssim n+1$，故由 $Q$ 的前缀界及负时间的延拓可得。实际上甚至 $\sum_{i\ge2} 2^{-\delta i}\Pi_{2^i}<\infty$ 就够，后者先将 $\delta$ 缩至小于定义 $P_n$ 的 $\sigma$，再按几何级数求和。$B$ 属于 $C^1$ 且 $|B'|\le\delta B$，由对积分核求导及局部支配即得。
 
 ## 仅用一个角截断
 
