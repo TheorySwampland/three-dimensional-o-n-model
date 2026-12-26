@@ -42,5 +42,9 @@
 | Ma36 | [局部任意磁读数的阵列](array.md)有 Ma7 的协方差界，并将 $\|U_s(A)\|_b\le C_\epsilon s^{1/2-\Delta-\epsilon}$ 扩至 $1<b<2$ | W、U、Ma7、Ma26、Ma30、Ma35、[偶部的两端估计](../witten/gap.md)。未对每个原格任意真角函数使用极限行和 |
 | Ma37 | [只在开孔平面一侧的半壳](hemisphere.md)分隔上侧远端与中心孔，条件互信息随精度任意快降 | W、U、Ma12 的薄带长走、[穿带回避](../transmission/plate.md)、[固定精度](../transmission/notch.md)、[多段分隔](../transmission/ramp.md)。已知孔外真角，可在其上加厚 |
 | Ma38 | [给定孔外平面的两个无界远端](exterior.md)有条件互信息及平均绝对条件协方差 $O(r^{2+\delta})$，任意整面热预测有严格优于一次的孔模 | W、U、Ma12、Ma26、Ma37、[加厚域预测](../aperture/germ.md)。仅给四份记录时再用[面角投影](../fixed/footprint.md)。不含两侧联合测试的总变差 |
+| Ma39 | [切向积分后的负时间阶](order.md)严格小于半阶。整面热端及整个带外的条件代表均可取 $b>4/3$ 阶矩 | W、U、Ma32、Ma36、[孔外光滑核](../twoleg/exterior.md)、[三维外域点值](../membrane/outside.md)。未给二阶向量的同一负幂 |
+| Ma40 | [法向时间积分](volume.md)使单腿商强收敛到带内可读的原场变量 | W、U、Ma39、另取 $\Delta<2m/(1+2m)$，$m>1$ 是 Ma39 的固定孔模指数。包括 $\Delta\le2/3$，未证切向局域性 |
+| Ma41 | [面片转角与平移模](rotation.md)由中分镜的反射 Cauchy 将有限面片的转动差压到同量级的法向平移差 | 欧氏不变、反射正性及[整面镜反恒等](../fixed/sheet.md)。低于二阶时也可用局部近似 |
+| Ma42 | [外域点值随法向及中心](axis.md)在共同球外的全部有界测试上有正幂连续性 | W、U、Ma34–35、Ma38、Ma41、[点窗极限](../twoleg/exterior.md)与[外域代表](../membrane/outside.md)。未给方向导数 |
 
 Ma9 的[交错配对 (7)](frame.md#同一个反对称核)仍须给出 $o(N)$。Ma12 能压低两侧同时经过一个孔的条件协方差。将它用于[阶梯推进 (5)](../membrane/front.md#条件预测的交错一次差)时，还要处理得分增量乘一侧条件变化的项。单凭一侧增益，尚未证明第一轮的有号求和消失。

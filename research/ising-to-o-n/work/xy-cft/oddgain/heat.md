@@ -24,7 +24,7 @@ $$
   a_\Phi(u)=\sqrt{G_\Phi(u)/G_\Phi(1)},\qquad
   b_\Phi(u)=\lim_{L\to\infty} b_{\lfloor uL\rfloor}/b_L .
 $$
-$L$ 是格距倒数，若有需要先在实现该场的列上对有理 $u>0$ 取共同子列。这里不需要 $b_\Phi$ 与实现列无关。对任意固定实 $u$ 也可在所用有限个半径上取进一步子列。按[原格两阶幂](../aperture/kernel.md)，这些比值在每个正紧区间有统一正上下界。$a_{\lfloor uL\rfloor}/a_L\to a_\Phi(u)$ 由[分离核收敛](../aperture/cube.md#固定精度的极限)给出。写 $u_{1,\Phi}=a_\Phi$，$u_{2,\Phi}=b_\Phi$。
+$L$ 是格距倒数。$b_\Phi$ 的存在及内在性见[所有母格的真二荷](../operator/field.md#从磁场律读出正场)。下文也可在任意一对固定半径上抽取进一步子列后只用这两个轴值比。按[原格两阶幂](../aperture/kernel.md)，这些比值在每个正紧区间有统一正上下界。$a_{\lfloor uL\rfloor}/a_L\to a_\Phi(u)$ 由[分离核收敛](../aperture/cube.md#固定精度的极限)给出。写 $u_{1,\Phi}=a_\Phi$，$u_{2,\Phi}=b_\Phi$。
 
 固定 $0<r<R/64$。任意支在 $Q_r$ 磁事件域的有界 $F$，满足第 $j$ 类条件时，
 $$
