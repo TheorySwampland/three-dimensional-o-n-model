@@ -31,6 +31,10 @@
 | A21 | A17、[双报告](flux/extra.md) | [小方](flux/block.md)和[小旋度条件](flux/curl.md)给化学势的幂改进判据。[角度热流](flux/heat.md)和[三轴交换子](flux/commute.md)用于估计旋转费用 |
 | A22 | A21、[分方光滑](flux/smooth.md) | [正则输运](flux/convex.md)、[高斯化](flux/map.md)及[相对熵](flux/relative.md)控制角误差。另见[隐藏符号](flux/green.md)、[交叉截取](flux/clip.md)和[散度抵消](flux/cancel.md) |
 | A23 | A21、[逐环预测](flux/annular.md) | [自适应分组](flux/sector.md)给出[不用组内谱隙的幂判据](flux/phase.md) |
+| A24 | A22、[单位向量变分](flux/unit.md) | [常向量预解式](flux/resolve.md)对投影给四次界。[隐藏振幅](flux/response.md)把交叉项归到条件协方差 |
+| A25 | A1、[振幅格条件](../os/vector/cluster.md)、[同侧两端](discovery/front.md)、[原图生成树](cascade/tree.md) | $N=3,4$、可积纪录上，[有限阶真外圈预测](flux/appell.md)经[真实边缘扣除](flux/tree.md)足以给磁四阶亏损 |
+| A26 | A25 的分盒、[高斯一次投影](symmetric/projection.md) | [每点一次符号](onset/binary.md)及[单条分支](onset/comb.md)改用弱报告前缀，条件矩只涉及 $O(\log\log R)$ 枚标记。A25、A26 的预测条件均待证 |
+| A27 | A1、[两窗实对称表示](continuation/response/ising.md) | [磁根前缀和](blocktilt/fan.md)对正窗分解有 Ky Fan 型超可加性。在最近根倒数相对 $R^\Lambda$ 的向下纪录上，非空可见根表的倒数不属于 $\ell^{3/\Lambda}$ |
 
 ## 增长与首达
 
@@ -88,6 +92,13 @@
 | B48 | B44、[首达后收尾](splice/closure.md)、[多端](splice/many.md) | [平行线](splice/column.md)、[包围层](splice/closed.md)、[反射立方体](splice/cube.md)给三四分量的幂下界。任意分量由[消去](splice/cancel.md)、[法向外推](splice/blaschke.md)得[未动侧全点对](splice/depth.md)下界 $\exp(-C\log^5 R)$ |
 | B49 | B32、B44 | [固定割点](schur/ladder.md)、[有向角核](splice/charged.md)、[单侧法向外推](splice/inward.md)及[单根抽取](schur/diagonal.md)把响应下界传到首层 |
 | B50 | [高荷递推](continuation/budget/response.md)、[反向实场](plateau/current.md) | [不留侧的全程磁衰减](nullcone/kernel.md)及[任意后选点集](nullcone/sparse.md)给 $V_t(S,S)\lesssim R^\epsilon(\#S)^{35/18}$，用宽纪录，不用 W |
+| B51 | B32、B46 的自适应停报 | [固定有荷表](schur/report.md)在局部换单位后给有向版本，分母只用正向核。[列消去](schur/occupation.md)、[自选单位](schur/scale.md)及[多档](schur/tier.md)限制割上的响应 |
+| B52 | B46、[横向实场](schur/triangle.md) | [逐层二点](nullcone/orbit.md)、[近共线子窗](nullcone/balance.md)及[圆周图](fock/circle.md)给任意弱双端普通桥末图上第三窗自配期望的双边比较及全程上尾 |
+| B53 | B52、[指定接法](traceaxis/active.md) | [换端变化](nullcone/change.md)、[负矩和变差截断](fock/reserve.md)以及[四次分部](nullcone/fourth.md)在暂留总变差时保住另一真端的正幂响应 |
+| B54 | B45、B53、[双角](slow/angle.md) | 三四分量的[局部删桥](fock/erase.md)、[总变差](fock/variation.md)和[双弱端卷积](fock/weak.md)。[按二荷时间](fock/range.md)在 $p=9/8$ 给任意幂分离内盒的全程自配恢复，真端距取磁纪录 |
+| B55 | B46 至 B49、B52 的第三窗上尾 | [包围层](splice/remez.md)和[整块比较](newton/patch.md)控制留侧桥的逐点下界。另有[有荷层](schur/enclosure.md)、[法向分位数](schur/median.md)与[斜向插值](schur/oblique.md) |
+| B56 | B44、B46 | [转场](splice/angle.md)、[逐对缩放](splice/gauge.md)和[响应分档](splice/level.md)限制未动侧上同时出现许多分裂 |
+| B57 | B43 的内外尺度、B46、B52 | [末图两起点](newton/terminal.md)及[弱端转移](newton/transport.md)把两尺度比较转为抽样律的重叠。[一访位置](newton/locate.md)、[振幅辨色](newton/sector.md)给传递失败时的检验 |
 
 ## 桥、圈和磁链
 
@@ -189,6 +200,11 @@
 | C94 | C80、[两向角矩](schur/wall.md) | [三四分量的幂距离](splice/polynomial.md)与[首穿权](schur/carrier.md)把局部旋转消失推至任意 $\delta<1/118$ 的幂距离，局部估计本身不需 W |
 | C95 | C66、C82 | [非共线场](harmonic/background.md)、[低秩块](harmonic/graph.md)及[同时钉点](harmonic/augmented.md)。[等强星](harmonic/ray.md)、[不等强星](harmonic/star.md)、[树上方差](harmonic/count.md)和[余量](harmonic/balance.md)给[树的常数一比较](harmonic/tree.md) |
 | C96 | C95 | [剂量覆盖](harmonic/cover.md)、[独立接入](harmonic/reserve.md)、[小耦合](harmonic/perturb.md)及[森林增边](harmonic/forest.md)给[体积一致的扰动结果](harmonic/uniform.md) |
+| C97 | C95 的有限图消元 | [旧报告](harmonic/partialgram.md)、[逐块接入](harmonic/support.md)、[报告间耦合](harmonic/markov.md)允许秩不限的特定支撑。[两角度](harmonic/angle.md)与[两点分隔](harmonic/series.md)处理树宽二 |
+| C98 | C96 的单星余量、A1 | [谱总权](harmonic/transfer.md)、[交错频率](harmonic/chord.md)、[逆磁余量](harmonic/margin.md)和[多枚稀疏点](harmonic/sparse.md)给严格压缩 |
+| C99 | C87 至 C89、C91 的一访插入 | [临界实根](overlap/critical.md)、[一枚实轴](overlap/coordinate.md)和[直接接合](overlap/matching.md)可保留多对接法。[两臂各一访](overlap/erase.md)的损失界允许[追加普通桥](overlap/ordinary.md) |
+| C100 | C85、C90、C91 | [未动域](returnpath/open.md)、[当前磁行](largefield/exterior.md)及[直接桥](largefield/enclosed.md)确定格点一访密度。另见[局部场](duplicate/sourced.md)和[倒读末段](duplicate/reorder.md)对奇异点的限制 |
+| C101 | C90 的倒响应、B52 的有限图比较 | [多次辅助扣桥](nullcone/reciprocal.md)以同一时钟控制倒根变化，[奇异部分](nullcone/singular.md)按倒根漂移计费 |
 
 ## 极点尺度与双层压力
 
@@ -265,10 +281,13 @@
 | D67 | D64 的余张量、[两份真二荷](blocktilt/mirror.md)、$N\ge4$ | [反向判别式](blocktilt/reverse.md)及[任意剂量](blocktilt/visible.md)限制余张量。若整核 $K=4\alpha^2G^2$，则[条件二点和三点](blocktilt/saturate.md)同单份磁平方 |
 | D68 | C8、D64、D67 | [单色未去迹](blocktilt/trace.md)、[矩阵检验](blocktilt/matrix.md)、[单侧触面](blocktilt/hit.md)及[压力](blocktilt/pressure.md)排除五分量起的整核饱和。[单轴](blocktilt/solo.md)和[全阶条件](blocktilt/slice.md)推进到[四分量](blocktilt/four.md) |
 | D69 | C8、D64 的磁平方、[反侧判别式](blocktilt/satellite.md) | **[全部固定有限分量](blocktilt/short.md)** 在 W 和可积纪录上都有 $K\not\equiv4\alpha^2G^2$，不要求单质量。[一致缺口](blocktilt/gap.md)含相应的合格切线 |
+| D70 | C8、[球冠增长](blocktilt/cap.md)、D69 的反侧判别式、C6 的单侧杀死 | [局部高阶恢复](blocktilt/recover.md)和[反侧压低磁平方](blocktilt/vanish.md)对**全部固定有限分量、任意正磁谱**给 $E=0,\ K=2\alpha^2G^2$。不要求可积纪录以外的增长或根谱条件 |
+| D71 | D70、[磁极点前的预测](blocktilt/pole.md) | [中场](blocktilt/medium.md)、[实轴上界](blocktilt/axisbound.md)在三、四分量覆盖整个极点尺度，高分量另由[前段根表](blocktilt/root.md)给出可用场强 |
 
 ## 尚缺的蕴含
 
+* A25 或 A26 到三、四分量可积纪录的亏损。要控制一圈真自旋或一份符号报告前缀下的联合条件矩。
 * B37、B38 到可积纪录。已得一般 $p\ge9/8$，$x=2$ 时 $p\ge15/11$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
-* B6、C15、C21、C34、C53 至 C56、C60 至 C65、C67 至 C81、C84 至 C94、B41、B44 至 B50 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
+* B6、C15、C21、C34、C53 至 C56、C60 至 C65、C67 至 C81、C84 至 C94、B41、B44 至 B57、C99 至 C101 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
 * C13 的非牛顿回归须同时满足 C20、C29、C30、C32、C39、C41、C43、C45、C46、C48、C49、C52、C57。任取一路给相反的有界性或消失估计，即可排除此分支，仍要处理牛顿回归。
-* A11、D31 至 D69 到反驳 W。全部分量的精确压力是 Wick 反设下在可积纪录上的必要条件。最终只要任一路径得到 A3 的正上极限即可。
+* A11、D31 至 D71 到反驳 W。全部分量的精确压力是 Wick 反设下在可积纪录上的必要条件。最终只要任一路径得到 A3 的正上极限即可。
