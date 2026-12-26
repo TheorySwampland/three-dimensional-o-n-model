@@ -7,7 +7,9 @@
 
 记 $s_i=(X_i,V_i)$。用三个实参数表示每条边的 $JX_iX_j+K V_i\cdot V_j$ 及每点的 $uX_i^2$，$m_X$ 是平移不变 Gibbs 态中纵向均值的最大值。原问题读 $(J,K,u)=(\beta,\beta,0)$。
 
-**发散集上的化学势。** 令 $g$ 为单平面沿一根格轴的化学势体增压。对每个 $\beta\in\mathcal D_N$，[真实半径的零场棋盘](work/neutrality/tile.md)给 $g(\mu)\gtrsim|\mu|^3/\log^2(1/|\mu|)$，共轭定荷能 $e(v)\lesssim |v|^{3/2}\log(1/|v|)$。[自由内盒](work/response/screen.md)还给小增压时一段距离上的指数下降。小增压的区段还须满足[实场磁化率平台](work/neutrality/plateau.md)和[异号源的逐向限制](work/response/return.md)。[同号荷与实际二阶矩](work/response/scale.md)在 $N\ge3$ 给正场刚度 $\rho(h)\gtrsim\sqrt h$，[XY 窗口](work/secondaxis/window.md)将其补至 $N=2$ 且幂次严格小于 $1/2$。这仍允许零场刚度为零。
+**两种阈值的同一读数。** 在两个半周期盒上分别加 $h(X+\mathrm iY)$ 和 $h(X-\mathrm iY)$。对数配分之差除以单面面积有极限 $\Sigma(h)$。[表面压强](work/rootwave/surface.md)与[面积谱](work/rootwave/area.md)给两种等价判据。$\Sigma(h)/h^2$ 发散恰在 $\mathcal D_N$，$\Sigma(h)/\sqrt h$ 趋于 $8\sqrt{2\rho m}$，其正性识别有序。[撤去反荷](work/response/release.md)在发散点将下界提高到 $h\Sigma'(h)\gtrsim h$，[沿缝铺盒](work/response/face.md)在 $\beta_\chi\le\beta\le\beta_c$ 的 XY 给 $\Sigma(h)\gtrsim h^{8/9-\epsilon}$。还须控制增压的实际温度变化。
+
+**发散集上的化学势。** 令 $g$ 为单平面沿一根格轴的化学势体增压。对每个 $\beta\in\mathcal D_N$，[真实半径的零场棋盘](work/neutrality/tile.md)给 $g(\mu)\gtrsim|\mu|^3/\log^2(1/|\mu|)$，共轭定荷能 $e(v)\lesssim |v|^{3/2}\log(1/|v|)$。[自由内盒](work/response/screen.md)还给小增压时一段距离上的指数下降。小增压的区段还须满足[实场磁化率平台](work/neutrality/plateau.md)和[异号源的逐向限制](work/response/return.md)。[同号荷与实际二阶矩](work/response/scale.md)在 $N\ge3$ 给正场刚度 $\rho(h)\gtrsim\sqrt h$，[XY 窗口](work/secondaxis/window.md)将其补至 $N=2$ 且幂次严格小于 $1/2$。这仍允许零场刚度为零。[两窗递推](work/contraction/recursion.md)在 $N\ge3$ 给零场盒和与化学势增压的乘积下界。[真温度质量](work/neutrality/interval.md)另由压强在发散点的二阶差控制。
 
 **改变作用范围的判据。** 任意 $N\ge2$。$\beta\in\mathcal D_N$ 当且仅当对每个 $t>0$，能在原最近邻模型上加平移不变、每点总强度至多 $t$ 的**有限程单轴铁磁键**使纵向有序。见[有限程增键](work/anisotropy/compact.md)与[按每行总强度的稳定性](work/anisotropy/row.md)。作用范围允许依赖 $t$。保留完整 $O(N)$ 对称时可用[三向几何分布的积](work/anisotropy/range.md)，衰减尺度 $R\ge C t^{-8/9}$、总强度 $0<t\le1$ 给出 $m_R(t)\ge c t^{5/6}$。两类都得到固定 $t$、$R\to\infty$ 的磁化极限，正值的充要条件为 $t>a^{-1}$，其中 $a=\lim_{h\downarrow0}M(h)/h$。尚缺把范围缩回最近邻的步骤。
 

@@ -23,6 +23,7 @@
 | A13 | [径向分部](../ising-to-o-n/work/uniform-phase-diagram/arm/radial.md)、[真实场下的中心化压强](../ising-to-o-n/work/walsh/finite/pencil.md)及[混合场供体](../ising-to-o-n/work/xy-threshold/donor.md)用于 XY | 旧稿 |
 | A14 | [各向同性的终点幂](work/anisotropy/combine.md)在 $N\ge3$、$m=0$ 时给 $M(h)\lesssim h^{1/d}$，任意 $d>135/7$ | A9 |
 | A15 | [临界 XY 逐点下界](../ising-to-o-n/work/xy-cft/axis/strict.md)在 $\beta_\chi$ 给 $G(x)\gtrsim (1+\lvert x\rvert)^{-3/2+\delta}$，由 Ginibre 传至 $\beta_c$，无须先认定两个端点相等 | A8 |
+| A16 | [临界 XY 等温线](../ising-to-o-n/work/xy-cft/amplitude/thermal.md)在 $\beta_\chi$ 有 $M(h)\gtrsim h^{1/(3+\eta)}$，$\eta>0$，由 Ginibre 传到 $\beta\ge\beta_\chi$ | A1 |
 
 ## 真实格点上的阈值和重入
 
@@ -167,6 +168,13 @@
 | B137 | [旋转场的凸序](work/fieldpower/convex.md)在 $N\ge3$ 控制确定非负测试的条件磁化及有号测试的二阶耗散 | B134，B136 |
 | B138 | [位移外逃的必要性](work/pressure/escape.md)对 $N\ge3$ 零磁化点，热响应达到平方根阶必须有正场横向位移逃离自然半径 | A14，B11，B25，B112，B113 |
 | B139 | [逐场腿相位导数](work/pressure/phase.md)给全分量两组场各自的横核单调性，去掉 B113 误差的对数因子 | A3，B113 |
+| B140 | [固定零场表的条件谐波](work/contraction/harmonic.md)在 $N\ge3$ 可按同号腿全部退场，去掉振幅 FKG 条件 | A3，A5，B65，B120 |
+| B141 | [真实振幅下的两窗曲率](work/contraction/terminal.md)用 $v=1+X_R/R$ 给 $g(C\log R/R)\gtrsim R^{-8/3}v^{-16/3}\log^2 R$ | B4，B23，B65，B79，B118，B120，B140 |
+| B142 | [在全部距离递推](work/contraction/recursion.md)给 $X_R g(1/R)^{3/8}d_R^{5/4}\gtrsim1$，$N=3,4$ 可取 $d_R=1$，$N\ge5$ 取 $1+\log(1+\log v)$。三次量级的上界会给 $X_R\ge R^{9/8-o(1)}$ | B78，B119，B141 |
+| B143 | [真质量与压强的温度二阶差](work/neutrality/interval.md)给发散点两侧相邻温度的质量上界，不要求发散集连通 | A1，B104，B118，B119 |
+| B144 | [小正场和等增压线](work/pressure/flat.md)上，在横向相关体积 $Q\le q$ 或 $\delta\le q$ 的温度集，$d^2/P$ 积分分别为 $O(q^{2/7})$ 或 $O(q^{1/2})$ | B11，B15，B24，B60，B78，B106，B138 |
+| B145 | [磁化趋平](work/pressure/saturation.md)的温度集 $(hM-P)/P\le q$ 给 $d^2/P$ 积分 $O(q\log(2/q))$ | B24，B110，B144 |
+| B146 | [穿面角响应](work/pressure/seam.md)在发散点给 $J(h)\gtrsim h$，$N\ge3$ 有 $\rho(h)\lesssim J(h)^{3/2}/h$ | A4，A11，B78，B111，B139 |
 
 ## 改动模型和条件记录
 
@@ -304,11 +312,27 @@
 | G25 | [局部匹配强制换色](work/oneaxis/relay.md)给颜色失衡的积分估计，仍需控制指数矩 | G17，G24 |
 | G26 | [半柱桥的耦合](work/oneaxis/bridge.md)表明若自由盒有定心异常，则直段上同一梯度代价有正幂放大 | E1 |
 
+## 表面压强和两种阈值
+
+| 编号 | 可用结论和适用范围 | 依赖 |
+| --- | --- | --- |
+| H1 | [逐个接缝角根](work/rootwave/inertia.md)在物理首根以内随虚场振幅有序，给接缝荷绝对值的似然比序 | B132 |
+| H2 | [两半互补荷源](work/rootwave/liouville.md)在强度 $L^{-2}$ 给单个二次幂周期盒的一维变分极限 | A7，B75 |
+| H3 | [序号与边长同阶](work/rootwave/angles.md)时得到接缝角根的极限密度 | B29，B54，B132，H1，H2 |
+| H4 | [首根振幅下的总修正](work/rootwave/loss.md)在有序紧区间严格为负，与第二位起各固定序号的正修正区分 | B13，B41，B97，H2，H3 |
+| H5 | [两半互补单荷的表面首项](work/rootwave/shore.md)在 $h\to0,\ L\sqrt h\to\infty$ 给出 $8\sqrt{2\rho m}$ 的归一化极限 | A7，B16，H2 |
+| H6 | [面积以下的全部角根尺度](work/rootwave/tail.md)给序号小于边长阶及介于边长、面积之间的渐近式，有序点可取物理首根 | B29，B132，H1，H3，H5 |
+| H7 | [表面压强](work/rootwave/surface.md)在全部偶宽有极限，$\Sigma(h)/h^2$ 发散等价于 $\beta\in\mathcal D_N$，$\Sigma(h)/\sqrt h$ 极限为正等价于有序 | A6，B55，B62，H2，H5 |
+| H8 | [面积谱](work/rootwave/area.md)使互补单荷的纯虚根和首根以内的角根共用一份极限测度 $\Gamma_\beta$，支持触零识别发散，有序时有平方根首项 | A6，H1，H3，H6，H7 |
+| H9 | [表面压强的对偶上界](work/rootwave/upper.md)给 $e(\Sigma/9)\le32P/9$，$P$ 为同强度实场增压 | H5，H7 |
+| H10 | [撤去反荷](work/response/release.md)在任意有限图控制净流增压及导数。发散点有 $h\Sigma'(h)\gtrsim J(h)\gtrsim h$ 和面积谱负一阶矩发散，若 $m=0$ 则 $\Gamma_\beta([0,t])\gtrsim t^{90/61}$ | A4，A16，B62，B146，E1，H7–H9 |
+| H11 | [只沿接缝铺盒](work/response/face.md)在零磁化发散点以各尺度的零场二点下估 $\Sigma$。$N\ge3$ 给 $\Sigma(h)\gtrsim R\min(X_R^{-8/3},h^{16/11})$，XY 给 $\Sigma(h)\gtrsim h^{8/9-\epsilon}$ | A15，B118，B119，B142，F19，H10 |
+
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B139，C2，C6。XY 另有 D4–D6 及 D10–D17 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
-| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，C4，C6，C7 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
+| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B146，C2，C6，H7–H11。XY 另有 D4–D6 及 D10–D17 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B146，C4，C6，C7，H7–H10 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le9$ 自由盒定心 | A2，G12–G16，G17–G23 | 提高放大偏移允许范围或增强平面合并的收益 |

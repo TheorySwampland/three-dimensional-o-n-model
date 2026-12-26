@@ -25,6 +25,8 @@ $$
 
 ## 固定分量数的阈值与重入
 
+* [互补单荷的表面压强](work/rootwave/surface.md)用一个函数识别两种阈值。发散集上，[撤去反荷](work/response/release.md)给 $h\Sigma'(h)\gtrsim h$ 和[面积谱](work/rootwave/area.md)的负一阶矩发散。若 $m=0$，[对偶上界](work/rootwave/upper.md)及实场幂给 $\Sigma(h)\lesssim h^{32/61}$，仍允许两界之间的增长。下一步须利用温度变化，证明在任一发散点右方有 $\liminf_{h\downarrow0}\Sigma(h)/\sqrt h>0$，并处理可能的有序右端。
+
 * [真实长键](work/response/criterion.md)对所有固定 $N$ 统一检验两种失败。增压 $P$，最近邻增量 $d$，距离 $R\asymp P^{-1/3}$ 的长键最小增量 $Y$。只在 $Y>0$ 处，若 $d+C(\beta)P\gtrsim Y/R$ 且 $C$ 局部可积，就可证明阈值重合并排除重入。[等增压场带](work/pressure/strip.md)另给阈值差下的有符号比值上界 $C R^{-9/8}$，不需先压住负部。还缺短键的反向控制。[负部预算](work/pressure/budget.md)允许对数级损失。已有[低频谱场导数](work/response/band.md)和[长键首项](work/response/distance.md)不提供高频符号。
 
 * 对 $N=2,3,4$，$\beta\in\mathcal D_N$ 可用任意小的单轴增键或单点易轴使纵向有序来判别。见[单轴](work/disorder/axis.md)、[四分量](work/disorder/four.md)和[可和区](work/disorder/stable.md)。$N=2,3$ 的下界可取线性。完整旋转对称的[增程判据](work/anisotropy/handoff.md)适用于所有有限 $N$，但作用范围随扰动变小而增长。[冻结一轴或一平面](work/resample/mass.md)给任意边界下条件自由二点的次指数负矩，尚未由此得到增加条件键时的正磁化。[每点至多六条增边](work/contraction/permutation.md)已能保留各向同性，有序的固定匹配环境一般非周期。两条路线都还缺传回原模型的一步。
