@@ -25,8 +25,8 @@ $$
 
 此时
 $$
-       \boxed{\quad \tfrac32\le p<2,\quad
-           0<a=1-p/2\le\tfrac14,\qquad
+       \boxed{\quad \tfrac32<p<2,\quad
+           0<a=1-p/2<\tfrac14,\qquad
                        c=\sin(\pi a)/\pi .\quad}                    \tag{1}
 $$
 若只知道第二项的前一半，则每个二点聚点的立方盒质量都是 $r^p$，按[轴谱的单步比较](../../large-charge/exponent.md#轴向谱的单步降幅)及[三维径向谱](../../non-gaussianity/spectrum/rank.md#从格点轴谱到质量谱)还需排除盒径的周期项。为避免另用立方盒变换的单射性，本文保留第二项的两个要求。
@@ -112,7 +112,7 @@ $$
 
 置 $d_j=\log_2(v_{2^j}/v_{2^{j+1}})$。任一相邻两项的聚点都由 (6) 在 $1,2,4$ 的值给出。因此聚点第一坐标在 $[a,1-a]$ 中，第二坐标不大于第一坐标。当 $a<1/2$ 且第一坐标在开区间内时严格小于，因为这时 $f(4)>f(2)^2$。特别 $(d_{j+1}-d_j)_+\to0$。在任一固定内闭段上，只要 $d_j$ 落在其中，充分大时的下一步必下降固定正量。若下、上极限不同，在其间选一内闭段，则不可能无穷多次向上越过，故 $d_j$ 收敛。其极限必须为端点。
 
-由 (3)、$S_n\asymp n v_n$ 和[严格三半下限的越过](../../large-charge/strictendpoint.md#定理)，$d_j$ 的极限至多 $1/4$。否则 $X_n\asymp n^2v_n^2$ 及二进伸缩会给 $X_n=o(n^{3/2})$。这排除 $1-a$ 及 $a=1/2$。每一条二进缩放子列的极限在 $x=2$ 只可能是 $2^{-a}$，故 (6) 中只留下 $x^{-a}$。夹入 $1\le n/2^{\lfloor\log_2 n\rfloor}\le2$，即得全列 $v(nx)/v_n\to x^{-a}$。
+由 (3)、$S_n\asymp n v_n$ 和[上指数严格大于三半](../drift/power.md#结论)，$d_j$ 的极限严格小于 $1/4$。事实上 $X_n\asymp n^2v_n^2$ 及二进伸缩给 $p_+=2-2\lim_j d_j$。这排除 $1-a$ 及 $a=1/2$。每一条二进缩放子列的极限在 $x=2$ 只可能是 $2^{-a}$，故 (6) 中只留下 $x^{-a}$。夹入 $1\le n/2^{\lfloor\log_2 n\rfloor}\le2$，即得全列 $v(nx)/v_n\to x^{-a}$。
 
 ## 传回二点谱
 
@@ -126,7 +126,7 @@ $$
 
 ## 反向与预测常数
 
-若第二项成立，仍由[轴谱恢复](../../non-gaussianity/spectrum/rank.md#从格点轴谱到质量谱)及纯幂，$h(s/n)/h(1/n)\to s^{2a}$，$a=1-p/2$。严格上下界由[普通磁幂](../../large-charge/magneticpower.md#结论)及[三半越过](../../large-charge/strictendpoint.md#定理)给出。对每个 $s>0$，
+若第二项成立，仍由[轴谱恢复](../../non-gaussianity/spectrum/rank.md#从格点轴谱到质量谱)及纯幂，$h(s/n)/h(1/n)\to s^{2a}$，$a=1-p/2$。严格上下界由[普通磁幂](../../large-charge/magneticpower.md#结论)及[上指数严格大于三半](../drift/power.md#结论)给出。对每个 $s>0$，
 $$
             A(e^{-s/n})/\sqrt{H_n}\longrightarrow s^a .
 $$
