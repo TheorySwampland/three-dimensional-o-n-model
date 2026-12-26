@@ -193,3 +193,5 @@
 [分片平直的单层](facet.md)把上述判据的空间幂降到 $k>2+6/q$，梯度用任一固定 $b>q/(q-1)$ 阶真实矩。由[逐级矩形半圈](../concentration/rotation.md)和过折线的远块配对，只检验靠切口的有号余梯度，允许按各根加权平均。
 
 [一张 Cantor 横截面](cantor.md)以[折线双块](facet.md)和[真实半圈](../concentration/rotation.md)取得非共形时的二阶余梯度必要下界。按根平均的空间幂只需 $k>2q-1$，或[三个未变形预测增益](../concentration/mark.md)的幂 $t>2+5q$。非零全列下可取 $k=2$ 或 $t=19/2$。
+
+[有号纵向扰动](transverse.md)由[整色的横向下界](../risk/axis.md)和[符号矩比较](../concentration/tilt.md)推广至任意有限强度的有号单色多项式。中性角荷的负部也由正系数上盖下的荷 $2\bmod 4$ 控制，允许高斯报告产生的负二次项。
