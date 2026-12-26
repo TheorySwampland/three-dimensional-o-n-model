@@ -4,6 +4,7 @@
 
 ## 主结论与短路线
 
+* **[两条重配开迹的实际次序](opentime.md)**。普通历史只需任意正指数。在无接触的磁四点 Wick 列上，[同一无向重数的占据](../recurrent/shared.md)已相同。[两层各读两个标记](openword.md)消去闭圈，再用[开迹衰减](../separated/stability.md)估计小胞时间下尾，接[四时与六时交替](../current/time.md)，得到两条开迹在固定盒内的带时标测度相同，位置与时刻在满测集上互逆。无需局部平方可积或另选小胞列。未排除跳跃。
 * [跳跃起点的六个面](fullface.md)由[两侧早期反射](twoside.md)、[近对角费用](../../non-gaussianity/passage/jump.md)及[一次跳跃条件律](../../non-gaussianity/passage/shape.md)推出。在平方倒数高斯备选中，从实际格步保留首次触面后，一枚可见跳跃离开以起点为心的立方体时，各面都能最先到达，几乎处处给定盒外终点仍有正概率。平均下界对所有放大倍率一致。
 * [两侧首越同时很早](twoside.md)时，实际普通桥的未归一质量至多为 $C t^2$，只需两处到达时钟的左极限在各自内紧集。用[单跳的近对角费用](../../non-gaussianity/passage/jump.md)和[可见过程](flight.md)，在成对跳跃中只保留跳幅较小一枚的实走限制。于是[早期条件信息](flight.md#条件信息)在固定几何上有一致上界，单次实走补路全在弦的 $\epsilon$ 邻域内的概率降至 $O(\epsilon^2)$。
 * [实走跳跃的两面偏移](ray.md)用[给定首越以前资料的下一可见位置](flight.md)及[单次跳跃紧集律](../../non-gaussianity/passage/shape.md)。在[平方倒数高斯备选](flat.md)中，普通桥一次跳跃的实走紧集不是直段，若终点在某一坐标上是严格唯一最高点，在该处也不能有以该坐标为参数、带正 Hölder 余量的线性近似。另有条件相对熵上界。依赖[时钟](closure.md)、[停后小集](localarm.md)、[有序二访](../../non-gaussianity/process/pair.md)与[短桥同步](../../non-gaussianity/passage/instant.md)。
