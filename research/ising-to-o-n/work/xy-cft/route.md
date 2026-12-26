@@ -1,0 +1,68 @@
+# 磁场全格距收敛与共形协变的证明路线
+
+固定三维最近邻铁磁 XY 在 $\beta_\chi$ 的零场自由态。选择一个非零实测试窗，以其第一分量方差为一确定场的单位。目标 **W** 是这个场有非零的全格距弱极限，目标 **C** 是同一极限的全部分离磁核按同一维数共形协变。两项均待证明。以下箭头中，实线表示已有推导或引用的推论，虚线表示仍缺输入。原格研究推导待复核。结论、假设及其它路线见[依赖清单](result.md)。
+
+~~~mermaid
+flowchart TD
+    A["固定自由态与探针单位"] --> B["非高斯子列与紧轨道"]
+    A --> D["原格平面角势估计"]
+    D -. "完整条带的下界与压强" .-> E["可用于选择的斜率下界"]
+    E -. "取等识别" .-> F["极限场在有界尺度偏移下稳定"]
+    F -. "同场端点与局部访问" .-> G["全列选择的全部输入"]
+    B --> G
+    G --> W["W"]
+    W --> J["伸缩律、严格维数与正单位分类"]
+    W -. "原格曲率" .-> H["柱曲率界 H"]
+    H -. "离开端窗后仍有足够时间" .-> M["单根比较"]
+    J --> K["两项输入同时成立"]
+    M --> K
+    H --> K
+    K --> U["固定剂量正场检验 U"]
+    U --> S["给定 W 的单盒恢复与多段分隔"]
+    S -. "第一轮得分的有号配对" .-> C["C"]
+    S -. "三扇区上构造原函数" .-> C
+    J -. "两种实际前缀的双根衰减" .-> C
+    J --> T["格距、单位与共形目标全部满足"]
+    C --> T
+~~~
+
+图的下半部始终保留 W。上半部要在尚有多个聚点时工作。特别是向上半部借用分隔结论时，须沿同一份候选场的实现列重新给出所需尺度和误差。若证明了每个候选场都共形，还需控制从一个候选场到另一个候选场的访问。
+
+## 从 Ising 取出可共用的步骤
+
+| 要传递的结论 | Ising 的证明 | XY 中可用的部分与限制 |
+|---|---|---|
+| 从一份伸缩场到共形核 | [条件共形](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)使用伸缩子列和分离矩表示。[局部替换](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/ObservationBoundReduction.lean#L26)后，移心消去相似运动，再对镜奇余项求和 | [分区单色](gradient/color.md)可只用 W 给出求和端。逐个有号背景的二点比较有[反例](../ising-ii/background.md)。[真角分隔](transmission/ramp.md)只给已读完整保护带下的平均估计 |
+| 从平面取等到固定场 | [平面端点](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/AngularEndpoint.lean#L28)同时传递固定性和物理试验的端点比较。[取等识别](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/AngularFixed.lean#L62)还传递平面网上的饱和 | [有限割线与零角](secant/limit.md)及[局部压强选角](selection/transport.md)可在原格上做。斜率小、磁场伸缩不变和同场的角势值相同是三个不同的结论 |
+| 从等式族到一份场律 | [全列选择](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/UniqueLimit.lean#L29)在实际尺度步上控制每个子族 | [紧轨道选择](isolation/passage.md)只需每个完美子族有一处开片，任何一次晚期访问的极限与该子族相交至多可数。[局部配对](relative/README.md)给一种实现，仍缺真实尺度步及其配对 |
+
+## 两个无需再建的终点
+
+* 一旦 W 成立，[全列推论](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Result.lean#L23)给所有确定性正标量单位下的非零子列分类、伸缩律及非高斯重构。[碰撞定理](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Collision/Result.lean#L18)又给 $1/2<\Delta<3/4$。纯幂单位的绝对振幅仍可受慢变因子影响。
+* 若能直接跨格距比较，[局部首零点](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Result.lean#L19)已给 W 的充要条件。[单球反演检验](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Ball/Result.lean#L50)可同时给出两个目标。两格距须能独立送到零。
+
+## 正场比较的同一困难
+
+在 W 下，U 是[有限自由环](winding/replace.md)的中间纵场在固定剂量上能把两硬端混合压强压到任意小。U 已蕴含 H。因此证明 U 可以一起解决这两项。若先有 H，下列检验等价，任选其一即可。
+
+* [单根](screening/single.md)要求完整 $Q_{4s}$ 外任意删弱，对 $x\notin Q_{3s}$，
+  $$
+      m_{Q_s}(x)\le C\,G(x,F_s)/a_s,\qquad
+      F_s=\operatorname{unif}(Q_{3s}),\qquad a_s^2=G_\infty(0,se_1).
+  $$
+  左边只把内盒钉正，右边用**同一张图**的无场二点。
+* [双根](screening/layer.md)要求普通桥的命中质量由十倍盒内的时间积分除以 $\Gamma_s=s^3\sqrt{K(se_1)}$ 控制。$K$ 是全格真二荷二点。
+* [一端完整的普通桥](pruning/window.md)只需在带 $Q_{2s}\setminus Q_{\lfloor3s/2\rfloor}$ 上检验。其一端为 $Q_{\lfloor s/10\rfloor}$ 的均匀窗，另一端可任意弱。按实际桥总量归一，时间除以 $\Gamma_s$，须在一个固定 Laplace 参数上小于递推门槛。
+* [两端同强的自由环](screening/time.md)把图固定下来，改看无中间场时真实横路的**未归一**时间分布。先把两端硬化，后送盒宽，所有极限在零时间处都无原子。
+
+[Laplace 递推](pruning/window.md#检验)为 $M_1(s)\le C(1+t)+CP_s(t)M_1(\lfloor\eta s\rfloor)$。$M_1$ 为单根比较最小常数与一的最大值。这里 $CP_s(t)$ 小于一就够了。只要命中后有某个正概率出现自然时间，或者只知道按时间加权后有下尾，仍可能有其余路径以很小的时间贯穿。若只在端点附近给定下尾，也还没有控制与端点隔开的整带。
+
+## 分隔以后的共同目标
+
+已读有正宽度的保护带时，X100、X120–122 控制的是增读一块造成的响应。以 $N$ 为宏观长度与观测长度之比，$S$ 为特殊共形得分，$F_N$ 为宏观磁词。[配对式](gradient/latent.md#结论)的主项为 $N$ 乘待证的 Ward 导数。整盒 $\|S\|_2=O(N^{3/2})$，单用 Cauchy 还差 $N^{1/2}$。若改用[三扇区](isolation/sector.md)，只须用多项式代价消去特定三形式与准确形式之间的差。对任意指定的外微分小量，原函数的多项式次数须能先取定。
+
+这里有三种继续办法。
+
+* [薄壳拼接](membrane/grid.md)将第一轮配对移到体积分数 $O(N^{-1+\epsilon})$ 的格网，余下的有号配对还要压到 $o(N)$。[单位体积 Fisher 信息](membrane/density.md)给另一种检验。只需在一列大盒上证明 $E S^2=o(N^3)$，或证明半空间加读下一个局部磁根的预测导数为零。两者均等价于 C。
+* [连续时钟](isolation/sector.md)求原函数时，单时刻的分隔强度与改变时钟所需的大盒矩相互制约。[多时刻比较](clock/handoff.md)和[联合抽源](operator/collective.md)把问题分成删边外似然与同一根的成团相关。要区分同一真样本在相离局部核上的乘积，与各时刻分别给定整表后独立补样的乘积。[有限自由盒](transmission/finite.md#一份真场上的多盒)只对前者直接给出所需小量。
+* [离散同伦](sampling/bridge.md)改动整胞而保留公共面，只在一个真实顶点附近估计误差。这里须继续消去最粗白表，直接换成独立输入会失去真实律的控制。

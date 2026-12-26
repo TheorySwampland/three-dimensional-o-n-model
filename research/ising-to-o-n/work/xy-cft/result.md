@@ -450,3 +450,17 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X140 | [同号实际配偶的一访](aperture/visit.md)给外环时间加权误差的严格次一次幂。原场另加按弱端二点安排的一组外环场 | X112、X115、X116 的[相邻阶费用](marked/aperture.md) | W、H。保留小窗处弱响应。无时间权时还缺下尾 |
 | X141 | [两团分离预测](twoleg/shell.md)保持同一份双弱端响应。[不同宽度下的选阶](twoleg/balance.md)将命中比较化到自由小盒预测及全格磁窗的三项比值 | X115–116、[单份桥插入](marked/packet.md)、[分离盒](screen/period.md) | 分离估计用 H，选阶加 W。尚缺两团反射配对下界及相邻阶分离 |
 | X142 | [高阶同号腿的加入比](column/packing.md)给弱磁化区荷数的负幂。用[单份实色路的边标记](column/edge.md)得互异贯穿路的阶乘矩 | [同号比](axis/shift.md)、[同号合并](amplitude/split.md)、[二荷指数](pole/exponent.md) | 标记恒等式为有限图。加入比用 W、文中局部上盖，无 H。贯穿条数尚有 $s^2 b_s$ 的幂损失 |
+
+## 第一轮得分和三形式
+
+以下为给定 W 后的共形路线。[三扇区](isolation/sector.md)和[薄格网](membrane/grid.md)用不同办法处理同一次全表响应。符号 U 同 X118。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X143 | [薄立方壳](membrane/shell.md)的真端条件互信息至多为面片数乘壳厚的任意负幂。[平面邻域上的得分](membrane/area.md)给面积与厚度的乘积上盖 | X120–122、[增读微分](gradient/cross.md) | W、U。先送格距，保留计划平均。得分的几何范围按各文 |
+| X144 | [薄格网](membrane/grid.md)把第一轮的 Ward 配对移到体积分数 $O(N^{-1+\epsilon})$ 的表，误差 $o(N)$。[盒维小于二的磁迹](membrane/trace.md)可以无噪读出并有有界得分 | X143、[伸缩展开](separated/spectrum.md)、[二点闭包](locality/smooth.md) | W、U。格网剩余配对仍开。无噪声估计未达[单点芽](locality/tip.md)的上盒维数二 |
+| X145 | [奇磁镜奇](mask/odd.md)对整壳外部得无对数的 $\Delta+1$ 指数。[接触区](mask/contact.md)改善格网厚度范围，[共用保护表](mask/splice.md)允许精确交换两份补样 | X143–144、[镜奇推开](smoothing/visible.md)、[固定奇磁词](atlas/odd.md) | 首项仅需 H 和无接触纯幂伸缩场，$1<2\Delta<2$。应用用 W、U，仍余共用表得分 |
+| X146 | [单位体积 Fisher 信息](membrane/density.md)有极限 $\rho$，恒定精度 $u$ 时为 $u^{1/(3-2\Delta)}\rho$。C 等价于 $\rho=0$，也等价于一枚半空间加读的磁根预测导数为零 | X122、X143–144、[平稳计划](paths/height.md)、[白表增根](gradient/cross.md) | W、U。尚未把体积上界改成严格小量 |
+| X147 | [分层合并](isolation/forest.md)给按连通集同时舍去的粗胞数 $O(m+\sum_i\#T_i/L)$。[多时刻后验](clock/handoff.md)只在早一层的外表保留删边似然 | X120、[精度时钟](isolation/mark.md)、[高斯桥熵](exit/clock.md) | 几何本身无场论输入。后验应用用 W、U。仍须控制各时刻外似然的乘积 |
+| X148 | [联合抽源](operator/collective.md)及[有号传播](operator/propagate.md)把强指数矩限于成团相关。[真实方向矩](operator/direction.md)给[对数损失版](operator/sparse.md)的第一项 | [分歧数](isolation/visit.md)、[多位置估计](isolation/pilot.md)、X120 | 传播为条件推论。仍缺跨时超额和成团相关的界。[有界度单位圆例子](operator/tree.md)说明抽象失配与局部方向界不足以给单时刻任意指数矩，边势不同于 XY |
+| X149 | [局部双向抽样](sampling/kernel.md)允许分次越过固定幂的精度比。[高频补表与公共面](sampling/mesh.md)把三扇区移到[整胞改值的三余链](sampling/bridge.md) | X100、X120、[三扇区](hodge/cycle.md)、[高频投影](isolation/project.md)、[有界数据改值](witten/tube.md) | W、U，由 X97 有 (P)。若非共形则底表有非零配对及任意小的四维余项。尚未消去底表 |
