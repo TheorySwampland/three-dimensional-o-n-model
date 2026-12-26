@@ -46,6 +46,10 @@
 | B17 | [固定长宽比](work/doubling/shape.md)在有序点给二次幂横截面、整数长宽比和无限长柱的压强修正 | A7，A12 |
 | B18 | [两面似然](work/doubling/lag.md)以有限横向频率逼近完整似然，分离预测平方与尚无符号的改权协方差 | B6，B17 |
 | B19 | [长时间谱与能量](work/doubling/filter.md)在有序点、二次幂宽度给首球谐副本外谱隙 $(2\pi+o(1))/L$ 及面积时间完整低能重数。仍需最近邻导数的单侧界 | A12，B17 |
+| B20 | [径向前缀](work/fieldpower/prefix.md)在 $N\ge3$ 的投影图上恢复真实转动，分离前缀后的角磁化导数 | A5 |
+| B21 | [两种传输](work/fieldpower/transfer.md)在弱场幂界达到同阶时，要求两个方向的径向导数权集中在不同条件图上 | B20 |
+| B22 | [平面净流](work/resample/jump.md)以一个内平面的正跳核精确读取旋转不变测试的真实温度导数，尚缺两种流之差的符号 | A3 |
+| B23 | [定量旋转](work/neutrality/rotation.md)在 $m=0$ 的周期极限给全方向 $G(x)-g(\lvert x\rvert_2)=O(R^{-5/2}\log^7 R)$。未对任意态作旋转假设 | A1，A4 |
 
 ## 改动模型和条件记录
 
@@ -57,6 +61,7 @@
 | C4 | [标签分离](work/resample/separation.md)给重入或发散后恢复可和所必需的跨温度指数分离 | A1，C3 |
 | C5 | [逐角分配](work/resample/toss.md)使字母表不依赖温差，给固定表及递增表的真温度导数 | C3 |
 | C6 | [同温记录](work/resample/source.md)恢复平面二点、磁化及 $m=0$ 时的磁化率。温度改变后仍有记录改权费用 | A1，C4，C5 |
+| C7 | [得分微降](work/resample/drop.md)放宽 C6 的整表比较，允许各点按温差小幅下降 | C5，C6 |
 
 ## XY 的实心盒
 
@@ -71,6 +76,9 @@
 | D7 | [自由链分组](work/response/color.md)在 XY 两端点间按盒内二点和乘对数分配匹配，保留至大部分终点的自由二点 | A8 |
 | D8 | [键长记录下尾](work/response/radius.md)由多终点 Gram 及真实背景下的压强控制后验磁化，传给比热 | A8，A13，D7 |
 | D9 | [同温小场上界](work/response/planar.md)在 XY 的 $\beta_c$ 给 $M(h)\lesssim h^{1/23+\epsilon}$，某个 $\epsilon>0$ | A8，A13，D8 |
+| D10 | [独立删键](work/solid/island.md)使稀少删键后无限簇内两点负矩受稍低逆温度的完整格点控制，$t>\beta_\chi$ 时逐根淬火发散 | A8 |
+| D11 | [连通删键簇](work/solid/clock.md)给角时间条件二点的小正阶平均比较 | D10 |
+| D12 | [固定角时间](work/solid/axis.md)允许与高保留率独立删键图耦合，在其无限簇上控制小负矩。去掉指标一般无负矩 | D10，D11 |
 
 ## 任意零磁化边界
 
@@ -88,6 +96,13 @@
 | F7 | [均值张成空间](work/sign/mean.md)从有限削弱后均值的正交补恢复配对方向 | F1，F3，F6 |
 | F8 | [接触边积](work/sign/contact.md)以实际异号无穷簇接触的加权乘积放宽三分量和 XY 轴条件 | F1，F4 |
 | F9 | [正交轴](work/sign/project.md)在四分量以一根无无穷簇的轴与垂直轴上可积的接触边积识别参考态 | F1，F5，F8 |
+| F10 | [标记核上界](work/sign/deficit.md)在有限圆周图从全正磁化与真实标记核控制二点亏损 | F1，F3 |
+| F11 | [单轴磁化](work/sign/rate.md)将三分量一闭半球外界的中心磁化衰减定量到幂次 | E1，F4，F8，F10 |
+| F12 | [双号无穷路](work/sign/branch.md)在 XY、三分量互奇态给实际图的条件失败率和小幅增开后的不交臂数 | F8，F11 |
+| F13 | [删星比较](work/neutrality/star.md)在 XY 使整星与任一相接单键的删去代价可比 | A1，A8 |
+| F14 | [标记荷的间隙](work/neutrality/marked.md)允许任意总次数中性荷，常数不依赖电荷大小 | F13 |
+| F15 | [两键传播](work/neutrality/transfer.md)由参考图联合删键超额传递代价。[轴向电流](work/neutrality/power.md)给初步多项式下界 | F13，F14，E2 |
+| F16 | [空间差分](work/neutrality/difference.md)使临界 XY 整星代价沿任意方向传递，距离损失至多八次幂 | B23，F15 |
 
 ## 普通自由盒定心
 
@@ -99,12 +114,14 @@
 | G4 | [分组实根](work/centerstep/group.md)给中心化二次谐波高矩 | A9，G1 |
 | G5 | [两类探针](work/centerstep/detail.md)同时控制普通读数与二次谐波的后验方差和扫描前下尾 | G4，A9 |
 | G6 | [整列与三轮扫描](work/centerstep/join.md)使平面数的充分门槛降到 $321/62$ 以上，尚不能用五个平面 | A9，G5 |
+| G7 | [保序输运](work/centerstep/order.md)在偏移表的同一计划上同时控制一次和四次费用 | G3，G6 |
+| G8 | [五平面的两段](work/centerstep/end.md)在 $Q=19.9999$ 处理 $1\le a\le1.428$ 和 $1.85\le a\le2$ 的方差。中段尚缺 | G4，G5，G6 |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$ | B3，B4，B9–B12，C2，C6。XY 另有 D4–D6 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
-| 排除重入 | A1，B3，B6–B8，B11，B14，B19，C4，C6 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
-| 任意临界 Gibbs 态唯一 | E2，E3，F4–F9 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
-| $5\le N\le11$ 自由盒定心 | A2，G3，G6 | 从半径费用推到角配分，或再降低平面数门槛 |
+| $\beta_*=\beta_c$ | B3，B4，B9–B12，C2，C6。XY 另有 D4–D6 及 D10–D12 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| 排除重入 | A1，B3，B6–B8，B11，B14，B19，C4，C6，C7 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
+| 任意临界 Gibbs 态唯一 | E2，E3，F4–F16 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
+| $5\le N\le11$ 自由盒定心 | A2，G3，G6–G8 | 从半径费用推到角配分，或再降低平面数门槛 |

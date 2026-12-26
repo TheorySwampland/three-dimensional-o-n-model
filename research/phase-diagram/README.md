@@ -67,7 +67,7 @@ $$
 * [保留二次矩](work/erosion/gain.md)、[相邻大荷](work/erosion/large.md)与[严格球形界](work/erosion/strict.md)在所有有限 $N$ 的零磁化点给最近邻点积严格上界 $1-1/(6G_0)$，$G_0$ 为格点格林核的原点值，另有[热核证明](work/erosion/heat.md)。[整层减弱](work/erosion/grid.md)只需整张割上的响应控制，[匹配边例子](work/erosion/gate.md)说明一般图上的困难。
 * 在 $\beta_c$ 及其以下，[周期稀薄弱区](work/erosion/screen.md)用每个 $R$ 周期中至多 $R^{2-c}$ 个弱化点使 XY 全格自由二点以至少 $a\log R/R$ 的速率指数衰减。弱区内的参数可取趋近 $\beta_\chi$。这也允许 $\beta_\chi=\beta_c$。
 
-* [实心盒均匀薄层](work/solid/layer.md)把大负曲率压到原二点相对损失、弱区和测试组总对数响应、源与真空的相应半径记录双向熵均至多 $R^{-1+o(1)}$ 的同一图。另有[重抽闭迹](work/solid/renewal.md)、[联合降键](work/solid/contrast.md)和[部分电缆观测](work/solid/cable.md)。
+* [实心盒均匀薄层](work/solid/layer.md)把大负曲率压到原二点相对损失、弱区和测试组总对数响应、源与真空的相应半径记录双向熵均至多 $R^{-1+o(1)}$ 的同一图。另有[重抽闭迹](work/solid/renewal.md)、[联合降键](work/solid/contrast.md)和[部分电缆观测](work/solid/cable.md)。另见[独立删键的负矩](work/solid/island.md)及[角时间逐对下界](work/solid/axis.md)。
 * 若有 XY 开温带，[有限盒的同时降键](work/fidelity/screen.md)会产生对数级的负二阶项。[两组平行键](work/fidelity/matching.md)把检验改为混合导数，键强全程至少 $1/20$，测试键之间的平方点积行和趋零。[平行链](work/fidelity/parallel.md)排除了忘掉三维几何的直接比较。另有[试验键长度](work/erosion/reach.md)、[两次换层](work/erosion/lift.md)与[折叠后格条件的限制](work/erosion/fold.md)。
 * [沿单臂的负曲率](work/erosion/ray.md)可改为只检验[加权最高点](work/erosion/relay.md)，需避开[长弧反例](work/xy/arch.md)。[振幅观测](work/xy/observe.md)、[整面带噪记录](work/xy/sparse.md)及[精确稀疏记录](work/xy/thin-axis.md)控制单源记录的密度，仍须转到真正削弱耦合的图。
 * [首达面](work/xy/aperture.md)、[擦圈](work/xy/erased.md)、[截面分格](work/xy/tiling.md)与[净流的周长律](work/xy/perimeter.md)给出[局部正态近似](work/xy/local-limit.md)、[余数](work/xy/residue.md)及[同时指定多处整数通量](work/xy/prescribe.md)。另见[双向读箭熵](work/xy/backward.md)。净通量不指定实际开迹的经过位置。
@@ -210,6 +210,8 @@ $$
 ## 临界边界
 
 自由盒结果与任意 Gibbs 态的结果分列。此处均可在 $m_*(\beta)=0$ 使用，特别包括 $\beta_*$ 与 $\beta_c$。
+
+[XY 中性荷的统一间隙](work/neutrality/marked.md)允许荷量无上界。[定量空间旋转](work/neutrality/rotation.md)适用于全部 $N$ 的零场无磁化周期极限。[空间差分](work/neutrality/difference.md)将 XY 异态中一处删星代价的下界传到其它位置，按距离至多损失八次幂。
 
 **任意外界。** 对每个固定有限 $N\ge2$，在 $m_*=0$ 时，[稀疏输运](work/sampling/sparse.md)和[带权采样](work/sampling/surface.md)给出某个 $\sigma>0$，可统一取 $1/1439$。任意两份 $Q_{4R}$ 的 Gibbs 核混合在 $Q_{2R}$ 的相对熵至多为 $C R^{2-\sigma}$。在 $Q_R$ 内任取远多于 $R^{2-\sigma}$ 个中心，固定窗总变差的平均以及[给定投影后的正号磁化和实际长臂概率](work/sampling/cluster.md)均趋零。没有排除孤立异常。
 **符号簇。** [无无穷开簇的投影方向](work/sign/subspace.md)构成线性子空间。[平方投影亏量](work/sign/plane.md)与[有限标记核](work/sign/sweep.md)给[三分量的一根轴判据](work/sign/hemisphere.md)。实际符号图一根轴没有异号无穷簇共存就能识别任意态。一个闭半球内的外自旋可随盒变化，中心固定窗仍一致收敛。[四分量](work/sign/partial.md)可用一根无无穷簇的轴加另一根不平行的无共存轴。[中性删点](work/sign/neutral.md)也能识别三、四分量，四分量外界可在某三维子空间中取一个闭半球。另见[逐点削弱的均值张成空间](work/sign/mean.md)。缺口是没有轴假设的任意态。
