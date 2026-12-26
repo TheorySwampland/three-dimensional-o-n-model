@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**真实短键。** 以中心层和[两臂的稀疏记录](work/response/predict.md)预测零场自旋，在每个倍距段统一控制熵误差。若阈值分离，在离 $\beta_*$ 至多 $C h^{2/33}$ 的右侧有[所有这些规则共同的大响应](work/response/partition.md)。
+
 **冻结符号的严格平层有序。** 在每个有序点及所有固定有限 $N\ge2$，[任意非横向投影](work/percolation/incline.md)的冻结符号图都可同时扣去固定振幅和逆温余量，仍在有限厚平层内有无穷簇。二、三分量的[平层半厚与两项余量](work/percolation/width.md)有定量界。实际记录仍由原有序点抽取。[纵轴平层](work/percolation/order.md)与[方向不变性](work/percolation/tube.md)还使完全横向记录在左邻域的退火指数质量为零，尽管典型记录上的质量严格为正。
 
 **两种温度变化。** 对[真实点积](work/dilation/minor.md)，$N\ge3$ 可在删去同一处行后比较两个不同阶的矩阵分布。[柱上开迹](work/threshold/bridge.md)还给[真空二次响应下界](work/threshold/susceptibility.md)。对[只改冻结核](work/percolation/slant.md)，有序点上退火指数质量在弱侧比温差的任意幂都小，方向通过[有限平层公式](work/percolation/tube.md)消去。

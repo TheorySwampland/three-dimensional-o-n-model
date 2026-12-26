@@ -27,6 +27,8 @@ $$
 
 ## 固定分量数的阈值与重入
 
+[两臂预测 (2)](work/response/partition.md)已将阈值差的检验缩到 $\beta_*$ 右侧 $O(h^{2/33})$，可在各尺度选择任意有利的稀疏读点次序。余项用完整时间臂的相对熵控制。试在一组相隔 $c r^{3/8}$ 的点上估计零场条件预测随真实有场输入的变化。若用[反向读取](work/response/predict.md#只需求有限零场条带的规则)，则只须计算有限条带。
+
 真实变温在 $N\ge3$ 还可看[删一处全部行 (3)](work/dilation/minor.md)。两份样本用相同矩阵读数，一阶有收缩，仍须比较两份分布。[不交自避路的联合权 (1)](work/dilation/avoid.md)给另一条精确温导数公式，应对真实格路求和，逐对比较有树形反例。[独立抽圈](work/dilation/retain.md)已把两方向所需的损失写成完全避开骨架的圈总长。[避开二点阵](work/dilation/schur.md)半正定，但要在实际格上估计它与原阵的差，一般图的[正方向数界](work/dilation/spectrum.md)有反例。固定原表时，[非横向冻结符号](work/percolation/incline.md)在有序点的严格左邻域仍有平层渗流，[任意单轴的退火指数质量](work/percolation/order.md)在那里恒为零。活动平面仍只有[弱侧的任意幂上界](work/percolation/slant.md)。尚缺把原表换成新温度下实际抽到的表。
 
 在真实周期上，[物理列式 (1)](work/dilation/column.md)把能排除重入并证明发散集为上区间的单调性放在同一个重标极限。只须做近邻对列的加权和，若去掉极限则有[任意固定圈权反例](work/dilation/cycle.md)。[留盒的真实步数](work/percolation/step.md)在任一零磁化发散点给冻结弱侧 $\Xi_\delta\gtrsim1/\delta$，所有充分小温差，无对数。对[所有场路同时改弱](work/percolation/field.md)可用实际同号二荷给出代价。若要换回真实温度，还须控制该页 (5) 中无场记录的似然在有场表下的均值。
