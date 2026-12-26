@@ -28,7 +28,7 @@ $$
 ## 固定分量数的阈值与重入
 
 * [高斯重抽](work/resample/channel.md)允许读数噪声和重抽温度从 $b$ 同时改到 $t$，对全分量的一、二活动轴有严格导数增益。三分量在无磁化发散点的一次新报告已有强侧幂磁化与弱侧指数质量。若要迭代，尚缺改变原样本后的后验单点控制。
-* [一侧扣费](work/response/column.md)加强了实际喷洒对长路的容量增益。XY 在每个无磁化发散点有[根簇容量和二点](work/sign/potential.md)与[冻结磁化](work/sign/field.md)的因子 $\exp(c_s\sqrt{\log R})$，仍可能无无穷簇。试去掉[旧路容量](work/sign/broad.md)的两尺度假设。一般分量可用[逐张活动平面长度表](work/sign/curvature.md)的转角代价，仍须处理条件核的随机性。
+* [一侧扣费](work/response/column.md)加强了实际喷洒对长路的容量增益。XY 在每个无磁化发散点有[根簇容量和二点](work/sign/potential.md)与[冻结磁化](work/sign/field.md)的因子 $\exp(c_s\sqrt{\log R})$，仍可能无无穷簇。已用[盒和纪录](work/response/record.md)和[标记律变换](work/response/tilt.md)去掉严格增幂所需的两尺度假设。给每条旧长路再喷洒 $R^{-\rho}$，以伸缩指数小的例外给出[同阶盒内体积](work/response/volume.md)超过 $R^{3/2+\eta}$，仍缺跨簇连通。一般分量可用[逐张活动平面长度表](work/sign/curvature.md)的转角代价，仍须处理条件核的随机性。[全分量单次时钟](work/sign/rim.md)也允许直接用实际已达集的硬壁，尚须比较任意扩大硬壁的磁化。
 
 * [互补单荷的表面压强](work/rootwave/surface.md)用一个函数识别两种阈值。发散集上，[撤去反荷](work/response/release.md)给 $h\Sigma'(h)\gtrsim h$ 和[面积谱](work/rootwave/area.md)的负一阶矩发散。若 $m=0$，[对偶上界](work/rootwave/upper.md)及实场幂给 $\Sigma(h)\lesssim h^{32/61}$，仍允许两界之间的增长。[共轭铺盒](work/response/stripe.md)把局部窗压强与体增压之差控制到 $C\Sigma(h/2)/L$，包括任意固定阶场导数。[体积谱](work/response/count.md)在 $[0,h]$ 的质量至多为 $C\Sigma(h/2)^{3/2}$。[同一场的三次矩](work/rootwave/triangle.md)和[极小根对数权](work/rootwave/hole.md)还可只用有场纵横核的一次矩。[实角和虚角](work/rootwave/phasefield.md)给出[联合压强](work/rootwave/ramp.md)与[曲率的条件方差](work/rootwave/fluctuation.md)的全分量比较。下一步须利用温度变化，证明在任一发散点右方有 $\liminf_{h\downarrow0}\Sigma(h)/\sqrt h>0$，并处理可能的有序右端。
 
