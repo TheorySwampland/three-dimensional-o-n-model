@@ -126,6 +126,8 @@
 | B80 | B76、B79 的普通区间 | 在尺度的一段内有普通比较即有[区间留侧下界](newton/corridor.md)，条件是两端距割够深，未到首层 |
 | B81 | B36、B58、B78 | 不用 W，[首碰后保留窗内距离](fock/collision.md)给 $p=9/8$ 时 $153/140<\liminf\log_R X_R\le x<183/160$。若首碰估计再省 $1/40$ 幂，则上下指数同为 $9/8$ |
 | B82 | B81、[实际时间](traceaxis/active.md) | [平行臂占时](fock/ratio.md)把 B81 所缺改进归到 $F^5V_2\lesssim_*V_3$，树上成立。[带标记矩阵](onset/harmonic.md)在一般角图给出含相消项的精确界。若所需比较有幂损失，一臂、二臂的归一占时均值之比必须趋一 |
+| B83 | B82、[双图初访](continuation/shift/angle.md)、[指定配对的单边重数](reconnect/edgecount.md) | [多处阻尼](fock/laplace.md)及[接纳点的访问次数](fock/retune.md)在比例相消时强制三角形扣量后的荷比下降、两份试验都出现对数多个公共点。单批的访问与余量矩适用全部分量 |
+| B84 | B34、[相图组的高点截断](../../../phase-diagram/work/fieldpower/cut.md)、[磁化比的分部](../../../phase-diagram/work/percolation/picone.md) | [旋转流的分列截断](fock/column.md)在取正部后保留凸性余项，用负项支付发出端切幅，给接收点的一次微分估计。低响应一端的剩余通量待控 |
 
 ## 桥、圈和磁链
 
@@ -319,6 +321,8 @@
 | D72 | A27、D70 | [根幂和的 Pick 性](blocktilt/pick.md)与[极点和纪录同步](blocktilt/synchronize.md)在 $p>17/9$ 时提供可积纪录，其极点尺度或无可见根，或根倒数前缀和至少有幂增长 |
 | D73 | D70、D71 的极点尺度、[纵向高频](harmonic/longitudinal.md) | [带场报告](blocktilt/report.md)、[软命中](blocktilt/incline.md)、[随机小盒](blocktilt/jitter.md)与[圈表](blocktilt/table.md)在 $\liminf b_R/g_R>0$ 时将[极点横向余项消失](blocktilt/transverse.md)推进到 $N\ge5$，要求场强乘亏损四次方根留在正紧区间 |
 | D74 | D70、D71、D73 的电阻界 | [极点全段](blocktilt/interval.md)在 $N\ge4$、场强乘亏损四次方根有界时给磁平方加独立横向余张量，$N\ge5$ 且 $\liminf b_R/g_R>0$ 时余项消失 |
+| D75 | A2、[两份端点行列式](../../../phase-diagram/work/inequality/frame.md)、D70 | [二阶端点矩阵测度](frame/contact.md)在 W 和宽纪录给两条独立连线的对称化及条件方向的均方差。可积纪录下同一个样本的格点行列式给非零的接触测度，等于平滑后取行列式的二阶极限 |
+| D76 | D75 的有限图表示、[同点切口](tensor/cut.md)、[四点矩阵](../continuity/cut.md) | [端点行与真桥](frame/row.md)在任意分量给真实占时留取位及两个逐项正核。小盒偏置后同一行的两个条件独立样本，按总变差恢复普通磁桥的两端。无须 W |
 
 ## 尚缺的蕴含
 
@@ -326,4 +330,5 @@
 * B37、B70、B71 到可积纪录。一般 $p\ge9/8$，$x=2$ 时 $p=2$。可积纪录由 $p>3/2$ 保证，在 W 下只需 $x>7/4$，三四分量由 B79 降到 $x>5/3$。B74、B75、B77 的等幂情形待排除，高分量可尝试 B78 的重抽上界或 B81、B82 的带标记比较。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
 * B6、C15、C21、C34、C53 至 C56、C60 至 C65、C67 至 C81、C84 至 C94、B41、B44 至 B57、C99 至 C107、B69、B73、B76 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
 * C13 的非牛顿回归须同时满足 C20、C29、C30、C32、C39、C41、C43、C45、C46、C48、C49、C52、C57。任取一路给相反的有界性或消失估计，即可排除此分支，仍要处理牛顿回归。
+* D75、D76 到反驳 W。两条独立随机测度组成对角矩阵也能实现对称化与接触极限，仍须用逐点压缩或真桥的空间限制。
 * A11、D31 至 D74 到反驳 W。全部分量的精确压力是 Wick 反设下在可积纪录上的必要条件。最终只要任一路径得到 A3 的正上极限即可。
