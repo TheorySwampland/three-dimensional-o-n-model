@@ -19,5 +19,6 @@
 * [热流](transport.md)、[高噪末段](broad.md)、[例外概率](truncate.md)与[随机删点](quantile.md)、[分位连续子串](flag.md)是两种方案。现用[创新旋转](innovation.md)，四级只检验真实布朗测量的一枚终点导数。另有[三阶中心矩判据](third.md)。
 * $1<2\Delta<3/2$ 时，[单位体积熵](volume.md)、[内球两次加噪声](localmean.md)、[坏集迭代](iterate.md)给实际全报告下点预测的任意固定阶矩和 Hölder 界。共形场上用径向反射，[共形前](before.md)用标准柱曲率。在此基础上，[完整白噪声](white.md)的原函数不付环境维数，[高频似然截断](project.md)把它压回事先选的有限表。
 * [逐级增广](extend.md)把人工交叠上的条件减至单场完整白噪声的创新导数尾。共形前取平坦径向强度，共形后只在[完整球面](sphere.md)上检验。双侧比较时两份辅助报告各自选取。尚缺创新导数尾及原始格表的匹配屏蔽。
+* [混合后验矩与精度微分](block.md)、[高频逐槽小量](hermite.md)把完整球面的[协方差空间加权矩](flat.md)归到[单一有限格宽](grid.md)的平坦匹配环。此处得任意固定阶，尚不足以直接控制长时间乘积。
 
 与 [Huang 更正版第 40–43 章](https://hexagonmath.org/2612.02399v2)和 [Ising II 的局部选择](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/tree/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Selection)的对应，在于先分类双向差商，再把长度估计局限在一个等式场附近。这里的降维不使用全空间可逆的尺度步。格点尚需导出双向递推、紧性和变分分类，尤其要识别哪些余核系数或单步能量可以由连续角的正性控制。
