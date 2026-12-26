@@ -923,6 +923,7 @@
 | G244 | [整张阵列的方涡占位](work/failure/occupation.md) | G241 | 同 G241。若三次上界失败，存在固定紧支光滑无散零均值方涡窗及 $R,u\to\infty$ 的一列，使每个 $R,u$ 先按二幂扩阵，全部胞读数绝对值大于 $u$ 的联合概率按胞数开根后极限至少 $e^{-C}$。未得排除此事的联合尾界 |
 | G245 | [反号平顶的近基态](work/dopant/stripe.md)及[成排磁荷窗的谱矩](work/dopant/moment.md) | P28、P35、L96、L57、G124、G198、G207、G201 | 原齐次 GG 各观察长度 $R$ 先取真实可微或单侧连续真空，$D_R=RH$，$g_R(u)=R^3G(t_R,u e_0/R)$。对沿直线反射变号的光滑紧支实源，$-W^{-2}\inf\operatorname{spec}(D_R-Q_R(f(\cdot/W)))\to\int g_R(f)$，先固定 $R$。若 $R\in d\mathbb N$、质量在实紧段且 $B_R(t_R)\le A$，则充分分离、同盒平移支撑、$C^8$ 范数至多一的 $n$ 枚法向窗的绝对三半次谱矩和在任意有限能量单位向量上至多 $C(\langle D_R\rangle+n)$ |
 | G246 | [恒磁源压强每条切线的正能量态](work/dopant/state.md) | G245、G198、G194、G8 | 同 G245 的选频列，$R\to\infty$、$g_R\to g$ 局部一致。每个 $\mu\in\mathbb R$ 和 $b\in\partial g(\mu)$ 在同一有界序列的局部网上给出平移及内部旋转不变态，化学势时间演化的生成元非负，法向磁通均值为 $b\int h$，保留局部三半次谱矩和单位内部旋转。未证对无偏置红外真空局部正规或与 XY 匹配 |
+| G247 | [低频热流交叉项](work/convex/crossrate.md)、[两磁槽的热响应密度](work/convex/thermaldensity.md)与[复磁源的热响应密度](work/convex/heatdensity.md) | G48、D11、G58、G33、G67、G27、G79、G36、G68、G21、G234、G31、XY 反号比较 | 原齐次 GG 任一单侧，$t=s/r^2$、$s\in[a,b]\subset(0,\infty)$、$r\downarrow0$。复 $L^2$ 磁窗紧集上一致，$-\operatorname{Cov}_t(T(dx),e^{Y(k)})\,ds/(2e^3r^3 E_t e^{Y(k)})$ 在空间和质量联合总变差下趋于 $(P_T k\cdot P_T k)\,dx\,ds/(96\pi s^{3/2})$。点积无共轭，可取固定阶源导数。真实齐次对数导数含跳跃亦有对应极限，未给逐质量公式 |
 
 ## D 反项与连续极限
 
