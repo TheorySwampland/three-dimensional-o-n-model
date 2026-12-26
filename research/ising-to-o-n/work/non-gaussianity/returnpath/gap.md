@@ -44,9 +44,9 @@ $$
  \mathcal E(u,t)=
     \max_{0\le y\le u}
     \left[\tfrac12\min\{h(t)-h(u),\,\Phi(u)-\Phi(y)\}
-                                -2(h(u)-h(y))\right]_+ .           \tag{2}
+                                -(h(u)-h(y))\right]_+ .           \tag{2}
 $$
-对固定 $u$，关于 $t$ 不减，且
+在[三腿点对界](triad.md#结论)中取相应 $y$，$\kappa$ 为上式中的最小值，即可收取 (2)。这是因为 $\min(\kappa/2,(\kappa-2D)_+)\ge(\kappa/2-D)_+$ 对 $D\ge0$ 成立。对固定 $u$，关于 $t$ 不减，且
 $\mathcal E(u,t)-\mathcal E(u,l)\le (h(t)-h(l))/2$ 于 $u\le l\le t$。函数在两个变量上均为 Lipschitz，常数不依赖 $R$。
 
 沿用[树上的两张表](balance.md#两张角表的费用)，固定 $m\ge1$、距离二进档、访问次序及重合型。令 $s_v$ 是每枚编号端点到最近其它编号的距离对数，上截到 $t$。取 $0<\rho\le1/5$，记
@@ -105,7 +105,7 @@ $$
  \begin{gathered}
    a>0.171,\quad b=0.9344,\quad c=2.0656,\quad
               C>1.17,\quad 0.762<d<0.763,\\
-   b\ge\xi,\quad c\ge5\xi,\quad 1-\rho\ge2\xi,\quad
+   b\ge\xi,\quad c\ge3\xi,\quad 1-\rho\ge2\xi,\quad
    (b-\xi k_1)^2<4(c-\xi)a k_1,\quad
                b(b-d)< k_2(cd-bC).                               \tag{6}
  \end{gathered}
@@ -120,7 +120,7 @@ $$
 此时在 (2) 用 $y=t_i$。令 $\Delta h=h_{i+1}-h_i,\ \Delta g=g_{i+1}-g_i$。因为 $\Phi(s)-\Phi(t_i)\ge g(s)-g_i$，
 $$
   \min(\Delta h,\Delta g)
-     \le 2\mathcal E(s,t_{i+1})+5(h(s)-h_i)+(g_{i+1}-g(s)).
+     \le 2\mathcal E(s,t_{i+1})+3(h(s)-h_i)+(g_{i+1}-g(s)).
 $$
 乘 $\xi$ 并用 (6)，得到
 $$
