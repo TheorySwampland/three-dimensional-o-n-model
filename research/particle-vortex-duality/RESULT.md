@@ -199,6 +199,9 @@
 | H9 | [自由窗的复零点计数](work/shell/zero.md)与[按尺度累积的上界](work/shell/gradient.md) | H8、角 Gram 与零点势 | 全尺度柱界可换成指定流窗的方差和加权零点数。仍须控制靠近实轴的根 |
 | I20 | [无额外重叠态](work/insertion/complete.md)及[非高斯稀疏选择](work/insertion/sparse.md) | I17–I19、B1 的复返 | 一份固定波形剂量的好步和磁亏损同时有正上密度，给非高斯同列强局域及全接触 |
 | I21 | [尖峰波形](work/insertion/peak.md)、[真点插入](work/insertion/point.md)与[完整接触](work/insertion/union.md) | I15、I18–I20 的方法、S7 | 同一稀疏周期一枚剂量，允许磁白噪声。真二荷另取 W |
+| L26 | [孤立方圈](work/lattice/plaquette.md)及[裸质量的连续温度斜率](work/lattice/slope.md) | L23 | 固定周期势、齐次裸质量改变，使用格点二次项单位 |
+| L27 | [九点片](work/lattice/saddle.md)、[多片退火](work/lattice/patch.md)与[实际物理质量方向](work/lattice/physical.md) | L26、L23 | 把改变项减至 $a^2\tau\sum_i r_i^2$，有固定函数 $\beta(\tau)$ 及正斜率。仍用特定周期势，物理电荷发散，四次系数随格距改变 |
+| L28 | [弱相关平均的复参数界](work/current/analytic.md)和[真实局部质量导数](work/current/mass.md) | L27、L24 的半径方法、S3 | 归一磁通与单极响应，原格求任意固定阶紧支质量导数再取极限。含实际逆温链式项 |
 
 ## 交接
 
