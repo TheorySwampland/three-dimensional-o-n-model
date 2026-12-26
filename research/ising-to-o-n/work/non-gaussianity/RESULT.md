@@ -30,6 +30,11 @@
 | B5 | B4、[相邻高度](splice/neighbor.md) | [多次首达的共同余表](splice/common.md)给 $N=3,4$ 的 $x>1+9/500$ |
 | B6 | [时段末图](stair/terminal.md)、[任意时段的真点](overlap/interval.md) | [非平面首越](overlap/cut.md)在大距离档节省一项幂。对数密度的异点导数比较仍有分量限制 |
 | B7 | [双平面](arrival/planes.md) | $N\ge4$ 的[内窗条件亏损](newton/defect.md)在 $\rho<12/5$ 可用。$N\ge5$ 的[振幅读数](newton/reveal.md)把跨距损失传到两种臂染色后的分布 |
+| B8 | B3、[同终点两桥](returnpath/window.md) | [整迹与首达前缀的两处首交](returnpath/power.md)给 $p\ge1+e$，$e>0$ 为绝对常数。故可选 $3/2<\rho<2$ 的无穷纪录，C7 不需另假设这类纪录存在 |
+| B9 | [公共短步链](returnpath/shell.md)、[同图多段](returnpath/tree.md)、[邻高层](splice/neighbor.md) | [显式普通盒和增益](returnpath/quantitative.md)给 $x\ge51/50$，适用于全部固定有限分量 |
+| B10 | [首交三荷](newton/growth.md)、[轴向比较](newton/axis.md) | [同时比较两种荷](newton/third.md)给 $11x\le22p-6$，特别 $x=2$ 时 $p\ge14/11$ |
+| B11 | B6、[长折返](overlap/return.md) | [首越后段不按幂放大](overlap/front.md)在 $N=3,4$ 的 $x=1$ 反设下成立。这一反设已被排除，未延伸到 B9 的实际范围 |
+| B12 | B3 的真迹行、[带权变差](arrival/frontcost.md) | [十六阶行矩](splice/variation.md)在慢增长时去掉真首达前历史最高层的间隙，仍有权。另有[高分量的变表比较](splice/ambient.md) |
 
 ## 桥、圈和磁链
 
@@ -37,12 +42,16 @@
 | --- | --- | --- |
 | C1 | [平面荷源](../continuity/cone-source.md)、[实际时间](traceaxis/active.md) | 有限图上[三组零方向](nullcone/triangle.md)和[直达线](nullcone/direct.md)控制带外臂的任意荷响应 |
 | C2 | [同图盒平均](continuation/scales/ordinary.md)、平面荷源 | [电阻选角](nullcone/forest.md)给两桥相遇的两阶乘界。可积纪录上另有[任意位移的二阶矩](nullcone/offset.md)，用 $b_R^3g_R$ 单位，不用 W |
-| C3 | A2、W、宽二荷纪录 | [磁链](tensor/apply.md)给共同分离极限 $G,K$ 及 $2\alpha^2G^2\le K\le4\alpha^2G^2$。这里 $G$ 已按 $g_R$ 除过，$K$ 按 $b_R^2$ 除过 |
+| C3 | A2、W、[宽二荷纪录](twoplane/current.md) | [磁链](tensor/apply.md)给共同分离极限 $G,K$ 及 $2\alpha^2G^2\le K\le4\alpha^2G^2$。这里 $G$ 已按 $g_R$ 除过，$K$ 按 $b_R^2$ 除过 |
 | C4 | C3、辅助虚磁源、实根倒数平方和 | [逐图估计](nullcone/diagram.md#高次项)修复高次代价。在可积纪录的牛顿情形，[单圈柱矩](nullcone/weight.md#单圈的柱矩)合计次序后至多 $B^{k+1}(k!)^2$。先固定层及矩阶 $k$ |
 | C5 | C4 的实根计算、[行缩放](nullcone/scale.md) | [生成树求和](nullcone/tree.md)可在可积纪录下降至一个阶乘。另有[宽纪录的逐边距离界](duplicate/mixed.md)和分离混色磁链 |
 | C6 | C3、[真实前缀换端](replica/witness.md)、[衰减读数](saturation/zero.md) | [近场上界](continuation/first.md)为 $O(r/\sqrt{\Phi(r)})$。无限谱总质量时趋零。该文连续对照也满足此上界 |
-| C7 | C3、$\rho<2$、[反射拼接](continuation/predict/mirror.md) | [首达入步与真实面终点](overlap/prefix.md)给标记二阶界。[面终点](overlap/face.md)撤去标记后，相对独立面面积有幂尾 |
+| C7 | C3、B8 可选的 $\rho<2$、[反射拼接](continuation/predict/mirror.md) | [首达入步与真实面终点](overlap/prefix.md)给标记二阶界。[面终点](overlap/face.md)撤去标记后，相对独立面面积有幂尾 |
 | C8 | C3、可积纪录、[混色磁链](polar/all.md) | [余张量](frequency/residual.md)给 $D_T=\alpha{:X^\top T X:}/2+E_T$，整族 $E_T$ 与磁场 $X$ 概率独立 |
+| C9 | C5、[分离高荷](armmass/commonthird.md) | [高次和](nullcone/wide.md)在宽纪录上保留无原子真空圈表。[接地电势](nullcone/ground.md)、[同号反射](nullcone/fold.md)给 W 下跨窗余圈和开路的指数估计 |
+| C10 | A1、[全格定量旋转](../../../phase-diagram/work/neutrality/rotation.md)、[分离标签](twoplane/envelope.md) | [保留磁分母](onset/radial.md)给任意距离上 $K_{ij}/G_{ij}\lesssim Y_r/X_r$ 和混合一访，其中 $Y_r$ 为二荷盒和。不需 W 或纪录 |
+| C11 | [两点硬命中](continuation/ising/pair.md)、[叶子实现](fock/leaf.md) | 全有限图的整体分隔集比较与时间衰减比较等价，逐点套用可失败。[强边收缩](schur/contraction.md)可把障碍带到加权三维格图 |
+| C12 | C11、[高斯槽](../continuity/real-wick.md) | [矩阵路径和](onset/slot.md)给整体比较的充分条件及起点切线。[大剂量](schur/dose.md)在临界大环面上要求各点剂量都有足够大的下界 |
 
 ## 极点尺度与双层压力
 
@@ -60,10 +69,13 @@
 | D8 | D5、$N=3,4$、[角振幅耦合](continuation/link/density.md)、[最大相关](../continuity/maximal.md) | [两块瓶颈的投影迁移](harmonic/lift.md)迫使小窗再定标后初图律为两份独立 Wick 平方之和。或用[余图矩下界](duplicate/window.md)与[匹配平方](duplicate/square.md)取得该结论 |
 | D9 | D1、D8 | [排除两块](harmonic/lift.md#排除两块与全耦合压力)，包括依赖全部旧桥和时间的分割 |
 | D10 | D7、D9、[双层判据](continuation/hidden/mix.md)、[平方尾](continuation/space/read.md) | $N=3,4$ 的[全耦合精确压力](harmonic/lift.md#排除两块与全耦合压力)只有秩一项，排除[末批](continuation/link/README.md)余下的秩二分支 |
+| D11 | D4、[旧端的密度尾](overlap/margin.md) | [给定旧桥追加任意固定对数](largefield/append.md)及[推迟揭示](largefield/delay.md)将一般分量的标签换位化为行重叠的分割检验 |
+| D12 | D6、[平移一根腿](duplicate/shift.md)、[分离差分](symmetric/chart.md)或 C10 | [异常点对](onset/exception.md)在 $N\ge4$ 时不需无纯接触，尚需控制余下点对 |
+| D13 | C5、C8、[全轴报告](blocktilt/soft.md) | [分层等势盒](blocktilt/screen.md)在 $\liminf b_R/g_R>0$ 时给 $E=0$、$\alpha=1/\sqrt2$，允许磁核为任意正 Yukawa 混合 |
 
 ## 尚缺的蕴含
 
-* B2 或 B5 到可积纪录。两者涉及 $x$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
+* B8、B9、B10 到可积纪录。已得 $p>1$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
 * B6、C7 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
 * D5、D6 到高分量的 D7、D8。平均磁核和单份余图的二荷矩约束有区别。
 * D10 到反驳 W。当前精确压力是 Wick 反设下的必要条件。最终只要任一路径得到 A3 的正上极限即可。
