@@ -113,6 +113,9 @@
 | I39 | [反向长带的局部压强](work/insertion/profile.md)与[横向分布的大偏差](work/insertion/deviation.md) | I37、I35、I2、M13 | 临界柱界，$0<\beta\le\beta_\chi$，横宽 $L$ 和长宽比 $A$ 任意联动趋于无穷。另取 $\beta\ge\beta_\chi/2$ 且缩放压强局部一致趋于 $G$，横向分布有速度 $4AL^3$、速率 $\int_D G^*(y(z))\,dz$，原格联合极限及连续流均可 |
 | I40 | [长波向量窗的各向同性上界](work/insertion/vector.md)与[长方形环量下界](work/insertion/circulation.md) | I37、I39、I33、I30、I2–I3、I5、G5 | 临界柱界，全格连续真空净流。任意实紧支光滑向量窗的长波增压上极限至多 $\inf_\phi\int G(\lvert F+\nabla\phi\rvert)$，下极限由同标架的互离长方周环量控制。未给一般窗取等 |
 | I41 | [固定圆环窗的长波压强与精确尾率](work/insertion/vortex.md) | I40、I37、I39、M13 | 同 I40，任意定向轴及光滑紧支 $F=u(r,z)e_\theta$，归一长波增压趋于 $2\pi\int rG(su)\,dr\,dz$，紧剂量上一致。特选一枚窗的各倍率边缘可恢复 $G$，临界尺度不变时每个非零此类窗有精确三半次尾系数 |
+| I42 | [单圈直径的加权尾界](work/insertion/reach.md)与[磁隙内的线性长波上界](work/insertion/linear.md) | I34–I35、场端开迹和单圈计数，连续旋转另用 I40 | 临界柱界，$Rm\ge m_0>0$，自由子图或全格。文中横向二阶差分条件下，单分量对数矩在 $\lvert s\rvert\le m_0-\delta$ 至多 $Cs^2L$，三分量用 $3\lvert s\rvert\le m_0-\delta$ |
+| I43 | [有隙真空流的小剂量 Maxwell 增压](work/insertion/maxwell.md) | I42、I2、B2、I8、双定向和差核 | 同 I42，改用全方向二阶差分界。固定小剂量下对数矩减方差项为 $O(s^4/L)$。$Rm\to\mu\in(0,\infty)$ 的连续真空流首项为 $\tfrac12 s^2a_2L\int\lvert\operatorname{curl}F\rvert^2$，$a_2>0$，小偏置下有高斯涨落 |
+| I44 | [圆环单窗的高剂量尾和大荷主项](work/insertion/dilation.md) | I41、I40、I37–I39、M13、I2 | 同 I41，不要求尺度不变。$Lt\to\infty$ 即得圆环对数矩除以 $L^3$ 后的压强公式，误差 $o(t^3)$。有限缩放质量、窗支在离轴处时，负对数尾等于单窗对数矩的凸共轭加 $o(v^{3/2})$。特选平顶窗还确定同列单位环面大绕数和大荷能量主项 |
 
 ## A 稀疏选列
 
@@ -150,6 +153,8 @@
 | H20 | [多条贯穿同时换色的簇并集](work/shell/pack.md) | H17、H14 的有序选路 | 有限图，允许换色后合簇。按阶乘矩取样给 $1\le k\le T$ 的一阶矩界，先抽原表再均匀取 $k\le T/4$ 条给 $Ce^{-cT}+C\sqrt{k/T}\,m_f/z$ 的上尾界 |
 | H21 | [中面贯穿簇判据](work/shell/criterion.md)及[单尺度双向比较](work/shell/same.md) | H17、H19、非零全格距磁场、二荷点裂与一臂估计 | 临界标准柱，任意孤立尺度列上，曲率有界等价于某个共同 $\eta>0$ 满足 $\Pr_{uv}(Z_R\ge\eta)\ge\eta$。两类判据的尾部下密度相同，未证明统一正下界 |
 | H22 | [截断后正关联与无对数的中面簇下界](work/shell/clip.md) | H21、H17、中面一臂与横向簇比较 | 同 H21，每个尺度 $\mathbb E_{uv}\min(1,Z_R)\ge c/(1+T_R)$。改以同柱中面平均纵磁化归一，截断均值在 $c/(1+T_R)$ 与 $C/\sqrt{1+T_R}$ 之间 |
+| H23 | [非高斯母尺度的薄支撑磁窗](work/shell/mother.md)与[外场内区的真二荷](work/shell/reserve.md) | 非高斯增长纪录、体积窗增压、H17、H19、二荷递推与局部反射 | 临界自由 XY，无须全格距极限。母尺度上球质量指数 $d>2-\eta$ 的窗有严格次二次高剂量增压上界。给定磁轴值幂界且外场磁化足够小时，真二荷由历史包络控制 |
+| H24 | [母尺度贯穿簇判据与尾密度](work/shell/return.md) | H23、H17、H21–H22 的中面比较、柱曲率下跌计数 | 任意母步子集及前缀列，两种磁单位的截断簇均值倒数与曲率有相同的尾部上、下密度。孤立母步的曲率上界给八倍柱簇读数正下界，同半径仍需较早一步，未控制其余尺度 |
 
 ## M 质量与阈值
 
@@ -203,6 +208,10 @@
 | M46 | [单键弱场能量差的正质量检验](work/mass/constraint.md) | M41–M42、M24、T16、M17 | 保留 M41 的共形与投影条件。任意速度趋零的缩放纵场下，单键能量差除以磁化平方并定标，在紧剂量段强 $L^1$ 收敛到逆磁化率导数。区间从零起的积分极限为正等价于右端开隙，未证正性 |
 | M47 | [磁词复平移的逐腿分离界](work/thermal/strand.md) | M1、M34、跨组磁配对 | 在所选尺度有文中磁轴值幂上界，近临界无序侧含端点。固定腿数、横向虚移在谱锥内留定比余量，复转移向量范数至多 $C_{l,\delta}\Lambda^{B_l}v(d)^l$。实横移可撤低能截止 |
 | M48 | [热磁远尾二分](work/mass/rapid.md)与[中垂面上的可见质量下界](work/mass/bisect.md) | R30–R32、R16 的磁包、M41 的磁化率判据方法、T7、T4 | R32 下 $c(V)\ne0$，无须原流投影取等。$M=M_\Phi$ 连续不减，正值等价于热磁化率有限。紧剂量段 $G_t(L)\ge cL^{-a}(1+ML)^{3-a}e^{-ML}$，$L\ge1$，$a<3$ 按文中选取。未证 $M=\mu$ |
+| M49 | [一次全对齐预测与可见磁谱底原子](work/mass/fixed.md) | M1、M4、平面钉扎及磁预测，曲率可用 M13 | $Rm$ 有正下界和有限上界，当温一个倍率的接线曲率有界。整层和按给定单位收敛到非零正谱的 Laplace 值且谱底 $M>0$ 时，$M$ 处有原子。未证孤立或 $M=\lim Rm$ |
+| M50 | [中垂面的空间积分和磁虚频发散](work/mass/middle.md) | M48、M4、R33，逆核另用 M12、M23 | 同 M48，$0<k=(2-2\Delta)/\theta<1$。$G_t(L)\ge cL^{-2-k}(1+ML)e^{-ML}$，$L\ge1$。若 $M=M_\Phi>0$，则 $S(-(M-\delta)^2)\ge c_M\delta^{k-1}$，此界单独不保证原子 |
+| M51 | [辅助尺度与有限快度](work/thermal/rapidity.md)、[共同频率延拓](work/thermal/ray.md)、[逐对积分](work/thermal/pairing.md)及[多列磁点](work/thermal/column.md) | M47、M2、M9、M34、复快度拼接与跨组配对 | $Rm\le R^{-3\rho}$，选取 $R^{1+\rho}\le S\le R^{1+2\rho}$。多列磁词在有限快度段有逐对频率代价上界，远距分组极限在任一固定符号开参数盒内不能一致多得正指数 |
+| M52 | [全部类时窗的磁词谱权](work/thermal/timelike.md)与[零质量全锥的短支撑选择](work/thermal/shrink.md) | M51、M34、M44–M45、M19、M40 | $Rm\to0$，无柱界。正能锥每点的任意开邻域，各非零荷及中性去真空两型均可在短盒内选出。支撑半径和系数绝对和的对数至多 $C_\epsilon R^{1/2+\epsilon}$，一荷类时窗用三腿。未给固定连续磁窗的谱权 |
 
 ## T 温度形变
 
@@ -278,6 +287,7 @@
 | R34 | [临界热标的一次反射通量检验](work/radial/marker.md) | R30、R18 的共同热标、R33、R31–R32 的通量方法 | 对任一固定 $u>2r>0$，临界磁初级在热标外的环带通量与热标乘积的反射平方为零，等价于 R31 的单镜条件。无须热标或原流投影取等，未证该读数为零 |
 | R35 | [临界余谱的高质量对数平均](work/radial/annulus.md) | R34、R30、R32–R33、R22 的谱积分、H2、T7 | 同 R34，$\sigma$ 为 $j-V$ 的质量谱。若 $\liminf_{U\to\infty}(\log U)^{-1}\int_{[1,U]}M^{-1}d\sigma=0$，则 $c(V)=1$ 且 R34 的通量为零。沿原列升温即有单位荷，无须余谱全零 |
 | R36 | [双尺度温窗](work/radial/partition.md)与[当温热标的小通量](work/radial/balance.md) | R30、T18、T7、R31 的局部改温、R18、R33 | 同 R30，每方向升温剂量趋于 $t>0$。在分离两球的磁词配对中，热磁流散度为当温热标小通量极限的 $3t$ 倍。此温度守恒等价于这些极限全零，未反推 R34 |
+| R37 | [临界余谱控制两种质量与投影取等](work/radial/residual.md) | R17、M4、M16–M17、R16，取等另用 R8、R18–R19、R35 与三次接线排除 | 同 R17，$j-V$ 的总谱重 $S<\infty$ 时对任意 $\delta>0$ 有 $\mathfrak m(t)\le M_\Phi(t)\le(1+\delta)\mathfrak m(t)+C_\delta S$。全格距共形、应力见证及匹配单环等额外条件下，另有热标或原流投影取等的充分判据 |
 
 ## G 规范场与响应
 
@@ -391,6 +401,9 @@
 | D40 | [贯穿磁通的指数压低和两个阈值](work/diagonal/thread.md) | D39、D5、D9、D13、D19–D21、G1 | 固定充分细层的共同容许环面，$t\le t_{N,\mathrm H}$ 时非零周期概率随边长指数小。单位周期代价的线性增长阈值和逆边长衰减阈值有相同裸质量平方首项，未证两阈值相等 |
 | D41 | [整截面磁通的复无零盘](work/diagonal/disc.md)与[小外磁场平台](work/diagonal/meissner.md) | D1、D13、D39–D40、G1 | 固定层及共同容许环面，$t\le t_{N,\mathrm H}$。$\lvert\Re h_i\rvert\le\xi_N$ 时 $\mathbb E_t e^{nh\cdot K}=1+O(e^{-\xi_N n})$，小实场的热力学压强增量为零。未给 $\xi_N/\epsilon$ 一致正下界 |
 | D42 | [恒定外磁源的热力学压强](work/diagonal/bias.md) | D39–D41、D2、D6 | 固定层全部边长，压强增量随质量不减，平台阈值 $t_{N,\mathrm H}\le t_{\rm M,N}\le t_{\rm spread,N}$。在 D39 的高裸质量区，物理压强增量去格距后局部一致趋于 $e^2\lVert H\rVert^2/(8\pi^2)$ |
+| D43 | [块条件比较](work/diagonal/bath.md)、[逐站解除钉扎](work/diagonal/release.md)、[孔团相位积分](work/diagonal/orbital.md)及[零周期守卫](work/diagonal/zero.md) | G50–G54、G44–G45、D12、D23、D39、G40 的改窗 | G54 的大质量选数。零磁通周期保留坏盒联合尾与标量四阶矩。积分后的局部作用可跨周期比较，局部差及混合角导数有平均指数尾，速率可依赖固定两层 |
+| D44 | [绕孔的单位周期联络](work/diagonal/seam.md)、[最低频率的对称差](work/diagonal/harmonic.md)与[有限物理质量下的贯穿磁通](work/diagonal/penetration.md) | D43、G52–G54、G46、D19、D21、D39–D40、D42 | 固定充分大 $t_h=2Be^2/a_h$，$t\ge t_h$，各 $N>h$ 层先送共同容许边长。全部周期配分比有离散高斯双边界。单位周期代价线性增长、逆边长衰减和恒源平台三个阈值均在有界物理质量段，未证相等或唯一收敛 |
+| D45 | [谐和代价以上的周期余项](work/diagonal/quantum.md)和[指定三向磁密度的自由能](work/diagonal/magnet.md) | D39、D42、D8、L2、G44 | 每个固定层。任意 $k_n/n^2\to q$ 的单个扇区有每站点代价 $I(q)$，与恒磁源压强互为凸共轭。减去 $2\pi^2\lvert q\rvert^2/g^2$ 后余项在格点为零，在其余点严格正。未给物理磁密度下的连续极限 |
 
 ## L 格点对偶
 
@@ -453,6 +466,7 @@
 | L55 | [远移返程臂的端盖](work/lattice/cap.md)与[无穷远磁通的整数荷](work/lattice/infinity.md) | L53–L54、L37、D24、D14、G27、L2 | L54 加各层真空水平磁通的一致正物理隙。全部整数荷同列，沿所选空间截断 $W_b(sf_j)$ 强趋于 $e^{isb}I$。不同荷的磁通表示无非零有界交织，未构造改变荷的局域场 |
 | L56 | [细长管横向剖面](work/lattice/profile.md)与[整数磁荷的短距定位能量](work/lattice/cost.md) | L53–L55、L48、D12、G38 | 同 L55，给定趋零的半径与容差两列，在共同构造中限制时间零圆盘磁通以概率一落在 $b\pm\delta\lvert b\rvert$。固定 $b\ne0$，先缩半径再送容差，$r^2 E_b(r,\delta)\to2\pi b^2/e^2$ |
 | L57 | [时间零磁通的能量型界与最优态刚性](work/lattice/form.md) | L54、L56 的谱区间下界 | 任意有限能量向量属于每个 $H^1$ 空间窗磁通生成元的定义域，无须先识别无穷远荷。L56 的渐近最优态在每个固定缩放窗上均方趋于单位圆盘内均匀密度 $b/\pi$ 的读数 |
+| L58 | [任意平滑磁通剖面的实现与最低能量](work/lattice/recovery.md) | L53–L57 | 同 L55，固定非零整荷 $b$，实光滑紧支剖面 $u$ 可变号且 $\int u=b$。给定半径趋零列，时间零缩放磁通可逐窗均方趋于该剖面，$r^2\mathcal E\to(2c_e^2)^{-1}\int u^2$。只要求均值收敛仍有此下界 |
 
 ## P 两侧比较
 
