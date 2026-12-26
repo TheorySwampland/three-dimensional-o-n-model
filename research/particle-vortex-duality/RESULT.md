@@ -202,6 +202,10 @@
 | L26 | [孤立方圈](work/lattice/plaquette.md)及[裸质量的连续温度斜率](work/lattice/slope.md) | L23 | 固定周期势、齐次裸质量改变，使用格点二次项单位 |
 | L27 | [九点片](work/lattice/saddle.md)、[多片退火](work/lattice/patch.md)与[实际物理质量方向](work/lattice/physical.md) | L26、L23 | 把改变项减至 $a^2\tau\sum_i r_i^2$，有固定函数 $\beta(\tau)$ 及正斜率。仍用特定周期势，物理电荷发散，四次系数随格距改变 |
 | L28 | [弱相关平均的复参数界](work/current/analytic.md)和[真实局部质量导数](work/current/mass.md) | L27、L24 的半径方法、S3 | 归一磁通与单极响应，原格求任意固定阶紧支质量导数再取极限。含实际逆温链式项 |
+| D21 | [小场轮廓](work/diagonal/profile.md)、[层轨道](work/diagonal/orbit.md)、[统一收缩](work/diagonal/contraction.md)和[校准复合律](work/diagonal/calibration.md) | D17–D20 | 固定共同选数与参考终点，质量校准值唯一。允许趋零的质量误差时，重标交织任意质量的聚点集，未给整份连续律唯一性 |
+| G22 | [环面形状比较](work/gauge/comparison.md)及[未设隙的谱](work/gauge/spectrum.md) | G21、D4、L2 | 每个固定格距至多可数的例外质量。按文中量词取共同旋转及反射正的磁通聚点 |
+| G23 | [零质量磁通的极限](work/gauge/maxwell.md) | G22、G1 | 长波中心极限定标仅得 Maxwell 方差混合，遍历时混合退化。未必在临界流的维二单位下有界 |
+| G24 | [固定格距的 Coulomb 响应判据](work/gauge/coulomb.md) | G21、D20、L2 | 以横向方差的一致正下界为准，高质量充分条件与有隙窗分开 |
 
 ## 交接
 
