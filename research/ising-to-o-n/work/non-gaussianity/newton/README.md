@@ -14,5 +14,6 @@
 | N8 | [有向反平均值](../schur/report.md)、[两端窗同号亏损](../../../../phase-diagram/work/doubling/twin.md)、[一根弱腿](../unmarked/extra/weak.md)、N1 内端 | [固定一枚远腿](directed.md)跨两个普通磁尺度。长步付距离比平方，短步只要求末半径的同窗亏损足够小 |
 | N9 | N8、[分离格差](../continuation/visits/lattice.md)、[相对平坦判据](slice.md) | [长短步合计](relay.md)不假设 W 即给 $x=2\Rightarrow p=2$。加 W 后有 $v\gtrsim_\epsilon(s/r)^{1-\epsilon}u^2$，内端允许 $3/2<\rho<3$ |
 | N10 | N9、[普通轴值比较](../twoplane/regular.md) | [普通磁纪录](magnetic.md)指数 $\alpha>1$ 在 W 下自动给二荷指数 $5-2\alpha<\nu<3$，从而 $p\ge2x-2$。不假 W 时 $x$ 充分接近二也有 $p>3/2$ |
+| N11 | N10、[普通磁链](../tensor/apply.md)、[上升量回归](../onset/recurrent.md) | [两种选列](tangent.md)在 W 下分别给回归指数 $\beta\ge x$ 和对全部 $t>0$ 成立的 $G(t)\le t^{x-3}$ |
 
 N9 在 W 下直接越过了指数二。N4 尚缺保留固定比例并有磁相关正下界的筛选，N5 尚缺留侧质量。两者若能补齐，可望省去 W。
