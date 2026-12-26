@@ -472,6 +472,9 @@
 | R65 | [横向场函数与真实磁通板](work/radial/wick.md)、[分离磁通逼近热场](work/radial/split.md)及[实时间局部代数](work/radial/spacelike.md) | R63、L126、L96–L97、L106–L107、L114、L61、G34、G38、G40–G41、D12 | 普通 GG 配平点，正 Poisson 律中局部旋度测试的有界函数可读成全部整数荷空间上的板算子，算子范数不超过函数上确界。真空循环空间及全荷直和上，任一开双锥内单用真实磁通生成的实时间 von Neumann 代数已包含热场。未推出双锥 Haag 对偶或真实欧氏概率中热场对磁通可测 |
 | R66 | [平面磁源修正的涡线角](work/radial/boundary.md)和[一张时间片的角乘积](work/radial/plane.md) | R65、R58、R61–R62、L46、L54、L81、L83、L96–L97、L126、D11、G78 | 普通配平点，附加指定平面相位后，互离单位角词和正半空间局部旋度读数满足反射正性。同一时间片一份平滑乘积或强度的正半空间条件期望范数取等，即得零荷点词全由真实磁通生成。再有纯两点旋转，或直接满足含指定转角的取等判据，可得全整数荷及热磁源的旋转协变，未证取等 |
 | R67 | [时间锥内的磁通和旋度代数](work/radial/radiation.md) | L96、L107、R50 | 普通有隙 GG 配平点，在各固定荷扇区及其直和上，实时间磁通或热场 $A$ 在全时空、开未来锥或开过去锥中生成的代数等于 $\Box A$ 的代数，磁通还与其旋度生成相同代数。未在双锥中得到此等式 |
+| R68 | [附着角的中性反射空间](work/radial/onto.md)与[片上强度的预测误差](work/radial/prediction.md) | R65–R67、R58、L46、L54、L61、L81、L83、L96–L97、L125–L126、G78 | 普通有隙 GG 配平点。附着角中性词与半空间旋度读数的反射闭像为全部零荷空间 $\mathcal H_0$，只用旋度则为 $\mathcal V$。单个片上强度按 $t>-l$ 的局部旋度预测，误差满足 $\limsup l^{-1}\log(1/\varepsilon(l))\le\inf\operatorname{spec}(H\vert_{\mathcal H_0\ominus\mathcal V})$，未证明余空间为空 |
+| R69 | [两根分离的实磁通管与单极点对](work/radial/path.md)及[整数弦和实管的共同正积分](work/radial/tube.md) | R65–R66、R58、R53、R61、L2、L44–L45、L72、L74、L93、L126–L127、G8、G34、G39、G78 | 普通有隙配平点，先连续再令管宽趋零。平行反向等长双管及其转动的归一配分比若趋于对应点对值，另在正测度配置上有镜像双管和管与点对的同一比较，则全部整数点荷与热磁源联合旋转。共同正积分给固定数目互离段的原格表示和管自项粗界，未取得所需比值收敛 |
+| R70 | [沿管的小实势](work/radial/representative.md)与[确定联络的软钉核](work/radial/pin.md) | R69、R61、L72、L80、G44、D9 | 固定有限条互离直段，各段可用整数弦或实管。高层守卫中可令管邻域的真空实势满足 $\sup\lvert B_j\rvert/g_j\le Cg_j^{-3/4}$。确定背景另以实树规范给出软钉核一致隙及尾界，固定粗层先去格距再缩管时两种背景的核元差趋零 |
 
 ## G 规范场与响应
 
@@ -878,6 +881,9 @@
 | L131 | [两点磁场的共形补偿](work/lattice/bipolar.md)及[两种磁偶极的热系数](work/lattice/loss.md) | L127–L130、G48–G49、L46 | 给整对外荷以确定联络改权，得到共形协变的两点插入。补偿后单桥损失率为 $2\pi\mathfrak a_d$，严格小于原 Coulomb 偶极，随荷数按平方根增长，原值按一次增长。不声称改权可拆成两枚局部插入 |
 | L132 | [布朗角场的矩增长](work/lattice/growth.md)与[两种角场的局部正则性](work/lattice/rough.md) | L126–L127、L44–L46 | $1\le\lvert d\rvert\le8$，$p=\Delta_d$。短距角场对实非负非零光滑紧支窗的 $L^k$ 范数为 $k^{p/3}$ 阶。物理和短距角场在每一非空开集上几乎必然局部属于 $H^{-s}$ 及 $B_{\infty,\infty}^{-s}$，$s>p$，两者均不达 $s=p$ |
 | L133 | [高整数荷的白噪声](work/lattice/white.md)与[低荷生成的局部读数](work/lattice/subgroup.md) | L126–L128、L131、L44–L46、L93 | $\Delta_8<3/2<\Delta_9$。L126 的正 Poisson 律中，正荷 $d\ge9$ 按 $\epsilon^{3/2}$ 乘格点和后趋于彼此独立的复白噪声，独立于全部低荷、横向场与热场，保留固定阶混合矩。物理及短距两种尺度的任意非空低荷组生成的局部概率代数由荷数最大公约数确定。仅短距时还给出从任一低荷恢复物质流和热场的公式 |
+| L134 | [非驻定联络的一步比较](work/lattice/stationary.md)、[小盒外的标量边界代价](work/lattice/harmonic.md)、[零增量小盒内的跳跃角](work/lattice/interior.md)与[任意位置合并](work/lattice/interface.md) | L125、L127、L2、L44、L72–L73、L80、G30、G34、G44–G45、G51、G76、D9 | 原 GG，跳跃角支在 $O(r)$ 小盒，质量平方增量在半径 $10Rr$ 内为零，盒外任意非负。先共同周期热力学、再去格距、最后缩盒，带相位对数加无质量行列式的余项至多 $CR^{-1/2}$。同一质量表上任意位置列有相同重标极限荷表时余项之差趋零，允许合并抵消 |
+| L135 | [非负质量表的紧支角相位](work/lattice/switch.md)与[有质量三场短距律](work/lattice/massive.md) | L134、L126–L127、L130、L132–L133、L44–L46、G41–G42、G58、G64、G76、D11 | 质量平方增量 $r^{-2}w$，$0\le w\le M$，重标后局部 $L^1$ 趋于 $v$。依次送体积、去格距、缩窗，绝对荷一至八的涡线角、热场及物质流联合收敛并保留固定阶混合矩。极限由强度 $e^{-O_v/2}d\Lambda$ 的同一布朗回路集及共同均匀角给出，$O_v$ 为回路对 $v$ 的占时 |
+| L136 | [近似反射正性的低频谱界](work/lattice/rigidity.md)、[大正质量角场的反射估计](work/lattice/reflection.md)与[单极平台的精确常数](work/lattice/plateau.md) | L135、L126–L127、L105、L82、L93、L102、G58、G67、P16 | 连续 GG 在可微点或任一单侧，$t=m^2\to\infty$。低荷重标角场的非零低频谱质量在半径 $1/s$ 内至多 $C_\alpha s^{-\alpha}$，$0<\alpha<1/8$。$1\le\lvert d\rvert\le8$ 时先取远距，真单极平台平方根 $a_d(t)\sim e^{\Delta_d(\gamma_{\rm E}-\log2)/2}t^{\Delta_d/2}$，固定物理分离的二点另保留 Coulomb 因子 |
 
 ## P 两侧比较
 
