@@ -5,10 +5,10 @@
 ## 零场与增长
 
 * [块二次倾斜](block.md)证明对每个固定有限 $N\ge3$，$\neg\mathrm W$ 等价于块二次倾斜在临界剂量的方差放大倍数有有限下极限。条件高斯自由场定理的 $L^{-5}$ 方差正极限前提在指定态不成立。[相对平坦的磁谱](../newton/slice.md)给出用自身方差时一种高斯子列的充分条件。
-* [两处首交](../returnpath/power.md)给全部分量 $p>1$，[加权割](../splice/cut.md)给 $x\ge47/42$，[正向截断](../newton/cap.md)给 $25p\ge 9+12x$。都不用 W。W 下[回归纪录](recurrent.md)可在两个尺度方向取同一增长幂。[镜像窗](gap.md)给三、四分量的充分条件，只需比较真实触面和单层线性预测。
-* [首达点前方](../continuation/first.md)已将 W 下的归一近场上界压至 $O(r/\sqrt{\Phi(r)})$，同时给出连续换时反例。[真实前缀和面终点](../overlap/prefix.md)在 $\rho<2$ 时保留首达入步，给出联合密度比较。[面终点的幂尾](../overlap/face.md)改用独立面积作参照。[跨面桥的两阶占时](../fock/clock.md)恰好读出线性预测方差。[首达报告及面格点终端](../nullcone/conditional.md)可同时保留未动侧的占用。尚无匹配的近场下界。
+* [两处首交](../returnpath/power.md)给全部分量 $p>1$，[加权割](../splice/cut.md)给 $x\ge47/42$，[正向截断](../newton/cap.md)给 $25p\ge 9+12x$，当 $x=2$ 时[真迹算子](../newton/trace.md)给 $p\ge4/3$。都不用 W。W 下[回归纪录](recurrent.md)可在两个尺度方向取同一增长幂。[镜像窗](gap.md)给三、四分量的充分条件，只需比较真实触面和单层线性预测。
+* [首达点前方](../continuation/first.md)已将 W 下的归一近场上界压至 $O(r/\sqrt{\Phi(r)})$，同时给出连续换时反例。[真实前缀和面终点](../overlap/prefix.md)在 $\rho<2$ 时保留首达入步，给出联合密度比较。[面终点的幂尾](../overlap/face.md)改用独立面积作参照。[跨面桥的两阶占时](../fock/clock.md)恰好读出线性预测方差。[首达报告及面格点终端](../nullcone/conditional.md)可同时保留未动侧的占用。[指定次序](../nullcone/shuffle.md)与[分段抽样](../nullcone/interval.md)允许联合读出更多真访。尚无匹配的近场下界。
 
-* [弱报告复原](noisy.md)把真面预测写成薄带上的光滑函数，给全部微分阶数的合计费用。[回归积分](pulse.md)把多质量的必要条件压到小实场下扣去二次项的后验四阶。
+* [弱报告复原](noisy.md)把真面预测写成薄带上的光滑函数，给全部微分阶数的合计费用。[回归积分](pulse.md)把多质量的必要条件压到小实场下扣去二次项的后验四阶。[预定带外窗](../overlap/outside.md)可撤去回归，[停读](../overlap/pass.md)给出异常点的长连通段。
 
 ## 余图与压力
 
@@ -19,7 +19,8 @@
 3. [单侧预测](reflection.md)对全部固定有限 $N\ge3$ 排除余张量在两窗上复制第二份独立 Wick 平方。[磁投影迁移](../harmonic/lift.md)表明 $N=3,4$ 时若余图有两块瓶颈，则短距再定标后必有这样的复制律。另一条证明结合[匹配平方](../duplicate/square.md)与[余图矩下界](../duplicate/window.md)，不需耦合两份振幅。
 4. 因此 $N=3,4$ 的[全耦合双层压力](../harmonic/lift.md#排除两块与全耦合压力)只剩秩一主项。还需独立的临界估计来反驳该行为。
 5. [多窗截取](../largefield/cut.md)排除全部分量的三块分割。[两块条件经验律](../largefield/saturate.md)经[分离中心](../duplicate/law.md)撤去筛选，与[真实强场反射](../harmonic/mirror.md)合给[全部分量的两块排除和标签交换](mixing.md)。
-6. [真实竖边双层压力](../largefield/pressure.md)对全部分量成立的范围已扩到[距一至少亏损的小幂](../harmonic/cell.md)。
+6. [内部区间](../harmonic/interior.md)结合[低模熵界](entropy.md)、[大簇](../duplicate/end.md)和[高频余迹](../harmonic/terminal.md)给全部固定有限分量的真实竖边双层精确压力，直至 $q=1$。这条证明不依赖第五步的瓶颈排除。多层情形见[层网络](../harmonic/network.md)。
+7. [极点高斯报告](report.md)和[竖边表](../largefield/list.md)给两种平方密度收敛，允许保留单层的任意有界读数。[带号场](arctan.md)与[非主重叠尾](tail.md)另给主模系数绝对值小于一时，[余报告密度各阶导数](sobolev.md)的平方收敛。
 
 ## 单圈与多臂
 

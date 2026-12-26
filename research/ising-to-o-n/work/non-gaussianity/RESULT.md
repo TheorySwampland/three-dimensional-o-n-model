@@ -47,6 +47,7 @@
 | B20 | [同图角桥](continuation/budget/slow.md)、B14 | [标记邻域](newton/neighborhood.md)和[删去一侧终窗](newton/filter.md)在 $x=2$ 时将沿桥读数的远端损失控制到二荷平方的尾和。另有任意两张铁磁 XY 图[不同侧的二点差](newton/duhamel.md) |
 | B21 | B19 的选段、[多角表调号](splice/harmonic.md) | 取一、二荷同时接近最大的一种取号在[四端反例](returnpath/signature.md)中失败，较弱的最大值乘积条件仍待证 |
 | B22 | B20、B10 的首交及轴比较 | [正向两种角荷](newton/forward.md)及[起点读数截断](newton/cap.md)给 $25p\ge9+12x$。$x=2$ 时 $p\ge33/25$。另有[空盒检验](newton/void.md)、[对数下降](returnpath/logarithm.md)和[末图算子](newton/volterra.md) |
+| B23 | B22、[有直径的簇](newton/edge.md)、[两侧角图](newton/second.md) | $x=2$ 时[初图在去重真迹上的算子](newton/trace.md)要有幂增长。用[真迹初图上界](returnpath/initial.md)和[角荷符号字](splice/word.md)得 $p\ge 4/3$。另有[大游程数](returnpath/finite.md)和[初末混合](returnpath/mixed.md) |
 
 ## 桥、圈和磁链
 
@@ -83,6 +84,12 @@
 | C29 | C28、[多项式回归](positive/regression.md) | [后验四阶积分](onset/pulse.md)在任意确定报告次序下都收敛到非线性预测收益，镜像两端的积分平方差趋零。可无逆矩阵作单侧检验 |
 | C30 | C20 的有角板、[两次斜反射](flux/corner.md)、[局部弦](flux/chord.md) | [窄缝横移](flux/slit.md)在有界段内无限磁质量时迫使任意固定比例格盒的过环次数平方和的任意大于一次的矩发散。另有[双外域质量算子](flux/exterior.md) |
 | C31 | C21、[三色标记](nullcone/mark.md)、[余圈](nullcone/tag.md) | [任意多枚外桥标记](nullcone/outside.md)和[同桥局部平均](nullcone/palmhat.md)给[所属桥](nullcone/owned.md)的联合式。[同桥与外桥](nullcone/couple.md)、[三色三枚](nullcone/triple.md)给[泊松观测](nullcone/poisson.md)保留真实访问点的条件面端压缩。全样本结论限 $N\ge4$ |
+| C32 | C28、C29 的后验微分 | [预定窗](overlap/filter.md)和[带外窗](overlap/outside.md)使无限磁谱支撑迫使三阶及四阶响应的加权平方积分有正底。对任意固定 $0<\epsilon<1$ 可用宽 $R^{1-\epsilon}$ 的薄带，窗与带相距至少 $R/2$ |
+| C33 | C32、[未接场桥](overlap/shield.md) | [自适应停读](overlap/pass.md)在真实观测律下给异常点组成的长连通段。另有 C27 的[行矩改进](overlap/row.md) |
+| C34 | C31、[插入次序](nullcone/shuffle.md) | $N$ 枚真实标记的任意次序可分。另有[三色四枚](nullcone/four.md)和[分段](nullcone/interval.md)，后者在 $N\ge2d+1$ 时保留 $d-1$ 个分割点及全部泊松标记所属的段 |
+| C35 | C20、[两侧横移](flux/count.md)、[实时间消接触](frequency/projection.md) | [稀疏磁质量](flux/spectrum.md)在幂历史指数小于一时给每个质量在连续角流谱中的份额。[紧化流谱](flux/profile.md)另给对数矩条件 |
+| C36 | C11、C24 的首达、C25 的零方向 | [沿桥改变预测](schur/entrance.md)给真实前缀下的径向积分。独立地，[每桥一个断口](fock/break.md)给多变量稳定性 |
+| C37 | C28、[按预测偏差换测度](fock/line.md) | 自适应漏去一条方向以保持平衡，恢复该方向的任意等长时段须能辨明终局两种配置 |
 
 ## 极点尺度与双层压力
 
@@ -119,11 +126,16 @@
 | D27 | D23、[球面块换场](blocktilt/dose.md) | 给定振幅表，[任意支撑横轴](blocktilt/full.md)在正算子域内有确定的高斯极限。[同桥两块](blocktilt/cross.md)和[单轴](blocktilt/axis.md)允许两场任意相对速度，先格距再大场 |
 | D28 | D24、D25 | [补偿图剖面](largefield/profile.md)、[重合标签](duplicate/paired.md)、[第二层后预测](harmonic/predict.md)、[掩去一轴符号](harmonic/mask.md)给近极点的余核控制。另有[共同报告](harmonic/posterior.md) |
 | D29 | D28、[逐胞扣除](harmonic/cell.md) | 全部分量的双层压强公式可推到 $1-q\ge\tau^\omega$，某充分小的固定 $\omega>0$，$\tau=\sqrt{d_R}$。更窄窗口可用[双层符号簇](largefield/cluster.md) |
+| D30 | D28、D29 的小簇、[高阶极化](harmonic/aggregate.md) | [内部区间](harmonic/interior.md)给 $(1-q)/\tau\to\infty$ 的全部分量精确压强 |
+| D31 | D24、D30、[单层有号场](continuation/response/ising.md)、[两窗实场](duplicate/compact.md) | [低模熵界](onset/entropy.md)与[大簇小簇](duplicate/end.md)、[高模余迹](harmonic/terminal.md)在剩余宽度消去首次超额。**全部固定有限分量**的 $q=1$ 精确双层压力成立，无须先证标签密度平方尾 |
+| D32 | D31、[共同报告](harmonic/posterior.md) | [极点报告](onset/report.md)的整份归一密度依平方均值收敛。另有[竖边计数](largefield/flux.md)、[全部端点表](largefield/list.md)及[读一层振幅](largefield/observe.md) |
+| D33 | D31、[反正切正差商](onset/arctan.md) | [非主重叠尾](onset/tail.md)在主模系数绝对值小于一时给各阶导数，并有[非主模报告](onset/sobolev.md)的各阶梯度平方收敛 |
+| D34 | D30、D31 的方法、[多层补偿](harmonic/layer.md) | [连通层网络](harmonic/network.md)允许任意固定层数及逐边非负、双向保持主模的空间收缩 |
+| D35 | D23、D27、[给定占用](blocktilt/history.md) | [给定振幅的横轴](blocktilt/field.md)及[撤场方向](blocktilt/profile.md)允许任意磁谱和非零余张量，含单根符号 |
 
 ## 尚缺的蕴含
 
-* B8、B19、B22 到可积纪录。已得 $p>1$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
-* B6、C15、C21 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
-* C13 的非牛顿回归须同时满足 C20、C29、C30。任取一路给相反的有界性或消失估计，即可排除此分支，仍要处理牛顿回归。
-* D20、D25、D29 到全部分量的全耦合压力。总变差混合没有给出标签密度的平方尾，还缺 $1-q<\tau^\omega$ 的部分。
-* D10 到反驳 W。当前精确压力是 Wick 反设下的必要条件。最终只要任一路径得到 A3 的正上极限即可。
+* B8、B19、B22、B23 到可积纪录。已得 $p>1$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
+* B6、C15、C21、C34 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
+* C13 的非牛顿回归须同时满足 C20、C29、C30、C32、C33、C37。任取一路给相反的有界性或消失估计，即可排除此分支，仍要处理牛顿回归。
+* D31 至 D35 到反驳 W。全部分量的精确压力是 Wick 反设下在可积纪录上的必要条件。最终只要任一路径得到 A3 的正上极限即可。
