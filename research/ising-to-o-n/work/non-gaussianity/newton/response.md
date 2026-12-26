@@ -74,7 +74,7 @@ $$
                  \qquad(\epsilon>0),
        \quad}                                                       \tag{4}
 $$
-$p=\limsup_{h\to\infty}\log_h(h^3 b_h)$。可与[截断权的三次平衡 (2)](../continuation/crossing/tail.md#结论)逐尺度取较强者。例如 $g_R=R^{-1+o(1)}$、$p=3/2$、$b_R=R^{-3/2+o(1)}$ 时，(4) 给 $d_R\ge R^{-9/8-o(1)}$。
+$p=\limsup_{h\to\infty}\log_h(h^3 b_h)$。因为 $p\ge1$ 且 $b_R\lesssim g_R$，若只取 (4) 的两条数值下界，已有[同窗三腿 (1)](../bubble/probe.md#三条相同的场腿与一条任意远的探针)给 $d_R\gtrsim g_R$，更强。保留 (1) 的事后选窗与 (2) 的响应损失，还可给出[带号窗的相对放大](energy.md)及[先在邻域平均的版本](neighborhood.md)。
 
 ### 取内盒
 
