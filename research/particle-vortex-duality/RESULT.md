@@ -231,6 +231,8 @@
 | I86 | [有场开边增量与未归一短路质量](work/insertion/rejoin.md) | I85、H21、XY 普通桥增量及指定配对 | 临界 XY 非零全格距磁极限，完整无场内盒 $Q_N$，$w=W_{\lfloor N/8\rfloor}\le\epsilon_0a_s$、$1\le r\le s\le N/1000$。有场横向路在 $Q_r$ 内横跨至少 $r/2$ 且在 $Q_{2r}$ 内至多访问 $Ar/(D b_D)$ 个不同点的未归一质量至多 $C e^{CA}w^2 b_s/(a_s^2 b_r)$，$D$ 取指定小幂，无需端角曲率上界 |
 | I87 | [原格多点实偏置上盖](work/thermal/sieve.md)、[点位调整](work/thermal/shuttle.md)、[自由斜板的留端估计](work/thermal/funnel.md)与[分层构造](work/thermal/stack.md) | S11–S12、S31、I35、I73、I80、I83、M84–M85 | 同 S12。有界开凸多面体 $\Omega$，常流 $be$，各面单位磁腿保持共同正物理间距，经验密度趋于 $-be\cdot n$。取 $I(be)=ab-c_*a^3$，任意同时送格距倒数 $R$ 和尺度 $L$ 到无穷，再令实偏置的光滑宏观窗在 $L^3$ 趋于 $ae\,1_\Omega$，则体积归一对数读数趋于 $c_* a^3\lvert\Omega\rvert$。无需斜自由域旋转比较 |
 | I88 | [临界格距与体积同时取限的带荷大偏差](work/thermal/diagonal.md) | I87、I73、I80、I82–I83、S12、S15、G130–G131 | 同 S12。逐荷定标的有界整数中性点表在宏观紧集内满足面积增长，$L^{-2}\sum b_j\delta_{x_j/L}\to\rho$，按格距截断的最近点距满足 $\sum_j\log(1/d_j)=o(L^3)$。$R,L\to\infty$ 任意相对速度，未归一净流在弱、强缓增分布拓扑按 $L^3$ 有好大偏差，率为 $\operatorname{div}V=\rho$ 下的 $\kappa\int\lvert V\rvert^{3/2}$，允许同点多个标号。未认同规范侧的密度费用 |
+| I89 | [固定自由域内的真实流与边界磁荷](work/thermal/enclosure.md) | I87–I88、I73、I83、G130 | 同 I88，改用有界连通 Lipschitz 域 $L\Omega$ 的自由诱导图，所有标签离边界有共同正物理距离，宏观极限可全在边界。实增压由好率共轭给出，强弱缓增分布好率为 $\kappa\int_\Omega\lvert V\rvert^{3/2}$，约束为全空间延零后 $\operatorname{div}V=\rho$。未认定固定荷自由域磁核 |
+| I90 | [保留精确整数约束的增边和定向数内积](work/thermal/character.md)及[任意平坦三环面的三向绕数](work/thermal/cycle.md) | I88–I89、I35、I38、I73、I80、I87、G130 | 同 I88，周期矩阵 $N/(RL)\to B$ 可逆，指定三向精确整数绕数 $q$。若按切缝代表有 $L^{-2}(Bq-\sum b_j\widetilde y_j)\to h$，则带荷未归一好率为环面上 $\operatorname{div}U=\rho$、$\int U=h$ 下的 $\kappa\int\lvert U\rvert^{3/2}$。真空 $q/L^2\to w$ 时 $-L^{-3}\log\Pr(W=q)\to\kappa\lvert\det B\rvert^{-1/2}\lvert Bw\rvert^{3/2}$ |
 
 ## A 稀疏选列
 
@@ -298,6 +300,7 @@
 | H50 | [高频交换子的真空主项](work/shell/central.md)、[同号连续升荷](work/shell/run.md)及[相对零频排除](work/shell/frequency.md) | H44、H48–H49、S15、XY 真谐波与球面预测 | 同 H49。固定非零荷的重标球面平均在频率尺度 $N$ 的交换子扣真空值后，压到 $D\le C_0N$ 的范数趋零。固定 $q\ge3$、$l=L_q$，$N^{1-l}M_q$ 在相对频差至多 $s$ 的指定光滑截断下范数上极限为 $O(s^{l-3/2})$。宽 $o(N)$ 的同一能带内不留主项 |
 | H51 | [三荷以上截能跃迁的普适常数](work/shell/fock.md) | H50、H49、S15 | 同 H50，固定 $q\ge3$。球面平均在能量至多 $E$ 的荷 $m,m+q$ 两块间范数为 $\mathfrak c_l(E-L_{\lvert m\rvert})_+^{l-1}+o(E^{l-1})$，常数由两种玻色粒子的 Fock 空间确定。绝对误差对全部整数 $m$ 一致，限制空间旋转标量亦成立，未给剩余能量趋零时的相对误差 |
 | H52 | [两个高荷之间合并小荷的上界](work/shell/cap.md) | H44–H45、S24、球面同号正性及真磁预测 | 同 H44，固定整数 $q=2a+b\ge3$，$b=0,1$。每个 $\eta>0$ 都有 $f_{j,q}\le C_{q,\eta}(1+L_j)^{L_q-\beta_q+\eta}$，$j\ge q$，$\beta_q=2(aL_2+bL_1)/3>q/3$。只用二荷的径向能带型 |
+| H53 | [高荷球态在小角片上的真空逼近](work/shell/patch.md) | S30、XY 小接线严格幂及真磁预测 | 同 S30。单位球真磁芽上任取 $\lvert j\rvert\le J$ 各最低态的单位叠加 $v$。对 $x\in S^2$，按 $\lvert v\rvert^2$ 增权的磁律在 $B(x,s)$ 内距真空的全变差至多 $C\min(1,(\sqrt J s)^\alpha)$，某固定 $\alpha>0$。球内有时间宽度的测试只指同一球态增权 |
 
 ## M 质量与阈值
 
