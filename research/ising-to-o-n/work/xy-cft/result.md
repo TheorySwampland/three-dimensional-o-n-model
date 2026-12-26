@@ -679,3 +679,12 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X259 | [稀疏图上的端荷](pruning/current.md)可与任一份平移图外的全部净流渐近独立 | X234、[全对齐比较](../ising-ii/annulus/twist.md) | W、H 且 U 失效。对多份补图分别独立，未得同时独立 |
 | X260 | [多种宽度的同号窗](twoleg/reflection.md)可逐腿换位置。[局部加场的相对费用](twoleg/external.md)对总剂量只付多项式。[共同磁腿的夹角](aperture/angle.md)使一枚改宽的归一反射内积至少为一荷单位之比乘常数 | X162、X233、X240 的窗比较、[折点内积](operator/corner.md) | 磁窗比较用 W。仍须在多处方向变化时保留总配对 |
 | X261 | [短时余图的多尺度磁矩](hitting/chain.md)允许路后选择中心，给[实际场路的小盒时间最大值](hitting/maximum.md)相对于弱根撤场响应的 $K^{-(3-D_2)+\epsilon}$ 上界，低于 $u$ 的归一时间一阶积分至多 $C_\epsilon u^{1-\epsilon}$ 乘同一响应 | X197–198、X240、[时间标记](wire/loss.md) | W、H。后两式先固定倍率 $K$ 或阈值 $u$ 再送格距。未在命中时排除零时间原子 |
+
+## 实角删边和白表上的单纯差分
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X262 | [真外角的连续增边得分](density/score.md)在局部预算有界时给逆密度 $1+\epsilon$ 阶矩。预算中可用 $b_l$ 乘每个半径 $l$ 盒的总增量。[单轴的能量差](density/clean.md)允许逐片改用中性单位 | X231、[单轴记录](risk/uncolored.md)、[二荷单位](endpoint/coincidence.md) | H。使用 $b_l$ 时另需 W。中性单位只比同一图上的全正和自由能量 |
+| X263 | [有限张平面删弱](density/plane.md)时可共用一个随机纵场作环检验。[整面同步增边](density/integral.md)时每片的能量差预算积分一致有界 | X118、X262、[薄层](smoothing/strip.md)、[回避](smoothing/linking.md) | W、U。尚缺将各片的上确界移到积分内，或直接控制失败计数的加权积分 |
+| X264 | [高水平局部化](clock/local.md)只用多项式半径内的白表。[按孔分组消去一层](sampling/erase.md)在真实二阶空间收费，[双弱振幅](sampling/weak.md)来自两次增读 | X169、X232、[局部核](isolation/visit.md)、[方向矩](isolation/pilot.md) | 局部核与收缩同伦为有限表。白表应用用 W、U，跨层仍有内孔和保环条件 |
+| X265 | [单纯差分](sampling/simplex.md)在同真场的四份和五份符号表上计算。交错函数的隐藏均方上界 $1/4$ 若有多项式余量，即得 C。[互异行的同伦](sampling/row.md)在扩充的表上双向比较立方差分与单纯差分 | [每格一位](hodge/bit.md)、[分离迹判据](separated/sensor-ward.md) | W、H、(P)。商空间的谱隙未证，扩表同伦本身只需给定隐变量后的积律 |
