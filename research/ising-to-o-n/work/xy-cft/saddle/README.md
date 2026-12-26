@@ -1,0 +1,7 @@
+# 正源的分隔面补偿
+
+有限零场自由铁磁 XY。研究推导待复核。[Ising 的二次响应](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/IsingI/Harnack/Point.lean#L15)要求在分隔面上找确定非负源支付两侧的交叉二点。[给定振幅的符号补偿](../../walsh/finite/separator.md)把最优化留在期望内，直接换序仍缺估计。[任意混号背景比较](../../ising-ii/background.md)及[逐条跨割增边的方向](../../large-charge/positivefailure.md)有反例。
+
+* [二元铅笔](../../large-charge/obstacleloss.md#条件均值随半径的变化) → [去掉一枚径向因子](branch.md#去掉一枚径向因子) → [分量各自秩一](branch.md)。只约束一侧的每个有源分量，另一侧任意。给出一份非负表同时夹住全部外端二点，常数为一和二，从而得到正二次响应的原常数。允许割秩无界和所有分量共用出口。
+
+实心立方格上的一般分隔面仍未解决。这一估计还没有给出临界磁场的全格距收敛或共形性。
