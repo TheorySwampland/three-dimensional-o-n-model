@@ -8,7 +8,8 @@
 * [变长删除](variable.md)得全半径 $Y_T\ge\exp(c(\log T)^{1/3})$。主要输入为[多偶极误差](size.md)、[管道占据](length.md)、[定量跨段](../axis/tally.md)及[有序稀疏叶](../leaf.md)。[窄窗外推](../drift/root.md)已将指数提高到 $1/2$，还缺正的上增长幂。
 * [两路次序](radial.md)及[端点位置和](position.md)在稀疏叶上消去全局排列费用。[真时间标记](clock.md)和[局部选标](mouth.md)给标记费用的分拆。
 * [定向荷比](ratio.md)、[两侧四腿](signal.md)及[真实偶极](local.md)保留原格端点的荷比。[径向偶极](tower.md)通过[去掉外层](crossing.md)及[切口比较](factor.md)得到两向传递因子。
-* [穿层四腿](span.md)和[重合端](active.md)导出[径向任意阶荷表](source.md)。常数仅按插入数指数增长，要求偶极层及异号点分离，仍须处理真交点处的标记数和占据权。
+* [穿层四腿](span.md)和[重合端](active.md)导出[径向任意阶荷表](source.md)。[固定密度](density.md)允许同壳多枚，[有效荷比](effective.md)给[任意半径](general.md)，[局部费用](price.md)进一步允许[任意重合型](unrestricted.md)。
+* [延拓真二荷纪录](chain.md)与[较短辅助端](strong.md)导出[任意阶强倾斜估计](cost.md)。外层自由根已得严格负幂。仍须处理真实选标、各平衡壳的二荷质量及不平衡次序。
 * [两侧裂腿](envelope.md)、[四荷生成树](forest.md)和[各标记完整增益](long.md)给[单侧删除的历史乘积](gap.md)。先前[任意间距有限盒](cluster.md)已由[稀疏二访](../drift/short.md)闭合。[真相遇点双侧总停留](residence.md)和[第三真切口](thirdcut.md)给有历史增长的区间上另一条直接推导。
 * [三次幂比较](critical.md)、[稀疏窗](thin.md)、[独立质量](resolvent.md)及[正分解](subtract.md)只需 $X$ 有严格超三半的全部过去界。结合[同组接触的消除](../recurrent/chain.md)，高斯聚点仍满足[四阶亏损的尺度放大](spread.md)。
 
