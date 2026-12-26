@@ -45,7 +45,7 @@ $$
 $$
 于是
 $$
-     \lim_{\delta\downarrow0}\limsup_R\ 
+     \lim_{\delta\downarrow0}\limsup_R
            \sup_{|y|\le\delta}
                 \mathbb E_{\Lambda_{m;0}}|g_I(x)-1|=0 .
                                                                     \tag{5}
