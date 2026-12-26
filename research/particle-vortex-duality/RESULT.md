@@ -905,6 +905,8 @@
 | D95 | [有质量行列式的远距交叉项](work/diagonal/dipole.md)、[磁树扩散和远端 Hessian](work/diagonal/lapse.md)及[移动端距的刚度](work/diagonal/matched.md) | D79–D81、D85、D88–D89、D91–D93 | 同 D91，$\mu=\sqrt{2\sigma}\to0$、$\sigma\ge\eta g^2$，$\eta>0$ 固定。中性整数表总变差有界，最小端距 $R$ 只需 $\mu R\to\infty$。扣去逐点裸平台后，负对数配分比为 $(cw)^{-1}\sum_{i<j}d_i d_jG(x_i-x_j)+o((\mu R)^{-1})$，$1-w\sim g^2/(24\pi\mu)$ |
 | D96 | [任意大整数荷的行列式误差](work/diagonal/magnitude.md)及[实倾斜下的磁通涨落](work/diagonal/spread.md) | D93、D89、D91、D95、D79、D86、G8、G21、G24–G25、G59 | 同 D93，允许中性荷量及点数随层任意增长，$B$ 为实无散平方可和背景，$u=v_q+B$。提出确定平方项后 $-\log H_m(q;B)$ 距自由行列式对数至多 $Cg^\delta K(u)^{3/2}$，$K$ 为弱 $\ell^{3/2}$ 准范数。按真实均值中心化的磁通协方差除以 $c$ 后距横向投影的算子范数至多 $Cg^{3/4}$，有界二范数窗的母函数趋于相应高斯值 |
 | D97 | [宏观整数荷与有质量磁背景](work/diagonal/giant.md)及[局部磁代价和一次响应](work/diagonal/massfield.md) | D96、U2、U5、L45、D9、G24 | D96 中 $\mu,g\to0$、$\mu\ge c_0g$，站势 $\mu^2V_{\rm lat}/2$ 的有界正轮廓有共同正下界且局部 $L^1$ 收敛。各层先热力学，固定有限个中性点荷按 $L^2$ 放大，位置在 $L/\mu$ 尺度互离。扣逐点 $\Delta_n\log(1/\mu)+b[n]$ 后体积归一费用趋于有质量回路积分 $\Psi(H)$。实倾斜一次响应趋于 $-\partial_F\Psi(H)$，中心涨落乘 $\sqrt{cL^3/\mu}$ 趋横向高斯 |
+| D98 | [面积阶荷表的常场与源差](work/diagonal/cloudline.md)及[真实宏观热磁响应](work/diagonal/macroheat.md) | D96–D97、D94、D9、L72、L42、L2、L44、U5 | 同 D97，改用任意有限中性整数表，总绝对荷 $O(L^2)$，按面积归一后在 $L/\mu$ 尺度局部弱趋于 $\alpha$，允许质量逃逸。记 $U$ 为其 Coulomb 场。同一表改变紧支无散磁源和正质量轮廓，扣精确 Maxwell 平方后，体积归一对数矩趋于 $\mathcal P(V,U+H)=V^{3/2}/(6\pi)-\mathcal L_V(U+H)$ 的差的积分，保留实内部一次响应。未给单份配分的逐点定标 |
+| D99 | [复标量平移与热场正增量](work/diagonal/seed.md)及[宏观热磁联合好率](work/diagonal/steam.md) | D98、D93、D96、L2 | 同 D98，另设 $V$ 连续且格上轮廓局部一致收敛。$T_L$ 与 $R_L=\sqrt{c/\mu}\,D_L$ 在速度 $L^3$ 有强弱闭集上界，率为无散磁场的二次费用加局部热共轭，非负奇异热增量另付 $\tfrac12\int V\,d\xi_s$。若超过零质量热均值的正增量及奇异部分支在每个邻域内 $\lvert U+H\rvert$ 本性下确界为零处，则同率下界成立。特别 $\alpha=0,H=0$ 时有完整好大偏差 |
 
 ## L 格点对偶
 
