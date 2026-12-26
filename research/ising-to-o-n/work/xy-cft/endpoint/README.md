@@ -4,6 +4,7 @@
 
 ## 主结论与短路线
 
+* [任意长区间的普通桥首越](band.md)将[多层倾斜](../../non-gaussianity/recurrence/repeat.md)接到自选入步换端。若磁盒和无一致超一次历史，则在左端有历史纪录的长区间上，同一条实走普通桥的多数高度附近，所有合格入步的局部行和相对远场都按区间倍率的严格负幂衰减。尚缺反向比较。
 * [非零全格距极限](strict.md)给 $1/2<\Delta<3/4$，且全部二次及以上同号点裂消失。一般的[复返场](../kelvin/orbit.md)无需格点的全历史幂界。无条件的[真二荷严格幂降](../drift/power.md)还给 $\limsup\log_R X_R>3/2$。
 * [同号平方](square.md)、[远腿](leg.md)、[两腿转移](pair.md)、[有限次数](degree.md)之后，用[最高荷](../kelvin/top.md)及[平均降阶](../kelvin/descent.md)。互补正端的[转移公式](transfer.md)可用[每组抽一枚环](sample.md)证明。其余只需[实色删路的有限图界](finite.md)、[一块小剂量](../kelvin/dose.md)、[开迹的一阶余量](perturb.md)和[零配对](../kelvin/one.md)。
 * 排除三半时，[两枚宏观远腿](ordinary.md)调用既有普通桥二阶矩。[双端证明](fusion.md)另保留一个真二荷。关于典型场见[单侧频率](frequency.md)和[返回半径](recurrent.md)。
