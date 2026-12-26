@@ -477,6 +477,8 @@
 | M151 | [缓变正场的两类磁窗及净流](work/guard/dew.md) | M147、M136、M131、XY 纵场响应和磁窗估计 | 临界自由 XY 标准柱界，背景 $u=hb(x/L)$，$b$ 为有正上下界的 Lipschitz 剖面。$L\rho(h)\to\infty$、$a=o(\rho(h))$、$d=o(h)$，实净流偏置 $aF$ 和两类中心磁窗 $df,dg$ 的联合对数矩主项为 $\tfrac12 L^3\int[a^2\rho(u)\lvert F\rvert^2+d^2(M'(u)f^2+\chi(u)g^2)]$，误差 $o(L^3(a^2\rho(h)+d^2\chi(h)))$。白噪声定标下沿强度剖面聚点三者独立 |
 | M152 | [近距中性涡旋与有限部分](work/guard/dipole.md) | M145、M130、M147、M135、M131、XY 纵场及角相位比较 | 临界自由 XY 齐次正场，先送时间和横截面到无穷，再变场强和点位。一对间距 $r$ 的相反单位绕数每步真实角代价满足 $\mathcal D_h/(hM(h)r^2)=\tfrac{\pi}{2} E\log_+(\lvert Y\rvert/r)+O(1)$，$Y$ 服从按磁化率归一的横色位移投影律。此式无需柱界 |
 | M153 | [高频流协方差的场差](work/guard/ultraviolet.md)、[整张格面的二次型](work/guard/sheet.md)及[平行涡旋线的零场自能](work/guard/self.md) | M146–M147、M152、M131、M135、XY 平滑流谱及纵向 Ward | 临界自由 XY 标准柱界，$0\le h\le C_*H_s$。含接触的流协方差乘子场差半正定且至多 $Cs^{-1}(1+s\lvert k\rvert)^{-\eta}I$，某 $\eta>0$。对满足面积与边缘增长的格面表沿共同聚点有有限方差差。固定根数中性整数平行涡旋的每步角代价等于未抹宽流方差每步之半扣同一零场项，误差 $O(1/s)$ 对中心一致 |
+| M154 | [两流交换子与弹性解析半径](work/mass/analytic-charge.md)及[大整数荷的简单壳余隙](work/mass/large-charge.md) | R83、L124、M137、L123、M63、M64、R76、R78、L96、G122、M76 | 在指定局域、能带和反射输入下，带荷最低标量壳及中性流有相对隙 $\gamma$，实动量片上壳核光滑且对角归一，则弹性因子在 $\lvert s\rvert<c\gamma^2$ 解析。单极检出的简单壳 $m=m_b$，取 $\gamma=\min(1/4,\ell/m)$，有 $\lvert b\rvert\sqrt m/c_e\le C\gamma^{-1}\log(2/\gamma)$。固定有隙处方大荷绝对余隙 $\ell=O(\lvert b\rvert^{-1/2}\log(2+\lvert b\rvert))$ |
+| M155 | [简并标量壳的弹性估计](work/mass/multiplet-charge.md)及[只检验最轻的非零荷](work/mass/clock-charge.md#只在最轻的非零荷附近检验) | M154、M150、R83–R84、R77–R78 | 有限重同反射型标量底壳及所列矩阵弹性输入下，M154 的荷界与重数无关。加共同相对隙、R84 其余条件和逐模型壳内聚簇仍有 M150 的删有限集阈值界。另在 M150 的实际谱及长度条件下，若 $d_i=\inf_{b\ne0}m_b(t_i)>0$，只对质量为 $(1+o(1))d_i$ 的壳给一致锥定位输入，即得 $R_i d_i,R_i m_1(t_i)\to\mu$，不要求荷一本身孤立 |
 
 ## T 温度形变
 
