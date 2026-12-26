@@ -138,6 +138,13 @@
 | T14 | [积分热对归纳](work/thermal/block.md)与[全部流接触](work/thermal/blend.md) | H1–H2、T10、T12 | 柱曲率与磁尺度条件下，允许热尺度上指数严格小于二，推广紧支和整空间热响应 |
 | R12 | [双锥实现旋转的真空代价](work/radial/collar.md) | 磁共形输入 M，构造上界另用 I9 或 I12–I13 | 下界只需 M。柱条件或复返下上下同阶，未假设磁应力 |
 | R13 | [磁对 Casimir 的零投影](work/radial/casimir.md)和[质量乘子](work/radial/weight.md) | R1 的磁模板、I9 或 I13、R10 谱法 | 另需投影后的内外荷关系，根 Casimir 指数矩是未证的充分条件 |
+| G14 | [粗标签变分](work/gauge/label.md)、[二阶修正](work/gauge/self.md)、[两条传播线](work/gauge/dispersion.md)、[低能谱](work/gauge/density.md)及[同族截短](work/gauge/restriction.md) | G9、G12、D4、末层谱估计 | 同一族的弱耦合列，$(M-1)^2 d\rho/e^2$ 在有限质量区间的极限及阈下误差。原谱未缩放时的粒子问题另计 |
+| G15 | [Cartesian 变换](work/gauge/cartesian.md)与[全动量首项](work/gauge/stieltjes.md) | G14、D12、G12 | 用实测二次系数定标，$e\to0$ 一致控制 Stieltjes 余项 |
+| D13 | [物理质量平方改变的稳定区间](work/diagonal/stability.md) | D9、D12、G2 | 另选中心反项的末层提取系数为零。$|t|\le c e^2/\delta_0$，仍在有隙窗内 |
+| D14 | [压力二次差](work/diagonal/pressure.md)、[分离估计](work/diagonal/separated.md)与[质量导数的连续标量](work/diagonal/response.md) | D13、D5–D6、反射棋盘估计 | 同列质量族的密度与磁通混合矩，非零二次涨落。仅由零动量还不能排除纯接触 |
+| L16 | [长波的裸总磁通及外荷](work/lattice/infrared.md)与[移动的长短距离窗口](work/lattice/overlap.md) | L12 或 L14–L15、G2、P3，移动短距另用 D12 | 改面权，$\log R\ll 5^N\ll R$ 时同列裸流读数直接给 XY。固定原电荷而规范物理长度趋无穷 |
+| L17 | [单面局部观测与接触项](work/lattice/local.md) | L5、L15，单谐波另用 D10 | 改面权，紧链角与模长单独不承载该单极 Ward |
+| L18 | [仅用分离外荷二四点的单极障碍](work/lattice/shell.md) | G1 的高斯支配与原格反射、L2 | 原 Maxwell 固定物理电荷，正距二四点至多多项式增长。容许文中非负局部整饰和收缩荷云 |
 
 ## 交接
 
