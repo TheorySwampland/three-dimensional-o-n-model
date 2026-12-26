@@ -4,9 +4,11 @@
 
 固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**全格距唯一性、无条件共形和无条件应力构造仍待证明。**
 
-**无条件的原格估计。** 由[有号源最佳分区](kelvin/bond.md)、[有孔图浅层表](axis/hole.md)和[外壳界](axis/mask.md)，对普通二点盒和的[倒数求和](growth.md)得到全部半径 $X_R\gtrsim R^{3/2+\tau}$，某个 $\tau>0$。[逐点严格下界](axis/strict.md)还给 $G(x)\gtrsim(1+|x|)^{-3/2+\delta}$，$\delta>0$。关键输入是[真二荷幂降](drift/power.md)和[全方向三点](drift/cone.md)。[超一次的全历史](virial/record.md)已能与非高斯、原格单层磁迹同时选取。三半以上仍须[同列选择](slope.md)，已有[高斯聚点处的亏损尺度比较](recurrent/chain.md)。若二荷和 $Y_R=R^{o(1)}$，则[交点数](drift/many.md)迫使 $Y_R/\log^2 R\to\infty$，还缺[段数增长时的估计](leaf.md)。另见[全反射空间的低能谱锥](modular/vector.md)。
+**无条件的原格估计。** 由[有号源最佳分区](kelvin/bond.md)、[有孔图浅层表](axis/hole.md)和[外壳界](axis/mask.md)，对普通二点盒和的[倒数求和](growth.md)得到全部半径 $X_R\gtrsim R^{3/2+\tau}$，某个 $\tau>0$。[逐点严格下界](axis/strict.md)还给 $G(x)\gtrsim(1+|x|)^{-3/2+\delta}$，$\delta>0$。关键输入是[真二荷幂降](drift/power.md)和[全方向三点](drift/cone.md)。[超一次的全历史](virial/record.md)已能与非高斯、原格单层磁迹同时选取。三半以上仍须[同列选择](slope.md)，已有[高斯聚点处的亏损尺度比较](recurrent/chain.md)。[相遇时序选段](leaf.md)和[变长标记](virial/variable.md)已使[二荷和](drift/root.md)在所有大半径满足 $Y_R\ge\exp(c\sqrt{\log R})$，仍缺正上幂。另见[全反射空间的低能谱锥](modular/vector.md)。
 
 ## 先取条件共形场
+
+由[二进环倒序相对熵](arrow.md)次线性可取非高斯共形子列，不预设指数。另见[两层正耦合的一阶响应](coboundary/coupling.md)，可同时问全列。
 
 [两项平均四点检验](coboundary/filter.md)可从一份二进前缀极限同时取出非高斯共形子列和非零格点应力。只用近正四面体的一向换边与三个相邻倍率的剪切读数，不先定维数。两项格点检验尚缺。
 
@@ -28,4 +30,4 @@
 
 * [柱曲率](charge/README.md)、[周期热迹](winding/read.md)、[条带及圆盘熵](entropy/README.md)尚待实际界。已有[柱曲率次线性幂界](intersect/stiff.md)与[低能带磁窗界](charge/band.md)，另有[真平面单位速度](action/unit.md)。[真实局部酉群](modular/flow.md)、[带压强代价的正能量](modular/clip.md)和[逐边熵](action/edge.md)不需一致热迹界。在热迹条件下有[横向核性](action/rank.md)、[局部时间平移](energy/flow.md)和[两份正能量](energy/split.md)。
 * [匹配单环](smoothing/mask.md)可压到固定门槛。[白噪声报告的体积熵](concentration/dyadic.md)在严格维数的伸缩极限中已无需柱曲率。另见[逐点删减的非负能量](risk/energy.md)、[符号表的正负矩](channel/erasure.md)及[等概率事件](shell.md)。[交替分色的负相关](risk/opposition.md)限制了直接迁移 Ising 正关联的范围。
-* 磁场共形且四磁腿读数 $B>0$ 时，[六对面对角自旋](stress/diagonal.md)给 $C_T=9\Delta^2/(64\pi^2B)$，允许格步半径增长。此时各荷谱底都由[唯一](surface/simple.md)的[标量初级态](surface/atom.md)实现。另有 $B_J>0$ 即得[每荷严格凸及余谱隙](surface/curvature.md)。另见[径向谱计数](screen/trace.md)和[真实局部角的整带估计](charge/chiral.md)。见[应力索引](stress/README.md)、[固定格步的两项检验](stress/trim.md)与[小洞删边](stress/hole.md)。
+* 磁场共形且四磁腿读数 $B>0$ 时，[六对面对角自旋](stress/diagonal.md)给 $C_T=9\Delta^2/(64\pi^2B)$，允许格步半径增长。此时各荷谱底都由[唯一](surface/simple.md)的[标量初级态](surface/atom.md)实现。同一条件已给[每荷严格凸及余谱隙](surface/single.md)。标准柱曲率下，[单镜到六面](screen/crossbox.md)使固定一圈只须再验[反射取等](stress/gate.md)。另见[径向谱计数](screen/trace.md)和[真实局部角的整带估计](charge/chiral.md)。见[应力索引](stress/README.md)、[固定格步的两项检验](stress/trim.md)与[小洞删边](stress/hole.md)。
