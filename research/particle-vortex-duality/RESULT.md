@@ -1386,6 +1386,9 @@
 | U85 | [对数距离的唯一极小圆盘](work/dilution/disk.md)与[谱边的能量和横动量](work/dilution/threshold.md) | U79、U74、U62、U65、U71 | 同 U79，双份极小流有相同抛物圆盘密度及 $u=z\rho/2$，$M(D)-hD\sim\sqrt{8ha/(9\pi)}\Lambda(D)$。一般 $h>0$ 且 $M(T)-hT\sim Kd_T$，$d_T\to\infty$ 正则变化指数 $0\le\gamma<1$。连续荷 $k$ 点距 $D=T\sqrt k$，先送 $k$ 后送 $T$，$s=k^{3/2}d_T$。能量 $D(E-kh)/s$ 和横动量 $\sqrt{T/d_T}\,P/k$ 的速度 $s$ 好率为 $I(y-\lvert q\rvert^2/(2h))+\lvert q\rvert^2/(2h)$，$I(x)=x+\sup_{r>0}\{K(r^\gamma-1)-rx\}$ |
 | U86 | [两相端团横向尺度匹配](work/dilution/pairing.md) | U35、I82–I83、I98、G131、U39、U74、U79、U85、U72、U52 | 升温 XY 取可见宽板等号和实际磁流输入，GG 取正平台。两端单位腿有物理间距和面积增长，极限端团总量 $\pm1$、各自共同紧支及一致面积增长，GG 亦可用两枚真单极。先取内极限再送距离倍率。校准单位后 $h_*=\mu$ 且两侧 $F(s)=A(se_1)-hs$ 在零处渐近相等，任一侧满足 U74 或 U79 即有同一横向好率及光滑紧支实窗压强，未定实际参数映射 |
 | U87 | [柱内平均流判据](work/dilution/aperture.md)、[横向宽度的支撑线选取](work/dilution/record.md)及[去掉距离费用上界](work/dilution/release.md) | U86 的固定距离实验、U74、U39、U72、U62 | 任取 U86 一侧，$h>0$，不预设非线性余项。固定 $1<p<2,a>0$，横向按 $D^{1/p}$ 缩放。$F(s)\sim a s^p$ 当且仅当在任一指定内轴段的小柱内，所有横向旋转不变的光滑紧支测试读到的实际轴向平均流趋于 U74 的极小截面。先送内极限，距离 $D$ 只取正整数亦可。不需另给配分比上界、横向分量或方差 |
+| U88 | [同团多实验的整表乘子抵消](work/localcost/balance.md) | U43、U47–U48、U44、U4–U5 | 固定 $T$，有限组中性格表实验，每类团逐格照抄，可取格等距和反号，宏观团间距有正下界。每团按 $TL$ 缩放、荷除以 $L^2$ 后总变差有界并弱趋于给定模板，各类不计正负的出现次数按 $c_a$ 加权为零。$N,L\to\infty$ 任意联动，整表乘子组合除以 $L^3$ 趋于 $P_2/(2CT)+\lambda P_{3/2}$，不要求团内 Dini 条件 |
+| U89 | [源外能量](work/localcost/exterior.md)、[局部同荷的能量差](work/localcost/interior.md)和[临界测度荷团的相互作用](work/localcost/interaction.md) | U88、U58、U43、U78、S32、U60 | U88 的次数条件用于互离紧支有限带号测度团。临界三半次最小能量的组合给出有限相互作用数 $\mathfrak D$，与共同磨光及参考实验选择无关，有共同总变差界和固定分离余量时对模板弱星收敛连续。可有无穷的单团自能。GG 另假设小源三次律时，重标密度的同一组合亦趋于 $\mathfrak D$ |
+| U90 | [任意带号荷团的真实配分比](work/localcost/ratio.md) | U88–U89、U64、P20、U60、U47、U19、P27、S32、P23、S12、S34、U61、U73、U78 | 原 GG 取小源三次律，U88 的实际表先送 $N,L$ 再送 $T$，只需逐次弱星极限。裸配分的 $\sum_a c_a\log z_N(q_a)/L^3\to-\mathfrak D$，指定实验的归一磁通律乘该配分组合后好率为相对费用加 $\mathfrak D$。S12 同 $c_*$ 的 XY 先固定有限点模板后逼近，或最后撤去单位阵列磨光，亦得同一公式。未及任意增长荷的单次 XY 极限 |
 
 ## 交接
 
