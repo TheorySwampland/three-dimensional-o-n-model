@@ -10,5 +10,6 @@
 | N4 | N1、[逐点停报](../onset/clock.md) | [定位](locate.md)在 $2\le\rho<3$ 给外臂表与起点对切口的预测。结合 N3 得[两种涂色](sector.md)的可辨性比较。另有[按真起点筛选](selection.md)，以接受率乘条件磁相关度量任何事后保留的切口 |
 | N5 | [逐点停报](../onset/clock.md)、[弱窗三次比较](../returnpath/cube.md) | [同一张末图](terminal.md)给 $v\gtrsim u^2\Lambda^2$，$\Lambda$ 为两份起点律的重叠。[强型估计](transport.md)保留多步起点移动。[留侧比较](patch.md)用[余图点对](../onset/pixel.md)给未动侧的共同均匀下界 |
 | N6 | [上指数路线](cap.md)、[平坦尺度](edge.md)、[去重迹下界](trace.md)、[合并上界](../returnpath/midpoint.md) | [磁上指数二](limit.md)时 $p=\limsup\log_R(R^3 b_R)\ge15/11$。较早的次数改进与一般 $x$ 的结果见总表 B10、B15、B22 起的条目 |
+| N7 | N1、N4 的逐项平方、[可变阶数](../continuation/alternative.md) | [截去大矩阵元](truncation.md)在 $2\le\rho<12/5$ 给 $b_s/g_s^2\gtrsim Y^{6/\rho-2}[1+\log(2+Y/u)]^{-C}$，其中 $Y=b_r/g_r^2$ |
 
 N4 要越过指数二，仍缺可保留固定正比例且条件磁相关达到 $\sqrt u$ 量级的筛选。N5 的留侧比较还须覆盖实际弱桥的足够质量。N6 尚不能给出 $p>3/2$ 所需的可积纪录。
