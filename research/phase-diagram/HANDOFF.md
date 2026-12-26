@@ -27,7 +27,7 @@ $$
 
 ## 固定分量数的阈值与重入
 
-[邻温真实同号响应](work/fieldpower/thermal.md)在所有分量数由临界二荷比控制。关键是[两次插入同一枚鬼点](work/fieldpower/outer.md)再按平移换到弱腿的一访。二至四分量还可接入真实温度的倒数比较。高分量暂时只有[固定原表的弱侧](work/percolation/envelope.md)和[指数质量](work/percolation/time.md)可直接使用。下一步宜保留一访的符号，把热导数的近场响应和远场漂移分开。
+[邻温真实同号响应](work/fieldpower/thermal.md)在所有分量数由临界二荷比控制。关键是[两次插入同一枚鬼点](work/fieldpower/outer.md)再按平移换到弱腿的一访。二至四分量还可接入真实温度的倒数比较。全分量有[真实倒数的 $11/6$ 次幂界](work/pressure/envelope.md)。$N\ge3$ 的[邻温传递](work/fieldpower/reach.md)和[可变观测盒](work/pressure/modulus.md)能直接读临界二荷及普通盒平均。高分量的一次温差界目前仍用[固定原表的弱侧](work/percolation/envelope.md)，另有[指数质量](work/percolation/time.md)。下一步宜保留一访的符号，把热导数的近场响应和远场漂移分开。
 
 [两臂预测 (2)](work/response/partition.md)已将阈值差的检验缩到 $\beta_*$ 右侧 $O(h^{2/33})$，可在各尺度选择任意有利的稀疏读点次序。余项用完整时间臂的相对熵控制。试在一组相隔 $c r^{3/8}$ 的点上估计零场条件预测随真实有场输入的变化。若用[反向读取](work/response/predict.md#只需求有限零场条带的规则)，则只须计算有限条带。
 
