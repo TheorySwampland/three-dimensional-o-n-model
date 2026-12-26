@@ -15,7 +15,7 @@ $$
 $$
 其中 $c,\gamma>0$。上幂见[一步的普通盒和](screening/step.md)，二荷见[任意区间的首次入口](aperture/interval.md)。[三尺度时间](twoleg/time.md)和[此前的最大值](twoleg/complete.md)给单根一致上界的另一证明。由此排除全部高斯聚点，得到[柱曲率 H 和自由环 U](operator/uniform.md)、[周期压强余项 $\Pi_n\asymp1$](cofinal/charge.md)。这些推导不假定已有伸缩协变极限。
 
-**同一列的磁场。** 上述历史保证普通二点局部强 $L^2$ 紧性，可用[联合重构](companion.md)和[内在二荷](drift/intrinsic.md)的历史条件。[齐次正场的局部限律及压强](operator/field.md)由同一份零场磁律决定。尚未证明所有磁聚点相同。
+**每份磁聚点上的共同结论。** 给定任意一条磁场收敛列，可用[联合重构](companion.md)和[内在二荷](drift/intrinsic.md)的历史条件。[正场局部限律及压强](operator/field.md)由同一份零场磁律决定。[单盒磁恢复 (P)](aperture/cube.md)、[多盒强投影及开区 Markov 分隔](aperture/local.md)均无需 W。对两只充分远的真盒，[二阶预测](multiplication/uniform.md)还可用不依赖格距的有限秩逼近。极限之间的识别仍待证明。
 
 **从 W 接到应力。** 给定 W，[小盒命中](twoleg/grid.md)与[柱纪录排除](comparison/entry.md)给出[标准柱曲率界 H](../os/vector/twist.md)，再推得正场检验 U，进而有[单盒磁恢复 (P)](tilt/iterate.md)、[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。此时共形只缺一枚迹二点为零。若成立，自动有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
 

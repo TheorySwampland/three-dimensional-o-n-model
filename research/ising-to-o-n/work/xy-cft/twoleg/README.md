@@ -1,6 +1,8 @@
 # 同号磁团的两枚额外正腿
 
-三维最近邻零场自由 XY，$\beta_\chi$。W 指[非零全格距磁极限](../normalization.md)，H 指[标准柱曲率上界](../../os/vector/twist.md)。以下推导待复核。目标是从 W、H 推出[普通桥命中常数](../wire/hard.md) $\Lambda_L$ 一致有界。该结论与[固定剂量正场检验](../screening/single.md#单根条件)等价。
+三维最近邻零场自由 XY，$\beta_\chi$。W 指[非零全格距磁极限](../normalization.md)，H 指[标准柱曲率上界](../../os/vector/twist.md)。以下推导待复核。最初目标是从 W、H 推出[普通桥命中常数](../wire/hard.md) $\Lambda_L$ 一致有界。该结论与[固定剂量正场检验](../screening/single.md#单根条件)等价。
+
+**[平稳光滑精度表的指数分隔](stationary.md)不要求 W。** 用 $X_R$ 为全格点积盒和，可用同一份平稳光滑计划 $1\le b\le1+\epsilon$，在宽度 $\asymp MR$ 的中带给点精度 $b(i/R)/X_R$ 的独立白表，另给固定个轴向长方体并上的全部真角。内外端条件互信息至多 $Ce^{-cM}$，$R\ge R_0$、$M\ge2$，含计划平均。[穿带真角的极限传递](stationary.md#传到每个磁场聚点)给每个磁场聚点上相应的结论。另有[原格正场分隔](annulus.md)，所用计划完全确定。
 
 **[全部尺度的单根命中](complete.md)不要求 W、H。** 测试盒为 $Q_s$，$Q_{Ls}$ 完整无场，根 $x$ 在外，$F$ 为 $Q_{3s}$ 上均匀概率。令 $u_s=X_s/s^3$ 为全格自由零场点积盒和除以 $s^3$。若实际磁化在 $Q_{3s}$ 至多 $f\le C_*\sqrt{u_s}$，则真实到场路命中 $Q_s$ 的质量至多 $C f G(x,F)/u_s$。$G$ 是本图的零场点积。另有全尺度普通磁化率超一次增长。该推导待复核。
 
@@ -46,6 +48,10 @@ $N_0=1$。$\lambda_j$ 是[内外硬端的最优一致幂](../smoothing/ladder.md
 | T21 | [弱磁区里的真实场路](field.md)。在二荷近纪录 $t$ 上，只要求局部磁化 $\le f\ll\sqrt{g_t}$。由场路上矩及插值得实际时间的上界。任意弱根可删去一组确定的小例外集 | [两条实际腿的中间端换位](../amplitude/face.md)、[两次切口](../amplitude/layer.md)、[辅助偶极交换](../../large-charge/onefar.md)、[合格壳](../../embedding/association/residence-power.md)。不依赖 W |
 | T22 | [三尺度的单根时间比较](time.md)。$s>t>r$ 的超一次历史、$K=s/t$ 足够大、$r\le sK^{-B}$、$q_r\lesssim q_t$ 给出 $A_L(s)\le\max\{K^{D_0}, K^{-1/30}A_L(t)\}$ | T17–18 的网格及 Gram 估计、T20–21、[两弱端一访](../column/pair.md)。不依赖 W |
 | T23 | [全部尺度的单根命中](complete.md)。$A_L(s)$ 一致有界，且 $X_t/X_s\lesssim (t/s)^{1+\delta}$ 于 $1\le t\le s$ | T22、[普通增长历史](../column/ordinary.md)、[短段首越增量](../aperture/height.md)。不依赖 W、H |
+| T24 | [原格正场环分隔](annulus.md)。在中带施加 $H_r$，两端曲率及混合对数密度均为 $O(e^{-cR/r})$，故 U 成立 | [普通增长](../aperture/drift.md)、[同图两弱端](../screening/joint.md)、[柱曲率](../column/history.md)、[稀疏集高矩](../aperture/thin.md)、[场路保护](../wire/field.md)、[单窗剂量](../wire/dose.md)的有限图部分。不依赖 W |
+| T25 | [用实际尺度比设计白表](design.md)。各档按 $b_r/b_R$、$g_r/g_R$ 的实测比选盒，得到固定幂的相对信息增益 | T24、[原格接线](../aperture/kernel.md)、[区间二荷](../aperture/interval.md)、[普通严格幂](../operator/drop.md)、[按剩余信息计费](../fractal/gain.md)的预算证明。不依赖 W |
+| T26 | [原格白表的分段分隔](ramp.md)。有底表和穿带真角时，分段独立参数平均给任意负幂的条件信息，多盒误差按同一份真实样本成乘积 | T25、[原格穿带](../aperture/mesh.md)、[贴边两根](../separated/raw-touch.md)、[信息密度](../transmission/cost.md)、[回推](../transmission/notch.md)的局部估计。不依赖 W |
+| T27 | [平稳计划](stationary.md)。固定误差预算后可用一档平稳高度，任意两端距离 $M$ 个单位，计划平均的条件互信息至多 $Ce^{-cM}$。允许穿带真角，所有磁聚点有相应上界 | T26、[探测整盒](../sampling/probe.md)、[逐棵计数](../multiplication/uniform.md#多个初始外点逐棵计数)、[整表紧性](../pressure/report.md)、[单盒预测](../aperture/cube.md)的内缩方法。不依赖 W |
 
 ## 高阶路线的余项
 

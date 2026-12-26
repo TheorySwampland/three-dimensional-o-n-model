@@ -980,3 +980,17 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X407 | [不同方向强度](clock/power.md)允许按 $\sum_j k_j\lambda_j^{3/(3-2\Delta)}$ 支付跨时刻的指数费用。[高反向似然](density/obstruction.md)要求真角给定后双号穿越，[局部纵场](density/pulse.md)控制真实远壁及横向穿越 | X335、[成团截断](operator/sparse.md)、[真实密度势](density/potential.md) | 跨时刻使用 W。反向似然障碍为有限图。余项的高联合指数矩尚未给出 |
 | X408 | [四次桥平均](interior/bridge.md)将 C 归到第四外幂的略高于一阶的矩。不共形时，[四维切片](interior/slice.md)和[整球](interior/chord.md)给出压缩至任意负幂的[发散长度线段](interior/length.md) | X334、[固定频带](hodge/fixed.md)、[凸输运](interior/README.md) | W，按逆输运外幂的权重选点。尚未从罕见集上排除这种集中 |
 | X409 | [仿射维度上界](interior/rank.md)及[五次张量报告](interior/branch.md)在坏点附近只留五组典型信号。[逐组独立抽平移](interior/trajectory.md)允许不同表任意耦合 | X408、[细壳接线](smoothing/pin.md) | 每组需给定的边缘密度上盖。实际试验仍须从共同平移转到分组平移 |
+
+## 统一分隔与全部磁聚点的局部性
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X410 | [一荷二荷的接线谐波](aperture/kernel.md)及[实测尺度比分档](twoleg/design.md)允许档间的指数改变，保留白表的相对信息增益。[穿过硬角的回避](aperture/mesh.md)只要求初始真盒数的指数超过该段的实测二荷斜率 | X357、X362–364、X368、[按剩余信息计费](fractal/gain.md) | 原格。两种指数都按实际比值计算。没有指定聚点的伸缩维数 |
+| X411 | [原格多段白报告](twoleg/ramp.md)在已给有限个穿带真角长方体及已有底表时，独立参数平均的条件互信息至多 $C_K L^{-K}$，可在同一份真样本上作有限盒乘积 | X410、[贴真角的协方差](separated/raw-touch.md)、[信息密度](transmission/cost.md) | 全格和规定中心完整的自由图。先定 $L$ 和幂次再使盒足够大。不假设 W |
+| X412 | [轴向长方体的一面移 $k$ 层](aperture/layer.md)，内盒或开外部向正距远端增读的信息至多 $Ck/n$。[任一磁聚点的单盒恢复](aperture/cube.md)给两张真表联合密度及互信息收敛 | X410–411、[白表分子的紧性](pressure/report.md)、[整层真角](../ising-ii/plane.md) | **每一条磁场收敛列、每个轴向长方体都有 (P)**。本侧任意固定厚度的内薄层足够。两表有正距，半径无例外 |
+| X413 | [磁记录的局部性](aperture/local.md)给正距多盒的强投影、附加读数的条件分解、有限截面意义的开区 Markov 分隔、长方体边界的共同芽及聚点间的连续性 | X412、[格缝](entropy/gap.md)、[开区分隔](entropy/domain.md)的有限截面证明 | 不假设 W。额外原格测试可仍含私有随机性。未认定一层磁迹生成面芽 |
+| X414 | [逐位置平均](multiplication/average.md)及[两个周期模板](multiplication/template.md)实现同宽匹配。[逐棵探测](multiplication/uniform.md)使指定两远真盒的无权二阶预测有秩 $\exp(Cm^3)$、误差 $Ce^{-cm}$ 的逼近 | X370、X379 的变权、X402、X411、[立即探测](sampling/probe.md) | 任意格距。两盒用各自真实边缘。对共形磁聚点，径向能量 $\log\dim E_D([0,L])\le C(1+L^3)$ |
+| X415 | [固定的平稳光滑高度](twoleg/stationary.md)在端距为 $M$ 个单位时给计划平均条件信息 $Ce^{-cM}$，允许既有报告、穿带真角，亦能传给磁聚点 | X411–414 | 计划可为常数的一致任意小扰动。未将逐点完全相同的高度作为特例 |
+| X416 | [两周期振幅的变宽配合](multiplication/modulated.md)及[球面降级](multiplication/sphere.md)把非高斯共形聚点族的可数性归到普通的四到五奇值和维三三点检测 | X414、[变宽](isolation/rank.md)、[四到五奇值](isolation/fifth.md) | 不再另假设普通匹配、H 或径向有限带。奇值和三点两项尚缺。实际选择还须将极限限制在所测族上 |
+| X417 | [薄壳内的时间下尾](screening/collar.md)和[正场剂量导数](screening/slope.md)给[任意长宽比的正场屏蔽](screening/wall.md)。[普通桥几何像](screening/trace.md)与占据时间同支撑，W 下维数为 $3-D_2$ | X357、X362–364、X368、[时间单位](pressure/dimension.md) | 正场壳有逐点联合密度的上盖及私有报告后的条件估计。反向比较未得。无 W 的桥维数按时间单位的上下增长读取 |
+| X418 | [有限张 Lipschitz 图上的内逼近](aperture/germ.md)给有界 Lipschitz 开集和开外部的真角投影，内外共同的单侧界面芽及给定重叠域后的正距条件绝对连续 | X411–413、[多段先验信息上界](twoleg/ramp.md) | 含球面，不要求伸缩律。一般 Lipschitz 面不声称 X412 的逐层速率 |

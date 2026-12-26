@@ -38,3 +38,17 @@
 * Ap18 [近纪录的全部长后缀](record.md)。右端接近单根命中纪录时，普通增长率有统一严格超三半下界。依赖 Ap17、[两次单根线性化](../screening/linear.md)、[跨档比较](../twoleg/jump.md)、[两个近纪录](../column/pair.md)、[区间小幂](../column/height.md)、[荷比与非高斯](../virial/slope.md)及[同号点裂](../kelvin/orbit.md)。
 
 * Ap19 [同盒亏损修正的纪录](drift.md)。Ap18 及[高斯聚点的亏损放大](../recurrent/chain.md)给单根命中常数一致有界、普通盒和全尺度超三半增长以及磁场无高斯弱聚点。接 Ap14、Ap15、Ap13 得真二荷全尺度正下幂、齐次场的自然尺度和[柱曲率上界](../column/history.md)。不需要先给全列极限。
+
+## 原格真盒
+
+* Ap20 [接线谐波与真盒条件密度](kernel.md)。两阶谐波及完整外部预测保留原格单位，真盒核用一荷主积近似时平方 Hellinger 损失的各固定阶至多 $C_p(b_R/b_s)^2g_s/g_R$。依赖 Ap15、Ap19、[普通严格幂](../operator/drop.md)、[正场环分隔](../twoleg/annulus.md)、[内外角模板](../report/wire.md)、[完整外部高矩](../channel/mesoscopic.md)及[半周商的平方根比较](../replica/entropy.md)。
+
+* Ap21 [穿带钉扎与真盒回避](mesh.md)。按 $d>\log_N(b_r/b_R)$ 留固定正余量，真盒漏掉普通桥的未归一质量受全格端距二点乘任意固定负幂控制。依赖 Ap14–16、Ap20 的两阶尺度、[稀疏集与命中](../twoleg/annulus.md)、[薄片内接线](../separated/plate.md)和[删圈保护](../fractal/protect.md)。不依赖极限存在。
+
+* Ap22 [移动真长方体的一面](layer.md)。内侧长方体和开外部各增加 $k$ 层时，对距盒正比例的远端增加的信息至多 $Ck/n$。只依赖[整层 Markov](../../ising-ii/plane.md)与[预给真角的信息界](../twoleg/ramp.md#辅助报告与一次分隔)。
+
+* Ap23 [所有磁聚点的单盒预测](cube.md)。每个轴向长方体及开外部，对任意正距远端的真角预测可由本侧任意薄层的磁分箱恢复。两端联合密度及互信息收敛，每个半径都有 (P)。依赖 Ap20、Ap22、[原格分段分隔](../twoleg/ramp.md)、[固定精度报告紧性](../pressure/report.md)及[真角两端有限划分](../../ising-ii/compact.md)。
+
+* Ap24 [磁记录的局部性](local.md)。有隙多盒强投影、条件分解、开区 Markov 分隔、长方体两侧共同芽及高精度白报告恢复。互信息和预测平方在磁聚点律之间连续。依赖 Ap22–23、[细缝估计](../entropy/gap.md)与[有限截面](../entropy/domain.md)。
+
+* Ap25 [逐片向内平移](germ.md)。每个有界 Lipschitz 域与其开外部都有单侧边界连续性、共同边界记录和强预测收敛。包括所有球面。给定重叠区后只用条件绝对连续性交换一次交与并。依赖 Ap21、Ap23–24、[穿带真角界](../twoleg/ramp.md)和[单调宽度传递](../twoleg/stationary.md)。
