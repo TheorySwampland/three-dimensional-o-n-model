@@ -191,3 +191,5 @@
 [单层弯曲表](terrace.md)以[真实矩形梯度](../mirror/rectangle.md)在一张固定光滑剪切表上的版本为唯一附加条件。上下半表和全表的探针响应相同，矩形展开仅余面积项，用[普通偶 Hessian 比较](../concentration/hessian.md)即可。从一枚非解析的光滑图恢复[所有分离位置](../../ward/flux/chart.md)的 Ward 式，无需柱曲率或镜奇混合。
 
 [分片平直的单层](facet.md)把上述判据的空间幂降到 $k>2+6/q$，梯度用任一固定 $b>q/(q-1)$ 阶真实矩。由[逐级矩形半圈](../concentration/rotation.md)和过折线的远块配对，只检验靠切口的有号余梯度，允许按各根加权平均。
+
+[一张 Cantor 横截面](cantor.md)以[折线双块](facet.md)和[真实半圈](../concentration/rotation.md)取得非共形时的二阶余梯度必要下界。按根平均的空间幂只需 $k>2q-1$，或[三个未变形预测增益](../concentration/mark.md)的幂 $t>2+5q$。非零全列下可取 $k=2$ 或 $t=19/2$。
