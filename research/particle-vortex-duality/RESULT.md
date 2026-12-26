@@ -1226,6 +1226,7 @@
 | U53 | [整表定标的远距运输](work/dilution/total.md) | U47、U52、U27、U30、U51、U43 | 固定 $T$ 按 U47 整表定标并取内极限，位置以 $LT$ 为单位，最后送 $T\to\infty$，$\rho_T\rightharpoonup\rho$，总变差有界、共同紧支，允许无限 Newton 能。速度 $TL^3$ 的实窗对数矩在 $r(F)\le h$ 为负有向运输费用，外部发散。$h>0$ 时强弱好率为散度 $\rho$ 下的 $h\lVert v\rVert_{\rm TV}$，与 $h=\mu$ 的 U51 对应。未把整表乘子分成逐点乘子 |
 | U54 | [固定磁周期的高层热改权](work/determinant/thermal.md)及[大正质量与强磁场的共同压强](work/determinant/heated.md) | U27、U26、U5、U11–U12、D22–D23、D45、G34、G37、G40、G50–G51、G109–G110、L72 | 原齐次 GG，按指定周期先取体积极限。充分细的每层、全部实物理质量平方增量 $T\ge1$ 和恒磁密度 $B$ 上，Maxwell 余项距有质量格回路费用至多 $K\min\{\epsilon^{-2},(T+b_\epsilon)^{4/3}\log^k(2+T+b_\epsilon)\}$，$b_\epsilon$ 同 U27。连续余项距有质量布朗桥费用有第二项的界，以 $\lvert B\rvert$ 代 $b_\epsilon$ |
 | U55 | [大正质量下的绝对大荷费用](work/determinant/hot.md) | U39、U54、D97、G110、L93、U38、U14、U5、L136、U21、U36、U1 | 每个固定 $T$ 先取 U39 极限，再送 $T\to\infty$。令 $V$ 为点表 Coulomb 场、$D_{\rm C}$ 为其 Maxwell 交叉项、$M_\rho=(\alpha/2)\sum_i\lvert b_i\rvert^{3/2}$。无散 $u\in L^2$ 时，绝对费用在 $V+u$ 上为 $D_{\rm C}-M_\rho(\log T+\gamma_{\rm E}-\log2)+\lVert u\rVert_2^2/(2C)+O_\rho(T^{-1/24}\log^k(2+T)(1+\lVert u\rVert_2^2))$ |
+| U58 | [无源球的逆 Hölder 界](work/localcost/homogeneous.md)、[三次小源下的弱三半次估计](work/localcost/lorentz.md)及[有限荷测度的临界磁通方程](work/localcost/endpoint.md) | G110、P18、U14 | $c_*>0$，任意紧支中性实测度 $\rho$ 及实 Schwartz 窗 $F$，方程 $v=3c_*\lvert Z\rvert Z$、$Z=F+\nabla u$、$\operatorname{div}v=\rho$ 在弱 $L^{3/2}$ 内唯一确定 $v$。若原 GG 小源满足 $G(t,H)\sim c_*\lvert H\rvert^3$，则 $T^3A(t,v/T^2)$ 在平滑中性源下的实窗极小场有一致弱三半次界，$T\to\infty$ 且源共同紧支、总变差有界并弱趋于 $\rho$ 时，局部强 $L^p$ 趋于该解，$1\le p<3/2$ |
 
 ## 交接
 
