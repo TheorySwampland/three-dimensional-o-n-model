@@ -18,7 +18,7 @@
 
 [条件唯一共形极限](transfer.md)按 Ising II 的量词分类所有正竞争单位。[非零全格距弱极限](normalization.md)已给伸缩律、实解析分离核、单层原格磁迹。结合盒和严格上极限得 **$1/2<\Delta<3/4$** 及二点局部平方收敛。另有[互补高荷端证明](endpoint/strict.md)。仅有一个非高斯伸缩协变子列时，[单块微扰](kelvin/one.md)已使全部高荷同号点裂消失，不需原列增长率。
 
-全格距收敛还给[真二荷指数](pole/exponent.md) $2\Delta<D_2\le3/2$ 、[两团独立宽度的四点融合](exact.md)与[二荷任意多槽强极限](several.md)。唯一性等价于[两个非负荷源的首根逐窗收敛](pole/direct.md)。加[反演比较](pole/inversion.md)等价于全部共形。可合成[单球内的单侧比较](pole/ball.md)、[固定有限点的一次因子](kelvin/marked.md)或[零点计数](zeros.md)。另见[首出与进入](exit/README.md)、[等式场的尺度漂移](isolation/README.md)。只问二点可用[一枚真层预测方差](axis/plane.md)或[无权正和](axis/trace.md)。
+全格距收敛还给[真二荷指数](pole/exponent.md) $2\Delta<D_2\le3/2$ 、[两团独立宽度的四点融合](exact.md)、[单格真二荷正规变化](pole/harmonic.md)和[二荷随机分布的两种极限](integrated.md)。唯一性等价于[两个非负荷源的首根逐窗收敛](pole/direct.md)。加[反演比较](pole/inversion.md)等价于全部共形。可合成[单球内的单侧比较](pole/ball.md)、[固定有限点的一次因子](kelvin/marked.md)或[零点计数](zeros.md)。另见[首出与进入](exit/README.md)、[等式场的尺度漂移](isolation/README.md)。只问二点可用[一枚真层预测方差](axis/plane.md)或[无权正和](axis/trace.md)。
 
 ## 格点缺口与模板
 

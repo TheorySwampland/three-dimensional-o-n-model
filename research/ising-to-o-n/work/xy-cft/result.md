@@ -57,6 +57,9 @@ P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正�
 | D8 | [任意多槽强插入](several.md)。$\Psi,\bar\Psi$ 与普通磁腿的分离混合核各自独立缩宽，含所有中心导数。若另有 C，则 $\Psi$ 为标量初级 | D7、[反射折叠](../embedding/association/harmonic-fold.md) | W，无需 H 或 C |
 | D9 | [一条增长纪录上的二荷初级](primary.md)使 $D_*=q+\alpha$ 成为二荷最低能量本征值，$0<\alpha\le1$，$L_k\ge k\Delta+(k-1)\alpha$。若另有 W 则 $D_*=D_2$ | D2、D6、P9 的历史类型 | C，$1<q<2$，实现母尺度有超一次全历史。若只取 S 则仍有双窗幂律比较 |
 | D10 | [单格真二荷](pole/harmonic.md) $z^2/b_N$ 的分离混合磁矩也沿全格距收敛，反射向量等于 $\Psi/\sqrt{c_2}$，$b_{Nt}/b_N\to t^{-D_2}$ | D7、D8、[真中介](pole/pinned.md) | W |
+| D11 | [任意中间尺度同时点裂](pole/mesoscopic.md)给出真二荷在原格上的融合系数 | D10、[跨尺度比较](pole/interval.md) | W，团宽趋无穷且与宏观尺度比趋零 |
+| D12 | [各自按最近距离定标的多点界](row.md)允许一荷、二荷任意碰撞 | [行和](../embedding/association/harmonic-row.md)、[六面预测](../continuity/prediction.md) | 二荷全尺度近纪录和两核固定倍率可比，W 足够 |
+| D13 | [欧氏随机分布与混合全矩](integrated.md)。$D_2<3/2$ 时真二荷由普通磁场的局部平方在 $L^2$ 中给出。取等时按盒方差单位是独立复白噪声，按分离单位不紧 | D7、D10、D12 | W，尚未排除取等 |
 
 D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为唯一的融合系数，D10 将其与单格真二荷的放大极限识别。
 
