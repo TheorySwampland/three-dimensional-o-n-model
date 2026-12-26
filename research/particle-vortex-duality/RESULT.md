@@ -617,6 +617,9 @@
 | G163 | [点阵中的局部压强上界](work/convex/bulk.md)及[位置和局部联合场的经验测度](work/convex/mosaic.md) | G129、G131、G135、G137、G143–G144、G27、L82、L84、L93 | 共同偶周期，互异 $d$ 盒中心的面积增长中性点阵，含无荷。逐层热力学后去格距与长波任意共同速度或先连续。位置经验律 $dx\,\nu_x$ 和长波磁通 $v$ 的未归一闭集上界在 $v\in L^2,\operatorname{div}v=f,B_{\nu_x}=v(x)$ 时以 $\int I(\nu_x)\,dx$ 计费，其余处无穷，$I$ 为 G137 无源率 |
 | G164 | [同时实现磁密度和局部读数](work/convex/tableau.md)、[原格位置读数下界](work/convex/realize.md)与[点阵下的局部平衡](work/convex/equilibrium.md) | G163、G160–G161、G159、G129–G131、G135–G137、G143–G145、G99、G123、L82、L84 | 同 G163。按实光滑紧支磁窗 $F$ 倾斜并归一后，两尺度读数满足速度 $L^3$ 的好大偏差。率为 G163 的费用减 $\langle F,v\rangle$ 再减去其最小值。零代价恰要求 $v$ 最优且几乎处处 $\nu_x$ 为磁密度 $v(x)$ 的齐次切态，未预设各密度下的联合律唯一 |
 | G165 | [有荷内盒的外部积分](work/convex/exterior.md)、[任意偶周期到共同倍数](work/convex/multiple.md)及[任意偶周期的局部平衡](work/convex/unrestricted.md) | G163–G164、G1、G99、G124、G129–G130、G136、D2、D6、D23、D45、L84、L93、L102 | 固定层先将有界正权及内部荷表比较到共同倍数环面。保留点位在共同 $d$ 盒中心和统一面积增长条件，G164 的联合好大偏差、局部零集及带作用压强均可逐层沿任意偶立方周期取热力学聚点，允许该层质量随体积有趋零误差，未要求不同周期在热折点选出同一局部律 |
+| G166 | [有限截面的热响应与恒源平台](work/gauge/reservoir.md)和[零荷基态的带荷隙判据](work/gauge/vacuum.md) | G141、G122、G30、G79、G88、D24、M63、L62、L84 | 连续 GG 任一热端点 $t$，截面内升至 $s>t$，静态单位荷代价先送大荷再扩截面得 $h_*(t)$，交换次序得 $h_*(s)$。对有界紧支实截面改权，若热板生成的中性循环空间中改权谱底为孤立单重本征值，则原来有隙的荷仍有隙，未给扩截面一致下界 |
+| G167 | [两端点阵间的局部热磁读数](work/gauge/chamber.md)和[双质量柱的点阵费用](work/gauge/droplet.md) | G163–G164、G107、G122、G129、G135–G136、G144、D23、D25、L59 | 共同偶周期，外部质量 $t$，柱内 $s>t$，相反端面点阵的单位面积荷趋于均匀密度 $\pm B$，柱内加轴向实磁源 $H$。固定长宽比先取宽柱和连续极限，再送长宽比至无穷，扣去热压强后每体积费用趋于 $\inf_C\{A(s,C e_0)-HC+h_*(t)\lvert B-C\rvert\}$ |
+| G168 | [有限截面的实磁源板](work/gauge/plate.md)与[大荷和横截面共同增长的磁通费用](work/gauge/radius.md) | G166–G167、G141、G107、G122–G123、G132–G133、G139、L61、L84、M63、M65 | 连续 GG，边长 $W$ 的正方截面内由 $t$ 升至 $s>t$。先送传播时间，$b/W^2\to B$ 时，截面内平均磁通趋于 $C$ 的实源共轭费用上下极限介于 $A(s,C e_0)$ 与此值加 $h_*(t)\lvert B-C\rvert$ 之间。$b\to\infty$ 时 $W/\sqrt b\to0$ 或 $\infty$ 分别给每荷谱底 $h_*(t)$ 或 $h_*(s)$，未假设截面读数等于总荷密度 |
 
 ## D 反项与连续极限
 
@@ -696,6 +699,10 @@
 | D72 | [任意普通质量的定层角涨落](work/diagonal/sector.md)与[连续后长波的无平台角团](work/diagonal/complement.md) | D53–D54、D58、D60、D62–D65、D67–D70、P16、G59–G60、L2、L11、L40 | GG 固定充分细层任一普通质量，消去不变角后的各固定荷与 Poisson 边量联合趋高斯，保留所有混合矩。共同普通正质量先去格距再送长波，用有限单位荷团时全部弱聚点也联合高斯，无平台标号独立于有平台部分及边量，允许正平台子群平凡 |
 | D73 | [无平台角团的带源二点](work/diagonal/amplitude.md)、[外部调和回归](work/diagonal/innovation.md)与[角窗平方的一致可积性](work/diagonal/rare.md) | D72、D69、D68、D65–D66、D62–D63、D53、L39–L40、正间隙预测 | 同 D72 的连续次序。由二点自由场极限、反射谱锥和模长最大相关衰减排除方差损失，所有荷团与边量的联合高斯长波律唯一，保留完整二阶矩，不必预设更高阶矩界。未排除无平台标号仍有非零高斯涨落 |
 | D74 | [无平台角团的两种概率](work/diagonal/carrier.md)、[变换远端镜向的磁通矩界](work/diagonal/hinge.md)与[指定无平台点对的长波磁通](work/diagonal/pointwise.md) | D72–D73、D68–D69、G82、L54、L82、L93、正间隙预测 | 同 D73，任意整数荷 $b$ 在连续正平台子群外。两枚定标点荷位于 $Lx,Ly$，带源读数乘 $L$ 后在 $x\ne y$ 的紧集上趋于 $C_b e^{-w_t(h,P_T h)/2}/(4\pi\lvert x-y\rvert)$，含重叠窗和复紧集上的固定阶导数。$C_b>0$ 时自身归一得到真空磁通律，$C_b=0$ 时未定自身归一极限 |
+| D75 | [去格距与长波共同变化的角方差](work/diagonal/zoom.md) | D66、D69、D72–D73、正间隙预测 | D66 的固定质量和荷组，$\epsilon\to0$ 与 $L\to\infty$ 任意共同速度。沿角谱和真实磁通谱收敛的子列，修正角与 Poisson 边量的任意联合弱聚点保留完整二阶矩。两谱均为纯零原子时高斯强度由此确定，未断言有正质量谱时也高斯 |
+| D76 | [有界角窗与维二磁通](work/diagonal/critical.md)、[任意荷的缩团代价](work/diagonal/collapse.md)及[弱磁通尺度和单极幂次](work/diagonal/power.md) | D75、D50、D52、D58、D63、D65、D69、D72–D74、L2、L9、L39、L45、L82、L93、G22、G59、G82、P16 | 分离有界角窗的配对有正下界且一端带非零荷 $b$，则有限组固定维二真磁通窗中至少一个方差下界为常数乘 $b^2$。连续 GG 的 $t>0$ 任一单侧真空，若 $\limsup_{R\to\infty}c_e^2R f_t(R^{-2})<\eta b^2$，则 $S_b(x)\le C_b\lvert x\rvert^{-1-\alpha/(1+\Delta_b)}$，$\eta,\alpha>0$ 绝对。有限横向系数时适用于每个非零整数荷 |
+| D77 | [磁通低质量谱与单极尾部](work/diagonal/strip.md) | D76、G22、G116、L82、L93、L85、D4、D53、L11、L54、M64 | 任意实质量的连续单侧真空，固定非零整数荷。若单流谱有 $\rho_t([0,M])=O(M^p)$，$p>1$，则 $S_b(x)=O(\lvert x\rvert^{1-p}\log^{2p-1}\lvert x\rvert)$。若谱尾至多 $C e^{-aM^{-\beta}}$，$\beta>0$，则单极二点至多 $C'e^{-a'\lvert x\rvert^{\beta/(1+\beta)}}$，单点能量谱也有同幂 $\beta$ 的低能指数上界 |
+| D78 | [临界磁通对无平台角方向总数的限制](work/diagonal/rank.md) | D72–D74、D69、D76–D77、P16、L39、L85 | 共同普通正质量，$K_-=\liminf_{R\to\infty} c_e^2R f_t(R^{-2})<\infty$。全部正整数荷的有限团形按长波 $1/R$ 二点系数定义秩 $n_b$，则 $N=\sum_{b\ge1}n_b<\infty$ 且 $\sum_b b^2 n_b\le C(1+N)^{1/4}K_-$。$K_-=0$ 时这些方向全消失，不含更快衰减下的其它定标 |
 
 ## L 格点对偶
 
