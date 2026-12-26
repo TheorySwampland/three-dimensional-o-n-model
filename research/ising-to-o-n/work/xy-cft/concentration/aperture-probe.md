@@ -77,12 +77,12 @@ $$
  \left|E_\Gamma\operatorname{Cov}_\Phi
                (U_J^\Gamma,F^\Gamma-m_N^m F)\right|
              \le C B_K N^{-\sigma}u^q,\qquad
-       2-q<\sigma<\min\{(1-\beta)\gamma,3-\Delta-q\}.               \tag{4}
+       2-q<\sigma<(1-\beta)\min\{\gamma,3-\Delta-q\}.               \tag{4}
 $$
 证明仍按[普通混合中的逐层删窗](chart-probe.md#只用普通混合处理随机误差)。对半径 $l\ge C D/N$ 的圈取几何中心，用 (1) 及任意固定高矩插值。因
-$\min(1,(D/(Nl))^\gamma)\le (Nl)^{-(1-\beta)\gamma}$，
-可取略高于二的范数，仍保留 $C N^{-\sigma}l^{3-\Delta-\sigma}$。到半径 $C D/N$ 以内，若还需继续删窗，就改在给定 $\Gamma$ 后的实际中心处删，改心的过渡圈也包含在固定倍范围内。对这些圈只用有界窗，费用 $C l^{3-\Delta}$，求和另付
+$\min(1,(D/(Nl))^\gamma)\le N^{-\sigma}l^{-\sigma/(1-\beta)}$，
+可取略高于二的范数，仍保留 $C N^{-\sigma}l^{3-\Delta-\sigma/(1-\beta)}$。到半径 $C D/N$ 以内，若还需继续删窗，就改在给定 $\Gamma$ 后的实际中心处删，改心的过渡圈也包含在固定倍范围内。对这些圈只用有界窗，费用 $C l^{3-\Delta}$，求和另付
 $$
             C B_K u^q (D/N)^{3-\Delta-q}.
 $$
-若 $u\ge D/N$ 则无此项。因 $3-\Delta-q>\gamma$，费用已被 (4) 覆盖。内层无需对随机中心另作 (1) 的一致估计。
+若 $u\ge D/N$ 则无此项。因 $(1-\beta)(3-\Delta-q)>\sigma$，费用已被 (4) 覆盖。内层无需对随机中心另作 (1) 的一致估计。

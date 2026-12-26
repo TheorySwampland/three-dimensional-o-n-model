@@ -6,9 +6,9 @@
 
 令 $\gamma=(3-q)/2$。固定
 $$
-               0<\beta<\frac{q-1}{3-q}.
+               0<\beta<\min\left(\frac{q-1}{3-q},\frac13\right).
 $$
-本页 $\beta$ 仅为位移的幂，温度始终在 $\beta_\chi$。此选择等价于 $(1-\beta)\gamma>2-q$，并且 $0<\beta<1$。
+本页 $\beta$ 仅为位移的幂，温度始终在 $\beta_\chi$。此选择保证 $(1-\beta)\gamma>2-q$，并且 $0<\beta<1$。
 
 保留[原试验](chart.md#有限试验)的位移 $S$、网格、格号、独立参数密度和全部算子。把边长 $L$ 的块运动改为
 $$
