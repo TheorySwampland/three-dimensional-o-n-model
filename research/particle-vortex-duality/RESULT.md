@@ -1184,6 +1184,7 @@
 | L170 | [给定荷表与实源的能量块](work/uniform/block.md)、[按块长比较归一整窗](work/uniform/relative.md)及[单表配分的对数导数](work/uniform/logarithm.md) | L162、L165、L148、L163–L164、L168–L169、L147 | 同 L162，$p=\log(2+R)+\lVert t\rVert^2$、$L=\lceil Ap/M\rceil$。按 $D$ 取足够大 $A$，只需 $v/L\to\infty$，带荷配分相对误差与自身归一舍入窗全变差之和至多 $C_D(L/v)^2+e^{-Dp}$。另在 $Q_{C/M}$ 内任意有限中性表，取 $p'=1+\lVert t\rVert^2+\log(1/z_c(q))$，若 $v\ge C_1p'/M$ 则实配分对数差至多 $C'(p'/(Mv))^2$ |
 | L171 | [有序单极的一磁通投影](work/lattice/photon.md)与[固定小盒磁通词检验](work/lattice/witness.md) | L167、P16、D60–D61、P34–P35、R54、R72、M64、G22、R48–R49、L82 | 同 L167 的单侧真空，$a_b>0$、$w>0$。$\Lambda_b=\lim_{r\to\infty}4\pi r(S_b(r)-a_b^2)/(b^2a_b^2)$ 至少为 $1/(c_e^2w)$，差额为单极零质量正能部分正交于单磁通空间的谱权除以 $b^2a_b^2$。加纯磁通反射稠密性，取等可由任一固定小球中所有互离磁通词的远距球谐检验判定 |
 | L172 | [连续中心交替阵的每点配分](work/realpacket/board.md)、[体对角的磁源代价](work/realpacket/diagonal.md)及[二点给出的尺度和](work/realpacket/budget.md) | L82、R72、G217、L84、L83、M137、M63、L93、P28、L2、L81、P37 | 连续齐次 GG 可微或单侧，先连续再扩交替阵。固定非零整数荷 $b$，$r_j=r_0\lambda^j$、$\lambda>\sqrt3$。同一质量及真空内有 $(1-\sqrt3/\lambda)\sum_{j=1}^Jr_j^3 A(\lvert b\rvert/(2\sqrt3\,r_j^2))\le\log(C_{b,r_0}/\sqrt{S_b(r_J)})$。质量可随 $J$ 在实紧段内改变，不要求四点比界 |
+| L173 | [带内温度比较](work/uniform/strip.md)、[逐面净流差分](work/uniform/spread.md)、[单带增益](work/uniform/slab.md)及[热核加强](work/uniform/heat.md) | L148、L154、L157、L147、L155 | 冻结自由 Villain，$0<c_0\le c<c_\chi$，$m=\min(1,M(c))$。在横向半宽 $4W$、时段 $[-h,h]$ 内将整数高斯方差改为 $cI+sT_JT_J^\mathsf T$，$J$ 取全部内方圈。$h\ge C_0/m$、$0<hs\le a_0m^3$、$n\ge\max(4h,C_0m^{-2})$、$W\ge20n$，则时刻 $\pm n$ 的两份半宽 $W$ 端表的磁二点和至少增至原来的 $\exp(a_1m^{5/2}A(c)hs)$ 倍，$A(c)$ 为整层底壳原子 |
 
 ## P 两侧比较
 
