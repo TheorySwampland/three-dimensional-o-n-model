@@ -4,7 +4,7 @@
 
 ## 判据
 
-记 $X_i^a=\sqrt2\,s_i^a$，$G(i)=\langle X_0^1 X_i^1\rangle$，$g_R=G(R e_1)$，$X_R^{\rm box}=\sum_{i\in Q_R}G(i)$，$Q_R=[-R,R]^3\cap\mathbb Z^3$。 Fourier 逆变换用 $dp/(2\pi)^3$。以下 $0+$ 在其它坐标为正时逐坐标单调取极限。置
+记 $X_i^a=\sqrt2\,s_i^a$，$G(i)=\langle X_0^1 X_i^1\rangle$，$g_R=G(R e_1)$，$X_R^{\rm box}=\sum_{i\in Q_R}G(i)$，$Q_R=[-R,R]^3\cap\mathbb Z^3$。Fourier 逆变换用 $dp/(2\pi)^3$。以下 $0+$ 在其它坐标为正时逐坐标单调取极限。置
 $$
  \kappa(t)=(1-\cos t)\widehat G(t,0+,0+),\qquad k_R=\kappa(1/R).
 $$
@@ -84,7 +84,7 @@ $$
 $$
 它非负，在一根沿 $\ell$、固定长度、半径 $C\epsilon$ 的圆柱外调和，圆柱覆盖细窗和 $v_{b,\epsilon}$ 的共同坐标盒。由 (5) 它一致有界且在无穷远趋零。确实 $P(y,z)$ 在细窗和 $v_{b,\epsilon}$ 之间有界，余下只需对每个横向切片积分 $|y_2-x_2|^{-1/2}$，该积分在有界纵区间上一致有界。这里使用了两份相同细窗的双线性型。
 
-取 $\ell$ 上覆盖该柱且两端伸出一的线段 $I$。调和势 $\int_I |x-y|^{-1}d y_2$ 在柱面上至少为 $c\log(1/\epsilon)$，在 $u$ 的支撑上一致有界。由最大值原理，
+令 $I$ 为该圆柱的轴线段。调和势 $\int_I |x-y|^{-1}d y_2$ 在柱面上至少为 $c\log(1/\epsilon)$，在 $u$ 的支撑上一致有界。由最大值原理，
 $$
  S(h_{\ell,\epsilon},h_{\ell,\epsilon};u,v_{b,\epsilon})
                                   \lesssim 1/\log(1/\epsilon).
