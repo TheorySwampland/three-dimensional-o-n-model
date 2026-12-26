@@ -38,12 +38,12 @@ $$
 * [S11](../work/current/exponential.md) 和 [S12](../work/current/harmonic.md) 取 $u_k(R)=\langle z_0^k\bar z_{R e_1}^k\rangle^{1/2}$。全部固定整数荷 $z^k/u_k(R)$ 在互异位置能与任意重叠流窗、全部固定阶接触及有限复源同读，沿全格距收敛。任一 $k$ 荷和反荷的单流三点式由通量 $k$ 确定。单位荷和二荷还可彼此重叠涂抹。
 * [S13](../work/current/sphere.md) 给上述处方包括接触的共形协变，可直接在 $S^3$ 读取每个外荷表的净流正测度。另在较弱假设下，[S10](../work/current/gram.md) 给实流的条件密度。若若干窗的旋度在一开集线性无关，即使给定外部净流，它们仍有处处为正的整密度。
 
-* [S19–S21](../work/current/fusion.md) 对真谐波另给一套条件。保留全格距共形磁极限和标准柱界，以有限自由环的正场检验、磁谱底实现和逐荷严格凸性代替单盒预测。可用磁应力四点 $B>0$ 和全格距单流投影余量为零。带接触流时按所用的单流实现读取。
+* 在非零全格距共形磁极限下另加[整格中间正场检验](../work/current/screened.md)，就有[逐荷严格凸性](../../ising-to-o-n/work/xy-cft/surface/strict.md)和[真荷及同号团的识别](../../ising-to-o-n/work/xy-cft/surface/tree.md)。[S19–S21](../work/current/fusion.md) 给另一套归纳。带接触流的共形变换仍须另给单流实现及反射取等。
 
 **平面压强、球面能量和大荷流。** 用正时间键偏移 $-iu/R$，$g$ 为原格相对零偏移的单位体积增压，先送周期时间再送两横宽，可用自由或周期横截面。设 $G_{\rm X}(u)$ 为 $R^3g(u/R)$ 的同列极限。以 $L_k$ 表磁场径向空间中荷 $k$ 的能量底。
 
 * [S14](../work/current/rung.md) 和 [S16](../work/current/carpet.md) 只取临界标准柱界与一条共形磁子列，$1/2<\Delta<1$。$\sqrt{4\pi}L_k/k^{3/2}$ 的下极限至少为 $2/(3\sqrt{3\underline c})$，其中 $\underline c$ 是任一同列压强聚点 $G_{\rm X}(u)/u^3$ 向零的对数平均下极限。上极限不超过普通磁窗的[宽板费用](../work/thermal/planar.md) $I_{\rm mag}(1)$。
-* [S15](../work/current/stereo.md) 取 S13 的假设。[S18](../work/current/projection.md) 另只需一条共形磁子列、临界柱界和单流由维二磁初级实现且反射范数取等。两种情形均有
+* [S15](../work/current/stereo.md) 取 S13 的假设。[S18](../work/current/projection.md) 另只需一条共形磁子列、临界柱界和单流由维二磁初级实现且反射范数取等。[S22](../work/current/positive.md) 只需一条共形磁子列和临界整格中间正场检验，免去单流实现。三种情形均有
     $$
       G_{\rm X}(u)=c_*|u|^3,\qquad
       \lim_{k\to\infty}\frac{L_k}{k^{3/2}}
@@ -63,6 +63,8 @@ $$
 后两行使用[因果交换子的谱界](../work/thermal/commutator.md)。M16 另在原格用[带荷平面片](../work/thermal/plate.md)保住阈值附近的谱权。[M19](../work/current/filter.md) 允许发散系数的短支撑读数时，可无柱条件选出各荷的低能向量。这类序列能看见的阈值未必由固定磁窗取得。
 
 [M84–M85](../work/thermal/planar.md) 用每对一枚正负普通磁窗组成面积阶阵列。纵距 $L$，横宽 $AL$，先在每个固定阵列上取连续极限，再送 $L$，最后送 $A$。每体积负对数极限 $I_{\rm mag}(b)$ 为面密度 $b$ 的凸函数，原点右导数为 $M_{\rm vis}$，且 $I_{\rm mag}\ge G_{\rm X}^*$。[M91](../work/thermal/ladder.md) 在 S18 条件下给等号。[M92](../work/thermal/warmplate.md) 另加 [R16](../work/radial/purity.md) 的实际升温条件，紧热剂量列也保留该等号和 $M_{\rm vis}=\mu$。这一步沿固定物理横宽先制备每个整数荷的柱底，不需要柱能级在连续极限中不简并。
+
+[M93](../work/current/slit.md) 给真实柱荷能量关于物理横宽的一致平方根模。[M94](../work/current/screened.md) 将临界中间正场检验传入紧剂量升温的全部小尺度。[M99](../work/current/hard.md) 据此用普通磁窗读出真柱荷能量，给出谱带的定量下界、$I_{\rm mag}=G_{\rm X}^*$ 及 $M_{\rm vis}=\mu$。临界只需上述正场检验，升温另加热磁尺度条件。检验本身尚未证明。
 
 **从 Ising 迁来的温度形变。** [T19](../work/thermal/sparse-flow.md) 只假设临界柱曲率超过大门槛的下密度足够小。由磁增长纪录、单键热预测和积分热对选出一条共同列及单位 $T_R$。每个有限 $t\ge0$ 取 $\beta_R(t)=\beta_\chi-t/T_R$，临界磁单位不变，保留非高斯磁场、非零局部流、接触和连续不减的 $\mathfrak m(t)=\lim Rm(\beta_R(t))$。两流谱底为 $2\mathfrak m(t)$。尚缺真实临界柱条件，也未证有有限 $t$ 使 $\mathfrak m(t)>0$。逆质量选温可以预设 $\mu$，不能据此推断热剂量有限。若有统一柱界与热尺度，某个 $1<y<2$ 使 $(Rm)^y$ 在每个紧剂量段[一致 Lipschitz](../work/thermal/lipschitz.md)，且质量本身的剂量导数在 $L^p$ 中强收敛，$1\le p<y/(y-1)$。另有[正质量磁场的无零盘](../work/mass/zero.md)，仅用实际磁化率与相关长度，无须柱条件。各档条件见[温度形变](../work/thermal/README.md)和[磁质量](../work/mass/README.md)。
 

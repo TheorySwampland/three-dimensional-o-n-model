@@ -6,6 +6,8 @@
 * 临界标准柱曲率一致有界。
 * 满足[有限自由环的正场压强检验](../../../ising-to-o-n/work/xy-cft/winding/replace.md)，磁径向空间各荷最低层为单重标量初级、相邻磁跃迁非零，且 $L_{j+1}+L_{j-1}>2L_j$ 对 $j\ge2$ 成立。
 
+这些输入可进一步合并。全格距共形磁极限下只加正场压强检验就够了。由[一次压强门槛](../../../ising-to-o-n/work/xy-cft/surface/warm.md)得柱界，继而由[有限能带的严格凸性](../../../ising-to-o-n/work/xy-cft/surface/strict.md)取得全部谱底条件。相邻研究的[同号团定量识别](../../../ising-to-o-n/work/xy-cft/surface/tree.md)已经给出这一范围的结论。本页保留逐荷归纳与流的衔接。
+
 末项的一组**可替代输入**是磁应力四点 $B>0$，并且[实际角流的磁投影余量](../../../ising-to-o-n/work/xy-cft/smoothing/remainder.md#两种二点余量)为零。这里取全格距的余量，允许磁初级不是双磁模板。具体对任一共同聚点，单角流的可见投影由[维二极向量初级](../../../ising-to-o-n/work/xy-cft/screen/visible.md)实现，且 $B_J>0$。$B,B_J>0$ 给[荷底严格凸性及实现](../../../ising-to-o-n/work/xy-cft/surface/curvature.md)。余量为零由[正场贯穿估计](../../../ising-to-o-n/work/xy-cft/smoothing/remainder.md#结论)及[转为自由环](../../../ising-to-o-n/work/xy-cft/stress/press.md)给正场检验。此处只在归纳**开始之前**使用应力与流输入。
 
 ## 结论
