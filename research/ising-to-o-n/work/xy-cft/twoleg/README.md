@@ -52,6 +52,8 @@ $N_0=1$。$\lambda_j$ 是[内外硬端的最优一致幂](../smoothing/ladder.md
 | T25 | [用实际尺度比设计白表](design.md)。各档按 $b_r/b_R$、$g_r/g_R$ 的实测比选盒，得到固定幂的相对信息增益 | T24、[原格接线](../aperture/kernel.md)、[区间二荷](../aperture/interval.md)、[普通严格幂](../operator/drop.md)、[按剩余信息计费](../fractal/gain.md)的预算证明。不依赖 W |
 | T26 | [原格白表的分段分隔](ramp.md)。有底表和穿带真角时，分段独立参数平均给任意负幂的条件信息，多盒误差按同一份真实样本成乘积 | T25、[原格穿带](../aperture/mesh.md)、[贴边两根](../separated/raw-touch.md)、[信息密度](../transmission/cost.md)、[回推](../transmission/notch.md)的局部估计。不依赖 W |
 | T27 | [平稳计划](stationary.md)。固定误差预算后可用一档平稳高度，任意两端距离 $M$ 个单位，计划平均的条件互信息至多 $Ce^{-cM}$。允许穿带真角，所有磁聚点有相应上界 | T26、[探测整盒](../sampling/probe.md)、[逐棵计数](../multiplication/uniform.md#多个初始外点逐棵计数)、[整表紧性](../pressure/report.md)、[单盒预测](../aperture/cube.md)的内缩方法。不依赖 W |
+| T28 | [同厚度的逐框增量](frame.md)。对孔外测试将单枚磁腿的增量定位于真磁环带。扣去首磁项后全部小框的配对趋零 | W、T27、[薄壳四项差](../membrane/shell.md)、[无限中面](../mask/middle.md)、[空球预测](../gradient/regular.md)、[奇部余隙](../separated/spectrum.md)。未处理与外测同量级的框 |
+| T29 | [单枚磁腿的孔外光滑核](exterior.md)。孔径 $d$，在孔内有直至高度零的奇延拓，$k$ 阶导数的 $L^r$ 范数至多 $C d^{1-\Delta-k}$，$1<r<2$。任意有限个有正时间余量的磁词预测之积可在点尺度取一次项 | W、[单腿矩](../mask/root.md)、[孔外实差商](../mask/puncture.md)、[四份孔外记录](../mask/causal.md)。未证一次系数为零 |
 
 ## 高阶路线的余项
 

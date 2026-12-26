@@ -1049,3 +1049,18 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X451 | [高阶增序响应](surplus/moment.md)、[强轴远处起伏](surplus/spread.md)给[自然剂量自发磁化](surplus/strong.md)及指数 $\Delta/(3-D_2)$ | X398–400、[混合一荷核](pulse/alltime.md) | W。自由穷竭后再从正侧撤去一次场 |
 | X452 | [所有半径的易轴](surplus/full.md)给 $\lambda\Gamma_s\asymp1$ 时 $m_+(\lambda)\asymp\sqrt{g_s}$ 及混合正场的弱轴质量、行和与压强。[截断盒增压](surplus/bulk.md)误差为逆边长阶 | X364–368、X451 的原格论证、[齐次场](surplus/record.md) | 无 W。$g_s$ 为一荷轴向二点，$\Gamma_s=s^3b_s$ |
 | X453 | [二荷磁化取等](surplus/equal.md)识别有序场的归一偶磁矩。[纯二次场轴](surplus/edge.md)上磁聚点决定正侧的归一自发磁化及局部联合律，自由态给两侧等权混合 | X452、X451 的增序、[一轴](operator/axis.md) | 正二次剂量至多可数个间断点例外。W 下无例外 |
+
+## 后验尾、局部改值和等时单腿
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X454 | [全部内胞可同时改值](pulse/tube.md)。[同域弱行](sampling/replica.md)和[等待长度生成函数](sampling/energy.md)把路径合并为正收缩和插行，控制线性次数的迁移 | X401–403、[体窗压强](comparison/source.md) | W。生成函数尚未推到参数一 |
+| X455 | [四行的重心配对](pulse/simplex.md)给四活动行的指数检验。[交错 Hermite 投影](pulse/hermite.md)在升振幅后只保留三次项 | X454、[单纯谱隙](sampling/simplex.md) | W 用于非共形下的必要条件。投影本身适用于一般高斯报告 |
+| X456 | [连续时间的整个函数](sampling/analytic.md)与[虚轴反演](sampling/speed.md)使非共形要求后验前四特征值和的积分 $V_4$ 满足 $\Pr(V_4\ge u)\ge l^{-C_\epsilon}e^{-(1+\epsilon)u-C_\epsilon\mathcal V}$ | X403、[真实布朗试验](pulse/gaussian.md) | W，选有正配对的设计，$0\le u\le cl$。$\mathcal V$ 为确定观测时钟的总相对变化，需至多小常数乘 $l$ |
+| X457 | [撤去网格](sampling/continuum.md)以任意固定阶后验累积量的高频误差给**完整齐次白报告**的同一必要概率下界 $\Pr(V_4(L)\ge u)\ge L^{-C_\epsilon}e^{-(1+\epsilon)u}$ | X456、[全表 Hilbert–Schmidt 协方差](isolation/white.md) | W 和不共形，任意固定正强度，$0\le u\le cL$。证明某处 $\log L=o(u),u=o(L)$ 的严格 $1+\delta$ 上尾就能推出 C |
+| X458 | [确定性逆热流](interior/speed.md)给 $V=2\int_0^1t\Lambda_4(C_t(Y_t))dt$ 的必要尾率 $(1+\epsilon)/2$，允许只检验某段实际伸长 | X455–456 | W 和不共形，固定截断有限窗设计。这里的路径律与 X457 不同 |
+| X459 | [五个典型标签的矩凸组合](interior/barycenter.md)及[并列的局部质量](interior/selector.md)要求两处近最大分量。[优先匹配](interior/priority.md)、[位移约束](interior/resolvent.md)和[外幂加权](interior/separate.md)在至多 $k$ 座远盒外保留比较 | X408–409、X454、[凸输运](exit/monge.md) | 并列结论用 W 和不共形。互远盒比较须放大主坐标的相对权，未恢复辅助块的原单位 |
+| X460 | [弱矩下的极点积分](multiplication/weak.md)、[主子式切片](multiplication/minor.md)和[五坐标改值](multiplication/five.md)给[一次坐标平移](multiplication/increment.md)的充分检验。[投影位移](multiplication/motion.md)已得自选改值的一阶矩消失幂 | X416、[逐坐标位移](witten/minor.md) | 用于共形候选族的可数性。高矩增量及维三三点检测未得 |
+| X461 | [细圆管的面积配对](pruning/circle.md)将伸缩及竖直平移的积分化为有向面积乘应力迹 | X403 的三扇区背景、[分离谱](separated/spectrum.md) | W。沿圆周的局部原函数分解尚缺 |
+| X462 | [给定孔外的逐框增量](twoleg/frame.md)按环带定位奇部。[零高度的光滑核](twoleg/exterior.md)对孔外投影同时取切向和法向导数 | X438、[一枚磁腿](mask/leg.md) | W。逐框界在外测与框同量级处仍有剩项 |
+| X463 | [三扇消失矩窗](pruning/plane.md)及[非局部余项](pruning/nonlocal.md)给等时测试的必要误差。对[单一固定的单位质量窗](pruning/root.md)，若 $R^\Delta$ 倍的 $U_1$ 三维局部最优 $L^p$ 误差某个正矩在几何尺度平均下极限为零，则 $\ell(f,A)=0$，含多份有隙预测的乘积 | X438、X440、[等时导子](membrane/equal.md) | W，$p<2$ 充分近二。局部逼近率未得。这里只处理混合单差一次项 |
