@@ -9,7 +9,7 @@ $$
    G^\circ=G-\operatorname{diag}(G_{ii}),\qquad
    \boxed{\qquad H^{-1}+G^\circ\succeq D^{-1} .\qquad}              \tag{1}
 $$
-这足以推出所引回归问题 (1)，那里只需从 $G$ 扣去一部分对角。一般的 (1) 尚未解决。以下两种情形各自足够，且结论允许任意多份直和。
+这足以推出所引回归问题 (1)，那里只需从 $G$ 扣去一部分对角。一般的 (1) 为假，下文给出[八槽反例](#八槽反例)。以下两种情形各自足够，且结论允许任意多份直和。
 
 * 将 $G$ 沿对角合同归一到 $G_{ii}=1$ 后，有 $\|G^\circ\|_{\rm op}\le1/4$。
 * 存在列 $a\ge0$，使 $G-aa^\top$ 为非负对角阵。
@@ -163,3 +163,72 @@ $$
                 \le\frac{\alpha}{\alpha+1}D_i ,
 $$
 这就证明 (5)。
+
+## 八槽反例
+
+取 $N=3$，两组各 $m=4$ 个槽。组内每项 $G_{ij}=1$，组间每项 $G_{ij}=a=2/5$。这是两根非负单位向量各重复四遍的 Gram 阵。以 $P_{r,s}$ 表两组各 $r,s$ 个槽的真空权，则
+$$
+ P_{r,s}(a)=(\alpha)_r(\alpha)_s
+      \sum_{k=0}^{\min(r,s)}
+       \binom rk\binom sk\frac{k!}{(\alpha)_k}a^{2k}.
+$$
+其中 $(\alpha)_r$ 是升阶乘。确实其指数母函数为
+$((1-x)(1-y)-a^2xy)^{-\alpha}$，先展开 $a^2$ 再读 $x^r y^s$ 即得。
+
+记 $P=P_{m,m}(a)$。固定槽 $i$ 对另一组的 $H_{ij}$ 求和得到 $P'(a)/(2m\alpha P)$，因为标记一条跨组步后余下的是同一对端点之间的开路。再用 $(HG)_{ii}=1/\alpha$，$H$ 的行和与对角元分别为
+$$
+    h=\frac1\alpha+(1-a)\frac{P'(a)}{2m\alpha P}
+      =\frac{1051104790}{1191738129},
+       \qquad D_i=\frac{P_{m-1,m}(a)}{P}.
+$$
+于是 (1) 的左减右在全一列上的特征值为
+$$
+     \frac1h+m(1+a)-1-\frac{P}{P_{m-1,m}(a)}
+        =-\frac{3906240203616}{3640425235067725}<0 .
+$$
+加足够小的正对角后仍违反 (1)，也可要求 $G$ 正定。
+
+## 至多扣去一半对角
+
+更一般地，若给一个固定 $\delta$，要求对任意有限个槽和相应的 $G$ 都有
+$$
+           H^{-1}+G^\circ+\delta\operatorname{diag}(G_{ii})
+                                      \succeq D^{-1},                \tag{6}
+$$
+则对每个 $N\ge3$ 都必须有 $\delta\ge1/2$。这不排除[原问题](../onset/score.md)中的比较。尤其下面的重复槽未加私人对角时，原问题在极限中可保留 $\delta=1$。
+
+取有限铁磁单位球面图，对称耦合 $J$ 对角为零，每条无向边的指数权为 $J_{ij}s_i\cdot s_j$。在各点复制 $m$ 枚槽，按[重复槽逼近](../onset/ban.md#两种极限)取
+$$
+ B=(mI-J/2)^{-1},\qquad G=EBE^\top,\qquad
+ V_{ij}=\alpha^{-1}\mathbb E(s_i\cdot s_j),\qquad
+ \lambda_i=\tfrac12\sum_jJ_{ij}\mathbb E(s_i\cdot s_j).
+$$
+其中 $E$ 为槽对点的关联阵。将 (6) 左减右按等距阵 $E/\sqrt m$ 压缩再乘 $m$，令 $m\to\infty$，极限为
+$$
+     L+\delta I,\qquad
+     L=V^{-1}+J/2-\operatorname{diag}(\alpha+\lambda_i).              \tag{7}
+$$
+
+事实上 $m^{-2} E^\top H E\to V$，而重复槽的置换对称使该压缩子空间对 $H$ 不变，故逆阵项给 $V^{-1}$。另有 $mB=I+J/(2m)+O(m^{-2})$。对角项中，点 $i$ 的任一槽都有 $D_{ii}^{\rm slot}=\mathbb E_{\pi_m}(1/q_i)$，其中
+$$
+ d\pi_m(q)\propto Z(q)\prod_i q_i^{m+\alpha-1}e^{-m q_i}dq_i ,
+$$
+$Z(q)$ 是平方半径 $q$ 的角配分。关于 $q_i$ 分部，
+$$
+      (m+\alpha-1)\mathbb E_{\pi_m}(1/q_i)
+          =m-\mathbb E_{\pi_m}\partial_{q_i}\log Z(q)
+          =m-\lambda_i+o(1).
+$$
+最后一步由 $q$ 集中到全一列和导数上界
+$|\partial_{q_i}\log Z(q)|\le\sum_j J_{ij}\sqrt{q_j/q_i}/2$ 得到，固定阶正负矩均由所引 Gamma 逼近控制。这给 (7)。
+
+注意 $\operatorname{tr}(VL)=0$。故若取 $\delta=0$，任何 $L\ne0$ 的物理图都会破坏 (6)。为得到统一限制，取 $n\ge2$ 个点的完全图，边强均为 $j$，令 $t=\mathbb E(s_1\cdot s_2)$。$L$ 在全一列上的特征值为
+$$
+       \frac{\alpha}{1+(n-1)t}-\alpha+
+                           \frac{n-1}{2}j(1-t).
+$$
+固定 $n$ 令 $j\to\infty$ 时，
+$$
+       j\binom n2(1-t)\ \longrightarrow\ \frac{(N-1)(n-1)}2 .
+$$
+确实，固定第一点后，$F=\sum_{i<l}(1-s_i\cdot s_l)$ 只有全对齐的一个零点。其切坐标二阶项是 $\sum_{i<l}|u_i-u_l|^2/2$，$u_1=0$，正定。对 $e^{-jF}$ 及 $jF e^{-jF}$ 同时作 $u\mapsto u/\sqrt j$，小邻域内有高斯支配，外面指数小，故后者与前者积分之比趋于切空间维数的一半。这就证明所示极限，并给 $L$ 的该特征值趋于 $-(1-1/n)/2$。最后令 $n\to\infty$ 即得必要条件。
