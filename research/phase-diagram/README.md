@@ -3,7 +3,7 @@
 问题和精确定义见[入口](ENTRY.md)。已形式化的起点和原单元研究稿见[输入](input/README.md)。以下新增结果均为数学研究稿，待复核。**阈值重合、一般分量数无重入及任意临界 Gibbs 态唯一性仍待解决。**
 [结果清单](RESULT.md)按直接依赖排列各项推导。[本轮交接](HANDOFF.md)按主目标列出最短的未证步骤。固定分量数的直接尝试可先看[三维 XY 的稀疏匹配判据](work/fidelity/matching.md)和[一般分量数的真实温度导数](work/disorder/seam.md)。
 
-**可和温区的任意边界。** 研究稿[周期磁化率有限时的唯一性](work/response/summable.md)给出任意固定有限 $N$、$\beta\notin\mathcal D_N$ 时的 Gibbs 唯一性，任意外自旋下的实际符号单臂一致指数衰减。[整个内盒](work/response/interior.md)的全变差与相对熵均一致指数小。[正场与有效尺度](work/response/reach.md)将任意边界唯一性也扩展到齐次非零场。证明先用[横向二点的平方根差](work/sign/julia.md)，再按[接到外界的壳点数](work/response/animal.md)处理异号冲突。$\beta_c$ 处磁化率发散，仍须处理临界长臂。
+**可和温区的任意边界。** 研究稿[周期磁化率有限时的唯一性](work/response/summable.md)给出任意固定有限 $N$、$\beta\notin\mathcal D_N$ 时的 Gibbs 唯一性，任意外自旋下的实际符号单臂一致指数衰减。[整个内盒](work/response/interior.md)的全变差与相对熵均一致指数小。[正场与有效尺度](work/response/reach.md)将任意边界唯一性也扩展到齐次非零场。[单臂](work/sign/annulus.md)和[固定窗最坏全变差](work/sign/sharp.md)具有横向轴质量给出的精确指数率。证明先用[横向二点的平方根差](work/sign/julia.md)，再按[接到外界的壳点数](work/response/animal.md)处理异号冲突。$\beta_c$ 处磁化率发散，仍须处理临界长臂。
 
 ## 磁化率与有序
 
@@ -17,7 +17,7 @@
 
 **冻结记录的幂次。** 任意有限分量的无磁化发散点，先在 $Q_{2R}$ 按任意外自旋取一根轴或一个平面的投影长度 $r$。令 $C^r$ 为同盒内耦合 $\beta r_i r_j$ 的自由方向点积。[有符号磁场的行列式](work/resample/determinant.md)与[多尺度磁窗](work/doubling/critical.md)给出某个 $\eta>0$，使 $\log\mathbb E\max_{x\ne y\in Q_R}(r_xr_y/C^r(x,y))^p\le C_p R^{1-\eta}$，其中 $0<p<3\dim P$，$P$ 是所取子空间。另有[高磁化点密度](work/resample/hot.md)和[原温的符号桥](work/resample/visit.md)。三分量的[冻结符号临界逆温](work/resample/order.md)几乎必等于抽表逆温 $\beta$，这里用零场平移不变态抽表，固定记录增加逆温 $s$ 后的自发磁化平均至少为 $c s^A$（$0<s\le1$）。关键是[易轴的自由穿越](work/doubling/interface.md)、[局部旋转耦合](work/resample/coupling.md)及[长簇粘接](work/doubling/gluing.md)。尚缺把抽表律同时改到 $\beta+s$。
 
-**有序点的真实质量。** 固定任意有限 $N$，在有序集的紧区间上，[正场横向质量](work/rootwave/pole.md)满足 $\tau_h\sim\sqrt{m h/\rho}$，并有幂次误差。[全部固定偶阶角流](work/rootwave/power.md)与[逐块实场](work/rootwave/expense.md)给 $N\ge3$ 时 $g(\mu)-\rho\mu^2/2$ 的对数指数恰为三，尚未确定系数。XY 上界可取 $O_\epsilon(|\mu|^{13/4-\epsilon})$。另有[单荷与磁化的过渡](work/rootwave/tangent.md)。
+**有序点的真实质量。** 固定任意有限 $N$，在有序集的紧区间上，[正场横向质量](work/rootwave/pole.md)满足 $\tau_h\sim\sqrt{m h/\rho}$，并有幂次误差。[全部固定偶阶角流](work/rootwave/power.md)与[逐块实场](work/rootwave/expense.md)给 $N\ge3$ 时 $g(\mu)-\rho\mu^2/2$ 的对数指数恰为三，[逐块熵](work/rootwave/equator.md)将下界提高到严格三次，尚未确定系数。XY 上界可取 $O_\epsilon(|\mu|^{13/4-\epsilon})$。另有[单荷与磁化的过渡](work/rootwave/tangent.md)。
 
 **有序点的横向条件图。** 保持抽表温度为 $\beta$。在相应纯态中，[冻结横轴绝对值](work/doubling/speed.md)及[冻结横向平面半径](work/doubling/radius.md)后，条件图的指数质量在 $\gamma<\beta$ 时几乎处处至少为 $c_\epsilon(\beta-\gamma)^{2+\epsilon}$。[质量上界](work/doubling/ceiling.md)也以正幂趋零。横向平面需要 $N\ge3$，其条件自由 XY 在 $\gamma>\beta$ 的齐向边界磁化为正。这不表示原球面模型已经排除重入。
 
