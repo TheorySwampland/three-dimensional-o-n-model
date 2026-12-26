@@ -15,3 +15,6 @@
 | Wf9 | [开形状上的一次项域](block.md)。单侧局部 $F=i[b,C]\le K C+K_0 I$ 即有支撑不扩大的 $b:\mathcal D\to\mathcal V$ 局部算子表示，可按 $C$ 算子图延续不等式 | [形状速度](../modular/shape.md)，无需全局自伴性或反侧界。只测试支在该片中的 $C$ 光滑向量 |
 | Wf10 | [一片开形状的单侧界](shape.md)给全域 $\mathcal R\ge(1-K/2)H$。亦可反向。若能在任意选的开片把 $K$ 取任意小，则全阶磁共形 | W、Wf3、Wf9、[光向复制](../copy/pair.md)。一次项、$C$ 均只在正半径内部使用，尚未给出 XY 的局部上界 |
 | Wf11 | [单侧局部条件与全域精确界等价](return.md)。消掉 $K_0$，右端甚至可取 $K\inf_\tau A_\tau[w]$。正号 $K\le3-2\Delta$ 即得全阶磁共形 | Wf9–10、[径向预解式](../copy/harmonic.md)、[磁维数阈值](../copy/curvature.md)。不要求 $b$ 有自伴实现 |
+| Wf12 | [正振子磁迹的复时间带](strip.md)。设 $d=\Delta-1/2$，$K=\mathsf M^2/4+R^2$，将磁点热迹乘 $(\sinh z)^d$ 后得到在 $|\Im z|<\pi$ 偶全纯的 $G$，$G''(0)$ 是外楔交半径差的严格正权积分 | W、[同阈值谱序](../atlas/causal.md)、[半径截断](../copy/harmonic.md)。不设曲率或角向界 |
+| Wf13 | [磁点谱的正和式](lattice.md)。$d$ 以下的谱和 $d$ 以上偏离 $d+2\mathbb N$ 的谱有严格正权平衡，任一边消失即得精确格上权重及全阶共形 | Wf12。另证[磁点低谱检验](../copy/oscillator.md)，不经数值估计。尚未排除格外谱 |
+| Wf14 | [半周期误差的高频下限](period.md)。若不共形，则每个充分大 $T$ 都有 $\|K(1+K/T)^{-m}(e^{i\pi(K-d)}-1)\gamma\|^2\gtrsim T^d$，$m>1+d/2$。高谱磁点支撑贴格距离为 $o(1/\lambda)$ 已足够给共形 | Wf12–13。只需沿一列判半周误差，无须给出低谱投影。回返估计未证 |

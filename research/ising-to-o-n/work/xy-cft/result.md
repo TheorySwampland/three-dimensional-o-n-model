@@ -848,3 +848,15 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X339 | [薄层趋向平面](membrane/rate.md)时法向 Fisher 信息至多 $C_\epsilon\delta^{2-d-\epsilon}$，$d<2$。[单板精确面积界](membrane/normal.md)为 $C P^2 w/\lambda$ | X297、[白报告尾](mask/tail.md)、[镜奇方差](packing.md) | 前者有统一覆盖常数，后者是半径 $P$、半厚 $w$、自然长度 $\lambda$ 的白表。估计只在法向使用 |
 | X340 | [两个平面芽](membrane/form.md)给法向双线性型。对[整面预测](membrane/limit.md)有 $B_{s+t}(f,g)=B_s(f,P_tg)+B_t(P_sf,g)$，其中 $P_t$ 是法向平移半群 | X295–297、X339、[整面后的远表](mask/far.md) | 先在固定正间距扩框。对紧片有平移模量界，未给整面二阶算子界 |
 | X341 | [无穷小项](membrane/generator.md) $D=\lim_{s\downarrow0}B_s/s$ 在平移光滑预测上存在，反对称、切向平移及伸缩不变。沿缝积分得全阶 Ward 导数，**C 等价于 $D=0$** | X340、[相邻两面](membrane/plane.md)、[同一变形的闭包](locality/smooth.md) | W。未证明该反对称型消失，尚不能假设有有界算子实现 |
+
+## 单磁腿的半周误差和楔位移
+
+用 $d=\Delta-1/2$ 和 X287 的 $K_*$、$\gamma$。本节取 W，使用压强前缀的部分另由 X333 和[压强均值](entropy/mean.md)供给。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X342 | [正振子磁迹](weakform/strip.md)乘 $(\sinh z)^d$ 后在 $\lvert\Im z\rvert<\pi$ 偶解析。[带正权的谱和式](weakform/lattice.md)精确配平 $d$ 下的谱及 $d$ 上偏离 $d+2\mathbb N$ 的谱 | X171、X287 的坐标、[局部半径截断](copy/harmonic.md) | 无曲率前提。两项之一消失即得共形，未排除低谱和格外谱同时存在 |
+| X343 | [半周误差](weakform/period.md)在非共形时每个充分大 $T$ 都满足 $\|K_*(1+K_*/T)^{-m}(e^{i\pi(K_*-d)}-1)\gamma\|^2\gtrsim T^d$，$m>1+d/2$ | X342 | 若高谱的磁点支撑距 $d+2\mathbb N$ 为 $o(1/\lambda)$，即得共形。未得这一精度 |
+| X344 | [热轨道的两个余弦](modulus/wave.md)或[固定一个余弦](modulus/ray.md)给振子谱底检验。[一枚质量窗](modulus/tail.md)也足够，只需检验该文低温尾的指数及系数 | X301、[质量嵌入](atlas/causal.md)、[质量局域](weakform/local.md) | 余弦差是有界乘子，曲率仍用形式读取。几种热尾均未由 W 给出 |
+| X345 | [高次负增长](modulus/amplification.md)表明若一次曲率有严格正下界且不共形，高次比值下确界必指数趋于负无穷。[精确指数](modulus/transfer.md)等于对数能量耦合宽度的一半 | X301、[光向复制](copy/pair.md) | 精确等式另用一次曲率双向界。尚未取得所需一次下界或耦合宽度 |
+| X346 | [逐段移动的恢复代价](copy/loss.md)上盖两整楔的联合响应。[平稳极限](copy/stationary.md)迫使单向能量收缩群有非真空固定分量。[指定剖面的交织](copy/implement.md)使整楔的 Bures 距离平方至多 $Cwm/(b\sqrt{ab})$ | X174 的压强条件、X333、[光面测度](action/moment.md)、[局部核性](equality/phase.md) | 位移长 $w$、高 $m\le b/8$，两楔间距 $a,b$。平稳极限需保真空、保右楔及光面位移，收缩假设未证。交织可为收缩 |
