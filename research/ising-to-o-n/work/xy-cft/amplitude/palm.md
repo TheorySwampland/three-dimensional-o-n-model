@@ -129,3 +129,9 @@ $$
 若 $u\Gamma_R\le z\Gamma_l$，其余标记满足 $S(v)\le u\Gamma_R$ 时，首达以后还必须在 $x_v+Q_l$ 留下至少 $z\Gamma_l$。由 (5) 其质量至多 $C g_D\Gamma_R\delta^\chi/z$。取 $z=\delta^{\chi/2}$，$\delta=u^\lambda$，$\lambda>0$ 充分小。由 $u\ge1/\Gamma_R$ 和正规变化，可同时保证 $\delta\ge R^{-\epsilon_0}$ 与 $u\Gamma_R\le z\Gamma_l$，只需先处理充分小的 $u$ 和足够大的 $R$。合并得到 (1)，其余用一次矩即可。
 
 (1) 限制的是一枚典型时间标记以后的**单侧**时间。先选一条任意游程，再取其入点，会给标记律带来额外偏置，不能直接沿用此结论。
+
+## 缩小门槛与非常小的时间
+
+(1) 还可对 $0<u\le1$ 和任意 $0<h\le h_0$ 使用，右端改为 $C h^{-P}g_D\Gamma_R u^{c'}$，其中 $P<\infty,c'>0$ 固定。所有固定邻域的外框都可用最初的 $h_0$。当 $\delta\ll h$ 时 (5) 在末次反读仅须把 $b_R$ 换为 $b_{\lceil hR\rceil}$，相对损失至多固定的 $h^{-1}$ 幂。其余比较无需新的 $h$ 依赖。当 $\delta=u^\lambda$ 不小于 $h$ 的固定小倍数时，取 $P$ 充分大就可改用一次矩。
+
+最后，对任意一次到达，停留内所求标记的长度至多 $u\Gamma_R$。在 $U$ 内全部到达数的未归一均值至多 $C g_D\Gamma_R$。确实指定 $x$ 的首次到达后，依[单点提高振幅 (3)](distinct.md#顺序选点)在后段得到到达总数的一致条件均值上界，故以命中质量为单位即可。该质量是 $H_{at}(x)\le Cg_D b_R$，用[一访](../../switch/visit/ordinary.md#一访与二访)及[单远端](../../large-charge/onefar.md#结论)。对 $u<1/\Gamma_R$，将 $u\Gamma_R$ 与 $u=1/\Gamma_R$ 时已有的 $\Gamma_R^{-c}$ 取小，即得 $u^{c/(1+c)}$ 的上界，仍允许上述 $h^{-P}$。
