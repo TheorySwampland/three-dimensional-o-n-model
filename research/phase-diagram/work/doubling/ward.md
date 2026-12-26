@@ -1,4 +1,4 @@
-# 真实正场下的逐边响应与场磁化率倒数
+# 真实正场下的逐边响应与纵横亏损
 
 研究推导，待复核。有限铁磁单位球面图，$N\ge3$。齐向场 $\sum h_i X_i$，$h_i\ge0$。取另外两根轴 $Y,Z$，置 $z=Y+\mathrm iZ$。以下用非负窗下标作线性组合，记
 $$
@@ -19,13 +19,14 @@ $$
        |T-PM_w|^2&\le (L_w-M_w^2)(K^2-P^2).
  \end{aligned}}                                                     \tag{1}
 $$
-第二式也即控制中心化之后 $|s_w-\langle s_w\rangle|^2$ 与 $X_u$ 的协方差。对三维齐次偶周期图，$h_i=h>0$，$M=M(\beta,h)$，有
+第二式也即控制中心化之后 $|s_w-\langle s_w\rangle|^2$ 与 $X_u$ 的协方差。在三维齐次偶周期图上，$h_i=h>0$，$M=M(\beta,h)$，$S=M/h$，$M'=\partial_h M$，$g=\langle s_0\cdot s_{e_1}\rangle$，则
 $$
         \boxed{\qquad
-           \left|\partial_\beta(h/M)+12\right|\le24\sqrt2 .
+           |\partial_\beta M-12 M M'|
+                 \le 6\sqrt{(2+2g-4M^2)(S^2-M'^2)} .
               \qquad}                                               \tag{2}
 $$
-这里 $M$ 在有限图上取单点磁化。体极限的 $h/M$ 在任意两个正逆温度间的割线斜率也满足 (2)。在 $N=3,4$，[倾斜投影](../../../ising-to-o-n/work/phase-diagram/reciprocal.md#一均匀场)的常数较好。(2) 的常数不随 $N$ 变。直接在零场用[点积磁化率](inverse.md)可以进一步改善 $N$ 的依赖。
+这是中心化后的改键响应界。$N=3,4$ 另有[倾斜投影](../../../ising-to-o-n/work/phase-diagram/reciprocal.md#一均匀场)对场磁化率倒数的比较。
 
 ## 允许实平移
 
@@ -69,12 +70,15 @@ $(P M_w-T)^2\le(L_w-M_w^2)\delta(2K-\delta)$。这包括二次项为零时对一
 在任意图上取 $w=e_i+e_j,u=e_x$，则 $L_w\le4$，$K=K_{ix}+K_{jx}$。从 (1) 得
 $$
  \left|\partial_{J_{ij}}M_x-(M_i+M_j)(K_{ix}+K_{jx})\right|
-   \le 2\sqrt2(K_{ix}+K_{jx})\sqrt{(M_i+M_j) M_x}.
+   \le 2\sqrt2\sqrt{(K_{ix}+K_{jx})(M_i+M_j) M_x}.
                                                                     \tag{4}
 $$
-齐次周期图上，$\sum_{ij}(K_{ix}+K_{jx})=6 M/h$，求和按无向边，用 $G_{xh}=2M$。于是
+这里横向核在根号内。此前一版将其移到了根号外，应撤去由此推出的全分量 $h/M$ 一致斜率界。
+
+齐次周期图上改用 (1) 第二行。按无向边求和时，$\sum_{ij}(K_{ix}+K_{jx})=6S$ 由 $G_{xh}=2M$ 得到，$\sum_{ij}(P_{ix}+P_{jx})=6M'$ 由实场微分得到。由 (3) 或空轴比较知 $K\pm P\ge0$。于是
 $$
-   \sum_{ij}\left|\partial_{J_{ij}}M_x-2M(K_{ix}+K_{jx})\right|
-                               \le 24\sqrt2\,M^2/h ,
+    \sum_{ij}|\partial_{J_{ij}}M_x-2M(P_{ix}+P_{jx})|
+       \le \sqrt{2+2g-4M^2}\,
+                  \sqrt{6(S+M')\,6(S-M')},
 $$
-这给出 (2)。体极限先积分再用[非零场唯一性](../response/reach.md)。最后 $h\downarrow0$ 时固定逆温度上的 $h/M$ 或趋于正数或趋于零。式 (2) 本身没有保证已经为零的极限继续为零。
+用的是对两因子平方根的 Cauchy。由此即得 (2)。
