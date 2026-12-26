@@ -1080,3 +1080,16 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X472 | [两组错开斜带](fixed/alternating.md)使扣除公共加性测度后的一阶余项在横向递增改参下不变。余量可用正平台与其相反数检验 | X426、X377 | 无 W，仍缺该质量检验 |
 | X473 | [异侧长斜翼和薄带](selection/band.md)给除以相对厚度后的角档可和界，允许两边跨过参考线及各自带内附加条件。恢复 X243 中需要的异侧平均小量 | X370、X372、[水平力](secant/platform.md) | 原格平均。X243 原链式比较仍撤回，此处未得 X284、X304、X318 的快率 |
 | X474 | [平静过渡的一对有序不动聚点](selection/passage.md)可替代逐步严格单调。[沿一根轴作纪录](selection/record.md)把高阶试验限到单侧二点斜率纪录 | X425、X427、[访问条件](isolation/passage.md) | 未得平静场上所列不等式。端点比较和局部访问仍须另证 |
+
+## 热损失、光面最低扭率与局部时间片
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X475 | [正向热步](weakform/outward.md)的边界损失 $D_T$ 是两份实时间酉之差的正积分。由[随机时间的尾](weakform/tail.md)与[时间平均标签](weakform/label.md)，在真实图稠密输入上有 $D_T[v]\le H[v]\int_0^Te^{(1-2d)s}ds$ 即得 C | X431–433、[振子谱](copy/harmonic.md) | W，$d=\Delta-1/2$。这里 $H$ 是质量平方除以四。未证所需上界 |
+| X476 | [混合内积](copy/mixed.md)及[一条磁热轨道](modulus/one.md)只需一枚磁输入的加权损失。[非零磁迹](copy/single.md)及[图闭包](weakform/trace.md)允许在实际质量域内逼近纯磁输入 | X475、X431 | W。需所述加权可积性，或相应的图闭包条件 |
+| X477 | [真实楔内单磁窗](weakform/probe.md)可换成[一枚有界局部制备](modulus/bounded.md)。[低频过滤](weakform/filter.md)及[推至无穷的终端](weakform/terminal.md)给另外两种实际检验，后者允许整锥标准投影非满 | X475–476、X433 | W。低频下界或终端损失有限仍待证 |
+| X478 | [相邻热长](copy/difference.md)与[略低门槛](copy/near.md)给[临界权增长](copy/critical.md)判据。用[低谱切分](copy/low.md)、[次指数余量](copy/stretch.md)及[热轨道对数凸性](copy/convex.md)，只需单枚真实磁高斯 $g$ 满足 $\limsup T^{-1}\log(2+D_T[g])\le1-2d$ 即得 C | X475–476、X431 | W。也可用一段正时长损失有限与一列小半径权有正确主幂。两条件均未证 |
+| X479 | [一次短时模共轭比较](modulus/short.md)给 $\rho_b(s)\le(1+b(1-e^{-s}))^{-\Delta}$，只需一个充分短的固定参数对取等即得 C。不共形时有与半径二次矩亏损成比例的严格差 | X431、X475、X477 | W，$b,s>0$ 且 $(1+b)s$ 足够小。缺反向比较 |
+| X480 | [偏心点对的光面密度](pairball/profile.md)确定正剖面。[纯自旋二的光线积分](pairball/abel.md)与[有限自旋](pairball/finite.md)限制活跃自旋只有二。[远端上盖](pairball/tail.md)及[最低扭率](pairball/minimum.md)给一般情形 $1<\tau_*\le2\Delta$，$w_{2+\tau_*,2}<0$ | X434、X394 | W。除光面密度外另取磁四点共形、$B_{\rm mag}=0$。最低扭率只指与真实螺旋度二配对活跃的谱，未排除该分支 |
+| X481 | [两列有号谱](pairsector/mixture.md)可满足所列中点式，正剖面亦可与[质量和形状](pairsector/model.md)在同一模型实现 | X434、[质量方程](atlas/pencil.md) | 仅为约束的局部模型。没有实现交叉对称四点或局域 Lorentz 网 |
+| X482 | **[环带耗散实现局部时间片](pairsector/damping.md)**。双锥内任意正厚中心时间片的磁代数等于双锥磁代数。平坦权插值给共同光滑域的收缩半群，局部交织再以短时平移去掉像空间限制 | X391–392、X435 的[几何加长](pairsector/advance.md) | W。不要求截断荷有一次相对下界或本质自伴。抽象步骤要求对实际局域对易代数的从属、局部平移及多项式图界 |
