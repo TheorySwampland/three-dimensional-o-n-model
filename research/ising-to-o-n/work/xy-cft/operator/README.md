@@ -14,3 +14,8 @@
 | O8 | [同一时钟各层的后验方向矩](direction.md)同时允许任意多组、事后选择方向 | W、H、[多区域的路径熵](../exit/many.md)。只付每层所选胞数的指数 |
 | O9 | [稀少大值的位置](sparse.md)允许多源分歧的十三阶矩开根后损失对数幂 | O6–8、[跨层高水平检验](../clock/level.md)。还需该检验及本文的成团项 |
 | O10 | [单位圆上的树](tree.md)即使先验有限距离独立、任意共同钉扎下的局部失配平均指数小，单时刻任意大指数矩仍可能失败 | 有限图。边势不同于铁磁 XY。没有否定时钟传播 |
+| O11 | [振幅、无标号分区与白表共享的信息](information.md)至少按正幂增长，分区情形与 $(N/R)^3$ 同阶，$vV_R\asymp1$。连续二荷一色和白表一色的联合律与边缘积互相奇异 | O3、O4、[白表密度矩](../arm/moment.md)。连续奇异性只需 W |
+| O12 | [两张原格真壁之间逐荷的秩一逼近](wall.md)在同一删边权空间有 Hilbert–Schmidt 误差。首荷按真磁腿归一后，余项严格复合且在多对数倍率有幂降 | H、[硬端模板](../report/wire.md)、[两刀权](../smoothing/collar.md)。首荷归一另需 W，固定剂量检验成立时取任意倍率 |
+| O13 | [硬端与磁窗的二阶子式](minor.md)给 $\lambda_j<p_j\Rightarrow\lambda_2+\lambda_{2j}\le2(\lambda_j+p_j)$，另给同图弱根和正交表的子式平方和 | O12、[单镜到壳](../screen/crossbox.md)、[磁主幂](../multiplication/lower.md)。不需正场检验 |
+| O14 | [磁二点倾斜下多壳判别](detect.md)将 O3 的漏失均方误差降为 $\exp(-c\log N/\log\log N)$，若有固定剂量检验则为严格负幂 | O3、O12。两组位置的原密度均保留严格负幂 |
+| O15 | [两窗折点无缺项](corner.md)，相隔 $m$ 个活跃下标的归一反射内积至少 $M^{-mv-2p_m(\alpha+\beta)+o(1)}$ | [混合窗](../twoleg/mixture.md)、[原格单端磁下界](../multiplication/lower.md)、双定向与双份 Ginibre。未给跨多个折点的统一角度 |

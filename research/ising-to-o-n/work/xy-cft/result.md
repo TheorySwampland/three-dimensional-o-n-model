@@ -613,3 +613,14 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X225 | [有源半群](fixed/source.md)给磁场的能量带算子界。[虚源补偿](fixed/contact.md)在任意方差单位聚点上给 $\lvert E e^{i\Phi(f)}\rvert\le e^{-c_0\|f\|_2^2/2}$ 及有序矩阵收缩 | G1、X182 的反射空间、[接触分解](../os/field.md) | 能量带界用分离二点的远端可积性。虚源界无需此条件，$c_0$ 为二点接触质量。未断言可分出独立白噪声 |
 | X226 | [一次访问内的端点](selection/endpoint.md#只比较一次访问内的端点)只须比较整段留在邻域中的两时刻。[细盒压强相消](relative/pressure.md)给同规格辨认的实方向检验 | X184–185、[完美集访问](isolation/passage.md) | 仍要局部访问条件。压强法的平均一阶版要求更新导数没有体积本征值 |
 | X227 | [高斯格胞的增益与终点](relative/gaussian.md)给另一种实际尺度步。用远壳和铁磁增边，连续同规格可辨认两份等式场 | X130、[格胞精确求和](isolation/adaptive.md)、[接线损失](stress/hole.md) | 终点需 H 或两条实现列上的小接线趋零及根条件的连续版本。仍缺实际强坐标、单位圆谱分类与互易 |
+
+## 带权真壁与逐胞改值
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X228 | [振幅和白表共享的信息](operator/information.md)至少按格长正幂增长。给全图无标号簇时，信息量与 $(N/R)^3$ 同阶，$v V_R\asymp1$。连续二荷一色与白表一色的联合律和边缘乘积互相奇异 | X167–168、[白表矩](arm/moment.md) | 离散量级用 W、H。连续奇异性只用 W，方向取该文的非退化组合 |
+| X229 | [两道真壁](operator/wall.md)背向各切一次，在同一权空间给出逐荷 Hilbert–Schmidt 估计。首荷以两枚真磁腿投影后，在多对数倍率上有幂降。[多壳筛位](operator/detect.md)的漏失均方误差至多 $\exp(-c\log N/\log\log N)$ | X168、[硬端模板](report/wire.md)、[两次切口](smoothing/collar.md) | 逐荷估计用 H，磁归一与筛位加 W。另有 U 时筛位有严格幂降 |
+| X230 | [真壁二阶子式](operator/minor.md)给出 $\lambda_j<p_j\Rightarrow\lambda_2+\lambda_{2j}\le2(\lambda_j+p_j)$ | X198、X229、[单镜面到壳](screen/crossbox.md) | W、H。对删弱图另有同图子式平方和界 |
+| X231 | [多尺度四臂的指数矩](density/forest.md)给[共同删边图的密度插值](clock/patch.md)，改动数的局部增长维数不超过 $2\gamma$ 时，远真角边缘有逆密度 $1+\epsilon$ 阶矩 | [多处四臂](charge/core.md)、[小接线](smoothing/pin.md)、[删边比较](smoothing/collar.md) | H，$\gamma>1/2$ 为小接线指数。每片最细改动需有界，尚未覆盖完整二维切口 |
+| X232 | [多源预算](operator/sparse.md#多源只需检查到对数幂)只需在严重度 $n$ 上测至多对数幂个源。[星形链](sampling/star.md)擦去旧胞后单次移动在二阶收缩，[逐胞填充](sampling/chain.md)只检验四维上端及一阶面 | X169–170、[多段分隔](transmission/ramp.md) | 星形链为有限表。共形应用用 W、U。尚缺跨层保留保护圈的分支数及所弃移动误差 |
+| X233 | [相邻阶增量保序](twoleg/order.md)、[局部计时](twoleg/local.md)及[混合两窗](twoleg/mixture.md)把坏纪录的夹角损失限到有限个折点。[共同背景](operator/corner.md)给单次改腿的内积下界 | X162、X198–199、[双向定向数](pole/gram.md) | 保序为有限图。坏纪录分析用 W、H。仍须在多次换向后保持足够大的内积 |
