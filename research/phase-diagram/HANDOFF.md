@@ -27,6 +27,9 @@ $$
 
 ## 固定分量数的阈值与重入
 
+* [高斯重抽](work/resample/channel.md)允许读数噪声和重抽温度从 $b$ 同时改到 $t$，对全分量的一、二活动轴有严格导数增益。三分量在无磁化发散点的一次新报告已有强侧幂磁化与弱侧指数质量。若要迭代，尚缺改变原样本后的后验单点控制。
+* [一侧扣费](work/response/column.md)加强了实际喷洒对长路的容量增益。XY 在每个无磁化发散点有[根簇容量和二点](work/sign/potential.md)与[冻结磁化](work/sign/field.md)的因子 $\exp(c_s\sqrt{\log R})$，仍可能无无穷簇。试去掉[旧路容量](work/sign/broad.md)的两尺度假设。一般分量可用[逐张活动平面长度表](work/sign/curvature.md)的转角代价，仍须处理条件核的随机性。
+
 * [互补单荷的表面压强](work/rootwave/surface.md)用一个函数识别两种阈值。发散集上，[撤去反荷](work/response/release.md)给 $h\Sigma'(h)\gtrsim h$ 和[面积谱](work/rootwave/area.md)的负一阶矩发散。若 $m=0$，[对偶上界](work/rootwave/upper.md)及实场幂给 $\Sigma(h)\lesssim h^{32/61}$，仍允许两界之间的增长。[共轭铺盒](work/response/stripe.md)把局部窗压强与体增压之差控制到 $C\Sigma(h/2)/L$，包括任意固定阶场导数。[体积谱](work/response/count.md)在 $[0,h]$ 的质量至多为 $C\Sigma(h/2)^{3/2}$。[同一场的三次矩](work/rootwave/triangle.md)和[极小根对数权](work/rootwave/hole.md)还可只用有场纵横核的一次矩。[实角和虚角](work/rootwave/phasefield.md)给出[联合压强](work/rootwave/ramp.md)与[曲率的条件方差](work/rootwave/fluctuation.md)的全分量比较。下一步须利用温度变化，证明在任一发散点右方有 $\liminf_{h\downarrow0}\Sigma(h)/\sqrt h>0$，并处理可能的有序右端。
 
 * [真实长键](work/response/criterion.md)对所有固定 $N$ 统一检验两种失败。增压 $P$，最近邻增量 $d$，距离 $R\asymp P^{-1/3}$ 的长键最小增量 $Y$。只在 $Y>0$ 处，若 $d+C(\beta)P\gtrsim Y/R$ 且 $C$ 局部可积，就可证明阈值重合并排除重入。[等增压场带](work/pressure/strip.md)另给阈值差下的有符号比值上界 $C R^{-9/8}$，不需先压住负部。还缺短键的反向控制。[负部预算](work/pressure/budget.md)允许对数级损失。已有[低频谱场导数](work/response/band.md)和[长键首项](work/response/distance.md)不提供高频符号。
@@ -43,6 +46,8 @@ $$
 * [大分量窗口](work/large/beyond.md)把全部候选相界压至 $NG_0-\sigma$ 附近宽 $O(N^{-1/2-\eta})$ 的区间。[周期穿越](work/large/over.md)仍需 $L\le N^{1+10^{-6}}$。即使对每个固定幂都成功，也不允许先固定 $N$ 后送 $L\to\infty$。没有证明存在对所有 $N>N_0$ 的阈值重合或无重入。
 
 ## 任意临界边界
+
+* 自由柱可将[所有切口同时减到迹三](work/centerstep/posterior.md)或用[完整报告](work/centerstep/fourth.md)。同强端场的[一阶响应](work/response/capacity.md)及[减弱跨块键判据](work/response/propagator.md)都还须控制增益沿高斯记录的累积。
 
 * 对所有 $N$ 的任意外界，[带权采样](work/sampling/surface.md)把任一固定偏差的异常点数压至 $O(R^{2-9/10231})$，[长臂](work/sampling/cluster.md)允许各中心预先取不同投影轴。仍可能在指定点异常。另见[无无穷开簇的方向](work/sign/subspace.md)与[平方投影亏量](work/sign/plane.md)。[消去配对余项](work/sign/sweep.md)已使[三分量一根轴无共存](work/sign/hemisphere.md)及[四分量两轴条件](work/sign/partial.md)足够。三分量剩下的异纯态必须对每根预定轴几乎必然有异号无穷簇共存。定量地，见[逐边选桥](work/sign/scale.md)和[两份开边](work/sign/double.md)，尚须控制实际接触边。[XY 的壁探针](work/sign/probe.md)及[三分量含洞外墙](work/sign/hole.md)只需某一预选轴的实际接触边数一阶矩有限，就能推出该 Gibbs 态等于参考态。
 
