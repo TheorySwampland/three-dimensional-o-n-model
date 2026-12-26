@@ -34,7 +34,7 @@ $$
 
 ## 任意临界边界
 
-* 对所有 $N$ 的任意外界，[带权采样](work/sampling/surface.md)把任一固定偏差的异常点数压至 $O(R^{2-9/12241})$，[长臂](work/sampling/cluster.md)允许各中心预先取不同投影轴。仍可能在指定点异常。另见[无无穷开簇的方向](work/sign/subspace.md)与[平方投影亏量](work/sign/plane.md)。[消去配对余项](work/sign/sweep.md)已使[三分量一根轴无共存](work/sign/hemisphere.md)及[四分量两轴条件](work/sign/partial.md)足够。三分量剩下的异纯态必须对每根预定轴几乎必然有异号无穷簇共存。定量地，见[按接触概率重排](work/sign/order.md)，尚须控制实际接触边。
+* 对所有 $N$ 的任意外界，[带权采样](work/sampling/surface.md)把任一固定偏差的异常点数压至 $O(R^{2-9/12241})$，[长臂](work/sampling/cluster.md)允许各中心预先取不同投影轴。仍可能在指定点异常。另见[无无穷开簇的方向](work/sign/subspace.md)与[平方投影亏量](work/sign/plane.md)。[消去配对余项](work/sign/sweep.md)已使[三分量一根轴无共存](work/sign/hemisphere.md)及[四分量两轴条件](work/sign/partial.md)足够。三分量剩下的异纯态必须对每根预定轴几乎必然有异号无穷簇共存。定量地，见[逐边选桥](work/sign/scale.md)和[两份开边](work/sign/double.md)，尚须控制实际接触边。
 
 * 普通自由盒固定中心的全列收敛，已有 $N\le4$，另有[形式化的 $N\ge12$](input/README.md#任意临界边界)。[五平面研究推导](work/centerstep/center.md)在任一零磁化点再给 $N=10,11$，待复核。尚余 $5\le N\le9$。现有对数幂的上限为 $\log\lfloor N/2\rfloor/\log(1/0.2002)$，需越过一。在零场可逼近态中，[一个平移周期](work/rod/line.md)足以确定参考态。两者都没有覆盖任意外自旋。
 * XY 任意外角下，见[边界交接](work/center/status.md)及[条件核索引](work/interface/README.md)。若有互奇态，按独立均匀角固定某些无限稀疏集后仍有互奇态。[真实外墙](work/interface/wall.md)给出固定厚度薄层的条件尾平凡。还缺从薄层到原全格的控制。[相位导数](work/center/phase.md)中须控制记录概率随转角的重新分配，[两臂前段](work/interface/gram.md)中须控制相交修正。
