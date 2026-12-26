@@ -14,10 +14,13 @@
 
 ## 从原格比较接两项目标
 
-[比较及依赖 X1–X95](result.md#磁场唯一性与共形性的原格比较)把已取得的估计与条件检验分开。
+[比较及依赖 X1–X110](result.md#磁场唯一性与共形性的原格比较)把已取得的估计与条件检验分开。
+
+[Ising 的条件共形证明](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)从一条伸缩协变子列和分离磁矩表示出发。[两种步向的局部替换](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/ObservationBoundReduction.lean#L26)用到[带上费用的负幂](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Lattice/ExternalField/BandPower.lean#L28)。XY 的对应目标是在实际观测后控制远处对局部预测的影响。这里的 W 比给一条伸缩子列强。在同一有限图上把任意钉扎下的横向协方差与无场二点逐一比较，XY 有[反例](../ising-ii/background.md)，下列两种做法分别使用磁窗的镜奇估计和原格真角的条件分隔。
 
 * **局部反射与求和。** 在 W 下，[偏移镜面的单色估计](fold/offset.md)给 $s^{2\Delta+1-\epsilon}$ 镜奇增益，允许小端有任意固定强度，外侧双色测试覆盖小端。[分区单色的求和](gradient/color.md)把共形性归到两种确定次序下的[双根条件](gradient/ward.md)。不需柱曲率和单盒恢复。实际前缀上的充分高幂衰减尚未证明。
-* **从真角到磁观测。** 若另有标准柱曲率界 H，[普通桥的时间下尾](fractal/transit.md)给真端之间的[高精度屏蔽](fractal/screen.md)。[真盒与一次磁窗](transmission/magnetic.md)可以按信息比较。[多道分隔带](fractal/band.md)上只需读取中间尺度磁窗。宏观精度仍随格距增长，未得固定精度屏蔽或单盒恢复。
+* **从真角到磁观测。** W 和标准柱曲率 H 给[对数幂精度的屏蔽](fractal/series.md)。若有 W 和[固定剂量正场检验](winding/replace.md)，则得 [H](surface/warm.md)、[格距无关的精度与单盒恢复 (P)](tilt/iterate.md)及[多段分隔](transmission/ramp.md)。在后一结论中，预先给定的长方体真角和各点带噪读数都可贯穿两端，独立微调各段强度后，平均条件互信息小于强度的任意指定负幂。
+* **从分隔到共形。** [独立参数](isolation/mark.md)可用于[三扇区证明](isolation/sector.md)。仍须控制[局部试验门槛](isolation/full.md)随胞宽的变化。原格正场检验也还没有从 W 推出。
 * **单点检验。** 若一条磁子列有无接触纯幂二点，$1/2<\Delta<1$，只需证明[一枚正欧氏时间点的两次实投影上界](coboundary/heat.md)即可得到这条子列的共形性。尚缺该上界。
 
 * **从 W 推共形。** [严格维数和碰撞](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Collision/Result.lean#L18)已从 W 给出伸缩律及 $1/2<\Delta<3/4$。沿 [Ising 的条件证明](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)，先在一层内用[命中转体积](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/Erasure/Contact.lean#L38)和噪声平均取得[严格负幂](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/ExternalField/BandPower.lean#L28)，再逐层放大，才能把特殊共形响应局域化。XY 尚缺相应的屏蔽估计。[有号背景](../ising-ii/background.md)阻止直接套用逐背景比较。另有 [H 下的镜奇估计](smoothing/visible.md)、[单盒方向试验](entropy/compass.md)和[自然半径内的后验预测](witten/reveal.md)。H 也仍待证明。
