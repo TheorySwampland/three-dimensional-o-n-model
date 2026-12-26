@@ -33,6 +33,7 @@
 | S14 | [多尺度球壳净流上界](work/current/adaptive.md)与[磁径向大荷谱底的下界](work/current/rung.md) | I61、I37–I38、I40、I44、M13、XY 共形子列的纯荷词检测 | 自由临界 XY，标准柱曲率一致界和一条共形磁子列，$1/2<\Delta<1$。任一同列真流的平面压强给 $\liminf_{k\to\infty} L_k/k^{3/2}\ge 2/(3\sqrt{12\pi\underline c})$，$\underline c$ 是 $G(u)/u^3$ 向零的对数平均下极限。不需径向谱紧或投影取等 |
 | S15 | [正场方片与球壳传播](work/current/cap.md)和[磁径向大荷的精确主项](work/current/stereo.md) | S12–S14、I37–I38、M16 的方片、XY 单盒预测与荷底凸性 | 同 S13。纯磁径向荷底满足 $L_k\sim a_* k^{3/2}/\sqrt{4\pi}$，其中 $a_*=2/(3\sqrt{3c_*})$，$c_*$ 为同列实际净流的平面三次压强系数。相邻谱底差和对偶主项亦确定，不给下一阶 |
 | S16 | [一条共形磁子列的径向大荷量级](work/current/carpet.md) | S14、S15 的几何、M84–M85、XY 荷底凸性 | 同 S14，无单盒预测。$L_k\asymp k^{3/2}$ 且相邻差 $\asymp\sqrt{k}$，$\sqrt{4\pi}L_k/k^{3/2}$ 上极限不超过单位面密度的可见宽板费用 |
+| S17 | [正负大荷间的一层径向偏置](work/current/cylinder.md)和[真实净流集中与偏离费用](work/current/flux.md) | S11–S15、I61、XY 最低标量的同号制备 | 同 S13，固定两点的 $k,-k$ 真谐波带荷律。$X/k$ 在速度 $k^{3/2}$ 指数集中到 $\lvert\nabla p\rvert\nabla p/(4\pi)$ 的单位通量场，$p$ 为两点距离比的对数，包含穿点和重叠窗。整个球面强分布的闭集上界用三半次费用减去均值处切平面，尚未证一般开集下界 |
 
 ## B 正距两点
 
