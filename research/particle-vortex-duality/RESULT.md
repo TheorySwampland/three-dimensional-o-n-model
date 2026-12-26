@@ -835,6 +835,9 @@
 | D87 | [刚度等式延至一段负裸质量](work/diagonal/gain.md) | D86、D79–D80、D85、D9 | 同 D86，另取 $0<g^2<C_\eta\lambda^{9/16}$。保留全部周期扇区，定层先热力学再远距，D79 的唯一性、正裸平台及方向一致的距离倒数首项和 D80 多团公式成立，$c_e^2w\lambda_{\epsilon,t}=1$。冻结 GG 中心时，若 $\liminf_N t_N\epsilon/(2e^2)>G_*$，则充分细层均满足条件，未及固定物理质量 |
 | D88 | [标量排斥与磁树公式](work/diagonal/forest.md)、[主树标记](work/diagonal/spine.md)、[相位配对](work/diagonal/mist.md)和[短叶求和](work/diagonal/leaf.md) | D79、D86、G25 | 偶环面 GG，固定 $\kappa,\eta>0$、$\lambda=\kappa g^2$、$\nu\ge-[(8\kappa+1)G_*-\eta]g^2$。先选取有限程规范协方差，再取充分小 $g$。仅对磁相互作用作树展开，得到保留标量总占时排斥的精确方程。按指定配对后取绝对值，对至多三份外部标号先求和短叶，保留主树规范自能 |
 | D89 | [主树自能和闭桥回返](work/diagonal/trunk.md)、[磁树压缩与实面作用](work/diagonal/canopy.md)及[含规范首阶反项的刚度等式](work/diagonal/alloy.md) | D88、D86–D87、D68、D79–D80、D82、D85、D9、G25、G60 | 同 D88，有限程涨落积分后的实面作用 Hessian 指数加权绝对行和至多 $Cg^{-5/4}$。恢复真实磁通和全部整数周期，先取定层热力学再取远距，有 D79 的唯一性、正裸平台、方向一致的距离倒数首项及 $\alpha_N=1$。冻结 GG 中心时只需 $\liminf_N t_N\epsilon/e^2>0$ 即在充分细层成立，未及固定物理质量 |
+| D90 | [孤立短叶与磁自能](work/diagonal/isolate.md)及[刚度等式的幂次余量](work/diagonal/budget.md) | D86、D88–D89、D80、D9、G25 | 同 D89 的定层 GG，固定 $\kappa>0$，充分小 $g$，只需 $\nu\ge-(8\kappa+1)G_*g^2+g^{2+1/10000}$ 即得定层单极、角团公式及 $c_e^2w\lambda_{\epsilon,t}=1$。冻结中心时 $t_N\ge4(e^2/\epsilon)(e\sqrt\epsilon)^{1/10000}$ 即够 |
+| D91 | [单极移位与长树尾](work/diagonal/recoil.md)、[截断后的单闭桥](work/diagonal/modulation.md)、[标记闭桥的主项](work/diagonal/sole.md)及[全距离行列式](work/diagonal/cuttail.md) | D88–D89、D79、D81、D85–D86、D9、L44–L45、G25 | 同 D89，固定 $\eta>0$，$\sigma=\nu+(8\kappa+1)G_*g^2\ge\eta g^2$。逐层先热力学再取 $g\to0$，总变差有界的任意中性整数表，裸配分比负对数扣去 Maxwell 费用后为有质量自由复标量相对行列式对数 $\mathcal D_\sigma(q)+o((1+\sigma)^{-4})$。误差对全部位置一致，未改用 D90 的缩小余量 |
+| D92 | [移动质量尺度与整数荷裸平台](work/diagonal/apex.md) | D91、D89、L45、L136 | 同 D91，每层先送端距到无穷。任一固定非零整数荷 $d$，裸平台满足 $-\log(e^{d^2G_*/(2c)}\sqrt{m_d})=D_d(\sigma)+o((1+\sigma)^{-4})$。$\sigma\to0$ 时 $D_d(\sigma)=b[d]+\Delta_d\log(1/\sqrt{2\sigma})-\log c_d+o(1)$，无需 $\Delta_d<3/2$ |
 
 ## L 格点对偶
 
