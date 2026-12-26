@@ -88,7 +88,7 @@ $$
 
 ## 从 U 返回真实正场
 
-此方向先由 U 取得 H。U 先给 [H](../surface/warm.md#一次足够小的正场压强给标准柱曲率)，再给[零场普通桥的命中常数](../screening/layer.md#条件和结论) $\sup_r\Lambda_L(r)<\infty$，这里 $L$ 固定充分大。
+由 U 先得 [H](../surface/warm.md#一次足够小的正场压强给标准柱曲率)，再给[零场普通桥的命中常数](../screening/layer.md#条件和结论) $\sup_r\Lambda_L(r)<\infty$，这里 $L$ 固定充分大。
 
 以半径 $r=\lfloor c s\rfloor$ 的格盒 $B$ 覆盖 $\partial Q_{2s}$，$c>0$ 充分小且固定。共 $O_c(1)$ 座，所需的全部固定倍邻域均在无场完整环内，$Q=10B$ 为同心十倍盒，$f_B$ 为其均匀概率，支于 $F_s$ 的支撑内。令 $l$ 是 $Q$ 的边长，$\Gamma_l=l^3 b_l$。取 $s$ 足够大。从 $x$ 到 $v$ 的横向实际路全部穿过这张面。按[保护后的命中式 (5)](../screening/layer.md#只在受保护的零场图用命中比较)及[实际全场一访 (7)](../wire/field.md#任意弱腿到实际全场)，
 $$
