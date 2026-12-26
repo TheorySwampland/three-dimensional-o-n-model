@@ -14,7 +14,7 @@ $$
               \limsup_a m_{\lfloor u/a\rfloor}(A_a)
                                       \le C_A u^{-p}.                \tag{1}
 $$
-取商用任一坐标镜面反射范数。若极限在一个固定正镜距为零，则在其它正镜距均为零；[单镜到自由盒 (11)](../../../ising-to-o-n/work/xy-cft/screen/crossbox.md#任意幂的传递)使所有固定正半径的 $m$ 趋零。故这份零向量可从任意互离核中去掉。可数族逐次添加插入时先前的等式保留。
+取商用任一坐标镜面反射范数。若极限在一个固定正镜距为零，则在其它正镜距均为零。[单镜到自由盒 (11)](../../../ising-to-o-n/work/xy-cft/screen/crossbox.md#任意幂的传递)使所有固定正半径的 $m$ 趋零。故这份零向量可从任意互离核中去掉。可数族逐次添加插入时先前的等式保留。
 
 * 归一磁点的 (1) 取 $p=\Delta$。事实上[正边界上盖](../../../ising-to-o-n/work/xy-cft/stress/fixed.md#用一阶预测控制全分离核)的平方只需付 $C z(a)^2 X_{\lfloor u/a\rfloor}/\lfloor u/a\rfloor^3$，其中 $X_l$ 是二点盒和。这在固定 $u$ 由 M 的二点测度极限至多为 $C u^{-2\Delta}$，常数与 $u$ 无关。正距点值及差商由同段的解析图取得。
 * [六对磁腿模板](../../../ising-to-o-n/work/xy-cft/stress/diagonal.md)、[磁径向能带计数](../../../ising-to-o-n/work/xy-cft/stress/volume.md)、[多应力](../../../ising-to-o-n/work/xy-cft/stress/multiple.md)和[局部 Ward 作用](../../../ising-to-o-n/work/xy-cft/stress/remove.md)本已在子列上成立。[标准应力的壳界 (2)](../../../ising-to-o-n/work/xy-cft/stress/visitor.md#所用应力的壳界)先固定模板物理宽度 $l$。在 $16l$ 的 (1) 只用前一项的两个半径 $c l$ 的磁点，在 $32l$ 至任意固定 $H$ 的镜距上只用同列连续四点与径向收缩。故可照原证明在这条列上慢缩 $l$，得 $p=3$，即使把 (1) 要到每个固定的大 $u$ 也成立。
