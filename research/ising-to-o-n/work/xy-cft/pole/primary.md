@@ -6,7 +6,7 @@
 
 ## 结论
 
-有非负连续系数 $L(T)$，满足
+有严格正的连续系数 $L(T)$，满足
 $$
     L(x+\lambda O T)=\lambda^{\alpha-mq}L(T)
                \qquad (O\in O(3),\ \lambda>0).
@@ -115,6 +115,12 @@ $D(T)h(E)=\sqrt{c_2}M_*(T,E)$。因 $h$ 不恒零，$D$ 唯一，记为 $L$。$M
 先把 $Q_R$ 取为 $Rv+hB$，$B$ 为一对普通正腿，$h\to\infty$，$h/R\to0$，$L_R=b_R^2/\kappa_h$。由[两处中间宽度 (1)](mesoscopic.md#结论)，(3) 成立，$k=\sqrt{c_2}j(B)|v|^{-2D_2}$。所以 (2) 次式对任意 $T$ 和一对普通外腿成立。
 
 再取一般 $Q_R=Rv+hQ$，$L_R=b_R^2 g_h^n/\kappa_h$。现在 (3) 第一项是 (2) 已证首式的端点互换，$k=L(Q)|v|^{-2D_2}$。第二项就是前段得到的一对普通腿版，同样把两端互换。于是得 (2) 的一般形式。所有应用均允许 $v$ 取紧集中的移动列，亦允许两团形状各自移动。证明中只用 $s/R\to0$，并不要求 $s/h$ 收敛。
+
+系数不消失还有直接的格点证明。将 $T$ 任分为一对正腿 $B$ 与中性表 $N$。取 $A=rB-2Re_1$，由[双副本乘积下界](../../infrared/charged.md#证明)，
+$$
+    C(A+rN)C(A-rN)\ge C(A)^2 C(rN)^2 .
+$$
+由两团上界，左边第二因子至多 $C b_R^2 g_r^m/\kappa_r$。右边的 $C(A)$ 由[两枚正腿的中间宽度首项](mesoscopic.md#结论)至少为 $c b_R^2/\kappa_r$，而 $C(rN)\gtrsim g_r^m$ 见[净零表的下界](word.md#正常化读数的连续性)。约去相同因子，(2) 给出 $L(T)>0$。
 
 最后给独立的两列 $\epsilon,\delta\to0$，对各固定比值先取 $r=\lfloor R\epsilon\rfloor, h=\lfloor R\delta\rfloor$ 并送 $R\to\infty$。(2) 第二式的左边此时由普通磁矩收敛及正规变化趋于
 $$
