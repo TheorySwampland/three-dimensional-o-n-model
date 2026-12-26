@@ -36,6 +36,7 @@
 | A26 | A25 的分盒、[高斯一次投影](symmetric/projection.md) | [每点一次符号](onset/binary.md)及[单条分支](onset/comb.md)改用弱报告前缀，条件矩只涉及 $O(\log\log R)$ 枚标记。A25、A26 的预测条件均待证 |
 | A27 | A1、[两窗实对称表示](continuation/response/ising.md) | [磁根前缀和](blocktilt/fan.md)对正窗分解有 Ky Fan 型超可加性。在最近根倒数相对 $R^\Lambda$ 的向下纪录上，非空可见根表的倒数不属于 $\ell^{3/\Lambda}$ |
 | A28 | A25、有限区 Gibbs 性 | [逐层高斯切口](flux/rim.md)将给定整圈后的矩下降换成相邻两层函数的梯度预算。若有同文 (2) 的二阶平移连续性，[近簇平移](flux/slide.md)给出 A25 的全部预测界 |
+| A29 | A25、A28 的有限阶判据 | [相反半空间](flux/facing.md)、[外圈分面](flux/facet.md)给最小坏阶的可见性和条件信息限制。[半面截断](flux/wedge.md)先扣掉一张已知半面的似然 |
 
 ## 增长与首达
 
@@ -108,6 +109,16 @@
 | B63 | B51、B55 | [中值取样](schur/forest.md)、[一批表](schur/catalog.md)和[首层幂下界](schur/relative.md)用于任意平衡角表和真实留侧桥。要求普通盒和可比于轴值乘体积，且轴值跨距有相对严格幂 |
 | B64 | B51、[弱腿逐配对](unmarked/extra/weak.md)、[两窗半正定](../../../phase-diagram/work/doubling/twin.md) | [有向四点核](newton/directed.md)将固定远窗下的二荷比例在两个普通尺度间传递。长步损失距离比平方，短步有小亏损时只损一个与步长上界无关的常数 |
 | B65 | B51 的平衡角表、[两荷源](../continuity/cone-source.md) | [Laguerre 多项式](schur/laguerre.md)以各窗自身亏损及窗间有向总量控制任意阶消去 |
+| B66 | B51、B43 的厚壳、[一访弱腿](twoplane/weak.md) | [合并同号磁腿](onset/fuse.md)在任何固定远锚把单点二荷传到每个近点，再用反向核从近团合回去。任意分量，不用 W |
+| B67 | B66、[单端替换](../xy-cft/endpoint/two.md) | [两团逐点界](onset/pin.md)在三处合格半径 $r,s\le R$ 给任意朝向的同号四点 $\asymp b_R^2/(d_rd_s)$，这里 $d_t=b_t t^3/X_t$。一团合点时删掉相应分母 |
+| B68 | B66、[同窗三次比较](returnpath/cube.md) | **[无损跨距](onset/ratio.md)** 在 $3/2<\rho<3$ 的内端纪录、普通盒和与轴值乘体积可比的外端给 $b_s/g_s^2\gtrsim b_r/g_r^2$。无需 W，排除 B57、B61 传递失败的相应分支 |
+| B69 | B67、[两路切口](../xy-cft/endpoint/two.md)、[普通桥分格](twoplane/average.md) | [真桥小盒](onset/visit.md)保留指定两端的一访费用。按小盒占时加权后，在合格尺度 $t$，占时的各阶矩由 $t^3b_t$ 的相应幂上盖 |
+| B70 | B64、[谱量下降](newton/slice.md) | [远窗逐层传递](newton/relay.md)无须 W 有 **$x=2\Rightarrow p=2$**。在 W 下还有 $b_s/b_r\gtrsim_\epsilon (s/r)^{1-\epsilon}(g_s/g_r)^2$ |
+| B71 | B70、B8 | [磁纪录](newton/magnetic.md)在 W 下给 $p\ge2x-2$，且磁指数 $\alpha>1$ 的纪录给任意 $5-2\alpha<\nu<3$ 的二荷纪录。[回归选择](newton/tangent.md)用上指数 $x$ 取磁链 |
+| B72 | B71、[镜像预测](onset/gap.md) | [半空间预测](newton/plane.md)只要求普通磁幂小于二，保留多质量下的严格项。[预测误差的推论](newton/iteration.md)在误差足够小时给全尺度可积纪录 |
+| B73 | B63、B65、[稀疏取样](schur/remainder.md)、[经验窗](schur/sample.md) | 在 W 且普通盒和与轴值乘体积全尺度可比时，[首层下界](schur/refine.md)对有荷割及真桥未动侧允许牛顿次，给出幂门槛以下的对数落差指数尾 |
+| B74 | B45、B58 | $p=9/8$ 时，[一行角桥](fock/row.md)在三、四分量给 $X_R=R^{9/8+o(1)}$ 与三阶内纯角荷的等幂，并迫使同窗两角桥重合时间至少为 $R^{3/8-o(1)}$ |
+| B75 | B37、B45 的游程、下界另用 B74 | 在 $p=9/8$ 下，[真迹五次方](fock/five.md)对任意分量给边长 $D$ 内初图角核迹限制算子范数 $\lesssim_\epsilon R^\epsilon D^{3/4}$，三四分量必须达到该幂 |
 
 ## 桥、圈和磁链
 
@@ -216,6 +227,8 @@
 | C101 | C90 的倒响应、B52 的有限图比较 | [多次辅助扣桥](nullcone/reciprocal.md)以同一时钟控制倒根变化，[奇异部分](nullcone/singular.md)按倒根漂移计费 |
 | C102 | C100 的改序、C85、C91 | [同号两插入](duplicate/separation.md)排除直接中段在两侧均未到达的开半空间占时。[异号两插入](duplicate/predecessor.md)使一访奇异性沿真实时间逆传，不要求正的额外首根 |
 | C103 | C100、C102、[条件端点行](newton/row.md) | $N\ge4$ 时[中段转移](duplicate/transfer.md)在可积二荷纪录上消去一访奇异部分，宽纪录还须其 (5) |
+| C104 | C103 的中段、[双壳](duplicate/shellpair.md) | [两内刀](duplicate/interior.md)、[单轴共用](duplicate/scalarpair.md)及[三角圈](duplicate/trianglepair.md)在 $N\ge5$、$3/2<\rho<2$ 给任意真实停法下一访绝对连续与正额外根处的逐格等号。尚未排除额外根 |
+| C105 | B57、C3 的切口 | [末图二荷高矩](overlap/remnant.md)和[同路连续两刀](overlap/double.md)保留真桥末图与壳分辨。其应用中 $v=o(u^{2+\eta})$ 的分支已由 B68 排除 |
 
 ## 极点尺度与双层压力
 
@@ -296,11 +309,12 @@
 | D71 | D70、[磁极点前的预测](blocktilt/pole.md) | [中场](blocktilt/medium.md)、[实轴上界](blocktilt/axisbound.md)在三、四分量覆盖整个极点尺度，高分量另由[前段根表](blocktilt/root.md)给出可用场强 |
 | D72 | A27、D70 | [根幂和的 Pick 性](blocktilt/pick.md)与[极点和纪录同步](blocktilt/synchronize.md)在 $p>17/9$ 时提供可积纪录，其极点尺度或无可见根，或根倒数前缀和至少有幂增长 |
 | D73 | D70、D71 的极点尺度、[纵向高频](harmonic/longitudinal.md) | [带场报告](blocktilt/report.md)、[软命中](blocktilt/incline.md)、[随机小盒](blocktilt/jitter.md)与[圈表](blocktilt/table.md)在 $\liminf b_R/g_R>0$ 时将[极点横向余项消失](blocktilt/transverse.md)推进到 $N\ge5$，要求场强乘亏损四次方根留在正紧区间 |
+| D74 | D70、D71、D73 的电阻界 | [极点全段](blocktilt/interval.md)在 $N\ge4$、场强乘亏损四次方根有界时给磁平方加独立横向余张量，$N\ge5$ 且 $\liminf b_R/g_R>0$ 时余项消失 |
 
 ## 尚缺的蕴含
 
 * A25 或 A26 到三、四分量可积纪录的亏损。要控制一圈真自旋或一份符号报告前缀下的联合条件矩。
-* B37、B38 到可积纪录。已得一般 $p\ge9/8$，$x=2$ 时 $p\ge15/11$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
-* B6、C15、C21、C34、C53 至 C56、C60 至 C65、C67 至 C81、C84 至 C94、B41、B44 至 B57、C99 至 C101 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
+* B37、B70、B71 到可积纪录。一般 $p\ge9/8$，$x=2$ 时 $p=2$。可积纪录由 $p>3/2$ 保证，在 W 下只需 $x>7/4$。B74、B75 的等幂情形待排除。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
+* B6、C15、C21、C34、C53 至 C56、C60 至 C65、C67 至 C81、C84 至 C94、B41、B44 至 B57、C99 至 C104、B69、B73 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
 * C13 的非牛顿回归须同时满足 C20、C29、C30、C32、C39、C41、C43、C45、C46、C48、C49、C52、C57。任取一路给相反的有界性或消失估计，即可排除此分支，仍要处理牛顿回归。
-* A11、D31 至 D71 到反驳 W。全部分量的精确压力是 Wick 反设下在可积纪录上的必要条件。最终只要任一路径得到 A3 的正上极限即可。
+* A11、D31 至 D74 到反驳 W。全部分量的精确压力是 Wick 反设下在可积纪录上的必要条件。最终只要任一路径得到 A3 的正上极限即可。
