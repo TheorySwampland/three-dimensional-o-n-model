@@ -910,6 +910,8 @@
 | G242 | [固定中性探针的多处阈值](work/gauge/coincidence.md)与[接近谱底的局部换荷](work/gauge/preparation.md) | G240、P29、P32–P33、P35、G122 | 同 G240。对每个 $b\ne0,\delta>0,0<\eta<1$，有同一中性正收缩。每个固定 $k$ 的远隔复制在总荷 $c$ 及单次总能量截止下，令 $L=km_b+m_{c-kb}$，低于 $L-k\delta$ 的联合范数平方趋零，截到 $L+k\delta$ 下极限至少 $(1-\eta)^k$，对 $c$ 一致。放宽双锥直径可局部制备荷 $b$，真空成功率至少 $1-\eta$，任意有限平均能量正规态的平均增量与 $m_b$ 乘成功概率相差至多 $\eta$ |
 | G243 | [平均一荷的局部制备与荷方差](work/gauge/variance.md) | G242、G122、M63 | 同 G242，双锥大小不限，局域操作有有限个确定整数荷的 Kraus 元，真空输出总荷 $Q$ 满足 $E Q=1$。任一 $\lambda\ge0$，平均能量加 $\lambda\operatorname{Var}Q$ 的下确界为 $\inf_{n\ge1}(m_n/n+\lambda(n-1))$。零惩罚得平台半宽，若限定方差小于一的固定上界，则零费用等价于单位荷零隙 |
 | G244 | [整张阵列的方涡占位](work/failure/occupation.md) | G241 | 同 G241。若三次上界失败，存在固定紧支光滑无散零均值方涡窗及 $R,u\to\infty$ 的一列，使每个 $R,u$ 先按二幂扩阵，全部胞读数绝对值大于 $u$ 的联合概率按胞数开根后极限至少 $e^{-C}$。未得排除此事的联合尾界 |
+| G245 | [反号平顶的近基态](work/dopant/stripe.md)及[成排磁荷窗的谱矩](work/dopant/moment.md) | P28、P35、L96、L57、G124、G198、G207、G201 | 原齐次 GG 各观察长度 $R$ 先取真实可微或单侧连续真空，$D_R=RH$，$g_R(u)=R^3G(t_R,u e_0/R)$。对沿直线反射变号的光滑紧支实源，$-W^{-2}\inf\operatorname{spec}(D_R-Q_R(f(\cdot/W)))\to\int g_R(f)$，先固定 $R$。若 $R\in d\mathbb N$、质量在实紧段且 $B_R(t_R)\le A$，则充分分离、同盒平移支撑、$C^8$ 范数至多一的 $n$ 枚法向窗的绝对三半次谱矩和在任意有限能量单位向量上至多 $C(\langle D_R\rangle+n)$ |
+| G246 | [恒磁源压强每条切线的正能量态](work/dopant/state.md) | G245、G198、G194、G8 | 同 G245 的选频列，$R\to\infty$、$g_R\to g$ 局部一致。每个 $\mu\in\mathbb R$ 和 $b\in\partial g(\mu)$ 在同一有界序列的局部网上给出平移及内部旋转不变态，化学势时间演化的生成元非负，法向磁通均值为 $b\int h$，保留局部三半次谱矩和单位内部旋转。未证对无偏置红外真空局部正规或与 XY 匹配 |
 
 ## D 反项与连续极限
 
