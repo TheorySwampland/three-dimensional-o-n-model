@@ -17,6 +17,8 @@ $$
 
 ## 第一次过面
 
+沿用[面积稀疏真格孔](../separated/aperture.md#首次穿面)的首次落点计数，这里改用全部共同平移的系数包络，以允许同一磁准备中的各窗有不同尺度。
+
 令 $\theta$ 是时间反射，$F_v$ 为将全部磁腿沿平面平移 $v$ 的结果。由[平面 Markov 性](../../ising-ii/plane.md#整层-markov-性)，对于任何 $v\in Q_D$，(1) 左侧的平方都是
 $$
     E\operatorname{Cov}\left(F_v,\theta F_v\mid
