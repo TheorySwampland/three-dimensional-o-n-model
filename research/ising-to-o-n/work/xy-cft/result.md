@@ -688,3 +688,14 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X263 | [有限张平面删弱](density/plane.md)时可共用一个随机纵场作环检验。[整面同步增边](density/integral.md)时每片的能量差预算积分一致有界 | X118、X262、[薄层](smoothing/strip.md)、[回避](smoothing/linking.md) | W、U。尚缺将各片的上确界移到积分内，或直接控制失败计数的加权积分 |
 | X264 | [高水平局部化](clock/local.md)只用多项式半径内的白表。[按孔分组消去一层](sampling/erase.md)在真实二阶空间收费，[双弱振幅](sampling/weak.md)来自两次增读 | X169、X232、[局部核](isolation/visit.md)、[方向矩](isolation/pilot.md) | 局部核与收缩同伦为有限表。白表应用用 W、U，跨层仍有内孔和保环条件 |
 | X265 | [单纯差分](sampling/simplex.md)在同真场的四份和五份符号表上计算。交错函数的隐藏均方上界 $1/4$ 若有多项式余量，即得 C。[互异行的同伦](sampling/row.md)在扩充的表上双向比较立方差分与单纯差分 | [每格一位](hodge/bit.md)、[分离迹判据](separated/sensor-ward.md) | W、H、(P)。商空间的谱隙未证，扩表同伦本身只需给定隐变量后的积律 |
+
+## 非均匀纵场下的方差费用
+
+下表用 $J=R/s$，$h_s=1/(s^3a_s)$，$W_R$ 为距硬正边界 $R$ 的中心磁化，$U_i(h)$ 为二荷磁化。局部场条件为完整 $Q_{10R}$ 内 $0\le h\le C h_s$ 且 $W_R\le C a_s$。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X266 | [只在改变的场端计费](surplus/local.md)的二荷导数由接合方差与重复配偶控制。[横场二次变分](surplus/quadratic.md)允许在负纵向平方倾斜下同时使用一荷和二荷腿 | X205 的开迹恒等式、[横色配对](arm/pairing.md)、[二次式](conductance/square.md) | 有限铁磁图。两种变分的接触项不同 |
+| X267 | [内区磁矩](pulse/local.md)和[真路上倾斜](pulse/tilt.md)控制[两座远窗的二荷平方和](surplus/distance.md)。[删场的均方响应](surplus/window.md)除以 $b_s$ 后至多 $C_\eta J^{-\Delta+\eta}\mathcal A^{1/4}$，其中 $\mathcal A=\sum_x d_x m_x(h)$，$0\le d\le h$ | X206、X266、[一枚远端](../large-charge/onefar.md) | W 和局部场条件。$\mathcal A=O(J^2)$ 时已有严格幂余量。也可测沿 $d$ 的导数 |
+| X268 | [全格补场](pulse/budget.md)把 X267 的均方根上界换成 $C_\eta J^\eta(\mathcal A/J^3)^{1/16}$。另有[内区的两次计时](pulse/row.md)可用于任意小的场下界 | X204、X206、X267、X191 | 第一式为全格图，$d$ 支在 $O(J^3)$ 个 $s$ 盒内。取消支撑条件时将 $m_x$ 换为 $m_x+a_s$、幂次换为 $1/10$。计时式要求内区一荷下界 |
+| X269 | [加回真实贯穿后的簇合并](column/merge.md)允许见整条路和余振幅后逐壳择窗。无界柱曲率纪录 $T$ 下，$J=T^{1/3}$、$s\asymp R/J$ 时，壳平均根簇质量相对 $a_s$ 的二次矩至多 $C(1/L+L^4/J)$ | X192、X206、[两端 Ward 分解](amplitude/ward.md)、[局部接合](arm/vicinity.md) | W。$L$ 是壳数。要推出 H 仍缺对一条真实路的沿线接合下界 |
