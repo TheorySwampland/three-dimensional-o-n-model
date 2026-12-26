@@ -31,6 +31,8 @@
 
 **两种阈值的同一读数。** 在两个半周期盒上分别加 $h(X+\mathrm iY)$ 和 $h(X-\mathrm iY)$。对数配分之差除以单面面积有极限 $\Sigma(h)$。[表面压强](work/rootwave/surface.md)与[面积谱](work/rootwave/area.md)给两种等价判据。$\Sigma(h)/h^2$ 发散恰在 $\mathcal D_N$，$\Sigma(h)/\sqrt h$ 趋于 $8\sqrt{2\rho m}$，其正性识别有序。[撤去反荷](work/response/release.md)在发散点将下界提高到 $h\Sigma'(h)\gtrsim h$，[沿缝铺盒](work/response/face.md)在 $\beta_\chi\le\beta\le\beta_c$ 的 XY 给 $\Sigma(h)\gtrsim h^{8/9-\epsilon}$。[条带分解](work/response/stripe.md)给局部窗到体压强的表面积误差，对所有固定阶场导数也适用。[按体积计的 Lee–Yang 根](work/response/count.md)在 $[0,h]$ 的密度至多为 $C\Sigma(h/2)^{3/2}$。还须控制增压的实际温度变化。
 
+**三向非均匀偏移。** 零磁化时，[任意频率表](work/threshold/frequency.md)给带低频损失的二次上界。[周期补合](work/threshold/closure.md)与[无散拼接](work/threshold/laminate.md)给随盒变动的偏移表在严格零场的匹配下界。对每个固定非零波数，真空二次项后有统一正幂的余项。常偏移还缺零频附近的幂次控制。
+
 **化学势与余轴。** 在 $N\ge3$、$\mu>0$ 且 $g(\mu)>0$，带荷柱的[单根实余轴](work/threshold/lower.md)有 $\mu\le\tau_U<3\mu$，可直接用[有限自由平层](work/threshold/slab.md)恢复。无相应右仿射段就取下界。三分量加余轴实场可用[交替脉冲](work/threshold/alternate.md)。
 
 **发散集上的化学势。** 令 $g$ 为单平面沿一根格轴的化学势体增压。对每个 $\beta\in\mathcal D_N$，[真实半径的零场棋盘](work/neutrality/tile.md)给 $g(\mu)\gtrsim|\mu|^3/\log^2(1/|\mu|)$，共轭定荷能 $e(v)\lesssim |v|^{3/2}\log(1/|v|)$。[自由内盒](work/response/screen.md)还给小增压时一段距离上的指数下降。小增压的区段还须满足[实场磁化率平台](work/neutrality/plateau.md)和[异号源的逐向限制](work/response/return.md)。[同号荷与实际二阶矩](work/response/scale.md)在 $N\ge3$ 给正场刚度 $\rho(h)\gtrsim\sqrt h$，[XY 窗口](work/secondaxis/window.md)将其补至 $N=2$ 且幂次严格小于 $1/2$。这仍允许零场刚度为零。[实场分割](work/neutrality/divide.md)及[全部距离的下界](work/contraction/threshold.md)已去掉[两窗递推](work/contraction/recursion.md)的双对数，在 $N\ge3$ 给零场盒和与化学势增压的乘积下界。[真温度质量](work/neutrality/interval.md)另由压强在发散点的二阶差控制。
