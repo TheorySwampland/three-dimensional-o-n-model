@@ -171,3 +171,22 @@ $$
 其中 $i$ 仍限于求和区域。先送格距再送 $\delta\downarrow0$ 即得第一项。第二项在近处改用 (9) 中调换 $t$ 与零的版本，其余处 $l_{ij}(0)\lesssim_\delta b^2$，用[横向核的平方差 (7)](strong.md#两次正分解)即得。这里的结论在 $t^2\tau$ 的正紧区间上统一，亦可对违反者沿更小子列取到严格正的剂量极限。
 
 零场乘积密度由 (9) 及正距处一致有界而一致可积，故 (10) 给出 $l_{ij}(t)V_{ij}(t)/(b^2 g)$ 关于 $\omega\otimes\omega$ 的一致可积性。该结论尚未把 $l_{ij}(t)/b^2$ 本身提升到平方一致可积。
+
+## 余图端点密度的全分量速度
+
+作为 (3) 的推论，用[余图端点对](../overlap/density.md#结论及压力推论)的 $\mathcal B_s,\gamma,\kappa$，$s=t^2\tau$ 在固定正紧区间 $J$ 中，对全部固定有限 $N\ge3$ 有
+$$
+       \limsup_R\sup_{s\in J}
+         \mathbb E_{\mathcal B_s}\gamma\{\kappa>M\}\le C_J M^{-1/3}
+                         \qquad(M\ge1).
+$$
+$N=3$ 用所引原文。其余分量取速率 $\mathbf1_{RD}/(R^3 b)$，$D$ 为主磁窗的开立方体。给定旧桥，另抽一条普通桥，其在此速率的总时间记为 $L_D$。余图在同一速率的二荷二阶矩记为 $K_a(D)$。读一张正交于场轴的颜色平面并平均所有旧桥，按 (3) 得 $\mathbb E_{\mathcal B_s}K_a(D)\lesssim_J1$。
+
+对短时间，用 $0\le w\le1$ 的光滑内支速率窗从下逼近。按[内支钟的短时间估计](../largefield/append.md#端点落在小集合上的概率)，记 $F$ 为主窗的连续极限，$F_1$ 为其任一内支截断，取 $w=1$ 于该截断支撑。对 $\lambda\ge1$，
+$$
+  \limsup_R\sup_{s\in J}\mathbb E_{\mathcal B_s}
+       \widehat\mu_a\{L_D\le1/\lambda\}
+    \le 2e\|G\|_{\rm op}\|F-F_1\|_2^2+
+                     2e(\alpha\lambda)^{-1}\|F_1\|_2^2 .
+$$
+固定 $\lambda$ 后放开截断，右端为 $O(1/\lambda)$。最后将[时间加权的矩阵界 (2)](../overlap/density.md#任意有限图的一访问法)用于整盒指标钟，按[恢复未加权点对](../overlap/density.md#恢复未加权的端点对)取 $\lambda=M^{1/3}$ 即得。下逼近只在短时间估计中使用，二荷矩使用同一整盒指标钟，故常数不随截断变化。
