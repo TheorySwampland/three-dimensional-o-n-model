@@ -51,6 +51,9 @@
 | P20 | [折叠三点](axis/red.md)、[两面拼接](axis/join.md)、[整路浅停](axis/strict.md)给某个 $\delta>0$ 下每个格点 $G(x)\gtrsim(1+\lvert x\rvert)^{-3/2+\delta}$ | P2、P13、P17 的厚环 | 无 |
 | P21 | [同图近接](drift/near.md)与[固定支撑的边次数尾](drift/multiplicity.md)使独立两桥以四阶亏损以上的质量同时在所有 $\lvert v\rvert\le R^\kappa$ 位移有至少 $\kappa\log R$ 个不同交点，允许幂小误差。得到 $Y_R\gtrsim(\log R)^2$ | P9、P10 的一访与真四荷 | $Y_R=R^{o(1)}$ |
 | P22 | [首次一批接触](first.md)按一条桥的时间排序，同时在所有小位移下缩到同一盒中。另见[内部时段](virial/interval.md)和[任意次的多点估计](axis/pack.md) | P20、P21、[同侧锚](../large-charge/pointmirror.md) | P21 的条件、超一次全历史。首批按时刻对计，可重复 |
+| P23 | [逐轴加权点表](axis/weighted.md)、[一根轴上的三段成圈](drift/fiber.md)和[短段排除](drift/short.md)给任两相距至少 $R^\theta$ 的交点在两条桥上都隔了至少距离的 $3/2-\nu$ 次幂步 | P21 的一访、[二访](drift/triangle.md)、[管道高阶矩](drift/tube.md) | $Y_R=R^{o(1)}$，任意固定 $\theta,\nu>0$，除幂小质量 |
+| P24 | [完整的历史增益](virial/long.md)、[单路删除](virial/gap.md)和[相遇的局部时段](axis/local.md)给[超对数个交点](drift/many.md)。在联合纪录上 $R^3 K(Re_1)/\log R\to\infty$，全半径 $Y_R/(\log R)^2\to\infty$ | P20、P22、P23、[两侧裂腿](virial/envelope.md)、[联合纪录](virial/slope.md) | $Y_R=R^{o(1)}$。乘积界用固定段数和超一次历史 |
+| P25 | [时刻直径的稀疏叶](leaf.md)。只需对 $o(\log R)$ 个有点壳的指定表得一项幂小估计，就能排除二荷和的次幂增长 | P16、P21、P24 的长度表 | 组合选取无条件。尚缺段数增长时的统一费用 |
 
 P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正密度集合未必相交，不能据此删掉 P7 的条件。
 
@@ -85,6 +88,10 @@ P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正�
 | D23 | [原格小盒的荷衰减及迭代](third.md)得 $k_3(n)\lesssim_\epsilon n^{-2L_3+\epsilon}$、$\gamma_n$ 严格幂降、$2\Delta<D_2<3/2$。D13 中只剩局部平方 | D18、D21、D22、[双切报告](smoothing/report.md) | W、C、H、[匹配环检验 (3)](stress/gate.md)。后两结论也可用 W、H 和单倍率的荷三比较 |
 | D24 | [中间加正场](wall.md)以一项标量压强差替换 D23 的匹配检验 | D21、D22、[任意背景混合压强](../ising-ii/weak.md) | W、C、H、双端混合压强 (1)。横向核检验 (2) 足够 |
 | D25 | [真三荷与物理流](pole/bond.md)的分离联合核、图范数实时间逼近与重构，可保留三荷在磁子空间外的成分 | D22、[整板估计](stress/sandwich.md)、[体积净流](smoothing/volume.md) | W、H，三荷平方根有指数小于四的向内比较纪录 |
+| D26 | [一枚真三荷的磁径向投影](visitor.md)只含能量 $\le p$，$p<L_3$ 则全部单次插入对磁词消失 | D21、D25、[外部通量](stress/visitor.md)、[径向截断](stress/energy.md) | W、C、H、$B>0$、D25 的纪录指数 $p<4$，无需匹配环 |
+| D27 | [多端分解](pole/factor.md)与[独立的欧氏场](pole/random.md)。若 D26 下 $D_2=3/2$，则必可从原格同时构造与磁场独立的非高斯一荷随机分布 | D18、D26、[壳卷积](pole/peak.md) | W、C、H、$B>0$。只得必要条件。分解本身仅需 W 及三荷不可见 |
+| D28 | [热迹和能带](screen/trace.md)给 $\log\operatorname{Tr} e^{-tD}\asymp t^{-2}$。另有[固定荷计数](../../../particle-vortex-duality/work/shell/count.md)和[高荷能量](../../../particle-vortex-duality/work/shell/spectrum.md) $L_k\asymp k^{3/2}$ | D6、[真实局部单位荷](../../../particle-vortex-duality/work/shell/local.md) | 共形子列 $1<q<2$。热迹上界和能量下界需该列向内正比例好柱条件 (P)，另两个方向无需柱条件 |
+| D29 | [两种流的短边角项](surface/curvature.md)使所有荷 $k\ge1$ 都有 $0<L_{k+1}+L_{k-1}-2L_k\le1$，且该差给本荷余谱间距下界 | D15 至 D17、D20 的实色近对、[内部流](pole/current.md) | C，$1<q<2$，$B B_J>0$。可用 $B>0$ 与 H 经[原格单流](../../../particle-vortex-duality/work/radial/weak.md)得到 |
 
 D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为唯一的融合系数，D10 将其与单格真二荷的放大极限识别。
 
@@ -151,6 +158,7 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | L16 | [局部升能空间](energy/raising.md)及[升高的能量窗](energy/bandwidth.md)给各开集的正能量，谱函数可由原格实现 | L15、[全量子报告](action/direct.md) | $RH/R^\kappa$，$1-\delta_0<\kappa<1$。尚非固定物理尺度 |
 | L17 | [逐边熵公式](action/edge.md)和[面积律](action/area.md)。任意原始低能带内，坐标多边形熵等于各边窄带互信息之半的和加 $O(R^{1-\kappa})$，有界参考也允许 | [窄隙互信息](action/narrow.md) | 无需压强上界，边按固定网格分段 |
 | L18 | [两层酉的重叠](action/fidelity.md)、[低能等距](modular/relay.md)及[四维参考的正测试](intersect/readback.md) | L17、[带内归一](modular/normalize.md) | 前项为熵不等式。将整补区并入同一低能交织仍缺滤波后的正测试 |
+| L19 | [逐荷的板插入](charge/harmonic.md)、[中性偶部](charge/neutral.md)、[两色奇部](charge/chiral.md)给固定物理能带内任意单位向量的半径 $r$ 小窗角分布到真空的总变差 $\lesssim (r/R)^\sigma$，$\sigma>1/2$。半周不变读数指数加倍 | [真实振幅](entropy/tube.md)与[异色同时伸展](entropy/cross.md) | H，仅中央真角层。同荷奇偶性的向量也有加倍界 |
 
 ## 从删边到应力和 Ward 恒等式
 
@@ -174,6 +182,7 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | T14 | [单孔磁制备](stress/landing.md)和[两侧滤波](stress/bilateral.md)给固定一圈的重叠磁窗 Ward。由[六面消失](stress/door.md)和[自由盒递推](stress/gate.md)从单轴真空读数同时恢复整层及预测界 | T8、T10、[整板](stress/sandwich.md) | W、C、$B>0$、固定环的 (R) 及整层板界。后者可由 H 和匹配检验给出 |
 | T15 | [条件对数矩的迭代](channel/strict.md)。任意固定范围的内部不变无迹二阶张量，给定全部远部后的 $d$ 阶位置差预测在每个固定 $L^p$ 中为 $O(R^{-3/2-d-\kappa_p})$ | [无迹模板的尾](channel/tail.md)、T12 | H，无需磁场极限 |
 | T16 | [非零荷流的相位支配](charge/domination.md)及[锐角扇区的 Hessian](charge/acute.md)。指定任意散度和实偏移后，全部流协方差不小于真空协方差 | [双角正性](../ising-ii/annulus/twist.md) | 任意有限铁磁 XY。锐角比较限端角振幅至多 $\pi/2$ |
+| T17 | [带接触的流源](screen/source.md)、[薄层反射](screen/slab.md)、[联合旋转](screen/rotation.md)、[高阶分布](screen/diagonal.md)、[共同重构](screen/reconstruction.md)。从任一磁收敛列再取原格内部流与磁场的共同 Wightman 极限，磁二点有非接触部分则流非零 | G1、T13 | H，无需 C、W 或应力。磁词空间内的可见性另见[奇数环的检验](screen/readout.md) |
 
 ## 屏蔽检验的局部输入
 
@@ -192,3 +201,4 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | R11 | [给定整表的后验均值](isolation/localmean.md)及[全后验矩迭代](isolation/iterate.md)给点值与自然盒协方差的各阶矩 | [局部熵](isolation/volume.md)、[原格报告](exit/noisy.md) | 取 C，$1<q<3/2$。未得所有尺度累积衰减 |
 | R12 | [类空等时消矩](isolation/spacelike.md)、[先截裁后求差](concentration/trim.md)及[二进方窗](concentration/dyadic.md)给 $\sqrt t\Phi+W$ 对白噪声在边长 $L$ 盒上的相对熵 $\le C L^3t^{3/(3-q)}$，点预测二阶 $\le Ct^{q/(3-q)}$ | G1、[原格能带](recurrent/sandwich.md) | S，$1<q<3/2$。无需 H、W 或反演 |
 | R13 | [预测 Hölder 界](isolation/holder.md)、[四阶重构](concentration/reconstruct.md)及[任意阶的局部空间平方](concentration/sobolev.md)，适用全部降级表 | R12、[后验副本](concentration/replica.md) | 同 R12。空间正则指数任取 $0<\eta<3/4-\Delta$ |
+| R14 | [原格投影格网](concentration/grid.md)、[任意碰撞](concentration/intersect.md)与[逐胞报告](concentration/cell.md)。真实有界局部读数的白噪声外报告预测，有任意阶原格平移差商 $L^p$ 界 | [共同差商](concentration/grid.md) | 单盒二点平方界。无需收敛或 H，不包含无遮掩的全部外角 |
