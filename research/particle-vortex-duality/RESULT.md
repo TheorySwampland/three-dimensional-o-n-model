@@ -269,6 +269,12 @@
 | G35 | [短距热核、谱重与质量差](work/gauge/short.md) | G34、G33、D3 | 可微点及两侧真空，$\widehat C_T(p)\sim e^2/(2\lVert p\rVert)$，$\sigma_T([0,L])\sim e^2 L/\pi$。热协方差的质量差另有幂次改进 |
 | G36 | [一个单位热盒与逐动量严格响应](work/current/response.md) | G22、G27、G31–G32 | 固定处方。在几乎每个正动量平方上，质量导数几乎处处严格为正，逆函数绝对连续。对所有质量区间共用至多可数个可能平台动量。未读零动量 |
 | G37 | [层间自由投影](work/gauge/transport.md)、[真实局部一步](work/gauge/step.md)、[质量差的常量项](work/gauge/reduction.md)及[热均值](work/gauge/mean.md) | G34、G30、D12–D13、D23–D24、G27 | 同层比较两质量，先送体积、再去格距、最后缩短物理长度。固定阶相位不变的局部粗标量多项式差首项由热场均值差决定 |
+| G38 | [粗键角二次变化](work/gauge/probe.md)、[两个高斯系数](work/gauge/vertex.md)与[高动量磁通](work/gauge/ultraviolet.md) | G37、D32、D12、G22、G31，物质流另用 D11 | 固定 GG 处方，可微点及单侧真空，实质量紧段上一致。$1-f_t(p^2)\sim e^2/(16p)$，$p^2\Delta f(p^2)\to-e\Delta q$。若有折点，两侧磁通二点必不同 |
+| G39 | [短距二点、磁通谱尾与质量差的谱和](work/gauge/polarization.md) | G38、G22、D11 | 同 G38，动能单位下 $\rho_t([L,\infty))\sim e^2/(8\pi L)$。物质流质量测度为 $M^2d\rho_t/e^2$。质量差的二次矩极限只用指定平滑截断 |
+| G40 | [高层锐窗](work/gauge/window.md)、[物质流逐阶导数](work/gauge/jet.md)与[自由复标量行列式](work/gauge/determinant.md) | G38、G37、D11、D24、D32、G34 | 每个固定阶可另选辅助窗，原反项不变。先取连续律，再沿层尺度缩短有限支粗键生成的联络，矩由正则化行列式在零点的导数给出 |
+| G41 | [联络逐层分解](work/gauge/refinement.md)与[物质流的短距极限律](work/gauge/connection.md) | G40、G38、D11 | 同 G38，任意有限组实 Schwartz 联络 $b_r=r^{-1}b(\cdot/r)$，$r\downarrow0$。净物质流 $K$ 的联合律及各阶矩趋于一份无质量自由复标量的联络响应，方差为 $\lVert P_T b\rVert_{\dot H^{1/2}}^2/16$ |
+| G42 | [联络的闭回路与概率尾](work/gauge/circuit.md)和[布朗回路公式](work/gauge/loop.md) | G41、L44、I30 的比较 | 任意有旋 Schwartz 联络，短距物质流的尾为指数阶，与 XY 真空实净流的三半次尾不同 |
+| G43 | [细管探针的单极相对振幅](work/gauge/string.md) | G42、L44–L45 | 先缩短联络观察尺度，再送管径为零，最后把反荷送远。读取中性单极的相对振幅及混合物质流，未控制同一条固定物理分离列的开放点荷 |
 
 ## D 反项与连续极限
 
@@ -306,6 +312,9 @@
 | D30 | [联合经验量的序](work/diagonal/empirical.md)和[同步端点](work/diagonal/extreme.md) | D27、D29、G33 | 周期候选中只按经验热密度向本质上下端倾斜，同时达到所有磁通平方读数的相应本质端点，无须和表示唯一 |
 | D31 | [共存响应的两端线段检验](work/diagonal/contrast.md) | D26–D27、D29 | 若有折点。倾斜压强的方向导数检出磁响应偏离两端内插的第三周期遍历态，允许趋零的周期平方源 |
 | D32 | [纯角累积 Hessian 与复行列式](work/current/hessian.md) | D9、D12–D13、D21、D23、G34 的软钉界 | 无移除递推，高处角数据的二阶响应与一个软钉复标量的对数行列式二阶导之差为 $O_\eta(g_h^{2-\eta}+a_h^2)$。固定键数，间距任意 |
+| D33 | [热场与磁通耦合盒源](work/diagonal/coupled.md)和[第三态的单侧检验](work/diagonal/excess.md) | D25–D27、D29、G27、G31 | 盒权 $1+s\exp\{\sigma[\lambda Y(h)^2-T(f)]\}$，$s,f\ge0$，$\lambda$ 非负充分小。若有折点，指定方向导数严格超出两端内插等价于趋零盒源可选出读数在线段上方的内部周期遍历态 |
+| D34 | [全格平移压强](work/diagonal/translate.md)与[切态的有限环面选择](work/diagonal/tangent.md) | D24–D25、D27、G1、G27、G29 | 任意固定实质量，反射平均的有界 Lipschitz 局部读数可重叠。切态恰为所加局部读数的上确界范数趋零时的全部弱极限。允许读取半径随层增长，未保证扰动后反射正 |
+| D35 | [切态的遍历分解与内部相选择](work/diagonal/simplex.md) | D34、D24、D27、D5 | 全平移与坐标反射群下，切态集是面。若只调齐次质量所得折点周期候选超出两端混合，则可按 D34 选出热均值严格居中、平移遍历且三轴反射正的分量 |
 
 ## L 格点对偶
 
@@ -355,6 +364,14 @@
 | L42 | [局部改势与高斯回路](work/lattice/string.md)、[格步带荷质量](work/lattice/upper.md)和[热场加法中心](work/lattice/center.md) | L40、L2、L23、D6、D9、D13–D14、D19、G27 | 固定 GG 与有界物理质量平移，每个固定非零荷 $M_{d,N}\le C\sqrt g$ 按格步计。未给有界物理质量 |
 | L43 | [只扣 Coulomb 自能的额外衰减](work/lattice/attenuation.md) | L42、L2、L23、G8 | 同一 GG 族的中性点荷配置，固定物理分离处仅扣点自能仍有幂次损失，可加固定多个光滑磁通插入 |
 | L44 | [中间距离的磁行列式](work/lattice/determinant.md)及[单极回路的连续热迹](work/lattice/holonomy.md) | L42–L43、D7 | 先热力学极限，轴向反荷对 $1\ll R\ll g^{-1/3}$ 格步，扣除完整 Coulomb 能后等于 $(e^{-b_d}+o(1))R^{-4C_d}$。$C_d>0$，只读短物理距离 |
+| L45 | [带荷相对熵与真实联合读数](work/lattice/charged.md)、[单荷指数](work/lattice/index.md)和[多点合并](work/lattice/fusion.md) | L44、L42、L2、G27、G8 | 原 GG 有界物理质量平移，固定有限中性荷表，格步直径 $R=o(g^{-1/3})$。完整扣除 Maxwell 因子后有多尺度合并律，$\Delta_1\simeq0.0968074043$。带荷配分归一后光滑磁通与热场同真空极限 |
+| L46 | [完整扣除 Maxwell 因子后的涡线角场](work/lattice/vortex.md) | L45、L44、L2 | $1\ll R\ll g^{-1/3}$，$\Delta_d<3/2$ 的荷有唯一联合分布极限和各阶混合矩。单位荷两点违反标量反射正性 |
+| L47 | [逐尺度物质回路插入](work/lattice/insertion.md) | G24–G25、L2、L42、L44–L45、D7 | 原 GG，固定有限中性荷表，最小格步间隔 $r\ge1$。完整扣除 Maxwell 的余因子至多 $C\min(r,g^{-1})^{-\sum_j\Delta_{d_j}}$，不限制最大距离 |
+| L48 | [原格极化比较](work/lattice/polarization.md)与[全格动量上界](work/lattice/momentum.md) | L47 的闭游走律、L42、D7、G38 的粗键变化、D32、G34、L39、G26 | 固定 GG 选数及紧段内物理质量平移，充分细层的任意偶立方周期聚点。物质极化几乎处处为 $O(\min(\lvert\xi\rvert,g^{-2}\lvert\xi\rvert^2))$，无频率下限 |
+| L49 | [移动格动量的极化首项](work/lattice/coefficient.md) | L48、G38 的粗键与格动量公式、G37、D32、G34 | 同 L48，$g^2\ll\lvert p\rvert\ll1$ 上本质一致有 $\Gamma_N(p)=\lvert p\rvert P_{\rm tr}(p)/16+o(\lvert p\rvert)$。未给 $\lvert p\rvert=O(g^2)$ 的首项 |
+| L50 | [保留条件均值的试测度](work/lattice/trial.md)与[单极簇的距离范围](work/lattice/range.md) | L44–L45、L47–L48、D7、D14、G8 | 同 L48，固定有限中性荷表允许重合。$R=o(g^{-1})$ 时完整扣除 Maxwell 后为 $e^{-\mathcal D(q)}(1+o(1))$，L45 的合并与 L46 的角场相应延伸。$R=O(g^{-1})$ 仅得常数倍比较 |
+| L51 | [带源回路比较与角场独立性](work/lattice/factor.md) | L50、L47、L45–L46、G27、L2 | $R=o(g^{-1})$，带荷归一后 $X-u$ 与热场的联合指数矩同真空。另在 Poisson 律中，短距低荷角场独立于所列热场和涡线投影的共同极限，未认同两种磁读数 |
+| L52 | [单极长管比较](work/lattice/tube.md) | L42、L48、L50、L45 | 固定 GG 族，有界物理质量平移。固定磁荷的格步谱底上界改进为 $C g$，保留两端自能及幂次，物理单位仍可能发散 |
 
 ## P 两侧比较
 

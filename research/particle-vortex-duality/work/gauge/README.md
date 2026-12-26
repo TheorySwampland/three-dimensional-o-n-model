@@ -48,6 +48,12 @@
 
 * 固定物理电荷，在任一周期连续聚点再令 $r\downarrow0$。[Wick 平方极限](wick.md)给 $rT(r\,\cdot)/e$ 与 $r^{3/2}Y(r\,\cdot)$ 分别趋于自由复标量的模平方减均值和 Maxwell 场。两者独立，也与原固定背景独立。证明使用[软钉格林核](green.md)、[盒内条件高斯比较](cavity.md)和[收缩热窗的细层误差](increment.md)。
 * [短距核与谱重](short.md)对可微点和两侧真空给出互离位置上全部固定阶导数的极限。特别 $\widehat C_{T,t}(p)\sim e^2/(2|p|)$，热场质量测度满足 $\sigma_t([0,L])\sim e^2 L/\pi$。不同质量的热协方差之差为 $O_\eta(|p|^{-2+\eta})$。
+
+## 磁通和物质流的短距极限
+
+* [高动量定理](ultraviolet.md)将归一横向乘子写为 $f_t(p^2)=1-e^2/(16p)+O(p^{-1-\delta})$。任意两份可微点或单侧真空有 $\Delta f(p^2)=-e\,\Delta q/p^2+O(p^{-2-\delta})$，$q$ 是热场的均值密度。这使每个压强折点的两侧磁通二点不同。[极化与谱重](polarization.md)给对应互离核、全窗比较及谱尾 $\rho_t([M,\infty))\sim e^2/(8\pi M)$。
+* [自由转移](transport.md)与[逐层多项式比较](step.md)给[质量差收缩](reduction.md)，从[热均值](mean.md)识别唯一保留的标量二次方向。对[两次粗键角变化](probe.md)用[纯角 Hessian](../current/hessian.md)和[两个高斯系数的消元](vertex.md)，再按[折回消除](ultraviolet.md#在一根轴上解掉折回)给出逐点结论。
+* [完整物质流律](connection.md)给短距归一 $r^{-1}b(\cdot/r)$ 上的特征泛函及全部联合矩，适用任意 Schwartz 联络。用[宽窗](window.md)在固定反项上控制[任意阶键方向](jet.md)，再作[行列式极限](determinant.md)和[逐层粗键分解](refinement.md)。极限是一个自由复标量的行列式净流，每个非梯度窗都有[指数阶概率尾](circuit.md)，与具备三次增压的 XY 净流可区分。
 * [容许质量零的谱](spectrum.md)给零原子权与二次响应的单调性，以及临界流二点所需的谱密度判据。[零质量缩放的全阶分类](maxwell.md)说明 $L^{-3/2}Y(h(\cdot/L))$ 的每个聚点都是 Maxwell 方差混合，混合方差均值为零原子权。尚未证明有限物理质量处出现正的零原子。
 
 ## 高质量与固定格距的响应
