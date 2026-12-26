@@ -1210,3 +1210,18 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X552 | [反向支撑](weakform/reverse.md)、[偏移权的解析插值](weakform/poisson.md)给 $\lim_{\lvert t\rvert\to\infty}\lvert t\rvert b_o(t)=\gamma_o/\pi$，允许无穷。[大质量频率](weakform/channel.md)还读出偏移的有限谱轴及[类时重数](weakform/timelike.md) | X477、[整锥](atlas/detector.md) | W。没有假定整锥标准部分占满 |
 | X553 | [解析左逆](modulus/inverse.md)给尾投影压缩与正矩的相对下界。[两组 Bessel 边界](modulus/bessel.md)在离零测试上交织全部阶质量，[临界质量尾](modulus/mass.md)在高斯态有精确极限 | X551–552、[算子笔](atlas/pencil.md) | W。左逆需外标准权重非零，交织没有无条件延至非零迹 |
 | X554 | [一次半径的实时提升](pairball/lift.md)和[自旋二跳跃](pairball/rim.md)排除外楔交半径在磁一次上的统一严格缩短，并给解析嵌入在边缘的幂下界 | X394、[磁对平面谱](pairball/plane.md)、[严格上界](stress/anomaly.md) | W 和磁四点共形。排除 X519 静态例的紧内段实现，尚未排除幂级趋零 |
+
+## 曲缝、运动费用和固定角比较
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X555 | [同框的磁角矩阵元](comparison/tomography.md)决定在磁外网内与外圈面角对易的局部算子。给定外圈后两侧根密度产生的 Schur 乘子，在磁投影所保留的块上可分辨全部有界算子 | X490、X494、X501、X534、[整外部](pulserow/far.md) | 选几乎处处的两个同心方片半径。只测真空均值不够 |
+| X556 | [两端互信息取等后的联合传递](cofinal/transfer.md)由上层逼近给任意内层的相对熵夹逼。[Lipschitz 图上的有界算子](guard/arc.md)只有标量，并给圆弧细管的真角估计，故 X535 的去缝可含圆弧 | X539、X493、X501、[Kosaki 二次式](action/information.md) | 前项要上层相对熵取等及有限表实现，后项原格与每个聚点均有结论 |
+| X557 | [切圆盘的前缘约化](aperture/cap.md)和[二次增长的切口](aperture/quadratic.md)使磁外网的截锥等于抛物线外楔构造，扩至一切连续至多二次增长剖面。[可测切口](fixed/cap.md)的几何内区分别由上下正则化确定 | X537–538、X495 | 任一磁聚点。区分磁外网与原磁网 |
+| X558 | [物理网的紧支非负折线](pulserow/notch.md)给平面和光面对偶。[抛物线搬动](pulserow/profile.md)给连续次二次切口对偶及有界剖面位移 | X535–536、X485 | 物理网，不要求磁空间等于物理空间 |
+| X559 | [任意有界开片的分裂](pulserow/annular.md)配[双帽的重接](pulserow/seam.md)，给运动轨道的分段比较 | X556、X558、X536 | 按文中分离、肩部及端帽几何。完整运动管的实际表另需拼接 |
+| X560 | [两轨的单侧费用](screening/rail.md)给可统一取常数的横向上盖。[交叉增量](armmotion/balance.md)给两头有外尾时的有序费用。[平带下界](screening/strip.md)用长物理矩形直接取得同列 $Z(a)$ 主项 | X558、X536、X502、X539 | 无 W。保留肩部及主体内退让的几何条件 |
+| X561 | [任一伸缩不变概率的直臂平衡](surplus/balance.md)给 $\int\alpha=\int z$，并可在单场移位后取得加权预算相等。每个不动场有 $\alpha=z$ | X506、X540、X496 | 无 W。不动场的脉冲取等及由它推出的共形性仍须接运动表 |
+| X562 | [回路的有号修补](secant/loop.md)与[慢取截角的比较](secant/collar.md)把平静势值交给固定小角回路 $J-P_a$，允许先定角再趋零 | X542、X539–540、X541 的可和下界 | 尚需可和版有限臂下界及固定角 $P_a$ 的同场识别 |
+| X563 | [易轴的单壳增量](surplus/variation.md)允许将全正角相对差换成壳上总变差加剂量差，幂损改为对数损失 | X533 | 无 W。未得排除轴上间断的实际相对上盖 |
+| X564 | [曲边片的物理精确对偶](cofinal/exact.md)对全部合格半径成立，允许有限个孔。[连通时空开集上的磁压缩](fixed/lift.md)和物理切口交并给几乎处处连续、至多二次增长剖面的物理对偶 | X539、X536、X557–558、X535 | 每一磁聚点。时间零有界区域的边界分段 $C^{1,1}$，有限角，按文中非退化条件 |

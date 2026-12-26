@@ -70,3 +70,7 @@
 * Ap33 [只需一只固定接收球](offset.md)。一只球的外腿在整单位盘有共同解析展开，即得全部磁矩共形。沿欧氏时间移球心，在任意小等时表上开始[相位传播](../surface/propagation.md)，接[长圆柱](../mirror/annulus.md)。依赖 Ap25、Ap28、Ap31–32。特别 (2) 只验一个半径，检验本身未证。
 
 * Ap34 [光面测度的凸序](parabola.md)。对[共同仿射试验](../fixed/tomography.md)的原测度取一阶矩和二阶矩。二阶矩夹在[外楔交](../action/moment.md)与[磁外网](../pulserow/join.md)的截锥生成元之间，所有凸函数读数上盖外楔交，差可只测一个折角。用[整圆盘速度](../cofinal/speed.md)与[凸片提升](../pulserow/convex.md)。剩余差未证消失。
+
+* Ap35 [固定纵深的光带](strip.md)。$\mathcal N(\{0<u<d,\ v>0\})$ 对任意 $d>0$ 即整个平楔。依赖[任意列的三次延伸](../selection/chart.md)、[矩形极限](../fixed/chart.md)及[固定片上盖](../fixed/reduction.md)。
+* Ap36 [切圆盘的近光约化](cap.md)。真实圆盘前缘在源坐标作有界区紧支改动，撤去推进后，磁输入的两槽图与模群恰取对应截锥切口的值。依赖[固定格距列双向实现](../fixed/reduction.md)。
+* Ap37 [截锥与二次增长剖面](quadratic.md)。对每份磁聚点有 $\mathcal N(F_d)=\widehat{\mathcal A}_{y^2/d}$，任意连续至多二次增长的切口由同一光面群实现。依赖 Ap35–36、[有界剖面](../fixed/fold.md)、[四切分群关系](../fixed/cross.md)、[局部角度估计](../selection/chart.md)与[光面共同测度](../action/moment.md)。Ap34 为单独的测度比较，非本证明前提。没有将外网换成原磁网。

@@ -13,3 +13,4 @@
 | G7 | [任意位置的细缝](translate.md)，用 G2、[X411](../twoleg/ramp.md)、[稀疏漏面](../separated/aperture.md)，接续[稀疏双孔](../cofinal/slit.md) | 任意平面预读时小点费用有幂次。给定域内余面，固定有限多线段的细缝同正距域外的经典信息趋零，允许相交 |
 | G8 | [测过一片面角后的折线细管](line.md)，用 G6–7、[X418](../aperture/germ.md)、[线段芽](../../ising-ii/tube.md)、[匹配白报告](../pressure/matched.md) | 当预读区边界和线段只有有限交点，测出区内除细缝外的真角后，缝同任意正距远端的平均量子互信息趋零 |
 | G9 | [旋转矩形与固定网格](slit.md)，用 G8、[开缝恒等式](../entropy/slit.md)、[逐尺度直边费用](../selection/bootstrap.md) | 全角和格胞平移平均后，给定矩形内余部的量子条件互信息 $\langle I(W:G\mid F\setminus W)\rangle\to0$。固定端点的混合熵差在同一平均下可开缝，不用格距平均 |
+| G10 | [Lipschitz 图与圆弧](arc.md)，用[小片循环](../cofinal/open.md)、[格形生成](../cofinal/exterior.md)、[平移局域](../cofinal/speed.md)和 G8 的白表段 | 沿一根横向平移积分虚部，正谱给出图上有界物理算子为标量。G7–8 的细缝结论延至圆弧，给出[物理去缝](../armmotion/seam.md)的两项真角输入 |
