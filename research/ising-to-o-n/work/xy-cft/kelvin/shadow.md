@@ -12,20 +12,24 @@
 
 有测度不等式
 $$
-          \boxed{\quad \mathbf1_{\mathcal A} M_{xy}\le N^+_{xy},
-                          \qquad N^-_{xy}\le N^+_{xy} .\quad}       \tag{1}
+          \boxed{\quad \mathbf1_{\mathcal A} M_{xy}
+              \le\tfrac12(N^+_{xy}+N^-_{xy})\le N^+_{xy} .\quad}       \tag{1}
 $$
 故
 $$
-  \int |dN^+_{xy}-dN^-_{xy}|\le G_{xy'},\qquad
-  \int(\mathbf1_{\mathcal A}dM_{xy}-dN^-_{xy})_+\le G_{xy'} .
+   \boxed{\quad M_{xy}(\mathcal A^c)\ge\tfrac12 G_{xy'} .\quad}      \tag{1a}
 $$
-在 $M$ 的全空间路记录上，把两个 $N$ 补零。则
+与[单份普通桥](../drift/image.md#不损失的方向)相比，这给出了触面质量的**下**界。把两个 $N$ 在 $\mathcal A$ 外补零。则
 $$
- \int|dM_{xy}-dN^-_{xy}|
-       \le 2 M_{xy}(\mathcal A^c)+G_{xy'}.
+ \begin{aligned}
+    \int |dN^+_{xy}-dN^-_{xy}|&\le G_{xy'},\\
+    \int(\mathbf1_{\mathcal A}dM_{xy}-dN^-_{xy})_+
+                          &\le\tfrac12 G_{xy'},\\
+    \int(dN^-_{xy}-dM_{xy})_+
+                          &\le M_{xy}(\mathcal A^c)-\tfrac12 G_{xy'}.
+ \end{aligned}
 $$
-更准确地，$\int(dN^-_{xy}-dM_{xy})_+\le M_{xy}(\mathcal A^c)$。这用的是 $N^+$ 的总量上界以及 (1)。它没有将 $M$ 触面的概率压到镜像二点之下。
+第三行从第二行减去 $M_{xy}(\mathcal A)-D_{xy}$ 得出。
 
 采用[边界荷](port.md)的记法。令 $\mathcal Z$ 为全图真空配分，$Z_p$ 为左半的配分系数，边强乘 $p_i p_j$。镜面振幅永远为一。对 $\mathcal C_0=\{r\in\mathbb Z^S:\sum r_i=0\}$ 置
 $$
@@ -64,7 +68,7 @@ $$
                &=\big(\|(P_+-b b^*)c_\lambda\|^2-\|P_-c_\lambda\|^2\big)d\omega .
  \end{aligned}                                                       \tag{3}
 $$
-前两式证明 (1)。最后一式中奇方差带负号，不能由前两式直接推断 $N^-$ 与避面测度的顺序。一个特别情形是 $S$ 只有一枚点，这时 $\mathcal C_0$ 也只有一个元素，三份未触面的测度相同。
+头两种折叠的半和减去避面测度，恰好只剩 $\|(P_+-bb^*)c_\lambda\|^2\,d\omega$。这证明 (1)。最后一式中奇方差带负号，不能由前两式直接推断 $N^-$ 与避面测度的顺序。一个特别情形是 $S$ 只有一枚点，这时 $\mathcal C_0$ 也只有一个元素，三份未触面的测度相同。
 
 若 $x,y$ 与镜面有宏观间隙，两个有量纲相同的非负数
 $$
@@ -72,3 +76,25 @@ $$
       \int\|P_-c_\lambda\|^2d\omega
 $$
 之差恰好是 $M_{xy}(\mathcal A^c)-G_{xy'}$。后一项奇方差至多 $\tfrac12G_{xy'}$，即使保留任意 $[0,1]$ 路筛选也一样。偶方差尚无相应上界。
+
+更确切地，
+$$
+ M_{xy}(\mathcal A^c)-\tfrac12 G_{xy'}
+  =\tfrac12\big(G_{xy}-N^+_{xy}(1)\big)
+       +\int\|(P_+-b b^*)c_\lambda\|^2d\omega .
+$$
+所以接近 (1a) 取等时非负的两项必须同时小。任意固定全格端点也可先取对称自由盒的极限。$M$ 的重配开迹几乎必然有限，见[有限开迹](../../embedding/association/alpha-prefix.md)，故其首次触面与未触面都能用有限前缀逼近。
+
+## 平方倒数的量级
+
+取[无接触 Wick 子列](../separated/overshoot.md)及 $G(x,y)=c|x-y|^{-2}$ 的连续单位。置 $d_x,d_y$ 为两端离面的距离，
+$$
+        t=\frac{4d_xd_y}{|x-y|^2+4d_x d_y}.
+$$
+则 $D=Gt$，且 $G_{xy'}=G(1-t)$。在这一单位下，若某类未触面质量的极限另由
+$K(x,y)=G(x,y)\sqrt t$
+表示，则 $K-D=G_{xy'}\sqrt t/(1+\sqrt t)$。它与 (1) 相容，但在 $|x-y|/\sqrt{d_xd_y}\to0$ 时必须逼近 (1a) 的下界，余量仅为
+$$
+       \tfrac12(G+D)-K=\tfrac12 G(1-\sqrt t)^2=o(G_{xy'}).
+$$
+这里没有把无穷强度杀死和原格未触面视作同一个极限。
