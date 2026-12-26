@@ -2,10 +2,10 @@
 
 **原格定理，研究推导待复核。** 三维自由 XY 在 $\beta_\chi$，以[实际周期压强](../modular/mean.md)记 $P_k,\sigma$，令
 $$
-       \ell=\log2,\qquad q=(1-\sigma)^3/64,\qquad
+       \ell=\log2,\qquad q=1,\qquad
        \omega(v)=(1+|\log v|)^{-q},\qquad \delta=q/(1+q).
 $$
-使用[短臂的定量估计](../selection/tip.md)、[相切圆角](cap.md)和[方环闭口](ring.md)。本页的所有读数都是原格共同旋转及平移平均，不要求压强均值有界或其增长率为零。
+使用[转矩给的割线估计](../selection/torque.md#直臂力和有限割线)、[相切圆角](cap.md)和[方环闭口](ring.md)。本页的所有读数都是原格共同旋转及平移平均，不要求压强均值有界或其增长率为零。
 
 ## 有号公式和取等
 
@@ -52,7 +52,7 @@ $$
 $$
          D_*(e^t)- f_n(t)= 2n E_b(t)+O(L(z_j)).
 $$
-确实 $\tan(b/2)$ 与 $1/n$ 之比有共同正上下界。由[两折点的定量上界](../selection/straight.md)及[圆角费 (3)](../selection/tip.md#圆角的单侧上界)，
+确实 $\tan(b/2)$ 与 $1/n$ 之比有共同正上下界。由[角矩的可和上界](../selection/torque.md#用一条固定阶梯同时控制所有小角)及[圆角费 (3)](../selection/tip.md#圆角的单侧上界)，
 $$
        n A_b(z_j)+n|E_b(t)| \lesssim j^{-q} P_k
                     \qquad (0\le t\le k\ell).
@@ -69,4 +69,4 @@ $$
        \int_0^t(F_v-X)
           =\frac{D_*(e^t)-D_*(1)}\pi-\int_0^t(Y-F_v).
 $$
-末项非负且不超过 $C\omega(v) P_k$，见[短臂 (1)](../selection/tip.md)。这证明第二行。
+末项非负且不超过 $C\omega(v) P_k$，见[短臂 (6)](../selection/torque.md#直臂力和有限割线)。这证明第二行。

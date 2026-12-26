@@ -102,4 +102,6 @@ $$
        v=\log(1/\theta)/T_i,\qquad
        z=\max(0,\log(1/w))/T_i .
 $$
-对 $\theta\le b_0$ 取 $dt\,d\theta\,\mathrm d_wJ_w/(2T_i)$ 的任意弱极限，允许 $z=\infty$。则其支集在 $z\ge v$。因为对 $v\ge v_0>z_0\ge0$，只需取 $\eta=e^{-T_i v_0}$，$w=e^{-T_i z_0}$，上面 (5) 之前的硬截角积分界给质量 $O(e^{-(v_0-z_0)T_i})$。用有余量的开集即可。因而在该文从 $u$ 到 $\tau=u+v$ 且 $v>0$ 的读数中，臂的实际长度至多是 $\exp((u+o(1))T_i)$。另用[短臂和作功的定量化](../selection/tip.md)后，这部分在普通前缀极限中实际没有质量。
+对 $\theta\le b_0$ 取 $dt\,d\theta\,\mathrm d_wJ_w/(2T_i)$ 的任意弱极限，允许 $z=\infty$。则其支集在 $z\ge v$。因为对 $v\ge v_0>z_0\ge0$，只需取 $\eta=e^{-T_i v_0}$，$w=e^{-T_i z_0}$，上面 (5) 之前的硬截角积分界给质量 $O(e^{-(v_0-z_0)T_i})$。用有余量的开集即可。因而在该文从 $u$ 到 $\tau=u+v$ 且 $v>0$ 的读数中，臂的实际长度至多是 $\exp((u+o(1))T_i)$。
+
+另用[短臂和作功的定量化](../selection/torque.md#直臂力和有限割线)后，这部分在普通前缀极限中实际没有质量。

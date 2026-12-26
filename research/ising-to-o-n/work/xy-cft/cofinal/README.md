@@ -1,13 +1,13 @@
 # 圆盘选择中的共终上界
 
-三维零场自由 XY 在 $\beta_\chi$ 的原格推导，均待复核。目标是[快速缩角 (3)](../selection/disk.md#只需一列受控半径)的第二项。这里不以磁场全格距收敛为前提。
+三维零场自由 XY 在 $\beta_\chi$ 的原格推导，均待复核。目标是[快速缩角 (3)](../selection/disk.md#只需一列受控半径)的第二项。这里不以磁场全格距收敛为前提。**[C21 已得到全尺度压强及圆盘上界](bound.md)**，依赖任意区间的真二荷增长。[C18](disk.md) 只用正下密度半径取得该项。两条路线均不依赖 C5–17，故 C7、C9、C11、C17 所讨论的无界压强分支已被排除。
 
 | 编号 | 结论 | 主要依赖与范围 |
 |---|---|---|
 | C1 | [交替凸凹条带](strip.md)的熵率不超过直条带的极限率乘每单位投影长的图长 | [半圆盘和角积分](../modular/trapezoid.md)、条件熵单调性及弱单调性 |
 | C2 | [相切盘](board.md)的扣周长熵由一只圆盘对一行分离圆盘的互信息上盖 | C1、[两张稀疏网格](../../ising-ii/area.md#两张稀疏网格)、平均方形的次面积熵 |
 | C3 | [一次加倍](trace.md)在同一边长给完整的立方压强余项及单个绕数原子判据 | [横向双盖](../../ising-ii/winding.md)、[曲率和绕数](../charge/mean.md)。一次加倍式只需逐轴正转移 |
-| C4 | [单一尺度的共终上界](scale.md)只付一只立方体的压强余项 | C2、C3、[热隙坐标](../action/direct.md)。还需一列有界压强余项或等价输入 |
+| C4 | [单一尺度的共终上界](scale.md)只付一只立方体的压强余项 | C2、C3、[热隙坐标](../action/direct.md)。所需压强输入见 C18 |
 | C5 | [扣去交叉行的三方上界](credit.md) $D_*(R)\le2J(R)-\mathcal T(R)\le I_3(B:L:U)$，其中 $L,U$ 是两条正交盘射线 | C1、C2、[整个外部的次一次幂代价](../modular/mean.md)。未控有号冗余的正部 |
 | C6 | [横向反射缝](field.md)将共终压强改成齐次正场 $Q=n^3h M(h)$ 下三只周期盒的无奇绕 FK 概率，保留撤场费用 $Q$ | C3、[振幅格条件](../../switch/observation.md#振幅的偏序)、[有场反射缝](../../walsh/finite/route/torus.md) |
 | C7 | [发散剂量和小片](patch.md)在 $Q=\Pi_n/2\to\infty$ 时，三只周期盒磁化均可比全格，其中一只任意投影在自然片至对面有失败概率 $\le\exp(-cQ^{1/3})$ | C6、[Ward 求和和纵横比较](../../lee/partner.md)。仍需排除这种小片远臂 |
@@ -15,3 +15,14 @@
 | C9 | [短的奇绕圈段](fast.md)在无界压强纪录上以固定正概率同时出现至少 $c A_n$ 条，时间宽度 $n/4$ 内原始访问次数各至多 $C\chi_h$ | C7、C8、[有场稀释](../../walsh/finite/route/thinning.md)、[两片访问](../../walsh/finite/mass.md)。未能排除这样的线族 |
 | C10 | [整块联合位移](shift.md)和[加边检验](gain.md)将 C8 中的压强损失降至 $O(A^{1-\delta})$，其中 $A=1+\Pi_{n/1024}$，$Vhm\lesssim A$。零场同样成立 | C6、C8、[面对角热迹](../../uniform-phase-diagram/cylinder/heat.md#四面对角周期)、[横核边导数](../../large-charge/derivative.md) |
 | C11 | [严格短的奇绕闭圈段](light.md)将 C9 的原始访问数上界降至 $C\chi_h A_n^{-\epsilon}$，仍有至少 $cA_n$ 条。零场也可取 $C\chi_0 A_n^{-\epsilon}$ | C9、C10、[指定两条腿](../arm/pairing.md#一次有号的横场检验)。只用闭圈才能去掉开路背景 |
+| C12 | [横向桥的小窗访问](bridge.md)用任意充分小的半径幂选增长纪录，给保留横向桥质量的一访幂降 | [每个前缀中的纪录](../drift/record.md)、[二荷窗矩](../amplitude/cycle.md)、[真实场中的标签](../amplitude/source.md)、[单路换色](../../large-charge/orderhit.md)。周期盒、$0\le h\le n^{-1}$ |
+| C13 | [远隔的真实二荷](remote.md)满足 $D_{BC}\lesssim n^{-\delta}\chi_h^2(A+q)$，故 C9 门槛可改为 $C\chi_h n^{-\delta/2}$，允许压强任意慢发散 | C8、C10 的联合位移、C12、[指定直配的半正定核](../arm/pairing.md)。$A\ge1+A_{n/1024}$、$q=Vhm\lesssim A\lesssim n^\gamma$、$\gamma<1$ |
+| C14 | [逐轴镜像](image.md)以 $V\mathcal B_n+A\chi_h^2$ 控制整个周期横向核的平方和，可在一个小的半径幂内取局部最大值。$\mathcal B_n$ 为全格自由普通泡图 | C8、C10、C13 的一次微移、[实场协方差](../../continuity/real-wick.md)、[混合触面量](../../embedding/association/probe-mirror.md) |
+| C15 | [全体二荷](total.md)同一平方和单位再省半径幂，且 $B_0(\mathbf1,\mathbf1)\lesssim n^{-\delta}\chi_h^2$。有共同二进列使零场全体二荷总量 $\lesssim n^{-\delta'}(1+A_n)\chi_0^2$ | C12–14、[普通增长纪录](../drift/record.md)。第二条不需压强条件 |
+| C16 | [易轴计时](axial.md)对一般铁磁 XY 的非负二荷场给反射缝 $\tanh$ 乘积、带时间的独立稀释与原奇圈时间的 Laplace 上界 | [按颜色保留时间](../pulse/tilt.md)、[稀释](../../walsh/finite/route/thinning.md)、[删除公式](../../lee/circuit.md)。允许实非负纵场 |
+| C17 | [整条奇绕闭圈](whole.md)在 C15 的共同列上以趋一概率有至少 $c A_n$ 条整圈各至多 $\chi_0 n^{-\eta}$ 步。易轴强至 $n^\eta/\chi_0$ 时仍保留反射缝的相对成本与此结论 | C6、C9、C15、C16、[交替圈行列式](../amplitude/cycle.md)。假定该列 $A_n\to\infty$，否则 C4 已给共终上界 |
+| C18 | **[圆盘的共终上界](disk.md)** $\liminf M^0(t)<+\infty$，同一组正下密度指标上全部固定倍率的压强余项及圆盘上界成立 | C1–4、[纪录半径的柱曲率](../operator/cylinder.md)、[空盒吸收](../operator/absorb.md)、[齐次压强](../operator/pressure.md)、[单根命中](../twoleg/density.md)。未用 W，未处理固定臂割线下界 |
+| C19 | [未来压强尾](tail.md)在 C18 好指标集只去掉任意小上密度后，未来柱曲率和压强余项增长指数严格小于一。使用更快的过去权后双侧费用一致有界，保留固定平移和原前缀预算 | C18、[相位串联](../../large-charge/partition.md)。未得原对称权的同阶上界 |
+| C20 | [真压强前缀](prefix.md)按齐次磁化受控档之间的空档计价，每档只损线性倍率。有界间距即给全部柱曲率与周期压强 | [全尺度单根命中](../twoleg/complete.md)、[吸收路](../operator/absorb.md)、[长短柱比较](../operator/cylinder.md)、[电流四阶正性](../../continuity/cumulant.md) |
+| C21 | **[全尺度压强上界](bound.md)** $\sup_n\Pi_n<\infty$、真压强前缀线性、每个双侧几何权有界及 $\limsup M^0(t)<\infty$ | [命中纪录的修正](../aperture/drift.md)、[两头首入](../aperture/interval.md)、[齐次场](../aperture/history.md)、C20、C1–4。亦可用[只检验真二荷磁化率](../column/history.md#只检验真二荷磁化率)或[全体近纪录](../operator/uniform.md)。均不要求 W |
+| C22 | [全体整数荷及单原子](charge.md)有 $nE_n(q)\asymp-\log\Pr(W=q)\asymp q^{3/2}$ 至 $q=n^2$，更大荷进入 $nq(1+\log(q/n^2))$ 量级。特别 $H(n;n,n)\asymp\Pi_n\asymp1$ | C21、[周期分段](../../continuity/charge-frequency.md)、[标准柱一荷](../../lee/series.md)、[截面平铺](../../large-charge/packing.md)。允许自由或周期侧壁 |

@@ -1,6 +1,6 @@
 # 三维自由 XY 的结果与依赖
 
-**平面比较的适用范围。** X26 的固定矩形上盖完整条带率方向已撤回，X245 末节的相应用法要补前提。另因[异侧薄带](selection/same.md)式 (7) 的条件信息链式方向问题，暂停使用 X243 的异侧项及 X244、X278–279、X284、X304–305、X318 中依赖它的消角与选择结论。下表保留原来推导的目标和依赖。X306、X320 的内禀平带率和首次磁矩损失证明不使用这两处上界。
+**平面比较的适用范围。** X26 的固定矩形上盖完整条带率方向已撤回，X245 末节的相应用法须补前提。X371 保留闭口代价及直臂结论。X243 的[异侧薄带](selection/same.md)式 (7) 也有链式方向问题。X372–373 已用[阶梯转矩](selection/torque.md)独立恢复 X244、X278–279 的消角和有号比较，并给角档求和。X284、X304 的更快下降、X318 的正幂及 X305 所需的加权费用仍暂停。下表保留相关原尝试及条件，采用新证明时按 X372–373 的速率和上游。
 
 固定零场最近邻铁磁模型在磁化率端点 $\beta_\chi$ 的全格自由态。不识别 $\beta_\chi$ 与磁化阈值。除注明的已有定理外，以下均为研究推导，待复核。**非高斯重构子列已知。格距全列收敛、共形子列存在、从原格无条件构造应力尚未得到。**
 
@@ -8,7 +8,7 @@
 
 * $z_x=s_x^1+\mathrm i s_x^2$，$G(x)=\langle z_x\bar z_0\rangle$，$K(x)=\langle z_x^2\bar z_0^2\rangle$。$X_R,Y_R$ 依次是两核在半径 $R$ 格盒上的和，$a_R=X_R/R^3$，$b_R=\sqrt{K(Re_1)}$，$d_R=b_R/a_R$。$p_-,p_+$ 为 $\log_R X_R$ 的下、上极限。
 * **W** 表示某个确定性正标量单位下有非零全格距弱极限。**S** 表示一条非高斯伸缩协变磁场子列，无接触项，复二点为 $\lvert x\rvert^{-q}$，$q=2\Delta\in(0,3)$。**C** 在 S 上要求所有磁矩满足标量共形律。两种子列条件本身都未指定格点的整个过去。
-* **H** 表示[标准柱曲率界](../os/vector/twist.md)。它独立列出，以免把有限柱、自由盒、全格及连续场的结论混用。
+* **H** 表示[标准柱曲率界](../os/vector/twist.md)，**U** 表示[固定剂量正场检验](winding/replace.md)。按 X361–368，H 与 U 均已有不假定 W 的原格推导。下表保留旧证明各自的输入及历史反设。将 W 在别处的用途移除需要单独的论证。
 
 ## 非高斯与尺度
 
@@ -647,7 +647,7 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 
 | 编号 | 结论 | 上游 | 外加条件和未决项 |
 |---|---|---|---|
-| X243 | [跑道横向变分](secant/stadium.md)将删角成本的主比率改为截角除以相对臂长。[同侧薄带及异侧分离](selection/same.md)给出的条件信息在长前缀平均中是相对厚度的小量 | X126、X179、X222、[水平力](modular/force.md) | 原格平均。第二项用压强前缀均值下极限有限，按该文共同选取末端 |
+| X243 | [跑道横向变分](secant/stadium.md)将删角成本的主比率改为截角除以相对臂长。**异侧项撤回。** [同侧薄带及异侧分离](selection/same.md)给出的条件信息在长前缀平均中是相对厚度的小量 | X126、X179、X222、[水平力](modular/force.md) | 原格平均。第二项用压强前缀均值下极限有限，按该文共同选取末端 |
 | X244 | [拉开两个相反折点](selection/straight.md)消去近展开角的右导数 $\alpha$，因此 $j_0=p_*=0$，剩下 $x-f(0+)=x-y=n_*$。可简化[单核负部检验](selection/window.md) | X150–151、X179、X222、X243 | 同一批有界均值前缀。方环闭口的增长率 $n_*$ 仍开。尚未转成全部晚期窗口的下界 |
 | X245 | [重复一段配平脉冲](armmotion/period.md)用端点的次线性费用替代大、小横宽的可和条件。[平带下界](armmotion/line.md)可只在一列宽 $D$ 长 $D^2$ 的两磁矩形上检验 | X181、X223–224、[Ising 平带](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Entropy/Pulse/Short/Line.lean#L19) | 各保留该文直臂及局部性条件。平带还需同列费用和磁侧信息下界 |
 | X246 | [半轴的实投影](fixed/projection.md)及[非幂二点的外因子](fixed/outer.md)将二点谱形状和全词共形识别合并为一枚轴窗的无增益及非饱和条件。[原格的一根正时间柱](fixed/resolvent.md)给有限 Gram 版本 | G1、X182–183、[过去锥相位](modular/causal.md) | 先取格距再精化。距离条件本身未证，只决定分离数据。要取伸缩场还需处理接触质量 |
@@ -725,7 +725,7 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X281 | [圆盘的三方上界](cofinal/credit.md)扣去一次交叉行。[正场反射缝](cofinal/field.md)在周期压强发散时给[小片远臂](cofinal/patch.md)，三盒中有一盒的自然尺度横片到对面失败率至多 $\exp(-cQ^{1/3})$ | X220–221、[反射缝](../walsh/finite/route/torus.md)、[纵横比较](../lee/partner.md) | 原格，$Q=n^3 h M(h)$ 取周期压强余项之半。尚未排除此种高概率连接 |
 | X282 | [贴楔薄口](fixed/edge.md)的条件信息消失只需固定深度有一次有限初值。保持底片的双副本交换给能量型充分条件 | X224、[有限输出](fixed/matrix.md)、[楔推进](action/pair.md) | 取磁代数的紧内有限矩阵逼近和薄口递降条件。初值及该交换尚未得到 |
 | X283 | [真实格胞截面](relative/section.md)用有限表上的预测和两向对数似然取实际坐标。可只在真实尺度步上作余差比较 | X130、X227、X247、[格胞求和](isolation/adaptive.md) | 仍缺错配预测收敛、实际余差、谱分类、严格正性和互易 |
-| X284 | [转动远翼的两次比较](selection/shift.md)把 X278 的右端提高到 $C\exp(-c t^{1/3})P_{k+\lceil C t^{2/3}\rceil}$，$t=1+\lvert\log v\rvert$。允许在选出的前缀极限作角上的任意对数幂求和 | X278、[两肩截角](secant/cap.md)、[前缀选择](selection/prefix.md) | 原格，向后多取一段压强预算。没有断言任意一次晚期访问都有该上界 |
+| X284 | **下降率待补。** [转动远翼的两次比较](selection/shift.md)把 X278 的右端提高到 $C\exp(-c t^{1/3})P_{k+\lceil C t^{2/3}\rceil}$，$t=1+\lvert\log v\rvert$。允许在选出的前缀极限作角上的任意对数幂求和 | X278、[两肩截角](secant/cap.md)、[前缀选择](selection/prefix.md) | 原格，向后多取一段压强预算。没有断言任意一次晚期访问都有该上界 |
 
 ## 正振子的低谱与磁点迹
 
@@ -772,8 +772,8 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 
 | 编号 | 结论 | 上游 | 外加条件和未决项 |
 |---|---|---|---|
-| X304 | [同一凸帽上的短边](secant/sector.md)和[角误差求和](selection/shift.md#直臂和力可省去全部额外级数)把 X279 的平均误差压到 $C P_k[m^{-1}+\exp(-c\lvert\log v\rvert^{1/3})]$。压强多项式增长时[随尺度缩角](selection/disk.md#切点高度仍趋无穷的开角)可使切点高度仍发散 | X278–279、X284 | 有号上界为原格，直臂及力不再向后多取压强。尚缺闭口增长及全部晚期窗口的下界 |
-| X305 | [下降中选时刻](selection/good.md)只在局部角预算有界的平静中心比较同场的固定角端点，不另要求每段平静窗中有良时刻 | X226、X304、[完美集访问](isolation/passage.md) | $P_k=O(k)$，盘势负变差在二倍时段上一致绝对连续，另有该文的平静识别、势差和完美集条件 |
+| X304 | **下降率待补。** [同一凸帽上的短边](secant/sector.md)和[角误差求和](selection/shift.md#直臂和力可省去全部额外级数)把 X279 的平均误差压到 $C P_k[m^{-1}+\exp(-c\lvert\log v\rvert^{1/3})]$。压强多项式增长时[随尺度缩角](selection/disk.md#切点高度仍趋无穷的开角)可使切点高度仍发散 | X278–279、X284 | 有号上界为原格，直臂及力不再向后多取压强。尚缺闭口增长及全部晚期窗口的下界 |
+| X305 | **另需加权前缀条件。** [下降中选时刻](selection/good.md)只在局部角预算有界的平静中心比较同场的固定角端点，不另要求每段平静窗中有良时刻 | X226、X304、[完美集访问](isolation/passage.md) | $P_k=O(k)$，盘势负变差在二倍时段上一致绝对连续，另有该文的平静识别、势差和完美集条件 |
 | X306 | [磁矩形的平带率](armmotion/rate.md)存在，递减凸，磁空间非平凡时严格正。可用[三楔交的一份有限读数](armmotion/probe.md)对两楔的信息差表示，两侧弱磁压缩后有同一条带率 | X245、[加权压强](modular/mean.md)、[有限输出](fixed/matrix.md) | 任意实现列上有同列带权压强界。尚缺原格角预算到该内禀率的比较 |
 | X307 | [两次实投影](fixed/half.md)的和不超过热准备本身的平方范数，即有整段平静场上的严格单调量。可只测[两列热导数](fixed/packet.md)，或只测[一个窄能窗](fixed/poisson.md)负余量的积分。取等场伸缩不动，非白时全词共形 | X182、X246、[严格单调量的选择](fixed/order.md) | 方差单位任意聚点。原格平静到投影上界尚缺。全列仍需势、同场端点和局部访问输入 |
 | X308 | [全部有限盒的对数密度坐标](relative/metric.md)给实际增益、后验割线、逐固定盒的紧性和任意指定有限维切空间的正定配对 | X227、X283 的[有限割线](relative/section.md)、[逐盒折扣](isolation/discount.md) | 已不要求错配预测极限、H 或 W。实际选择还须一次大盒相对尾或逐盒相对步长、有限投影漂移及互易 |
@@ -798,7 +798,7 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 
 | 编号 | 结论 | 上游 | 外加条件和未决项 |
 |---|---|---|---|
-| X318 | [近展开角的收缩](selection/power.md)把 X284 的前缀费用改进到 $C b^\rho P_k$，$\rho>0$。[全部短边的求和](secant/sector.md)将 X304 的有号误差进一步压到 $C(m^{-1}+v^c)P_k$ | X278 的薄带和双折点、X284 的[两翼选线](selection/shift.md)、X304 的凸帽 | 原格，无压强均值前提。误差在初始时刻到所选末端的积分中，仍缺所有晚期窗口的比较 |
+| X318 | **下降率待补。** [近展开角的收缩](selection/power.md)把 X284 的前缀费用改进到 $C b^\rho P_k$，$\rho>0$。[全部短边的求和](secant/sector.md)将 X304 的有号误差进一步压到 $C(m^{-1}+v^c)P_k$ | X278 的薄带和双折点、X284 的[两翼选线](selection/shift.md)、X304 的凸帽 | 原格，无压强均值前提。误差在初始时刻到所选末端的积分中，仍缺所有晚期窗口的比较 |
 | X319 | [全时间柱](secant/slab.md)在四个周期象限精确保留自由角过程，每步相对熵至多 $\delta_n$。[多时量子词](secant/word.md)在同一周期低能态上同时逼近一象限内的全部 $m$ 步收缩词，误差 $O(\sqrt{m\delta_n})$ | X280、[空间复制](../ising-iii/tile.md)、[热迹](../ising-ii/thermal.md) | 原格。$\delta_n\le\Pi_n/n$，量子版要求 $m\delta_n$ 小。两种态分别构造，未识别跨象限的物理信息 |
 | X320 | [物理平带率](armmotion/physical.md)与 X306 磁平带率之差是[单侧磁条件期望](armmotion/residual.md)的每长度相对熵，非负且随间隙不增 | X182、X306、[局部分离](action/information.md) | 同列带权压强界、分离核性。先按同一超滤取格距极限，再送矩形长深。尚未证明余项为零 |
 | X321 | [整块微移](cofinal/shift.md)与[非负加边](cofinal/gain.md)给磁平方和严格幂增益。X309 的[奇绕圈段](cofinal/light.md)访问次数可降至 $C\chi_h A_n^{-\epsilon}$，仍至少有 $cA_n$ 条 | X281、X309、[有号两腿](arm/pairing.md) | 假定周期压强余项有无界二进纪录。可取零场或所选正场，尚未排除 |
@@ -903,3 +903,16 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X365 | [齐次磁矩](operator/envelope.md)、[相邻档比较](operator/record.md)给出[正场压强和响应](operator/pressure.md)。在二荷纪录集上舍去任意小上密度后，[空盒吸收](operator/absorb.md)有指数质量，[柱与环](operator/cylinder.md)有固定倍率的 H、U | X356、[联合纪录](companion.md)、[横向行和](pulse/bound.md)、[扇区比较](../lee/spectrum.md) | 不假设 W 或全尺度相对增长。固定剂量在单位 $H_R=(R^3\sqrt{G(Re_1)})^{-1}$ 下取正紧区间 |
 | X366 | [正场的局部极限](operator/bulk.md)和归一压强由同一列的零场磁律决定，压强的有限盒误差 $O(1/R)$，局部误差指数小。正场全局部反射空间有谱隙 | X365、[真二荷的内在性](drift/intrinsic.md)、[三组场](risk/background.md) | 先沿保留指标的聚点，尚未证明不同零场磁律给相同的响应 |
 | X367 | [相对长度预算](operator/relative.md)和[末段选取](operator/uniform.md)使 X365–366 对所有 $D_n^\sigma$ 有统一上盖的指标成立。由 X362 取 $\sigma$ 小于二荷下幂，**H、正场检验 U、自然剂量的压强及正场重构均不需 W** | X365–366、X356、X362、[二荷上幂](../large-charge/chargedrop.md) | 原格推导待复核。U 是同一自由环的正场检验。把单盒恢复传到每一份聚点还须保持所用格距与同一极限律的对应 |
+
+## 周期压强与平面比较的可用误差
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X368 | [全部正场尺度](operator/field.md)由同列磁律给出质量和压强的关系，小剂量磁化的统一上幂严格高于 $1/5$。[随机逐盒加场](twoleg/annulus.md)另给自由环 $F_R(H_r)\le C\exp(-cR/r)$ | X357、X362–364、X367、[真场剂量](wire/dose.md) | 盒和归一，分别保留原文的轴值单位。环取规定区域，同号硬端可一起替换。无需 W |
+| X369 | [横向桥](cofinal/bridge.md)和[远隔二荷](cofinal/remote.md)用[三轴镜像](cofinal/image.md)控制[周期二荷总量](cofinal/total.md)。[易轴场](cofinal/axial.md)可给[奇绕整圈](cofinal/whole.md)计时 | [周期的同向路径](cofinal/README.md)、[二荷窗矩](amplitude/cycle.md) | 这些比较保留其原周期背景，奇绕整圈的反设为压强预算发散。后面的全尺度压强证明不需这一反设 |
+| X370 | [圆盘共终上盖](cofinal/disk.md)与[未来压强尾](cofinal/tail.md)先在正下密度上成立。[单剂量到前缀](cofinal/prefix.md)及[周期压强界](cofinal/bound.md)给 **$\sup_n n^3(p_n-p)<\infty$**，故真实前缀 $P_k=O(k)$，各档对称加权预算一致有界 | X361–363、X365、[从柱到周期盒](cofinal/scale.md) | 原格。圆盘的上极限亦有限。尚未取得固定臂长割线的下极限。压强界与 X369 无依赖 |
+| X371 | [闭口计费的切分](armmotion/cut.md)及[局部斜切](armmotion/slope.md)保留额外的方环项。[固定方向矩形率](armmotion/direction.md)不需该项有界。[沿端部扩格](armmotion/reach.md)排除有限直臂极限中的线性项 | X370、X306、[同高外包](secant/extension.md) | 直臂保留相应极限的取法。未证明 X26 撤回的无损方向 |
+| X372 | [阶梯转矩](selection/torque.md)用一条固定阶梯同时压住所有近展开角的一阶矩，$\sum_{j\ge4}m_{2^{-j}}(k\log 2)\lesssim P_k$。直臂、有限割线损失、末端力及累计作功可和，恢复 $\alpha=j_0=p_*=0$ | X370、[局部角式](secant/corner.md)、[刚性移动](modular/trapezoid.md) | 原格。独立于 X243 的异侧项。另有[固定比例上的截平角](secant/clip.md)和[光滑双肩竖直读数](secant/vertical.md)，不依赖异侧链式 |
+| X373 | [同一凸帽的短边](secant/sector.md)给 $\int_0^{k\log2}\lvert D_*(e^t)+N(2e^t)/2\rvert\,dt\lesssim P_k$。[有号比较](secant/balance.md)的末端平均误差至多 $CP_k[m^{-1}+(1+\lvert\log v\rvert)^{-1}]$ | X372、[方环闭口](secant/ring.md)、[圆角](secant/cap.md) | $m$ 为末端集长度。更快的角度下降率仍需另证。保留 $N$ 的有号项 |
+| X374 | [周期磁点板](secant/field.md)、[热核动量差](secant/momentum.md)和[有隙磁点](secant/source.md)允许以有界收缩词替代热隙中原格的实际归一磁点 | X370、[负矩](../non-gaussianity/cascade/radius.md)、[磁点棋盘](stress/smallball.md) | 原格。对真全格及原文二幂周期横截面，仍需把指标和移动区域送入同一份极限试验 |
+| X375 | [荷能和净流概率](cofinal/charge.md)给 $nE_n(q)\asymp-\log\Pr(W_{\rm flow}=q)$。$1\le q\le n^2$ 时单位为 $q^{3/2}$，以上为 $nq[1+\log(q/n^2)]$。立方环面 $\Pi_n\asymp1$ | X370、[转移谱](../lee/spectrum.md) | 周期时间，横截面取周期或自由侧壁。这里 $q$ 是正整数荷，非标度维数。双向量级未给常数的收敛 |

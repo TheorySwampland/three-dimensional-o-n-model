@@ -2,21 +2,26 @@
 
 [证明路线](route.md)分开说明全格距选择和给定唯一性后的共形证明。[结果与依赖清单](result.md)按上游结论、推导入口和外加条件排列。
 
-当前可从[平静轨道的取等和实际坐标](result.md#平静轨道的下降投影和实际坐标)、[齐次小场的磁化尺度](result.md#齐次小场的磁化尺度)、[同一自由环的两项判据](result.md#在同一环上分辨柱曲率和正场检验)、[磁场芽与条件余链](result.md#薄集上的真磁场与条件余链)及[光面曲率和四点共形](result.md#单向角曲率和四点的旋度势)分别进入。
+近期入口为[所有尺度上的普通单根和二荷增长](result.md#普通单根的整段损失和二荷增长历史)、[四阶亏损及自由环检验](result.md#全尺度增长与原格正场压强)、[周期压强和角误差](result.md#周期压强与平面比较的可用误差)以及[中面投影与法向变分](result.md#中面给定后的真角比较和法向交换子)。
 
 固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**全格距唯一性、无条件共形和无条件应力构造仍待证明。**
 
 **主问题。** 在同一自由态上证明非零全格距弱极限 W，并证明其分离磁核共形。W 已蕴含[任意确定性正单位下的非零子列分类](normalization.md)，见[形式化的全列推论](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Result.lean#L24)。[局域首零点收敛](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Result.lean#L19)和[两个独立格距的单侧反演比较](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Ball/Result.lean#L50)分别给出判据，尚缺原格比较。另一条路线是沿 [Ising II 的平面选择](../ising-ii/README.md)找伸缩不变律，再用[局部观测](entropy/README.md)和[极限律的孤立性](isolation/README.md)。
 
-**无条件的原格估计。** 由[有号源最佳分区](kelvin/bond.md)、[有孔图浅层表](axis/hole.md)和[外壳界](axis/mask.md)，对普通二点盒和的[倒数求和](growth.md)得到全部半径 $X_R\gtrsim R^{3/2+\tau}$，某个 $\tau>0$。[逐点严格下界](axis/strict.md)还给 $G(x)\gtrsim(1+|x|)^{-3/2+\delta}$，$\delta>0$。关键输入是[真二荷幂降](drift/power.md)和[全方向三点](drift/cone.md)。[相遇费用与迟返](endpoint/power.md)给所有大半径 $Y_R\ge R^\nu$，某个 $\nu>0$。[区间增量](endpoint/increment.md)适用于预选半径占正比例的区段。尚未得出任意长区段上的相对增长。另见[高斯聚点处的亏损尺度比较](recurrent/chain.md)和[全反射空间的低能谱锥](modular/vector.md)。
+**无条件的原格估计。** 记 $X,Y$ 为一荷、二荷的零场二点盒和。由[首越区间](aperture/height.md)、[近纪录增长](aperture/record.md)及[同盒亏损修正](aperture/drift.md)，在 $1\le r\le R$ 有
+$$
+    (R/r)^{3/2+c}\lesssim X_R/X_r\lesssim (R/r)^{2-c},
+           \qquad Y_R/Y_r\gtrsim(R/r)^\gamma
+$$
+其中 $c,\gamma>0$。上幂见[一步的普通盒和](screening/step.md)，二荷见[任意区间的首次入口](aperture/interval.md)。[三尺度时间](twoleg/time.md)和[此前的最大值](twoleg/complete.md)给单根一致上界的另一证明。由此排除全部高斯聚点，得到[柱曲率 H 和自由环 U](operator/uniform.md)、[周期压强余项 $\Pi_n\asymp1$](cofinal/charge.md)。这些推导不假定已有伸缩协变极限。
 
-**同一列的磁场。** 在一批正下密度的二进指标上，[联合重构](companion.md)同时取得非高斯磁场、真二荷和固定半周偶局部读数，普通二点局部强 $L^2$ 收敛，普通盒和对全部较小半径的相对增长幂严格超过三半。还可取双向复返。按该文的历史界，[真二荷由磁场律唯一决定](drift/intrinsic.md)，不须复返。这里仍可能有不同的磁场律。固定普通桥切口的[停后小集估计](arm/sparse.md)只用超一次普通历史。
+**同一列的磁场。** 上述历史保证普通二点局部强 $L^2$ 紧性，可用[联合重构](companion.md)和[内在二荷](drift/intrinsic.md)的历史条件。[齐次正场的局部限律及压强](operator/field.md)由同一份零场磁律决定。尚未证明所有磁聚点相同。
 
 **从 W 接到应力。** 给定 W，[小盒命中](twoleg/grid.md)与[柱纪录排除](comparison/entry.md)给出[标准柱曲率界 H](../os/vector/twist.md)，再推得正场检验 U，进而有[单盒磁恢复 (P)](tilt/iterate.md)、[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。此时共形只缺一枚迹二点为零。若成立，自动有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
 
 ## 从原格比较接两项目标
 
-**全列选择。** [条带分割](modular/partition.md)和[异侧薄带](selection/same.md)各有一个条件信息方向需要修复。[一枚复热准备](fixed/quarter.md)将平静场的二点单调量和高阶取等合为一次投影检验。[全部有限盒坐标](relative/metric.md)允许只在实际访问中寻找有限维漂移。这些步骤可以在 W 之前使用。平静条件、投影上界、同场端点和相对漂移仍缺。
+**全列选择。** [压强前缀与圆盘上界](cofinal/bound.md)和[阶梯转矩](selection/torque.md)已给角档可和性所需的费用。当前缺[闭口项与固定臂下界](secant/README.md)，以及沿平静段的[复热投影检验](fixed/quarter.md)。[固定矩形与完整条带](modular/partition.md)和[异侧薄带](selection/same.md)两处旧的链式方向已撤回，适用范围见[结果清单](result.md)。后续仍需同场的势差和[实际访问中的相对漂移](relative/metric.md)。
 
 **从 W 推共形。** 一条路线不需柱曲率和正场比较。只要在[一片非空光面形状](weakform/return.md)上取得一次项和常数项的单侧交换子界，就能由[正振子的局部零能方程](copy/harmonic.md)和[单磁点的谱底](copy/oscillator.md)给出共形。另一条路线用单盒恢复和真角分隔。由下文的柱曲率与正场比较，这条路线的上游只需 W。
 
