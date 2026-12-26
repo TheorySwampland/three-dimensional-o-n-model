@@ -16,7 +16,7 @@ $0<\gamma<(\eta-\zeta)/(3/2-\eta)$，
 $$
  \boxed{\qquad d^\gamma W_R\gtrsim 1 .\qquad}                        \tag{1}
 $$
-可以先在充分大的有限自由盒证明，再取全格极限。这里 $V\asymp1$，故 $d$ 也可换成方差单位下的四阶亏损。特别地，若沿这样的格距列磁场高斯，则近期的二荷壳质量 $W_R$ 必趋于无穷。与[非高斯母尺度的二荷下界](../virial/charge.md)相比，(1) 不要求已有亏损正下界，但取了较窄指数的二荷包络。
+(1) 是[已有逐壳比较 (2)](../../non-gaussianity/intersection/record.md#结论)的推论，已有结论还可取 $\gamma$ 的右端点。[异窗版](../../non-gaussianity/intersection/separate.md)另可在放大窗中保住一枚未平滑二荷。这里给出一种保留**余图当前导数**的混合范数证明。$V\asymp1$，故 $d$ 也可换成方差单位下的四阶亏损。
 
 ## 一处实际平方半径的导数
 
@@ -24,7 +24,7 @@ $$
 $$
          0\le \partial_{q_y} F_{xb}(q)\lesssim H_{xb}(y) .           \tag{2}
 $$
-可直接用[普通桥的单点换向及副本矩 (6)](../../large-charge/twotrail.md#单点次数与访问概率)。为说明 $q_y$ 很小时的一致性，在每一给定步列的表示 (3) 中，把耦合和两外腿的半径合成 $\prod_i q_i^{h_i}$，其中 $h_i$ 为该步列到达次数。真空比 $Z(qt)/Z(q)$ 在每个 $q_i$ 上不增，这是对各相接边微分并用 Ginibre。故导数不超过按 $h_y/q_y$ 加权的普通桥质量，微分与求和可交换，因为固定有限图上有逐点阶乘分母。由单访换向，此上界至多
+这是[单点导数 (2)](../../non-gaussianity/intersection/response.md#单点导数)。可直接用[普通桥的单点换向及副本矩 (6)](../../large-charge/twotrail.md#单点次数与访问概率)。为说明 $q_y$ 很小时的一致性，在每一给定步列的表示 (3) 中，把耦合和两外腿的半径合成 $\prod_i q_i^{h_i}$，其中 $h_i$ 为该步列到达次数。真空比 $Z(qt)/Z(q)$ 在每个 $q_i$ 上不增，这是对各相接边微分并用 Ginibre。故导数不超过按 $h_y/q_y$ 加权的普通桥质量，微分与求和可交换，因为固定有限图上有逐点阶乘分母。由单访换向，此上界至多
 $$
         C q_y^{-1}\sqrt{q_x q_b}\,
                   \langle e^{\mathrm i(\theta_x+\theta_b-2\theta_y)}
@@ -76,3 +76,32 @@ $$
 $1\lesssim d^\alpha(N B_R^2)^{1-\alpha}$，即得 (1)。
 
 若沿一列有更宽的二荷历史使 $B_R\lesssim b_R$，那么 (1) 的 $W_R$ 就可直接换成 $R^3 b_R^2$。仅由普通历史经[两向传递 (1)](../winding/record.md)得到的二荷指数通常不够小。
+
+## 只看实际余图
+
+沿同一条桥在首次离盒前定义
+$$
+   J_s=\frac1{N^{1/s}\sqrt a}
+       \int d\mu_{ff}\int_{t<\sigma}
+         \left(\sum_{x\in A}(\partial_{q_{I_t}}m_x(q))^s\right)^{1/s}
+                                                   \,dt .
+$$
+只用 (4) 的首行及 $\|u\|_p$ 上界，第二次 Hölder 的一项改为 $J_s$，就有
+$$
+ \boxed{\qquad d^\gamma J_s\gtrsim1,\qquad
+ J_s\lesssim \min\left\{W_R,\
+       \int d\mu_{ff}\int_{t<\sigma}
+                   \left(\frac{m_{I_t}(q)}{q_{I_t}}\right)^2dt
+                      \right\} .\qquad}                            \tag{5}
+$$
+确实 $N^{1/p}\sqrt a(N^{1/s}\sqrt a)^{1-\alpha}(N\sqrt a)^\alpha=N a$。第一种上界由 (3) 及实际总时间的一阶矩。第二种用[当前半径导数 (3)](hazard.md#沿步列的两个非负微分)及 (5) 型行界把 $u$ 用于 $s$ 次矩，此处可要求 $s\le p$。若 $s>p$，只要另有 $s(3/2-\eta)<3$，仍有相同行界，题设 $s<3/\rho$ 保证这一点。
+
+在本式中两种上界还可以**逐步选择**。例如任取 $\epsilon>0$，当前 $m_{I_t}(q)/q_{I_t}\le\epsilon\sqrt{B_R}$ 时，用第二种上界并按时间一阶矩求和，总成本至多 $C\epsilon^2 W_R$。统一取较小值再切开，得到
+$$
+       J_s\lesssim\sum_{y\in Q_{LR}}\int
+                m_y(q^*)\min\left\{B_R,\
+                   \left(\frac{m_y(q^*)}{q_y^*}\right)^2\right\}
+                                                        d\mu_{fy}.
+                                                                    \tag{6}
+$$
+这个量比未截断的末表三次矩要求低。尚未给出 (6) 右侧在 $W_R\to\infty$ 时的一致常数界。
