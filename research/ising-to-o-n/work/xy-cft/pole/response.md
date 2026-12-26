@@ -1,6 +1,6 @@
 # 真三荷对一整盒磁报告的响应由三枚普通腿控制
 
-**研究推导，待复核。** 三维最近邻自由 XY 在 $\beta_\chi$，设非零磁场全格距极限 W 和标准柱曲率有界 H。固定紧盒 $D$，取 $A\subset RD\cap\mathbb Z^3$，$x$ 为外点，$\mathrm{dist}(x,A)\ge cR$。记
+**研究推导，待复核。** 三维最近邻自由 XY 在 $\beta_\chi$，只设非零磁场全格距极限 W。固定紧盒 $D$，取 $A\subset RD\cap\mathbb Z^3$，$x$ 为外点，$\mathrm{dist}(x,A)\ge cR$。记
 $$
  a_R^2=\langle z_0\bar z_{Re_1}\rangle,\qquad
  \phi_i=R^{-3/2} a_R^{-1}s_i\quad(i\in A),
@@ -28,6 +28,8 @@ $$
                 \sup_{R,A}\ E e^{T\phi\cdot\phi'}<\infty
                                       \qquad(T<\infty).             \tag{2}
 $$
+由[磁张量阶乘增益 (1)](../arm/moment.md)，将重叠指数展开，各阶矩就是相应磁张量的平方范数，故 (2) 成立，不要求柱曲率。下段给出有标准柱曲率界 H 时的另证。
+
 先在边长 $l$ 的小盒上用该尺度的 $\phi$。由[严格磁维数](../endpoint/strict.md)及全格二点正规变化，对 $2\Delta<q<3/2$，核
 $$
             g_l(i,j)=l^{-3}a_l^{-2} G(i,j),\qquad
