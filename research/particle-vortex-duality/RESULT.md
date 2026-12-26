@@ -262,6 +262,7 @@
 | I108 | [整数提升与固定总量的测度运输](work/thermal/circulate.md) | I107 | 单位平坦环面任意方向范数 $\nu$，$n$ 对标记的最短整数提升费用与按经验散度及总量约束的实测度运输费用乘 $n$ 相差 $O(\log(2+n))$，对位置、绕数一致。I107 中 $n\to\infty$、$nw^2=o(L^2)$、有号经验弱趋于 $\rho$，指定总量在速度 $nL$ 有未归一好率 $\min\{\int\nu(dY):\operatorname{div}Y=\rho,\int dY=h\}$ |
 | I109 | [两条单调弧与平面闭流](work/bound/bridge.md) | I104、I68、I93、I67 | 同 I104，先连续再送长度。两条沿共同方向单调的空间弧合成的闭路、严格星形横截投影的闭折线及任意可求长平面闭路都有 $-\mu$ 乘实走总长度的开集下界。允许平面自交、不同平面的闭路相加，亦可另付平方费用加入旋度。无需磁场极限 |
 | I110 | [磁端附近的分级格网](work/thermal/whitney.md)、[短直段与精确总绕数](work/thermal/route.md)及[稀薄端表的完整真实净流律](work/thermal/diffuse.md) | I99、I90、S10、I107–I108、I87、I7、I35、I103、I101–I102、I105、I92 | 无序 XY 同 I99，$R,L\to\infty$ 同时。$O(n)$ 对单位腿满足 I107 的局部面积计数，$n\to\infty,nw^2=o(L^2)$。取 I107 的磁单位第一组或裸点第二组，两组都要柱界。经验散度趋于 $\rho$，斜环面可指定精确整数绕数使总流量趋于 $h$。净流除以 $nL$ 在该速度有强弱好率 $\mu\lVert v\rVert_{\rm TV}$，约束为 $\operatorname{div}v=\rho,\int dv=h$。全格宏观紧支端表删总量约束亦成立 |
+| I111 | [避开其余盒的普通桥重抽](work/insertion/bypass.md)及[中尺度分散支撑的二荷占据](work/insertion/packing.md) | I86、I96、H21、XY 非零全格距磁极限、桥命中及局部重抽 | 临界自由 XY，柱曲率上包络、一臂及普通桥损失因子的指数分别为 $\tau,-\Delta q,\chi$ 所给上界。$1<d<D_2$，取 $D=\max(2,\lfloor r^\eta\rfloor)$，$0<\eta<(d-\Delta)q/[d(1+\chi/D_2)+\tau/2]$。场路在 $Q_r$ 的截断 $d$ 维覆盖量至少为固定正常数时，未归一质量至多 $C U_* r^{3-d}D^d b_D$，普通桥以 $V$ 代 $U_*$ |
 
 ## A 稀疏选列
 
@@ -335,6 +336,7 @@
 | H56 | [相邻基态跃迁的总平方下界](work/shell/slope.md)及[高荷球态在自然尺度的磁核](work/shell/tangent.md) | H53–H54、S15、S24、XY 带荷预测 | 同 H54。固定 $1\le A<B$，相邻荷基态的一磁跃迁有 $\sum_{Ak<i\le Bk}f_i^2\gtrsim_{A,B}k^\Delta$。$j\to+\infty$、$r\sqrt j\to a<\infty$，在球面放大并扣基态能及相邻荷能差后，有序磁核沿共同子列收敛，含部分等时，得时间反射正且二点非零的平移不变核。$a=0$ 时等时矩为临界真空平面迹矩，未得非等时唯一性 |
 | H57 | [高荷上方宽二能窗的指定自旋重数](work/shell/slice.md) | H55、H53、H12、XY 径向生成元 | 同 H55，$J=1+\lvert j\rvert$。$C\sqrt J\le T\le J^{3/2}$、整数 $0\le l\le T/2$，能量在 $[L_j+T,L_j+T+2)$ 且空间自旋为 $l$ 的表示重数满足 $\log m_{j,l}(T)\ge c(T/\sqrt J)\log(eJ^{3/2}/T)$。可来自彼此正交的不同初级表示，窄窗计数包括后裔 |
 | H58 | [高荷背景的混合轻荷与同号跃迁](work/shell/mixed.md) | H44、H53、H56、H43、H52、XY 换表恒等式 | 同 H44、H53，$R=1+L_j$，固定正整数表 $q_i$、$q=\sum_i q_i$、$\sigma=\sum_i L_{q_i}$。每个 $\eta>0$ 有 $B_{j,q}\ge c_\eta R^{-q(q-1)(1-2\Delta/3)-\eta}\prod_{a=0}^{q-1}f_{j-a}$。单位球上固定正距的轻荷点表在 $j-q$ 与 $j$ 基态间的混合核至少为 $c_\eta B_{j,q}R^{-\sigma+q\Delta/3-\eta}$ |
+| H59 | [指定整数荷的保幺通道](work/shell/integer.md)及[成功率趋一的单个收缩](work/shell/success.md) | P43、R3、I10、P32、P39、XY 局域谱及径向迹界 | 同 P43。空间边长 $W$、时间半宽 $s$ 的磁代数内，全部操作带同一整数荷 $q$ 时最小平均能量至少 $a_*\lvert q\rvert^{3/2}/(W+2s)$。另可选一枚时间范数光滑的带荷收缩，真空像范数趋一，能量乘 $W/\lvert q\rvert^{3/2}$ 的上极限至多 $a_*$，允许 $s$ 充分慢趋零。此步未构造每个荷的单个等距元 |
 
 ## M 质量与阈值
 
@@ -494,6 +496,7 @@
 | M155 | [简并标量壳的弹性估计](work/mass/multiplet-charge.md)及[只检验最轻的非零荷](work/mass/clock-charge.md#只在最轻的非零荷附近检验) | M154、M150、R83–R84、R77–R78 | 有限重同反射型标量底壳及所列矩阵弹性输入下，M154 的荷界与重数无关。加共同相对隙、R84 其余条件和逐模型壳内聚簇仍有 M150 的删有限集阈值界。另在 M150 的实际谱及长度条件下，若 $d_i=\inf_{b\ne0}m_b(t_i)>0$，只对质量为 $(1+o(1))d_i$ 的壳给一致锥定位输入，即得 $R_i d_i,R_i m_1(t_i)\to\mu$，不要求荷一本身孤立 |
 | M156 | [磁盒和平台与正场净流](work/guard/plateau.md)及[从普通磁场极限读整格刚度](work/guard/residue.md) | M131、M145、I5、XY 磁簇分解及平滑流谱 | 临界自由 XY 标准柱界。沿同一列，所有固定 $b>0$ 有 $X_{bs}/X_s\to1$，等价于 $s\rho(H_s)\to0$，亦等价于所有平滑净流母函数对 $0\le u_x\le C H_s$ 一致趋于零场值。沿零场磁窗收敛列，任意固定 $t>0$ 有 $s\rho(tH_s)\to(t^2/2)\int y_1^2\,dK_t$，由磁律唯一决定，允许独立磁白噪声 |
 | M157 | [轴向无限磁源的扭转压强](work/guard/column.md)与[正背景下远处加场的误差](work/guard/fringe.md) | M156、M146、M135、M145、I3、I5、M153、XY 正场及长路估计 | 同 M156，磁场收敛、$h=tH_s$。横向有界紧支复表的虚部距 $\pm\pi/2$ 有正内余量，轴向长度 $n/s\to\infty$ 时对数配分比乘 $s/n$ 由普通磁极限决定，保留导数。任意非负背景中再于 $Q_D$ 外加场，$D\ge4r$，实平滑流窗的对数增压变化至多 $C t^2(r/D)^\nu$，$\nu<2\theta/3$。自然强度的全格流响应由同列磁流联合极限决定 |
+| M158 | [双涡旋指定转角分支的线压强](work/guard/branch.md) | M156–M157、M131、XY 正场及扭角比较 | 同 M157，$h=tH_s$、$t>0$，自由柱 $L/s,n/s\to\infty$，两格面中心除以 $s$ 趋于不同点。取反号偶极角的实主值及含分支跳跃的格梯度。线对数矩乘 $s/n$ 在 $\lvert\Im\zeta\rvert<1/2$ 内连同全部导数局部一致收敛，极限只由零场普通磁律决定。横色位移的原点原子不贡献二次项 |
 
 ## T 温度形变
 
