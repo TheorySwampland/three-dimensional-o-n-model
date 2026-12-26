@@ -27,7 +27,7 @@ $$
 
 ## 固定分量数的阈值与重入
 
-最新的[双窗矩阵 (1)](work/doubling/twin.md#结论)对全分量控制改键导数。[磁化率倒数 (1)](work/doubling/inverse.md)在全温区给 Lipschitz，尚不能从任一发散点推出单侧发散。可保留真实的同号亏损，尝试在空间平均后确定两端窗响应的符号，避免先以两份二点乘积估计。
+最新的[双窗矩阵 (1)](work/doubling/twin.md#结论)对全分量控制改键导数。[磁化率倒数 (1)](work/doubling/inverse.md)在全温区给 Lipschitz，尚不能从任一发散点推出单侧发散。[正场逐边式 (1)](work/doubling/ward.md#结论)在 $N\ge3$ 给出真实改键导数与纵横响应的联合界。可保留真实的同号亏损，尝试在空间平均后确定两端窗响应的符号，避免先以两份二点乘积估计。
 
 [单槽温度式 (7)](work/doubling/vacancy.md#温度与极限)在 $y=h^2/4$ 的首根 $-s$ 处，若有 $\sum_{i,b}c_{ib}\ge-Cs$，就能沿温度积分排除重入。现在[闭星尾项 (4)](work/doubling/dirichlet.md#无辅助方差的尾项)给每点 $O(\sqrt s/V)$ 的可和界。可继续比较两步和一步的点积留数，保留两种两步位移。只在有序紧区间算出的导数不足以控制区间端点。
 
@@ -52,7 +52,7 @@ $$
 
 ## 任意临界边界
 
-自由盒异常时可将反向响应移至[横向核近对角的稀疏场点](work/centerstep/thin.md)，或用[双向偏转](work/sign/ternary.md)压低横向响应的绝对和。还须控制[不同供给点的配对损失](work/oneaxis/loss.md)或混合轴的负协方差。这些构造保留了实际自由边界。
+自由盒异常时可将反向响应移至[横向核近对角的稀疏场点](work/centerstep/thin.md)，或用[双向偏转](work/sign/ternary.md)压低横向响应的绝对和。还须控制[不同供给点的配对损失](work/oneaxis/loss.md)或混合轴的负协方差。[自然间距的同向硬钉](work/oneaxis/mesh.md)和[两个低磁化点的联合密度](work/oneaxis/joint.md)将强负响应限制到远隔的指定点。[标记端点的移动](work/centerstep/cover.md)给另一种精确概率读数。这些构造保留了实际自由边界。
 
 * [可和温区](work/response/summable.md)已得到任意确定外自旋下的一致指数短臂及 Gibbs 唯一性，限 $\beta\notin\mathcal D_N$。进一步有[整个内盒的指数比较](work/response/interior.md)和[非零场下的统一尺度](work/response/reach.md)，后者在齐次场用[已达簇的转角](work/sign/revolve.md)将起始距离降到 $C h^{-1}\log(2/h)$，仅已知横核指数尾时可用[长分量的方差](work/sign/trunk.md)。撤场时两者仍发散。核心是[多变量边界比较](work/sign/julia.md)、[先同号再按外端计费](work/response/animal.md)和[一根轴的对角识别](work/response/diagonal.md)。在临界点，[正场横核比较](work/response/insulate.md)仍适用于一轴无异号共存或普通自由盒极限。若与参考态不同，则[指定根的两项增长](work/response/rooted.md)必须同时出现。一般临界边界还缺消除冲突和加权和的上界。自由盒可用[独立稀疏场](work/oneaxis/sample.md)复现原场曲线，或在[两轴非负场](work/centerstep/quadrant.md)上只检验第一轴对第二轴均值的响应。还可用[固定位置场反向下降](work/oneaxis/reverse.md)、[多枚相对角零点](work/centerstep/pole.md)在[远处](work/centerstep/residue.md)的反向响应与[原图低谱变号](work/oneaxis/alternation.md)的限制。
 

@@ -7,7 +7,7 @@
 
 ## 磁化率与有序
 
-**全分量的温度界。** [双窗同号亏损](work/doubling/twin.md)控制一条真实边的点积响应，容许有符号的测试。由此[周期磁化率倒数](work/doubling/inverse.md)在全部正逆温度上 Lipschitz，包含每个发散点。有限图中先把响应逐边逐端点取绝对值，所有 $\ell^p$ 算子范数仍有最大磁化率平方上界。尚缺足够的单侧符号。
+**全分量的温度界。** [双窗同号亏损](work/doubling/twin.md)控制一条真实边的点积响应，容许有符号的测试。由此[周期磁化率倒数](work/doubling/inverse.md)在全部正逆温度上 Lipschitz，包含每个发散点。有限图中先把响应逐边逐端点取绝对值，所有 $\ell^p$ 算子范数仍有最大磁化率平方上界。对 $N\ge3$，[正场逐键式](work/doubling/ward.md)另给 $h/M$ 的全温一致斜率界。尚缺足够的单侧符号。
 
 **虚场首根的温度导数。** [全分量的单槽删除](work/doubling/vacancy.md)给每枚球面因子的有符号留数。改变一处辅助方差对应[两条跳链](work/doubling/jump.md)。[连通窗](work/doubling/pin.md)和[球内表示](work/doubling/dirichlet.md)给可和的留数尾，其首项由两步邻点响应决定。排除重入仍差一次根模长或单侧符号。
 
