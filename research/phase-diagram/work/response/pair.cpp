@@ -90,7 +90,7 @@ void fill_rows(int l,Index i) {
     }
 }
 
-void certificate() {
+void certificate(bool weighted) {
     const size_t size=matrix.size();
     vector<uint64_t> v(size,100000000), w(size);
     v[0]=0;
@@ -104,10 +104,15 @@ void certificate() {
             for(int j=0;j<5;j++) num+=v[r[j]];
             uint64_t den=1000+21*(5-r[5]);
             if(k<29) {
-                w[i]=max<uint64_t>(1000,1000000*num/(den*4720));
+                const uint64_t floor=weighted ? 33*high/100 : 1000;
+                w[i]=max(floor,1000000*num/(den*4720));
+            } else if(weighted) {
+                assert(10000000*num<47165*den*v[i]);
+                assert(100*v[i]>33*high);
             } else {
                 assert(10000000*num<47137*den*v[i]);
-                if(r[5]==5) assert(100*v[i]>33*high);
+                constexpr uint64_t lower[]={330,220,143,59,0,0};
+                assert(1000*v[i]>lower[5-r[5]]*high);
             }
         }
         v.swap(w);
@@ -120,6 +125,7 @@ int main(){
     matrix.resize(trie.size());
     fill_rows(0,0);
     vector<Row>().swap(trie);
-    certificate();
+    certificate(false);
+    certificate(true);
     printf("十六步禁圈 %zu 个状态，逐行检验通过。\n",states);
 }

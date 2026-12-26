@@ -3,7 +3,6 @@ from fractions import Fraction as F
 from math import comb, factorial
 
 beta = F("0.6453")
-a = 1 - 1 / (6 * beta)
 u0 = F(".096")
 lam = F("34.3")
 tol = F("1e-11")
@@ -20,7 +19,8 @@ def prod(*ps):
     return out
 
 
-def check(lo, hi, t, u, k, small=False):
+def check(lo, hi, t, u, k, small=False, beta=beta):
+    a = 1 - 1 / (6 * beta)
     # 基准律正比于 exp(-2td)(1+u-2ud)，d=(1-z)/2。
     # 记号 lo, hi 是待排除能量 g 的两个端点。
     lo, hi, t, k = map(F, [lo, hi, t, k])
@@ -55,16 +55,17 @@ def check(lo, hi, t, u, k, small=False):
     assert margin > 0
 
 
-# 指数在非负 d 上的 Taylor 余项及 (1-kd)^(-n) 的尾和。
-p = F(1, 5)
-assert 1200 * (2 * F(4**41, factorial(41)) +
-               26 * p**25 / (1-p)**2) < tol
-g = F(".572")
-r = (1 + g) * (1 - 1/(3*beta)) - g
-assert 0 < r < F(3, 4) and r - F(2, 3)*r**2 > g**2 / 2
-check(".572", ".594", "1.4915", 0, ".174")
-check(".594", ".599", "1.51166", 0, 2*u0/(1+u0), small=True)
-check(".594", ".597", "1.40915", u0, ".17925")
-check(".597", ".59870", "1.41608", u0, ".18540")
-check(".59870", ".599", "1.41730", u0, ".18649")
-assert F(".599") - F(".3406") > 1 / (6*beta)
+if __name__ == '__main__':
+    # 指数在非负 d 上的 Taylor 余项及 (1-kd)^(-n) 的尾和。
+    p = F(1, 5)
+    assert 1200 * (2 * F(4**41, factorial(41)) +
+                   26 * p**25 / (1-p)**2) < tol
+    g = F(".572")
+    r = (1 + g) * (1 - 1/(3*beta)) - g
+    assert 0 < r < F(3, 4) and r - F(2, 3)*r**2 > g**2 / 2
+    check(".572", ".594", "1.4915", 0, ".174")
+    check(".594", ".599", "1.51166", 0, 2*u0/(1+u0), small=True)
+    check(".594", ".597", "1.40915", u0, ".17925")
+    check(".597", ".59870", "1.41608", u0, ".18540")
+    check(".59870", ".599", "1.41730", u0, ".18649")
+    assert F(".599") - F(".3406") > 1 / (6*beta)

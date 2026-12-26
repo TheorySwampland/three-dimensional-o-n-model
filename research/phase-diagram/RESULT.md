@@ -246,6 +246,10 @@
 | B210 | [四条短绕路](work/fieldpower/detour.md)压低单点引起的迟时大跳 | A5，B34，B47，B69，B159，B174，B198，B202，B206，B207 |
 | B211 | [普通次数表的大方向](work/fieldpower/quotient.md)在 B209 条件下可删任意 $o(t)$ 个位置 | B207–B210 |
 | B212 | [候选方向族](work/fieldpower/family.md)排除用预定的小族逼近 B211 所需的方向 | B208，B210，B211 |
+| B213 | [有质量球形上界](work/doubling/mass.md)在 $\chi\in(1,\infty)$ 比较全部正热时间的谱平均。等号决定整个谱 | A19 |
+| B214 | [访问与两份正响应](work/doubling/share.md)在 $2\le N\le4$ 按开迹的不同点求和给真实热导数，星伸缩使命中概率不减 | A19，B36，B72 |
+| B215 | [任意弱化的最近邻键](work/response/pairbond.md)在 $N\ge3,\ 0\le J_e\le0.21701N$ 给自避骨架加权指数尾，B187 也扩至任意诱导子图。附[有理数检验](work/response/pairbond.py) | A17，A18，B185–B187 |
+| B216 | [串并图单键配准](work/response/pairising.md)给球谐递减锥的点乘封闭和 Ising 比较 | A18 |
 
 ## 改动模型和条件记录
 
@@ -263,6 +267,10 @@
 | C10 | [喷洒造成的增量](work/resample/increase.md)保留非负外场，并可逐点扣除喷洒前的齐向磁化 | B72 |
 | C11 | [实际二度点集](work/resample/branch.md)上正交路径的退火指数估计，含看过第一色边再选子图，范围 $2\le N\le10,\ \beta\le0.253N$。附[整数检验](work/resample/branch.py) | A3 |
 | C12 | [非孤立点的诱导图](work/resample/leaf.md)上正交符号退火指数混合，限 XY、$\beta\le0.468$。附[整数检验](work/resample/leaf.py) | C11 |
+| C13 | [半格危险率](work/resample/hazard.md)在三分量把隐藏单轴的全部阈值化为两个标量 | A10 |
+| C14 | [单轴方差](work/resample/moment.md)在垂直场单点先验中由支撑与方差的增长控制任意图非负实场全部单项矩 | C13 |
+| C15 | [一色格重抽](work/resample/variance.md)给全分量单项矩的充分条件，允许不同半表 | A10，C13，C14 |
+| C16 | [两轴方差](work/resample/disk.md)以支撑和方差控制垂直场下的全体复单项矩，适用于任意 $N\ge3$ | A10，C14，C15 |
 
 ## XY 的实心盒
 
@@ -337,6 +345,7 @@
 | D67 | [整张反号表](work/response/cover.md)给真空、单荷与双荷的条件配对公式，以及正交两表和同时奇绕的比较 | B72，D60，D66 |
 | D68 | [两种荷的比例](work/solid/hinge.md)翻一键的损失受前后两张表各自的整键热响应控制 | D45，D51，D67 |
 | D69 | [连续权基态反例](work/response/ground.md)在三维实心盒实现规范协变、整割变号及有界逐表总变化 | D67 |
+| D70 | [稀疏反射的反向预算](work/resample/cube.md)在单反号背景给出双荷总敏感度下幂。单荷从全正表出发已读出普通开迹的访问数 | A8，D45，D51，D66–D69 |
 
 ## 任意零磁化边界
 
@@ -449,6 +458,16 @@
 | F102 | [随机接线或清空](work/contraction/shell.md)在实际单轴表上支付任意大盒的接线，代价为表面阶 | F93，F94，F101 |
 | F103 | [隔开一层的盒](work/contraction/island.md)把保留退火二点时的局部似然下界推进到两温二点比 | B23，B45，F102 |
 | F104 | [同时支付递增测试](work/contraction/wire.md)在单轴 FK 上允许按预定边集随机强制接线 | B153，F102 |
+| F105 | [三分量单轴障碍延伸](work/doubling/mass.md)允许 $.618\le b<b'$ 且新温无磁化。附[温区计算](work/doubling/mass.py) | A21，B213，F93，F99 |
+| F106 | [半格标签损失](work/resample/variance.md)在两个候选三分量温度上给退火方向的体积熵下界 | C13–C15，F81，F82 |
+| F107 | [任意真实外界的连接下幂](work/sign/reach.md)对指定多点保留连通或全在无穷簇的并事件 | F1，F36，F87，F88，F92 |
+| F108 | [单轴同号外图](work/sign/comparison.md)给二、三分量内部多点振幅密度比的逐点对数幂余量 | F41，F43，F49，F51，F67 |
+| F109 | [有限接触上的冷冻结图](work/sign/cold.md)在三分量任意零磁化 Gibbs 记录上，限接触有限事件，给下调逆温的指数衰减 | F1，F8，F36，F81，F91，F108 |
+| F110 | [双侧探索后喷洒](work/sign/stiffness.md)在二、三分量用两组已达点的硬钉转角代价控制后续连接 | B72 |
+| F111 | [磁窗累加](work/sign/junction.md)给一个转角代价内的多尺度下界 | C8，F38，F62，F63，F110 |
+| F112 | [标记簇容量](work/sign/growth.md)在 $X_R\ge R^{5/4+\epsilon}$ 时给正比例尺度的容量与预选远窗质量 | F39，F63，F110，F111 |
+| F113 | [二进分支探针](work/sign/cascade.md)将长路上分离小窗的容量转给后续可达集，保留实际盒和比 | F110–F112 |
+| F114 | [全部旧长路](work/sign/broad.md)在未证的两尺度相对增长下界下得到任意小逆幂的归一容量 | F110–F113 |
 
 ## 普通自由盒定心
 
@@ -566,12 +585,14 @@
 | H27 | [相邻两层加高斯噪声](work/response/pairseam.md)给每步后验均值差平方积分 $hM-P$，把最近邻热响应归到零场单层函数，误差为同阶熵率 | B2，B3，H12 |
 | H28 | [相对角根分配](work/contraction/share.md)把角根分到另一端的各个场腿 | B139，B150 |
 | H29 | [穿越响应谱](work/contraction/cross.md)沿定积与定比曲线分别给纵横和差的正混合 | B150 |
+| H30 | [相邻两层的联合观测](work/response/pairmode.md)对所有跨层矩阵元给同一半正定余项与迹积分预算 | B3，H27 |
+| H31 | [层 Markov 响应](work/response/pairfilter.md)将后验梯度平方的两个区间积分写成相邻层衰减，给竖向磁化率导数下界 | H27，H30 |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，F59–F65，F71–F82，F91，F92，C2，C6，C10–C12，H7–H27。XY 另有 D4–D6、D10–D17、D31–D69 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，F59–F65，F71–F82，F91，F92，F99–F106，F110–F114，C2，C6，C10–C16，H7–H31。XY 另有 D4–D6、D10–D17、D31–D70 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
 | 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，C4，C6，C7，H7–H16 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
-| $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G69 | 提高放大偏移允许范围或增强平面合并的收益 |
+| $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G78 | 提高放大偏移允许范围或增强平面合并的收益 |
