@@ -50,7 +50,7 @@ $$
 在真实整面上，取支于 $\mathbf1_{H\le\lambda}$ 的任意态 $\rho$，$0<\lambda\le1/4$。则在 $\lambda\downarrow0$ 时
 $$
  \boxed{\quad
-     \left|S_\rho(U)-\tau\,|\partial U|\right|\ \le\
+     \left|S_\rho(U)-\tau\,|\partial U|\right|\ \le
        C\left(R^{1-\kappa}
             + R\,[\log(2+1/\lambda)]^{-\kappa/2}\right).
        \quad}                                                       \tag{6}
