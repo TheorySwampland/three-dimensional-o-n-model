@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | Z1 | [删边总量与首根](cost.md)给 $V-V'+(\lambda')^{-2}\le \sqrt{d(2B+1)/3}$，并可按同窗实场损失检验 | [零点乘积](../../dimer-color/diagram/zero.md)、Ginibre。熵加强另用[正场响应](../../lee/response.md)及[荷四点](../../sector/matching.md) | 非负窗，$d$ 是原图负四阶累积量，$B$ 不超过删去总边强 |
 | Z2 | [原图一次热响应](tangent.md)给弱图极限的高斯因子方差下界 $C(C+D)^{-1}C$，从而同时限制所有有限零点 | Z1 的熵估计、[中心化能量指数矩](../../lee/energy.md#指数矩)、零点乘积 | 原图所测磁窗联合高斯，削弱矩阵 $R$ 满足 $\operatorname{tr}(RGRG)=O(1)$ |
+| Z3 | [有孔图的总边量](sparse.md)控制实场压力、所有固定阶磁矩及首根。任意 $O(R^{1+\eta})$ 条边完整删除只损失严格负幂，合格半径按 $b_R$ 计每条边 | Z1、[能量与同号荷](../../lee/energy.md)、[两臂](../drift/cone.md)、[纪录传递](../winding/record.md) | $\beta_\chi$ 以下的任意最近邻子图，窗系数为 $O((R^3X_R)^{-1/2})$ |
