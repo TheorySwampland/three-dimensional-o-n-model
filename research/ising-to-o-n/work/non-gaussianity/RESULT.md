@@ -21,6 +21,7 @@
 | A11 | A1、[实场面积项](../../../phase-diagram/work/response/stripe.md)、[对偶上界](../../../phase-diagram/work/rootwave/upper.md)、[零刚度](../uniform-phase-diagram/ordering/stiffness.md)、[纪录增长](twoplane/regular.md) | [磁根尾](onset/chemical.md)在宽二荷纪录上给 $d_R R^3 g(C/R)\ge c$，$R d_R\to\infty$，$g$ 为化学势体增压。若左侧有界且 $d_R\to0$，极点剖面必含严格四次指数项 |
 | A12 | A11、[转移谱锥](../../../phase-diagram/work/erosion/cone.md)、[有限频率](../uniform-phase-diagram/center/frequency.md) | [二荷频带](nullcone/band.md)在 $p<3/2$ 时给某 $\eta>0$ 使 $g(t)\lesssim t^{2+\eta}$，纪录上的 $d_R\gtrsim R^{-1+\eta}$。$N\ge5$ 时另见[不需指数条件的对数速度](../../../phase-diagram/work/centerstep/rate.md) |
 | A13 | A1、A12 的化学势、[局部荷根](nullcone/shear.md) | [有向实偏移](nullcone/directed.md)与[三轴半径](nullcone/field.md)把化学势正幂改进转到给定三轴投影半径表的条件刚度 |
+| A14 | A12、A13 | [真实场漂移](nullcone/drift.md)、[复缩放](nullcone/rescale.md)给稀疏角源的大根门槛。[双簇](nullcone/duo.md)及[按半径删边](nullcone/filter.md)提供零场刚度上界 |
 
 ## 增长与首达
 
@@ -55,6 +56,11 @@
 | B25 | B24、B19、[混合端窗](newton/mixed.md)、[第二次比较](newton/twice.md) | [两标记距离](newton/reach.md)与[两种门槛](returnpath/peak.md)给 $p\ge13/12$，从而每个 $23/12<\rho<2$ 可用 |
 | B26 | B25、[钉点比较](newton/pin.md)、[同时加辅助腿](splice/anchor.md) | [三腿近点对](returnpath/triad.md)与[树上门槛](returnpath/gap.md)给 **$p>12/11$**，特别 $\rho=21/11$ 的二荷纪录可用。另有[两对同号腿](splice/parallel.md)、[同点代表](newton/companion.md) |
 | B27 | A5、B26、[割上观测](../../../phase-diagram/work/xy/slice.md)、[旋转分部积分](curvature/rotation.md) | [格边布朗桥](onset/seam.md)使两割上的预测梯度同时可积。对两道割上的宏观分离真端，删去普通桥以后重抽的两份割报告，其平均卡方散度至少为 $c/(R g_R)^2$ |
+| B28 | B26、[初末批预读](returnpath/escape.md)、[两腿保留](newton/explicit.md) | [受限尺度](splice/interval.md)和[近点对再接回](returnpath/triple.md)给 $p>1.1$ |
+| B29 | B28 的混合迹、[全长树](newton/arm.md) | [合并初图算子](splice/reserve.md)与[真磁边计费](newton/tenth.md)得 **$p>1.112$**，特别可取 $\rho=1.888$ |
+| B30 | B27、[噪声分隔](../continuity/noisy-path.md) | [两片薄壳](onset/shell.md)允许按点稀疏和删去两端小球。只测至多 $N-2$ 轴时有[反射上界](fock/turn.md) |
+| B31 | B27、B30 的空轴比较、[单轴投影](../../../phase-diagram/work/contraction/projection.md) | [单侧振幅响应](onset/radius.md)分离可见内盒磁化和未见二点，误差 $O((R^3g_R b_R)^{1/6})$。另有[内点高矩](fock/annulus.md) |
+| B32 | [两荷锥](../continuity/cone-source.md)、[穿边计数](../continuity/charge-cycle.md)、[分块染色](traceaxis/color.md) | [半图定向界](onset/charge.md)以两种方向的几何平均支配可见协方差，穿边后验之差的平方给出指定配对之差。[六边形](schur/diamond.md)排除逐表以避开割的路支配 |
 
 ## 桥、圈和磁链
 
@@ -106,6 +112,11 @@
 | C44 | C42、[真实协方差比较](../continuity/real-wick.md) | 全色报告下的[积分三角](schur/entropy.md)可[只留实际协方差](schur/symmetric.md)。[共形 Killing 方程](schur/killing.md)及[球面单点式](schur/local.md)用无迹部分控制其余导数 |
 | C45 | C39、[自选割的三阶漂移](overlap/cheap.md) | [反馈](overlap/feedback.md)和[剩余剂量](overlap/reserve.md)把弱二点和强三阶集中在同一份终时真桥的首达集合，另有[四阶](overlap/survivor.md) |
 | C46 | C43、[同侧壳](flux/cone.md)、[两根相向的推进](flux/opposite.md) | [一流的全质量结论](flux/diagonal.md)与[全部磁词](flux/fock.md)免除磁谱尾条件。[二次过环](flux/window.md)和[样条截断](flux/slow.md)只需二次矩及任意缓慢扩张的尺度范围 |
+| C47 | C43、C46 | [四臂对数门槛](flux/seven.md)和[电流响应](flux/spread.md)进一步加强必要条件 |
+| C48 | C13、C46、[弦流极限](flux/limit.md)、[反射谱](flux/shell.md)、[远端](flux/long.md) | 回归幂小于二时，[单尺度二次过环](flux/single.md)发散。[局部守恒净流](flux/law.md)先按固定阈值截二次矩，格距极限后再去截断，仍然无界 |
+| C49 | C44、C45 | [同点三输入](schur/triple.md)及[三色散度](schur/curl.md)去掉反对称误差。[六阶](schur/sixth.md)和[各阶](overlap/hierarchy.md)允许保留真实终时首达位置 |
+| C50 | C44 的实场比较、[槽上转向损失](overlap/turn.md) | [单轴周期报告](overlap/scalar.md)可复原真面全色预测。[顺应响应的报告](overlap/axis.md)、[方向变分](overlap/tangent.md)和[留直线](overlap/line.md)给单桥转向代价 |
+| C51 | B32、C3 | 穿边后验差的均方极限为[两窗的镜像 Gram 行列式](onset/charge.md#两种方向都包含避开割的普通桥)的两倍 |
 
 ## 极点尺度与双层压力
 
@@ -165,10 +176,14 @@
 | D50 | D42、[线磁四阶](duplicate/line.md)、[固定贯穿线](duplicate/wire.md) | 回归核短距 $G(r)=r^{-a+o(1)}$，$a<3/2$ 时，[簇质量](duplicate/dust.md)的临界矩阶为 $6/(6-a)$，未定等号。[旧桥上自选贯穿线](duplicate/tube.md)与余图磁块的极限支撑有交，尚非格点真交 |
 | D51 | D35、D40 | [单桥交量](blocktilt/response.md)、[场轴删除](blocktilt/erase.md)、[横色全簇表](blocktilt/aggregate.md)给真实簇交量在端点或时间抽样下的平均 |
 | D52 | D34、D36、D37 | [单边旋转](harmonic/edge.md)、[逐点收缩](harmonic/seam.md)、[任意权环](harmonic/orbit.md)、[闭路](harmonic/circuit.md)、[悬枝](harmonic/branch.md)给更多层图的临界秩压力 |
+| D53 | D49、[末图反推](largefield/column.md) | [首达当前图](largefield/defect.md)只剩一列方向的二次修正。[全色报告密度](largefield/shape.md)和[活动腿](largefield/history.md)允许留一根空轴作后验比较 |
+| D54 | D31、D32、[固定端点表](harmonic/catalog.md)、[经验磁窗](harmonic/slice.md) | [起点](harmonic/start.md)有平方密度误差，[乱序端点](harmonic/erase.md)先按旧桥数平均，再由[整数极限](harmonic/integer.md)、[分组](harmonic/blockcount.md)和[鞍点](harmonic/saddle.md)得[逐块指定条数](harmonic/multi.md) |
+| D55 | D51、[逐条保留率](blocktilt/palette.md) | [不同色两桥接入](blocktilt/pair.md)、[横向小簇](blocktilt/local.md)和[占用权](blocktilt/near.md)控制真接入点。[复转角](blocktilt/angle.md)给[远窗局部比较](blocktilt/window.md) |
+| D56 | D51、[角曲率差](duplicate/ray.md) | [双端测度](duplicate/edge.md)、[非共线场](duplicate/length.md)和[向量涨落](duplicate/vector.md)给磁化方向上的预解式及两横轴二次型 |
 
 ## 尚缺的蕴含
 
-* B19、B23、B26 到可积纪录。已得 $p>12/11$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
+* B19、B23、B29 到可积纪录。已得 $p>1.112$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
 * B6、C15、C21、C34 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
-* C13 的非牛顿回归须同时满足 C20、C29、C30、C32、C39、C41、C43、C45、C46。任取一路给相反的有界性或消失估计，即可排除此分支，仍要处理牛顿回归。
-* A11、D31 至 D52 到反驳 W。全部分量的精确压力是 Wick 反设下在可积纪录上的必要条件。最终只要任一路径得到 A3 的正上极限即可。
+* C13 的非牛顿回归须同时满足 C20、C29、C30、C32、C39、C41、C43、C45、C46、C48、C49。任取一路给相反的有界性或消失估计，即可排除此分支，仍要处理牛顿回归。
+* A11、D31 至 D56 到反驳 W。全部分量的精确压力是 Wick 反设下在可积纪录上的必要条件。最终只要任一路径得到 A3 的正上极限即可。

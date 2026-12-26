@@ -5,7 +5,7 @@
 ## 零场与增长
 
 * [块二次倾斜](block.md)证明对每个固定有限 $N\ge3$，$\neg\mathrm W$ 等价于块二次倾斜在临界剂量的方差放大倍数有有限下极限。条件高斯自由场定理的 $L^{-5}$ 方差正极限前提在指定态不成立。[相对平坦的磁谱](../newton/slice.md)给出用自身方差时一种高斯子列的充分条件。
-* [两处首交](../returnpath/power.md)和[两种门槛](../returnpath/peak.md)给全部分量 $p\ge13/12$，[近点对](../returnpath/gap.md)进一步给 $p>12/11$，[加权割](../splice/cut.md)给 $x\ge47/42$，[正向截断](../newton/cap.md)给 $25p\ge 9+12x$，当 $x=2$ 时[真迹算子](../newton/trace.md)给 $p\ge4/3$。都不用 W。W 下[回归纪录](recurrent.md)可在两个尺度方向取同一增长幂。[镜像窗](gap.md)给三、四分量的充分条件，只需比较真实触面和单层线性预测。
+* [两处首交](../returnpath/power.md)和[两种门槛](../returnpath/peak.md)给全部分量 $p\ge13/12$，[近点对](../returnpath/gap.md)和[两次调号](../newton/tenth.md)进一步给 $p>1.112$，[加权割](../splice/cut.md)给 $x\ge47/42$，[正向截断](../newton/cap.md)给 $25p\ge 9+12x$，当 $x=2$ 时[真迹算子](../newton/trace.md)给 $p\ge4/3$。都不用 W。W 下[回归纪录](recurrent.md)可在两个尺度方向取同一增长幂。[镜像窗](gap.md)给三、四分量的充分条件，只需比较真实触面和单层线性预测。
 * [首达点前方](../continuation/first.md)已将 W 下的归一近场上界压至 $O(r/\sqrt{\Phi(r)})$，同时给出连续换时反例。[真实前缀和面终点](../overlap/prefix.md)在 $\rho<2$ 时保留首达入步，给出联合密度比较。[面终点的幂尾](../overlap/face.md)改用独立面积作参照。[跨面桥的两阶占时](../fock/clock.md)恰好读出线性预测方差。[首达报告及面格点终端](../nullcone/conditional.md)可同时保留未动侧的占用。[指定次序](../nullcone/shuffle.md)与[分段抽样](../nullcone/interval.md)允许联合读出更多真访。尚无匹配的近场下界。
 
 * [弱报告复原](noisy.md)把真面预测写成薄带上的光滑函数，给全部微分阶数的合计费用。[回归积分](pulse.md)把多质量的必要条件压到小实场下扣去二次项的后验四阶。[预定带外窗](../overlap/outside.md)可撤去回归，[停读](../overlap/pass.md)给出异常点的长连通段。
@@ -14,6 +14,9 @@
 * [精确磁窗](project.md)以任意小的光滑扰动允许精确同时读取任意固定数目的全色薄带坐标。接入[剩余的一维报告](../fock/mode.md)和[穿带桥检验](../overlap/ridge.md)。
 
 * [两道割](seam.md)用格边布朗桥把两个独立预测的梯度平方和同时控制住。磁红外振幅消失迫使分离端点的删桥报告密度平方发散。另见[实际协方差的积分三角界](../schur/symmetric.md)与[终时真桥上的四阶检验](../overlap/survivor.md)。
+
+* [弱薄壳](shell.md)允许删去端点小球。[只读部分分量](radius.md)精确留下内部振幅项。[读出穿边荷数](charge.md)则使两半的可见坐标独立，穿边后验正反之差的平方由原图四点给出。
+* [单个格胞的过环](../flux/law.md)在 W 及非牛顿典型回归时无有限极限二阶矩。对连续报告，另有[旋转轴的二阶费用](../overlap/tangent.md)和[三色反对称估计](../schur/curl.md)。
 
 ## 余图与压力
 
