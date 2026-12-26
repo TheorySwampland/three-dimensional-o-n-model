@@ -17,3 +17,4 @@
 | B11 | [一侧稳定的删圈比较](clock.md)只须一个初始背景的有向核在已用时钟下保留，另一背景只用一条反向初值上界 | B7、[根圈不对称](../conductance/asymmetry.md)、[双份删圈](../separated/erasure.md) | 任意有限连通铁磁图，任意中性整数荷。下降需 (1)–(3) |
 | B12 | [两壳间的差向偶极](shift.md)把一个方向的中间尺度核改为可求和的上界。当内外两点的重叠相关有下界时，移荷后的四迹有一致下尾 | B8、B10、B11、[带背景配对](../endpoint/insert.md) | W，齐次场 $m\asymp a_s$。改的是差方向，和方向保持四枚同号外腿 |
 | B13 | [齐次场内的二荷中介](mediator.md)给点积端向量的有界同壳范数及分离两壳内积。固定倍率的中性局部表在内半径可撤场 | B8、[真中介](../pole/interval.md)、[中间宽度](../pole/mesoscopic.md)、[小目标占据](../pressure/visit.md) | W，齐次场 $m\asymp a_s$。撤场式 (7) 对一枚真二荷的位置用有界密度平均 |
+| B14 | [正场内半径的重叠](interior.md)在交点来源的两份二荷中读到与零场无穷远二荷相同的全部固定重叠矩 | B10、B12、B13、[远二荷](../endpoint/tail.md)、[重叠混合](../endpoint/order.md) | W，齐次场 $m\asymp a_s$，内半径 $r\to\infty,\ r/s\to0$ |
