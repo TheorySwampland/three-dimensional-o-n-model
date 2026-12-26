@@ -54,7 +54,7 @@ $$
 
 ## 交到超三半次纪录上的一个条件
 
-如果对某个 $\theta\in(0,\alpha)$、某个固定 $B$，满足
+先将 $\alpha$ 缩小至 $\rho-3/2$ 以下。如果对某个 $\theta\in(0,\alpha)$、某个固定 $B$，满足
 $$
                j\in\mathcal A,\qquad
             \max_{i\le j} 2^{-2\theta(j-i)} w_i\le B w_j              \tag{4}
@@ -65,7 +65,7 @@ $$
        \frac{B_i}{B_j}\,\frac{q_j}{q_i}
              \lesssim_B 2^{(3/2+\theta-\alpha)(j-i)} .
 $$
-这里可取 $\theta<\rho-3/2$，以便从 (4) 推出 $B_i\lesssim_B b_{2^j}2^{(3/2+\theta)(j-i)}$。若原 $\theta$ 较大，先在[幂降选择](power.md)中将 $\alpha$ 缩小至 $\rho-3/2$ 以下再提出 (4)。因此
+这里因 $\theta<\rho-3/2$，由 (4) 得 $B_i\lesssim_B b_{2^j}2^{(3/2+\theta)(j-i)}$。因此
 $$
           X_l/X_R\lesssim_B(l/R)^{3/2+\alpha-\theta}
                          \qquad(1\le l\le R,\ R=2^j).
@@ -78,3 +78,12 @@ $$
                 \frac1n\sum_{i=0}^n w_i^p<\infty .\qquad}           \tag{5}
 $$
 事实上 (4) 左边的最大值取 $p$ 次方后至多为相应几何卷积。由 (5) 在该前缀列上的均值有统一上界。再用 (1) 的第一项及 $\mathcal A$ 的正下密度，固定充分大的 $B$ 后 (4) 有正上密度。$p=1$ 时正是某列上 $Y_R=O(\log R)$。
+
+甚至只要
+$$
+          \lim_{K\to\infty}\liminf_{n\to\infty}
+               \frac{\#\{0\le i\le n:w_i>K\}}{n}=0 .               \tag{6}
+$$
+固定 $\theta$ 如上。若 (4) 在 $j\in\mathcal A$ 失败，取 $i<j$ 满足 $w_i>B w_j 2^{2\theta(j-i)}$。因 $w_{i+1}\le8w_i$，在 $i$ 以前含 $i$ 的 $1+\lfloor\theta(j-i)/3\rfloor$ 层均有 $w_l>cB$，其中 $c=\inf_{j\in\mathcal A}w_j$。取 $B>w_0/c$，由 $w_i\le8^i w_0$ 这些层不会越过零。故有一个以 $j$ 为右端点的区间，至少固定比例 $c_\theta$ 的指标有 $w_l>cB$。从右到左选取这样的区间，每次以尚未覆盖的最右坏指标为右端点，取出的区间互不相交。于是前缀内失败数至多 $c_\theta^{-1}\#\{0\le l\le n:w_l>cB\}$，由 (6) 和正下密度即得 (4) 的正上密度。
+
+所以除去[二荷盒和有正上幂](../winding/record.md#同一列的两个性质)的情形，若上述选择仍不成功，则 $Y_R=R^{o(1)}$，与此并存的是任给常数 $K$，均有一致正下密度的壳满足 $w_i>K$。此处一致性针对下密度，允许进入相应估计的前缀长度依赖 $K$。
