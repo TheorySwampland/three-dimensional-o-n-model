@@ -1,12 +1,18 @@
 # 粒子–涡旋对偶研究结果清单
 
-[研究入口](ENTRY.md) · [既有输入与固定版本](input/README.md)
+[研究入口](ENTRY.md) · [既有输入与固定版本](input/README.md) · [主要结论与边界](output/status.md) · [主要结论与边界](output/status.md)
 
 目标是同一处方下三维余弦 XY 的单位内部荷与一份单位电荷标量 QED₃ 的单位磁通对应。取自由磁化率端点 $\beta_\chi$，先热力学、后格距。规范侧取正定向 $(0,1,2)$，时间为 $2$。**完整对偶仍未建立。** 新推导均待复核。
 
 ## 依赖图
 
-每一行是一个节点，直接依赖列只指向上游节点。外加条件单列，不能由箭头自动取得。沿一行回溯时须在同一温度、归一、状态和子列上满足其全部前提。标为“引用”的节点保留来源自身的证明状态。
+每一行是一个节点。按主题设表，编号固定，回溯时按第三列查直接上游。外加条件单列，不能由箭头自动取得。在同一温度、归一、状态和子列上满足全部前提才能合用。标为“引用”的节点保留来源自身的证明状态。
+
+[S 单流与荷](#s-单流与荷) · [B 正距两点](#b-正距两点) · [I 多流与局域性](#i-多流与局域性) · [A 稀疏选列](#a-稀疏选列) · [H 外壳与荷谱](#h-外壳与荷谱) · [M 质量与阈值](#m-质量与阈值) · [T 温度形变](#t-温度形变) · [R 径向识别](#r-径向识别) · [G 规范场与响应](#g-规范场与响应) · [D 反项与连续极限](#d-反项与连续极限) · [L 格点对偶](#l-格点对偶) · [P 两侧比较](#p-两侧比较)
+
+按问题查阅 [磁质量](work/mass/README.md) · [热形变](work/thermal/README.md) · [径向空间](work/radial/README.md) · [规范场](work/gauge/README.md) · [格点构造](work/lattice/README.md)
+
+## S 单流与荷
 
 | 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
 | --- | --- | --- | --- |
@@ -15,62 +21,199 @@
 | S2 | [任意非负两窗有正协方差，单流单位 Ward 非零](work/current/start.md#一条可直接使用的临界列) | S0、S1 | 可在 S0 内再抽列，允许重叠磁窗 |
 | S3 | [扭转、整数流、同键接触的全阶公式](work/current/start.md#扭转响应与角流的区别) | Fourier 展开 | 全格有限支撑，连续换序另证 |
 | S4 | [条件局域维二初级与电荷定标](work/current/start.md#何时可称为局域算符) | S1、分离见证，引用径向推导 | 同列 K2、M、R 与维数区间，全阶磁 Ward 另用最低磁层单纯 |
-| M1 | [全格磁质量 $m$ 与两种键流的精确指数率 $2m$](work/mass/threshold.md) | S3、折叠正性、跨组配对、正转移 | $0<\beta\le\beta_\chi$，固定温度，格距极限只直接保留下界 |
 | S5 | [立方体六片和两张镜面给互离四流矩与有限相位的下界](work/current/rectangle.md) | S3、反射正性、复配对 | 原格无条件。沿有分离磁协方差的列如 S2，在任意小的一串物理尺度有统一下界 |
-| R1 | [异色点裂的维二投影，单流接触及互离双流](work/radial/template.md) | 磁共形输入 M、径向谱带估计 | $1/2<\Delta<1$，电荷定标需 $B_J>0$。任意多模板另有谱条件 |
-| R2 | [跨切面角得分检验 $B_J>0$](work/radial/score.md) | R1 | 有限报告表的增益条件，尚未在原格证明 |
-| I1 | [无源流矩到任意磁词的带源矩](work/insertion/fold.md) | S3、反射、双定向配对 | 各小尺度矩的幂损失 $\delta<1$，允许流窗触及磁源 |
-| I2 | [一个周期横向正弦模给体积窗指数矩](work/insertion/torus.md) | 带限指数矩、增边比较 | 二进周期立方体条件 (S)，可在 I1 取 $\delta=0$ |
-| M2 | [零横动量层谱原子，磁质量的双边微分界及唯一调温](work/mass/inversion.md) | M1 中的磁质量定义、一访与能量比较 | $m:(0,\beta_\chi)\to(0,\infty)$ 连续严格递减 |
-| T1 | [小幅升温保留整格磁矩的定量窗](work/thermal/window.md) | 临界双荷幂降、开迹 | $u_R=\tau X_R R^{-\epsilon}\to0$ 时原极限不变，$u_R=O(1)$ 时分离磁窗保正 |
-| T2 | [实际单流配对的升温连续性](work/thermal/transport.md) | S1、T1、三次合图 | 非零分离磁窗，误差含临界测试方差。在该方差有界时整段可同列取极限 |
+| S6 | [高斯中点折叠与任意荷逐面绝对界](work/current/port.md) | S3、L1、单份流双定向 | 任意中性整数荷，保留原荷词归一。固定格距整面流精确。任意给定缩放点表的条件平均净流有非零 Ward 聚点，要求宏观电荷不全相消 |
+| S7 | [任意流窗与一荷、真二荷的最近距离上界](work/current/charged.md) | I5 或 A2 的板估计、真二荷最近点界 | 磁点可重合，允许重叠流窗。一次流的符号配对只需 S6 |
+| S8 | [真二荷的联合 Ward 与点裂](work/current/double.md) | S6、真二荷全格距极限，多流另用 S7、I5 或 A2 | W 下分离荷二的单次流可再抽。多流按原磁流列唯一接续。$D_2=3/2$ 时分离单位与白噪声单位不同 |
+| S9 | [交叉异色矩形的严格正性](work/current/crossing.md) | 纯磁全旋转、谱锥、二荷两端强点裂 | W 足够，无须流矩或共形。结论为某些瘦长矩形，未给指定形状全体 |
+
+## B 正距两点
+
+| 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
+| --- | --- | --- | --- |
 | B1 | [同列非高斯磁场和非零两流质量谱](work/bound/selection.md) | S1、原格谱分解、复返 | 判据 (1) 或充分条件 (4)，另选子列，不默认是 S0 的子列 |
 | B2 | [调温的二点谱、隙和小动量系数](work/bound/heating.md) | M1、S3、临界谱上界、Rayleigh 单调性 | 在 B1 列上有分离热磁见证即保留非零二点和短距幂次 |
-| G1 | [GG 面心换算、全阶界、连续守恒与旧版范围](work/gauge/source.md) | 偶环面闭性、高斯支配、反射正性 | 每层先热力学再去格距，$J=(e/2\pi)*F$，$F$ 为动能归一化 |
-| G2 | [在统一估计处一次选择反项与见证](work/gauge/family.md) | G1、固定版 UniformNGx 等中间结果 | 深 Higgs 窗，按所选反项的任意可容许层族。组合结论并非原 Lean 主声明 |
-| G3 | [时间切片、线性谱率双边界和分离四点](work/gauge/slice.md) | G2 | 有限套法向流测试，有一组截断四点严格正 |
-| L1 | [余弦 XY 的整数面模型与中性反射空间](work/lattice/cosine.md) | S3、I1 的有限边尾界，质量另用 M1 | 精确 Bessel 权，$\partial=-d^*$，保留绕数或指定自由边界 |
-| L2 | [GG 软标量的对偶自旋表示及 Coulomb 因子](work/lattice/maxwell.md) | G1 的原格定义、Poisson 求和 | 有涡线代价的 Villain 权，未等同 L1 |
-| L3 | [裸单极的近对角障碍](work/lattice/defect.md) | L2、径向矩与移弦 | 固定 $e$，$dm=q$ 的裸定义，允许乘法定标和指定范围内的接触反项 |
-| G4 | [有隙磁通的低动量界、解析性与轴向谱](work/gauge/momentum.md) | G1、线性谱隙如 G2 | 不用一般旋转，方差另有 $2(e/2\pi M)^2\Vert\operatorname{curl}h\Vert_2^2$ 上界 |
-| G5 | [从分离流矩恢复全接触](work/gauge/contact.md) | 守恒、振荡界及反射 | 两侧满足所列矩界，纯流或已消去带源右端的差核 |
-| P1 | [全尺度匹配的必要条件](work/match/scale.md) | S5、G1。质量部分用 G2 或 G4 | 互离完整四点匹配强制 $e^2 L\to\infty$ 及 $ML=O(1)$。固定深 Higgs 窗不相容，未排除临界红外对偶 |
-| L4 | [有活动标量的特制格点规范实现](work/lattice/soft.md) | L1、M1 | 固定非二次面权和协变角截断，额外有隙因子的旋度按 $O(\sqrt a)$ 退出。未把作用量改成 L2 |
-| M3 | [热侧整层二荷幂降和严格磁化率增益](work/mass/plane.md) | M2、T1、临界增长纪录 | 原格估计，指数为某个正数 |
-| M4 | [热磁可见质量与各荷谱底](work/mass/limit.md) | M1、M2、按荷配对 | 需保住宏观二阶矩。可见磁质量与原格缩放质量的等号另有判据 |
+| B3 | [一个固定真空窗的尾与同半径单键下界](work/bound/tail.md) | S3、带实相位的正转移 | 磁比值和一阶一致可积，弱极限的尾部条件见原文 |
+| B4 | [双方向复延拓的单键同半径下界](work/bound/strip.md) | S3、反射、联合谱锥 | 用实际温度，右侧取磁比值与横向流的对数平均 |
+| B5 | [双对数平均的单键判据](work/bound/majorant.md)及[全半径次幂下界](work/bound/descent.md) | B4、S5、临界磁反射与流乘子上界 | 前者允许调温。临界全半径至少 $c\exp(-C\sqrt{\log R})$，仍有损失 |
+| B6 | [轴向两磁点之间的单流局域核与整面通量](work/bound/axis.md) | B4 的两方向延拓、折叠正性 | 当前逆温的 $D_R+J_R$ 有界，例如 P5 的假设 |
+| B7 | [分离二点与双对数无集中](work/bound/concentration.md) | B4–B5、S5 的磁见证 | 比 P6 的平坦镜像更弱的小半径充分条件，仍缺纯正距判据 |
+| B8 | [散度与第八谐波](work/current/angular.md)及[两动量的二次项消元](work/current/difference.md) | 反射谱锥、轴向 Stieltjes、双镜面 | 原格各实际温度，离点核按两动量差及格点四次误差控制，不要求方差界 |
+| B9 | [四阶加权绝对和与角平均](work/current/sum.md) | B8、整层转移 | 消去壳求和的对数。若 $Rd(R)$ 有界，四次接触也无各向异性 |
+| B10 | [二次减除后的完整协方差极限](work/current/subtraction.md) | B8–B9、单轴 Stieltjes | 两动量差有界等价于任意一个有旋窗两个倍率的抵消差上侧有界，容许原始方差发散及四次逃逸 |
+| B11 | [三点联合解析图](work/bound/chart.md)与[磁管集中](work/bound/tube.md) | B4、B6、B7、P6 | 前者需对数控制，后者只用分离流衰减和磁见证 |
+| B12 | [标记相消](work/bound/marker.md)与[两端口保留的触面迹](work/bound/visit.md) | S3、S6、镜面触面迹二阶上界，W 时用同号点裂 | 一窗镜像同号四点小于一阶平方且无磁接触，给某个小正距两种分离流下界。非零全格距磁场极限给全部大半径 |
+| B13 | [复返磁场上的两流下界与正距比较](work/current/recurrence.md) | B12、非高斯不变测度点裂、P5–P6 的平窗估计 | 向外复返给全部正距，向内给任意小的正距族和规范尺度障碍。二进长区间中有磁亏损而流下界消失的比例趋零 |
+| B14 | [触面总权的三阶一致可积](work/bound/three.md)及[高斯分离磁核](work/bound/gaussian.md) | B12、触面三标、磁谱 | 无磁接触。谱总重无穷时只用分离二四六磁腿，有限时附加平方和或分带内闭迹二阶矩 |
+| B15 | [同层源在总方向开迹的双访](work/bound/inside.md) | 折叠开迹及复 Wick | 两团内部可分别重合。尚未从中推出 B14 的内闭迹条件 |
+| B16 | [固定镜面荷的三角上界及总向闭迹一阶尾](work/current/loop.md)与[独立总向探针](work/bound/probe.md) | B14 的无穷总谱重分支、双定向、部分 Wick | 从 B14 去掉平方和与内闭迹矩输入。任何非零正距、无磁接触的高斯磁核均给某个比例半径的两流严格下界 |
+| B17 | [按磁盒和增长计算两流下界的比例](work/current/coverage.md) | B12–B13、B16、临界磁谱，前缀比例另用严格三半下界 | 任意长区间，损失只可能集中在磁白噪声。原点前缀的好比例严格大于四分之三。若全尺度磁非退化就有全半径严格下界 |
+| B18 | [普通开迹对一张方片的穿越](work/bound/winding.md) | B11 的磁管集中方法、普通迹命中界 | 若固定倍率磁轴值可比而正距两流消失，则相应平均的三阶或五阶绝对矩发散。对单个固定的低正则窗也有必要条件 |
+
+## I 多流与局域性
+
+| 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
+| --- | --- | --- | --- |
+| I1 | [无源流矩到任意磁词的带源矩](work/insertion/fold.md) | S3、反射、双定向配对 | 各小尺度矩的幂损失 $\delta<1$，允许流窗触及磁源 |
+| I2 | [一个周期横向正弦模给体积窗指数矩](work/insertion/torus.md) | 带限指数矩、增边比较 | 二进周期立方体条件 (S)，可在 I1 取 $\delta=0$ |
 | I3 | [全阶响应、重叠 Ward、共同反射正性](work/insertion/limit.md) | S3、I1，充分输入 I2 | 在所选磁矩列内共同再抽。原角流直接相乘要求流窗互离 |
 | I4 | [互离点的解析核与差商](work/insertion/chart.md) | I3 的矩估计、原格解析图 | 连同 S2 的分离见证，推出共同空间有非零流态 |
 | I5 | [有间隙的板算子](work/insertion/slab.md)、[互离联合旋转](work/insertion/rotation.md)、[含接触的旋转](work/insertion/contact.md) | I2、I3、I4、G5 的局部引理 | 需要两类镜面、聚簇，含原格临界和无序侧 |
 | I6 | [共同的 Wightman 重构](work/insertion/reconstruction.md)和[局部电荷交换子](work/insertion/charge.md) | I5、I3、OS 重构 | 条件 (S) 下磁场与流相互局域。未断言流作用于仅由磁场生成的空间 |
-| R3 | [楔形四分之一转动](work/radial/quarter.md)和[法向流的磁投影](work/radial/normal.md) | R1、三点解析与两点幂界如 I2–I4 | 再加磁对的角范数检验，给规范三点和法向二点下界 |
-| R4 | [饱和时的全部互离槽识别](work/radial/equality.md) | R3、联合反射正与解析核 | 一处法向二点达到下界，强于只定电荷 |
-| T3 | [紧支温度微扰和标量收缩](work/thermal/volume.md) | Ising 配对法、XY 规格与比较 | 尺度、表中四种临界外预测及分离热插入，热标量与二荷严格分开 |
-| T4 | [整空间升温和小窗稳定](work/thermal/hot.md) | T3、磁开迹截断 | 一致有界非正剖面，非平凡形变另检验一阶导数 |
-| T5 | [流与热键接触](work/thermal/insertion.md)和[整空间实际单流](work/thermal/global.md) | T3、T4、S3 | 另需流的预测、混合近对增益、互离极限。整空间还需临界源方差界 |
-| L5 | [正高斯卷积面权的整数扇区](work/lattice/convolution.md) | L1、L2、弱场幂界 | 只改面权，无链角和半径截断。先热力学，含端点，裸单极与取整磁通误差指数小 |
-| L6 | [实际磁通及余项的渐近分解](work/lattice/separation.md) | L5、离散 Hodge 截断 | $g^2/a$ 有界时单流一致。趋零时已有各阶同列一致，固定正电荷时完整磁通另有余项 |
-| P2 | [排除分离独立增量，中心化字符的反射态非零](work/match/noise.md) | S5 的镜像几何、S3 | 任一有分离磁见证且真空特征极限在零连续的列，无需流矩。字符匹配也要求 $ML=O(1)$ |
-| B3 | [一个固定真空窗的尾与同半径单键下界](work/bound/tail.md) | S3、带实相位的正转移 | 磁比值和一阶一致可积，弱极限的尾部条件见原文 |
 | I7 | [时间零能量型](work/insertion/energy.md)和[局部酉实现](work/insertion/strong.md) | I6、稀疏估计 | 实测试本质自伴，类空强交换，局部流酉实现内区旋转 |
 | I8 | [半周期两键和的逐点正性，标准柱条件等价于 (S)](work/insertion/period.md) | 折叠、正转移、带限尺度比较 | 正性无条件。等价条件在临界点待证 |
+| I9 | [纯磁空间内的非零强局域流与多次插入的等号判据](work/insertion/projection.md) | I6–I7 或 A2、非零分离磁二点 | 压缩保单插入，酉属磁网的局域对偶网。保全部有序词另需 (6) 等号 |
+| I10 | [截断荷真空大值的下界与分离四流非高斯](work/insertion/tail.md) | I7 或 I9、欧氏磁 Wick 上界 | 任一内区实现，尾沿一列至少为 $\exp(-C u^{3/2})$。不需要伸缩或质量隙 |
+| I11 | [欧氏净流各方向的严格四阶与指数比较](work/insertion/fourth.md) | I10、I3–I6 或 A2、和差正性 | 任意非零均方闭线性方向，含接触。真空谱分布与欧氏律分开 |
+| I12 | [单周期的错位复制](work/insertion/single.md)与[磁空间的一枚流板](work/insertion/single-field.md) | I2、I5、I7、I9 的方法 | 只需孤立的 $m=2^j$ 上 $\mathcal T_{m/32}+D_j$ 有界及同列非零磁输入。只认定单流，未认定压缩保多流 |
+| I13 | [有限磁板与弱单流](work/insertion/unbounded.md) | I12 的单周期部分、I9 的压缩方法 | 只加单周期 $F_j+D_j$ 上界与同列磁输入。强局域再用分离磁轴值在远处可和 |
+| I14 | [孤立尺度的投影取等](work/insertion/saturation.md) | I13 | 一次正时间范数相等即保留全部互离多流 |
+| I15 | [三线与带源指数矩](work/insertion/interpolation.md)、[等温线](work/insertion/pressure.md)和[自由波形压强](work/insertion/wave.md) | I12–I14 的构造、S3、层转移与镜像复制 | 稀疏尺度 $m^3\Gamma_m(s_0)$ 有界即可得含接触的指数矩和纯磁强局域流，仍需同列磁输入。此判据未证 |
+| I16 | [轴向重构](work/insertion/axis.md)与[静态偏移](work/insertion/bias.md) | I15、S3、B4 | 稀疏波形压强条件，沿轴实现局域荷。偏移生成元在共同型域上凹。二点无二次接触时仿射 |
+| I17 | [正磁源 Sobolev 界](work/insertion/source-norm.md)与[混合词法向高频](work/insertion/normal.md) | I15–I16 | 单周期波形，法向消失另要无二次接触、磁单位界与等时无质量 |
+| I18 | [从分离核恢复接触](work/insertion/identify.md) | I17、相位 Ward、聚簇 | 同一坐标架的重叠响应唯一。转角另用文中的二点幂界及分离旋转 |
+| I19 | [单个周期所有固定剂量的旋转](work/insertion/angle.md) | I15–I16、I5 的角度归纳 | 每个剂量在同一列上有界即得互离多流全旋转与强局域性。重叠另用 I18 |
+| I20 | [无额外重叠态](work/insertion/complete.md)及[非高斯稀疏选择](work/insertion/sparse.md) | I17–I19、B1 的复返 | 一份固定波形剂量的好步和磁亏损同时有正上密度，给非高斯同列强局域及全接触 |
+| I21 | [尖峰波形](work/insertion/peak.md)、[真点插入](work/insertion/point.md)与[完整接触](work/insertion/union.md) | I15、I18–I20 的方法、S7 | 同一稀疏周期一枚剂量，允许磁白噪声。真二荷另取 W |
+| I22 | [由正弦模激活尖峰](work/insertion/activate.md)与[静态能量和单频四阶](work/insertion/static.md) | I21、A2，静态另用 I10–I11、I16 和正隙 | 激活只用部分历史。长时间四阶密度在非零旋度条件下严格正 |
+| I23 | [热极限旋度四阶系数严格为正](work/insertion/susceptibility.md) | I21–I22、P4、B2 | 热磁见证、正缩放质量、尖峰或带权列，另要原格归一磁核局部平方和有界。可与 G10 比较，未知相等 |
+
+## A 稀疏选列
+
+| 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
+| --- | --- | --- | --- |
 | A1 | [对数平均下的前后尺度选择及稀疏指数矩](work/current/average.md) | I8 的对径正性、带限比较、压强 | 假设 (A)，允许个别压强余项很大 |
 | A2 | [选列上恢复柱曲率、全阶重构、强局域与电荷](work/insertion/selected.md) | A1、I1、I3–I7 的论证 | 以带小幂损失的估计替代统一 (S)，指定磁列须另查相容性 |
 | A3 | [只数超门槛的周期步，选同一条非高斯且有局域流的列](work/current/density.md) | I8、A1 的变步递推、A2、B1 的纪录和复返 | 只需周期零绕数概率在足够大比例的步上有固定正下界。条件未证。该列独立选取 |
-| B4 | [双方向复延拓的单键同半径下界](work/bound/strip.md) | S3、反射、联合谱锥 | 用实际温度，右侧取磁比值与横向流的对数平均 |
+
+## H 外壳与荷谱
+
+| 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
+| --- | --- | --- | --- |
+| H1 | [正场外壳的整数流指数矩](work/shell/wire.md)与[任意整壳角的复相位比较](work/shell/gram.md) | I1–I2、I8、幽灵开迹 | 复相位比较为有限图恒等框架。光滑窗指数估计用柱曲率有界 |
+| H2 | [周期板与分离光滑性](work/shell/period.md)、[壳方差差阵](work/shell/difference.md)及[单键的整壳一阶预测](work/shell/edge.md) | H1、I8、删边和两壳比较 | 柱曲率一致有界给 $h_j(R)\lesssim R^{-2}$，取有限自由盒或自由极限 |
+| H3 | [单平面记录与反推柱曲率](work/shell/plane.md) | H2 的镜像方法、S5 的相位拼缝 | 需一小块锁角后的平面相对密度四阶控制。H2 的单键结论也已加强到真律二阶预测 |
+| H4 | [平面二阶判据](work/shell/second.md)、[弱磁窗与稀疏抽样](work/shell/soft.md)与[两壳亲和](work/shell/affinity.md) | H2–H3 的接线与近反射，另用一臂幂上界 | 全尺度的柱曲率有界等价于一张平面的接线密度或一荷预测二阶有界。弱场判据仍为条件 |
+| H5 | [接线的好尺度](work/shell/checkpoint.md)与[前缀预测](work/shell/sparse.md) | H2、A3 的选中心 | 柱曲率经验分布在同一前缀列紧，给任意高比例中心的两向轻幂包络，取齐次温度上确界 |
+| H6 | [任意外角的大整数荷](work/shell/charge.md)与[磁荷谱底](work/shell/spectrum.md) | H1 的 Gram 比较、角零点、共形磁荷凸性 | 格点环带在好尺度有指数损失。在所述好柱比例的共形磁词空间，荷谱底与荷数的三半次幂同阶 |
+| H7 | [固定荷的径向态数和大荷配分](work/shell/entropy.md) | H6、薄环外幂上界 | 同一共形子列，所述好尺度比例。荷数不超过小常数乘能量的三分之二次幂时的上下界 |
+| H8 | [单个自由盒的一个流窗](work/shell/pulse.md)及[一条闭迹的尾部](work/shell/loop.md) | H1、I8 的柱曲率判据、删路 | 全尺度标准柱有界等价于所定自由窗在一枚充分大参数的指数矩有界。单圈尾仍须估计 |
+| H9 | [自由窗的复零点计数](work/shell/zero.md)与[按尺度累积的上界](work/shell/gradient.md) | H8、角 Gram 与零点势 | 全尺度柱界可换成指定流窗的方差和加权零点数。仍须控制靠近实轴的根 |
+| H10 | [径向实时间的荷试探](work/shell/local.md)与[固定荷态数的下界](work/shell/count.md) | 共形磁场条件、I10 的局部收缩方法 | $1/2<\Delta<1$。去掉 H6 的谱底上界和 H7 的态数下界所需柱条件。其它方向未由此取得 |
+| H11 | [可比周期的大荷传输](work/shell/packet.md) | H10、I15、共形磁谱凸性 | 所选共形磁列只加一个可比物理周期的波形增压界，得 $L_q\asymp\lvert q\rvert^{3/2}$ 及正荷相邻差与平方根同阶 |
+
+## M 质量与阈值
+
+| 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
+| --- | --- | --- | --- |
+| M1 | [全格磁质量 $m$ 与两种键流的精确指数率 $2m$](work/mass/threshold.md) | S3、折叠正性、跨组配对、正转移 | $0<\beta\le\beta_\chi$，固定温度，格距极限只直接保留下界 |
+| M2 | [零横动量层谱原子，磁质量的双边微分界及唯一调温](work/mass/inversion.md) | M1 中的磁质量定义、一访与能量比较 | $m:(0,\beta_\chi)\to(0,\infty)$ 连续严格递减 |
+| M3 | [热侧整层二荷幂降和严格磁化率增益](work/mass/plane.md) | M2、T1、临界增长纪录 | 原格估计，指数为某个正数 |
+| M4 | [热磁可见质量与各荷谱底](work/mass/limit.md) | M1、M2、按荷配对 | 需保住宏观二阶矩。可见磁质量与原格缩放质量的等号另有判据 |
 | M5 | [热侧层原子及中间反射](work/mass/mirror.md) | M2、M3 | 不以极限幂律为前提 |
 | M6 | [中点命中概率判据](work/mass/midpoint.md) | M2、M4、双流一访 | 按质量调温，区分磁场非退化与底谱保留 |
 | M7 | [磁强度与质量的共同温度曲线](work/mass/turn.md) | M2、M4、Ginibre 单调性 | 无接触且协方差总质量无穷的临界列，热磁曲线可能和真实质量分离 |
 | M8 | [曲线的实际单流连续性与全阶响应](work/mass/source.md) | M7、I1 的小参数矩界、虚偏移单调性 | 在 A3 列可用，区分单流连续与一般高阶的子列选择 |
-| R5 | [特殊共形半群差分](work/radial/damping.md)和[截断荷交换子](work/radial/cutoff.md) | R3 的几何、磁共形表示 | 应力共形荷判据的辅助估计 |
-| R6 | [从磁应力识别原格流](work/radial/stress.md)及[纯磁板输入](work/radial/implementation.md) | R1、I6、R5 | 需磁应力和能量正则性，未以内部流替代应力 |
+| M9 | [质量环带磁比与中点访问](work/mass/annulus.md)及[两类谱反例](work/mass/example.md) | M5–M6 | 同温度判据。反例为格点 Green 函数混合，未实现为 XY |
+| M10 | [有限温度前缀的二荷严格幂降](work/mass/drift.md)与[指数长度内的热通道](work/mass/warm.md) | M3、M5、临界首越及复返的长段论证 | 真实热图，结论在 $\xi$ 的固定倍以内。柱条件下另有简化路线 |
+| M11 | [质量倍增区间的一项局部热差](work/mass/spread.md) | M2、M4、A3 的选尺度 | 另假设 (S) 的临界盒归一增量上界。在所选列所有固定正质量有非退化热极限，区别于周期正弦模条件 |
+| M12 | [实频与加倍虚频](work/mass/response.md)、[边界弱导数](work/mass/pole.md)、[逆层核](work/mass/jump.md)和[中心窗](work/mass/center.md) | M2、M4–M6、M11 的尺度比较 | [质量导读](work/mass/README.md)分列非退化、质量等号与原子。比较条件未证。M8 可用 I15 的带源输入 |
+| M13 | [自由横宽的一荷能量](work/thermal/strip.md)与[化学势压强的零区](work/thermal/chemical.md) | H2 的柱条件、扇区转移、M1 | 仅需临界柱曲率一致有界。压强零区读原格缩放质量。磁流合成空间的谱底下界不假定最小谱权可见 |
+| M14 | [因果分布的扩维波方程与单流谱上界](work/thermal/commutator.md) | 实时间谱锥、局域荷与能量域，如 I6–I7 | 单流时间分量阈值不超过任意可见非零荷的两倍谱底。局域性若仅沿坐标轴，另用一轴小动量 |
+| M15 | [两磁投影与分离三点的指数](work/current/threshold.md) | M14 的频谱引理、M4 的磁配对与 I13 的型 Ward | 一流两磁即给投影谱底 $2M$，$M$ 为连续可见磁质量。原流有 $2\mu$ 到 $2M$ 两个界，纯磁饱和或 $\mu=M$ 时取等 |
+| M16 | [有限场强平面片](work/thermal/plate.md)和[原流谱底](work/thermal/edge.md) | M13–M14、T11、H1 | 只加临界标准柱曲率一致有界。沿 $Rm\to\mu<\infty$ 的每份分离流二点聚点，两种流阈值均为 $2\mu$，不要求磁极限可见 |
+| M17 | [全距离与连续剂量质量](work/thermal/rate.md)及[带权列](work/thermal/weighted.md) | M16、A2，升温表另用 T14 | 全柱条件下给原格双边界及同列剂量下的质量连续。小幂带权只传所选列的阈值与化学势零区 |
+| M18 | [全格所有频率的流乘子](work/thermal/symbol.md) | M16–M17、I8、B2 | 柱界下在整个温带与 $p^2/(m+\lVert p\rVert)$ 乘横投影同阶，使用格动量 |
+| M19 | [短支撑的磁词滤波](work/current/filter.md) | M1–M2、全层低能谱锥、跨组配对 | 无须柱曲率。用发散系数选择各荷及中性两种反射型的低能真空向量，不能据此识别常规磁极限 |
+| M20 | [两端接线的有限阶检验](work/mass/certificate.md) | M13、T14 的热表 | 单一有间隔的几何可给正隙充分条件。按全部几何使判据充要，未检验所需严格不等式 |
+| M21 | [正场的横向质量增量](work/mass/screen.md) | M1、M4、四点 Ginibre、Stieltjes 与削弱时钟 | 无须柱条件。正缩放质量列上，一个缩放场的相对增量或磁化非线性可检验所有磁聚点的分离非退化 |
+
+## T 温度形变
+
+| 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
+| --- | --- | --- | --- |
+| T1 | [小幅升温保留整格磁矩的定量窗](work/thermal/window.md) | 临界双荷幂降、开迹 | $u_R=\tau X_R R^{-\epsilon}\to0$ 时原极限不变，$u_R=O(1)$ 时分离磁窗保正 |
+| T2 | [实际单流配对的升温连续性](work/thermal/transport.md) | S1、T1、三次合图 | 非零分离磁窗，误差含临界测试方差。在该方差有界时整段可同列取极限 |
+| T3 | [紧支温度微扰和标量收缩](work/thermal/volume.md) | Ising 配对法、XY 规格与比较 | 尺度、表中四种临界外预测及分离热插入，热标量与二荷严格分开 |
+| T4 | [整空间升温和小窗稳定](work/thermal/hot.md) | T3、磁开迹截断 | 一致有界非正剖面，非平凡形变另检验一阶导数 |
+| T5 | [流与热键接触](work/thermal/insertion.md)和[整空间实际单流](work/thermal/global.md) | T3、T4、S3 | 另需流的预测、混合近对增益、互离极限。整空间还需临界源方差界 |
 | T6 | [从单标预测产生分离热核](work/thermal/kernel.md)、[逐阶 Ward 减除](work/thermal/subtraction.md) | S3、T3 的格点界、T5 的流单标 | 可再共同抽列，免去预给分离核和流热双标预测 |
 | T7 | [热对的小幂估计](work/thermal/pair.md)和[自由盒的一阶预测](work/thermal/collar.md) | T6、I8、删边和小接线估计 | 统一柱曲率及文中热尺度条件下，剩下各类单标的有限盒一阶预测 |
 | T8 | [单胞热差与质量比较](work/thermal/cell.md) | T3 的尺度和预测、S1 的格点电荷 | 另需壳上复源热差检验，给质量量级与磁化率量级 |
 | T9 | [热态平面小片与零动量原子](work/thermal/visibility.md) | M2、M4、平面预测 | 固定精度有限磁词逼近给 $a\gtrsim X_R/R$，可独立于 T8 使用 |
-| L7 | [整数扇区总变差与实际背景比值](work/lattice/window.md) | L5、L6 的截断法 | 卷积作用量，$ae(a)^4\to0$，无需预有多流极限或多标记估计 |
-| L8 | [多标记树界的推广](work/lattice/mark.md)、[连续余项的识别](work/lattice/residual.md) | L6、指定 GG 气体构造 | 识别依赖另证的多标记输入 (T)，不能只援引两标记声明 |
-| L9 | [两种反射和连续张量分解](work/lattice/positive.md) | L6、L7，识别为原 GG 另用 L8 | 需要相应的联合极限。分母选为同一模型的磁通小数部分时不需要 L8 |
-| L10 | [热算符为面磁通平移](work/lattice/temperature.md) | L5、L7 | 适用非均匀温度，核对同面多次插入 |
+| T10 | [温度单位](work/thermal/unit.md)、[匹配报告的自由盒判据](work/thermal/report.md)与[自由盒单胞检验](work/thermal/island.md) | T7–T8、二荷幂降、自由盒反射 | 分开给定一阶检验与质量检验，所需定量比较尚未证明 |
+| T11 | [低能带上的点流及真空能量测度](work/thermal/band.md) | I2 或 A2 的流板、M1，真空另可用 P5 | 全低能态与真空单腿的估计各用不同输入，适用实际热图 |
+| T12 | [光滑流分块的热响应](work/thermal/partition.md)及[整空间的联合生成函数](work/thermal/background.md) | H1、T6–T7、T10 的温度单位 | 柱曲率和磁尺度条件，所有有界非正热剖面同列，保留全阶磁流接触。无需 H2，非退化仍待证 |
+| T13 | [传入自由盒](work/thermal/reflection.md)、[热方向见证](work/thermal/witness.md)与[留缝正壁](work/thermal/pin.md) | T10、T12、删边与整壳预测 | 热预测达到包络比例时，分离热二点非零。传到磁场另需匹配检验 |
+| T14 | [积分热对归纳](work/thermal/block.md)与[全部流接触](work/thermal/blend.md) | H1–H2、T10、T12 | 柱曲率与磁尺度条件下，允许热尺度上指数严格小于二，推广紧支和整空间热响应 |
+| T15 | [两侧压强和曲率](work/thermal/pressure.md)、[前缀接线](work/thermal/prefix.md)与[磁流温窗](work/thermal/cold.md) | T14、H2 的接线、I15 的反射 | 两侧真实温度的自由态统一估计，降温侧容许自发磁化 |
+| T16 | [局部增量](work/thermal/increment.md)、[体压强](work/thermal/bulk.md)与[零场磁化率](work/thermal/equation.md) | T14–T15、同向场 Ginibre | 升温且有柱界和热尺度。在同列减去一阶和单胞真空二次，磁增压可交换体积与格距极限 |
+| T17 | [任意稀疏受控环带](work/thermal/annular.md) | T14–T15 | 有号整空间热表，远端的降温正部在所列环带内服从热尺度条件 |
+| T18 | [实际背景再作热扰动](work/thermal/repeat.md)、[真温度热标](work/thermal/actual.md)和[正隙段整空间微分](work/thermal/smooth.md) | T14–T16、M16–M17 | 柱与热磁尺度条件下，升温的局部响应，整空间高阶另要正缩放质量 |
+| T19 | [零散尺度热对](work/thermal/sparse.md)与[同列升温](work/thermal/sparse-flow.md) | A3、H5、T14、M17 | 只要临界柱曲率超过大门槛的下密度够小，可同取一份临界列及真实升温列，未证正剂量必给正隙 |
+| T20 | [一枚方差检验](work/thermal/test.md)与[两块压强的热单位](work/thermal/dose.md) | M18、T14–T16 | 只加柱和热尺度界时质量函数仍紧，无须磁尺度。[温变导读](work/thermal/README.md)区分各档条件 |
+| T21 | [整空间响应的四阶 Gevrey 界](work/thermal/gevrey.md) | T18、T20、格胞反射 | 在实际质量函数严格为正的开集内部，对齐次剂量的一切阶导数有界，未证解析性 |
+
+## R 径向识别
+
+| 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
+| --- | --- | --- | --- |
+| R1 | [异色点裂的维二投影，单流接触及互离双流](work/radial/template.md) | 磁共形输入 M、径向谱带估计 | $1/2<\Delta<1$，电荷定标需 $B_J>0$。任意多模板另有谱条件 |
+| R2 | [跨切面角得分检验 $B_J>0$](work/radial/score.md) | R1 | 有限报告表的增益条件，尚未在原格证明 |
+| R3 | [楔形四分之一转动](work/radial/quarter.md)和[法向流的磁投影](work/radial/normal.md) | R1、三点解析与两点幂界如 I2–I4 | 再加磁对的角范数检验，给规范三点和法向二点下界 |
+| R4 | [饱和时的全部互离槽识别](work/radial/equality.md) | R3、联合反射正与解析核 | 一处法向二点达到下界，强于只定电荷 |
+| R5 | [特殊共形半群差分](work/radial/damping.md)和[截断荷交换子](work/radial/cutoff.md) | R3 的几何、磁共形表示 | 应力共形荷判据的辅助估计 |
+| R6 | [从磁应力识别原格流](work/radial/stress.md)及[纯磁板输入](work/radial/implementation.md) | R1、I6、R5 | 需磁应力和能量正则性，未以内部流替代应力 |
+| R7 | [径向局部制备](work/radial/packet.md)、[传递到磁词](work/radial/transport.md)与[空间截断荷](work/radial/charge.md) | R5–R6 的共形方法、I2–I7 的局域输入、磁应力四点量 | 在磁场空间作应力对易，不以已有应力板界为前提 |
+| R8 | [从磁应力识别原格流的全部分离磁词](work/radial/weak.md)与[复返列版本](work/radial/return.md) | R7、I2 或 A3、同列磁共形与 $B>0$ | $1/2<\Delta<1$，有维二初级和法向二点下界，未断言磁投影饱和 |
+| R9 | [磁双锥代数中的从属](work/radial/algebra.md) | R8、I9 | 纯磁场内压缩的流，不用双锥 Haag 对偶 |
+| R10 | [磁投影下的整条质量轴](work/radial/spectrum.md) | R3 的三点和反射正性、B2 质量表示，或 R8 | 同列共形磁模板下谱测度支配常数乘 Lebesgue 测度。再用 D4 比较要求实际规范流隙乘长度趋零 |
+| R11 | [孤立尺度上的初级单流](work/radial/single.md) | I12、R8 的径向方法 | M、应力四点正和固定同色磁对的有限能值条件，详见文内假设 |
+| R12 | [双锥实现旋转的真空代价](work/radial/collar.md) | 磁共形输入 M，构造上界另用 I9 或 I12–I13 | 下界只需 M。柱条件或复返下上下同阶，未假设磁应力 |
+| R13 | [磁对 Casimir 的零投影](work/radial/casimir.md)和[质量乘子](work/radial/weight.md) | R1 的磁模板、I9 或 I13、R10 谱法 | 另需投影后的内外荷关系，根 Casimir 指数矩是未证的充分条件 |
+| R14 | [用实际磁双锥作 Casimir 有限带检验](work/radial/wave.md) | R12–R13 | 去掉根 Casimir 全谱尾条件，保留文中的带内检验 |
+| R15 | [温度短距误差与总谱重](work/radial/thermal.md)、[频率和算子](work/radial/contrast.md)及[只比较流差](work/radial/matching.md) | T14–T15、R8、B4、P5 的谱比较 | 真实升温可去全局温表截断。正距热差匹配时，临界谱下达零与热正隙已经限制规范参数 |
+| R16 | [热态纯磁生成](work/radial/purity.md)与[磁双锥](work/radial/continuation.md) | R15、I14、临界维二磁代表及投影取等 | 在这些临界输入及热尺度假设下，对升温后互离多流不必逐温度另验投影取等 |
+| R17 | [热磁向量和剩余总谱重](work/radial/lift.md) | R15、R16 的磁包方法 | 无须取等。起点为给定的临界维二磁初级。一般未证迁移向量自身守恒 |
+| R18 | [热标能带](work/radial/probe.md)、[磁空间的热标量](work/radial/scalar.md)及[两流响应系数](work/radial/coefficient.md) | T14、R8、R15，热态磁阈值另由 R16、M16 | 磁共形和应力见证下的单热标识别。两流处方另须临界饱和，未自动给非零系数 |
+| R19 | [有限初级制备](work/radial/finite.md)、[热磁见证到热流](work/radial/strict.md)与[一阶消失的刚性](work/radial/rigidity.md) | R18、T14、M16 | 一类二点的一阶热标全消失会冻结该类的热响应。可见热磁到每个有旋流的严格关系另要磁共形、应力与取等 |
+| R20 | [各剂量的严格热响应](work/radial/monotonicity.md) | R19、T18 | 分磁与流两类，各须任一温变见证。任意有限剂量段上有相应严格下界 |
+
+## G 规范场与响应
+
+| 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
+| --- | --- | --- | --- |
+| G1 | [GG 面心换算、全阶界、连续守恒与旧版范围](work/gauge/source.md) | 偶环面闭性、高斯支配、反射正性 | 每层先热力学再去格距，$J=(e/2\pi)*F$，$F$ 为动能归一化 |
+| G2 | [在统一估计处一次选择反项与见证](work/gauge/family.md) | G1、固定版 UniformNGx 等中间结果 | 深 Higgs 窗，按所选反项的任意可容许层族。组合结论并非原 Lean 主声明 |
+| G3 | [时间切片、线性谱率双边界和分离四点](work/gauge/slice.md) | G2 | 有限套法向流测试，有一组截断四点严格正 |
+| G4 | [有隙磁通的低动量界、解析性与轴向谱](work/gauge/momentum.md) | G1、线性谱隙如 G2 | 不用一般旋转，方差另有 $2(e/2\pi M)^2\Vert\operatorname{curl}h\Vert_2^2$ 上界 |
+| G5 | [从分离流矩恢复全接触](work/gauge/contact.md) | 守恒、振荡界及反射 | 两侧满足所列矩界，纯流或已消去带源右端的差核 |
+| G6 | [粗面高斯比较](work/gauge/coarse.md)与[二次响应严格正](work/gauge/axis.md) | G1、G2、G4、末层气体界 | 固定 $\kappa,\delta_0$ 后足够弱耦合，独立于面对角路线 |
+| G7 | [驻点二次型](work/gauge/hessian.md)、[粗采样唯一性](work/gauge/sampling.md)及[弱耦合极限](work/gauge/weak.md) | G6、G1、坐标反射 | 先去格距，再 $e\to0$，$2\pi J/e$ 给质量一的 Proca 场强对偶 |
+| G8 | [带磁荷的双副本与四阶正性](work/gauge/duplicate.md) | L2 的模型、G1，任意非梯度窗严格性另用 G2、D3 | 先固定格点的 Gram 核，后作连续推论 |
+| G9 | [末层四阶误差](work/gauge/expansion.md)与[径向交换公式](work/gauge/classical.md) | G2、G6–G7 的粗面和驻点计算、GG 末层局部权输入 | 所选反项的弱电荷窗，粗格四面直径至多 $\ell^2/100$。新增的统一估计 |
+| G10 | [弱耦合的长波四阶系数](work/gauge/coefficient.md)与[全动量误差控制](work/gauge/harmonic.md) | G9、G8、P4、D3 | 固定 $\kappa,d$，$a_4/(e/(2\pi))^4\sim3e^2/(2\kappa)$。联合长波极限取 $L/(1+\ell)\to\infty$ |
+| G11 | [二流态逼近径向质量](work/gauge/radial.md) | G7、G9、D4 | $d$ 取文中更小范围，$\ell\to\infty$。逼近 $\sqrt{8\kappa}$，未证明粒子原子或谱底相等 |
+| G12 | [径向色散附近的二流谱权](work/gauge/residue.md)及[单流谱集中](work/gauge/vector.md) | G9、G11、D4 | 两个固定时间差给 Proca 协方差一致 $O(e^2)$ 误差。二流结论要求粗格距更小 |
+| G13 | [阈上密度下界](work/gauge/branch.md)与[一流和三流的混合转移](work/gauge/transfer.md) | G9 的六阶余项、G12 | 矢量加径向质量以上的小窗，弱耦合取极限后的测度下界，未认定固定电荷谱型 |
+| G14 | [粗标签变分](work/gauge/label.md)、[二阶修正](work/gauge/self.md)、[两条传播线](work/gauge/dispersion.md)、[低能谱](work/gauge/density.md)及[同族截短](work/gauge/restriction.md) | G9、G12、D4、末层谱估计 | 同一族的弱耦合列，$(M-1)^2 d\rho/e^2$ 在有限质量区间的极限及阈下误差。原谱未缩放时的粒子问题另计 |
+| G15 | [Cartesian 变换](work/gauge/cartesian.md)与[全动量首项](work/gauge/stieltjes.md) | G14、D12、G12 | 用实测二次系数定标，$e\to0$ 一致控制 Stieltjes 余项 |
+| G16 | [经典背景](work/gauge/background.md)、[行列式有限部](work/gauge/trace.md)与[响应位移](work/gauge/shift.md) | D13、G15、D9 的精确消元 | 同一中心反项下二次响应的弱电荷修正。有限部按原选数 |
+| G17 | [四阶上界](work/gauge/envelope.md)与[任意源](work/gauge/generator.md) | G9、G12、G14 | 固定有限组 Schwartz 复源的生成函数，四次以上的剩余为电荷平方的小量 |
+| G18 | [截肢后三四点首项](work/gauge/amputation.md)与[整段交换式](work/diagonal/exchange.md) | G17、D16、G16 的参数差，整段另需 D18 | 弱耦合下四点首项在连续测试取等。对标量槽可用二阶单位球 |
+| G19 | [给定模长的响应](work/gauge/conditional.md)和[运动长度四点](work/gauge/uniform.md) | G18、D18 | 局部小质量源、弱耦合与长波无相对速度条件的首项 |
+| G20 | [长波二至二十点](work/gauge/series.md) | G9、G12、D18、末层精度 | 先长波后弱电荷的树系数。六二比四四趋十，仅到所列阶 |
+| G21 | [任意逐点质量的磁通序](work/gauge/order.md) | G19 的双副本、D20、G1 | 原格方差和实矩母单调，移动尺度的夹逼以及无隙边缘的必要界。未指定窗外唯一聚点 |
+| G22 | [环面形状比较](work/gauge/comparison.md)及[未设隙的谱](work/gauge/spectrum.md) | G21、D4、L2 | 每个固定格距至多可数的例外质量。按文中量词取共同旋转及反射正的磁通聚点 |
+| G23 | [零质量磁通的极限](work/gauge/maxwell.md) | G22、G1 | 长波中心极限定标仅得 Maxwell 方差混合，遍历时混合退化。未必在临界流的维二单位下有界 |
+| G24 | [固定格距的 Coulomb 响应判据](work/gauge/coulomb.md) | G21、D20、L2 | 以横向方差的一致正下界为准，高质量充分条件与有隙窗分开 |
+| G25 | [短程桥](work/gauge/bridge.md)、[占时](work/gauge/occupation.md)、[符号链](work/gauge/chain.md)和[余项幂界](work/gauge/rate.md) | G24、D9、D20 | 改善 Coulomb 响应的质量门槛至 $O((e^2/\epsilon)g^{1/120})$ 余量，上界仍发散 |
+| G26 | [联合层律](work/gauge/layer.md) | G22、G21 | 每层除可数质量外径向与紧链角局部极限唯一。充分小格点电荷另含整数面 |
+
+## D 反项与连续极限
+
+| 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
+| --- | --- | --- | --- |
 | D1 | [闭整数位移、局部倾斜与体积指数集中](work/diagonal/tilt.md) | G2 的气体构造 | 固定层，需将真空气体估计用于新乘子。属新增纸面推导 |
 | D2 | [双盖去错缝，恢复面对角反射正性](work/diagonal/cover.md) | D1、原格闭性 | 辅助双盖和原环面用同一质量反项 |
 | D3 | [连续磁通全阶正交协变及任意镜面反射正性](work/diagonal/rotation.md) | G1、G5、D2、I4–I5 的几何方法 | 所选气体窗口，轴向量反射，不用自旋侧的周期方差前提 |
@@ -78,148 +221,72 @@
 | D5 | [联合局部律与格点反射](work/diagonal/local.md) | D1、D2、带局部插入的气体推论 | 新增到模长与键读数的推导 |
 | D6 | [冻结每层反项后取任意边长](work/diagonal/freeze.md) | D5、压力比较 | 逐层固定一个反项聚值；不推出反项或连续极限唯一 |
 | D7 | [任意局部读数的红外界](work/diagonal/infrared.md)与[密度集中](work/diagonal/density.md) | D5、D6、径向矩界 | 未另重标的标量密度在所选聚点退化 |
-| G6 | [粗面高斯比较](work/gauge/coarse.md)与[二次响应严格正](work/gauge/axis.md) | G1、G2、G4、末层气体界 | 固定 $\kappa,\delta_0$ 后足够弱耦合，独立于面对角路线 |
-| G7 | [驻点二次型](work/gauge/hessian.md)、[粗采样唯一性](work/gauge/sampling.md)及[弱耦合极限](work/gauge/weak.md) | G6、G1、坐标反射 | 先去格距，再 $e\to0$，$2\pi J/e$ 给质量一的 Proca 场强对偶 |
-| G8 | [带磁荷的双副本与四阶正性](work/gauge/duplicate.md) | L2 的模型、G1，任意非梯度窗严格性另用 G2、D3 | 先固定格点的 Gram 核，后作连续推论 |
-| P3 | [无序 XY 横向系数](work/gauge/susceptibility.md)与[共同的长波涨落](work/gauge/infrared.md) | S3、M1、S5、G2、G4、G6 | 长度各取 $L=\lambda\Xi$，共同放大 $\sqrt\lambda$，得白噪声旋度。未放大同趋零 |
-| P4 | [四阶响应的低频阶数](work/gauge/quartic.md) | P3 的聚簇、G8、D3、XY 双副本与局部环 | 固定参数，区分非零四阶累积量与低频首个非零阶 |
-| I9 | [纯磁空间内的非零强局域流与多次插入的等号判据](work/insertion/projection.md) | I6–I7 或 A2、非零分离磁二点 | 压缩保单插入，酉属磁网的局域对偶网。保全部有序词另需 (6) 等号 |
-| I10 | [截断荷真空大值的下界与分离四流非高斯](work/insertion/tail.md) | I7 或 I9、欧氏磁 Wick 上界 | 任一内区实现，尾沿一列至少为 $\exp(-C u^{3/2})$。不需要伸缩或质量隙 |
-| I11 | [欧氏净流各方向的严格四阶与指数比较](work/insertion/fourth.md) | I10、I3–I6 或 A2、和差正性 | 任意非零均方闭线性方向，含接触。真空谱分布与欧氏律分开 |
-| B5 | [双对数平均的单键判据](work/bound/majorant.md)及[全半径次幂下界](work/bound/descent.md) | B4、S5、临界磁反射与流乘子上界 | 前者允许调温。临界全半径至少 $c\exp(-C\sqrt{\log R})$，仍有损失 |
-| M9 | [质量环带磁比与中点访问](work/mass/annulus.md)及[两类谱反例](work/mass/example.md) | M5–M6 | 同温度判据。反例为格点 Green 函数混合，未实现为 XY |
-| P5 | [单一方差与分离流二点的无限总谱重](work/match/pair.md) | B2 的逐温度转移、B4、S5 的磁见证 | 只须一个非梯度窗实际方差有界。在正下密度短尺度累积质量至少线性。分离二点匹配已要求 $e^2L\to\infty,ML=O(1)$ |
-| P6 | [一对平坦镜像与分离二点的计数](work/match/flat.md) | B4、P5 的磁计数及单键传递、联合谱锥 | 只检验一对沿平面接触且各阶平坦的窗有界，无需方差界。另用严格分离窗的匹配得到 P5 的长度限制 |
-| R7 | [径向局部制备](work/radial/packet.md)、[传递到磁词](work/radial/transport.md)与[空间截断荷](work/radial/charge.md) | R5–R6 的共形方法、I2–I7 的局域输入、磁应力四点量 | 在磁场空间作应力对易，不以已有应力板界为前提 |
-| R8 | [从磁应力识别原格流的全部分离磁词](work/radial/weak.md)与[复返列版本](work/radial/return.md) | R7、I2 或 A3、同列磁共形与 $B>0$ | $1/2<\Delta<1$，有维二初级和法向二点下界，未断言磁投影饱和 |
-| R9 | [磁双锥代数中的从属](work/radial/algebra.md) | R8、I9 | 纯磁场内压缩的流，不用双锥 Haag 对偶 |
-| G9 | [末层四阶误差](work/gauge/expansion.md)与[径向交换公式](work/gauge/classical.md) | G2、G6–G7 的粗面和驻点计算、GG 末层局部权输入 | 所选反项的弱电荷窗，粗格四面直径至多 $\ell^2/100$。新增的统一估计 |
-| G10 | [弱耦合的长波四阶系数](work/gauge/coefficient.md)与[全动量误差控制](work/gauge/harmonic.md) | G9、G8、P4、D3 | 固定 $\kappa,d$，$a_4/(e/(2\pi))^4\sim3e^2/(2\kappa)$。联合长波极限取 $L/(1+\ell)\to\infty$ |
-| G11 | [二流态逼近径向质量](work/gauge/radial.md) | G7、G9、D4 | $d$ 取文中更小范围，$\ell\to\infty$。逼近 $\sqrt{8\kappa}$，未证明粒子原子或谱底相等 |
 | D8 | [固定格步的局部联合极限](work/diagonal/ultraviolet.md)及[常量模长变分式](work/diagonal/variation.md) | G1 的原格定义、L2 的拓扑分解，逐层另用 D6 | $e_f,\rho_f\to0$，裸反项比收敛及体积条件。只读固定格步 |
-| L11 | [压强导数识别余项](work/lattice/pressure.md)及[整体角窗与任意铁磁改动](work/lattice/spin.md) | L5、L7 | 识别依赖热力学导数和参数量词。角窗结论可越过端点作局部升温或降温 |
-| L12 | [增盒实现与原 GG 余项的整份联合律](work/lattice/box.md) | L1–L2、L5、L11 的钉角比较、临界一访幂降 | 仅在扩大的有限盒内改面权，外用原 Maxwell。无须 L8，余项用同列原模型的真空，含裸单极 |
 | D9 | [小场压力误差](work/diagonal/window.md)、[层树计算](work/diagonal/tree.md)与[共同反项的线性发散系数](work/diagonal/counterterm.md) | D1 的参数窗口、D8、GG 逐层递推 | 所选 $\kappa,\delta_0,\ell$ 固定，固定格步的标量共同常模为零。未求对数系数 |
-| M10 | [有限温度前缀的二荷严格幂降](work/mass/drift.md)与[指数长度内的热通道](work/mass/warm.md) | M3、M5、临界首越及复返的长段论证 | 真实热图，结论在 $\xi$ 的固定倍以内。柱条件下另有简化路线 |
-| B6 | [轴向两磁点之间的单流局域核与整面通量](work/bound/axis.md) | B4 的两方向延拓、折叠正性 | 当前逆温的 $D_R+J_R$ 有界，例如 P5 的假设 |
-| H1 | [正场外壳的整数流指数矩](work/shell/wire.md)与[任意整壳角的复相位比较](work/shell/gram.md) | I1–I2、I8、幽灵开迹 | 复相位比较为有限图恒等框架。光滑窗指数估计用柱曲率有界 |
-| T10 | [温度单位](work/thermal/unit.md)、[匹配报告的自由盒判据](work/thermal/report.md)与[自由盒单胞检验](work/thermal/island.md) | T7–T8、二荷幂降、自由盒反射 | 分开给定一阶检验与质量检验，所需定量比较尚未证明 |
-| T11 | [低能带上的点流及真空能量测度](work/thermal/band.md) | I2 或 A2 的流板、M1，真空另可用 P5 | 全低能态与真空单腿的估计各用不同输入，适用实际热图 |
-| B7 | [分离二点与双对数无集中](work/bound/concentration.md) | B4–B5、S5 的磁见证 | 比 P6 的平坦镜像更弱的小半径充分条件，仍缺纯正距判据 |
-| B8 | [散度与第八谐波](work/current/angular.md)及[两动量的二次项消元](work/current/difference.md) | 反射谱锥、轴向 Stieltjes、双镜面 | 原格各实际温度，离点核按两动量差及格点四次误差控制，不要求方差界 |
-| B9 | [四阶加权绝对和与角平均](work/current/sum.md) | B8、整层转移 | 消去壳求和的对数。若 $Rd(R)$ 有界，四次接触也无各向异性 |
-| M11 | [质量倍增区间的一项局部热差](work/mass/spread.md) | M2、M4、A3 的选尺度 | 另假设 (S) 的临界盒归一增量上界。在所选列所有固定正质量有非退化热极限，区别于周期正弦模条件 |
-| I12 | [单周期的错位复制](work/insertion/single.md)与[磁空间的一枚流板](work/insertion/single-field.md) | I2、I5、I7、I9 的方法 | 只需孤立的 $m=2^j$ 上 $\mathcal T_{m/32}+D_j$ 有界及同列非零磁输入。只认定单流，未认定压缩保多流 |
-| R10 | [磁投影下的整条质量轴](work/radial/spectrum.md) | R3 的三点和反射正性、B2 质量表示，或 R8 | 同列共形磁模板下谱测度支配常数乘 Lebesgue 测度。再用 D4 比较要求实际规范流隙乘长度趋零 |
-| B10 | [二次减除后的完整协方差极限](work/current/subtraction.md) | B8–B9、单轴 Stieltjes | 两动量差有界等价于任意一个有旋窗两个倍率的抵消差上侧有界，容许原始方差发散及四次逃逸 |
-| P7 | [抵消差的正下界和有限 Taylor 系数的长度无关检验](work/match/moment.md) | B4、B10、P5、G4 | 有磁见证则两倍率差有正下极限。实际有隙且四次动量系数有界时，仅比较有限个高阶系数即可排除任意给定 $e^2/M$ 上限 |
-| H2 | [周期板与分离光滑性](work/shell/period.md)、[壳方差差阵](work/shell/difference.md)及[单键的整壳一阶预测](work/shell/edge.md) | H1、I8、删边和两壳比较 | 柱曲率一致有界给 $h_j(R)\lesssim R^{-2}$，取有限自由盒或自由极限 |
-| T12 | [光滑流分块的热响应](work/thermal/partition.md)及[整空间的联合生成函数](work/thermal/background.md) | H1、T6–T7、T10 的温度单位 | 柱曲率和磁尺度条件，所有有界非正热剖面同列，保留全阶磁流接触。无需 H2，非退化仍待证 |
-| I13 | [有限磁板与弱单流](work/insertion/unbounded.md) | I12 的单周期部分、I9 的压缩方法 | 只加单周期 $F_j+D_j$ 上界与同列磁输入。强局域再用分离磁轴值在远处可和 |
-| R11 | [孤立尺度上的初级单流](work/radial/single.md) | I12、R8 的径向方法 | M、应力四点正和固定同色磁对的有限能值条件，详见文内假设 |
 | D10 | [局部标量及链、面读数的改进退化](work/diagonal/suppression.md) | D7–D9 | 冻结层族，固定格步内平方一致可积，按格距负二分之一次幂仍退化 |
 | D11 | [物质流与磁通流的精确源变换](work/diagonal/matter.md) | G1、D4、D8 的整数表示 | 物质流为跳跃 Fourier 变量，保留旋度接触，和磁通有相同单流谱底 |
 | D12 | [历史变量](work/diagonal/history.md)、[中间步方差](work/diagonal/fluctuation.md)、[条件投影](work/diagonal/projection.md)与[短距 Maxwell 极限](work/diagonal/maxwell.md) | D4、D11、GG 多层估计的纸面接续 | 固定所选耦合先取连续聚点，后取短距，磁通谱总质量 $(e/(2\pi))^2$ |
-| G12 | [径向色散附近的二流谱权](work/gauge/residue.md)及[单流谱集中](work/gauge/vector.md) | G9、G11、D4 | 两个固定时间差给 Proca 协方差一致 $O(e^2)$ 误差。二流结论要求粗格距更小 |
-| G13 | [阈上密度下界](work/gauge/branch.md)与[一流和三流的混合转移](work/gauge/transfer.md) | G9 的六阶余项、G12 | 矢量加径向质量以上的小窗，弱耦合取极限后的测度下界，未认定固定电荷谱型 |
-| L13 | [末层标记](work/lattice/terminal.md)、[弱电荷比较](work/lattice/weak.md)与[粗面差额](work/lattice/branch.md) | L5–L7、GG 末层簇展开 | 齐次卷积余项的同族识别，粗面标记在原积分中提出是新推导 |
-| L14 | [细格方差的迹](work/lattice/trace.md) | L13、L7 | 原 GG 真空与余项逐面比较到指数精度。保留同反项和同环面 |
-| L15 | [角窗独立](work/lattice/independence.md)与[齐次改权联合局部律](work/lattice/joint.md) | L11–L12、D1、D5、L13 的末层标记及 L14 的纵向投影估计 | 卷积模型取多项式窗，原 GG 真空与全格 XY 带荷读数的总变差分解，不依赖粗面差额 |
-| S6 | [高斯中点折叠与任意荷逐面绝对界](work/current/port.md) | S3、L1、单份流双定向 | 任意中性整数荷，保留原荷词归一。固定格距整面流精确。任意给定缩放点表的条件平均净流有非零 Ward 聚点，要求宏观电荷不全相消 |
-| S7 | [任意流窗与一荷、真二荷的最近距离上界](work/current/charged.md) | I5 或 A2 的板估计、真二荷最近点界 | 磁点可重合，允许重叠流窗。一次流的符号配对只需 S6 |
-| S8 | [真二荷的联合 Ward 与点裂](work/current/double.md) | S6、真二荷全格距极限，多流另用 S7、I5 或 A2 | W 下分离荷二的单次流可再抽。多流按原磁流列唯一接续。$D_2=3/2$ 时分离单位与白噪声单位不同 |
-| S9 | [交叉异色矩形的严格正性](work/current/crossing.md) | 纯磁全旋转、谱锥、二荷两端强点裂 | W 足够，无须流矩或共形。结论为某些瘦长矩形，未给指定形状全体 |
-| H3 | [单平面记录与反推柱曲率](work/shell/plane.md) | H2 的镜像方法、S5 的相位拼缝 | 需一小块锁角后的平面相对密度四阶控制。H2 的单键结论也已加强到真律二阶预测 |
-| I14 | [孤立尺度的投影取等](work/insertion/saturation.md) | I13 | 一次正时间范数相等即保留全部互离多流 |
-| I15 | [三线与带源指数矩](work/insertion/interpolation.md)、[等温线](work/insertion/pressure.md)和[自由波形压强](work/insertion/wave.md) | I12–I14 的构造、S3、层转移与镜像复制 | 稀疏尺度 $m^3\Gamma_m(s_0)$ 有界即可得含接触的指数矩和纯磁强局域流，仍需同列磁输入。此判据未证 |
-| B11 | [三点联合解析图](work/bound/chart.md)与[磁管集中](work/bound/tube.md) | B4、B6、B7、P6 | 前者需对数控制，后者只用分离流衰减和磁见证 |
-| M12 | [实频与加倍虚频](work/mass/response.md)、[边界弱导数](work/mass/pole.md)、[逆层核](work/mass/jump.md)和[中心窗](work/mass/center.md) | M2、M4–M6、M11 的尺度比较 | [质量导读](work/mass/README.md)分列非退化、质量等号与原子。比较条件未证。M8 可用 I15 的带源输入 |
-| T13 | [传入自由盒](work/thermal/reflection.md)、[热方向见证](work/thermal/witness.md)与[留缝正壁](work/thermal/pin.md) | T10、T12、删边与整壳预测 | 热预测达到包络比例时，分离热二点非零。传到磁场另需匹配检验 |
-| T14 | [积分热对归纳](work/thermal/block.md)与[全部流接触](work/thermal/blend.md) | H1–H2、T10、T12 | 柱曲率与磁尺度条件下，允许热尺度上指数严格小于二，推广紧支和整空间热响应 |
-| R12 | [双锥实现旋转的真空代价](work/radial/collar.md) | 磁共形输入 M，构造上界另用 I9 或 I12–I13 | 下界只需 M。柱条件或复返下上下同阶，未假设磁应力 |
-| R13 | [磁对 Casimir 的零投影](work/radial/casimir.md)和[质量乘子](work/radial/weight.md) | R1 的磁模板、I9 或 I13、R10 谱法 | 另需投影后的内外荷关系，根 Casimir 指数矩是未证的充分条件 |
-| G14 | [粗标签变分](work/gauge/label.md)、[二阶修正](work/gauge/self.md)、[两条传播线](work/gauge/dispersion.md)、[低能谱](work/gauge/density.md)及[同族截短](work/gauge/restriction.md) | G9、G12、D4、末层谱估计 | 同一族的弱耦合列，$(M-1)^2 d\rho/e^2$ 在有限质量区间的极限及阈下误差。原谱未缩放时的粒子问题另计 |
-| G15 | [Cartesian 变换](work/gauge/cartesian.md)与[全动量首项](work/gauge/stieltjes.md) | G14、D12、G12 | 用实测二次系数定标，$e\to0$ 一致控制 Stieltjes 余项 |
 | D13 | [物理质量平方改变的稳定区间](work/diagonal/stability.md) | D9、D12、G2 | 另选中心反项的末层提取系数为零。$\lvert t\rvert\le c e^2/\delta_0$，仍在有隙窗内 |
 | D14 | [压力二次差](work/diagonal/pressure.md)、[分离估计](work/diagonal/separated.md)与[质量导数的连续标量](work/diagonal/response.md) | D13、D5–D6、反射棋盘估计 | 同列质量族的密度与磁通混合矩，非零二次涨落。仅由零动量还不能排除纯接触 |
-| L16 | [长波的裸总磁通及外荷](work/lattice/infrared.md)与[移动的长短距离窗口](work/lattice/overlap.md) | L12 或 L14–L15、G2、P3，移动短距另用 D12 | 改面权，$\log R\ll 5^N\ll R$ 时同列裸流读数直接给 XY。固定原电荷而规范物理长度趋无穷 |
-| L17 | [单面局部观测与接触项](work/lattice/local.md) | L5、L15，单谐波另用 D10 | 改面权，紧链角与模长单独不承载该单极 Ward |
-| L18 | [仅用分离外荷二四点的单极障碍](work/lattice/shell.md) | G1 的高斯支配与原格反射、L2 | 原 Maxwell 固定物理电荷，正距二四点至多多项式增长。容许文中非负局部整饰和收缩荷云 |
-| B12 | [标记相消](work/bound/marker.md)与[两端口保留的触面迹](work/bound/visit.md) | S3、S6、镜面触面迹二阶上界，W 时用同号点裂 | 一窗镜像同号四点小于一阶平方且无磁接触，给某个小正距两种分离流下界。非零全格距磁场极限给全部大半径 |
-| B13 | [复返磁场上的两流下界与正距比较](work/current/recurrence.md) | B12、非高斯不变测度点裂、P5–P6 的平窗估计 | 向外复返给全部正距，向内给任意小的正距族和规范尺度障碍。二进长区间中有磁亏损而流下界消失的比例趋零 |
-| L19 | [局部荷在能带中的下界与 Maxwell 带荷板](work/lattice/charge.md) | L18 的板反射，实时间另用局部荷交换子和能量界 | 正密度的尺度，区分实时间条件与规范积分估计 |
-| L20 | [异号及复端点](work/lattice/shell.md#任意符号的局部端点与-xy-磁配对)与[两尺度和可见谱](work/lattice/scale.md) | L19、S5 的磁配对、G2，整饰读联合变量时另用 D5 | 只取匹配的分离磁二、四点就要求 $e_l^2 L_l\to\infty$。另有中性局部隙时 $\limsup M_l L_l\le 2 M_{\rm vis}$。排除原 GG 固定深 Higgs 选数的任意观察长度 |
-| L21 | [物理质量与面温度的混合导数](work/lattice/mass.md) | L15、D13–D14 | 齐次卷积模型，两种参数的局部混合配分导数指数小。[格点导读](work/lattice/README.md)按比较对象索引 |
-| H4 | [平面二阶判据](work/shell/second.md)、[弱磁窗与稀疏抽样](work/shell/soft.md)与[两壳亲和](work/shell/affinity.md) | H2–H3 的接线与近反射，另用一臂幂上界 | 全尺度的柱曲率有界等价于一张平面的接线密度或一荷预测二阶有界。弱场判据仍为条件 |
-| H5 | [接线的好尺度](work/shell/checkpoint.md)与[前缀预测](work/shell/sparse.md) | H2、A3 的选中心 | 柱曲率经验分布在同一前缀列紧，给任意高比例中心的两向轻幂包络，取齐次温度上确界 |
-| I16 | [轴向重构](work/insertion/axis.md)与[静态偏移](work/insertion/bias.md) | I15、S3、B4 | 稀疏波形压强条件，沿轴实现局域荷。偏移生成元在共同型域上凹。二点无二次接触时仿射 |
-| T15 | [两侧压强和曲率](work/thermal/pressure.md)、[前缀接线](work/thermal/prefix.md)与[磁流温窗](work/thermal/cold.md) | T14、H2 的接线、I15 的反射 | 两侧真实温度的自由态统一估计，降温侧容许自发磁化 |
-| T16 | [局部增量](work/thermal/increment.md)、[体压强](work/thermal/bulk.md)与[零场磁化率](work/thermal/equation.md) | T14–T15、同向场 Ginibre | 升温且有柱界和热尺度。在同列减去一阶和单胞真空二次，磁增压可交换体积与格距极限 |
-| T17 | [任意稀疏受控环带](work/thermal/annular.md) | T14–T15 | 有号整空间热表，远端的降温正部在所列环带内服从热尺度条件 |
-| M13 | [自由横宽的一荷能量](work/thermal/strip.md)与[化学势压强的零区](work/thermal/chemical.md) | H2 的柱条件、扇区转移、M1 | 仅需临界柱曲率一致有界。压强零区读原格缩放质量。磁流合成空间的谱底下界不假定最小谱权可见 |
-| B14 | [触面总权的三阶一致可积](work/bound/three.md)及[高斯分离磁核](work/bound/gaussian.md) | B12、触面三标、磁谱 | 无磁接触。谱总重无穷时只用分离二四六磁腿，有限时附加平方和或分带内闭迹二阶矩 |
-| B15 | [同层源在总方向开迹的双访](work/bound/inside.md) | 折叠开迹及复 Wick | 两团内部可分别重合。尚未从中推出 B14 的内闭迹条件 |
-| H6 | [任意外角的大整数荷](work/shell/charge.md)与[磁荷谱底](work/shell/spectrum.md) | H1 的 Gram 比较、角零点、共形磁荷凸性 | 格点环带在好尺度有指数损失。在所述好柱比例的共形磁词空间，荷谱底与荷数的三半次幂同阶 |
-| R14 | [用实际磁双锥作 Casimir 有限带检验](work/radial/wave.md) | R12–R13 | 去掉根 Casimir 全谱尾条件，保留文中的带内检验 |
-| R15 | [温度短距误差与总谱重](work/radial/thermal.md)、[频率和算子](work/radial/contrast.md)及[只比较流差](work/radial/matching.md) | T14–T15、R8、B4、P5 的谱比较 | 真实升温可去全局温表截断。正距热差匹配时，临界谱下达零与热正隙已经限制规范参数 |
-| R16 | [热态纯磁生成](work/radial/purity.md)与[磁双锥](work/radial/continuation.md) | R15、I14、临界维二磁代表及投影取等 | 在这些临界输入及热尺度假设下，对升温后互离多流不必逐温度另验投影取等 |
 | D15 | [分离标量见证](work/diagonal/witness.md)与[联合旋转和谱](work/diagonal/scalar.md) | D14、G9、G12 | 质量导数场在同一层族的分离正距非零，可和原磁通共同重构。谱允许接触 |
 | D16 | [质量导数场的弱耦合极限](work/diagonal/radial.md) | D15、G14 | 相同反项与同一内闭质量窗，先去格距再取弱耦合，两个独立自由场 |
 | D17 | [无移除区比较](work/diagonal/vacuum.md)与[固定物理质量差](work/diagonal/range.md) | D13、D16、GG 末层输入 | 在指定共同选数下可先固定有限多个正的真空参数缩放。保留原物理电荷单位 |
 | D18 | [末层统一门槛](work/diagonal/uniform.md)与[整段物理质量响应](work/diagonal/segment.md) | D17、D14、G15 | 任意预定 $t_+<4\kappa$ 的半轴 $t\le t_+$，共同子列的紧支混合矩局部光滑。未到无隙边界 |
-| G16 | [经典背景](work/gauge/background.md)、[行列式有限部](work/gauge/trace.md)与[响应位移](work/gauge/shift.md) | D13、G15、D9 的精确消元 | 同一中心反项下二次响应的弱电荷修正。有限部按原选数 |
-| G17 | [四阶上界](work/gauge/envelope.md)与[任意源](work/gauge/generator.md) | G9、G12、G14 | 固定有限组 Schwartz 复源的生成函数，四次以上的剩余为电荷平方的小量 |
-| G18 | [截肢后三四点首项](work/gauge/amputation.md)与[整段交换式](work/diagonal/exchange.md) | G17、D16、G16 的参数差，整段另需 D18 | 弱耦合下四点首项在连续测试取等。对标量槽可用二阶单位球 |
+| D19 | [各固定层中心反项的热力学唯一性](work/diagonal/period.md) | D13、D17、尺度复制 | 指定零末层质量提取和锐窗，不涉及连续极限唯一性 |
+| D20 | [电荷平方尺度的校准](work/diagonal/crossover.md)及[首个有限部](work/diagonal/offset.md) | D18–D19、G16 | 移动高度联合重标和质量族，可到距离校准值常数倍电荷四次方。校准值尚未等同相变点 |
+| D21 | [小场轮廓](work/diagonal/profile.md)、[层轨道](work/diagonal/orbit.md)、[统一收缩](work/diagonal/contraction.md)和[校准复合律](work/diagonal/calibration.md) | D17–D20 | 固定共同选数与参考终点，质量校准值唯一。允许趋零的质量误差时，重标交织任意质量的聚点集，未给整份连续律唯一性 |
+| D22 | [逐站极限](work/diagonal/site.md)、[高斯标记](work/diagonal/probe.md)、[高层截断](work/diagonal/cut.md)和[磁通律唯一性](work/diagonal/unique.md) | D21、D18、D5、末层气体 | 固定所述参数、反项和周期耗尽，在有隙窗口的全格聚点唯一类别中取磁通连续极限。未知跨正则化唯一性 |
+
+## L 格点对偶
+
+| 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
+| --- | --- | --- | --- |
+| L1 | [余弦 XY 的整数面模型与中性反射空间](work/lattice/cosine.md) | S3、I1 的有限边尾界，质量另用 M1 | 精确 Bessel 权，$\partial=-d^*$，保留绕数或指定自由边界 |
+| L2 | [GG 软标量的对偶自旋表示及 Coulomb 因子](work/lattice/maxwell.md) | G1 的原格定义、Poisson 求和 | 有涡线代价的 Villain 权，未等同 L1 |
+| L3 | [裸单极的近对角障碍](work/lattice/defect.md) | L2、径向矩与移弦 | 固定 $e$，$dm=q$ 的裸定义，允许乘法定标和指定范围内的接触反项 |
+| L4 | [有活动标量的特制格点规范实现](work/lattice/soft.md) | L1、M1 | 固定非二次面权和协变角截断，额外有隙因子的旋度按 $O(\sqrt a)$ 退出。未把作用量改成 L2 |
+| L5 | [正高斯卷积面权的整数扇区](work/lattice/convolution.md) | L1、L2、弱场幂界 | 只改面权，无链角和半径截断。先热力学，含端点，裸单极与取整磁通误差指数小 |
+| L6 | [实际磁通及余项的渐近分解](work/lattice/separation.md) | L5、离散 Hodge 截断 | $g^2/a$ 有界时单流一致。趋零时已有各阶同列一致，固定正电荷时完整磁通另有余项 |
+| L7 | [整数扇区总变差与实际背景比值](work/lattice/window.md) | L5、L6 的截断法 | 卷积作用量，$ae(a)^4\to0$，无需预有多流极限或多标记估计 |
+| L8 | [多标记树界的推广](work/lattice/mark.md)、[连续余项的识别](work/lattice/residual.md) | L6、指定 GG 气体构造 | 识别依赖另证的多标记输入 (T)，不能只援引两标记声明 |
+| L9 | [两种反射和连续张量分解](work/lattice/positive.md) | L6、L7，识别为原 GG 另用 L8 | 需要相应的联合极限。分母选为同一模型的磁通小数部分时不需要 L8 |
+| L10 | [热算符为面磁通平移](work/lattice/temperature.md) | L5、L7 | 适用非均匀温度，核对同面多次插入 |
+| L11 | [压强导数识别余项](work/lattice/pressure.md)及[整体角窗与任意铁磁改动](work/lattice/spin.md) | L5、L7 | 识别依赖热力学导数和参数量词。角窗结论可越过端点作局部升温或降温 |
+| L12 | [增盒实现与原 GG 余项的整份联合律](work/lattice/box.md) | L1–L2、L5、L11 的钉角比较、临界一访幂降 | 仅在扩大的有限盒内改面权，外用原 Maxwell。无须 L8，余项用同列原模型的真空，含裸单极 |
+| L13 | [末层标记](work/lattice/terminal.md)、[弱电荷比较](work/lattice/weak.md)与[粗面差额](work/lattice/branch.md) | L5–L7、GG 末层簇展开 | 齐次卷积余项的同族识别，粗面标记在原积分中提出是新推导 |
+| L14 | [细格方差的迹](work/lattice/trace.md) | L13、L7 | 原 GG 真空与余项逐面比较到指数精度。保留同反项和同环面 |
+| L15 | [角窗独立](work/lattice/independence.md)与[齐次改权联合局部律](work/lattice/joint.md) | L11–L12、D1、D5、L13 的末层标记及 L14 的纵向投影估计 | 卷积模型取多项式窗，原 GG 真空与全格 XY 带荷读数的总变差分解，不依赖粗面差额 |
+| L16 | [长波的裸总磁通及外荷](work/lattice/infrared.md)与[移动的长短距离窗口](work/lattice/overlap.md) | L12 或 L14–L15、G2、P3，移动短距另用 D12 | 改面权，$\log R\ll 5^N\ll R$ 时同列裸流读数直接给 XY。固定原电荷而规范物理长度趋无穷 |
+| L17 | [单面局部观测与接触项](work/lattice/local.md) | L5、L15，单谐波另用 D10 | 改面权，紧链角与模长单独不承载该单极 Ward |
+| L18 | [仅用分离外荷二四点的单极障碍](work/lattice/shell.md) | G1 的高斯支配与原格反射、L2 | 原 Maxwell 固定物理电荷，正距二四点至多多项式增长。容许文中非负局部整饰和收缩荷云 |
+| L19 | [局部荷在能带中的下界与 Maxwell 带荷板](work/lattice/charge.md) | L18 的板反射，实时间另用局部荷交换子和能量界 | 正密度的尺度，区分实时间条件与规范积分估计 |
+| L20 | [异号及复端点](work/lattice/shell.md#任意符号的局部端点与-xy-磁配对)与[两尺度和可见谱](work/lattice/scale.md) | L19、S5 的磁配对、G2，整饰读联合变量时另用 D5 | 只取匹配的分离磁二、四点就要求 $e_l^2 L_l\to\infty$。另有中性局部隙时 $\limsup M_l L_l\le 2 M_{\rm vis}$。排除原 GG 固定深 Higgs 选数的任意观察长度 |
+| L21 | [物理质量与面温度的混合导数](work/lattice/mass.md) | L15、D13–D14 | 齐次卷积模型，两种参数的局部混合配分导数指数小。[格点导读](work/lattice/README.md)按比较对象索引 |
 | L22 | [细分面](work/lattice/subdivision.md)、[规则立方格](work/lattice/block.md)与[逐细面接触](work/lattice/fine.md) | L2、S3、正场边界衰减 | 二次 Maxwell 与通常软标量，前者改变胞结构，后者块周期两种系数。块面总通量和外荷接余弦 XY。逐细面光滑测试另有显式局部项 |
-| M14 | [因果分布的扩维波方程与单流谱上界](work/thermal/commutator.md) | 实时间谱锥、局域荷与能量域，如 I6–I7 | 单流时间分量阈值不超过任意可见非零荷的两倍谱底。局域性若仅沿坐标轴，另用一轴小动量 |
-| M15 | [两磁投影与分离三点的指数](work/current/threshold.md) | M14 的频谱引理、M4 的磁配对与 I13 的型 Ward | 一流两磁即给投影谱底 $2M$，$M$ 为连续可见磁质量。原流有 $2\mu$ 到 $2M$ 两个界，纯磁饱和或 $\mu=M$ 时取等 |
-| H7 | [固定荷的径向态数和大荷配分](work/shell/entropy.md) | H6、薄环外幂上界 | 同一共形子列，所述好尺度比例。荷数不超过小常数乘能量的三分之二次幂时的上下界 |
-| I17 | [正磁源 Sobolev 界](work/insertion/source-norm.md)与[混合词法向高频](work/insertion/normal.md) | I15–I16 | 单周期波形，法向消失另要无二次接触、磁单位界与等时无质量 |
-| R17 | [热磁向量和剩余总谱重](work/radial/lift.md) | R15、R16 的磁包方法 | 无须取等。起点为给定的临界维二磁初级。一般未证迁移向量自身守恒 |
-| H8 | [单个自由盒的一个流窗](work/shell/pulse.md)及[一条闭迹的尾部](work/shell/loop.md) | H1、I8 的柱曲率判据、删路 | 全尺度标准柱有界等价于所定自由窗在一枚充分大参数的指数矩有界。单圈尾仍须估计 |
-| M16 | [有限场强平面片](work/thermal/plate.md)和[原流谱底](work/thermal/edge.md) | M13–M14、T11、H1 | 只加临界标准柱曲率一致有界。沿 $Rm\to\mu<\infty$ 的每份分离流二点聚点，两种流阈值均为 $2\mu$，不要求磁极限可见 |
-| M17 | [全距离与连续剂量质量](work/thermal/rate.md)及[带权列](work/thermal/weighted.md) | M16、A2，升温表另用 T14 | 全柱条件下给原格双边界及同列剂量下的质量连续。小幂带权只传所选列的阈值与化学势零区 |
-| I18 | [从分离核恢复接触](work/insertion/identify.md) | I17、相位 Ward、聚簇 | 同一坐标架的重叠响应唯一。转角另用文中的二点幂界及分离旋转 |
-| R18 | [热标能带](work/radial/probe.md)、[磁空间的热标量](work/radial/scalar.md)及[两流响应系数](work/radial/coefficient.md) | T14、R8、R15，热态磁阈值另由 R16、M16 | 磁共形和应力见证下的单热标识别。两流处方另须临界饱和，未自动给非零系数 |
 | L23 | [自由块 Green 核与稀疏穿面流](work/lattice/neumann.md)及[齐次 Maxwell 作用](work/lattice/membrane.md) | L22、L2、S3 | 规则格、通常跳跃、齐次 Maxwell 与四次势。标量二次势分块取两值。所有固定阶单极与粗面实际磁通同列给 XY |
 | L24 | [全部细格变量的局部条件律](work/current/channel.md)及[局部读数和反射空间](work/current/equivalence.md) | L23、L1 | 允许文中增长类，分离期望和反射空间双向对应。域内乘积作一枚读数。全部读数版使用更快的细分 |
 | L25 | [局部改动块面](work/lattice/notch.md)与[统一加性质量方向](work/lattice/film.md) | L23 | 固定周期基准势、跳跃与 Maxwell。离散的大质量改动给所选温度。另有逐键温度版 |
-| D19 | [各固定层中心反项的热力学唯一性](work/diagonal/period.md) | D13、D17、尺度复制 | 指定零末层质量提取和锐窗，不涉及连续极限唯一性 |
-| D20 | [电荷平方尺度的校准](work/diagonal/crossover.md)及[首个有限部](work/diagonal/offset.md) | D18–D19、G16 | 移动高度联合重标和质量族，可到距离校准值常数倍电荷四次方。校准值尚未等同相变点 |
-| G19 | [给定模长的响应](work/gauge/conditional.md)和[运动长度四点](work/gauge/uniform.md) | G18、D18 | 局部小质量源、弱耦合与长波无相对速度条件的首项 |
-| G20 | [长波二至二十点](work/gauge/series.md) | G9、G12、D18、末层精度 | 先长波后弱电荷的树系数。六二比四四趋十，仅到所列阶 |
-| G21 | [任意逐点质量的磁通序](work/gauge/order.md) | G19 的双副本、D20、G1 | 原格方差和实矩母单调，移动尺度的夹逼以及无隙边缘的必要界。未指定窗外唯一聚点 |
-| I19 | [单个周期所有固定剂量的旋转](work/insertion/angle.md) | I15–I16、I5 的角度归纳 | 每个剂量在同一列上有界即得互离多流全旋转与强局域性。重叠另用 I18 |
-| B16 | [固定镜面荷的三角上界及总向闭迹一阶尾](work/current/loop.md)与[独立总向探针](work/bound/probe.md) | B14 的无穷总谱重分支、双定向、部分 Wick | 从 B14 去掉平方和与内闭迹矩输入。任何非零正距、无磁接触的高斯磁核均给某个比例半径的两流严格下界 |
-| B17 | [按磁盒和增长计算两流下界的比例](work/current/coverage.md) | B12–B13、B16、临界磁谱，前缀比例另用严格三半下界 | 任意长区间，损失只可能集中在磁白噪声。原点前缀的好比例严格大于四分之三。若全尺度磁非退化就有全半径严格下界 |
-| M18 | [全格所有频率的流乘子](work/thermal/symbol.md) | M16–M17、I8、B2 | 柱界下在整个温带与 $p^2/(m+\lVert p\rVert)$ 乘横投影同阶，使用格动量 |
-| T18 | [实际背景再作热扰动](work/thermal/repeat.md)、[真温度热标](work/thermal/actual.md)和[正隙段整空间微分](work/thermal/smooth.md) | T14–T16、M16–M17 | 柱与热磁尺度条件下，升温的局部响应，整空间高阶另要正缩放质量 |
-| T19 | [零散尺度热对](work/thermal/sparse.md)与[同列升温](work/thermal/sparse-flow.md) | A3、H5、T14、M17 | 只要临界柱曲率超过大门槛的下密度够小，可同取一份临界列及真实升温列，未证正剂量必给正隙 |
-| R19 | [有限初级制备](work/radial/finite.md)、[热磁见证到热流](work/radial/strict.md)与[一阶消失的刚性](work/radial/rigidity.md) | R18、T14、M16 | 一类二点的一阶热标全消失会冻结该类的热响应。可见热磁到每个有旋流的严格关系另要磁共形、应力与取等 |
-| H9 | [自由窗的复零点计数](work/shell/zero.md)与[按尺度累积的上界](work/shell/gradient.md) | H8、角 Gram 与零点势 | 全尺度柱界可换成指定流窗的方差和加权零点数。仍须控制靠近实轴的根 |
-| I20 | [无额外重叠态](work/insertion/complete.md)及[非高斯稀疏选择](work/insertion/sparse.md) | I17–I19、B1 的复返 | 一份固定波形剂量的好步和磁亏损同时有正上密度，给非高斯同列强局域及全接触 |
-| I21 | [尖峰波形](work/insertion/peak.md)、[真点插入](work/insertion/point.md)与[完整接触](work/insertion/union.md) | I15、I18–I20 的方法、S7 | 同一稀疏周期一枚剂量，允许磁白噪声。真二荷另取 W |
 | L26 | [孤立方圈](work/lattice/plaquette.md)及[裸质量的连续温度斜率](work/lattice/slope.md) | L23 | 固定周期势、齐次裸质量改变，使用格点二次项单位 |
 | L27 | [九点片](work/lattice/saddle.md)、[多片退火](work/lattice/patch.md)与[实际物理质量方向](work/lattice/physical.md) | L26、L23 | 把改变项减至 $a^2\tau\sum_i r_i^2$，有固定函数 $\beta(\tau)$ 及正斜率。仍用特定周期势，物理电荷发散，四次系数随格距改变 |
 | L28 | [弱相关平均的复参数界](work/current/analytic.md)和[真实局部质量导数](work/current/mass.md) | L27、L24 的半径方法、S3 | 归一磁通与单极响应，原格求任意固定阶紧支质量导数再取极限。含实际逆温链式项 |
-| D21 | [小场轮廓](work/diagonal/profile.md)、[层轨道](work/diagonal/orbit.md)、[统一收缩](work/diagonal/contraction.md)和[校准复合律](work/diagonal/calibration.md) | D17–D20 | 固定共同选数与参考终点，质量校准值唯一。允许趋零的质量误差时，重标交织任意质量的聚点集，未给整份连续律唯一性 |
-| G22 | [环面形状比较](work/gauge/comparison.md)及[未设隙的谱](work/gauge/spectrum.md) | G21、D4、L2 | 每个固定格距至多可数的例外质量。按文中量词取共同旋转及反射正的磁通聚点 |
-| G23 | [零质量磁通的极限](work/gauge/maxwell.md) | G22、G1 | 长波中心极限定标仅得 Maxwell 方差混合，遍历时混合退化。未必在临界流的维二单位下有界 |
-| G24 | [固定格距的 Coulomb 响应判据](work/gauge/coulomb.md) | G21、D20、L2 | 以横向方差的一致正下界为准，高质量充分条件与有隙窗分开 |
 | L29 | [标量真空的逐块减除](work/current/vacuum.md) | L27–L28 | 紧支真实质量差和任意固定阶导数。分离的纯标量累积量无须新减除，同处保留局部项 |
-| M19 | [短支撑的磁词滤波](work/current/filter.md) | M1–M2、全层低能谱锥、跨组配对 | 无须柱曲率。用发散系数选择各荷及中性两种反射型的低能真空向量，不能据此识别常规磁极限 |
 | L30 | [物理质量线上的局部反射读数和精确谱底](work/current/space.md) | L24、L27–L29、M19 | 周期二次势。给定任意 $\mu\ge0$ 同列匹配，指定增长类的连续转移子空间给荷 $q\ne0$ 的 $\lvert q\rvert\mu$ 及中性去真空的 $2\mu$ |
 | L31 | [平移对称密度作用](work/lattice/density.md)与[固定邻域的构造](work/lattice/wave.md) | L23 | 可用高次密度相互作用选出全部平移的图案，未有细格两种反射正性 |
 | L32 | [相邻两次命中的反射算符](work/lattice/order.md) | 平移与两类反射正性 | 排除标准齐次势下的特定周期图案机制，对可能的均匀对偶本身不作否定 |
-| D22 | [逐站极限](work/diagonal/site.md)、[高斯标记](work/diagonal/probe.md)、[高层截断](work/diagonal/cut.md)和[磁通律唯一性](work/diagonal/unique.md) | D21、D18、D5、末层气体 | 固定所述参数、反项和周期耗尽，在有隙窗口的全格聚点唯一类别中取磁通连续极限。未知跨正则化唯一性 |
-| G25 | [短程桥](work/gauge/bridge.md)、[占时](work/gauge/occupation.md)、[符号链](work/gauge/chain.md)和[余项幂界](work/gauge/rate.md) | G24、D9、D20 | 改善 Coulomb 响应的质量门槛至 $O((e^2/\epsilon)g^{1/120})$ 余量，上界仍发散 |
-| G26 | [联合层律](work/gauge/layer.md) | G22、G21 | 每层除可数质量外径向与紧链角局部极限唯一。充分小格点电荷另含整数面 |
-| I22 | [由正弦模激活尖峰](work/insertion/activate.md)与[静态能量和单频四阶](work/insertion/static.md) | I21、A2，静态另用 I10–I11、I16 和正隙 | 激活只用部分历史。长时间四阶密度在非零旋度条件下严格正 |
-| H10 | [径向实时间的荷试探](work/shell/local.md)与[固定荷态数的下界](work/shell/count.md) | 共形磁场条件、I10 的局部收缩方法 | $1/2<\Delta<1$。去掉 H6 的谱底上界和 H7 的态数下界所需柱条件。其它方向未由此取得 |
-| T20 | [一枚方差检验](work/thermal/test.md)与[两块压强的热单位](work/thermal/dose.md) | M18、T14–T16 | 只加柱和热尺度界时质量函数仍紧，无须磁尺度。[温变导读](work/thermal/README.md)区分各档条件 |
-| M20 | [两端接线的有限阶检验](work/mass/certificate.md) | M13、T14 的热表 | 单一有间隔的几何可给正隙充分条件。按全部几何使判据充要，未检验所需严格不等式 |
-| R20 | [各剂量的严格热响应](work/radial/monotonicity.md) | R19、T18 | 分磁与流两类，各须任一温变见证。任意有限剂量段上有相应严格下界 |
+| L33 | [物理质量与细步平移不变](work/lattice/homogeneous.md) | L27、L31 | 固定邻域的光滑密度作用，同一真实二次项平移。仍有特选图案，L32 的两类细步反射正性不可兼具 |
+
+## P 两侧比较
+
+| 编号 | 结果与推导 | 直接依赖 | 条件或范围 |
+| --- | --- | --- | --- |
+| P1 | [全尺度匹配的必要条件](work/match/scale.md) | S5、G1。质量部分用 G2 或 G4 | 互离完整四点匹配强制 $e^2 L\to\infty$ 及 $ML=O(1)$。固定深 Higgs 窗不相容，未排除临界红外对偶 |
+| P2 | [排除分离独立增量，中心化字符的反射态非零](work/match/noise.md) | S5 的镜像几何、S3 | 任一有分离磁见证且真空特征极限在零连续的列，无需流矩。字符匹配也要求 $ML=O(1)$ |
+| P3 | [无序 XY 横向系数](work/gauge/susceptibility.md)与[共同的长波涨落](work/gauge/infrared.md) | S3、M1、S5、G2、G4、G6 | 长度各取 $L=\lambda\Xi$，共同放大 $\sqrt\lambda$，得白噪声旋度。未放大同趋零 |
+| P4 | [四阶响应的低频阶数](work/gauge/quartic.md) | P3 的聚簇、G8、D3、XY 双副本与局部环 | 固定参数，区分非零四阶累积量与低频首个非零阶 |
+| P5 | [单一方差与分离流二点的无限总谱重](work/match/pair.md) | B2 的逐温度转移、B4、S5 的磁见证 | 只须一个非梯度窗实际方差有界。在正下密度短尺度累积质量至少线性。分离二点匹配已要求 $e^2L\to\infty,ML=O(1)$ |
+| P6 | [一对平坦镜像与分离二点的计数](work/match/flat.md) | B4、P5 的磁计数及单键传递、联合谱锥 | 只检验一对沿平面接触且各阶平坦的窗有界，无需方差界。另用严格分离窗的匹配得到 P5 的长度限制 |
+| P7 | [抵消差的正下界和有限 Taylor 系数的长度无关检验](work/match/moment.md) | B4、B10、P5、G4 | 有磁见证则两倍率差有正下极限。实际有隙且四次动量系数有界时，仅比较有限个高阶系数即可排除任意给定 $e^2/M$ 上限 |
 
 ## 交接
 
-单流配对、互离多流、含接触的扭转导数与磁局域算符分开记录。把 M1 的等号带过格距极限还须保住阈值附近的谱权。规范侧的比较须使用单位电荷联络，并区分固定耦合连续极限与后续红外极限。
+单流配对、互离多流、含接触的扭转导数与磁局域算符分开记录。M16 给出把 M1 的等号带过格距极限的一项充分条件。规范侧的比较须使用单位电荷联络，区分固定耦合的连续极限与后续红外极限。L27、L30、L33 的格点作用与 D22 的参数族有不同的质量、耦合和正则化。

@@ -1,0 +1,64 @@
+# 三维 XY 与单位电荷标量 QED₃ 的粒子–涡旋对偶
+
+**研究推导，待复核。** [已证输入及固定版本](../input/README.md)与[依赖图](../RESULT.md)分列。以下只选能独立使用的结论，各处条件随原命题保留。
+
+**标准齐次模型的完整对偶仍然开放。** 目前，余弦 XY 已有非平凡单流和一批尺度上的严格两流下界。局域算符、多流和连续阈值有各自的充分条件。规范侧，固定深 Higgs 窗口的尺度与所求匹配不相容。允许专设周期标量质量时，可以在同一份 Maxwell 格点模型内实现临界与无序侧的一族对应。
+
+## 使用同一个电荷单位
+
+自旋取三维零场最近邻余弦模型的自由耗尽，临界记号 $\beta_c=\beta_\chi$ 只指自由磁化率端点。格距 $1/R$，$X_R=\sum_{x\in[-R,R]^3}\langle s_0\cdot s_x\rangle_{\beta_\chi}$，临界磁窗用 $(R^3 X_R)^{-1/2}$ 乘格点和。正向键 $e=(x,y)$ 取 $j_e=\beta\sin(\theta_y-\theta_x)$，流窗系数为沿键的线积分。
+
+以 $\partial$ 表净流出，$z_x=e^{i\theta_x}$，$q$ 为外荷表。按 [Bessel 展开](../work/lattice/cosine.md)把背景角 $A$ 加入正向角差。用 $[q;\cdot]$ 表权 $\prod_e I_{N_e}(\beta)$、约束 $\partial N=q$、除以零荷配分的积分。由[全阶扭转公式](../work/current/start.md#扭转响应与角流的区别)，
+$$
+ [q;N_e]=i\langle z^q j_e\rangle,\qquad
+ [0;N_eN_f]=\mathbf1_{e=f}\,\beta\langle\cos(\theta_y-\theta_x)\rangle
+                          -\langle j_e j_f\rangle .
+$$
+角流在互离的 $p$ 个槽要乘 $i^p$。槽重叠时应对背景角求导，保留所有同键块。文中若取 $d^*N=q$，其中 $d^*$ 为终点减起点的伴随，则同时将荷标号反向。
+
+规范侧取 $(0,1,2)$ 正定向，时间为 $2$。单位电荷联络 $b$ 的实面场 $F=db+2\pi m$ 给 $X=*F/(2\pi)$，分量依次为 $(F_{12},-F_{02},F_{01})/(2\pi)$。外单极令 $dm=q$，故 $\partial X=q$。Goldstein–Guevara 的[动能归一](../work/gauge/source.md)用 $J=(e/2\pi)*F_{\rm kin}$。每一格距先送体积，随后去格距。最后才可另取长波极限。
+
+## 临界流能做到哪一步
+
+* **单次 Ward**　[S2](../work/current/start.md) 直接在已有非高斯磁列再抽。可任意重叠的磁窗上有单位荷 Ward，分离两窗给非零性。[S6](../work/current/port.md) 另给任意固定外荷表的逐面控制。单次配对尚未定义流的反射范数。
+* **无附加假设的分离下界**　取 $N(l)=-\langle j_0(0)j_0(le_0)\rangle$、$U(l)=\langle j_1(0)j_1(le_0)\rangle$。[B17](../work/current/coverage.md) 给某个 $c>0$，使满足
+    $$
+             \inf_{2^j\le l\le2^{j+1}}
+                       l^4\min\{N(l),U(l)\}\ge c
+    $$
+    的二进步 $j$ 在原点前缀中下密度严格大于 $3/4$。这一比例使用[临界磁轴值的严格三半幂下界](../../ising-to-o-n/work/xy-cft/axis/strict.md)。证明分别以[触面双访](../work/bound/visit.md)和[高斯磁场上的总向探针](../work/bound/probe.md)处理非高斯复返点及高斯点。若 $\limsup X_{\lfloor R/2\rfloor}/X_R<1$，下界覆盖全部充分大距离。仍须排除只见磁白噪声的长区间。
+* **多流和局域实现**　一个充分条件是临界[标准柱曲率](../../ising-to-o-n/work/os/vector/twist.md#把三维环带压到一个标准柱体) $\sup_R\mathcal T_R<\infty$。取 $[-R,R]\times[-4R,4R]^2$，自由侧壁，两端面施强度 $\beta_\chi$ 的同向场。$\mathcal T_R$ 是两端横向自旋的跨面相关和乘 $\beta_\chi^2$。[I8](../work/insertion/period.md) 也可改检周期绕数为零的概率或一个横向正弦模。由[全阶响应](../work/insertion/limit.md)、[共同重构](../work/insertion/reconstruction.md)及[局部酉旋转](../work/insertion/strong.md)可得非零局域流。[压到磁空间](../work/insertion/projection.md)保留单次插入，保全部有序多流另看反射范数是否取等。只沿稀疏列也有[单剂量波形判据](../work/insertion/peak.md)。
+* **共形磁场的荷谱**　若单条磁子列已共形且 $1/2<\Delta<1$，无需标准柱条件就有[荷谱底](../work/shell/local.md) $L_q\le C|q|^{3/2}$ 及[固定荷态数](../work/shell/count.md) $\log N_q(E)\ge cE^{2/3}$，后者取 $E$ 充分大且 $|q|\le cE^{2/3}$。再加一个[可比周期的波形增压界](../work/shell/packet.md)可得 $L_q\asymp |q|^{3/2}$。识别维二局域初级的额外假设见[径向推导](../work/radial/README.md)。
+
+## 质量取极限的三种次序
+
+| 读数 | 结论 | 所需条件 |
+| --- | --- | --- |
+| 原格，先令距离趋于无穷 | [M1](../work/mass/threshold.md) 两种角流的指数率均为磁质量 $m(\beta)$ 的两倍，[M2](../work/mass/inversion.md) 给无序侧唯一逆温 | $0<\beta\le\beta_\chi$ 固定 |
+| 原流，先取 $R m(\beta_R)\to\mu<\infty$ | [M16](../work/thermal/edge.md) 两种分离流的每个极限谱底均为 $2\mu$。[M17](../work/thermal/rate.md) 还给全距离双边界 | 临界标准柱曲率一致有界，$\beta_R\in[\beta_\chi/2,\beta_\chi]$。未要求极限磁场可见 |
+| 极限磁空间中的一流两磁 | [M15](../work/current/threshold.md) 从分离三点读出投影谱底 $2M_{\rm vis}$ | 有非零磁二点、谱锥、型局域性和单位荷交换子。$M_{\rm vis}$ 是单磁场在极限中可见的谱底，可能高于 $\mu$ |
+
+后两行使用[因果交换子的谱界](../work/thermal/commutator.md)。M16 另在原格用[带荷平面片](../work/thermal/plate.md)保住阈值附近的谱权。[M19](../work/current/filter.md) 允许发散系数的短支撑读数时，可无柱条件选出各荷的低能向量。这类序列能看见的阈值未必由固定磁窗取得。
+
+**从 Ising 迁来的温度形变。** [T19](../work/thermal/sparse-flow.md) 只假设临界柱曲率超过大门槛的下密度足够小。由磁增长纪录、单键热预测和积分热对选出一条共同列及单位 $T_R$。每个有限 $t\ge0$ 取 $\beta_R(t)=\beta_\chi-t/T_R$，临界磁单位不变，保留非高斯磁场、非零局部流、接触和连续不减的 $\mathfrak m(t)=\lim Rm(\beta_R(t))$。两流谱底为 $2\mathfrak m(t)$。尚缺真实临界柱条件，也未证有有限 $t$ 使 $\mathfrak m(t)>0$。逆质量选温可以预设 $\mu$，不能据此推断热剂量有限。各档条件见[温度形变](../work/thermal/README.md)和[磁质量](../work/mass/README.md)。
+
+## 标准规范模型的窗口
+
+[原 Maxwell 积分的精确变换](../work/lattice/maxwell.md)给带涡线权的 Villain 角模型。固定半径也会留下涡线代价。[规范侧导读](../work/gauge/README.md)列明深 Higgs 构造中两套量词。[D22](../work/diagonal/unique.md) 在指定周期耗尽、反项校准、格距序列及有隙窗口内给连续磁通律唯一性的推导。它使用新增的逐层估计，超出已形式化声明。
+
+**匹配的必要条件。** 在观察长度 $L_l$ 下，设带单位荷的局部单极可按所述端点整饰，支持缩为一点，匹配同一 XY 列的分离二、四点，并有正距磁见证。由 [L20](../work/lattice/scale.md)，
+$$
+         e_l^2L_l\longrightarrow\infty,\qquad
+                   \limsup_l M_lL_l\le 2 M_{\rm vis}.
+$$
+第二项假设相应中性局部反射空间有隙下界 $M_l$。只比较真空流时，[完整四流](../work/match/scale.md)及[附条件的分离两流](../work/match/pair.md)有独立的尺度检验。固定深 Higgs 选数给不出所需尺度分离。这保留了向临界调质量后再取红外极限的可能。长波二阶归一后仍可比较[有隙 XY 四阶旋度系数](../work/insertion/susceptibility.md)和[深 Higgs 的系数](../work/gauge/coefficient.md)，尚无两者相等的论证。
+
+## 可实现的格点对应
+
+[L27](../work/lattice/physical.md) 使用规则立方格、一份单位电荷软标量、标准跳跃和全格统一的 Maxwell 与四次系数。**二次势有特选的周期结构。** 细格距 $a=1/(kR)$，$k$ 随 $R$ 双指数增长。只改变作用量中的 $a^2\tau\sum_x|\varphi_x|^2$，在固定紧段 $-T\le\tau\le0$ 同列得到 $\beta(0)=\beta_\chi$、$\beta'(\tau)>0$。中央平均且去自能的单极对应 $z$，穿过粗面的实磁通总和对应 $N$，保留固定阶混合读数、荷重合和逐配置散度。
+
+* [L28](../work/current/mass.md) 和 [L29](../work/current/vacuum.md) 先在原格求真实局部质量导数，再比较 XY 温度响应。纯真空另有显式块内与表面减除。
+* [L30](../work/current/space.md) 在给定增长类中比较双向分离局部读数和反射内积。可为每个 $\mu\ge0$ 选一条真实质量列，连续时间子空间的荷 $q\ne0$ 谱底为 $|q|\mu$，去真空中性谱底为 $2\mu$。这里使用可随格距变动的局部函数与反射空间超积。
+* [L33](../work/lattice/homogeneous.md) 用固定邻域的光滑密度相互作用允许每个细步的平移，保留质量方向和指定磁通、单极读数。[L32](../work/lattice/order.md) 说明这种局部周期分层与两类细步反射正性不能兼得。
+
+这组比较沿着物理电荷发散、物理四次系数趋零的特选正则化。下一步要在齐次单点势和标准耦合下找到可比较的调温列，同时控制真实细面磁通的局部项、单极定标及极限次序。各替代作用能保留的读数见[格点构造](../work/lattice/README.md)。
