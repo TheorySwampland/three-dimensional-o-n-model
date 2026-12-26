@@ -941,6 +941,7 @@
 | G254 | [带统一涨落界的邻近实源](work/wallfield/bias.md)与[截出有限反射阵列的壁费用](work/wallfield/cut.md) | G241、L84、L2、G108、G50、D23、L74、D24、U68–U69、D47、L93 | 齐次 GG 质量实紧段内任一单侧，$R\in d\mathbb N$，单位胞实光滑窗距壁有固定余量，$C_R(2v)$ 和 $\lVert v\rVert_2$ 一致有界。对任一 $\xi>0$，二幂 $D\ge R^{2+\xi}$ 时，无限镜阵与 $D^3$ 有限阵的每胞对数矩差随 $R\to\infty$ 一致趋零。未消去所需的 $R^2$ 尺度 |
 | G255 | [热磁响应的全长度轮廓](work/convex/heatlength.md) | G247、G58、G67–G68 | 同 G247，窗改为 $h_L(x)=L^{-3/2}h(x/L)$，按 $x/r$ 读空间位置。两磁槽的归一热响应与布朗回路轮廓 $\mathcal R_{s,L/r}\,ds$ 的联合总变差距离趋零，对所有 $L>0$ 和 $L^2$ 紧集一致，每段质量内固定 $L$。复磁源及其对数质量导数同样适用，取相应半份轮廓 |
 | G256 | [同批质量中改选长度的频率判据](work/critical/tangent.md) | G228、G250、G217、G219、G227、G229、G238、G248–G249 | 两长度共同上界，$s_L\to0,L^ps_L\ge a>0$。若一份聚点 $\omega$ 的纯核已是 G250 所用 XY 共形核，且有该处的识别输入，则 $p=\Delta$。$\inf_{u>0}F_\omega(u)/u=1/(32B_J)$ 等价于伸缩闭包中有单位磁点与全部流联合匹配的极限。可在同批质量改选观察长度实现，任意固定位置另用原点核旋转及紧性。未证这样的起始聚点存在 |
+| G257 | [正时间单收缩与全体局部制备](work/dopant/column.md) | P38 的共同磁向量、H59 | 互离中性纯单位点核匹配。每盒若单收缩真空像在一固定正时间可由前有限磁词一致逼近，且带缓冲内外两处正测量的乘积读数趋零时联合读数一致趋零，则 $\sum_i B_i^*B_i\le1$、真空输出总能量一致有界的可数局部表，全部真空像的磁词投影余量平方和一致趋零，不限荷和标签数。未证两项检验 |
 
 ## D 反项与连续极限
 
@@ -1056,6 +1057,7 @@
 | D108 | [移动小盒的面守卫与硬边值](work/diagonal/pivot.md) | L134、L2、L127、G44、L80 | 同 D107 的尺度次序，物理质量平方增量在半径 $10Rr$ 内为零、盒外任意非负。L134 的紧支跳跃角有 $\limsup\lvert\log H_\nu(A)+\mathcal D(A)\rvert\le CR^{-1/2}$。同一增量、切口、相合附势及相同极限点表时两份余项差趋零，允许任意相对合并速度和反号消去 |
 | D109 | [涡线角、热场和整数物质流同列极限](work/diagonal/triple.md) | D107–D108、L126、L135、L45、G76、D106、D11、L127、D102、G27、G59、G58 | 同 D107，任意正方偶周期热力学聚点。$1\le\lvert d\rvert\le8$ 的涡线角测试场与热场、物质流的联合律及全部固定阶混合矩由同一加权 Poisson 回路和共同均匀角给出。涡线角完整扣除 Maxwell 因子，未及任意离散点列的相对误差 |
 | D110 | [最细热表的一次条件均值修正](work/diagonal/feedback.md)及[跳跃角的热权守卫](work/diagonal/grain.md) | D108、D23、G34、L72、L134、L80、L73、L125、G58 | 原 GG 零增量的无移除积分，最细实站表模至多一，修正后一步条件均值扣确定常数的残差至多 $C a_jg_j^4\ell_j^C\lVert X\rVert_\infty^2$。用于 D108 的 $h<N$，实际增量 $\nu+r^{-2}p$，两表非负，内表有界且与外表留固定重标间隙。跳跃角和零角两份带热权终点守卫质量均为 $1+o(1)$，这里只比较深内区 |
+| D111 | [正站势与带钉行列式的混合差](work/diagonal/column.md) | D110、L72、L134 | 同 D110，$h<N$，$P=P_h\asymp\ell_h^B$，最细非负站势有界、固定重标支撑。带钉行列式两角对数差在加势前后相差至多 $C(1+\log P)^C/P$。终点真空角可用共同小代表且 $\lVert Z\rVert_\infty\le C\ell_h^2$ 时，局部热权等于粗核差的实二次型一半加一致 $o(1)$ |
 
 ## L 格点对偶
 
@@ -1246,6 +1248,7 @@
 | L183 | [中点探针分离纵横留数](work/lattice/midpoint.md) | L182、L171、L176 | 同 L182 的有序真空，$b,c$ 为任意非零平台荷。间距 $s$ 的中性 $b$ 点对居中后，二阶球谐差除以 $ca_c$ 与 $c$ 无关，再除以 $s$ 趋于 $-ba_b^2(\lambda-1/(c_e^2w))/5$。零阶球谐 $l_{c,b}(s)$ 则趋于 $2a_b\Gamma(\mathcal L_c,\mathcal L_b)$，均先送探测距离再送 $s$ |
 | L184 | [正链角展开](work/uniform/mark.md)、[未动边的指定配对](work/uniform/pairing.md)、[奇根双路](work/uniform/route.md)及[逐分量求和](work/uniform/chain.md) | L149、L2、L168、L41、L148、XY 有标号删路比较 | 普通软标量立方格，$g=2\pi\sqrt c$、$c_0\le c<c_\chi$、站势 $\lambda(r^2-v^2)^2$，$v,\lambda v^2$ 充分大。定支撑、由固定次整数多项式控制的两份局部反号奇读数，按 $e^{2\alpha d_t}$ 加权的二点绝对值至多 $C\sum_{j\ge0}(C'\Phi_c(\alpha)/v^2)^j$，$0\le\alpha<M(c)$，偶周期充分大。两路不共标签配对，允许几何相交 |
 | L185 | [冻结无序区的真实磁通谱底](work/uniform/gap.md)与[局部反号奇空间](work/uniform/odd.md) | L184、L149、M98、L148、L154、L9、L147、L163、L54 | 同 L184，任一正方偶周期聚点，$v^2\ge C\Phi_c(\alpha)$ 则真实单面磁通二点至多 $C e^{-2\alpha\lvert x-y\rvert_\infty}$。$m=\min(1,M(c))$、$v\ge C/m$ 时，全部有界局部反号奇磁通函数合并谱底满足 $2M-C'/(mv^2)\le\Delta_X^-\le2M_{1,v}\le2M$。未证单一线性面总能达到该底 |
+| L186 | [原 Maxwell 的角乘子与真实流板](work/uniform/dual.md) | I47、B78、L2、L9、G59、L54、L39、L19、XY 面对角谱锥与解析图 | 普通齐次软标量格，$0<c=g^2/(4\pi^2)\le c_1$、逐层 $\lambda>0$，二次项任意。角侧 $Y$ 与真实磁通 $X$ 在异边的二点反号，同边另有 $c$ 接触。法向一步插入 $B$ 和切向乘子 $C$ 有 $\lVert B\rVert\lesssim\sqrt c\lVert\chi\rVert_2$、$\lVert CT\rVert\lesssim\sqrt c\lVert D_\perp\chi\rVert_2$ 和 $TB-BT=TCT$，允许转移有零空间。低能谱锥常数一另用面对角反射 |
 
 ## P 两侧比较
 
