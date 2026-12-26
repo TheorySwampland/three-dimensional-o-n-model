@@ -220,6 +220,7 @@
 | B184 | [逐块实场](work/rootwave/expense.md)给有序区化学势和定荷能量扣除二次项后 $N\ge3$ 的对数指数三，XY 余项为 $O_\epsilon(t^{13/4-\epsilon})$ | B170，B182，B183 |
 | B185 | [首次返回](work/inequality/return.md)逐步扣除骨架之前的访问，$\beta_*/N$ 在 $N=3,4,5,6,\ge7,\ge10$ 分别严格超过 $.2151,.2159,.2164,.2169,.2173,.2180$。附[整数证书](work/inequality/return.py) | A17，A18，A21，B44 |
 | B186 | [短出口](work/inequality/exit.md)使 B185 的可和侧指数界同时适用任意删点的诱导子图。附[出口计数](work/inequality/exit.py) | B185 |
+| B187 | [已访点次数与十六步禁圈](work/response/pair.md)给三分量 $\beta_*>0.651$，从十一分量起 $\beta_*/N>0.2196$，自由长方体亦有一致指数衰减。附[有理界](work/response/pair.py)和[整数检验](work/response/pair.cpp) | A17，B185 |
 
 ## 改动模型和条件记录
 
@@ -392,6 +393,11 @@
 | F93 | [三分量单轴的极小振幅](work/doubling/cavity.md)在两个温区给超过整份温度增益的逐点损失和熵下界。附[删直边计算](work/doubling/cavity.cpp) | A19，A21 |
 | F94 | [余维一投影](work/response/flat.md)在任意有限分量零磁化发散点附近都不能逐点增加。$N\le7$ 或充分大时覆盖 $\beta_*\le b<b'$ 且 $m_*(b')=0$，大分量允许秩至少 $N/4$。附[自由管计算](work/response/tube.py) | A1，A18–A20，B185，F93 |
 | F95 | [三分量支撑扩张](work/resample/vacancy.md)可把新孔移到旧图中的叶点或孤点，任意多项式窗口的错误可压到任意幂，整表的标签次序仍失败 | B72，F51 |
+| F96 | [指定 XY 配对路](work/doubling/burden.md)上的正交磁化有指数矩估计 | E1，F75 |
+| F97 | [重抽符号桥](work/doubling/passage.md)任一长子段的平均正交磁化一致小，容许看表后选端点及小温差 | F60，F63，F72，F96 |
+| F98 | [长方柱反例](work/doubling/throat.md)在实际三维 Ising 柱上把场磁化与两条到场路的概率分开 | A19，B5 |
+| F99 | [虚角反射与远相位](work/doubling/phase.md)给 $g_2(0.6453)>0.599$，将 F93 的单轴障碍延至所有 $\beta_*\le b<b'$ 且 $m_*(b')=0$。附[有理数证书](work/doubling/phase.py) | A1，A19，B185，F93 |
+| F100 | [独立叶点筛选](work/resample/filter.md)在三分量允许两侧反向调节小比例温差，低振幅上可以同时比较，若有两个无磁化温度则整表仍有体积代价 | F51，F82，F95 |
 
 ## 普通自由盒定心
 
