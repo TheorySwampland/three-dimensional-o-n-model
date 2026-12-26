@@ -2,7 +2,7 @@
 
 [证明路线](route.md)分开说明全格距选择和给定唯一性后的共形证明。[结果与依赖清单](result.md)按上游结论、推导入口和外加条件排列。
 
-近期入口为[全尺度增长](result.md#全尺度增长与原格正场压强)、[平面几何和量子空间](result.md#保护切分全尺度几何费用及平面物理空间)、[白报告的后验尾](result.md#后验尾局部改值和等时单腿)及[单磁热损失和局部时间片](result.md#热损失光面最低扭率与局部时间片)。
+近期入口为[全尺度增长](result.md#全尺度增长与原格正场压强)、[平面几何和量子空间](result.md#保护切分全尺度几何费用及平面物理空间)、[多孔标签与条带率](result.md#从多孔标签到两种条带率相同)、[白报告的后验尾](result.md#后验尾局部改值和等时单腿)及[单磁热损失和局部时间片](result.md#热损失光面最低扭率与局部时间片)。
 
 固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**全格距唯一性、无条件共形和无条件应力构造仍待证明。**
 
@@ -21,7 +21,7 @@ $$
 
 ## 从原格比较接两项目标
 
-**全列选择。** [上半壳振幅](guard/amplitude.md)与[带保护的四项切分](guard/strip.md)在每个固定方向恢复完整条带率。[方环开缝](guard/ring.md)及[局部费用求和](selection/bootstrap.md)给各档几何费用和方环闭口信息的一致上盖，[扣周长圆盘熵](secant/exponential.md)有指数矩。原来的两处链式方向问题见[结果清单](result.md)。仍需比较物理和磁读数的条带率，取得局部时间窗内的有号下界和[平静时的取等检验](fixed/quarter.md)，再处理同场势差及[局部访问](isolation/passage.md)。
+**全列选择。** [上半壳振幅](guard/amplitude.md)与[带保护的四项切分](guard/strip.md)在每个固定方向恢复完整条带率。[方环开缝](guard/ring.md)及[局部费用求和](selection/bootstrap.md)给各档几何费用和方环闭口信息的一致上盖，[扣周长圆盘熵](secant/exponential.md)有指数矩。原来的两处链式方向问题见[结果清单](result.md)。[多孔对称](comparison/symmetry.md)和[斜矩形开缝](comparison/tilted.md)使每个聚点上的原格条带率一致趋于该场的磁率，覆盖全部方向。[任意长窗](selection/near.md)已有平均下界。仍需取得固定局部时间窗内的有号下界和[平静时的取等检验](fixed/quarter.md)，再处理同场势差及[局部访问](isolation/passage.md)。
 
 **从 W 推共形。** 在光面上令 $P_u$ 为平移，$\mathcal R$ 为反向曲率。给出 $\mathcal R\ge(\Delta-1/2)P_u$ 可沿[正振子](copy/harmonic.md)推共形。给出 $\mathcal R\le P_u$ 也可由[单向等距半群](weakform/onto.md)和[横向切分](copy/row.md)推共形，压强输入已有[原格推导](cofinal/bound.md)。单一输入可用[短时的模共轭比](modulus/short.md)。在[完整齐次白报告](sampling/continuum.md)上，也可检验后验协方差前四特征值和的时间积分，在一列中间尺度证明一次严格超过一的上尾指数。尚未取得这些比较。另一条路线用[整面生成元](membrane/generator.md)，[二阶及更高阶的端点差](membrane/triple.md)为 $o(s)$，[一阶差除以间距后的极限](membrane/crossing.md)只依赖中面上的乘积。还未证明这一极限消失或生成元为零。
 

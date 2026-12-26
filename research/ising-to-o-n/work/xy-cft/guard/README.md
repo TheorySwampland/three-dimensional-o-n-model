@@ -9,3 +9,7 @@
 | G3 | [有限尖端](cone.md)，用 G1、G2 的经典分离 | 到远端距离至少为 $c$ 倍的最近尖端距离加最小间隙时，费用至多 $C_{c,k}[1+\log(L/d)]$ |
 | G4 | [固定方向的完整条带](strip.md)，用 G2–3、[Ising II 四项切分](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Entropy/Partition/Sum.lean#L59)、[条带率有限](../modular/mean.md) | $i_\nu(w)\le C/w$，$\lvert R i_\nu(zR)-D^{-2}J_\nu(DR,D^2R,zR)\rvert\le C_z/D$。在[物理空间](../armmotion/physical.md)识别轴向率，仍未等同于磁空间的率 |
 | G5 | [方环闭口](ring.md)，用 G2、[开缝恒等式](../entropy/slit.md) | $N(a)\le C(1+a/s)+4G(a/16,2s)$。若用[直边薄口](../armmotion/window.md)的费用 $L$，则 $N(a)\lesssim\sqrt{1+L(\log(a/16))}$。G4 不依赖这项 |
+| G6 | [信息密度矩](tail.md)，用 G1、[X411](../twoleg/ramp.md) | 任意平面预读后，固定正隙真角的信息密度有一致高于一阶矩。测出其余真角后 $S_M(X)\lesssim I(X:Y\mid M)^{1-1/p}$ |
+| G7 | [任意位置的细缝](translate.md)，用 G2、[X411](../twoleg/ramp.md)、[稀疏漏面](../separated/aperture.md)，接续[稀疏双孔](../cofinal/slit.md) | 任意平面预读时小点费用有幂次。给定域内余面，固定有限多线段的细缝同正距域外的经典信息趋零，允许相交 |
+| G8 | [测过一片面角后的折线细管](line.md)，用 G6–7、[X418](../aperture/germ.md)、[线段芽](../../ising-ii/tube.md)、[匹配白报告](../pressure/matched.md) | 当预读区边界和线段只有有限交点，测出区内除细缝外的真角后，缝同任意正距远端的平均量子互信息趋零 |
+| G9 | [旋转矩形与固定网格](slit.md)，用 G8、[开缝恒等式](../entropy/slit.md)、[逐尺度直边费用](../selection/bootstrap.md) | 全角和格胞平移平均后，给定矩形内余部的量子条件互信息 $\langle I(W:G\mid F\setminus W)\rangle\to0$。固定端点的混合熵差在同一平均下可开缝，不用格距平均 |

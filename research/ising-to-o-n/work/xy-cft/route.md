@@ -12,7 +12,9 @@ flowchart TD
     L --> H
     H --> D["周期压强与平面角势"]
     D --> DG["固定方向条带率、方环和每档费用"]
-    DG -. "物理与磁率、局部负部" .-> E["可用于选择的斜率下界"]
+    DG --> SP["多孔标签与框内对称"]
+    SP --> ID["所有倾角的条带率由磁聚点决定"]
+    ID -. "固定时间窗的下界" .-> E["可用于选择的斜率下界"]
     E -. "平静时的轴窗上界" .-> F["严格单调量与不动场的共形性"]
     F -. "同场端点与局部访问" .-> G["全列选择的全部输入"]
     B --> G
@@ -63,7 +65,7 @@ flowchart TD
 
 ## 平面路线上的取等
 
-[快速缩角](selection/disk.md)允许沿格距选择开角，弧长趋于无穷而弧高小于一格。[圆盘余项的一致上界](cofinal/bound.md)已经具备。[全部前缀](selection/bootstrap.md#每个前缀上的平均平衡)有割线的有号平均控制，局部时间窗内的负部仍未排除。从[两条八段路径](fixed/pulse.md)到[固定横宽的长词](armmotion/growth.md)，目标是把平静时的熵预算换成同一轴窗的两种上界。
+[快速缩角](selection/disk.md)允许沿格距选择开角，弧长趋于无穷而弧高小于一格。[圆盘余项的一致上界](cofinal/bound.md)已经具备。[全部前缀](selection/bootstrap.md#每个前缀上的平均平衡)有割线的有号平均控制，[任意长时间窗](selection/near.md)也有平均下界。固定局部时间窗内的负部仍未排除。从[两条八段路径](fixed/pulse.md)到[固定横宽的长词](armmotion/growth.md)，目标是把平静时的熵预算换成同一轴窗的两种上界。
 
 * 对整段平静集中的每个非白场，验[一次空间角读数](fixed/axis.md#只读时间轴的试验)的单侧下极限。由此得到沿伸缩严格增加的量，例外只有纯白和无接触的幂二点。
 * 对无接触幂二点的场，在 $1<2\Delta<3$ 时还验[同一向量的全词上界](fixed/word.md#结论)。这给出场律伸缩和分离矩共形。下端 $2\Delta=1$ 已由调和性处理。
@@ -74,7 +76,7 @@ flowchart TD
 
 [上半壳的振幅](guard/amplitude.md)把真角预读后的纯态熵交给条件互信息。由此得到[矩形和圆盘的分离](guard/square.md)。[固定方向的完整条带](guard/strip.md)使用 Ising 的带保护切分，恢复固定矩形比较。另由[方环开缝](guard/ring.md)及[每档局部费用](selection/bootstrap.md)，有 $N(a)=O(1)$。[扣周长圆盘熵](secant/exponential.md)满足对数时间的指数矩和逐点对数下界。[异侧长斜翼](selection/band.md)另证所需薄带小量。
 
-在轴向，完整条带已经读到[物理空间的率](armmotion/physical.md)。物理与磁率的差是[单侧压缩的相对熵率](armmotion/residual.md)。在任意聚点上，[小开盒真空循环](cofinal/open.md)及[共同漏片](screening/third.md)使[两孔条件积](armmotion/product.md)表示整个物理空间。磁投影为两份标签相同的指标。若能把该投影实现为[保持局部代数的共同平均](comparison/orbit.md)，重复读数只须共同选择一个编号，便可消去两率之差。此表示和从轴向到一般方向的传递仍开。
+在轴向，完整条带已经读到[物理空间的率](armmotion/physical.md)。物理与磁率的差是[单侧压缩的相对熵率](armmotion/residual.md)。在任意聚点上，[小开盒真空循环](cofinal/open.md)及[共同漏片](screening/third.md)使[两孔条件积](armmotion/product.md)表示整个物理空间。磁投影为两份标签相同的指标。[四孔的可数阿贝尔群](armmotion/four.md)给框内特征标。[取定远处读数](comparison/symmetry.md)得到保持每个局部代数的紧交换群，[重复读数](comparison/orbit.md)只须共同选择一个编号，从而消去两率之差。再用[旋转矩形的轴网开缝](guard/slit.md)和[切开一侧的传递](comparison/tilted.md)，可在任意磁聚点实现列上将原格所有方向的条带缺额换成这份磁场的率。
 
 ## 两个无需再建的终点
 

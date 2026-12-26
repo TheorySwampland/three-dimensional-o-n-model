@@ -47,3 +47,5 @@ $$
 [扣周长圆盘熵的指数矩](exponential.md)把[逐档几何费用](../selection/bootstrap.md)和[单阶梯尾部](../selection/torque.md)用于短边比较。沿 $t=\log R$ 有 $D_*(e^t)\ge-C\log(2+t)$，任何固定宽度窗内 $|D_*|$ 的上确界、$\int Y$ 和固定角双肩力在前缀均值下均有统一正指数矩。
 
 [局部输运](local.md)先用[固定级数的角矩区间移位](exponential.md#从一侧的区间移到另一侧)控制等半径的全角表。由[径向多边形](../action/polygon.md)和[静角变分](../modular/angle.md)在一只固定角上吸收单位臂余项，再换回[任意臂长割线](../modular/secant.md)，得到每一只物理时间窗一致的删角代价。这里不需未截角的直臂总量 $Y$ 在每只窗内有一致上界。
+
+[两端有光滑余量的薄带](rim.md)只用[双侧折线截断](../selection/straight.md#一段折线的双侧截断)和逐档几何费用。中央可以是任意有界 Borel 图，两边为斜率受控且导数 Lipschitz 的图时，厚度 $hR$ 的测试带对整个框外的条件互信息至多 $C\sqrt h$。更一般地两端只需导数满足 Dini 条件。
