@@ -2,8 +2,18 @@
 
 三维零场自由 XY，$\beta_\chi$。以下均为研究推导，待复核。**尚缺在临界点的交换上界，未证明无条件共形。**
 
+## 实际格点
+
+* [同一批非高斯纪录](record.md)在正下对数密度上同时给出四阶亏损与 $X_l/X_R\lesssim(l/R)^{1+\eta}$ 对全部 $l\le R$，故原格单层磁迹可随体场收敛到同一份非高斯双向复返极限。关键是[同号短偶极](dipole.md)保留坏点与一访的联合费用，[自选小集](adaptive.md)可删去首越长段所需的单臂历史。
+* [末尺度二荷费用](charge.md)给出全阶 Wick 误差 $O_k(R^3 B_\rho(R)^2)$。[荷比幂降](slope.md)在同一批非高斯纪录上给出全部过去的平滑荷比幂界。要提高普通历史到三半以上，还须处理二荷和快于对数而慢于任意正幂的情形。
+* [整面高斯重叠](vertical.md)和[加噪条件期望](noise.md)适用于一般球面自旋，给出一步真实时间的上界。[单层三次复原](plane.md)在 XY 原格把真实一步均方变化压低一个对数因子，同时保留宏观磁窗。
+
+## 条件共形
+
 * [真格角帽](lattice.md)可从非高斯复返子列开始。平面反射精确消去曲率差的零阶，用一张有限磁矩表的迹范数同时检验尺度与共形。没有球面预测的辅助表。
 * [固定层短步](growth.md)用[复幂与短时损失](power.md)把时间网格 $1/k$ 的离散变分送至同步辅助路径。[网格零点](threshold.md)和[小片解析性](holomorphic.md)将增长许可提高到 $o(\sqrt{\min(N,k^{2-2\Delta})})$，$N$ 为远隔副本数。
 * [临界有界版本](fusion.md)允许 $O(k^{1-\Delta})$，要求 $N/k^{2-2\Delta}\to\infty$ 且常数在各给定小盘内对任意固定窗表一致。用到[真实热损失首项](loss.md)、[大幅读数的顺序测量](rare.md)和[零梯度磁恢复](../locality/recovery.md)。三个版本都无需真球环 Markov 分隔。
+* [对数增益](logarithm.md)允许 $O(k^{1-\Delta}(\log k)^\beta)$、$\beta<1/2$，取 $N\ge k^{2-2\Delta}\log k$，要求各盘内所有有限窗表共用一列。使用[奇读数支配](sign.md)、[对数平均的真实损失](rate.md)与[同时恢复变分](joint.md)。
+* 另给真场奇层统一余隙时，[正幂增益](improvement.md)允许 $O(k^{1-\Delta+\epsilon/4})$，$N\ge k^{2-2\Delta+\epsilon}$，某个 $\epsilon>0$。依次用[带缝格片](grid.md)、[真实法向递归](hierarchy.md)与[有界高次词的变形](order.md)。
 * [一步预测的有界差商](blowup.md)经[时间积分与正插入](tensor.md)推出共形。改用[球外预测](../prediction.md)无需真球环 Markov。[例外方向](exception.md)和[一份双层观测](spectator.md)允许另加 Hilbert–Schmidt 范数 $o(h^{-1})$ 的误差。[固定磁词的压缩](compression.md)只测有效方向。
 * [一步总变差](step.md)及[角频带](angular.md)保留真球环 Markov 版本。其有限层非零信号只用尺度律、分离解析性及跨组配对。
