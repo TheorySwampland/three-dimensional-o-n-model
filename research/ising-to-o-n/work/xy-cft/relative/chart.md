@@ -4,7 +4,7 @@
 
 * 要构造解析紧更新，只在基准律的一种固定细边界上估计后验累积量。要使它表示实际条件概率，另需零阶的实测相容性，可以按真实律平均。
 * 对真实轨道，入口只需一份足够近的强规格。保持在强邻域内由 R6 的弱收缩和更新紧性得到。
-* 同一规格可能有多个相。只为辨认等式场，可用实后验在扩大盒上的可求和误差。还要在形式参数上辨认时，另给一个紧性判据。
+* 同一规格可能有多个相。只为辨认等式场，可用实后验在扩大盒上的可求和误差，或改用[细盒压力的相消](pressure.md)。还要在形式参数上辨认时，另给一个紧性判据。
 * 最后单独列出线性分类和互易的缺口。后验估计不会自动给出标记在共形变换下的传递。
 
 这对应 Ising II 的[逐层坐标](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Lattice/Report/Radial/State.lean)、[实际更新](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/PolymerActual.lean)和[后验唯一性](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/Posterior.lean)。这里的有限盒测试均指下面给出的实概率模型。

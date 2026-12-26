@@ -598,3 +598,18 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X217 | [两磁窗的 Casimir 余弦传播](pairball/wave.md)使平移端点泛函在一段非零时间上保持常值 | [原格平移检验](energy/casimir.md)、X7 的热隙 | W、H、分离四点共形。有效时段受两磁窗的可移动范围限制 |
 | X218 | [平面最低权分解](pairsector/plane.md)把带迹应力与两磁腿的混合三点写成[双变量指数和](pairsector/endpoint.md)。一枚单侧极限归一化后仅取零或一，取一恰为 C | X97 的单盒条件、[带迹应力](separated/sensor-ward.md)、[四点升级](mirror/scalar.md)、[外幂](stress/volume.md) | W、H、(P) 及分离四点共形。不使用高阶反演。未排除零值 |
 | X219 | [平面 Gram](pairball/plane.md)给混合系数的二进块上界。[实线段条件](pairsector/segment.md)与[一枚平移通量](pairball/flux.md)给原函数的 $q\,t\log(t)/(2\pi)$ 项 | X218、[刚性通量](separated/sensor-ward.md) | 同 X218。两文的原函数相差一个总负号。未将对数系数传到单侧极限 |
+
+## 单尺度的平面比较和实际访问
+
+这一组不预设 W。仅在所列估计中使用压强及其提供的有限代数逼近。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X220 | [交替凸凹条带](cofinal/strip.md)按弧长支付直条带熵率。[相切盘](cofinal/board.md)将圆盘扣周长余项上盖为本盘与同排分离圆盘的互信息 | X8、[平面熵率](modular/trapezoid.md)、[两张稀疏网格](../ising-ii/area.md) | 原格转动、平移平均。无需压强均值 |
+| X221 | [一次加倍](cofinal/trace.md)及[单一周期尺度](cofinal/scale.md)使无界多边长上零绕数概率的一致正下界足以给 X180 的圆盘共终上界 | X220、[周期绕数](../ising-ii/winding.md)、[热隙坐标](action/direct.md) | 还缺该概率下界或一列有界压强余项 |
+| X222 | [同向相切](secant/join.md)和[单边截角](secant/line.md)给[尺度和角的联合极限](secant/delay.md)。令 $u,v$ 分别为长度和角倒数的归一对数，则零角部分由 $u+v\le1$ 的质量经 $(u,v)\mapsto(u+v,v)$ 给出 | X150、X179、[角力](modular/force.md) | 前缀均值在所选末端有界。按极限前的时刻切分。未证零角部分消失 |
+| X223 | [接触代数上的有限输出](fixed/matrix.md)给链式公式及四模上盖。[一侧预算](fixed/transfer.md)把有限臂试验接到同一份熵差 | X153、X181–182、[带权压强下的逼近](equality/phase.md) | 接触代数需沿实现列的带权压强或局部有限矩阵逼近。传递另需局部弱取等及正确的试验下界 |
+| X224 | [半面薄口](armmotion/window.md)给厚宽比乘局部费用的条件信息上界。[固定横宽的长词](armmotion/growth.md)足以消去 X181 的八段差 | X181、X223、[凹凸角](secant/corner.md) | 原格薄口按方向和格胞平均。连续应用及长词还需弱定位、局部费用、续臂单调与实际切口条件 |
+| X225 | [有源半群](fixed/source.md)给磁场的能量带算子界。[虚源补偿](fixed/contact.md)在任意方差单位聚点上给 $\lvert E e^{i\Phi(f)}\rvert\le e^{-c_0\|f\|_2^2/2}$ 及有序矩阵收缩 | G1、X182 的反射空间、[接触分解](../os/field.md) | 能量带界用分离二点的远端可积性。虚源界无需此条件，$c_0$ 为二点接触质量。未断言可分出独立白噪声 |
+| X226 | [一次访问内的端点](selection/endpoint.md#只比较一次访问内的端点)只须比较整段留在邻域中的两时刻。[细盒压强相消](relative/pressure.md)给同规格辨认的实方向检验 | X184–185、[完美集访问](isolation/passage.md) | 仍要局部访问条件。压强法的平均一阶版要求更新导数没有体积本征值 |
+| X227 | [高斯格胞的增益与终点](relative/gaussian.md)给另一种实际尺度步。用远壳和铁磁增边，连续同规格可辨认两份等式场 | X130、[格胞精确求和](isolation/adaptive.md)、[接线损失](stress/hole.md) | 终点需 H 或两条实现列上的小接线趋零及根条件的连续版本。仍缺实际强坐标、单位圆谱分类与互易 |
