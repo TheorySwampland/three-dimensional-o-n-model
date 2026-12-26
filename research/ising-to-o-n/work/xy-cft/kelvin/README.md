@@ -104,3 +104,4 @@
 * [低阶时间到命中](budget-hit.md)用[双弱端低阶矩](../wire/low.md)、[子盒上占据](../wire/pair.md)与[远删保护](../fractal/protect.md)。W、H 下，若最大细盒时间的均值在一访单位下优于 $K^{1-\tau}$，$\tau=3-D_2$，则[命中到时间](../fractal/diagonal.md)的倍率可取常数。一个充分条件是把双弱端低阶矩推至某个 $p<1/\tau$，尚未达到。
 * [一枚时间标记两臂的共同命中](twin.md)用[换端的前段权比较](../report/route.md)、[小接线](../smoothing/pin.md)、[单点同时访问](../../switch/visit/bridge.md)及两层球面递推。H 下命中半径比 $\rho$ 的同一盒付 $\rho^{4\gamma}$，$\gamma>1/2$。保留三处端点共同的正四荷硬响应，亦可分成标记的二荷与双弱端联合的二荷。W 下标记可用 $b_d$。
 * [同一对臂在多座分离小盒的共同命中](constellation.md)用[单盒换时间](twin.md)、[普通桥多座访问](../report/route.md)、保序重排返回段与嵌套环带。H 下每座有半径比的 $4\lambda$ 次，$1/2<\lambda<\gamma$，所有盒只付一份联合外端响应。W 下接[命中到硬端](../wire/hard.md)，$k$ 个分离带中每带都共同访问至少 $c K$ 座宽度 $1/K$ 的小盒，按一枚真时间标记计的代价至多相对一访的 $C_k\Lambda^3 K^{-k(4\lambda-2)}$。
+* [两条实际横路的共同命中](field-cut.md)把[多座目标](constellation.md)接到[共同自由点停下](../pressure/ghost.md)。两个内端都是全场时只付两外端联合硬响应，一枚改普通点时用 W 再得一荷因子 $a_s$，允许该点在场支撑内。
