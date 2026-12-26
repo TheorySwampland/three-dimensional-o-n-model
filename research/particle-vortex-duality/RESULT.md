@@ -125,6 +125,14 @@
 | L13 | [末层标记](work/lattice/terminal.md)、[弱电荷比较](work/lattice/weak.md)与[粗面差额](work/lattice/branch.md) | L5–L7、GG 末层簇展开 | 齐次卷积余项的同族识别，粗面标记在原积分中提出是新推导 |
 | L14 | [细格方差的迹](work/lattice/trace.md) | L13、L7 | 原 GG 真空与余项逐面比较到指数精度。保留同反项和同环面 |
 | L15 | [角窗独立](work/lattice/independence.md)与[齐次改权联合局部律](work/lattice/joint.md) | L11–L12、D1、D5、L13 的末层标记及 L14 的纵向投影估计 | 卷积模型取多项式窗，原 GG 真空与全格 XY 带荷读数的总变差分解，不依赖粗面差额 |
+| S6 | [高斯中点折叠与任意荷逐面绝对界](work/current/port.md) | S3、L1、单份流双定向 | 任意中性整数荷，保留原荷词归一。固定格距整面流精确。任意给定缩放点表的条件平均净流有非零 Ward 聚点，要求宏观电荷不全相消 |
+| S7 | [任意流窗与一荷、真二荷的最近距离上界](work/current/charged.md) | I5 或 A2 的板估计、真二荷最近点界 | 磁点可重合，允许重叠流窗。一次流的符号配对只需 S6 |
+| S8 | [真二荷的联合 Ward 与点裂](work/current/double.md) | S6、真二荷全格距极限，多流另用 S7、I5 或 A2 | W 下分离荷二的单次流可再抽。多流按原磁流列唯一接续。$D_2=3/2$ 时分离单位与白噪声单位不同 |
+| S9 | [交叉异色矩形的严格正性](work/current/crossing.md) | 纯磁全旋转、谱锥、二荷两端强点裂 | W 足够，无须流矩或共形。结论为某些瘦长矩形，未给指定形状全体 |
+| H3 | [单平面记录与反推柱曲率](work/shell/plane.md) | H2 的镜像方法、S5 的相位拼缝 | 需一小块锁角后的平面相对密度四阶控制。H2 的单键结论也已加强到真律二阶预测 |
+| I14 | [孤立尺度的投影取等](work/insertion/saturation.md) | I13 | 一次正时间范数相等即保留全部互离多流 |
+| I15 | [三线与带源指数矩](work/insertion/interpolation.md)、[等温线](work/insertion/pressure.md)和[自由波形压强](work/insertion/wave.md) | I12–I14 的构造、S3、层转移与镜像复制 | 稀疏尺度 $m^3\Gamma_m(s_0)$ 有界即可得含接触的指数矩和纯磁强局域流，仍需同列磁输入。此判据未证 |
+| B11 | [三点联合解析图](work/bound/chart.md)与[磁管集中](work/bound/tube.md) | B4、B6、B7、P6 | 前者需对数控制，后者只用分离流衰减和磁见证 |
 
 ## 交接
 
