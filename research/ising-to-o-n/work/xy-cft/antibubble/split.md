@@ -10,7 +10,7 @@ $$
  \boxed{\qquad B(x,y)\asymp m b_r,\qquad
                 H(x,y)\asymp U/d_r .\qquad}                         \tag{1}
 $$
-常数与场、$r,s$ 及 $U/(m^2d_s)$ 无关。尤其两式都不需假设正场达到自然强度。下界中的 $U$ 是实际磁矩，此处未得 $U\gtrsim m^2d_s$。
+常数与场、$r,s$ 及 $U/(m^2d_s)$ 无关。尤其两式都不需假设正场达到自然强度。下界中的 $U$ 是实际磁矩，按[整层定标](../arm/calibrate.md#一张平移不变层)与 $m^2 d_{s(m)}$ 同阶，其中 $s(m)=\max\{l:m\le\epsilon_0 a_l\}\ge s$。
 
 ## 先保留实际同点值
 
@@ -21,12 +21,12 @@ $$
 $$
 首步撤场后用[分离三点下界](../../embedding/association/harmonic-bridge.md#结论)。$H$ 的上界来自[裂腿的局部比较 (4)](../amplitude/split.md#一个局部比较)，整层时同样可用，见[同一尺度输入 (2)](../pressure/net.md#同一尺度的输入)。有界距离的各向比较均可用[局部换位](../../embedding/energy.md#有界电荷的局部换位)。
 
-令 $\rho=U/m^2\lesssim d_s$，这里用[弱磁化层的同点界](../amplitude/planar.md)。[外场净荷 (1)](../pressure/net.md)在这里有加强。若局部表 $P$ 含 $j$ 个普通中心和 $n$ 个二荷中心，互距在 $[c r,r]$，净荷 $a\ge1$，则
+用实际磁化选尺度 $s(m)$，于是
 $$
-         C(P-a\star)\lesssim_{j,n,c}
-            (m/a_r)^a(\rho/d_r)^{a-1}a_r^j b_r^n.                 \tag{2}
+               U\asymp m^2 d_{s(m)},\qquad \rho=U/m^2\asymp d_{s(m)}.
+                                                                    \tag{2}
 $$
-事实上该证明中消去负二荷时只用局部中性矩，不必修改。到[共同负源](../pressure/net.md#在同号比较中同时使用全部负腿)处取 $\eta=\rho/d_r$，它有统一上界。只含两枚 $\star$ 的二点系数在同点恰为 $\rho/2$，异点至多 $C\eta$，后者刚由局部比较得到。含局部负腿的项在权 $\eta$ 之前，同点至多 $C d_r$、异点至多常数，故改权后分别至多 $C\rho,C\eta$。单点系数至少一。按该文的树逐枚加入，原处的 $d_s$ 可全部换成 $\rho$，得到 (2)。
+故[外场净荷 (1)](../pressure/net.md)及[小目标占据](../pressure/visit.md)中的参数 $s$ 取为 $s(m)$ 时，可将该处的 $U_*=m^2 d_{s(m)}$ 换成实际 $U$，所有 $r\le s$ 均可用。
 
 ## 一枚代表点检出整块损失
 
