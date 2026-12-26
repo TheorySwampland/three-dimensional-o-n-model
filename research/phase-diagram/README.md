@@ -7,9 +7,9 @@
 
 ## 磁化率与有序
 
-**临界零场二荷与真实邻温。** [两枚外腿](work/fieldpower/outer.md)和[场与温度的应用](work/fieldpower/thermal.md)给全分量的磁化下界改进因子及二至四分量真实磁化率倒数的连续模。因子只用 $\beta_*$ 的二荷比。[真实倒数界](work/pressure/envelope.md)把该因子在磁化下界中的次数提到一。$N\ge3$ 时还可用[任意盒连续模](work/pressure/modulus.md)，所需观测尺度由真实磁化定标。若该比可任意小，$M(h)/h^{5/11}$ 趋于无穷。保留原表时，[留盒步数](work/percolation/envelope.md)及[轴向质量](work/percolation/time.md)另给全分量的弱侧界。
+**临界零场二荷与真实邻温。** [两枚外腿](work/fieldpower/outer.md)和[场与温度的应用](work/fieldpower/thermal.md)给全分量的磁化下界改进因子及二至四分量真实磁化率倒数的连续模。因子只用 $\beta_*$ 的二荷比。[真实倒数界](work/pressure/envelope.md)把该因子在磁化下界中的次数提到一。$N\ge3$ 时还可用[任意盒连续模](work/pressure/modulus.md)，所需观测尺度由真实磁化定标。若该比可任意小，$M(h)/h^{5/11}$ 趋于无穷。若仅在一列场上同阶，[邻温零场盒和](work/fieldpower/single.md)在全部 $N\ge3$ 也至多损失四次对数。保留原表时，[留盒步数](work/percolation/envelope.md)及[轴向质量](work/percolation/time.md)另给全分量的弱侧界。
 
-**真实短键。** 以中心层和[两臂的稀疏记录](work/response/predict.md)预测零场自旋，在每个倍距段统一控制熵误差。若阈值分离，在离 $\beta_*$ 至多 $C h^{2/33}$ 的右侧有[所有这些规则共同的大响应](work/response/partition.md)。
+**真实短键。** [同增压检验](work/response/contour.md)给阈值差和有限有序右端下的有号温度积分下界，可只用有限零场条带做预测。 以中心层和[两臂的稀疏记录](work/response/predict.md)预测零场自旋，在每个倍距段统一控制熵误差。若阈值分离，在离 $\beta_*$ 至多 $C h^{2/33}$ 的右侧有[所有这些规则共同的大响应](work/response/partition.md)。
 
 **冻结符号的严格平层有序。** 在每个有序点及所有固定有限 $N\ge2$，[任意非横向投影](work/percolation/incline.md)的冻结符号图都可同时扣去固定振幅和逆温余量，仍在有限厚平层内有无穷簇。二、三分量的[平层半厚与两项余量](work/percolation/width.md)有定量界。实际记录仍由原有序点抽取。[纵轴平层](work/percolation/order.md)与[方向不变性](work/percolation/tube.md)还使完全横向记录在左邻域的退火指数质量为零，尽管典型记录上的质量严格为正。
 

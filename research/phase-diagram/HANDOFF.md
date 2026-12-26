@@ -29,6 +29,8 @@ $$
 
 [邻温真实同号响应](work/fieldpower/thermal.md)在所有分量数由临界二荷比控制。关键是[两次插入同一枚鬼点](work/fieldpower/outer.md)再按平移换到弱腿的一访。二至四分量还可接入真实温度的倒数比较。全分量有[真实倒数的 $11/6$ 次幂界](work/pressure/envelope.md)。$N\ge3$ 的[邻温传递](work/fieldpower/reach.md)和[可变观测盒](work/pressure/modulus.md)能直接读临界二荷及普通盒平均。高分量的一次温差界目前仍用[固定原表的弱侧](work/percolation/envelope.md)，另有[指数质量](work/percolation/time.md)。下一步宜保留一访的符号，把热导数的近场响应和远场漂移分开。
 
+新入口是[同一增压的预测积分](work/response/contour.md)。只须对同一组有限条带函数控制加权期望差，不必先消除最近邻负部。阈值差需要压低式 (1)，有序集的有限右端需要压低式 (4)，两者采用的半径不同。
+
 [两臂预测 (2)](work/response/partition.md)已将阈值差的检验缩到 $\beta_*$ 右侧 $O(h^{2/33})$，可在各尺度选择任意有利的稀疏读点次序。余项用完整时间臂的相对熵控制。试在一组相隔 $c r^{3/8}$ 的点上估计零场条件预测随真实有场输入的变化。若用[反向读取](work/response/predict.md#只需求有限零场条带的规则)，则只须计算有限条带。
 
 真实变温在 $N\ge3$ 还可看[删一处全部行 (3)](work/dilation/minor.md)。两份样本用相同矩阵读数，一阶有收缩，仍须比较两份分布。[不交自避路的联合权 (1)](work/dilation/avoid.md)给另一条精确温导数公式，应对真实格路求和，逐对比较有树形反例。[独立抽圈](work/dilation/retain.md)已把两方向所需的损失写成完全避开骨架的圈总长。[避开二点阵](work/dilation/schur.md)半正定，但要在实际格上估计它与原阵的差，一般图的[正方向数界](work/dilation/spectrum.md)有反例。固定原表时，[非横向冻结符号](work/percolation/incline.md)在有序点的严格左邻域仍有平层渗流，[任意单轴的退火指数质量](work/percolation/order.md)在那里恒为零。活动平面仍只有[弱侧的任意幂上界](work/percolation/slant.md)。尚缺把原表换成新温度下实际抽到的表。
@@ -39,7 +41,7 @@ $$
 
 全分量可从[正权公式 (2)、(4)](work/doubling/calibrate.md)接续。记录在场下取样时，冻结响应非负，另有几乎完整的过点项。仍需对同一记录上的零场读数给出单侧漂移界。[仅改变冻结核](work/doubling/tilt.md)已给零磁化时的双向熵二次界，估计中用的[高阶矩匹配](work/doubling/screen.md)会消去单次过点项，不能直接代入 (4)。化学势另有[绕圈积分条件](work/threshold/winding.md)和[两根估计](work/threshold/pencil.md)，三至十分量要控制正交钉点差。另可在[一荷贯通路](work/threshold/cylinder.md)的温导中控制绕开根部分，过点部分已有严格正余量。
 
-若要改进全分量磁化下幂，在 $9/8$ 等号列上可先读[大角响应点截断](work/fieldpower/cut.md)。直接流中可去掉这些点，分部后的热项仍可集中在那里，(4) 的末项须另控。[两端同时活跃](work/fieldpower/scale.md)已强制 $5/11$ 幂同阶时有一批压强尺度位移保留不消失的二荷、三荷比。对任意 $N\ge3$ 另有[局部场窗](work/fieldpower/window.md)和[零场真迹下界](work/fieldpower/origin.md)。若在 $\beta_*$ 假设全部小场上 $M(h)=h^{5/11+o(1)}$，则[这些条件必须同时出现](work/fieldpower/record.md)。单列齐次场的撤场仍只到三、四分量。可在同窗两条角桥上压低[公共占用](work/fieldpower/overlap.md)，或用[两枚标记](work/fieldpower/marked.md)在更高分量分开正交补的权。
+若要改进全分量磁化下幂，在 $9/8$ 等号列上可先读[大角响应点截断](work/fieldpower/cut.md)。直接流中可去掉这些点，分部后的热项仍可集中在那里，(4) 的末项须另控。[两端同时活跃](work/fieldpower/scale.md)已强制 $5/11$ 幂同阶时有一批压强尺度位移保留不消失的二荷、三荷比。对任意 $N\ge3$ 另有[局部场窗](work/fieldpower/window.md)和[零场真迹下界](work/fieldpower/origin.md)。若在 $\beta_*$ 假设全部小场上 $M(h)=h^{5/11+o(1)}$，则[这些条件必须同时出现](work/fieldpower/record.md)。只有一列齐次场同阶时，[零场普通盒和](work/fieldpower/single.md)现已传至全部 $N\ge3$，至多损四次对数。二、三荷的同阶撤场仍只到三、四分量。可在同窗两条角桥上压低[公共占用](work/fieldpower/overlap.md)，或用[两枚标记](work/fieldpower/marked.md)在更高分量分开正交补的权。
 
 最新的[双窗矩阵 (1)](work/doubling/twin.md#结论)对全分量控制改键导数。[逐项导数 (1)](work/doubling/inverse.md)含三份二点的平方根。早先少计一个平方根，已经撤回全分量一次倒数 Lipschitz 推论。[正场逐边式 (1)](work/doubling/ward.md#结论)在 $N\ge3$ 给出真实改键导数与纵横响应的联合界。可保留真实的同号亏损，尝试在空间平均后确定两端窗响应的符号，避免先以两份二点乘积估计。
 
