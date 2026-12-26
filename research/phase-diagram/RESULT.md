@@ -101,6 +101,8 @@
 | B72 | [条件符号喷洒](work/resample/spray.md)在 $N=2,3$ 给集合连通率的磁窗微分下界，固定原记录 | B45 |
 | B73 | [最低格频分布](work/rootwave/motion.md)在 $m=0$ 的有序归一尺度上任意移动有界区间概率趋零，可扣除逐层旋转不变预测 | B16，B53 |
 | B74 | [固定序号根比](work/rootwave/pair.md)在有序紧区间全部大偶宽上消掉二次项，以三次项读出 $\rho^{-3}$ 和真实温导 | B31，B42，B49，B51，B52，B54 |
+| B75 | [稀疏荷源](work/response/thinning.md)在随机启用整层时将总凹度控制到均匀实场的凹度与同段内纵横差之和 | A5，B15，B62 |
+| B76 | [异号分层](work/response/opposite.md)在 $m=0$ 的发散点，若 $a=R^3g(1/R)\le1/2$，则 $G(8Le_1)\lesssim R^{-3}C(R)a^{17/13}\sqrt{\log R}$，$L=\lceil40R\log R\rceil$。全尺度化学势下幂可取任意大于 $64/17$ | A9，B60，B63，B75 |
 
 ## 改动模型和条件记录
 
