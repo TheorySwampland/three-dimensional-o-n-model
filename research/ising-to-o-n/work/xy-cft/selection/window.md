@@ -43,15 +43,15 @@ $$
 
 * $X(s_i+\cdot)\to X_*$ 局部一致，$Y(s_i+\cdot)\,dt$ 局部弱收敛到 $X_*\,dt$。[短臂和小角](../secant/limit.md#与完整条带率取等)中的极限测度在 $\{\theta=0\}\cup\{w=0\}$ 上为零。因而对任一紧支连续试验，先取格距再令 $v$ 或 $\epsilon$ 趋零，$F_v$、$Y^{\rm ret}_\epsilon$ 和 $X$ 读出同一极限。对指数核可保留有限前缀截断，用 $B_i$ 的尾界。
 * 取[任意固定试验](transport.md#读数)和几何开角 $\epsilon_l=\epsilon_* 2^{-l}$。可以取一列 $l\to\infty$，在这一列上对每个固定 $D<\infty$，
-  $$
-  \begin{split}
-    &\lim_{l\to\infty}\limsup_i\int_{-D}^D
-       ( A+W+Z)(s_i+u,\epsilon_l)\,du=0,\\
-    &\lim_{l\to\infty}\limsup_i\sup_{|u|\le D}
-         |M(s_i+u,\epsilon_l)-M(s_i,\epsilon_l)|=0 .               \tag{2}
-  \end{split}
-  $$
-  对任一支于 $[-D,D]$ 的有界时间概率密度 $\psi$，第二行还可把被比较的前一项按 $\psi$ 平均，并同时换成[实角读数](endpoint.md) $\mathcal R(s_i+u,\epsilon_l)$。对应的 $\mathcal W$ 平均也消失。
+    $$
+    \begin{split}
+      &\lim_{l\to\infty}\limsup_i\int_{-D}^D
+         ( A+W+Z)(s_i+u,\epsilon_l)\,du=0,\\
+      &\lim_{l\to\infty}\limsup_i\sup_{|u|\le D}
+           |M(s_i+u,\epsilon_l)-M(s_i,\epsilon_l)|=0 .               \tag{2}
+    \end{split}
+    $$
+    对任一支于 $[-D,D]$ 的有界时间概率密度 $\psi$，第二行还可把被比较的前一项按 $\psi$ 平均，并同时换成[实角读数](endpoint.md) $\mathcal R(s_i+u,\epsilon_l)$。对应的 $\mathcal W$ 平均也消失。
 * 可另选 $l_i,D_i\to\infty$，上述短窗结论沿对角列成立，可以同时要求 $e^{s_i-D_i}\epsilon_{l_i}\to\infty$。若需中心的 $A,W,Z$ 和 $|\partial_t M|$ 也趋零，可将时间窗的核换为在 $[-1,1]$ 内再卷积一次固定有界概率密度，读数直接在原来的 $s_i$ 上取。
 
 说明选取的细节。先将[有限窗口经验表](../modular/selection.md#真实磁场取列)加上[短臂测度](../secant/limit.md#两个零点)在各段的坐标及 $|d_i|\,dt$。每个固定段落的总质量在平移经验律中紧，前者由 $Q$，后者由 $\int|d_i|=o(T_i)$。沿经验极限几乎每张表，后者在每一段恒为零。指数核卷积在局部一致收敛，因 $B_i$ 控制所有平移测度的尾部。于是 $K*(Y_*-X_*\,dt)=0$，用 $1-\rho^{-2}\partial_t^2$ 即得总量平衡。又对固定有界正时间段和任意连续角截断 $0\le g\le1$，经验期望的上极限至多为 $C\int g\,d\mu$。这是对二进中心求和，每点只覆盖有界次。先截断总质量再取极限，所以即使代价在少数时刻集中，此上界仍成立。令 $g\downarrow\mathbf1_{\{0\}}$，由 $j_0=0$，经验表中几乎处处没有零角质量。再用[两个零点的对应](../secant/limit.md#两个零点)得到第一项。零角的全局质量消失用于这个推论的单向上界，此处未将期望的极限和局部弱极限直接等同。

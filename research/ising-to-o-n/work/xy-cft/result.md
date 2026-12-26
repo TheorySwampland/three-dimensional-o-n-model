@@ -517,3 +517,18 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X176 | [单点高斯空间上的漂移](modulus/dilation.md)只伸缩横坐标。[正半径上的强极限](modulus/sum.md)使各标签的伸缩谱相加。零径有正质量分量时，$\mathfrak B/2$ 必有覆盖实轴的绝对连续谱 | X171、X174 的高斯场、[倒置振子](modular/oscillator.md) | 漂移用 W。后两项还需[算子核心条件](modulus/sum.md#附加的算子条件)，未假定整个理论都由高斯场生成 |
 | X177 | [远置的楔算子](modulus/spectator.md)把正半径紧段上保持质量形式，提升为与质量全局强交换 | X171、[横向聚簇](modular/fiber.md)、[质量的有限传播](modular/pencil.md) | W，限于该文规定的保真空及光面变量的楔自同构 |
 | X178 | [两个充分条件](modulus/criterion.md)分别推出全阶共形。其一为 $\mathfrak B$ 在 Hilbert 范数中有界，其二为 $\mathfrak B,\mathfrak C$ 有满足共同域约定的强交换自伴实现 | X175–177 | W。无需压强界、正场检验或谱隙。两项均未从 W 得到 |
+
+## 平静轨道上的一枚轴窗
+
+这组不以 W 为前提。「平静」按角势在越来越长的访问段上的条件定义。轴窗的角上界、端点及访问假设都是尚待验证的选择输入。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X179 | [相切圆帽的替换](secant/cap.md)与[单臂作功](secant/work.md)给[双肩公式](selection/work.md)。条带缺额 $x-y=n_*+p_*$，$2\alpha=p_*+j_0$。平衡使方环闭口和双肩力的平均增长率都为零 | X150、[轮廓变分](modular/fillet.md)、[局部费用](selection/polygon.md) | 局部式为原格。平均取压强前缀均值有界的长前缀。零角质量 $j_0$ 仍须消除 |
+| X180 | [快速缩角](selection/disk.md)使实角势及随动斜率都可改用圆盘余项，弧长仍按幂增长。在固定臂长割线下界及圆盘共终上界下可取平静段，消去短臂损失 | X126–129 的选择、X153、[半圆盘](modular/trapezoid.md) | 缩角估计不要求压强均值。另需圆盘的同场端点比较，不能套用固定实角的结果 |
+| X181 | [直臂熵的凹极限](fixed/pulse.md)满足 Ising 的有限直臂律。可将脉冲增长改成两条八段路径的单边比较 | X153、[Ising 直臂](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Entropy/SweepArm.lean) | 同一移动半径抽取，饱和还需运动臂、反向替换的局部性及八段符号 |
+| X182 | [任意聚点的整向量](fixed/entire.md)给 Gevrey 阶 $1<\sigma<2$ 下的 $n$ 点词界 $C^n(n!)^\theta$，$\sigma/2<\theta<1$。磁酉与伴随可在原格局域强实现 | G1、X7 的热隙估计、[词的重构](../os/time.md) | 方差单位下任意聚点，允许二点混合接触，不必已有两端严格幂 |
+| X183 | [单轴窗读数](fixed/axis.md)给全部聚点上的连续有界量，角上界下沿伸缩严格增加，例外只有纯白及无接触纯幂二点。[全词的同一窗](fixed/word.md)在 $1\le2\Delta<3$ 给纯幂场的共形性 | X182、[轴谱](modular/axis.md)、[单窗正差](modular/one.md)、[类时相位](modular/phase.md) | 前者只需一次空间 (2) 的单侧极限，后者在 $1<2\Delta<3$ 要求全词 (1) 的 $O(a^{-1/2})$ 余量。两项均未由平静推出 |
+| X184 | [两次排除下降](fixed/order.md)只在真正伸缩不动场上要求同场端点和局部访问。结合 X183 得 W 和全阶共形的条件路线 | X129、X152、X183、G2、[完美集访问](isolation/passage.md) | 要求整段平静集上的两项轴窗输入及该文的势函数、端点和访问条件。允许非复返过渡 |
+| X185 | [一只镜像盒的奇分量](relative/step.md#一枚奇分量就足够)可给实际尺度步。[基准实后验](relative/chart.md)把解析紧更新限于一张边界的累积量，实际访问只在入口要求强规格 | X130、X154、[Ising 实际更新](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/PolymerActual.lean) | 保留共同谱隙、零阶相容性等条件。辨认同规格终点可另给反向后验误差。未证原格后验估计、单位圆谱分类及驻定互易 |
+| X186 | [预定格点起点](current/outer-point.md)仍有正体积比例的终点给余图行反转。[厚壳弱报告](current/outer-signal.md)在每个紧内点上严格胜过任意漏一只盒外球的线性预测 | X155、[有噪预测](../continuity/noisy-path.md)、[预测的 Ward 式](../continuity/predict-ward.md) | X155 的高斯备选列且磁谱非单质量，报告强度 $A/R$ 中 $A$ 充分大。尚未排除这些列 |

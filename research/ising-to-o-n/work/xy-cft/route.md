@@ -7,7 +7,7 @@ flowchart TD
     A["固定自由态与探针单位"] --> B["非高斯子列与紧轨道"]
     A --> D["原格平面角势估计"]
     D -. "完整条带的下界与压强" .-> E["可用于选择的斜率下界"]
-    E -. "取等识别" .-> F["极限场在有界尺度偏移下稳定"]
+    E -. "平静时的轴窗上界" .-> F["严格单调量与不动场的共形性"]
     F -. "同场端点与局部访问" .-> G["全列选择的全部输入"]
     B --> G
     G --> W["W"]
@@ -26,6 +26,7 @@ flowchart TD
     R --> C
     J --> T["格距、单位与共形目标全部满足"]
     C --> T
+    G --> C
 ~~~
 
 图的下半部始终保留 W。上半部要在尚有多个聚点时工作。特别是向上半部借用分隔结论时，须沿同一份候选场的实现列重新给出所需尺度和误差。若证明了每个候选场都共形，还需控制从一个候选场到另一个候选场的访问。
@@ -37,6 +38,15 @@ flowchart TD
 | 从一份伸缩场到共形核 | [条件共形](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)使用伸缩子列和分离矩表示。[局部替换](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/ObservationBoundReduction.lean#L26)后，移心消去相似运动，再对镜奇余项求和 | [分区单色](gradient/color.md)可只用 W 给出求和端。逐个有号背景的二点比较有[反例](../ising-ii/background.md)。[真角分隔](transmission/ramp.md)只给已读完整保护带下的平均估计 |
 | 从平面取等到固定场 | [平面端点](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/AngularEndpoint.lean#L28)同时传递固定性和物理试验的端点比较。[取等识别](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/AngularFixed.lean#L62)还传递平面网上的饱和 | [有限割线与零角](secant/limit.md)及[局部压强选角](selection/transport.md)可在原格上做。斜率小、磁场伸缩不变和同场的角势值相同是三个不同的结论 |
 | 从等式族到一份场律 | [全列选择](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/UniqueLimit.lean#L29)在实际尺度步上控制每个子族 | [紧轨道选择](isolation/passage.md)只需每个完美子族有一处开片，任何一次晚期访问的极限与该子族相交至多可数。[局部配对](relative/README.md)给一种实现，仍缺真实尺度步及其配对 |
+
+## 平面路线上的取等
+
+[快速缩角](selection/disk.md)允许沿格距选择开角，弧长趋于无穷而弧高小于一格。在原格上须证明固定臂长的割线下极限及圆盘余项的共终上界。可以从[两条八段路径](fixed/pulse.md)尝试把平静时的熵预算换成同一轴窗的两种上界。
+
+* 对整段平静集中的每个非白场，验[一次空间角读数](fixed/axis.md#只读时间轴的试验)的单侧下极限。由此得到沿伸缩严格增加的量，例外只有纯白和无接触的幂二点。
+* 对无接触幂二点的场，在 $1<2\Delta<3$ 时还验[同一向量的全词上界](fixed/word.md#结论)。这给出场律伸缩和分离矩共形。下端 $2\Delta=1$ 已由调和性处理。
+
+两项检验尚缺。[全列选择](fixed/order.md)允许平静段内存在单向过渡。另两项输入只在伸缩不动场上检验，即[同场端点差](selection/endpoint.md)和[局部访问](isolation/passage.md)。其中端点差要用实际随动角，直接改用固定开角还需证明两者的联系。
 
 ## 两个无需再建的终点
 
