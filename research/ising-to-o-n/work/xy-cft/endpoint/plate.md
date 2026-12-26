@@ -6,7 +6,7 @@ $$
  b_s=\sqrt{\langle z_0^2\bar z_{se_1}^2\rangle},\qquad
  \Gamma_s=s^3 b_s,\qquad U_s=X_s/s,\qquad V_s=\Gamma_s/s .
 $$
-$Q_s$ 是最大范数格盒。这里 $U_s,V_s$ 都是把一座格块的时间单位除以板宽。以下把[有权分区](../kelvin/weighted.md)用于两种真实开迹。条件只涉及一层上的**平均**，不读终点的停后条件律。
+$Q_s$ 是最大范数格盒。这里 $U_s,V_s$ 都是把一座格块的时间单位除以板宽。以下把[有权分区](../kelvin/weighted.md)用于两种真实开迹。每种条件只涉及一层上的**平均**，不读终点的停后条件律。
 
 ## 结论
 
@@ -15,7 +15,7 @@ $$
  \begin{gathered}
   w_-=R^{-3}\mathbf1_{Q_{R/16}},\qquad
   w_+=R^{-3}\mathbf1_{Re_1+Q_{R/16}},\qquad
-  S=\{x:R/2\le |x|_\infty<R/2+s\},\\
+  S_s=S=\{x:R/2\le |x|_\infty<R/2+s\},\\
   P(s,R)=\frac1{U_R}\sum_{s\le l\le R} U_l .
  \end{gathered}
 $$
@@ -38,23 +38,24 @@ $$
                          \frac{|D\cap S|}{|S|}\frac{U_R}{U_s}.
      \quad}                                                        \tag{2}
 $$
-两种期望分别计算，不要求耦合。
+两种期望分别计算，不要求耦合。只要 (1) 第一行成立，(2) 也允许在别处同时删点。
 
-如果普通盒和没有一致超一次历史，即不存在 $p>1$ 及有限 $C$ 使 $X_s/X_R\le C(s/R)^p$，那么有固定 $\kappa,c>0$ 及一列 $s,R/s\to\infty$，满足
+如果普通盒和没有一致超一次历史，即不存在 $p>1$ 及有限 $C$ 使 $X_s/X_R\le C(s/R)^p$，那么有固定 $\kappa,c>0$ 及一列 $s\le r$，$s,R/r\to\infty$，满足
 $$
  \begin{gathered}
     g_{2R}\ge\kappa a_R,\qquad
-    V_s=\bar V_s\ge c\bar V_R,\qquad U_s\ge c U_R,\qquad P(s,R)\to\infty .
+    V_s=\bar V_s\ge c\bar V_R,\qquad U_r\ge c\bar U_R,\qquad P(r,R)\to\infty ,
  \end{gathered}                                                     \tag{3}
 $$
-在这列上可有 $\varepsilon\to0$，同时
+其中 $\bar U_R=\max_{l\le R}U_l$。在这列上只在 $S_r$ 内删点，(1) 首行可有 $\varepsilon\to0$，同时在**同一个图**上有
 $$
      \boxed{\qquad
-      \frac{E_D T(S)}{\Gamma_s}+\frac{E_D N(S)}{X_s}
-                    +\frac{|D\cap S|}{|S|}\longrightarrow0 .
+      \frac{E_D T(S_s)}{\Gamma_s}+\frac{E_D N(S_r)}{X_r}
+                    +\frac{|D\cap S_s|}{|S_s|}+\frac{|D\cap S_r|}{|S_r|}
+                       \longrightarrow0 .
      \qquad}                                                       \tag{4}
 $$
-甚至当普通时间或双副本访问数换成相应的不同点数或实际时间时也一样，后者在双副本中按配对段分配单纯形份额。从而只需在 (3) 的**一类**贯穿上排除 (4) 就可得超一次历史。这里尚未给出这一反向估计。
+两种贯穿允许取不同厚度。甚至当普通时间或双副本访问数换成相应的不同点数或实际时间时也一样，后者在双副本中按配对段分配单纯形份额。从而只需在 (3) 的**一类**贯穿上排除 (4) 就可得超一次历史。这里尚未给出这一反向估计。
 
 ## 整张薄层的势
 
@@ -87,7 +88,7 @@ $\tfrac12 C_D(2x-w_--w_+)$。由 Ginibre 放回全格，再用[两腿同时在�
 
 ## 在整个长区间选取内端
 
-写 $\bar U_v=\max_{l\le v}U_l$。由[两项历史之比 (2)](../drift/ratio.md#任意前两尺度的单向界)取 $\rho=2$，即有
+由[两项历史之比 (2)](../drift/ratio.md#任意前两尺度的单向界)取 $\rho=2$，即有
 $$
                \frac{\bar V_R}{\bar U_R}\lesssim
                               \frac{\bar V_j}{\bar U_j}
@@ -97,10 +98,31 @@ $$
 
 若 $\bar U_R/U_R$ 有界，超一次历史失败时必有 $r,L\to\infty$ 使 $U_{Lr}\le2U_r$。否则有固定二进倍率使 $U$ 每次放大严格超过二倍，按倍率迭代再用 $\bar U_R/U_R$ 有界即可。取 $R$ 为 $Lr$ 以后的未来最小位置。此时 $U_j\asymp U_R$ 对 $r\le j\le R$ 成立，故 $P(r,R)\gtrsim\log(R/r)$，仍有 $\bar V_R\lesssim\bar V_r$。
 
-两种情形里 $U_{2R}\ge U_R$ 给 $X_{2R}-X_R\ge X_R$，由位置比较及轴向对数凸性有 $g_{2R}\gtrsim a_R$。在 $j\le r$ 中取使 $V_j$ 达到最大值的 $s$。则 $P(s,R)\ge P(r,R)$，且 $V_s=\bar V_s\gtrsim\bar V_R$。由 (6) 可知 $\bar U_s\gtrsim\bar U_R$。$s$ 是二荷指数二的纪录，故由[二荷纪录给普通增长 (1)](../../non-gaussianity/twoplane/regular.md#结论)，
+两种情形里 $U_{2R}\ge U_R$ 给 $X_{2R}-X_R\ge X_R$，由位置比较及轴向对数凸性有 $g_{2R}\gtrsim a_R$。在 $j\le r$ 中取使 $V_j$ 达到最大值的 $s$。则 $P(s,R)\ge P(r,R)$，且 $V_s=\bar V_s\gtrsim\bar V_R$。$s$ 是二荷指数二的纪录，故由[二荷纪录给普通增长 (1)](../../non-gaussianity/twoplane/regular.md#结论)，
 $$
              X_l/X_s\lesssim l/s\qquad (l\le s).
 $$
-所以 $U_s\asymp\bar U_s$，得到 (3) 所需的普通比值。取 $\varepsilon=P(s,R)^{-1/2}$，应用 (1)–(2)，得 (4)。这里也必有 $s\to\infty$，例如双副本开迹至少访问 $s$ 个点，故 (4) 迫使 $U_s\to\infty$。
+所以 $U_s\asymp\bar U_s$，而 $U_s$ 与 $U_r$ 的反向比较不能从 (6) 读出。
 
-若 $\bar U_R/U_R$ 无界，双副本的 $E N(S)/X_s$ 在上述**未删图**就趋零，由 (2) 与 $U_s\gtrsim\bar U_R$ 即得。若在所取半径上 $R^2 b_{R/32}/V_s\to0$，普通桥亦然。一般情形仍须允许一座厚度 $s$、其余位置完整的有孔层。
+取 $\varepsilon=P(r,R)^{-1/2}$。在 (5) 的分区中只用厚度 $r$ 的 $h$，把 $\pi$ 换成 $S_s,S_r$ 两份均匀概率的等权混合。由 $S_s\subseteq S_r$，在同一个 $D$ 中两处相对密度都至多为 $C\varepsilon$，补回 $S_r$ 外全部点以后仍然成立。应用 (2)，普通桥取厚度 $s$，双副本取 $r$，得 (4)。这里也必有 $s\to\infty$，例如普通桥至少访问 $s$ 个不同点，按上文不同点数的同一上界即知 $V_s\to\infty$。
+
+## 无界跌幅时不必删点
+
+若上述 $W_R=\bar U_R/U_R\to\infty$，则对固定 $0<\theta<1$，在原来的全格已有
+$$
+ \boxed{\qquad
+     \frac{E T(S_s)}{\Gamma_s}\lesssim_\theta W_R^{-\theta},
+       \qquad \frac{E N(S_r)}{X_r}\lesssim W_R^{-1}.
+       \qquad}                                                       \tag{7}
+$$
+全格的期望可以读作有限盒的上极限。双副本由 (2) 立即得到。对普通桥，另取 $\rho=2+\theta$，写
+$$
+   A(v)=\max_{l\le v}(l/v)^\theta U_l,\qquad
+   B(v)=\max_{l\le v}(l/v)^\theta V_l .
+$$
+[两项历史之比 (2)](../drift/ratio.md#任意前两尺度的单向界)这一次给 $B(R)/A(R)\lesssim_\theta B(r)/A(r)$。按 $U_r=\bar U_R$，有 $A(r)=\bar U_R$、$B(r)\le V_s$。又 $X_l\le X_R$ 给
+$$
+          U_l/\bar U_R\le\min(1,R/(l W_R)),\qquad
+          A(R)\le\bar U_R W_R^{-\theta}.
+$$
+于是 $R^2 b_{R/32}\lesssim B(R)\lesssim_\theta V_s W_R^{-\theta}$，代入 (2) 的证明便得 (7)。这里用到的是右端的平滑二荷值，整个过程中无须 $U_s$ 追上 $U_r$。
