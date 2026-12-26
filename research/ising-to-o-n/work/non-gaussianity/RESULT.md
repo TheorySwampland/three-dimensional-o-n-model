@@ -45,6 +45,8 @@
 | B18 | [反向实场](plateau/current.md)、B14、[二荷纪录比例](newton/count.md) | [事后选择探针](newton/response.md)给宽纪录上 $d_R\gtrsim b_R$ 等。$x=2$ 的平坦纪录上[余图最大相对能量](newton/energy.md)以正概率至少为 $c_\xi d_R^{-\xi}$，任意 $0<\xi<3/19$ |
 | B19 | B13、[加权游程割](splice/cut.md) | 普通上增长 $x\ge47/42$。继续按[净位移](returnpath/compact.md)、[双序选取](splice/select.md)、[跨割计数](splice/span.md)、[门槛积分](returnpath/profile.md)及[长游程尾](splice/tail.md)压缩冲突费用 |
 | B20 | [同图角桥](continuation/budget/slow.md)、B14 | [标记邻域](newton/neighborhood.md)和[删去一侧终窗](newton/filter.md)在 $x=2$ 时将沿桥读数的远端损失控制到二荷平方的尾和。另有任意两张铁磁 XY 图[不同侧的二点差](newton/duhamel.md) |
+| B21 | B19 的选段、[多角表调号](splice/harmonic.md) | 取一、二荷同时接近最大的一种取号在[四端反例](returnpath/signature.md)中失败，较弱的最大值乘积条件仍待证 |
+| B22 | B20、B10 的首交及轴比较 | [正向两种角荷](newton/forward.md)及[起点读数截断](newton/cap.md)给 $25p\ge9+12x$。$x=2$ 时 $p\ge33/25$。另有[空盒检验](newton/void.md)、[对数下降](returnpath/logarithm.md)和[末图算子](newton/volterra.md) |
 
 ## 桥、圈和磁链
 
@@ -74,6 +76,13 @@
 | C22 | C17、C18、[首访闭迹移植](fock/splice.md) | [最优非负面钟](fock/optimal.md)在标记前后有独立指数极限。[短时尾判据](fock/palm.md)仍需一致可积性 |
 | C23 | C13、C17、[单切频](schur/frequency.md) | [两层间距](schur/layer.md)在 $\beta<2$ 时将反驳 W 所需的混合余量下界系数降至任意正常数 |
 | C24 | C11 的分隔集、[首越染色](overlap/color.md) | [互补振幅预测](overlap/predict.md)把 $H-L$ 写成两种系数的混合协方差。[单轴分部积分](overlap/stein.md)对多点剂量成立。另有[两处首越接入短路](overlap/hide.md) |
+| C25 | C11、实锥、[两种复零方向](fock/polynomial.md) | 任一格点上，同端多桥访问条数的加权多项式实根，访问时间的正半轴密度对数凹。另有[自由树的任意割](schur/tree.md) |
+| C26 | C17、C23 的逐频表示、[真面 Markov 性](../ising-ii/plane.md) | [薄带线性投影](schur/strip.md)允许 $o(R)$ 层全部有号权。真实弱剂量已产生非线性差。[删圈跳差](schur/depletion.md)给等价积分中的损失项，[固定选点](schur/pivot.md)可失败 |
+| C27 | C26、[真前缀投影](overlap/project.md)、[换根](overlap/root.md) | $N=3,4$ 时由[补偿鞅](overlap/control.md)给[初图角行](schur/angular.md)的七阶增长检验 |
+| C28 | C26、[带噪声的实路](../continuity/noisy-path.md)、[单面条件高斯](positive/mirror.md) | [薄带复原](onset/noisy.md)给越来越弱的逐点报告，误差和任意阶总梯度的平方同时可控。多质量时存在带内近乎正交于全部磁坐标的非退化高斯方向 |
+| C29 | C28、[多项式回归](positive/regression.md) | [后验四阶积分](onset/pulse.md)在任意确定报告次序下都收敛到非线性预测收益，镜像两端的积分平方差趋零。可无逆矩阵作单侧检验 |
+| C30 | C20 的有角板、[两次斜反射](flux/corner.md)、[局部弦](flux/chord.md) | [窄缝横移](flux/slit.md)在有界段内无限磁质量时迫使任意固定比例格盒的过环次数平方和的任意大于一次的矩发散。另有[双外域质量算子](flux/exterior.md) |
+| C31 | C21、[三色标记](nullcone/mark.md)、[余圈](nullcone/tag.md) | [任意多枚外桥标记](nullcone/outside.md)和[同桥局部平均](nullcone/palmhat.md)给[所属桥](nullcone/owned.md)的联合式。[同桥与外桥](nullcone/couple.md)、[三色三枚](nullcone/triple.md)给[泊松观测](nullcone/poisson.md)保留真实访问点的条件面端压缩。全样本结论限 $N\ge4$ |
 
 ## 极点尺度与双层压力
 
@@ -107,10 +116,14 @@
 | D24 | D21、[极点宽度的主模](continuation/response/ising.md) | [首次超额水平](largefield/level.md)下两层的放大重叠矩阵极限支配主模外积。若 $1-q\gg\sqrt{d_R}$，[正弱窗](largefield/pin.md)将其钉在这个外积上。另有[高斯窗混合累积量](largefield/gauss.md) |
 | D25 | D24、[补偿实场](duplicate/approach.md)、[中心余核](harmonic/center.md) | 在 $1-q\gg\sqrt{d_R}$ 的分支，[单横轴四阶判据](duplicate/cycle.md)把压力超额缩到一项有号求和 |
 | D26 | D4、D15、D16 | $N\ge4$ 的[极点场整份磁链](harmonic/transverse.md)分离横向余张量与纵向中心场。另有[多桥亲和度](harmonic/many.md) |
+| D27 | D23、[球面块换场](blocktilt/dose.md) | 给定振幅表，[任意支撑横轴](blocktilt/full.md)在正算子域内有确定的高斯极限。[同桥两块](blocktilt/cross.md)和[单轴](blocktilt/axis.md)允许两场任意相对速度，先格距再大场 |
+| D28 | D24、D25 | [补偿图剖面](largefield/profile.md)、[重合标签](duplicate/paired.md)、[第二层后预测](harmonic/predict.md)、[掩去一轴符号](harmonic/mask.md)给近极点的余核控制。另有[共同报告](harmonic/posterior.md) |
+| D29 | D28、[逐胞扣除](harmonic/cell.md) | 全部分量的双层压强公式可推到 $1-q\ge\tau^\omega$，某充分小的固定 $\omega>0$，$\tau=\sqrt{d_R}$。更窄窗口可用[双层符号簇](largefield/cluster.md) |
 
 ## 尚缺的蕴含
 
-* B8、B10、B19 到可积纪录。已得 $p>1$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
+* B8、B19、B22 到可积纪录。已得 $p>1$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
 * B6、C15、C21 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
-* D20、D21、D25 到全部分量的全耦合压力。总变差混合没有给出标签密度的平方尾，固定次临界系数还须推进到一。
+* C13 的非牛顿回归须同时满足 C20、C29、C30。任取一路给相反的有界性或消失估计，即可排除此分支，仍要处理牛顿回归。
+* D20、D25、D29 到全部分量的全耦合压力。总变差混合没有给出标签密度的平方尾，还缺 $1-q<\tau^\omega$ 的部分。
 * D10 到反驳 W。当前精确压力是 Wick 反设下的必要条件。最终只要任一路径得到 A3 的正上极限即可。
