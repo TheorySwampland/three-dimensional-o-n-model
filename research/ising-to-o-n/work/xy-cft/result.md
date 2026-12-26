@@ -1149,3 +1149,19 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X511 | [整个三维外域上的点值](membrane/outside.md)给 $\|\|\mathcal L(Y\mid X)-\mathcal L(Y\mid\mathcal O_{x,r})\|_{\rm TV}\|_2\lesssim(r/R)^{1+\kappa}$，$Y$ 可读 $Q_R(x)$ 外全部磁场。一次项有相容的 $L^{8/7}$ 代表，范数 $O(R^{-\Delta})$ | X508–510、X494 的面投影 | W。还未证明该点值在三维内部的局域实现或为零 |
 | X512 | [等时应力通量](pruning/flux.md)与[迹的镜奇配对](pruning/odd.md)、[开缝方片的独立运动](pruning/patch.md)给[正侧得分的迹公式](pruning/half.md) | X440、X436、[单应力 Ward](separated/sensor-ward.md) | W。正距磁词配任意充分高矩的中面读数 |
 | X513 | [带高度权的真空向量](pruning/potential.md)将应力二次矩形式与膜上 $Q$ 的差写成同一批中面乘子的弱极限。单差一次项等于接触项减两份时间差的乘积极限，空间截断的乘子有精确紫外对数系数 | X512、X440 | W。先撤紫外和远端截断，再送时间差到零，尚未得所需消去 |
+
+## 无伸缩律的局部平移及不可共形时的后验
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X514 | [原格单镜](oddgain/mirror.md)和[整张后验表](oddgain/table.md)对两色内部反射各自偶、空间镜奇的读数给 $(r/R)b_R/b_r$ 增益，含位置差分。[同时反号奇](oddgain/magnetic.md)有 $(r/R)a_R/a_r$ 版本。[双热隙](oddgain/heat.md)传到任一磁聚点 | X364–368、X410–413、[固定窗口](mirror/window.md)、[六臂传递](screen/crossbox.md) | 无 W，两类输入分别用小自由盒六阶、三阶矩。$a_s,b_s$ 为一、二荷轴向二点平方根。未将真角流归入第一类 |
+| X515 | [双网的平稳分隔](pulse/rigid.md)允许一张固定网存在时逐个增删另一张的窗，含相对旋转、平移及混合导数。直径 $d$ 上有 $\exp(-cd/h)$ 分离因子 | X411、X414–415、[即时探测](sampling/probe.md) | 任一磁聚点，无 W，保留固定幅比，网距为 $h$ |
+| X516 | [刚性运动的 Hessian 恒等式](pairsector/rigid.md)、[局部双热隙](pulse/heat.md)给[向量势的二阶局部插入](pairsector/sensor.md)，在[原磁网的同区从属](pairsector/window.md)成立 | X514–515、X413、[删边转移](entropy/iterate.md) | 任一磁聚点。以无散速度场的局部响应代替预先选取应力的迹 |
+| X517 | **[每个磁聚点的局部平移与时间片](pairsector/motion.md)** 先由空间无散速度实现局部空间平移，再作 Lorentz 倾斜得到局部能量。任意双锥的中心正厚时间片生成整个双锥的原磁代数。另有[一枚实磁向量的见证](pairsector/witness.md) | X516、X482 的抽象环带耗散与几何加长 | 无 W，不要求已给定应力或伸缩律。未认定零厚度磁迹完备 |
+| X518 | [最低扭率的方向核](pairball/direction.md)给总光动量的条件律和实际横向尾，[远窗自身能量](pairball/soft.md)另有全部矩及图范数上界 | X480 | W、磁四点共形及 $B_{\rm mag}=0$。未排除该分支 |
+| X519 | [光滑分布的有限原子形状](pairball/shape.md)给[质量与形状例](pairsector/model.md)另一种构造，修正 X481 的独立性错误 | X481 中两列有号谱及保留的质量形式 | 改取标准化后的指定密度作形状平均，仍只实现静态约束 |
+| X520 | [完整白报告的确定逆热流](interior/white.md)给 X458 的同一尾率。[实际外幂的分段伸长](sampling/partition.md)与[中间表转移](sampling/transfer.md)在整张白表上要求第五外幂的单段伸长超过 $e^u$ 的概率至少 $L^{-C_\epsilon}e^{-(1+\epsilon)u}$ | X457–458 | W 且不共形，$0\le u\le cL$。第四外幂的同类检验有分段损失 |
+| X521 | [四维减噪方向](pulse/control.md)把证据转到受控扩散，[三阶后验矩](pulse/skew.md)另给四维体积的必要检验。[删除若干球](sampling/hole.md)后保留平移配对与几乎闭的三形式 | X520、X454、[稠密配对](pulse/gaussian.md) | W。删球总半径受限、球内改值任意。未给相应的反向概率上界 |
+| X522 | [近段重抽](interior/remote.md)使主盒优先匹配不付辅助管全长。[整管的同色翻转与嵌套耦合](multiplication/tube.md)给全格真角的逐胞改动率，沿一根直管可求和 | X459、X410、[两色配对](../lee/series.md) | 管的耦合无需 W。主坐标比较另按文中报告和权重 |
+| X523 | [两道白壳的标签梯度](screening/gradient.md)可配[给定整面的弱 Poincaré](interior/plane.md)。给定整面且观测保留正隙 $\delta$，固定容差所需的精度幂不超过 $C_\eta\delta^{-2}$ | X447、X487、[相对尾](charge/positive.md) | 尚未去掉正隙，未证明共同标签平凡 |
+| X524 | [全局对角对称的局部相位](screening/local.md)可在任意正外余量内实现同一小方片的作用 | X500、X490、[正规分裂](modular/reset.md) | 每一磁聚点。相位本身可依赖外余量 |
