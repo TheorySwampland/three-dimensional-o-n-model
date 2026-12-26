@@ -24,3 +24,5 @@
 | P16 | [先耦合振幅再分别耦合符号](color.md)时，高频差的二阶正则指数只需超过 $\Delta^2/[2(D_2-\Delta)]$。也允许一份耦合的场差仅为随机连续函数。 | P12、[两色条件正性](../../os/cluster.md#分量不等式)。尚未构造所需反演耦合 |
 | P17 | [中心双腿与一枚奇腿](odd.md)在任意固定阶同时排除指定内部配对，分别保留双腿尺度和整组三腿的平移尺度。 | [双副本配对](../arm/even.md)、[球面配对](../../continuity/real-wick.md)、W |
 | P18 | [局部追加与空球高差](local.md)在 W 下对真白报告每个自由磁腿付 $r^{3/2-\Delta}$，允许另给任意固定阶目标。空球中的三腿词有整体移动任意高阶的界。 | P17、[两副本换权](../concentration/replica.md)、[空球](../concentration/void.md)、[同步复邻域](../../ward/motion.md) |
+| P19 | [两次平移和依次揭露](moment.md)保留两根的先验短距幂，一根有空间平均，另一根在球内按位置平方积分。 | P17、P18、[三根短距](../entropy/spoke.md)、[逐点预测](../concentration/pointwise.md) |
+| P20 | [实际噪声补偿](noise.md)在 W 下使条件磁均值的余项有每个固定阶的 $C^{1,1/2+\eta}$ 界，$\eta<D_2-2\Delta$。常数只随报告强度及盒径按多项式增长。 | P19、[共同创新](../gradient/regular.md) |
