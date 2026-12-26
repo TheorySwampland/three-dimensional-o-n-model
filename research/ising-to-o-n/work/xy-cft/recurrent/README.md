@@ -6,6 +6,9 @@
 
 ## 高斯聚点处的四阶亏损
 
+* **[允许平方和集中的尺度放大](escape.md)**。置 $\mathfrak B_R=X_R^2/R^3$。只要求 $\sum_{2^i\le R}\mathfrak B_{2^i}\lesssim\mathfrak B_R$，极限二点有任一严格小于三半的向内上幂。若相对亏损 $D_R\to0$，则每个固定 $0<t<1/4$ 有 $\limsup D_{\lfloor tR\rfloor}\mathfrak B_R/(D_R\mathfrak B_{\lfloor tR\rfloor})\lesssim1$，或在 $s/R\asymp D_R^{2/3}$ 有 $\mathfrak B_s\asymp\mathfrak B_R$ 且 $D_s\gtrsim1$。后一情形若有正频率，已得非高斯和超三半全部历史同列。
+* [多尺度磁矩分解](spacing.md)和[两层乘积](layer.md)把[重叠极限](bubble.md)的平方集中分离成独立白噪声。[相反势](opposite.md)恢复近距界，[正平方的反向变换](damping.md)和[带倾斜的接触](tilt.md)处理白噪声，[两壳扣除](resonance.md)及[部分重合的消去](escape.md#直接消去三位置测度的部分重合)给出四根普通腿。
+
 * **[仅用普通过去界的尺度放大](chain.md#去掉全部接触)**。若 $X_s/X_R\lesssim (s/R)^{3-\rho}$、$1<\rho<3/2$ 且相对四阶亏损 $D_R\to0$，则每个固定 $0<t<1/4$ 有 $\limsup D_{\lfloor tR\rfloor}/D_R\lesssim t^{3-2\rho}$。
 * 从[稀疏窗的一阶式](../virial/thin.md)及[同组正分解](../virial/subtract.md)出发，[跨组秩一式](cross.md)与[接触处的分解](boundary.md)识别全部三点测度的重合部分。[薄球壳](star.md)消去星形项，[两座分离的小球](chain.md)消去双接触项，再由四腿半正定性消去另两项。
 
