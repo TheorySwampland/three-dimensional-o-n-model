@@ -275,6 +275,8 @@
 | I115 | [固定整数绕数的细线与平方费用](work/thermal/homology.md) | I113、I90、I107、I93–I94、I110、I101 | 同 I113，$a_{2,R}\to a_2>0$，固定数目中性端表及收敛的端点代表，固定三向整数绕数。裸角色加 $\log R=o(L)$，或磁单位加物理间距下界、磁化率上界及非零可见磁质量 $M=\mu$。在速度 $L$ 的强弱未归一好率是 $Y=N+\operatorname{curl}B'$ 下 $\mu\lVert N\rVert_{\rm TV}+\lVert B'\rVert_2^2/(2a_2)$ 的最小值，$N$ 为具有指定散度和总量的有限长度整数流 |
 | I116 | [原始整数绕数的条件极限](work/thermal/fibre.md) | I115、I101、I110 | 同 I115 的完整输入，空磁表、准确绕数 $q=kv$，$v$ 原始。$k=1$ 时宏观真实净流在强弱分布拓扑均趋于一根按商环面 Haar 概率平移的闭直线。一般正整数 $k$ 的聚点支在 $k$ 根平行闭直线之和，无序位置律在共同平移下不变，未给独立性 |
 | I117 | [固定绕数的有向弧圈费用与体积压强零区](work/thermal/action.md) | I115、I113、I110、I87、I35 | 同 I115 的完整输入。令 $d_0(F)=\inf_{a,\psi}\lVert F+a+\nabla\psi\rVert_\infty$，$a$ 为常向量。$d_0(F)<\mu$ 时长度阶未归一压强为 $Q(F)/2-\mathcal A_F(\rho,h)$，$d_0(F)>\mu$ 时为正无穷。体积阶压强在 $d_0(F)\le\mu$ 时趋零，严格外区乘 $w^2$ 后下极限严格正，磁单位取 $w=1$、裸点取 $w=\log(2+R)$ |
+| I118 | [边界角导数与硬孔接触](work/insertion/port.md)及[真实横核的四阶亏损](work/insertion/differential.md) | XY 两源稳定、硬孔转角、线场响应、磁场归一与重抽 | 有限各向异性图，强轴耦合 $J\ge B\ge0$、强轴单点二次系数非负，弱轴场 $h$ 任意实。非负横向测试 $v$、非负外端 $x$ 的强轴二点 $k=K_h(x,v)>0$，记 $\kappa=\langle Y_xY_v^3\rangle_h-3kK_h(v,v)$。则 $K_{h+sv}(x,v)\ge k/(1+\lvert s\rvert\sqrt{-\kappa/(6k)})^2$，$\sum_{v_i>0}v_i(\partial_i k)^2/K_h(x,i)\le-2\kappa/3$，零分母项取零 |
+| I119 | [增长荷接线端与中间速度下盖](work/bound/freight.md) | I103、I109、I104–I105、M13、B90、I99、I112、I114、I93、I92、XY 角接线和整数谐波 | 自由 XY 临界标准柱上界，$Rm_{\rm ax}\to\mu>0$。先取任一真空流极限，再取 $n\to\infty,n=o(L^2)$。I109 的单调双弧、平面可求长、凸或严格星形投影闭路作有限实权和，真空流除以 $nL$ 的强弱开集下界在该速度为 $-\mu$ 乘绝对加权实走长度，无需磁场极限。原格同列的单菱形版本另需 $n=o(R)$ |
 
 ## A 稀疏选列
 
