@@ -1,0 +1,20 @@
+# 共用报告、单板配对与真面小孔
+
+三维最近邻零场自由 XY 在 $\beta_\chi$。下列条件定理均为研究推导，待复核。W 是[非零全格距磁极限](../normalization.md)，H 是[标准柱曲率界](../../os/vector/twist.md)，U 是[有限自由环的固定剂量正场检验](../winding/replace.md)。W、U 给出 H。尚未无条件证明 W 或 U。
+
+| 编号 | 结论 | 上游与范围 |
+| --- | --- | --- |
+| Ma1 | [奇磁镜奇读数](odd.md)对任意外端的幂为 $\Delta+1$，两端只需固定 $p>2$ 阶矩 | W、H 已足。[真场展开](../separated/spectrum.md)、[推开](../smoothing/visible.md)、[原格奇词](../atlas/odd.md) |
+| Ma2 | [保护壳内补读](contact.md)对真磁词只付接触腿，有镜对称时为四次幂。整张真实平稳表的误差为 $O_F(N^{-1})$ | W、U、Ma1、[薄墙增量](../membrane/shell.md)、[噪声重抽](../gradient/latent.md) |
+| Ma3 | [给定面网的交换](splice.md)以任意快降的拒绝率保留两份真实条件报告 | W、U、[薄墙分隔](../membrane/shell.md)。仍保留面网自身的得分 |
+| Ma4 | [反复更换真墙](slow.md)可将第一轮配对移到 $I-K\le N^{-2+\xi}$ 的谱段 | W、U、Ma1–2、[真场开墙](../entropy/domain.md)。谱段内仍有多项式权 |
+| Ma5 | [整张薄板的法向镜奇配对](plane.md)有 $\sqrt{h/N}$ | 反射与[整层 Markov 性](../../ising-ii/plane.md)。在 W、U 下应用于单板自身的得分 |
+| Ma6 | [共同外框与双向条件增量](current.md)可去掉两端得分及源板附近的缝 | W、U、[相邻对分解](../membrane/plane.md)、[薄壁信息](../membrane/area.md)。余下交错一次差 |
+| Ma7 | [整面一侧条件协方差](covariance.md)在 $O(R^2)$ 个磁窗乘积上的算子范数期望至多为 $C_\epsilon R^{3/4+\epsilon}$ | W、H、[亚高斯组合](../smoothing/weight.md)、[分片删边](../entropy/nearly.md)、[夹层内串联](../membrane/slab.md#在夹层内串联)的原格部分 |
+| Ma8 | [真整面后的远报告增读](far.md)在一阶中至多为 $C_\epsilon R^{-9/8+\epsilon}$ | W、H、Ma7、[条件实指数](../separated/aperture.md)、[匹配单根高矩](../witten/lattice.md)。法向分离时可读全部真角，另用[谱锥](../../ward/flux/cone.md) |
+| Ma9 | [移动公共外框](frame.md)后所有单板合计为 $o(N)$，第一轮只剩同一真面反对称核与跨缝的两侧预测相配 | W、U、Ma6 的探针与分解、Ma8。参数另选，先固定几何再取原格逼近。未把核解释为任意单面条件下的中心化读数 |
+| Ma10 | [停后硬壳积分](prefix.md)在任意到达停时的局部前缀上只付尺度比的固定幂 | W、U、[多尺度访问阶乘矩](../aperture/factorial.md)、[好盒换端](../screening/growth.md)、[单根条件](../screening/single.md) |
+| Ma11 | [首次穿面后的再访](return.md)使普通桥的全部穿面点挤在直径 $r$ 内的概率有严格幂降 | W、U、Ma10、[双端命中](../screening/layer.md)、[一访比较](../wire/root.md)、[单面高矩](../hitting/plane.md)、[删圈保护](../fractal/protect.md) |
+| Ma12 | [面孔的严格面积增益](hole.md)给贴面磁窗的两侧条件协方差 $(r/N)^{2+\delta}$，单平面漏孔的磁词预测二阶误差为 $(r/N)^{1+\delta/2}$ | W、U、Ma10–11、[条件普通桥](../separated/aperture.md)。容许厚带内阶梯，双板错开版本使用幂间隙 |
+
+Ma9 的[交错配对 (7)](frame.md#同一个反对称核)仍须给出 $o(N)$。Ma12 能压低两侧同时经过一个孔的条件协方差。将它用于[阶梯推进 (5)](../membrane/front.md#条件预测的交错一次差)时，还要处理得分增量乘一侧条件变化的项。单凭一侧增益，尚未证明第一轮的有号求和消失。

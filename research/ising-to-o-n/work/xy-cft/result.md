@@ -660,3 +660,12 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X250 | [整片的能量界](weakform/energy.md)只要求弱交换子有有限相对界。[原点的磁场共轭](weakform/scalar.md)仍给维数 $\Delta$ 的 Lorentz 标量，各场相互强局域，楔代数不变 | X208、X210、[平衡能带](coboundary/boundary.md)、[单点向量](atlas/vector.md) | W 及有限相对界。尚未证明新点场必是原磁分量的线性组合 |
 | X251 | [单点高斯场与面压强](modulus/chaos.md)给零径漏失的必要条件。真实奇数原子数 $n\le N$ 中有投影的各阶，其 $1/n$ 之和至少为 $\tfrac14\log N-O(\log\log N)$ | X176、X207 | W。未排除这批高次形状 |
 | X252 | [实虚方向 Gram](modulus/rank.md)、[严格低谱的算子范数](modulus/band.md)与[分片取相位](modulus/real.md)给两套低谱检验。后者只在一片开形状上按 $1/T$ 分割，要求常数项谱 $\le T^2$ 的单位向量逐输出选相位后的虚部平方和一致趋零 | X209、X212–213 | W。Gram 极限要求标准部分占满，末项判据不要求此条件。逼近未证 |
+
+## 阶梯面的缺口和应力的旋度
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X253 | [停后硬壳积分](mask/prefix.md)及[再访同一面](mask/return.md)给普通桥的穿面点直径的严格幂下尾。[真面漏孔](mask/hole.md)在尺度比 $r/N$ 上，两侧磁词的条件协方差绝对均值至多 $C(r/N)^{2+\delta}$ | X118、X136、X157–158、X160、[条件普通桥](separated/aperture.md) | W、U。允许贴面磁词和事前指定的额外真角及白表。单平面漏孔时预测的二阶范数误差至多 $C(r/N)^{1+\delta/2}$ |
+| X254 | [双板阶梯的扫描](membrane/front.md)将有框两板得分与单板得分半和之差分解成正反两组鞅差 | X164、X215、[增读](paths/increment.md) | W、U。相反的两处缺口须有切向余量。X253 还未控制增量乘一侧预测变化的有号总和 |
+| X255 | [高低两权相位](pairsector/phase.md)和[两条割线](pairsector/cut.md)将碰撞的高角频率写成相位加权和。[物理螺旋度](pairball/helicity.md)与[多种步长](pairball/mesh.md)给高低权块上混合系数平方和的 $N/M$ 增益，$M\ge N$ | X218–219、[双腿平面空间](pairsector/plane.md) | W、H、(P) 及四点共形。未在一般高阶磁词上使用共形作用 |
+| X256 | [旋度核](pairball/curl.md)提升高低权增益。[原函数的两段常值](pairball/period.md)在 $B=0$ 分支给[单条割线的通量必要式](pairsector/angle.md)，加权虚部极限为 $-q/16$ | X218–219、X255 | 同 X255。$B$ 是四磁腿自旋二信号。尚未排除该非零积分 |
