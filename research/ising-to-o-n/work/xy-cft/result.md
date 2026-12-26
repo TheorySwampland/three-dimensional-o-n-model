@@ -574,3 +574,16 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X205 | [同层与跨层接合的方差差](surplus/response.md)在按 $\Theta_h$ 控制后，检验两层的重复配偶数，得到 $h\,\partial_h\log U(h)\to0$ | X187、X189、X190 的纯荷匹配、X204、[计数投影](conductance/variance.md) | 假定 $q_h\to0$ 的反例列。无需一荷磁化斜率有正下界 |
 | X206 | [降场选择](surplus/selection.md)排除 X205 的反例列。$M(h_s)\asymp a_s$、$U(h_s)\asymp b_s$，两种齐次磁化的对数指数分别为 $\Delta/(3-\Delta)$、$D_2/(3-\Delta)$ | X205、[二荷定标](arm/calibrate.md)、[齐次小场幂](../large-charge/pinnedcharge.md)、[正场次可加](../lee/response.md) | W。X192–195 中齐次磁化的单侧条件随之满足。未给横向指数质量或硬壳响应 |
 | X207 | [强场压强及最优积分上盖](comparison/source.md)在体磁场和单面磁迹上只需 W。对 $n=3,2$ 及 $\rho=n/(n-\Delta)$，有 $\log E e^{\Phi_n(f)}\le c_n\int\lvert f\rvert^\rho$，放大窗值后主项即右侧 | X206、X194 的[面场](column/plane.md)、[同向及转角](screen/tail.md)、[正场响应](../lee/response.md) | 允许 $L^\rho$ 双色窗。有限张不同面的主项可相加。未交换全格热力学极限与格距极限 |
+
+## 一片光面上的高能检验
+
+仍用 X171 的正半径形式 $\mathfrak B,\mathfrak C$，对应各文的 $B,C$。以下只以 W 为磁场前提。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X208 | [光向复制](copy/pair.md)将一组楔内移同时变成张量幂。[有限传播](copy/window.md)把光面读数开盒内的闭条件传到任意多份 | X171、[楔的光向谱](modular/fiber.md)、[光面热比较](action/cost.md) | 保真空且与光向动量交换。未要求一次形式有算子实现 |
+| X209 | 在[一片开形状](copy/shape.md)上限于 $\mathfrak C[w]\le T^2$ 的单位向量。若 $\sup\lvert\mathfrak B[w]\rvert=o(T)$ 沿某列成立，便有全阶共形。[切开](copy/cut.md)和[动量积分](copy/focus.md)允许只在宽 $r_T\to0$、$Tr_T\to\infty$ 的一组指定读数邻域检验 | X171、X178、X208、[精确速度](action/speed.md) | 邻域中心满足该文的内点条件。未取得局部小量 |
+| X210 | [弱交换子](weakform/operator.md)的形式上界给自伴核心。若对 $\mathfrak C$ 的相对形式界为零，则[质量形式](weakform/mass.md)与相应楔自同构全局强交换，故得共形 | X171、X176–178 | 只在 $\mathfrak C$ 的有界谱带上检验，常数须可统一。尚缺交换子估计 |
+| X211 | 取 $H'=P_u$、$Q=P_{y^2}$，[二阶差](weakform/curvature.md) $Q[H'\xi]-\Re\langle(H')^2\xi,Q\xi\rangle$ 与 $H'[\xi]$ 之比的下确界，可只在一个光面小盒的高均值能量上读取。若至少为一，则得共形 | X171、X208、[图差](coboundary/mellin.md) | 指定非空谱盒。无需先给算子核心，单侧下界未证 |
+| X212 | [漂移的对数平均](modulus/average.md)在弱极限保持全部形状谱。[角能量与零径的总和](modulus/sumrule.md)给出形式积分有限的充要条件 | X171–173、X176、[楔的区域包含](modular/drift.md) | 弱极限未必酉。总和等式允许两边无穷 |
+| X213 | [形状测量](modulus/resolution.md)及[逐输出选相位](modulus/phase.md)用整档平均实方向误差和零半径漏失读出外楔交的贴边损失。两项趋零即得共形 | X171–173、X175 | 形状平方分割的总梯度有频率预算。无需图范数误差，仍缺实方向逼近 |
