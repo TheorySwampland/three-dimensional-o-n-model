@@ -48,6 +48,9 @@
 | P17 | [一枚远端](axis/remote.md)给 $R^{3/2}g(R)\sqrt{Y_R}\gtrsim1$。[极大图的整行势](axis/collar.md)另给 $G(x)\gtrsim(1+\lvert x\rvert)^{-3/2}\log^{-9/2}(2+\lvert x\rvert)$ | P13、P15 的首停，$g(R)=G(Re_1)$ | 无 |
 | P18 | [四窗亏损](virial/four.md)、[按距离合并](virial/join.md)、[局部三次幂](virial/critical.md)及[稀疏窗](virial/thin.md)给高斯聚点的重叠一阶正性 | G1、[一次折叠](../ising-iii/vector.md)、F1 | 同窗相对亏损 $d(R)\to0$ 且 $X_r/X_R\lesssim(r/R)^{3-\rho}$ 于 $r\le R$，$1<\rho<3/2$ |
 | P19 | [同组扣除](virial/resolvent.md)及[正测度分解](virial/subtract.md)后，以[跨组系数](recurrent/cross.md)、[接触分解](recurrent/boundary.md)、[薄球壳](recurrent/star.md)和[两座小球](recurrent/chain.md)消去全部接触。于是[亏损的尺度比较](virial/spread.md)给 $\limsup d(\lfloor tR\rfloor)/d(R)\lesssim t^{3-2\rho}$，固定 $0<t<1/4$ | P18 | 同 P18。尚未排除这样的高斯序列 |
+| P20 | [折叠三点](axis/red.md)、[两面拼接](axis/join.md)、[整路浅停](axis/strict.md)给某个 $\delta>0$ 下每个格点 $G(x)\gtrsim(1+\lvert x\rvert)^{-3/2+\delta}$ | P2、P13、P17 的厚环 | 无 |
+| P21 | [同图近接](drift/near.md)与[固定支撑的边次数尾](drift/multiplicity.md)使独立两桥以四阶亏损以上的质量同时在所有 $\lvert v\rvert\le R^\kappa$ 位移有至少 $\kappa\log R$ 个不同交点，允许幂小误差。得到 $Y_R\gtrsim(\log R)^2$ | P9、P10 的一访与真四荷 | $Y_R=R^{o(1)}$ |
+| P22 | [首次一批接触](first.md)按一条桥的时间排序，同时在所有小位移下缩到同一盒中。另见[内部时段](virial/interval.md)和[任意次的多点估计](axis/pack.md) | P20、P21、[同侧锚](../large-charge/pointmirror.md) | P21 的条件、超一次全历史。首批按时刻对计，可重复 |
 
 P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正密度集合未必相交，不能据此删掉 P7 的条件。
 
@@ -72,6 +75,10 @@ P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正�
 | D13 | [欧氏随机分布与混合全矩](integrated.md)。$D_2<3/2$ 时真二荷由普通磁场的局部平方在 $L^2$ 中给出。取等时按盒方差单位是独立复白噪声，按分离单位不紧 | D7、D10、D12 | W，尚未排除取等 |
 | D14 | [高次谐波的独立白噪声](white.md)。$d$ 维坐标子格上最低绝对荷至少 $d$ 的任意局部平方可积函数，按体积平方根定标得联合白噪声，与任意体积或平面磁场聚点独立 | G1、G3、P3、D13 的最近点图计数 | 无。$d=1,2,3$ 均适用，不用 D13 的全列假设 |
 | D15 | [差荷行列式](surface/determinant.md)给荷 $k$ 的次低变分能量 $M_k$ 满足 $0\le L_{k-1}+L_{k+1}-2L_k\le M_k-L_k\le1$。严格凸处必有单重标量基态 | D6、[双副本定向](../switch/identity.md) | 有限图行列式无附加条件。谱结论同 D6 的凸性，允许高斯 |
+| D16 | [纯荷与混合荷的有序 Gram 比较](surface/simple.md)给每个荷的谱底投影秩至多一。非零时必为标量初级 | D6、[定向数内积](pole/gram.md) | 同 D6 的凸性。无需应力 |
+| D17 | [全同四簇界](surface/congruent.md)与[相邻底层的伸缩通量](surface/atom.md)排除弱零，故所有荷的谱底均实现且相邻层磁矩非零 | D6、D16、[单应力 Ward](stress/diagonal.md) | C，$1<q<2$，$B>0$。未排除余谱从上方累积 |
+| D18 | [三荷等号的消失](pole/equality.md)与[一对普通插入](pole/bridge.md)给 $\gamma_R=\sqrt{\langle z_0^3\bar z_{Re_1}^3\rangle G(Re_1)}/b_R^2\to0$。由[壳卷积下界](pole/peak.md)得 $R^3 b_R^2\to\infty$ | D9、D10、[三荷裂腿](virial/split.md) | W、C。仍容许 $D_2=3/2$ 时有慢变因子 |
+| D19 | [二层伸缩通量](surface/stress-gap.md)给 $L_3>2L_2-\Delta$，二荷余谱与底层有严格正隙 | D15、D17、D18 | W、C、$B>0$ |
 
 D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为唯一的融合系数，D10 将其与单格真二荷的放大极限识别。
 
@@ -101,6 +108,8 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | C18 | [真实报告的重合](concentration/power.md)在非共形时至多 $2\exp(-c r^{-\alpha})$，某个 $\alpha>1/2$。另有[每格一个镜奇噪声位](concentration/letter.md)的定性判据 | C17 的读数、[镜奇谱](packing.md) | S，$1<q<2$。前者给必要后果，后者仍需指定的一次风险小量 |
 | C19 | [乘积核与逐份纯幂](coboundary/hankel.md)、[近正四面体换边](coboundary/tetrahedron.md)。只验平均实分量 $1221$ 四点一次指定方向比较，无需绑定位形的场强或候选指数 | G4、G7、C15 | 一份非高斯倍率二遍历律，$1<p<2$，近正四面体比较及 $B>0$ |
 | C20 | [逐份通量投影](mixture.md)允许非遍历。存在 $b\ge0$、$\int b=1$，几乎所有 $b>0$ 的样本共形且 $B_P=b(P)B$ | C14、C15 的直积分、D15 的行列式 | 倍率二不变、共同纯幂 $1<q<2$、平均四点共形且 $B>0$。另需平均荷二隙及剪切各有界能带有限种能量 |
+| C21 | [两枚通量腿之差](coboundary/wick.md)、[同号热夹](coboundary/twin.md)及[固定球面伸缩通量](coboundary/vanish.md)消去正交余量。C20 的结论不再需要两项谱条件 | C14、C20 的带权 Ward、[同号点裂](kelvin/orbit.md) | 倍率二不变、共同无接触纯幂 $1<q<2$、平均四点共形且 $B>0$ |
+| C22 | [仅两项平均四点检验](coboundary/filter.md)给正概率的原格非高斯共形场，$1<q<2$ 且各有非零应力。无需先选指数、排除接触或假定遍历 | C19 的换边、C21、[双腿能量投影](mirror/six.md) | 同一倍率二不变律。近正四面体的 $1221$ 一向换边和三个相邻二进倍率的剪切组合 (1) 为正 |
 
 ## 全格距与其他正单位
 
