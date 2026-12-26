@@ -13,6 +13,8 @@
 
 **真实温度的一处变化。** [过点亏量](work/neutrality/deficit.md)与[两分量的补充](work/resample/neighbor.md)用一段有界绕路，给全分量的过点开迹权相对两段二点乘积的严格上界。[相邻两端](work/doubling/odd.md)在发散点给一条指定边对远二点的正响应。[两端标签的空间和](work/doubling/pair.md)只处理过点部分，尚缺绕行贡献。$N\le4$ 还可用[两窗偶部](work/resample/parity.md)和[内窗条件](work/resample/window.md)控制局部改变。
 
+**真实能量和冻结方差。** 三维 $m=0$ 时，[一根坐标上的局部量](work/doubling/prism.md)就能按权重的平方和控制星能量的均方估计误差。由此给出任意秩投影后的条件方差界，$N\ge3$ 的条件圆周还可逐边任意加权。[符号能量的高斯尾](work/percolation/noise.md)和[五分量以上的条件圆周](work/percolation/plane.md)另有一般有限图版本。抽表律的温度变化仍须控制。
+
 **保留真实开边的符号喷洒。** [两次时钟](work/response/mixture.md)的指数尾适用全分量，证明用[同一开半球](work/response/sector.md)和[随机场强](work/response/product.md)。四分量以内可以去掉对任意扩大集合取的最小值，用[标记律变换](work/response/tilt.md)直接给条件体积的拉普拉斯上界。XY 在整个候选温区得到旧长路的[严格容量幂](work/response/record.md)和[同阶盒内体积](work/response/volume.md)。这里只改变固定记录上的符号图。
 
 记 $s_i=(X_i,V_i)$。用三个实参数表示每条边的 $JX_iX_j+K V_i\cdot V_j$ 及每点的 $uX_i^2$，$m_X$ 是平移不变 Gibbs 态中纵向均值的最大值。原问题读 $(J,K,u)=(\beta,\beta,0)$。
