@@ -420,6 +420,9 @@
 | M131 | [正场扭角代价和化学势增压](work/guard/helical.md)及[全部格点频率的两种极化](work/guard/polarization.md) | M130 的盒和单位、H39、H1、I52、实角及虚角比较 | 临界 XY 取 $h=H_s$，$X_{\lfloor\delta s\rfloor}\le(1-\eta)X_s$。只在 $s,As$ 两尺度有柱界即给刚度 $\rho(h)\asymp s^{-1}$、实扭角代价 $F_h(k)\asymp s^{-3}\min(1,s^2\lvert k\rvert^2)$。全尺度柱界下令 $p=\lvert2\sin(k/2)\rvert+s^{-1}$，平面波流方差与 $p\lvert u_\perp\rvert^2+\lvert u_\parallel\rvert^2/(s^3p^2)$ 同阶，$\lvert u\rvert\le c_*p$ 时相位平均的实角代价及实增压亦同 |
 | M132 | [轴段四点与一次流定标](work/mass/axis-charge.md)及[同尺度纯点数据的磁通下界](work/mass/hinge-charge.md) | L19、L61、L81–L82、L93、G22、M63–M64、M127、D76–D77 | 连续 GG 任一单侧，固定 $b\ne0$。同尺度共同定标下，距离 $4R$ 的单极二点有正下界，距离 $R$ 的二点和两份镜像四点有上界，则六个固定磁通字符中至少一个均方偏离一，$c_e^2 R f_t(R^{-2})$ 有正下界。另在轴段跨尺度二、四点幂界 $\Delta<3/4$ 及各子尺度乘子界下，$R\rho_t([0,C/R])$ 有正下界 |
 | M133 | [单极点对的磁通紧性与端点接触](work/mass/charged-window.md) | M132、M127、G21、L54、L81–L82 | 质量在紧段，端点相距 $4R$。按指定 $B(s)$ 有终端二点下界、各子尺度二点及互离四点上界且 $B(R)/B(s)\lesssim(R/s)^{2D}$。$D<3/4$ 时一枚非梯度窗在当前尺度的真空方差界给带荷归一磁通的 $0<p<1$ 阶矩界。任意有限 $D$ 下各子尺度逐窗真空指数矩界给带荷全指数矩，避开端点的窗决定重叠窗极限 |
+| M134 | [允许柱曲率增长的自由侧壁比较](work/guard/rim.md) | M90、M103、M119、M130、H1、正交端比较 | 临界自由 XY，$B(u)=1+\max_{j\le\lceil u\rceil}\mathcal T_j$。正场下完整盒的横色条件穿越在尺度 $L$ 一致充分小，$R\ge C L B(C_0 R)^2\log(2+B(C_0 R))$ 时任意矩形横宽自由柱的奇隙至少 $c/R$。$\mathcal T_s=s^{o(1)}$、$X_s=s^{p+o(1)}$ 时 $\inf_{\rm fr}m_T^{\rm fr}(H_s)=s^{-1+o(1)}$ |
+| M135 | [端角逐对舒张和正场频率检验](work/guard/arc.md) | M131、H1、XY 多端弦长及单频比较 | 有限铁磁 XY 图，沿分段光滑路径各对场端弦长不减，负对数配分比的增量至少为按场强乘积和横色二点加权的弦长平方增量之半。齐次正场下任意格频的恒扭角代价至少 $V_h(k)/2$，方向余弦波的相位平均代价在 $(1-\cos(2t))V_h(k)/8$ 与 $t^2V_h(k)/4$ 之间，$\lvert t\rvert\le\pi/2$ |
+| M136 | [正场净流白噪声](work/guard/mist.md)与[磁窗和净流混合压强](work/guard/haze.md) | M111、M130–M131、正场矩界和横色指数衰减 | 临界自由 XY 标准柱界，$h=H_s$，$s,L\to\infty$，$L/s,Lm_T(h)\to\infty$。净流乘 $\sqrt s/L^{3/2}$，中心磁窗乘 $(\chi L^3)^{-1/2}$，有限组复源配分比在紧集上一致为三组白噪声的母函数乘积加 $o(1)$。纵磁、横磁、净流强度分别为 $b(h),1,s\rho(h)$，保留同边接触，未要求角和整数流在格上有共同概率实现 |
 
 ## T 温度形变
 
