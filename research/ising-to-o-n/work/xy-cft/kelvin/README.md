@@ -52,3 +52,4 @@
 ## 磁场的镜奇比较
 
 * [混色偶磁窗](multicolor.md)在格点到远半空间的预测有 $C_\epsilon^k\sqrt{k!}\,a(r,R)(r/R)^{1-\epsilon}$ 上界。上游为[两块中心化](../mirror/pair.md)、[条件符号正关联](../concentration/tilt.md)和[偶磁词位置平均](../concentration/parity.md)。无需伸缩或柱条件。
+* [覆盖小窗的完整磁探针](probe.md)用[两块换向](../mirror/pair.md)、[切去薄片](../mirror/color.md)及上项推开法，在超一次普通历史的母尺度上允许大探针包住小窗。幂律场无需原格历史，$q>1$ 时可得严格高于二的指数。
