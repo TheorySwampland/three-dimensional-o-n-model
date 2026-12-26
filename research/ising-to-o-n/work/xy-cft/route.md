@@ -156,3 +156,12 @@ $$
      C_s^{(1)}(f,g;A)=B_s(f,Ag)-B_s(Af,g)
 $$
 并对磁迹反复作同一差分。[邻面真片的投影](comparison/cap.md)控制实际外框。[共用一张中面](membrane/double.md)后偶阶有额外 $\sqrt s$ 的增益，允许任意小幂损失。[同胞的反号与异胞的随机二分](comparison/single.md)给单差的 $s^{1-3\Delta/5-\epsilon}$，足以处理[三阶的邻近对](membrane/triple.md)。所有二阶及更高阶差除以 $s$ 均消失。尚缺单差的极限、该极限对完整整面芽的作用及由此推出 $D=0$ 的机制。不能直接假设线性磁迹生成整面芽。
+
+## 反向曲率的两个方向
+
+给定 W，令 $H'=P_u$，$Q=P_{y^2}$，$\mathcal R(\xi)=Q[H'\xi]-\Re\langle (H')^2\xi,Q\xi\rangle$。在[单侧等价](weakform/return.md)的域上有两个独立充分条件。
+
+* $\mathcal R\ge(\Delta-1/2)H'$ 可用[一枚磁点的振子谱底](copy/oscillator.md)。
+* $\mathcal R\le H'$ 则[由归纳极限恢复满射](weakform/onto.md)，将真实平移[分成两份](copy/remainder.md)，从[余项的 Beta 混合](weakform/beta.md)抽出[横向逐窗的信息费用](copy/row.md)，违反由[压强前缀](cofinal/bound.md)给出的线性上界，故余项消失并有 C。
+
+两项都要求对所有测试向量使用同一方向的界。只逐向量选一边没有这一推论。

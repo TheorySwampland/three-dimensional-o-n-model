@@ -23,7 +23,7 @@ $$
 
 **全列选择。** [压强前缀与圆盘上界](cofinal/bound.md)和[阶梯转矩](selection/torque.md)已给角档可和性所需的费用。当前缺[闭口项与固定臂下界](secant/README.md)，以及沿平静段的[复热投影检验](fixed/quarter.md)。[固定矩形与完整条带](modular/partition.md)和[异侧薄带](selection/same.md)两处旧的链式方向已撤回，适用范围见[结果清单](result.md)。后续仍需同场的势差和[实际访问中的相对漂移](relative/metric.md)。
 
-**从 W 推共形。** 一条路线不需柱曲率和正场比较。只要在[一片非空光面形状](weakform/return.md)上取得一次项和常数项的单侧交换子界，就能由[正振子的局部零能方程](copy/harmonic.md)和[单磁点的谱底](copy/oscillator.md)给出共形。另一条路线用单盒恢复和真角分隔。由下文的柱曲率与正场比较，这条路线的上游只需 W。
+**从 W 推共形。** 在光面上令 $P_u$ 为平移，$\mathcal R$ 为反向曲率。给出 $\mathcal R\ge(\Delta-1/2)P_u$ 可沿[正振子](copy/harmonic.md)推共形。给出 $\mathcal R\le P_u$ 也可由[单向等距半群](weakform/onto.md)和[横向切分](copy/row.md)推共形，压强输入已有[原格推导](cofinal/bound.md)。两者都是全域的形式比较，尚未取得任一。另一条路线用[整面生成元](membrane/generator.md)，已将[二阶及更高阶的端点差](membrane/triple.md)压到小于一次。
 
 [比较及依赖 X1–X110](result.md#磁场唯一性与共形性的原格比较)、[普通桥与正场 X111–X119](result.md#普通桥的命中与正场检验)和[真实报告 X120–X125](result.md#从同一份报告到共形响应)把已取得的估计与条件检验分开。
 

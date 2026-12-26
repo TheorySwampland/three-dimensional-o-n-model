@@ -18,3 +18,11 @@
 | Wf12 | [正振子磁迹的复时间带](strip.md)。设 $d=\Delta-1/2$，$K=\mathsf M^2/4+R^2$，将磁点热迹乘 $(\sinh z)^d$ 后得到在 $|\Im z|<\pi$ 偶全纯的 $G$，$G''(0)$ 是外楔交半径差的严格正权积分 | W、[同阈值谱序](../atlas/causal.md)、[半径截断](../copy/harmonic.md)。不设曲率或角向界 |
 | Wf13 | [磁点谱的正和式](lattice.md)。$d$ 以下的谱和 $d$ 以上偏离 $d+2\mathbb N$ 的谱有严格正权平衡，任一边消失即得精确格上权重及全阶共形 | Wf12。另证[磁点低谱检验](../copy/oscillator.md)，不经数值估计。尚未排除格外谱 |
 | Wf14 | [半周期误差的高频下限](period.md)。若不共形，则每个充分大 $T$ 都有 $\|K(1+K/T)^{-m}(e^{i\pi(K-d)}-1)\gamma\|^2\gtrsim T^d$，$m>1+d/2$。高谱磁点支撑贴格距离为 $o(1/\lambda)$ 已足够给共形 | Wf12–13。只需沿一列判半周误差，无须给出低谱投影。回返估计未证 |
+| Wf15 | [单侧等距半群](semigroup.md)。单侧有限界已给正时等距半群和右楔正规端同态。若 $h>0$，则 $\ker R\subset\ker\mathsf M$，一次没有零径漏失 | Wf11、[倒振子漂移](../modular/drift.md)、[零端极限](../modulus/dilation.md)、Wf4 的光向复制步骤。没有断言满射 |
+| Wf16 | [相位优化与渐近速度](velocity.md)。$\mathcal R\ge hH$ 提升为 $\mathcal R\ge hH+(1-h)L^2/(4Q)$ 的二次型读数。任意 $h>0$ 均有 $Q[e^{itH}v]/t^2\to H[v]$ | Wf15、[半径一次项](../copy/harmonic.md)。这里 $H=\mathsf M^2/4,\ Q=R^2,\ L=i[Q,H]$ |
+| Wf17 | [质量频率的幂极限](gaussian.md)。若 $0<h<1/4$，则 $|t|^{2h}b_o(t)$ 有有限非负极限，且 $((t^2+\nu^2)b_o(t))''\le 2(1-h)$ | Wf16、[外楔交半径的质量差](../atlas/causal.md)。只用曲率一侧。$h<d$ 时未消去整锥偏移 |
+| Wf18 | [分裂平移的正振子](active.md)。$H=H_a+H_b$，余项 $H_b$ 与 $Q$ 交换，主动部分热群有精确高斯分解，$\ker H_a\subset\ker H$ | [两份正平移](../copy/remainder.md)、[排除正质量零半径](../modular/density.md)。需 W、压强前缀均值、角算子核心及反向曲率上界 $\mathcal R\le P_u$ |
+| Wf19 | [余项质量的 Beta 律](beta.md)。在原点磁标签轨道的闭线性包，$Z_t$ 作用为正自伴 $e^{-tG}$，$0\le G\le d$，无 $d$ 本征值。$H_b/H$ 按 $\mathrm{Beta}(g,d-g)$ 混合，归一磁热迹按 $(\sinh s/s)^g$ 混合。若不共形，$g>0$ 必有正权重 | Wf18、Wf12。未设点场乘常数或给定重数。仍须排除余项 |
+| Wf20 | [零向分母的动量极点](pole.md)。设与平移交换的 $0\le J\le E$ 给出局域 Lorentz 标量 $\chi=4[p,[J,\phi]]$，则首腿为 $\chi$ 的三阶及以上磁截断矩全零 | W。用空间旋转将 Ward 恒等式化为零向方向参数的一元多项式，再用方向角相位分离任意共线两腿 |
+| Wf21 | [数值交换子](central.md)从 Wf20 使 $\chi$ 的全部磁交换子为数，继而 $\chi$ 高斯。面压强与高斯傅里叶上盖迫使 $\chi=0$ | Wf20、[面压强](../comparison/source.md)。取 $J=H_{\rm r}$ 可接 Wf19，所需标量性和零面接触的消失未证 |
+| Wf22 | [等距半群恢复满射](onto.md)。W 与二进压强前缀均值有界时，$\mathcal R\le P_u$ 即有全阶磁共形。等价地，一片开形状中 $F[w]\ge-K_0\|w\|^2$ 即足够，已去自伴核心 | Wf11、Wf15 的反号、[整楔交织](../copy/implement.md)、[倒振子乘积](../modular/oscillator.md)、[横向逐窗比较](../copy/row.md)。尚未取得曲率的该侧符号及压强条件 |

@@ -935,3 +935,14 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X382 | [双板保留单板基线](membrane/double.md)使所有偶阶 $C_s^{(n)}$ 有 $O_\epsilon(s^{n(1-\Delta)+1/2-\epsilon})$，二阶为 $o(s)$ | X351–353、[邻面读盖](comparison/cap.md)、[整层投影](membrane/limit.md) | W，外来词离面有正距离。逐级扩框后只在起始小框使用反对称。等时磁迹可以相互重叠 |
 | X383 | [三板分胞的整组预测](membrane/tile.md)及[同胞和异胞的拆分](comparison/single.md)给 $C_{2s}^{(1)}=O_\epsilon(s^{1-3\Delta/5-\epsilon})$ | X382、X352、[夹层裁剪](membrane/slab.md) | W。同胞项用整体反号及真盒协方差，异胞项公平二分后整组计费。严格超过 $1/2$，不足以除以 $s$ |
 | X384 | [三枚磁迹的混合交换子](membrane/triple.md)给 $C_{2s}^{(3)}=O_\epsilon(s^{3-13\Delta/5-\epsilon})$，故对正间距外来磁词，**每个 $n\ge2$ 的端点差均为 $o(s)$** | X351、X382–383 | W，$\Delta<3/4$。未得单个端点差为 $o(s)$，亦未由交换关系消去 X341 的生成元 |
+
+## 两份正平移与相反方向的曲率判据
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X385 | [单向等距半群](weakform/semigroup.md)、[相位优化](weakform/velocity.md)及[质量频率的幂极限](weakform/gaussian.md)给反向曲率严格正下界时的渐近速度和频率估计。可取[窄对数窗](modulus/annulus.md)及[稀疏整数时刻](modulus/sparse.md) | X300–301、X342–345 | W，各自保留原文的角域或谱条件。[径向幂势例子](modulus/potential.md)区分纯抽象振子和磁场约束 |
+| X386 | [固定代数](copy/fixed.md)恢复光面位移，[两份正平移](copy/remainder.md)将 $P_u=H_\infty+H_{\rm r}$ 强交换分裂。由[正振子](weakform/active.md)和[磁标签上的 Beta 混合](weakform/beta.md)控制余项所占份额 | X346、X370、X385 的单侧表示 | W、反向曲率 $\mathcal R\le P_u$、一次项自伴核心。余项与全部光面剖面交换 |
+| X387 | [逐窗磁信号](copy/signal.md)和[横向切分](copy/row.md)使非共形时单位长度的信息损失至少为常数乘 $n^{1-3d}/\log^2n$，$d=\Delta-1/2$，与线性上界冲突 | X386、X346、X370 | 沿用 X386 条件。每步第一份平移加 $1/n$，第二份翻倍 |
+| X388 | [等距半群的归纳极限](weakform/onto.md)恢复满射及自伴核心。故 **W 与 $\mathcal R\le P_u$ 推出 C**。等价地，只须在任一非空开形状上给 $F[w]\ge-K_0\Vert w\Vert^2$ | X370、X385–387、X300 的单侧等价 | 仅在文中指定的光滑域上检验。方向与 X300 相反，两边尚未取得任一。[单窗非正交](modulus/overlap.md)另给零半径重数约束 |
+| X389 | [角向不变的等价质量形式](copy/equivalent.md)及[能量平均](copy/uniform.md)给双向判据。[固定向量与平均谱紧性](copy/mean.md)和[一份概率的平均收缩](copy/barycenter.md)给单向判据 | X287、X386–387 的分裂方法、X370 | W。保留自伴与图域条件。一份概率的支撑须生成实轴，不逐时刻要求收缩 |
+| X390 | [动量极点](weakform/pole.md)使一腿由局域标量 $\chi=4[p,[J,\phi]]$ 替换的高阶截断全零。[数值交换子](weakform/central.md)及面压强再迫使 $\chi=0$ | X207、[磁场的谱条件](../os/time.md) | W。另需 $J$ 的平移与能量界、后裔局域标量性质。没有对一般余项取得后者 |
