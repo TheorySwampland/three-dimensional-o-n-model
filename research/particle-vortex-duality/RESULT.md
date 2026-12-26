@@ -163,6 +163,7 @@
 | I59 | [高斯涨落与长度阶之间的净流大偏差](work/insertion/level.md) | I55、I43、I46、I42、I39 的指数紧性 | 同 I55，$Z_L(F)=X(F(\cdot/L))$。$1\ll r_L\ll\sqrt L$ 时 $Z_L/(r_L\sqrt L)$ 有速度 $r_L^2$ 的完整大偏差原理。$Z_L/L$ 的速度 $L$ 上界含系数 $\mu$ 的总变差项，下界只在文中磁隙内倾斜可达处取得 |
 | I60 | [体积阶概率代价与环流下界](work/insertion/bulk.md) | I39–I41、I59 的紧性方法 | 临界柱界及有限缩放质量，允许 $\mu=0$。$Z_L/L^3$ 的闭集上界在无散 $L^{3/2}$ 密度上取 $\int G^*(\lvert Y\rvert)$。轴对称环流和所列长方周环流有匹配的开集下界，未得一般无散密度的下界 |
 | I61 | [任意小正磁背景的长波上界](work/thermal/reservoir.md) | I2–I5、I15、I37、I40、M13 | 临界柱界及当温盒的磁单位下界，任意非负紧支纵场 $\le h$。先连续，取长波后再送 $h\downarrow0$，实际净流增压每体积上界为 $\int G(\lvert F\rvert)$，不消去梯度 |
+| I62 | [面积阶单位磁荷的散度代价](work/thermal/sheet.md) | I61、I60、I37、I2、M13 | 同 I61，先连续。$O(L^2)$ 枚任意重叠的正负单位光滑磁窗，缩小后的散度表趋于 $\rho$ 时，未归一实际净流的闭集上界按 $\operatorname{div}Y=\rho$ 上的 $\int G^*(\lvert Y\rvert)$ 计费 |
 
 ## A 稀疏选列
 
@@ -305,6 +306,8 @@
 | M81 | [弱电荷和去格距同时进行的经典斜率](work/mass/uniform.md) | M78–M80、M73–M74、M76、D9、D18、D20、L2、L72 | 零质量增量，各层先取热力学极限，$e\downarrow0$ 与 $N\to\infty$ 任意共同速度下 $\sup_{b\ge1}\lvert e^2m_{b,N}(0)-E_b\rvert/b\to0$。在校准值以下按有限层 $\lambda_{*,N}$ 重标，需 $\lambda_{*,N}/e^2\to\infty$ 且 $\lambda_{*,N}\epsilon\to0$ |
 | M82 | [经典涡旋的每荷代价与严格结合](work/mass/binding.md) | M78、M80、M76 | $b\ge1$。当 $0<\kappa<1/8$，$E_b-2\pi\sqrt{2\kappa}\,b\asymp_\kappa\sqrt b$，弱电荷下可有任意多种荷严格低于非零荷两簇阈值，未推出孤立原子。$\kappa=1/8$ 时 $E_b=\pi b$，$\kappa>1/8$ 时 $\inf_b E_b/b>\pi$ |
 | M83 | [小四次系数的圆盘变分](work/mass/drop.md)与[大四次系数的对数主项](work/mass/london.md) | M78、M80、M82 | $\kappa\downarrow0$ 时全荷超出线性下界的部分由 $x=\sqrt\kappa\lvert b\rvert$ 的圆盘变分余项一致相对逼近。固定 $0<\alpha<1$，先弱电荷再送 $\kappa\downarrow0$，$e^2\lvert\log\kappa\rvert(\tau_b-m_b)\to2\pi$ 对 $1\le b\le\kappa^{-\alpha}$ 一致。$\kappa\to\infty$ 时 $E_b/\lvert b\rvert=\pi\log\sqrt\kappa+O(\log\log\kappa)$ 对全部非零荷一致 |
+| M84 | [两排稀疏磁窗的长程率](work/thermal/array.md)和[自由方柱中可见荷底](work/thermal/visible.md) | M4、M13、I7、I37–I38、T4、XY 转移与开迹 | 临界柱界，$Rm\to\mu<\infty$，非零分离磁二点。镜像阵列逐窗间距趋于无穷，$\log k=o(T)$ 则每对每长度费用趋于可见质量 $M$。自由方柱任一正荷窗乘积都见同一可见谱底与原子 |
+| M85 | [多对磁荷的外壳代价](work/thermal/escape.md)和[固定面密度的宽板自由能](work/thermal/planar.md) | M84、I62、I38、H1、I7、T4、XY 接线 | 同 M84，先送纵距后增大横纵比。面密度 $b$ 的费用为凸函数 $I_{\rm mag}(b)$，等于自由柱的可见荷底密度极限，至少为 $G^*(b)$，原点右导数为 $M$。磁场尺度不变时恰为常数乘 $\lvert b\rvert^{3/2}$ |
 | M86 | [指定三个周期的绕线代价](work/mass/strand.md) | G86–G87、G8、G22、G59、D37、D39、D42、L2、L9、L74、L84 | 固定 GG 层，另两向周期固定为零或求和。相对零周期的负对数代价满足 $\limsup_n d_n(b)/n\le M_{b,N}(t-)$，$b$ 固定。冻结质量且 $b_n/n\to\infty$、$b_n=o(n^2)$ 时 $d_n(b_n)/(n b_n)\to h_{*,N}(t)$，未断言固定荷下的线张力存在 |
 | M87 | [整数荷表与周期的低温变分估计](work/mass/network.md) | G1、L84 | 任意偶边长 $n\ge6$，任意整数外荷表及周期同态约束，$0<a\le1$，$s\ge2$，$L_0=\log(2s/a)$。若 $sa^{14}\ge C_\kappa L_0^4$，则相对无荷同约束配分的负对数为最小能量 $sJ_a$ 乘 $1+O_\kappa(L_0^4/(sa^{14}))$，无总体积余项 |
 | M88 | [细格至冻结格的全荷主项](work/mass/mesh.md) | M86–M87、M78–M81、D9 | 固定 $\kappa,d$ 和 $t_+<4\kappa$，$\lambda^2=1-t/(4\kappa)$，$a=\lambda\epsilon$。$e\downarrow0$ 时 $e^2m_{b,N}(t)\sim\lambda^2 E_{a,b}$ 对 $N\ge1,t\le t_+,b\ge1$ 一致。绕线代价按物理长度归一后先取体积上极限再缩周期密度窗，也有同一主项。$a\downarrow0$ 时 $E_{a,b}\sim E_b$，$a\to\infty$ 时 $a^2E_{a,b}/b\to2\pi^2$ |
