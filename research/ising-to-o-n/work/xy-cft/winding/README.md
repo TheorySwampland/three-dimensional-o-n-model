@@ -9,6 +9,7 @@
 * [共用的根闭迹过程](partition.md)同时给所有诱导子图的逐点确定损失上界。[变分势](potential.md)在正源与混合源对比的极大点给逐点势和真二荷核不等式，并允许在普通桥上匹配一枚任选标记。
 * [星形绕行](star.md)的半径行方程可在[同一折叠开迹](price.md)上对许多点同时使用。任意实表 $f$，$G(a,f)G(c,f)-\frac12\langle z_a z_c\bar Z_f^2\rangle\gtrsim\sum_y H_{ac}(y) f_y^2$。在[跨区闭迹](cross.md)上可抽取两侧的任意实矩阵，也得到有界平行正场下 $T_h-C_h\succeq\eta\operatorname{diag}\langle\cos 2\theta_i\rangle_h$。这些常数不随图大小而变。
 * [实际避开](hard.md)给秩一割或单点分离的两端割的有号 Schur 补上界。[时间衰减](leaf.md)有严格初始增量和森林上的大剂量余量。一般割的整体比较仍未解决，逐点增量已有反例。[单轴钉扎](pin.md)给负指数改权的根闭迹精确表示。任意固定的这一类改权都使一般 Schur 上界在星图上失败。
+* [触割余量](occupation.md)的单点尾为 Beta 混合，可把[星形投影的损失](local.md)沿整段反向接合积分。[边点一起衰减](marginal.md)时先后读桥可交换。[任意给定桥](independent.md)后，末表支配逐点独立半径。若只给各桥的访问集，[扣完所有桥](remain.md)后仍能在每点同时给各条桥和余图留下[独立的 Dirichlet 下界](simplex.md)，有界剂量下每个分量的下界均值与到过该点的桥数加一成反比。
 
 ## 普通臂
 
