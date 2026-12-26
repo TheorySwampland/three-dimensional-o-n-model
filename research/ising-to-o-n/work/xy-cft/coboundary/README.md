@@ -195,3 +195,5 @@
 [一张 Cantor 横截面](cantor.md)以[折线双块](facet.md)和[真实半圈](../concentration/rotation.md)取得非共形时的二阶余梯度必要下界。按根平均的空间幂只需 $k>2q-1$，或[三个未变形预测增益](../concentration/mark.md)的幂 $t>2+5q$。非零全列下可取 $k=2$ 或 $t=19/2$。
 
 [有号纵向扰动](transverse.md)由[整色的横向下界](../risk/axis.md)和[符号矩比较](../concentration/tilt.md)推广至任意有限强度的有号单色多项式。中性角荷的负部也由正系数上盖下的荷 $2\bmod 4$ 控制，允许高斯报告产生的负二次项。
+
+[强剂量单色报告](dose.md)把[有号多项式比较](transverse.md)、[单窗横向折扣](power.md)和[首次到达共同外点](../separated/outer.md)合用。在非高斯伸缩子列、$1<q<2$ 上，给固定磁余弦的逐数据和任意阶预测幂，表长只按最大行和及对数另计费。
