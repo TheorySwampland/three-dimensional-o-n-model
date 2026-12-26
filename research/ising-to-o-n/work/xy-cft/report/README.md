@@ -14,5 +14,6 @@
 | R8 | [硬端一致指数的相邻增量](increment.md)不能从严格低于 $\Delta$ 直接跳到严格高于 $\Delta$，并有二步约束。特别 $\lambda_2<D_2$ 时 $\lambda_3\le\lambda_2+D_2-\lambda_1$ | W、H、[内外硬端指数](../smoothing/ladder.md)、[近团点态下界](../pole/lattice.md)。等号仍可阻止递推 |
 | R9 | [线上的多处必经盒](pivot.md)同时出现时，沿最小生成树取互不交的两簇环带。$O(s/t)$ 盒的必经重数 $N$ 满足 $E[r_xN^m]\le C_m a_s s/t$，一阶可把倍率换成任意小幂 | W、H、[截断簇](../risk/truncated.md)、[分量探索](../arm/ordered.md)。允许逐点振幅及非负纵场 |
 | R10 | [必经概率的平方和](packing.md)在计数维数 $d<4\gamma$ 的位置上有下降幂。几何先按树积指数 $\beta$ 的访问律选择时，只须 $\beta+4\gamma>3$ | R9，$\gamma>1/2$ 是小接线指数。随机部分以 (4) 的访问律为输入 |
+| R11 | [小覆盖路径的接触](thin.md)在点数 $\le c s/(t b_t)=s^{D_2+o(1)}$ 或适当的可变盒覆盖条件下有常数倍磁体积。$t=s/\log^q s$，局部覆盖指数可取任意 $\nu<2\gamma$ | R9、[分窗接触](../arm/array.md)、[换远端](../amplitude/fresh.md)、[迟返](../amplitude/late.md)，W、H |
 
 还未证明用 R2 的升精度费用控制整片真角的费用，也没有由路径的几何命中推出磁报告的屏蔽。现有结果没有证明 W 或共形。
