@@ -40,3 +40,6 @@
 | M34 | [任意三维外域的后验总变差](outside.md)在二阶至多 $C(r/R)^{1+\kappa}$，无竖直间隙。一次点值对整个外域有 $L^{8/7}$ 代表，范数至多 $C R^{-\Delta}$，与零面孔外点值相容 | M32、[面角投影](../fixed/footprint.md)、[半壳下的单侧预测](../mask/exterior.md)、[多段条件秩](../twoleg/segment.md)。未证明该代表只读盒表面 |
 | M35 | [盒表面与余下的面角](boundary.md)。$G_{x,R}$ 只读盒表面芽及平面方孔外的四份记录。仅由表面读取与整个 $\Gamma$ 为零等价 | M32、M34、[真盒 Markov 性](../aperture/germ.md)、[奇磁首项](../separated/spectrum.md)。仍需去掉平面方孔外的依赖 |
 | M36 | [迹势与等时次数](euler.md)。互离等时磁词有 $E[v(1-P_s)A]/s\to c_0 E[NA]$ 及 $E[(v_s-v)(A_s-A)B]/s\to D_{\rm mag}(A,B)+2c_0 E[(NA)B]$ | M21、[迹向量](../pruning/potential.md)、[应力 Ward 式](../separated/sensor-ward.md)。先撤势的截断。未证明 $c_0$ 或 $D_{\rm mag}$ 为零 |
+| M37 | [真图和有限白板](graph.md)。任意一致 Lipschitz 图下全部真磁记录的预测平方，由宽 $w$、半径 $R$ 的白板逼近至 $O(R^{-1/10}+w^\rho)$ | [预读真角远端](../fixed/relay.md)、[穿带图形](../aperture/germ.md)、M1。$w$ 和自然单位为预定负幂 |
+| M38 | [线性增长光滑图](shape.md)的预测平方有两侧导数，线性依赖位移 | M37、[有限阶的共形坐标](../pruning/jet.md)、[薄板高阶微分](../pruning/order.md)。逐半径保留曲率 $O((1+|x|)^{-1})$ |
+| M39 | [折面预测的一阶导数](hinge.md)是能量密度的一侧一次矩，允许任意全局 Lipschitz 法向位移 | M38、[紧支图](../pruning/shape.md)、[二次速度正性](../pruning/positive.md)、[能量三矩](../pruning/density.md)。未认定折面导数为旋转生成元的正谱部 |

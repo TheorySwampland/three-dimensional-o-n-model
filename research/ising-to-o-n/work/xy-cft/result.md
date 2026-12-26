@@ -1279,3 +1279,15 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X596 | [反向的等角作功](secant/reverse.md)及[全轨道的增量](secant/flow.md)给 $\int_{\mathbb R}(\alpha-z)(S_tP)\,dt\le C$。[回路和短弧管](selection/pressure.md)给平静读数的绝对值 | X542、X562、X594、X506 | 无 W。轨道积分的上界不排除原格整条时间尾部反复访问 |
 | X597 | **[有界上半连续内在势](secant/potential.md)** 有 $m(S_tP)-m(P)=\pi\int_0^t(\alpha-z)(S_uP)\,du$，原格三种角势都可先送格距再缩角。每个不变概率的支集、任一轨道两端的聚点上每半径 $\alpha=z$ | X596、X594–595、[严格差额的持续](screening/gap.md#平静列和轨道的两头) | 无 W。取等还不能单凭此式认定场不动 |
 | X598 | [多点改动](surplus/packet.md)和[有续臂的单点试验](surplus/trial.md)在 $\alpha=z$ 时给幂次小费用。[射线等式](surplus/ray.md)由此在伸缩不变概率支集上给全部高度的管与截锥生成同一物理代数 | X592–594、X591、X597、X561、Ising 的四角模群论证 | 管取等使用趋零的可选半径列。还须接临界盘及角比较 |
+
+## 任一磁聚点的应力、接触与迹
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X599 | [单磁接触与归一伸缩](pairsector/orbit.md)给连续非负 $A(P)=\langle\theta(e)\theta(0)\rangle_P$，$\theta=\operatorname{tr}T$，**$A(P)=0$ 当且仅当该场为共形不动场**。[中面向量的平方](pairsector/dissipation.md)精确到有界误差读取 $\int_{-L}^0 A(S_tP)\,dt$ | X575–577、X514、X412–413、[径向生成元](stress/radial.md) | 不用 W。未从原格给出该平方的统一上界 |
+| X600 | [单应力分布 Ward 式](pulse/contact.md)涵盖所有磁碰撞。硬删半径 $\rho$ 时加回 $\frac{4\pi}3 k_P(\rho)I\,M(X)\sum_j\delta_{x_j}$，得到温和分布及跨场连续性 | X599、X575–577 | 任意磁聚点。补偿可依赖半径。多应力接触另问 |
+| X601 | [尖管的条件投影](pairsector/cusp.md)给[应力迹的球面代表](pairsector/primitive.md)，在半径 $r$ 两侧的共同磁芽中各固定阶范数均为 $O(r^{-3})$。[在真空两端换序](pulse/domain.md)使 **每个磁聚点的全应力涂抹闭包从属于同一区的原磁代数** | X411–413、X501、X515–517、X525–526、X576–577 | 含空间导数和整份外记录的一荷融合。不要求双锥对偶。未证本质自伴 |
+| X602 | [内部两色各奇的单镜二次幂](oddgain/determinant.md)覆盖任意原格真盒。[两层旋转通量](oddgain/rotation.md)排除二次层的非平凡切向旋转表示 | X514、X573、X575、[伸缩谱](separated/spectrum.md) | 后项用 W，给内部同时反号偶、镜奇且切向平均为零的磁读数严格超过二的幂 |
+| X603 | [保留中面全部系数](mask/direction.md)时补远端预测近真盒的总变差二阶范数至多 $C_\epsilon R^{-1+\epsilon}$。两盒条件协方差绝对均值有近二次幂 | X507、[条件秩](twoleg/segment.md)、[反射乘积](mask/covariance.md) | W，先固定物理几何再送格距。不交换补读端与预测端 |
+| X604 | [任意紧支平滑非负速度的正型](pruning/normal.md)给[正能量密度的三个矩](pruning/density.md)，包括 $Q(f,f)\ge\sum_i\|H^{-1/2}L_i f\|^2$。[真图与有限白板](membrane/graph.md)给[下域的一次导数](pruning/shape.md)为 $-2Q_h$ | X580、X489、X413 | W。在正时距磁词域。密度扣去真空乘法项 |
+| X605 | [线性增长图](membrane/shape.md)和[折面图](membrane/hinge.md)给法向密度的一侧一次矩。[紧支图的二阶导数](pruning/square.md)给条件均值差商强收敛，[线性增长速度](pruning/linear.md)在远端有近一次幂。[局部 Markov 形式](pruning/markov.md)给有界非负速度上扩域的闭形式 | X604、X580 | W。未得一般不同局部形变间的全部交换关系 |
