@@ -12,7 +12,7 @@ $$
 取一条边的点积一、二阶矩 $u,t$，令 $r$ 为只有这一条边时的点积期望。以 $b$ 记[精确边代价 (5)](../../embedding/association/port-rp.md#计算边代价)，各分量已求和。则
 $$
  \boxed{\qquad
-     0<b\le \min\left\{\frac1r-r,\ 
+     0<b\le \min\left\{\frac1r-r,
           \frac N\beta-\frac{2u^2}{Nu+2\beta t}\right\}.
        \qquad}                                                       \tag{1}
 $$
