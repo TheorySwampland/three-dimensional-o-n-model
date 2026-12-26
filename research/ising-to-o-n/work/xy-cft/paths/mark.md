@@ -25,7 +25,7 @@ $$
 没有要求 $c$ 的差商界。$W_j$ 是预测目标，揭露 $Y_j$ 时不另给六邻点。任取一枚根 $i$ 及与之不交的任意确定子表 $S$，置
 $$
  \begin{aligned}
-    L_S&=E[\textstyle\sum_{j\in S} W_j\mid Y_S],\
+    L_S&=E[\textstyle\sum_{j\in S} W_j\mid Y_S],\\
     T_{i,S}&=E[R v_i\cdot\nabla_+\eta_i+c_i m_i\mid Y_S]
           +\operatorname{Cov}\left(Y_i,\sum_{j\in S} W_j\mid Y_S\right).
  \end{aligned}
@@ -43,7 +43,7 @@ $$
 还有两种**局部的幂次改进**。取任意 $0<\theta<3/2-p$ 和 $U\subset S$，令 $\delta_U=\min(1,a^2|U|)$，零点取零。则
 $$
  \boxed{\begin{aligned}
-     \|L_S-L_{S\setminus U}\|_h&\le C_{h,\theta} B\delta_U^{\theta/3},\
+     \|L_S-L_{S\setminus U}\|_h&\le C_{h,\theta} B\delta_U^{\theta/3},\\
      \|T_{i,S}-T_{i,S\setminus U}\|_h
                  &\le C_{h,\theta} B a\delta_U^{\theta/3}.
  \end{aligned}}                                                    \tag{2}
@@ -130,7 +130,7 @@ $$
 $$
  \begin{aligned}
  \|P_{m}\|_2
-    &\le a^{d_*}\left(L_{nj}+C^n(e^{-c m}+m^{C_0}/l^2)\right),\
+    &\le a^{d_*}\left(L_{nj}+C^n(e^{-c m}+m^{C_0}/l^2)\right),\\
  \|P_{2m}-P_m\|_2
     &\le a^{d_*} C^n(e^{-c m}+m^{C_0}/l^2),
  \end{aligned}
