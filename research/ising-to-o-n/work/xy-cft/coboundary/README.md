@@ -267,3 +267,5 @@
 [固定截锥测试向量](template.md)在[横移点的试投影](lateral.md)中直接以 $\alpha$ 给定复幂，保留逐质量界。余量消失强迫二点本身是纯幂。由[有号格点读数](reading.md)可只检验每个奇词与这一根固定腿的线性等式，所有系数均无需未知二点谱或高阶尺度律，使用[正向二项转移](../modular/lattice.md)。
 
 [零向共同平移的投影差](dirichlet.md)把[截锥平均](signed.md)中的正生成元期望写成固定图参数下的实投影差平方积分，也可单调求和一列 Laguerre 频率窗。[抛物线外楔交](../action/moment.md)给相应单侧下界。
+
+[光面上的点磁场](boundary.md)由[缩窗切线估计](../action/contact.md)、[根号有限传播](../modular/oscillator.md)和[能量二次式](../action/speed.md)取得。在 $P_u$ 的半阶图域加上 $P_v$ 和外楔交二次矩权，真磁场点插入是连续形式，全部一阶导数 Lipschitz 的光面剖面酉都按零向几何平移作用。不包含法向导数的作用。
