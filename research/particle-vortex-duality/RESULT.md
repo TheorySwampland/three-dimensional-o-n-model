@@ -142,6 +142,11 @@
 | M23 | [有限正质量下的磁状态方程](work/mass/field.md)和[统一的李杨无零盘](work/mass/zero.md) | M1、M4、M21、重叠区域方法及李杨定理 | 无须柱条件。真实磁化率和质量给逐点复纵场的零点下界。分离见证到非高斯的反向另需文中选列 |
 | M24 | [双变量热磁导数](work/mass/mixed.md)和[联合 Gevrey 界](work/mass/joint.md) | M23、T16、T18、T24 | 有柱和磁热尺度的正质量区间，真实齐次实磁场及热增压联合 Gevrey $3/2$ |
 | M25 | [状态方程有限展开与正场横向隙](work/mass/equation.md) | M22–M23、M21、横向剖面比较 | 保留 M22 的临界识别条件。两项合用等价于正质量，未证两项成立 |
+| M26 | [固定荷片](work/thermal/single.md)、[因果频谱的定量传播](work/thermal/propagate.md)与[阈值附近的流谱权重](work/thermal/weight.md) | M14、M16–M17、T11 | 只加临界柱曲率界。沿 $Rm\to\mu$ 两种流在 $[2\mu,2\mu+\delta]$ 的正谱质量至少 $c\exp(-C\delta^{-2}\log^2(e/\delta))$，$\mu$ 在固定紧段 |
+| M27 | [接线片比较周期谱端](work/thermal/extreme.md)与[横向加倍的增压序](work/thermal/lateral.md) | M13、M20 的接线片、T23 的周期比较、整数荷凸性 | 仅临界柱曲率界，$Rm$ 上下有正界。另有横截面大于总荷的稀薄区域内的多荷能量上界 |
+| M28 | [有源双盖](work/mass/cover.md)和[整数荷的片投影](work/mass/sheet.md) | 有限图双盖恒等式、M27、M13、T23 的绕数比较 | 有限图的投影不等式无柱条件。加柱条件及 $Rm$ 两侧正界后，宽 $nR$ 周期柱一荷缩放质量误差至多 $Ce^{-cn}$ |
+| M29 | [李杨边的割线比较](work/mass/slit.md)、[实背景的两色复邻域](work/mass/background.md)及[横向隙](work/mass/transverse.md) | M21、M23、M4、同向场横向支配 | 不用柱界。正缩放质量且零场磁分离非零时，横向尾读出整份磁反射空间的隙，$\log M(H)$ 对 $H^2$ 局部 Lipschitz，可能超过原格缩放极限 |
+| M30 | [各阶温度导数的共同磁场带](work/mass/partial.md) | M23–M24 | M24 正质量紧段，热磁混合导数界加强至 $C^{k+l+1}(k!)^{3/2}l!$ |
 
 ## T 温度形变
 
@@ -172,6 +177,8 @@
 | T23 | [复温度的二次上界](work/thermal/screen.md)及[周期绕数与连续模](work/thermal/winding.md) | T22、M13、T18 | 正缩放质量区间，得到 $\sqrt u\log^{3/2}(e/u)$ 的一致模 |
 | T24 | [重叠区域的无零盘](work/thermal/disk.md)、[统一导数界](work/thermal/order.md)和[正隙平方根模](work/thermal/root.md) | T21–T23、M13 | 正质量段得到 Gevrey $3/2$ 阶及无对数的质量连续模。测磁词另要磁尺度条件 |
 | T25 | [相关长度换基温](work/thermal/length.md)与[全段正则性](work/thermal/regularity.md) | T24、T18、M17、T15–T16 | 只加柱和热尺度，全段 $m_R^{y/2}$ 一致 $1/2$-Hölder，$1<y<2$。压强斜率及局部响应按文中指数，测磁另加磁尺度 |
+| T26 | [一荷实变分](work/thermal/bend.md)和[近 Lipschitz 模](work/thermal/almost.md) | T23–T25、M27 | 柱和热尺度条件。只需真空有隙的二阶差分上界，正质量段连续模 $u\log^2(e/u)$ |
+| T27 | [全段质量幂的 Lipschitz 界及导数收敛](work/thermal/lipschitz.md) | T26、T25、M28 | T25 的假设下，$m_R^y$ 一致 Lipschitz，$m_R$ 在 $1\le p<y/(y-1)$ 的 $W^{1,p}$ 强收敛。正质量段容许斜率向下跳，不保证有正质量点 |
 
 ## R 径向识别
 
