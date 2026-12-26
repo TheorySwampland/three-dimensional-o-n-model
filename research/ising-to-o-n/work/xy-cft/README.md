@@ -14,9 +14,12 @@
 
 ## 从原格比较接两项目标
 
-[比较及依赖 X1–X53](result.md#磁场唯一性与共形性的原格比较)把已取得的估计与条件检验分开。
+[比较及依赖 X1–X75](result.md#磁场唯一性与共形性的原格比较)把已取得的估计与条件检验分开。
 
 * **从 W 推共形。** [严格维数和碰撞](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Collision/Result.lean#L18)已从 W 给出伸缩律及 $1/2<\Delta<3/4$。沿 [Ising 的条件证明](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)，先在一层内用[命中转体积](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/Erasure/Contact.lean#L38)和噪声平均取得[严格负幂](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/ExternalField/BandPower.lean#L28)，再逐层放大，才能把特殊共形响应局域化。XY 尚缺相应的屏蔽估计。[有号背景](../ising-ii/background.md)阻止直接套用逐背景比较。另有 [H 下的镜奇估计](smoothing/visible.md)、[单盒方向试验](entropy/compass.md)和[自然半径内的后验预测](witten/reveal.md)。H 也仍待证明。
+* **屏蔽的原格输入。** W 加全正边界单臂上界给[两个格距的条件似然正负矩](witten/mesh.md)和[小盒擦场](witten/erase.md)。在 W 下，[两方向弱报告](tilt/shell.md)已能在一片中将真实磁腿响应按严格比例压低。若单盒恢复 (P) 失败，[典型半径处的两枚端位](tilt/step.md)会保留正的条件协方差，而任何固定精度的新增壳报告都只需付壳宽量级的信息。这里尚缺连接两端相关与局部磁响应的比较。[给定两色开闭](erasure/belt.md)后的穿带阈值没有去掉开闭记录。
+* **伸缩律的用途。** W 和 H 下可把[任意有界中圈插入](replica/space.md)放入同一个可见空间。用[两圈专门选择的磁报告](replica/filter.md)，每种输出都能将预选的有限谱压成秩一，给任意预定幂的内外条件总变差。此处各圈之间必须留空，尚未取得平坦观测表上的同类结论。
+* **转动与反演。** [任意固定阶的复旋转拼接](coboundary/vertical.md)在每个格长给出盒单位下分离磁矩的幂次旋转误差，无需 W。[远腿的球谐](atlas/sphere.md)用它将实际反演响应压到球平均与一次球谐。
 
 * [确定真号表](coboundary/grid.md)在每个体积约为 $X_R$ 的胞内读两位。按事先选定的位置，双镜整移和三次抽腿使体积特征函数及固定阶导数的误差至多 $C R^{-1/6}$。[单步反演响应](coboundary/summation.md)趋零就给各聚点共形，二进可和再给全格距唯一和竞争单位分类。另可只在[普通增长纪录](coboundary/record.md)上作[一格移动](coboundary/motion.md)。尚缺实际响应的消失和可和性。
 * 对[自由相对单位的两张原格](kelvin/blind.md)，若没有 W，[真实磁报告的重合](kelvin/superlinear.md)会在一批格距对上按严格超一次的指数下降。已有严格维数的伸缩协变场时，非共形会导致[一次指数的重合上界](kelvin/bilateral.md)。反向估计只对额外加噪的表成立。另有[实际四点有号累加](coboundary/offset.md)的共同平移差恒等式，尚缺对平移不变部分的控制。
