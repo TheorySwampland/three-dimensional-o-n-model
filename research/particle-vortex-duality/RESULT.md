@@ -126,6 +126,8 @@
 | B71 | [加入净流和温变后的非零荷谱底](work/separation/sector.md) | B67、I3、T14、M4、M13、M16、M84、带场配对 | 自由 XY，$Rm\to\mu<\infty$，普通磁矩已有极限且相应联合解析反射空间已构造。在磁场加任意多流、紧支温变或两者的联合真空空间，每个 $q\ne0$ 的谱底仍为 $\lvert q\rvert M$，允许 $M=\infty$。含真实角流且有柱界时中性去真空底为 $2\mu$。未加入一般格距依赖的角片 |
 | B72 | [中心化磁偶极乘流的近似](work/separation/mixed.md)与[自由柱全部荷谱底](work/separation/jump.md) | R38–R40、R15–R16、M84–M85、M91–M92、I3、I7、H1、B67 | 临界自由 XY 标准柱界、同列共形磁矩、$1/2<\Delta<1$、磁应力四点 $B>0$ 及 $Dj=2j$。一流两磁可在壳预测中逼近原流，允许纯磁空间外的维二初级。临界或另取 R15 有界热剂量及 $d_0<2,\Delta_*<1$，$Rm_{\rm ax}\to\mu<\infty$ 时各固定宽度及 $q\ge1$ 有 $R E^{\rm fr}_{q,R}(K)\to e_q(K)$，故 $I_{\rm mag}=G^*$、$M=\mu$ |
 | B73 | [真实单磁原子的保留](work/separation/residue-flow.md)及[短距极限的有限精度检验](work/separation/lens.md) | B72、M1、M13、M41、M49、M53、M55、M92、T7、B69、I7、H1、小接线严格幂 | 同 B72 实际升温，$0<c_0\le Rm_{\rm ax}\le C_0$ 时原格零横动量层原子 $a(b_R)\asymp R^2v_R^2$，$\chi(b_R)\asymp X_R$，正质量极限保留正原子。另在 $s m_{\rm ax}\to0$ 时，只用柱界、同色互离二点趋于正指数幂律及一流两磁壳预测误差 $O(h^A)$，$A>100/(2\gamma-1)$，$\gamma>1/2$ 为小接线指数，即有 $\liminf a(b_s)/(s^2 v_s^2)>0$ |
+| B74 | [小热剂量下互离磁窗与流窗的临界极限](work/separation/tangent.md) | T12、T14、I4、I7、H1、B67 | 三维自由 XY 的临界标准柱界及 T14 热单标条件 $d_0<2$，$b_s\le\beta_\chi$ 且 $(\beta_\chi-b_s)T_s\to0$。按临界磁单位及实际温度的键流，有限组互离小盒中磁流矩与临界之差趋零，含同流窗固定阶相位微分的接触项。互离点核在分离紧集上一致成立，无需磁上指数小于一 |
+| B75 | [两端去接线的单磁下界](work/separation/connector.md)及[接线盒点积的负二次幂界](work/separation/wire-pole.md) | B72–B73、M1、M13、M27、M49、M55、局部钉扎密度及接线预测 | 自由 XY 临界标准柱界下，$\beta_\chi/2\le b\le\beta_\chi$、$m=m_{\rm ax}(b)$、$p\ge1000s$，分别接成两个自由角的盒点积至少 $c(s/p)^2 e^{-mp}$，不限制 $ms$。另取 B73 短距检验的互离二点及一流两磁近似，$sm\to0$，允许临界，则轴向单磁点积 $G_b(n)\ge c v_s^2(1+n/s)^{-2}e^{-mn}$ 对全部 $n\ge s$ 一致 |
 
 ## I 多流与局域性
 
@@ -783,6 +785,8 @@
 | D83 | [宽包络试探的剩余方差](work/diagonal/remainder.md)与[磁通方差和角响应](work/diagonal/bell.md) | G65–G66、G44–G46、G51、G54、G56–G57、D12、D81 | GG 取 $a=d5^{-h}$、$g=e\sqrt a$、$m=\sqrt{2B}g$、$t_h=2Be^2/a$，$B$ 在充分大固定紧段。逐层先热力学再送 $h$，额外冻结盒外标量估计角 Hessian。真实细面协方差亏损在宽平面波 $mq$ 上归一后，按离零紧支光滑权积分，与自由横向极化的误差为 $O(B^{-1})+o_B(1)$，对全部 $N>h$ 一致 |
 | D84 | [物质流的相对频率紧性](work/diagonal/symbol.md)及[任意缓慢趋大的物理质量](work/diagonal/slow.md) | D82–D83、D81、D11–D12、L48、G21、G52、G59–G61、G65–G67、P3、B8 | 同 D82，只需 $t_N\to\infty$、$\mu_N=\epsilon\sqrt{t_N}\to0$。每层任一周期聚点有 D82 的本质一致全频首项，单侧律可用普通上确界，且 $1-U_{N,t_N\pm}\sim1-W_{N,t_N\pm}\sim1-w_N(t_N)\sim e^2/(24\pi\sqrt{t_N})$。未把 $t_N$ 固定为有限值 |
 | D85 | [全动量的相对比较](work/diagonal/broad.md) | D84、L49、D79、D81、D9 | 同 D84，任意 $t_N\to\infty$，允许超过格点截止。$\sigma=\epsilon^2 t_N/2$，物质流协方差与自由复标量角 Hessian $K^{(\sigma)}$、磁通亏损与 $g^2R K^{(\sigma)} R^*/\Lambda^2$ 各有 $1\pm o(1)$ 半正定型界，全部非零动量本质一致。单侧 $1-U\sim g^2\Xi(\sigma)$，固定层单极远距系数另需 D79 的裸质量条件 |
+| D86 | [负裸质量的占时方程](work/diagonal/clamp.md)、[六步回路配对](work/diagonal/vein.md)与[具有指数尾的实面作用](work/diagonal/bellman.md) | D79、D81、G24–G25 | 固定层，$0<\eta<8G_*$、$\lambda>0$ 充分小、$\nu\ge-(8G_*-\eta)\lambda$。充分大偶周期 $n$ 上，标量对数配分扣除常数后为 $-V_n(X)+O_\lambda(n^3\exp(-c\lambda n))$，对全部键及实际面表一致。$V_n$ 在任意实面表上逐面周期一，Hessian 的指数加权绝对行和至多 $C_\eta\lambda^{-9/16}$ |
+| D87 | [刚度等式延至一段负裸质量](work/diagonal/gain.md) | D86、D79–D80、D85、D9 | 同 D86，另取 $0<g^2<C_\eta\lambda^{9/16}$。保留全部周期扇区，定层先热力学再远距，D79 的唯一性、正裸平台及方向一致的距离倒数首项和 D80 多团公式成立，$c_e^2w\lambda_{\epsilon,t}=1$。冻结 GG 中心时，若 $\liminf_N t_N\epsilon/(2e^2)>G_*$，则充分细层均满足条件，未及固定物理质量 |
 
 ## L 格点对偶
 
