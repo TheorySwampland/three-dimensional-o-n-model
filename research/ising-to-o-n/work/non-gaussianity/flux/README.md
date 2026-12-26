@@ -19,6 +19,9 @@
 | F13 | F7、[跨窗两访](../nullcone/fold.md)、[初段反射](../angular/test.md) | [四臂低尾](four.md)在宽二荷纪录上只需双对数半径范围，直接用固定八倍的两根试验 |
 | F14 | F1 的磁密度、[角流位移公式](../../../../phase-diagram/work/neutrality/edge.md)、[单腿推进](../angular/shell.md)的变换 | [两腿共同推进](boost.md)只用角流外侧的反射正性，允许发散的角流单位和连续磁谱 |
 | F15 | F14 | [共同轨道](orbit.md)把一流响应压到每个质量对的单个标量函数，控制其连续能量积分 |
+| F16 | F14 的同侧壳核、[全联合谱锥](../../../../phase-diagram/work/erosion/cone.md)、[半步边界](../frequency/pulse.md) | [整个光锥外](cone.md)的奇偶性适用于任意固定差分的同层磁词 |
+| F17 | F16、F14 的有限次数 | [两腿相反推进](opposite.md)保留总能量和两质量变量，恢复单腿推进 |
+| F18 | F17、[壳一次式](../angular/linear.md)、[跨层脉冲](../continuation/next/ward.md)、[正时间谱](../frequency/mass.md) | [全质量结论](diagonal.md)去掉 F11、F12 的磁谱和对数矩条件。角流发散时按自身振幅定标的同侧响应趋零 |
 
 F2 至 F7 及 F13 的发散结论用某有界区间内有无穷多个磁质量。回归幂小于二时这项自动满足。当前可用的充分条件包括下列任一项。
 
