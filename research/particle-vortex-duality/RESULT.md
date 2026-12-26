@@ -1165,6 +1165,7 @@
 | P41 | [自旋制备的精确能量下界](work/match/spin.md) | S12–S15、I7、I16、I37、P32 与 P38–P40 的操作论证 | 只用 XY。在任一可按单位方格排布的磁代数通道上有 $E\ge a_*\lvert q\rvert^{3/2}$，因而 $0<c_{\rm loc}\le c_*$。用一次时间键的凸性和横镜像长带保留常数 |
 | P42 | [两组虚角正场](work/shell/offset.md)、[方片短柱](work/shell/panel.md)及[外势对偶](work/shell/prepare.md) | S12–S15、M99 的磁柱读数、H53–H54、I37、正场端点配对 | 临界 XY 的 S12 条件。单位方片的实时间磁代数，紧化能量 $D_\epsilon=H+\epsilon J$。任何有界自伴交换子外势 $Y\le D_\epsilon-mQ$ 的真空均值至多 $-(c_*-\delta)m^3$，先定 $\delta$ 再取充分小的固定 $\epsilon$、大 $m$ |
 | P43 | [单位方片的最优通道](work/shell/channel.md) | P42、P32 的相加、P39 的磨光、S15、H54、磁场实时间域及共形作用 | 同 P42。在边长 $W$、时间半宽 $s$ 的开盒里制备平均荷 $b$，总能量至少 $a_*\lvert b\rvert^{3/2}/(W+2s)$。任意固定 $s>0$ 可按 $a_*\lvert b\rvert^{3/2}/W$ 取得渐近上界，故有可平铺的局部操作渐近取等。只指定平均荷 |
+| P44 | [从纯单位点得到小源压强的准确单侧界](work/match/sharp.md) | S12–S15、P20、P27、P33–P35、P37–P43 | 临界 XY 用 S12。连续齐次 GG 固定一份质量及单侧，只要求定标后互离 $\pm1$ 纯核有全尺度匹配。则 $\liminf G(t,H)/\lvert H\rvert^3\ge c_*$、$\limsup A(t,B)/\lvert B\rvert^{3/2}\le a_*$。移动列另用正方形上界，先取长距再取大剂量。未证反向不等式或匹配前提 |
 
 ## U 大磁荷与单点定标
 
