@@ -11,3 +11,5 @@
 | C5 | [扣去交叉行的三方上界](credit.md) $D_*(R)\le2J(R)-\mathcal T(R)\le I_3(B:L:U)$，其中 $L,U$ 是两条正交盘射线 | C1、C2、[整个外部的次一次幂代价](../modular/mean.md)。未控有号冗余的正部 |
 | C6 | [横向反射缝](field.md)将共终压强改成齐次正场 $Q=n^3h M(h)$ 下三只周期盒的无奇绕 FK 概率，保留撤场费用 $Q$ | C3、[振幅格条件](../../switch/observation.md#振幅的偏序)、[有场反射缝](../../walsh/finite/route/torus.md) |
 | C7 | [发散剂量和小片](patch.md)在 $Q=\Pi_n/2\to\infty$ 时，三只周期盒磁化均可比全格，其中一只任意投影在自然片至对面有失败概率 $\le\exp(-cQ^{1/3})$ | C6、[Ward 求和和纵横比较](../../lee/partner.md)。仍需排除这种小片远臂 |
+| C8 | [两段间磁二点的平方和](square.md)由 $C\chi_h^2 A_{n/4}$ 支付，使用同一周期盒的横向磁化率 $\chi_h$，允许任意齐次纵场 | C6、[纵横比较](../../lee/partner.md)、实转移幂的迹及相对熵 |
+| C9 | [短的奇绕圈段](fast.md)在无界压强纪录上以固定正概率同时出现至少 $c A_n$ 条，时间宽度 $n/4$ 内原始访问次数各至多 $C\chi_h$ | C7、C8、[有场稀释](../../walsh/finite/route/thinning.md)、[两片访问](../../walsh/finite/mass.md)。未能排除这样的线族 |

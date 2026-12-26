@@ -2,6 +2,8 @@
 
 **条件定理，研究推导待复核。** 对象为三维零场最近邻铁磁 XY 在磁化率端点 $\beta_\chi$ 的自由态。以下先给模型无关的局部定理。它比较一次真实访问的两份等式极限，允许等式集含正维连续族。它不证明每份等式场在该集合中孤立。
 
+目前输入较少的一条链从[全部有限盒的共同坐标](metric.md)出发。对数密度及高斯后验给真实步的逐盒紧性与有限维正定性。为了得到本页的长度估计，还需[大盒相对尾和投影漂移](metric.md#只留大空间盒的相对尾)或[对数时间窗上的读数](metric.md#允许一次对数时间窗和小幂损失)，以及相对互易。这一条链不用其它分支的真角分隔、柱曲率或错配预测条件。
+
 [Ising II 的全列选择](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/UniqueLimit.lean)使用同一尺度步在等式场附近的解析坐标。[实际配对](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/ActualRelative.lean)在驻定的形式参数上用标记二点的互易性，得到 $G(0)>0$ 和 $|\operatorname{skew}(G Df)|\lesssim|f|$。[弱原函数](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Selection/ChartFinal.lean)再控制真实轨道。这里改用 XY 的[双向降维](../isolation/reduction.md)和[逐项加权估计](../isolation/weighted.md)。可以保留附加方程，只在一次访问的内部检验，配对有有限阶线性判据，也可以直接做两槽的实数比较。不要求控制所有径向极点或所有变分方向的谱。
 
 ## 结果与依赖
@@ -19,7 +21,9 @@
 * R11 仅用 R10 的远壳估计和两份伸缩场的实际实现，得到[单位体积相对熵的严格分离](gaussian.md#稀疏格上的相对熵密度)，可保留有限分箱。此项不假设强规格、共形性或全格距极限。
 * R12 在 H、$h<1$ 下，[有限盒得分的截一差](gaussian.md#只比较两份实际历史上的得分)只要在两份真实历史各自的均值密度下极限为零，也能辨认两份场。
 * R13 [连续字母的后验检验](gaussian.md#连续字母的有限后验检验)只在一阶要求紧性或收缩余项。[第零盒反例](gaussian.md#第零盒的障碍)排除在全部二次增长方向直接做高阶检验。
-* R14 [真实格胞截面](section.md)只在几种掩膜下测有限表的均方预测。由 R11 和一条对数似然恒等式，取得共用的实际坐标和定标。再给[真实步长的相对余差](section.md#只在真实步长上作降维)，可免去全空间解析性。[混合变化](section.md#两份真实读数的混合变化)给 R1 配对的有限维检验。尚缺错配均方小量、实际余差、谱分类、严格正性和互易。
+* R14 [真实格胞截面](section.md)由 R11 和一条对数似然恒等式取得实际坐标和定标。[保留一个方差](section.md#多留一个方差读数时的简化)时可只测一种随机振幅。再给[真实步长的相对余差](section.md#只在真实步长上作降维)，可免去全空间解析性。[混合变化](section.md#两份真实读数的混合变化)给 R1 配对的有限维检验。
+* R15 [正权后验割线](metric.md#一步割线的正权公式)逐盒有[紧的一阶主项](metric.md#固定盒的全部大字母)，在任一有限维切空间可取[有限表的正定配对](metric.md#一张有限表的正定配对)。这里保留所有有限盒，因而不需 R14 的预测收敛。
+* R16 [有限读数外的收缩](section.md#只在有限个读数外要求收缩)和[允许小幂损失的长度界](metric.md#允许一次对数时间窗和小幂损失)给两个进一步的选择判据。真实投影漂移的要求与先作谱分类的版本不同。尚未取得相应的相对余差及互易。
 
 ## 真实访问的两个端点
 

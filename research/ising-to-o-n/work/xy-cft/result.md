@@ -765,3 +765,14 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X301 | [热轨道检验](modulus/orbit.md)只测一枚真磁点的预解向量，要求相对曲率不足 $d$ 的正差平均消失。另可给[某个整数次的单侧界](modulus/power.md)，从局部高次方程退回零能 | X287、X289 | W，$d=\Delta-1/2$。两种检验各自充分。按 $m$ 次折算的 $d/m$ 不能直接用作一次下界 |
 | X302 | [反足点的球柱谱](pairball/packet.md)及[全自旋单位窗](pairball/belt.md)给初级系数 $\sum_{\lvert d-E\rvert\le1} b_{d,j}^2/(2j+1)\lesssim E^{2\Delta-2}(1+E-j)^{2\Delta-5/2}$，$0\le j\le E$。[垂直后裔](pairball/reduction.md)另给扭率相位增益 | X218、[两磁腿空间](pairball/plane.md)、X256 的两权余量 | 此处 $d$ 改指初级维数。单位窗用四点共形、有界能带有限维。相位增益另取 $B=0$ 分支的扭率隙 |
 | X303 | [大圆](pairball/arc.md)、[拟光向](pairsector/profile.md)与[螺旋度二](pairball/polar.md)给旋度势的边值及首项控制。[Casimir 方程](pairsector/casimir.md)的[显式解](pairsector/legendre.md)使乘 $(a^2-c^2)^3$ 后的角积分只留自旋二和四，$a\downarrow1$ 时应趋于 $(32/35)2q/\pi$ | X255–256、X302、[单腿融合](separated/sensor-ward.md) | W、H、(P)、四点共形、$B=0$，$q=2\Delta$。每份固定家族可取端点，尚不能与求和交换 |
+
+## 平静轨道的下降、投影和实际坐标
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X304 | [同一凸帽上的短边](secant/sector.md)和[角误差求和](selection/shift.md#直臂和力可省去全部额外级数)把 X279 的平均误差压到 $C P_k[m^{-1}+\exp(-c\lvert\log v\rvert^{1/3})]$。压强多项式增长时[随尺度缩角](selection/disk.md#切点高度仍趋无穷的开角)可使切点高度仍发散 | X278–279、X284 | 有号上界为原格，直臂及力不再向后多取压强。尚缺闭口增长及全部晚期窗口的下界 |
+| X305 | [下降中选时刻](selection/good.md)只在局部角预算有界的平静中心比较同场的固定角端点，不另要求每段平静窗中有良时刻 | X226、X304、[完美集访问](isolation/passage.md) | $P_k=O(k)$，盘势负变差在二倍时段上一致绝对连续，另有该文的平静识别、势差和完美集条件 |
+| X306 | [磁矩形的平带率](armmotion/rate.md)存在，递减凸，磁空间非平凡时严格正。可用[三楔交的一份有限读数](armmotion/probe.md)对两楔的信息差表示，两侧弱磁压缩后有同一条带率 | X245、[加权压强](modular/mean.md)、[有限输出](fixed/matrix.md) | 任意实现列上有同列带权压强界。尚缺原格角预算到该内禀率的比较 |
+| X307 | [两次实投影](fixed/half.md)的和不超过热准备本身的平方范数，即有整段平静场上的严格单调量。可只测[两列热导数](fixed/packet.md)，或只测[一个窄能窗](fixed/poisson.md)负余量的积分。取等场伸缩不动，非白时全词共形 | X182、X246、[严格单调量的选择](fixed/order.md) | 方差单位任意聚点。原格平静到投影上界尚缺。全列仍需势、同场端点和局部访问输入 |
+| X308 | [全部有限盒的对数密度坐标](relative/metric.md)给实际增益、后验割线、逐固定盒的紧性和任意指定有限维切空间的正定配对 | X227、X283 的[有限割线](relative/section.md)、[逐盒折扣](isolation/discount.md) | 已不要求错配预测极限、H 或 W。实际选择还须一次大盒相对尾或逐盒相对步长、有限投影漂移及互易 |
+| X309 | [正场分段平方和](cofinal/square.md)在无界二进压强纪录 $A_n$ 上迫使至少 $c A_n$ 条[短的奇绕圈段](cofinal/fast.md)以固定正概率同时出现，厚 $n/4$ 内的原始访问次数各至多 $C\chi_h$ | X281、[有场稀释](../walsh/finite/route/thinning.md)、[两片访问](../walsh/finite/mass.md) | 无需 W，$\chi_h$ 为所选周期盒的横向磁化率。还须排除这样的圈族 |
