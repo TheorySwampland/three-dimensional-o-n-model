@@ -7,7 +7,7 @@
 
 记 $s_i=(X_i,V_i)$。用三个实参数表示每条边的 $JX_iX_j+K V_i\cdot V_j$ 及每点的 $uX_i^2$，$m_X$ 是平移不变 Gibbs 态中纵向均值的最大值。原问题读 $(J,K,u)=(\beta,\beta,0)$。
 
-**发散集上的化学势。** 令 $g$ 为单平面沿一根格轴的化学势体增压。对每个 $\beta\in\mathcal D_N$，[双反射与条件平面](work/neutrality/passage.md)给 $g(\mu)\ge|\mu|^3\exp(-C\sqrt{\log(1/|\mu|)})$，共轭定荷能 $e(v)\le |v|^{3/2}\exp(C\sqrt{\log(1/|v|)})$。小增压的区段还须满足[实场磁化率平台](work/neutrality/plateau.md)和[异号源的逐向限制](work/response/return.md)。[同号荷与实际二阶矩](work/response/scale.md)在 $N\ge3$ 给正场刚度 $\rho(h)\gtrsim\sqrt h$，[XY 窗口](work/secondaxis/window.md)将其补至 $N=2$ 且幂次严格小于 $1/2$。这仍允许零场刚度为零。
+**发散集上的化学势。** 令 $g$ 为单平面沿一根格轴的化学势体增压。对每个 $\beta\in\mathcal D_N$，[真实半径的零场棋盘](work/neutrality/tile.md)给 $g(\mu)\gtrsim|\mu|^3/\log^2(1/|\mu|)$，共轭定荷能 $e(v)\lesssim |v|^{3/2}\log(1/|v|)$。[自由内盒](work/response/screen.md)还给小增压时一段距离上的指数下降。小增压的区段还须满足[实场磁化率平台](work/neutrality/plateau.md)和[异号源的逐向限制](work/response/return.md)。[同号荷与实际二阶矩](work/response/scale.md)在 $N\ge3$ 给正场刚度 $\rho(h)\gtrsim\sqrt h$，[XY 窗口](work/secondaxis/window.md)将其补至 $N=2$ 且幂次严格小于 $1/2$。这仍允许零场刚度为零。
 
 **改变作用范围的判据。** 任意 $N\ge2$。$\beta\in\mathcal D_N$ 当且仅当对每个 $t>0$，能在原最近邻模型上加平移不变、每点总强度至多 $t$ 的**有限程单轴铁磁键**使纵向有序。见[有限程增键](work/anisotropy/compact.md)与[按每行总强度的稳定性](work/anisotropy/row.md)。作用范围允许依赖 $t$。保留完整 $O(N)$ 对称时可用[三向几何分布的积](work/anisotropy/range.md)，衰减尺度 $R\ge C t^{-8/9}$、总强度 $0<t\le1$ 给出 $m_R(t)\ge c t^{5/6}$。两类都得到固定 $t$、$R\to\infty$ 的磁化极限，正值的充要条件为 $t>a^{-1}$，其中 $a=\lim_{h\downarrow0}M(h)/h$。尚缺把范围缩回最近邻的步骤。
 
@@ -217,7 +217,7 @@ $$
 
 [XY 中性荷的统一间隙](work/neutrality/marked.md)允许荷量无上界。[定量空间旋转](work/neutrality/rotation.md)适用于全部 $N$ 的零场无磁化周期极限。[空间差分](work/neutrality/difference.md)将 XY 异态中一处删星代价的下界传到其它位置，按距离至多损失八次幂。
 
-**实际接触。** 对零磁化 XY 的任意 Gibbs 态，只要一根预选轴的异号无穷开簇间最近邻接触边数有有限期望，这个态就等于参考态。见[两组同号源](work/sign/wall.md)和[壁探针](work/sign/probe.md)。只要求几乎必然有限时有[全部异号点对分离](work/sign/distance.md)，尚需控制固定位置。
+**实际接触。** 对 $N=2,3$ 在零磁化时的任意 Gibbs 态，只要一根预选轴的异号无穷开簇间最近邻接触边数有有限期望，这个态就等于参考态。见[两组同号源](work/sign/wall.md)、[壁探针](work/sign/probe.md)及[三分量的含洞图](work/sign/hole.md)。若有互奇态，[任意正喷洒](work/sign/mesh.md)后两号无穷簇必有逃逸连接。只要求几乎必然有限时有[全部异号点对分离](work/sign/distance.md)，尚需控制固定位置。
 
 **任意外界。** 对每个固定有限 $N\ge2$，在 $m_*=0$ 时，[稀疏输运](work/sampling/sparse.md)和[带权采样](work/sampling/surface.md)给出某个 $\sigma>0$，可统一取 $9/10231$。任意两份 $Q_{4R}$ 的 Gibbs 核混合在 $Q_{2R}$ 的相对熵至多为 $C R^{2-\sigma}$。在 $Q_R$ 内任取远多于 $R^{2-\sigma}$ 个中心，固定窗总变差的平均以及[给定投影后的正号磁化和实际长臂概率](work/sampling/cluster.md)均趋零。没有排除孤立异常。
 **符号簇。** [无无穷开簇的投影方向](work/sign/subspace.md)构成线性子空间。[平方投影亏量](work/sign/plane.md)与[有限标记核](work/sign/sweep.md)给[三分量的一根轴判据](work/sign/hemisphere.md)。实际符号图一根轴没有异号无穷簇共存就能识别任意态。一个闭半球内的外自旋可随盒变化，中心固定窗仍一致收敛。[四分量](work/sign/partial.md)可用一根无无穷簇的轴加另一根不平行的无共存轴。[中性删点](work/sign/neutral.md)也能识别三、四分量，四分量外界可在某三维子空间中取一个闭半球。另见[逐点削弱的均值张成空间](work/sign/mean.md)。缺口是没有轴假设的任意态。

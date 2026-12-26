@@ -145,6 +145,28 @@
 | B115 | [正交高斯观察](work/resample/observe.md)在保留条件均值及协方差时把剩余不确定性压到一条仿射线 | B114 |
 | B116 | [输出磁化截断](work/centerstep/output.md)在两块响应比较中删掉大磁化读数，四轴时可同时截去两端 | B21，B85，B114 |
 | B117 | [格胞和的高斯逼近](work/contraction/block.md)在低盒和尺度给厚面带精确格胞和与远窗的总变差解耦，另限随振幅选取的有号线性预测 | B4，B65，B79 |
+| B118 | [零场棋盘](work/neutrality/tile.md)将单张振幅表上的传荷放进真实反射，得到 $\mathcal D_N$ 全集的 $g(\mu)\gtrsim\lvert\mu\rvert^3/\log^2(1/\lvert\mu\rvert)$ 及 $e(v)\lesssim\lvert v\rvert^{3/2}\log(1/\lvert v\rvert)$ | A1，B60，B104 |
+| B119 | [真实半径表上的自由内盒](work/response/screen.md)在零磁化发散点保留普通二点的固定比例。若 $a=R^3g(1/R)$ 小，$R\le d\le cR/\sqrt a$ 时 $P(d)\lesssim C(R)d^{-3}\exp(-c'd/R)$ | A3，B23，B60，B118 |
+| B120 | [多对端腿](work/neutrality/release.md)控制条件角图两端接线曲率的指数矩 | B118 |
+| B121 | [同一有限柱](work/neutrality/sheet.md)以柱曲率的振幅自由能夹住两个尺度的化学势增压 | B118–B120 |
+| B122 | [方向曲率](work/neutrality/direction.md)在 $m=0$ 允许任意外界，长度宽度同时趋无穷时的条件柱曲率固定偏差有体积指数尾，另有纯态下界和方向极限 | A1，B118，B121 |
+| B123 | [全部桥同时支配](work/contraction/partition.md)给任意分量的有号源随机分区及两块半径同时减小的耦合 | A3，B79 |
+| B124 | [有号实场](work/contraction/tilt.md)以相反场的配分比控制两类场桥相遇的总概率 | A3，B123 |
+| B125 | [带背景分区](work/contraction/background.md)对 $N\ge3$ 的正纵场保留横核及指定场腿路径，额外扣量读出二次谐波损失 | A5，B123 |
+| B126 | [在原图逐圈去除](work/contraction/clock.md)给全部场腿路径共同的端点函数延拓和二值路径覆盖数比较 | B123，B125 |
+| B127 | [小场反号接缝](work/doubling/mirror.md)在 $N\ge3$ 有序紧区间的二次幂立方上作局部比较 | A7，B49 |
+| B128 | [接缝频带](work/doubling/section.md)给协变局部磁窗与倾斜矩 | B127 |
+| B129 | [接缝压强精度](work/doubling/defect.md)将正场频带传回零场 | B102，B127，B128 |
+| B130 | [单轴 FK 无奇绕事件](work/doubling/reflection.md)在 $N\ge3$ 的有序紧区间读出 $\rho^{-1/2}$ 与任意固定阶真温导，限二次幂宽度 | B49，B102，B127–B129 |
+| B131 | [冻结开闭的代价](work/doubling/pivotal.md)在有序点至少为 $\sqrt L$ 阶，与振幅重权项必须共同处理 | B101，B102，B129，B130 |
+| B132 | [半盒接缝](work/rootwave/parity.md)在首根前以独立 Bernoulli 差表示总荷，首根给公平的一对及奇偶热响应 | A12，B29 |
+| B133 | [放大条件场](work/fieldpower/dilate.md)在原路径上控制标记尾及余程响应负矩 | B43 |
+| B134 | [两块散度](work/resample/divergence.md)在四轴条件图保留旋转中的交叉误差 | B114 |
+| B135 | [高斯观测尺度](work/resample/noise.md)在四轴条件响应中截去两端精度 | B115，B134 |
+| B136 | [两圆周的伴随传输](work/fieldpower/adjoint.md)将两组响应写在同一份带标记的长度空间 | B43，B114，B133 |
+| B137 | [旋转场的凸序](work/fieldpower/convex.md)在 $N\ge3$ 控制确定非负测试的条件磁化及有号测试的二阶耗散 | B134，B136 |
+| B138 | [位移外逃的必要性](work/pressure/escape.md)对 $N\ge3$ 零磁化点，热响应达到平方根阶必须有正场横向位移逃离自然半径 | A14，B11，B25，B112，B113 |
+| B139 | [逐场腿相位导数](work/pressure/phase.md)给全分量两组场各自的横核单调性，去掉 B113 误差的对数因子 | A3，B113 |
 
 ## 改动模型和条件记录
 
@@ -191,6 +213,9 @@
 | D25 | [共用汇点的物理双流](work/solid/junction.md)在假设温带中几乎处处，即使读全有向并表，中心少量颜色与整体交换后的总变差仍有幂次小量 | A8，D2 |
 | D26 | [盒外有向路](work/solid/bypass.md)给两流在汇点附近多项式半径以外仍能换色的高概率保证 | A8，D25 |
 | D27 | [逐箭头抽读](work/solid/thinning.md)在整个中盒用 $R^{-3/2}$ 抽读率，平均总变差至多 $R^{-3/4+o(1)}$ | D2，D25 |
+| D28 | [平方可和改键](work/solid/slope.md)在 XY 假设开温带几乎每点给有号改键后的逐边热响应及其梯度的统一上界 | D4，D20，D25，D27 |
+| D29 | [三点比例](work/solid/triangle.md)用空间旋转和轴值对数凸提高逐边费用的距离幂。初始三点估计适用任意固定 $N$ 的零磁化发散点 | B23，D19，D20，D22，D28 |
+| D30 | [容许多项式增长的削弱](work/solid/tail.md)在同一开温带用每个二进壳的 $\ell^q$ 预算控制远处非均匀削弱 | D19，D28，D29 |
 
 ## 任意零磁化边界
 
@@ -241,6 +266,12 @@
 | F40 | [频率轴的高阶角误差](work/neutrality/axis.md)在历史幂 $1\le q<7$ 下得到正 Yukawa 测度及带格差的相对阶数 $\min(2,(7-q)/2)-\epsilon$ | F17–F19，F25，F26 |
 | F41 | [两组同号源](work/sign/wall.md)在任意非负内源下控制 XY 根只接到远墙的加权概率，允许任意实的横向外场 | A2，B72 |
 | F42 | [右半平面壁探针](work/sign/probe.md)在 XY 零磁化时对任意 Gibbs 态，仅需一根轴的异号无穷簇实际接触边数期望有限，即该态等于参考态 | A2，F1，F8，F41 |
+| F43 | [含洞的三分量外墙](work/sign/hole.md)将 F42 推广到 $N=3$，只用一根轴的实际接触数一阶矩 | F1–F4，F10，F11，F41，F42 |
+| F44 | [异态的正喷洒](work/sign/sprinkle.md)在 $N=2,3$ 任意正强度下使两号无穷簇由原图及喷洒并图连通，允许删任意有限集 | F1，F4，F42，F43 |
+| F45 | [只在匹配上喷洒](work/sign/mesh.md)可限于任意预定有界间隙的边集。仍允许中途走真实有限簇 | F44 |
+| F46 | [有限角扭片](work/rootwave/phase.md)在发散集控制横向频率轴的角流下界，$c(t)/t$ 的正对数损失按尺度平均有界 | B108，F26 |
+| F47 | [法向角流](work/rootwave/seam.md)用复移位在发散集得到 $J(R)\ge R^{-4}\exp(-C\sqrt{\log R})$ 及有界平均对数损失 | F46 |
+| F48 | [光滑角流与柱曲率](work/neutrality/column.md)在 $N\ge3$ 的零磁化点给 $c(t)$ 与 $g(t)/t^2$ 两个对数积分的收敛等价性 | B120，F27 |
 
 ## 普通自由盒定心
 
@@ -271,12 +302,13 @@
 | G23 | [全轴倾斜的单轴边缘](work/oneaxis/marginal.md)给 $N=9$ 的相对熵差条件及单点反例，仍需实际格点估计 | G15–G18，G21 |
 | G24 | [单色倍乘余项](work/oneaxis/double.md)把两份同色偏移的代价拆为相对熵及给定配对后的反向颜色权 | G17，G18 |
 | G25 | [局部匹配强制换色](work/oneaxis/relay.md)给颜色失衡的积分估计，仍需控制指数矩 | G17，G24 |
+| G26 | [半柱桥的耦合](work/oneaxis/bridge.md)表明若自由盒有定心异常，则直段上同一梯度代价有正幂放大 | E1 |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B117，C2，C6。XY 另有 D4–D6 及 D10–D17 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B139，C2，C6。XY 另有 D4–D6 及 D10–D17 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
 | 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，C4，C6，C7 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
-| 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41，F42 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
+| 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le9$ 自由盒定心 | A2，G12–G16，G17–G23 | 提高放大偏移允许范围或增强平面合并的收益 |
