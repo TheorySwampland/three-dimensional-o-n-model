@@ -436,3 +436,17 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X133 | [多帽交叠正性](current/cell.md)及[双面延拓](current/interval.md)给[六面直棱柱](current/cap.md)。取[同向附加窗](current/outer-probe.md)并按最后越界轴移入，得[全部盒外的有号预测](current/outer.md) | [镜合迹](zero/boundary.md)、[内图读数](current/cut.md)、[移入一帽](current/activate.md)、[分离解析图](../ward/flux/chart.md) | 磁高斯列，实际格胞二点平方局部有界，允许平方接触。中心测试非负，无须假定削弱图也是高斯 |
 | X134 | [平面及两平行面](zero/local.md)上的有号预测允许实际二点平方和无界 | [分离矩](zero/pair.md)、[混合核](zero/mixed.md)、[正剂量延拓](zero/continuation.md) | 磁高斯列、任一正普通历史指数和极限二点局部平方可积 |
 | X135 | [两根分开及逐图重选](row/adjust.md)保留真实余图的删点费用。[细线首达表](row/branch.md)排除任意切口直接沿用旧表 | X93、[顺序擦环](row/online.md)、[探针损失](row/drift.md)、[首达表](saddle/dispatch.md) | 未控制正系数重选的费用。完整立方体面的补偿仍开 |
+
+## 一枚弱外端
+
+对在 $Q_{4s}$ 内完整、外部可任意删弱的有限原格子图，令 $M_1(s)$ 为[单根硬端比较 (1)](screening/single.md#单根条件)的最小常数，$M_{\le s}$ 为其上包络。以下 $a_s^2$ 为全格轴向复点积，$\Gamma_s$ 同 X111。所有等价结论均固定 W、H。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X136 | [横色簇的逐盒质量](screening/single.md)将中间同向正场的屏蔽长度压到 $CrM_{\le r}$。U 等价于 $\sup_s M_1(s)<\infty$ | X117–118、[真实簇的体窗](arm/chamber.md)、[穿壳链](arm/annular.md) | W、H。每个小盒内只撤当地弱场，不能直接增大带有三个场标的全部内边 |
+| X137 | [场路和真空圈的联合预删](pruning/field.md)保留删除记录。在远处时间势下，从任意弱点接到实际场的横路命中小盒，只须用一次 $M_1$ 换成同场横向核 | X112、[条件删圈](winding/soup.md)、[相位曲率](../lee/phase/rayleigh.md) | 预删恒等式为有限图，局部保护和换端按该文的假设 |
+| X138 | [先后改两条真实横路](pruning/transfer.md)给 $\Lambda_{\le R}\lesssim_{\epsilon,\theta} M_{\le\theta R}^{2+\epsilon}$ | X111、X113、X115、X137 | W、H，固定 $\epsilon,\theta>0$。同 X116 的反向比较仍不足以闭合 |
+| X139 | [一端完整的普通桥](pruning/window.md)以远离完整内窗的一道厚带作时间检验，$M_1(s)\le C(1+t)+C P_s(t) M_1(\lfloor\eta s\rfloor)$。在固定 $t$ 上越过一次门槛，即得 U | X118–119、X137–138、[内窗下界](arm/point.md) | W、H。$P_s$ 按本图二点除过，须对任意弱外端一致。X114 的端部正锥仍有内半径误差 |
+| X140 | [同号实际配偶的一访](aperture/visit.md)给外环时间加权误差的严格次一次幂。原场另加按弱端二点安排的一组外环场 | X112、X115、X116 的[相邻阶费用](marked/aperture.md) | W、H。保留小窗处弱响应。无时间权时还缺下尾 |
+| X141 | [两团分离预测](twoleg/shell.md)保持同一份双弱端响应。[不同宽度下的选阶](twoleg/balance.md)将命中比较化到自由小盒预测及全格磁窗的三项比值 | X115–116、[单份桥插入](marked/packet.md)、[分离盒](screen/period.md) | 分离估计用 H，选阶加 W。尚缺两团反射配对下界及相邻阶分离 |
+| X142 | [高阶同号腿的加入比](column/packing.md)给弱磁化区荷数的负幂。用[单份实色路的边标记](column/edge.md)得互异贯穿路的阶乘矩 | [同号比](axis/shift.md)、[同号合并](amplitude/split.md)、[二荷指数](pole/exponent.md) | 标记恒等式为有限图。加入比用 W、文中局部上盖，无 H。贯穿条数尚有 $s^2 b_s$ 的幂损失 |
