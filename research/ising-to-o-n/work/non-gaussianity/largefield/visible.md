@@ -4,7 +4,10 @@
 
 ## 结论
 
-三维最近邻零场单位球面，固定有限整数 $N\ge3$，取[偶周期磁化率端点](../../continuity/endpoint.md)及该温度的周期热力学极限。假设 W，沿[可积二荷纪录](../duplicate/cut.md#结论)及磁链共同子列，先热力学后格距。允许一般正 Yukawa 混合。
+三维最近邻零场单位球面，固定有限整数 $N\ge3$，取[偶周期磁化率端点](../../continuity/endpoint.md)及该温度的周期热力学极限。假设 W，先热力学后格距。采用下列任一组二荷纪录与磁链共同子列，允许一般正 Yukawa 混合。
+
+* $N\ge3$ 时的[可积纪录](../duplicate/cut.md#结论)，$1<\rho<3/2$。
+* $N\ge5$ 时的[两平面宽纪录](../onset/planes.md#结论)，$3/2<\rho<2$，可由磁增长下界选取。
 
 $w,f$ 为非零非负光滑紧支体窗，实色用 $\sqrt2s^1$，磁窗含 $R^{-3}/\sqrt{g_R}$。写 $\mu_{w,f}$ 为未归一普通桥，寿命 $T$、时间 $s$ 用 $R^3 b_R$ 单位，位置 $I_s$ 用 $R$ 单位。$q_s$ 是截至 $s$ 扣去实际时间后的平方半径，允许停留内切口，$V_q$ 为实际半径下的单色二点，$G$ 是初图的极限磁核。记
 $$
@@ -51,14 +54,14 @@ $$
 
 ## 后段的本胞时间
 
-取固定非负光滑紧支 $\psi$，$L_{s,T}(\psi)=\int_s^T\psi(I_t)dt$，记 $L=L_{0,T}$。按[保留全部微观前段的切口 (1)](../duplicate/cut.md#结论)，
+取固定非负光滑紧支 $\psi$，$L_{s,T}(\psi)=\int_s^T\psi(I_t)dt$，记 $L=L_{0,T}$。按[保留全部微观前段的切口 (1)](../duplicate/cut.md#结论)或[两平面切口 (1)](../onset/planes.md#结论)，
 $$
  \begin{aligned}
  &\int d\mu_{w,f}\int_0^T\phi(I_s)J_s L_{s,T}(\psi)\,ds\\
  &\qquad=\alpha\int d\mu_{w,\psi p_f}\int_0^T\phi(I_s)J_s\,ds+o(1).
  \end{aligned}                                                       \tag{4}
 $$
-这是唯一使用可积纪录之处。$J_s$ 只读已走段，$\psi p_f$ 是光滑紧支窗。
+这是唯一使用无留侧换端之处。三、四分量的宽纪录即使用不到此式，(1) 和本页的当前图结论也已由[全前缀首根比较](../spur/lock.md)及[末图恢复](../unmarked/extra/weak.md)给出。$J_s$ 只读已走段，$\psi p_f$ 是光滑紧支窗。
 
 把 $K$ 所在的一座固定大盒划分为边长 $\delta$ 的半开胞 $A$。在 (4) 为每枚胞取 $\phi=\psi$ 为值在 $[0,1]$、在 $A$ 上为一、支于同心三倍胞的光滑窗。因两端势局部有界，$G(f,\psi p_f)\lesssim |A|$，而 $w\to f$ 的 $\phi$ 时间均值在极限等于 $\alpha\int\phi p_w p_f\lesssim|A|$。用 (2) 并求和，有
 $$
