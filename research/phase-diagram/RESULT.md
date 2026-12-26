@@ -255,6 +255,12 @@
 | B219 | [局部耗时取根](work/doubling/determinant.md)在固定有序点给出至多 $N-1$ 个位置上的两律共同极限 | A1，A17，B218 |
 | B220 | [第三轴的正卷积补偿](work/doubling/compensate.md)使开、闭取根的前后耗时及边通过数在任意固定窗口有相同的共同子列极限，适用 $N\ge3$ 有序点 | A1，A17，B36，B218，B219 |
 | B221 | [有序开迹的整条时间与步数](work/doubling/profile.md)在 $N\ge3$ 给共同的 Beta 比例和所有前缀对预定权的均匀化 | A1，A17，B218，B220 |
+| B222 | [顺次指定方向](work/fieldpower/predict.md)允许按已读总次数选择点及该点的系数函数 | B208，B211，B212 |
+| B223 | [低精度辅助记录](work/fieldpower/preview.md)允许先看全图另一份独立计数再顺次决定 | B211，B222 |
+| B224 | [在每键插两个高斯点](work/fieldpower/subdivide.md)使给定辅助记录后的半径得分在同一色格正交，可测试重抽磁化 | B175，B203，B206 |
+| B225 | [球谐判据](work/fieldpower/criterion.md)用两重截断给压力估计。被动图二次球谐若有 $p<8/3$ 的比较则弱场幂严格提升 | B203，B224 |
+| B226 | [球面热核边](work/fieldpower/cable.md)给端点沿边移动时的一阶关系和驻点方程 | A18，B225 |
+| B227 | [分场的共同角表示](work/fieldpower/phase.md)用正极点和二元行列式同时读高次谐波，并给热核边的跨臂约束 | A3，A18，B226 |
 
 ## 改动模型和条件记录
 
@@ -623,6 +629,23 @@
 | G85 | [双向导数](work/centerstep/stiffness.md)与内部位移平方互控到截面积误差 | G82–G84 |
 | G86 | [后验线性响应](work/response/capacity.md)以每处割面上的后验响应给真实协方差的容量上界与非负余项 | G81 |
 | G87 | [有限程逆算子](work/response/propagator.md)将两端协方差界改写为减弱跨块键后的协方差沿真实报告的积分 | G86 |
+| G88 | [两次旋转](work/oneaxis/cross.md)给条件角的四阶比较 | G38，G56，G68，G69 |
+| G89 | [四份同均值读数](work/oneaxis/split.md)给加权记录的分离 | G56，G88 |
+| G90 | [方向次序](work/oneaxis/logit.md)将分离代价写成累计位移下界 | G88，G89 |
+| G91 | [开路的去重访问](work/oneaxis/range.md)识别方向位移的总量 | G88，G90 |
+| G92 | [符号双流的必经边](work/oneaxis/pivotal.md)进一步限制方向位移的有效位置 | G88–G91 |
+| G93 | [微小转角](work/oneaxis/micro.md)联系大伸长和端权的变化 | G81–G83，G85 |
+| G94 | [高斯读数的切向代价](work/oneaxis/raw.md)加大点场对角方差时仍可一致估计 | G82，G85，G93 |
+| G95 | [弦距的两支](work/oneaxis/fork.md)给高斯输运的首项修正 | G94 |
+| G96 | [球面对数成本](work/centerstep/sphere.md)有统一的转角上界和邻边能量比较 | G79，G82 |
+| G97 | [连续转动](work/centerstep/arc.md)留出球面位移的四次余项和导数谱余项 | G96 |
+| G98 | [测地平方成本](work/oneaxis/geodesic.md)保留 G96–G97 的估计且去掉奇异项 | G96，G97 |
+| G99 | [欧氏输运的矩阵耗散](work/centerstep/dissipation.md)将中点矩阵的导数控制到边界与位移平方阶 | G81，G84，G85，G93 |
+| G100 | [大伸长的软方向](work/centerstep/soft.md)与真实场对确定方向的曲率约束 | G84，G99 |
+| G101 | [随机分块](work/oneaxis/disperse.md)给固定谱段的位移插值 | G82，G83，G96–G99 |
+| G102 | [测地输运的曲率](work/oneaxis/curvature.md)给中点矩阵的协变导数和有限谱段界 | G98，G99，G101 |
+| G103 | [空间块的 Witten 估计](work/oneaxis/witten.md)用位移二、四次量控制完整谱余项，指数依次为 $3/5,2/5$ | G79，G97–G99 |
+| G104 | [只用公共柱内部](work/oneaxis/interior.md)给 $Lq\lesssim X/L+X^{4/5}Y^{1/5}$，还可只读位移超过门槛的二次量 | G79，G98，G103 |
 
 ## 表面压强和两种阈值
 
@@ -659,12 +682,24 @@
 | H29 | [穿越响应谱](work/contraction/cross.md)沿定积与定比曲线分别给纵横和差的正混合 | B150 |
 | H30 | [相邻两层的联合观测](work/response/pairmode.md)对所有跨层矩阵元给同一半正定余项与迹积分预算 | B3，H27 |
 | H31 | [层 Markov 响应](work/response/pairfilter.md)将后验梯度平方的两个区间积分写成相邻层衰减，给竖向磁化率导数下界 | H27，H30 |
+| H32 | [有序块磁化的负矩](work/rootwave/chaplet.md)和方向估计去掉原有的小幂及对数损失 | A12，B39，B40，B182–B184 |
+| H33 | [同面实场与化学势](work/rootwave/termination.md)给开路和剩余分量谱隙的比较 | B139 |
+| H34 | [非零实场的复邻域](work/rootwave/biased.md)在同一平面放入实化学势 | A6，B170，H33 |
+| H35 | [剩余轴层谱](work/rootwave/loaded.md)给 $N\ge3$ 倾斜开路的谱读数 | B178，H33，H34 |
+| H36 | [前两项逆矩](work/rootwave/ledger.md)约束带偏移的谱重 | H12，H34，H35 |
+| H37 | [移动的化学势](work/rootwave/moving.md)在 $N\ge3$ 有序点、$\mu/\sqrt h$ 有有限极限时给剩余轴的缩放层谱 | A7，B170，B178，H34–H36 |
+| H38 | [化学势接触面](work/rootwave/facet.md)若有不同的荷斜率，磁化上界的平方关于荷严格凹 | B178，B190，B197，H34 |
+| H39 | [额外正交场](work/rootwave/spare.md)在 $N\ge4$、$\mu>0$ 只给二次增压 | B188，H33，H36 |
+| H40 | [随机正交场](work/rootwave/noise.md)可生成具有任意符号的二次扰动 | H34，H39 |
+| H41 | [同层二点](work/rootwave/portrait.md)给磁化平方关于荷及正交读数的联合凹性，严格性限有有限支撑斜率的相应弦 | H38，H40 |
+| H42 | [周期脉冲](work/rootwave/pulse.md)用时间原函数平方控制任意固定周期的场差 | H36，H38 |
+| H43 | [错层正交二点](work/rootwave/lag.md)保留接触面的联合凹性，未给一般错层严格性 | H38–H42 |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，F59–F65，F71–F82，F91，F92，F99–F106，F110–F145，C2，C6，C10–C18，H7–H31。XY 另有 D4–D6、D10–D17、D31–D95 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B227，F59–F65，F71–F82，F91，F92，F99–F106，F110–F145，C2，C6，C10–C18，H7–H43。XY 另有 D4–D6、D10–D17、D31–D95 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
 | 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，F129–F138，C4，C6，C7，H7–H16 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
-| $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G87 | 提高放大偏移允许范围或增强平面合并的收益 |
+| $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G104 | 提高放大偏移允许范围或增强平面合并的收益 |

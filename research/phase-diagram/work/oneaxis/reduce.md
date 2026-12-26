@@ -45,7 +45,7 @@ $$
 
 对保留的边端，置 $l_i=L_i\mathbf1_{L_i\le t^{-\delta}}$。由[转角公式 (3)](../centerstep/move.md#比较两张平面)，所需角词可取
 $$
- \begin{array}{c|c}
+ \begin{array}{c|c|c}
    w_j & r_j & d_j\\ \hline
    \theta_i-\theta'_i             & |A_i| & |A'_i|\\
    \psi-\psi'                      & R & |C'|\\
@@ -111,7 +111,7 @@ $$
        M\le C L^C t^{-\delta}
                  \left[\sqrt{B A}+\lambda L^C t^{-2\delta}\right],
         \qquad
-        A=n^{-1}\sum_{j,a\in N_j}\mathbb E_\sigma
+        A=n^{-1}\sum_j\sum_{a\in N_j}\mathbb E_\sigma
              |\mathbb E_\sigma[A_a\overline{B'_j}\mid x_A]|^2 .      \tag{9}
 $$
 

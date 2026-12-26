@@ -47,7 +47,7 @@ $$
 
 ## 任意临界边界
 
-* 自由柱可将[所有切口同时减到迹三](work/centerstep/posterior.md)或用[完整报告](work/centerstep/fourth.md)。同强端场的[一阶响应](work/response/capacity.md)及[减弱跨块键判据](work/response/propagator.md)都还须控制增益沿高斯记录的累积。
+* 自由柱可将[所有切口同时减到迹三](work/centerstep/posterior.md)或用[完整报告](work/centerstep/fourth.md)。同强端场的[一阶响应](work/response/capacity.md)及[减弱跨块键判据](work/response/propagator.md)都还须控制增益沿高斯记录的累积。直接在真实球面用[空间块内平滑](work/oneaxis/witten.md)已经控制全部大谱。以 $X,Y$ 记公共柱中部的位移二、四次量，[内部估计](work/oneaxis/interior.md)要求中心异常时 $X^4Y\gtrsim L^{10}\log^5L$，尚缺位移尾的独立上界。
 
 * 对所有 $N$ 的任意外界，[带权采样](work/sampling/surface.md)把任一固定偏差的异常点数压至 $O(R^{2-9/10231})$，[长臂](work/sampling/cluster.md)允许各中心预先取不同投影轴。仍可能在指定点异常。另见[无无穷开簇的方向](work/sign/subspace.md)与[平方投影亏量](work/sign/plane.md)。[消去配对余项](work/sign/sweep.md)已使[三分量一根轴无共存](work/sign/hemisphere.md)及[四分量两轴条件](work/sign/partial.md)足够。三分量剩下的异纯态必须对每根预定轴几乎必然有异号无穷簇共存。定量地，见[逐边选桥](work/sign/scale.md)和[两份开边](work/sign/double.md)，尚须控制实际接触边。[XY 的壁探针](work/sign/probe.md)及[三分量含洞外墙](work/sign/hole.md)只需某一预选轴的实际接触边数一阶矩有限，就能推出该 Gibbs 态等于参考态。
 
