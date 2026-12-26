@@ -71,6 +71,13 @@
 | L8 | [多标记树界的推广](work/lattice/mark.md)、[连续余项的识别](work/lattice/residual.md) | L6、指定 GG 气体构造 | 识别依赖另证的多标记输入 (T)，不能只援引两标记声明 |
 | L9 | [两种反射和连续张量分解](work/lattice/positive.md) | L6、L7，识别为原 GG 另用 L8 | 需要相应的联合极限。分母选为同一模型的磁通小数部分时不需要 L8 |
 | L10 | [热算符为面磁通平移](work/lattice/temperature.md) | L5、L7 | 适用非均匀温度，核对同面多次插入 |
+| D1 | [闭整数位移、局部倾斜与体积指数集中](work/diagonal/tilt.md) | G2 的气体构造 | 固定层，需将真空气体估计用于新乘子。属新增纸面推导 |
+| D2 | [双盖去错缝，恢复面对角反射正性](work/diagonal/cover.md) | D1、原格闭性 | 辅助双盖和原环面用同一质量反项 |
+| D3 | [连续磁通全阶正交协变及任意镜面反射正性](work/diagonal/rotation.md) | G1、G5、D2、I4–I5 的几何方法 | 所选气体窗口，轴向量反射，不用自旋侧的周期方差前提 |
+| D4 | [磁通全动量谱与局域重构](work/diagonal/spectrum.md) | D3、G2–G4 | 正的有限质量测度，线性谱底未认同为孤立粒子 |
+| D5 | [联合局部律与格点反射](work/diagonal/local.md) | D1、D2、带局部插入的气体推论 | 新增到模长与键读数的推导 |
+| D6 | [冻结每层反项后取任意边长](work/diagonal/freeze.md) | D5、压力比较 | 逐层固定一个反项聚值；不推出反项或连续极限唯一 |
+| D7 | [任意局部读数的红外界](work/diagonal/infrared.md)与[密度集中](work/diagonal/density.md) | D5、D6、径向矩界 | 未另重标的标量密度在所选聚点退化 |
 
 ## 交接
 
