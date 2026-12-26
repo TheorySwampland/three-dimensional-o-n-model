@@ -80,6 +80,8 @@ $$
 
 **重入。** XY 的有序集已知为一个区间。对一般 $N$ 仍须排除有序分支的有限右端，也不能预设 $\mathcal D_N$ 为区间。
 
+**有序长柱。** 在 $L$ 为偶数、能量为 $O(1/L)$ 的整个窗口，[两层亲和度](work/doubling/affinity.md)和[内部类型次序](work/doubling/degree.md)给[全部振子、横动量和整数重数](work/doubling/oscillator.md)。以重数空间计，减去 $C_{\mathcal R}/(2\rho L)$ 后的 $LE$ 趋于 $2\pi\sum_{k\ne0}|k|a_k$，内部次数至 $D\sqrt L$ 一致。对真实立方周期，[整除事件](work/doubling/permutation.md)给出任意两个有序温度之间普通键数差的积分，仍须控制其正部。
+
 [固定长宽比的压强](work/doubling/shape.md)和[长时间的谱分离](work/doubling/filter.md)将二次幂宽长柱的能量差归到各荷首态，副本外谱隙为 $(2\pi+o(1))/L$。[整数分块](work/doubling/even.md)推至全部偶宽，并给面积时间的迹范数收敛。另见[两面似然](work/doubling/lag.md)与[首荷的温度导数](work/doubling/pulse.md)。[整面只穿一次的配对圈](work/doubling/crossing.md)控制额外切面的预测方差。[高斯切面](work/doubling/plane.md)将有限右端所需的负周期能量差定位到单面 Fisher 信息的差。[周期能量差](work/thermal/excess.md)把刚度的对数导数归到同一键在周期盒倍增前后的变化。[两张切面](work/disorder/seam.md)分离绕数温度导数中的正项，仍有两份协方差。[半格记录](work/inequality/half.md)给所有 $N\ge3$ 在保留部分旧记录时的严格增益，尚须[转换边缘](work/inequality/mobility.md)。见[有序分支与首根](work/thermal/README.md)及[群上正定核的限制](work/inequality/orbit.md)。
 
 * 任意 $N\ge2$，[沿变场的均值](work/thermal/motion.md)、[平滑频带](work/thermal/packet.md)和[一枚真实近邻能量插入](work/thermal/velocity.md)给出[刚度的温度导数](work/thermal/slope.md)。在有序集内的任意紧区间，$m_*,\rho,m_*^2/\rho$ 均为 $C^{1,\gamma}$，$0<\gamma<2/3$。这仍未限制导数在分支端点附近的符号。

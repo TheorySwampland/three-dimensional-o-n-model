@@ -30,6 +30,8 @@ $$
 * 对 $N=2,3,4$，$\beta\in\mathcal D_N$ 可用任意小的单轴增键或单点易轴使纵向有序来判别。见[单轴](work/disorder/axis.md)、[四分量](work/disorder/four.md)和[可和区](work/disorder/stable.md)。$N=2,3$ 的下界可取线性。完整旋转对称的[增程判据](work/anisotropy/handoff.md)适用于所有有限 $N$，但作用范围随扰动变小而增长。[冻结一轴或一平面](work/resample/mass.md)给任意边界下条件自由二点的次指数负矩，尚未由此得到增加条件键时的正磁化。[每点至多六条增边](work/contraction/permutation.md)已能保留各向同性，有序的固定匹配环境一般非周期。两条路线都还缺传回原模型的一步。
 * [同号源与实际二阶矩](work/response/scale.md)在 $N\ge3$ 的发散点给正场刚度 $\rho(h)\gtrsim\sqrt h$，化学势增压全尺度下幂 $10/3$。另有[异号分层](work/response/return.md)的零场二点上界和实场平方根的距离微分。尚须把长距离实场响应压回最近邻。
 
+* [有序长柱的谱](work/doubling/oscillator.md)现在可读到 $LE$ 有界的全部窗口，包括增长的内部次数和振子重数。固定阶温导仅在另有证明的范围使用。若有有限右端，[立方周期上逐圈绕数被 $N$ 整除](work/doubling/permutation.md)所给真实边数超额积分必须无界。
+
 * 对有序分支，令 $a_L$ 为零场周期盒的最近邻点积，$\rho$ 为体刚度。[周期能量差](work/thermal/excess.md)给出沿二次幂 $L$ 的极限 $L^3(a_L-a_{2L})\to 7(N-1)\rho'/(48\rho)$。收敛在分支内部紧区间上一致。若有有限右端，该极限函数在趋向右端时积分将降至负无穷。不能直接把紧区间误差积分到端点。
 * [两张切面](work/disorder/seam.md)把真实温度导数分成正项和两份协方差。尚缺后两项之和的负部除以 $\rho$ 后在右端附近的可积界。另一条[半格重采](work/inequality/half.md)保留较低逆温度的记录时有严格增益，尚缺换回较高逆温度的真实记录。$N=3,4,6$ 另见[首根留数](work/thermal/vacancy.md)。
 * [大分量窗口](work/large/beyond.md)把全部候选相界压至 $NG_0-\sigma$ 附近宽 $O(N^{-1/2-\eta})$ 的区间。[周期穿越](work/large/over.md)仍需 $L\le N^{1+10^{-6}}$。即使对每个固定幂都成功，也不允许先固定 $N$ 后送 $L\to\infty$。没有证明存在对所有 $N>N_0$ 的阈值重合或无重入。
@@ -38,5 +40,5 @@ $$
 
 * 对所有 $N$ 的任意外界，[带权采样](work/sampling/surface.md)把任一固定偏差的异常点数压至 $O(R^{2-9/10231})$，[长臂](work/sampling/cluster.md)允许各中心预先取不同投影轴。仍可能在指定点异常。另见[无无穷开簇的方向](work/sign/subspace.md)与[平方投影亏量](work/sign/plane.md)。[消去配对余项](work/sign/sweep.md)已使[三分量一根轴无共存](work/sign/hemisphere.md)及[四分量两轴条件](work/sign/partial.md)足够。三分量剩下的异纯态必须对每根预定轴几乎必然有异号无穷簇共存。定量地，见[逐边选桥](work/sign/scale.md)和[两份开边](work/sign/double.md)，尚须控制实际接触边。
 
-* 普通自由盒固定中心的全列收敛，已有 $N\le4$，另有[形式化的 $N\ge12$](input/README.md#任意临界边界)。[五平面研究推导](work/centerstep/center.md)在任一零磁化点再给 $N=10,11$，待复核。尚余 $5\le N\le9$。现有对数幂的上限为 $\log\lfloor N/2\rfloor/\log(1/0.2002)$，需越过一。在零场可逼近态中，[一个平移周期](work/rod/line.md)足以确定参考态。两者都没有覆盖任意外自旋。
+* 普通自由盒固定中心的全列收敛，已有 $N\le4$，另有[形式化的 $N\ge12$](input/README.md#任意临界边界)。[五平面研究推导](work/centerstep/center.md)在任一零磁化点再给 $N=10,11$，待复核。尚余 $5\le N\le9$。现有对数幂的可由[一、二次代价](work/centerstep/rate.md)推进到 $\log\lfloor N/2\rfloor/\log(1/0.2155)$，需越过一。在零场可逼近态中，[一个平移周期](work/rod/line.md)足以确定参考态。两者都没有覆盖任意外自旋。
 * XY 任意外角下，见[边界交接](work/center/status.md)及[条件核索引](work/interface/README.md)。若有互奇态，按独立均匀角固定某些无限稀疏集后仍有互奇态。[真实外墙](work/interface/wall.md)给出固定厚度薄层的条件尾平凡。还缺从薄层到原全格的控制。[相位导数](work/center/phase.md)中须控制记录概率随转角的重新分配，[两臂前段](work/interface/gram.md)中须控制相交修正。

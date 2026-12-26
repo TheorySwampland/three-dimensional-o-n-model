@@ -128,6 +128,9 @@
 | B98 | [实心球投影](work/rootwave/alignment.md)由两磁窗对齐的有界正权直接计算有序内部的能量增量 | B97 |
 | B99 | [跨窗荷与同窗腿](work/rootwave/charge.md)将方向测试换成三份正图，温导只读普通键副本数之差 | B17，B31，B41，B97 |
 | B100 | [单开迹](work/rootwave/single.md)用端点时间差分布及其真实温导提取有序区刚度 | B31，B51，B52，B53，B74 |
+| B101 | [固定长宽比两层亲和度](work/doubling/affinity.md)在有序点给定首层方向，比较移位与扭转后的对层核，读出零模和全部非零振子 | B17–B19，B31，B39 |
+| B102 | [真实周期整除事件](work/doubling/permutation.md)给立方盒的逐圈概率渐近及两个有序温度间的能量积分 | B82，B101 |
+| B103 | [宽度倒数尺度的完整谱](work/doubling/oscillator.md)给有序点所有 $LE=O(1)$ 的横动量、内部类型与重数。不变子空间首激发趋 $4\pi/L$，总重数十 | B31，B80，B101 |
 
 ## 改动模型和条件记录
 

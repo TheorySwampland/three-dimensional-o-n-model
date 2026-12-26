@@ -29,4 +29,4 @@
 
 ## 后续问题
 
-有序相内取周期正方截面，面积为 $A$。[各荷最低能](../../ising-to-o-n/work/uniform-phase-diagram/cylinder/coefficient.md)与[全部低能级及其重数](../../ising-to-o-n/work/uniform-phase-diagram/cylinder/trace.md)是两个不同的结论。原稿对后者覆盖 $N=2,3,4$。研究重入时得到的[长时间谱分离](../work/doubling/filter.md)和[全部偶数横宽](../work/doubling/even.md)将其推广到每个固定有限 $N\ge2$，包括 $N\ge5$，待复核。该谱结论还没有给出最近邻热响应的符号。
+有序相内取周期正方截面，面积为 $A$。[各荷最低能](../../ising-to-o-n/work/uniform-phase-diagram/cylinder/coefficient.md)与[全部低能级及其重数](../../ising-to-o-n/work/uniform-phase-diagram/cylinder/trace.md)是两个不同的结论。原稿对后者覆盖 $N=2,3,4$。研究重入时得到的[长时间谱分离](../work/doubling/filter.md)和[全部偶数横宽](../work/doubling/even.md)将其推广到每个固定有限 $N\ge2$，包括 $N\ge5$，待复核。再到能量 $O(1/L)$、$A=L^2$，由[两层亲和度](../work/doubling/affinity.md)得到[含横向振子的完整谱和重数](../work/doubling/oscillator.md)，覆盖每个固定有限 $N$，待复核。内部不变空间中首激发主项为 $4\pi/L$，横动量零的重数为二，合计十。这些谱结论还没有给出最近邻热响应的符号。
