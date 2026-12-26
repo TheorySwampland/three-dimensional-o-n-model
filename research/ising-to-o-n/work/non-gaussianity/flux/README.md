@@ -46,6 +46,8 @@
 | F40 | F39、[条件横核](../../longitudinal-zero/vector-height.md) | [两份试验极化](polar.md)同时消去散度误差与非局部项，只用一枚条件径向导数和给定振幅后的符号二点 |
 | F41 | F40 的两种半径、[径向传递](../../infrared/radius.md)、[有场四腿](../../continuity/charge-mass.md) | [两枚有场标记](arms.md)方向差的整行平方等式。固定第一枚标记的振幅后可去掉对角线上额外的半径平方 |
 | F42 | F41、[实际时间](../traceaxis/active.md)、[双块染色](../traceaxis/color.md) | [零场配对的整行等式](pair.md)和[四端任选的逐步读取](duel.md)以同一份平方代价跟随真实角流的两个可能方向 |
+| F43 | [整步梯度](../nullcone/kinetic.md)、[热迹](../../continuity/heat-cost.md)、[全分量联合律](../../ising-ii/prism/joint.md) | [中段似然熵](tube.md)把两侧对数梯度平方压到 $O(L^2 d^{-1}\log^2 d+Ld)$，自由侧平稳柱没有末项 |
+| F44 | F43、[普通路旋转](../onset/seam.md)、[整根耦合](../../uniform-phase-diagram/center/hamming.md) | [整面流乘积](double.md)以两份梯度和一份实路矩阵读出条件流。[薄方柱压强判据](slim.md)只需中间一段条件流的一次绝对矩 |
 
 F2 至 F7、F13、F21 至 F23、F29 的发散结论用某有界区间内有无穷多个磁质量。回归幂小于二时这项自动满足。F27、F28 使用典型回归的正比例条件。当前可用的充分条件包括下列任一项。
 
