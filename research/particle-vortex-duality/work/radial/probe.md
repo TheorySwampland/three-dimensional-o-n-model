@@ -16,7 +16,7 @@ $$
       \quad (d_Y,d_\Phi,d_j)=(d_0,\Delta_*,2).
                 \quad}                                             \tag{1}
 $$
-$P_\Lambda=\mathbf1_{[0,\Lambda]}(H)$。这只是热标量在共同光滑能量域上的局部算子，不断言其实测试本质自伴。热热欧氏碰撞要用[热级数的真空减除](../thermal/volume.md)另作规定。流的更强能量界和实酉实现可在[磁与流生成的子空间](../insertion/strong.md)中照旧使用。
+$P_\Lambda=\mathbf1_{[0,\Lambda]}(H)$。这里先得热标量在共同光滑能量域上的局部算子，另由[空间积分估计](linear.md)得到实测试本质自伴及强局域性。热热欧氏碰撞要用[热级数的真空减除](../thermal/volume.md)另作规定。流的更强能量界和实酉实现可在[磁与流生成的子空间](../insertion/strong.md)中照旧使用。
 
 ## 一个可任意重复的点
 
