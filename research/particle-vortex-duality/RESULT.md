@@ -1279,6 +1279,8 @@
 | U65 | [任意稀释速度下的连续单极质量和动量](work/dilution/motion.md) | U62、U39、G122、M65 | 同 U62，固定物理质量的连续单侧或可微点，$k\to\infty$、$D/\sqrt k\to\infty$ 相对速度任意。荷 $k$ 点距反射面 $D/2$，平台半宽 $h\ge0$。$(E/k,P/k)$ 在速度 $kD$ 的好率为 $y\ge\sqrt{h^2+\lvert p\rvert^2}$ 上的 $y-h$，其余无穷。$-\log S_k(D)/(kD)$ 和 $-\partial_D\log S_k(D)/k$ 都趋于 $h$ |
 | U66 | [可移动单位荷的格点 Coulomb 费用](work/step/ground.md) | G148、格 Green 核及合流随机游走 | $\epsilon L\to\beta\in(0,\infty)$，最细对偶格的固定宏观立方内放互异单位点，按 $L^2$ 归一的正负经验测度趋于 $\mu^\pm$。$(q,Gq)/L^2$ 的下极限至少为 $\beta\lVert\mu^+-\mu^-\rVert_{\dot H^{-1}}^2+\mathcal B(\mu^+,\mu^-)$，局部密度 $e_0(a,a)=a/6$。给定中性表的任意极限配对且右端有限，有保配对的等号恢复列 |
 | U67 | [最细格移动单极的联合压强](work/step/mobile.md) | U66、U47、U49、G148、G110 | 原齐次 GG，逐层先热力学，$\epsilon L\to\beta\in(0,\infty)$。在物理盒 $LD$ 内对互异格点上 $\lfloor\lambda L^2\rfloor$ 对或至多此数的单位荷逐点定标并对配对表求和。配对经验测度 $\gamma$ 与真磁通的未归一联合好率在速度 $L^3$ 为 $\int A(t,v)-[2mG(0)-\mathcal B(\mu^+,\mu^-)]/(2C\beta)$，$m$ 是配对总质量，$v\in L^2$、散度为边际差，允许实配对权及磁窗倾斜 |
+| U68 | [小弱极限下的球壳接合](work/wallfield/annulus.md)和[带荷两端的逐层修复](work/wallfield/repair.md) | U18、U13、P24、G108–G109、L74、G44、G50、G40、D47、U17、U15 | 终点磁密度费用有二次上界，两壳满足主面窗、整数穿量相同、各宏观弱极限平方积分至多 $K/D$，可原样保留两侧壁键并接合，扣真空后体积归一损失至多 $O(K/D)+\eta_h\lvert\Omega\rvert$。真实两端 $O(L^2)$ 反荷相距至少 $9DL$、补偿后负对数至多 $K L^3/D+K$ 时，两端壳同时修复成功的概率至少 $e^{-C L^3/D}$，允许球内加非负质量 |
+| U69 | [开孔外部接回真实内球](work/wallfield/join.md) | U68、U63、G59、P14、U57 的连续估计、U21–U22、U24–U25、U39、U15、U17–U18、U20、U3、U11、P26、L72、D9、G44、G50–G51、D47–D48 | 原齐次 GG 逐层单侧，$t_N\to t$、$\liminf A_{1,N}>0$，$m/L^2\to b\ne0$。固定充分大 $D$、$N,L\to\infty$ 任意联动，远距平台平方及任意距离至少 $9DL$ 的逐点定标反荷二点，各除以轴距渐近 $10DL$ 的二点，取对数除以 $L^3$ 后下极限至少 $-C/D$。给出 U57 所需交换下界 |
 
 ## 交接
 
