@@ -108,7 +108,7 @@ $$
          \lesssim (1+l)^2\frac{b_R}{g_R}
                                   m_j\,\mathbb E T_i .              \tag{7}
 $$
-当 $g_R/b_R$ 足够大，取 $l=\lfloor c_1\sqrt{g_R/b_R}\rfloor$，$c_1>0$ 固定充分小，保证 (7) 的系数至多 $1/2$。这给 $Y^{(l)}$ 的 (1) 左边固定正下界。确实 $l/R\to0$，因为[角流下界](../twoplane/current.md#结论)给 $b_R\gtrsim R^{-2}$，且 $g_R\lesssim R^{-1}$。
+当 $g_R/b_R$ 足够大，取 $l=\lfloor c_1\sqrt{g_R/b_R}\rfloor$，$c_1>0$ 固定充分小，保证 (7) 的系数至多 $1/2$。这给 $Y^{(l)}$ 的 (1) 左边固定正下界。确实 $l/R\to0$，因为[角流下界](../twoplane/current.md#结论)给 $b_R\ge R^{-2-o(1)}$，且 $g_R\lesssim R^{-1}$。
 
 对 $D_l=\mathbb E\sum_i m_i (Y^{(l)}_i)^2/F_i$，有
 $$
