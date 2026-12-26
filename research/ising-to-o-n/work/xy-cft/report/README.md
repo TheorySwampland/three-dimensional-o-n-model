@@ -17,5 +17,8 @@
 | R11 | [小覆盖路径的接触](thin.md)在点数 $\le c s/(t b_t)=s^{D_2+o(1)}$ 或适当的可变盒覆盖条件下有常数倍磁体积。$t=s/\log^q s$，局部覆盖指数可取任意 $\nu<2\gamma$，在 $h\le t^{1-\xi}$ 时可按 $D_2$ 以下任一指数取总盒数 | R9、[分窗接触](../arm/array.md)、[换远端](../amplitude/fresh.md)、[迟返](../amplitude/late.md)，W、H |
 | R12 | [普通桥的多盒访问](route.md)由各盒稍大邻域中最晚一次首次到达换端，得树积上界 $(t/s)^{2\gamma}\prod_{\mathscr T}(t/d_{ij})^{2\gamma}$，每枚普通远端在 W 下另付一臂 $a_s$ | H、[小接线](../smoothing/pin.md)、[硬盒同号上界](../winding/replace.md#实际触及)。任意有限外图 |
 | R13 | [两枚辅助角](terminal.md)以常数代价把正场下两端间的实际路径作为普通桥的一整段，因而 R12 给 R10 所需的 $\beta=2\gamma$ | 有限图、[实际场端计数](../arm/wire.md)及[两端路径二阶矩](../smoothing/orthogonal.md)。代价为两端单独作用时的角曲率加二的 $3/2$ 次幂。中间正场两远端只需 H |
+| R14 | [一枚活动腿的命中](gate.md)在其余全场都作终点时，访问 $B$ 的质量至多 $C\min(1,\tau)K^{\rm del}_{h+g}(x,g)$，$\tau$ 为 $B$ 与全场的曲率，$g$ 是删后硬钉场，$C=4^\tau$ | 有限图、[场端缩点](../arm/wire.md)、[相位单调性](../../lee/phase/rayleigh.md) |
+| R15 | [有孔壳中的弱根](cut.md)满足 $M_r(x)\le C_\eta L(r) A_r(x;E)+\eta M_{r/8}(x)$。$E$ 只取完整窗，$L(r)=(\log(2+r))^{2+\delta}$，$\eta$ 任意小 | R14、[小盒换端](../smoothing/exchange.md)、[正场剂量](../arm/nearly.md)，W、H，坏盒计数维数 $d<1+2\gamma$；R12、R13 给实际贯穿路径的计数高矩 |
+| R16 | [完整细管换窗](pipe.md)把 R15 的 $A_r(x;E)$ 换成任意预定体窗 $G(x,F)/a_r$。在孔上可作任意弱化 | R15、[均值到单点](../amplitude/point.md)，另度量较细网格的坏盒数，计数维数 $d<2$ 时可用 |
 
 还未证明用 R2 的升精度费用控制整片真角的费用，也没有由路径的几何命中推出磁报告的屏蔽。现有结果没有证明 W 或共形。
