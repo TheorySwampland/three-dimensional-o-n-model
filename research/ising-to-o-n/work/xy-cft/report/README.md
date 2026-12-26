@@ -15,5 +15,7 @@
 | R9 | [线上的多处必经盒](pivot.md)同时出现时，沿最小生成树取互不交的两簇环带。$O(s/t)$ 盒的必经重数 $N$ 满足 $E[r_xN^m]\le C_m a_s s/t$，一阶可把倍率换成任意小幂 | W、H、[截断簇](../risk/truncated.md)、[分量探索](../arm/ordered.md)。允许逐点振幅及非负纵场 |
 | R10 | [必经概率的平方和](packing.md)在计数维数 $d<4\gamma$ 的位置上有下降幂。几何先按树积指数 $\beta$ 的访问律选择时，只须 $\beta+4\gamma>3$ | R9，$\gamma>1/2$ 是小接线指数。随机部分以 (4) 的访问律为输入 |
 | R11 | [小覆盖路径的接触](thin.md)在点数 $\le c s/(t b_t)=s^{D_2+o(1)}$ 或适当的可变盒覆盖条件下有常数倍磁体积。$t=s/\log^q s$，局部覆盖指数可取任意 $\nu<2\gamma$ | R9、[分窗接触](../arm/array.md)、[换远端](../amplitude/fresh.md)、[迟返](../amplitude/late.md)，W、H |
+| R12 | [普通桥的多盒访问](route.md)由各盒稍大邻域中最晚一次首次到达换端，得树积上界 $(t/s)^{2\gamma}\prod_{\mathscr T}(t/d_{ij})^{2\gamma}$，每枚普通远端在 W 下另付一臂 $a_s$ | H、[小接线](../smoothing/pin.md)、[硬盒同号上界](../winding/replace.md#实际触及)。任意有限外图 |
+| R13 | [两枚辅助角](terminal.md)以常数代价把正场下两端间的实际路径作为普通桥的一整段，因而 R12 给 R10 所需的 $\beta=2\gamma$ | 有限图、[实际场端计数](../arm/wire.md)及[两端路径二阶矩](../smoothing/orthogonal.md)。代价为两端单独作用时的角曲率加二的 $3/2$ 次幂。中间正场两远端只需 H |
 
 还未证明用 R2 的升精度费用控制整片真角的费用，也没有由路径的几何命中推出磁报告的屏蔽。现有结果没有证明 W 或共形。
