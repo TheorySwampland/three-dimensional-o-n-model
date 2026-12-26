@@ -834,3 +834,17 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X332 | [到全部场端的局部命中](twoleg/grid.md)在完整的 $Q_{Ls}$ 内无场、外部任意删弱，且 $Q_{3s}$ 上磁化至多 $f\le a_s$ 时，给 $\mu_{xh,h}(\text{命中 }Q_s)\le C fG(x,F_{3s})/a_s^2$。任意弱外根，$G$ 用同图撤场核 | X111、[配偶损失](aperture/charge.md#前缀上所有固定比例的磁矩)、[定向数 Gram](pole/gram.md)、[任意图的删路损失](wire/anchor.md)、[双副本开迹](../switch/background.md) | 只用 W。与 X329 共用磁矩损失时钟，按累计网格权截断，停后在三维用次一次的加权行和。没有使用 X329 的 H 依赖或单臂估计 |
 | X333 | **W 推出 H**。[从柱纪录到一枚弱场根](comparison/entry.md)在 $T=J^3$ 的无界纪录上，以 $s=\lfloor R/J^{1+\epsilon}\rfloor$ 的网格，先进入扩大盒再撤场，迫使 X332 的常数至少为 $c(a_s/a_{\lfloor R/J\rfloor})^2\to\infty$ | X332、X206、[单臂的补场式](column/projection.md#用有限场改善单臂)、[柱端分片](column/annulus.md#一次求和给-h)、[逐路截断](screen/ground.md#只对横向曲率逐路截断) | $0<\epsilon<1/2$。计入从外端回到外端的路线，整体用 Ward 及一圈网格中心的覆盖。没有先假设全正边界的自然尺度上界 |
 | X334 | **W 推出 U、(P)、多段分隔及带迹应力的单插入 Ward**。另有全部半径的普通桥命中界、齐次横向指数质量下界、硬端与同号磁团的逐荷指数等式 | X333、[小盒覆盖分隔面](twoleg/grid.md#加柱曲率后返回硬端)、X136、X330–331 | 返回单根的步骤可独立于 X329。W 仍须从原格得到，未证明迹二点为零或一般的共形恒等式 |
+
+## 两面之间的反对称型与共同的后验抽样
+
+X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精度与参数约定。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X335 | [两图错配的局部似然](clock/mismatch.md)在 $m$ 个自然盒上有 $e^{C_Km}$ 的任意固定阶矩，可同时改报。[密度势](density/potential.md)以同一有界递增势控制所有外角的归一密度导数 | X262、X298、[先导条件](isolation/pilot.md)、[固定外点](exit/pinning.md) | 错配用 W、H。导数界尚未控制归一密度很小时的逆矩 |
+| X336 | [截断一次入边](sampling/cut.md)与[小固定比例增读](sampling/step.md)给六倍降级同伦，[五次降精度](sampling/lower.md)可填充 X299 的一次移动 | X264–265、X299 | 一层精度增量与旧精度之比须足够小，尚未控制任意幂的总增幅 |
+| X337 | [立即补出标记的分歧耦合](sampling/probe.md)有指数尾，[混合报告](sampling/mix.md)对真实标记分布有密度矩。[共用次序与种子](sampling/common.md)时删面严格相容，少量预定胞改值的影响域有接近指数的尾 | X120、X299、[分歧探索](isolation/visit.md) | 实读保护带。首种耦合依赖两份输入，共同抽样尚未给相同的真指数尾 |
+| X338 | [曲面选点](mask/surface.md)与[稀疏闭面](mask/separator.md)把条件互信息压至 $C_a k^{-a}$。[四项得分差](mask/junction.md)可配额外的薄集。用[邻环分隔](mask/collar.md)后，[固定参数的四项差](mask/strong.md)在真实样本上有 $L^p$ 任意幂小量 | X296–297、[真角旁的噪声壳](separated/raw-touch.md)、[薄壳四项差](membrane/shell.md) | 取正 Lipschitz 径向图等闭面，稀化维数随误差要求选取，保留原文的间隙条件 |
+| X339 | [薄层趋向平面](membrane/rate.md)时法向 Fisher 信息至多 $C_\epsilon\delta^{2-d-\epsilon}$，$d<2$。[单板精确面积界](membrane/normal.md)为 $C P^2 w/\lambda$ | X297、[白报告尾](mask/tail.md)、[镜奇方差](packing.md) | 前者有统一覆盖常数，后者是半径 $P$、半厚 $w$、自然长度 $\lambda$ 的白表。估计只在法向使用 |
+| X340 | [两个平面芽](membrane/form.md)给法向双线性型。对[整面预测](membrane/limit.md)有 $B_{s+t}(f,g)=B_s(f,P_tg)+B_t(P_sf,g)$，其中 $P_t$ 是法向平移半群 | X295–297、X339、[整面后的远表](mask/far.md) | 先在固定正间距扩框。对紧片有平移模量界，未给整面二阶算子界 |
+| X341 | [无穷小项](membrane/generator.md) $D=\lim_{s\downarrow0}B_s/s$ 在平移光滑预测上存在，反对称、切向平移及伸缩不变。沿缝积分得全阶 Ward 导数，**C 等价于 $D=0$** | X340、[相邻两面](membrane/plane.md)、[同一变形的闭包](locality/smooth.md) | W。未证明该反对称型消失，尚不能假设有有界算子实现 |
