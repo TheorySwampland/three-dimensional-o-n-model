@@ -163,6 +163,14 @@
 | R14 | [用实际磁双锥作 Casimir 有限带检验](work/radial/wave.md) | R12–R13 | 去掉根 Casimir 全谱尾条件，保留文中的带内检验 |
 | R15 | [温度短距误差与总谱重](work/radial/thermal.md)、[频率和算子](work/radial/contrast.md)及[只比较流差](work/radial/matching.md) | T14–T15、R8、B4、P5 的谱比较 | 真实升温可去全局温表截断。正距热差匹配时，临界谱下达零与热正隙已经限制规范参数 |
 | R16 | [热态纯磁生成](work/radial/purity.md)与[磁双锥](work/radial/continuation.md) | R15、I14、临界维二磁代表及投影取等 | 在这些临界输入及热尺度假设下，对升温后互离多流不必逐温度另验投影取等 |
+| D15 | [分离标量见证](work/diagonal/witness.md)与[联合旋转和谱](work/diagonal/scalar.md) | D14、G9、G12 | 质量导数场在同一层族的分离正距非零，可和原磁通共同重构。谱允许接触 |
+| D16 | [质量导数场的弱耦合极限](work/diagonal/radial.md) | D15、G14 | 相同反项与同一内闭质量窗，先去格距再取弱耦合，两个独立自由场 |
+| D17 | [无移除区比较](work/diagonal/vacuum.md)与[固定物理质量差](work/diagonal/range.md) | D13、D16、GG 末层输入 | 在指定共同选数下可先固定有限多个正的真空参数缩放。保留原物理电荷单位 |
+| D18 | [末层统一门槛](work/diagonal/uniform.md)与[整段物理质量响应](work/diagonal/segment.md) | D17、D14、G15 | 任意预定 $t_+<4\kappa$ 的半轴 $t\le t_+$，共同子列的紧支混合矩局部光滑。未到无隙边界 |
+| G16 | [经典背景](work/gauge/background.md)、[行列式有限部](work/gauge/trace.md)与[响应位移](work/gauge/shift.md) | D13、G15、D9 的精确消元 | 同一中心反项下二次响应的弱电荷修正。有限部按原选数 |
+| G17 | [四阶上界](work/gauge/envelope.md)与[任意源](work/gauge/generator.md) | G9、G12、G14 | 固定有限组 Schwartz 复源的生成函数，四次以上的剩余为电荷平方的小量 |
+| G18 | [截肢后三四点首项](work/gauge/amputation.md)与[整段交换式](work/diagonal/exchange.md) | G17、D16、G16 的参数差，整段另需 D18 | 弱耦合下四点首项在连续测试取等。对标量槽可用二阶单位球 |
+| L22 | [细分面](work/lattice/subdivision.md)、[规则立方格](work/lattice/block.md)与[逐细面接触](work/lattice/fine.md) | L2、S3、正场边界衰减 | 二次 Maxwell 与通常软标量，前者改变胞结构，后者块周期两种系数。块面总通量和外荷接余弦 XY。逐细面光滑测试另有显式局部项 |
 
 ## 交接
 
