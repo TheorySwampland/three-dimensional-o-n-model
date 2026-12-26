@@ -287,6 +287,11 @@
 | B249 | [倾斜时间轴的偶次系数](work/fieldpower/coefficient.md)在 $N\ge3$ 同向实场按恰好 $k$ 条跨线保留真实的横向 $k$ 荷矩 | A5，B69 |
 | B250 | [抽掉所有场路](work/fieldpower/through.md)给条件圆周完全跨线部分的下界，单处磁化导数可保留至少一条实际跨线 | B47，B69，B204 中的圆周计算 |
 | B251 | [场腿桥的双端高水平](work/fieldpower/scale.md)在 $5/11$ 幂达到同阶时迫使正比例压强尺度位移上真实横向二、三荷各与一次项相应幂同阶，$N=3,4$ 传至零场 | B21，B24，B34，B35，B43，B57，B69，B71，B84，B206，B249，B250 |
+| B252 | [固定荷数的行列式](work/inequality/frame.md)、[降一阶](work/inequality/compress.md)及[关联矩阵](work/inequality/incidence.md)提供磁重权的端点表 | 既有推导 |
+| B253 | [抽两次端点](work/dilation/collision.md)将实际温导数写成两种同址率的差和正项，三维周期 $N\ge3$ | B230，B244，B248，B252 |
+| B254 | [压缩前后的行](work/dilation/shadow.md)控制秩二端点表到共同一阶表的平方 Hellinger 距离，任意 $N\ge3$ 可取二次测试 | B252，B253 |
+| B255 | [加一行](work/dilation/row.md)给 $N\ge3$ 磁重权点积的正比式，允许先投影到三、四、六维 | B252–B254 |
+| B256 | [删一处全部行](work/dilation/minor.md)同时表示零阶和一阶真温导数中的余项，投影有满行秩时有逐样本总量收缩 | B230，B252，B253，B255 |
 
 ## 改动模型和条件记录
 
@@ -859,6 +864,10 @@
 | G154 | [任意秩条件星能量](work/percolation/rank.md)在有限图任意有界场有逐点权费用，余维至少五时无损 | B207，B208，F224，G151–G153 |
 | G155 | [同一张表的冻结实场增压](work/percolation/window.md)对全部非负场同时给平方根差的尾界，传至旧真实记录上的弱侧磁化率下界 | A2，A14，A15，F18，F55，F80，F224，F228，G153 |
 | G156 | [冻结短连接](work/percolation/bridge.md)在零磁化发散点允许温差 $R^{-3/2}$ 和固定倍数自由盒，磁盒和相对损失由 $l/R+sR^{3/2}$ 控制 | A3，A4，B45，B168，F63，F65，F224，G153，G155 |
+| G157 | [同时控制全部事件](work/percolation/event.md)在冻结 FK 图上允许按实际记录更改开边赔率，负对数根号差由指数尾控制 | B45，F224，G151，G155 |
+| G158 | [固定原表的退火指数质量](work/percolation/mass.md)在零磁化发散点及有序纯态的横向给出极限与弱侧上界，活动一轴或两轴 | A2–A4，B45，B119，B166–B168，D43，F63，G155，G156 |
+| G159 | [平层公式](work/percolation/tube.md)使退火指数质量在有序纯态方向转动下不变 | B156，B157，G158 |
+| G160 | 有序点[固定斜向记录](work/percolation/slant.md)后在任意幂的场强上仍保留原投影磁化，弱侧退火质量比任意幂小，允许完全横向 | A2，B45，B156，F224，G155，G159 |
 
 ## 表面压强和两种阈值
 
@@ -943,6 +952,10 @@
 | H77 | [矩阵铅笔与头两个根](work/threshold/pencil.md)在 $3\le N\le10$ 的无磁化点附近把回段损失压到严格小于一，尚余正交钉点差 | F65，F172，H71–H74，H76 |
 | H78 | [反射交换两端标签](work/threshold/cylinder.md)在 $N\ge2$ 的发散集邻域给贯通一荷过根部分的严格星增益，未处理绕开部分 | A2，A5，B214，F173，F183 |
 | H79 | [柱上的命中密度](work/threshold/density.md)沿全偶宽以正极限判别有序，零磁化时有幂上界 | A2，B19，B31，E1，G6，H78 |
+| H80 | [一荷开迹的两点矩阵](work/threshold/bridge.md)有余弦双曲主项与半正定余项，系数取自磁谱首原子 | H78 |
+| H81 | [真空层二次响应](work/threshold/susceptibility.md)及最近邻差的二次响应都下控贯通开迹的过点率平方乘截面积再除以谱隙 | B68，H78，H80 |
+| H82 | [正交实场变化](work/fieldpower/speed.md)控制全体横向两窗零点倒数的总变差及各阶横向荷根号差，$N\ge3$ | A2，E1，F158 |
+| H83 | [场腿桥的真实点集](work/fieldpower/trace.md)在同阶假设下迫使初始角图限制到迹的算子范数至少为常数乘 $R^{3/8}$ | A5，B43，B251，D112 |
 
 ## 尚未闭合的目标
 
