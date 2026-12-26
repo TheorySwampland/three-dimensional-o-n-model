@@ -1,6 +1,6 @@
 # 牛顿尺度与二荷的内外传递
 
-**研究推导，待复核。** 返回[非高斯性结果清单](../RESULT.md)。取三维最近邻零场铁磁单位球面，固定有限整数 $N\ge3$，[偶周期磁化率端点](../../continuity/endpoint.md)先取周期热力学极限。$g_r,b_r$ 为轴向一荷二点和二荷二点的平方根所用的[单位](cross.md#结论)，即 $g_r=G(0,re_1)$、$b_r^2=\langle z_0^2\bar z_{re_1}^2\rangle$。下表列出传递所需的直接依赖，各项不预设 W。
+**研究推导，待复核。** 返回[非高斯性结果清单](../RESULT.md)。取三维最近邻零场铁磁单位球面，固定有限整数 $N\ge3$，[偶周期磁化率端点](../../continuity/endpoint.md)先取周期热力学极限。$g_r,b_r$ 为轴向一荷二点和二荷二点的平方根所用的[单位](cross.md#结论)，即 $g_r=G(0,re_1)$、$b_r^2=\langle z_0^2\bar z_{re_1}^2\rangle$。记 $x=\limsup\log_R X_R$、$p=\limsup\log_R(R^3 b_R)$。W 表示自身方差单位下任意子列极限的磁四点均按 Wick 分解。下表列出直接依赖，使用 W 的地方单列说明。
 
 | 项 | 直接依赖 | 结论 |
 | --- | --- | --- |
@@ -15,7 +15,10 @@
 | N9 | N8、[分离格差](../continuation/visits/lattice.md)、[相对平坦判据](slice.md) | [长短步合计](relay.md)不假设 W 即给 $x=2\Rightarrow p=2$。加 W 后有 $v\gtrsim_\epsilon(s/r)^{1-\epsilon}u^2$，内端允许 $3/2<\rho<3$ |
 | N10 | N9、[普通轴值比较](../twoplane/regular.md) | [普通磁纪录](magnetic.md)指数 $\alpha>1$ 在 W 下自动给二荷指数 $5-2\alpha<\nu<3$，从而 $p\ge2x-2$。不假 W 时 $x$ 充分接近二也有 $p>3/2$ |
 | N11 | N10、[普通磁链](../tensor/apply.md)、[上升量回归](../onset/recurrent.md) | [两种选列](tangent.md)在 W 下分别给回归指数 $\beta\ge x$ 和对全部 $t>0$ 成立的 $G(t)\le t^{x-3}$ |
-| N12 | N10、[分离薄端](../replica/roughend.md)、[单层投影](../onset/gap.md) | [硬触面下界](plane.md)在普通磁指数大于一的纪录上收回对侧半空间预测，多质量时严格大于单层预测 |
+| N12 | N10、[分离薄端](../replica/roughend.md)、[单层投影](../onset/gap.md) | [硬触面下界](plane.md)在 W 与普通磁指数大于一的纪录上收回对侧半空间预测，多质量时严格大于单层预测 |
 | N13 | N12、[增长判据](../continuation/ising/growth.md)、[区间荷比](../continuation/scales/interval.md) | [预测误差与磁幂](iteration.md)在 W 下将镜像误差 $e\le1/2$ 转成全区间 $2-Ce$ 的磁增长下界，允许任意小幂损失 |
 
-N9 在 W 下直接越过了指数二。N4 尚缺保留固定比例并有磁相关正下界的筛选，N5 尚缺留侧质量。两者若能补齐，可望省去 W。
+## 目前可用的接口
+
+* **任意固定有限分量，无须 W。** 由[两向合腿](../onset/fuse.md)和[同窗三次比较](../returnpath/cube.md)，[无损跨距](../onset/ratio.md)已在 N1 的全部范围得到 $v\gtrsim u^2$，替代 N2、N7 的数值下界。N3 至 N5 在 $v=o(u^{2+\eta})$ 下的格点分支因此被排除，有限图的条件估计仍可单独用。另在磁振幅下降很慢的区间用 N9 的 $q_s/q_r\gtrsim_\epsilon(r/s)^\epsilon(k_s/k_r)^{C_\epsilon}$，其中 $q=b/g,\ k_R\asymp X_R/R^2$。
+* **W 下。** 从 N8 至 N10 获得距离增益与纪录转换。N11 的两种选列无须排除其它半径的纯接触。N12 至 N13 尚缺镜像误差的上界。若只用 N10，$x>7/4$ 保证可积二荷纪录，未覆盖所有可能的磁上指数。
