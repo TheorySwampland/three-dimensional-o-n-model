@@ -26,3 +26,5 @@
 | P18 | [局部追加与空球高差](local.md)在 W 下对真白报告每个自由磁腿付 $r^{3/2-\Delta}$，允许另给任意固定阶目标。空球中的三腿词有整体移动任意高阶的界。 | P17、[两副本换权](../concentration/replica.md)、[空球](../concentration/void.md)、[同步复邻域](../../ward/motion.md) |
 | P19 | [两次平移和依次揭露](moment.md)保留两根的先验短距幂，一根有空间平均，另一根在球内按位置平方积分。 | P17、P18、[三根短距](../entropy/spoke.md)、[逐点预测](../concentration/pointwise.md) |
 | P20 | [实际噪声补偿](noise.md)在 W 下使条件磁均值的余项有每个固定阶的 $C^{1,1/2+\eta}$ 界，$\eta<D_2-2\Delta$。常数只随报告强度及盒径按多项式增长。 | P19、[共同创新](../gradient/regular.md) |
+| P21 | [实际强度下的空间漂移](motion.md)对任意光滑运动给得分的各阶矩，特殊共形流另有每个固定阶密度导数除以原密度的多项式上界。 | P20、[噪声分部积分](../gradient/drift.md)、[小事件](../gradient/point.md) |
+| P22 | [不经真壳的共形导数](derivative.md)在 W 下给条件磁均值的任意正阶共形参数导数以 $C^{1,1/2+\eta}$，$\eta<D_2-q$。可同时对全部数据方向取任意固定阶 Hilbert–Schmidt 范数，常数只随精度和盒径多项式增长。 | P20、P21、[两份噪声](../gradient/fisher.md) |
