@@ -295,6 +295,9 @@
 | M78 | [经典涡旋的格点能量下界](work/mass/classical.md)与[真实截面周期的分量分解](work/mass/period.md) | 二维变分与格点插值、G6、M72、D18、G44、D12、M66 | 零增量。每一非零分离族在活动积分前已有整数分解 $\mathsf K=\sum_c k_c$，单分量确定性延拓的塔能量至少 $n\epsilon I_{\epsilon,n}(k_c)/e^2$。固定 $b$ 时 $\epsilon\downarrow0$、$n\epsilon\to\infty$ 下二维格点最小能的下极限至少为经典变分值 $E_b$ |
 | M79 | [周期分量的多变量无零盘](work/mass/gas.md)与[经典涡旋能量下界](work/mass/value.md) | M78、M66、M72、G6、G87、L40、M62 | 深 Higgs 零增量，按真实整数周期分量保留任意固定小于一的经典能量比例。每个固定 $b$ 有 $\liminf e^2m_b(0)\ge E_b$，另有大荷每荷斜率下界 |
 | M80 | [平滑联络与标量形状](work/mass/connection.md)、[轴向涡旋试探](work/mass/recovery.md)及[全荷经典主项](work/mass/vortex.md) | M79、M74–M76、M62–M63、G87、G107，连续平台也可用 G122 | 同 M79，$\sup_{b\ge1}\lvert e^2m_b(0)-E_b\rvert/b\to0$，在定层物理质量上先取层的上极限亦成立。故 $e^2h_*(0)\to \inf_{b\ge1}E_b/b$，在 $0<\kappa\le1/8$ 时为 $2\pi\sqrt{2\kappa}$ |
+| M81 | [弱电荷和去格距同时进行的经典斜率](work/mass/uniform.md) | M78–M80、M73–M74、M76、D9、D18、D20、L2、L72 | 零质量增量，各层先取热力学极限，$e\downarrow0$ 与 $N\to\infty$ 任意共同速度下 $\sup_{b\ge1}\lvert e^2m_{b,N}(0)-E_b\rvert/b\to0$。在校准值以下按有限层 $\lambda_{*,N}$ 重标，需 $\lambda_{*,N}/e^2\to\infty$ 且 $\lambda_{*,N}\epsilon\to0$ |
+| M82 | [经典涡旋的每荷代价与严格结合](work/mass/binding.md) | M78、M80、M76 | $b\ge1$。当 $0<\kappa<1/8$，$E_b-2\pi\sqrt{2\kappa}\,b\asymp_\kappa\sqrt b$，弱电荷下可有任意多种荷严格低于非零荷两簇阈值，未推出孤立原子。$\kappa=1/8$ 时 $E_b=\pi b$，$\kappa>1/8$ 时 $\inf_b E_b/b>\pi$ |
+| M83 | [小四次系数的圆盘变分](work/mass/drop.md)与[大四次系数的对数主项](work/mass/london.md) | M78、M80、M82 | $\kappa\downarrow0$ 时全荷超出线性下界的部分由 $x=\sqrt\kappa\lvert b\rvert$ 的圆盘变分余项一致相对逼近。固定 $0<\alpha<1$，先弱电荷再送 $\kappa\downarrow0$，$e^2\lvert\log\kappa\rvert(\tau_b-m_b)\to2\pi$ 对 $1\le b\le\kappa^{-\alpha}$ 一致。$\kappa\to\infty$ 时 $E_b/\lvert b\rvert=\pi\log\sqrt\kappa+O(\log\log\kappa)$ 对全部非零荷一致 |
 
 ## T 温度形变
 
@@ -392,6 +395,8 @@
 | R56 | [固定宽度点板的旋转检验](work/radial/tilted.md)与[快度增长的量化](work/radial/quantum.md) | L93、L85、R48–R49、R52–R53、R55、角向量延拓 | 齐次 GG 纯正负单位荷空间。固定正宽度倾斜点板范数的快度增长指数等于 $\frac12\sup_n d_n/n$，取四的非负整数倍或无穷。在一份质量和宽度下 $\liminf_{u\to\infty}e^{-4u}b_s(u)=0$ 等价于所有齐次单侧值和可微点全阶混合旋转，尚未验证 |
 | R57 | [同向点链的总快度谱](work/radial/chain.md)及[固定能带检验](work/radial/window.md) | R56、R55、L105、L85 | 配平点，纯单位荷空间两侧按 $K_u=H\cosh u+P_x\sinh u$ 截至 $L$，$A_L(R)$ 为 $0\le u\le R$ 的板型范数上确界。全旋转等价于每个正整数 $L$ 有 $\liminf_{R\to\infty}e^{-4R}A_L(R)=0$，允许各能带取不同快度列 |
 | R58 | [只看零荷到一荷的快度增长](work/radial/sector.md) | R56–R57、R55、L97、L114、L82、L107、L93 | 同 R57，输出保留整个一荷扇区。从全部零荷点词空间出发保留 R56 的全阶增长指数，限制输入为热磁真空循环空间时指数为 $d_1/2$。未验证仅凭两点旋转推出全阶旋转所用的额外投影条件 |
+| R59 | [空板内任意实磁源的对数代价](work/radial/esscher.md) | L2、L45、L54、L74、L80、L84、L87、L98、G74 | 配平点紧盒中 $k$ 枚平衡单位荷，$a=k\Delta$。若 $2a<1$ 且互距至少 $h$，实闭源置于单张空板，或任意固定 $k$ 且各点时刻互距至少 $h$，实闭源可跨多张空板。均留法向余量 $0<h\le1$，扣除 Coulomb 和高斯项后 $W_q(v)\le C_k\epsilon^a h^{-2a}$，与幅度、支撑大小无关，多板情形先固定 $h$ |
+| R60 | [首个非旋转阶的新增子空间](work/radial/filtration.md) | R53、R55–R58 | 普通配平点，若前一阶共同角频率 $d_{j-1}=0$，则第 $j$ 阶只需检验交替添一枚单位荷后 $\mathcal X_{j-1}\to\mathcal X_j$ 的压缩。任意正板宽的快度增长指数为 $d_j/2$，有限能带检验等价。此前各阶旋转且某一步新增空间为零即得全阶旋转 |
 
 ## G 规范场与响应
 
@@ -735,6 +740,9 @@
 | L118 | [中性对偶网上的局域整数磁荷](work/lattice/dhr.md)与[带荷楔模群的几何作用](work/lattice/geometric.md) | L114、L107、L105、L96、L101 | 普通 GG 配平点。各整数点词扇区给中性对偶网的可搬移局域端同态，合成时总荷相加，未证明合成等价于同总荷的给定表示。带荷楔实子空间的模群和模共轭在中性观测上实现几何作用，未给点单极标量律 |
 | L119 | [有限重数质量面的剩余交换子](work/lattice/commutant.md)与[物理 Poincaré 作用和自旋](work/lattice/particle.md) | L118、R49、L105、L107、L96–L97，重数条件可用 M68 | 同 L118，另设正质量原子在整个非零荷扇区重数有限。在该质量面由中性观测生成的子空间上，共同交换子有限维，正时保向 Poincaré 群万有覆盖有唯一实现，保留实际平移和中性几何作用。自旋表反号对称，单重时自旋为零 |
 | L120 | [远场零点与实时间谱](work/lattice/root.md)及[复质量曲面的边界方向](work/lattice/equator.md) | L112、L96、L105、L118、M54、R48–R49、L82 | 配平点，非零荷最低质量 $M>0$ 是原子。两份局域实时间场词在相反荷扇区和上的最低质量交叉谱动量密度乘以能量后，全纯延至复质量曲面。单点远场系数的实球面零点均为该延拓的零点，含赤道 |
+| L121 | [有限重数下的孤立角零点](work/lattice/isolated.md) | L112–L113、L105、L119–L120、L96、M69 | GG 配平点，非零磁荷最低质量在整个扇区为有限重数原子，无需质量隔离。单点远场系数在球面至多有有限个零点 |
+| L122 | [虚推进后紧支词的群解析性](work/lattice/analytic.md)、[平滑中性观测的插入](work/lattice/generate.md)及[全方向远场严格正性](work/lattice/direction.md) | L96–L97、L105、L112、L114、L118–L120、M69 | 普通 GG 配平点，非零磁荷最低质量 $M$ 在整个点词扇区为有限重数原子。虚推进角 $0\le\theta\le\arccos(1/\sqrt3)$ 后局部词的静止动量取值张成全部纤维。独立于 L121 得 $\inf_{\omega\in S^2}A(\omega)>0$，全部有界端形在各方向有共同的 $R^{-1}e^{-MR}$ 两面界，不要求上方谱隙 |
+| L123 | [孤立质量面的磁通核与正迹逆命题](work/lattice/detector.md) | L122、L109、L96–L97、L107、L118、L57、M68–M69、R49 | 配平点 $b\ne0$，在单腿平移空间或整个点词扇区，最低质量 $M>0$ 是孤立有限重数原子，等价于任一固定单位积分实光滑紧支窗的带符号磁通压缩在某个 $R>M$ 有有限正部迹。此时充分小的低能窗内 $\operatorname{Tr}P_R Q(f)P_R=br(R^2-M^2)/(4\pi)$，$r$ 为重数 |
 
 ## P 两侧比较
 
