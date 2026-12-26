@@ -97,7 +97,7 @@ $$
 
 ## 选阶时的幅度
 
-若 $F_j>0$ 且 $F_{k-i}\le (Y/a_s)^i F_k$ 对 $i=1,2$ 中不超过 $k$ 者成立，$Y\ge1$，则由 (2) 有
+若 $F_k>0$ 且 $F_{k-i}\le (Y/a_s)^i F_k$ 对 $i=1,2$ 中不超过 $k$ 者成立，$Y\ge1$，则由 (2) 有
 $$
        \frac{a_s}{F_k}\int Z_V\,d\mathcal B_k
           \le C_{k,\epsilon}

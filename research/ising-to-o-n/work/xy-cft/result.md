@@ -548,3 +548,17 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X193 | [两组场的开路计数](column/terminal.md)用撤去一侧后的同号矩上盖下降阶乘。[一层真实场](column/field.md)在一段剂量范围保留 X192 的低能上界 | X142、X192、[逐荷鞍点](../large-charge/terminal.md) | 计数在有限图。自然剂量结论保留 X192 的齐次磁化条件 |
 | X194 | [分散面窗](column/plane.md)给各阶矩，允许[非负径向级数](column/radial.md)上所有剂量保留 X192 的界。[混合腿](column/mixed.md)可加 $o(k\log T)$ 枚反号腿 | X192–193、[硬层归一化](../lee/spectrum.md) | 混合真空范数下界仅需 W。整带分散估计另用全尺度齐次磁化上界。尚未得到相对中性压强的反向谱权 |
 | X195 | [低能带间的同号算子](column/spread.md)控制平稳双流在逐层变化的预定集合上的到访。附加齐次磁化输入后，面层平均点数为 $o(T^{1+\alpha/3}/a_{R/T^{1/3}}^2)$ 时到访的平均比例趋零 | X142、X192、[两层反转](../large-charge/spread.md) | W 及该文的无界纪录条件，$\alpha$ 为同号增益指数。双流与 X193 的单份场路不同 |
+
+## 硬接线与全格磁团的指数比较
+
+这一组在 W、H 下进行。$p_j$ 指伸缩场中 $j$ 枚同号磁腿缩成一团的主幂，$\lambda_j$ 指两道硬接线的第 $j$ 角谐波在原格上的最优一致衰减指数。两者极限次序不同，$\lambda_0=p_0=0$。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X196 | [面窗与体窗的首达前缀](interior/window.md)按真实响应加权后，单臂全变差误差没有 $M_1^\epsilon$。[迟返及首达前时间](interior/return.md)同样无损 | X111、X114、X161 的换端、[全格迟返](amplitude/first.md) | 固定起点版本仍可有 $M_1^\epsilon$。有内径截止 |
+| X197 | [变宽的管与一枚磁腿](hitting/ray.md)、[近端时间标记](hitting/mark.md)在场矩的相邻阶选择中给任意远区概率窗的严格幂增益。[整带时间趋零](hitting/quiet.md)时，内部小盒的任意固定正比例磁损伤数也趋于零 | X140、X158、X160–161、[单盒预删](kelvin/budget-hit.md) | 前者的幂依赖固定阶数。后者先固定分盒倍率取短时间极限，再增大倍率。没有排除零时间的路 |
+| X198 | [同号磁团的主幂](multiplication/exponent.md)在全部整数荷上存在，凸且超线性，$p_1=\Delta,p_2=D_2$。[中介窗](multiplication/lower.md)给伸缩场中每阶的双向常数比较和原格同号窗的一侧下界 | X162、X163 的夹角、[真实定向数](pole/gram.md)、[多端消根](smoothing/hankel.md) | 不要求共形。未给原格联合极限的反向上界 |
+| X199 | [原格夹角损失的尾和](multiplication/transfer.md)若一致小，单阶有联合正规变化。[同一纪录上的宽度轮廓](twoleg/profile.md)给 U 失效的必要接触，每个充分高的固定阶都须有相邻比至多为倍率对数的时刻 | X113、X162–163、X198 | 只需一阶 $\lambda_j/j-\Delta>100$ 的相邻比统一快于对数即可得 U。尚未取得 |
+| X200 | U 失效时，[重设硬壳](aperture/charge.md)与[首入避让](interior/entrance.md)给 $\lambda_{j+1}\le p_j+2-\Delta-\kappa$，某个固定 $\kappa>0$。[命中反向](screening/charge.md)与[中性两窗](screening/neutral.md)给 $\lambda_{j+2}\le p_j+2$ | X156–157、X196、X198、[两窗位置比较](comparison/lag.md#两种磁窗与原格接线) | $j\ge1$。只在固定倍率取磁矩极限。首入的软二点增益要求先切到同阶距离 |
+| X201 | [平移磁团的镜面行列式](comparison/lag.md)给 $0\le d_{j+1}-d_j\le1$，$d_j=p_j-p_{j-1}$。U 等价于所有 $\lambda_j=p_j$，亦等价于 $\liminf_j (p_j-\lambda_j)/d_j<2$ | X198、X200、[两端软替换](wire.md#各换一端)、[差荷行列式](surface/determinant.md) | 不用反演。失败时 $p_j-\lambda_j\ge2d_j-3$ 对每个 $j\ge3$ 成立，差必趋无穷 |
+| X202 | [移动中窗的多枚磁腿](aperture/slope.md)使 $\lambda$ 的下凸包按重数保留全部磁团增量。若只有[有限个额外斜率](comparison/extra.md)，数为 $r$、和为 $S$，则原指数最终满足 $\lambda_{j+r}=p_j+S$ | X198、X200–201、[硬端上的普通腿](report/increment.md) | U 失效必有至少两枚额外斜率。恰有两枚时 $S\le2$。未排除有限或无限的额外斜率 |

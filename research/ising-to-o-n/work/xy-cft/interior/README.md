@@ -1,0 +1,15 @@
+# 完整盒中的任意弱根
+
+三维最近邻零场自由 XY 在 $\beta_\chi$。W 是[非零全格距磁极限](../normalization.md)，H 是[标准柱曲率界](../../os/vector/twist.md)。下列推导待复核，外部均允许原格删弱。$M_1(s)$ 是[单根硬钉费用](../screening/single.md#单根条件)。
+
+| 编号 | 结论 | 依赖 |
+| --- | --- | --- |
+| I1 | [弱根格差](regular.md)。完整盒中任意固定阶的相对位置格差，在盒单位下至多付 $C_{k,\epsilon} M_1(s)^\epsilon$。零阶给任意小幂的对数损失 | W、H、[单镜至壳](../witten/propagate.md)、[单点下界](../arm/point.md)。对数版另用[分层选阶](../marked/layers.md)及[对数幂命中](../fractal/series.md) |
+| I2 | [分离一访](visit.md)。标记点与普通端两组坐标的全阶格差也只付 $M_1(s)^\epsilon$。任意固定 $\delta>0$，在距普通端至多 $c_\delta s M_1(s)^{-\delta}$ 的区域，一访已逐点双向可比 | I1、[同位二腿](../witten/pair.md)、[双弱端上矩](../wire/pair.md)、[单点换位](../saddle/average.md#在远处标记一次) |
+| I3 | [固定点的方向时间](cone.md)。全程的多档指数折扣可从略小的半径开始。单点迟返另有保持 $\sqrt{b_s/b_r}$ 的版本 | I1、I2、[逐档删圈](../arm/fixed.md)、[晚到切口](../arm/weaktail.md) |
+| I4 | [固定点前缀](prefix.md)。至半径 $h$ 首达的真前缀与全格单臂的总变差为 $O_\epsilon(M_1(s)^\epsilon(h/s)^\sigma)$，$\sigma>0$ 固定。首达前的定向下尾也只付任意小幂费用 | I1、I2、[混合裂腿](../arm/inherit.md)、[真实换端](../amplitude/fresh.md)、[小接线](../smoothing/pin.md)。不依赖 I3 |
+| I5 | [窗口前缀](window.md)。按体窗或面窗的真实质量选起点后，I4 的费用可完全去掉。另有同一窗上的相对平移平均幂界 | W、H、I4 的换端步骤、[弱窗矩](../arm/weak.md)。不用 I1–I3。平移平均单独只需 W |
+| I6 | [迟返与首达前时间](return.md)。体窗及面窗的两项均不付硬端费用。固定起点亦有 $M_1(s)^\epsilon$ 版本，下尾指数不随 $\epsilon$ 变化 | I4 或 I5、[全格迟返](../amplitude/first.md)、[全格方向时间](../arm/cone.md)、[双弱端上矩](../wire/pair.md) |
+| I7 | [首入避让](entrance.md)。若 U 失效，单根纪录首入面上可令所有硬壳的增长指数至多 $2-\Delta-\kappa$，$\kappa>0$ 固定。固定入口层也可用。自由切到同阶距离的软响应还有 $1/A$ 增益 | I6、[删圈保护](../fractal/protect.md)、[重拼](../erasure/entrance.md)、[面窗传递](../arm/plane.md)、[局部覆盖](../screening/face.md)、[有孔壳](../report/cut.md)。末段另用[重设硬壳](../aperture/charge.md) |
+
+[尺度比上的增长下限](../saddle/average.md)取遍全部原格半径。I1 尚不能把只依赖 $s$ 的任意小对数幂费用换成只依赖尺度比的费用。[无标记的单端检验](../pruning/window.md)要求给定分隔带与终端窗留出固定正间隙。I6 的方向时间允许根到观测区有截断，但截断与盒半径之比仍进入误差，因此尚不能推出该检验。
