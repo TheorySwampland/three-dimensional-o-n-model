@@ -269,6 +269,8 @@
 | I113 | [斜周期图的 Maxwell 项与标号上盖](work/thermal/torque.md) | I110、I99、T7、S10、I94、I93、I73、XY 回路比较 | 同 I110 的斜环面，任一固定实光滑周期窗有 $\operatorname{Var}_0(LY(F))=LQ_R(F)+o(L)$，$Q_R(F)=a_{2,R}\int\lvert\operatorname{curl}F\rvert^2$。$\lVert F\rVert_\infty<\mu$ 时有界数目的裸标号或分组磁单位满足 $\log Z(P;F)\le LQ_R(F)/2+o(L)$，无腿无约束时取等。无需磁极限可见性 |
 | I114 | [单个角扇区的独立转动](work/bound/sector.md) | I112、I104 | 同 I112，改用宽度 $\pi/2^m$ 的等分角网，$m\ge0$。闭折线无正长重合，静段在网面总长为零并避开动区，动弧端点在交轴上。保持动弧内部在同一开扇区的转动保留达到长度率的性质，容许静段超过半空间，未及交替多个动区 |
 | I115 | [固定整数绕数的细线与平方费用](work/thermal/homology.md) | I113、I90、I107、I93–I94、I110、I101 | 同 I113，$a_{2,R}\to a_2>0$，固定数目中性端表及收敛的端点代表，固定三向整数绕数。裸角色加 $\log R=o(L)$，或磁单位加物理间距下界、磁化率上界及非零可见磁质量 $M=\mu$。在速度 $L$ 的强弱未归一好率是 $Y=N+\operatorname{curl}B'$ 下 $\mu\lVert N\rVert_{\rm TV}+\lVert B'\rVert_2^2/(2a_2)$ 的最小值，$N$ 为具有指定散度和总量的有限长度整数流 |
+| I116 | [原始整数绕数的条件极限](work/thermal/fibre.md) | I115、I101、I110 | 同 I115 的完整输入，空磁表、准确绕数 $q=kv$，$v$ 原始。$k=1$ 时宏观真实净流在强弱分布拓扑均趋于一根按商环面 Haar 概率平移的闭直线。一般正整数 $k$ 的聚点支在 $k$ 根平行闭直线之和，无序位置律在共同平移下不变，未给独立性 |
+| I117 | [固定绕数的有向弧圈费用与体积压强零区](work/thermal/action.md) | I115、I113、I110、I87、I35 | 同 I115 的完整输入。令 $d_0(F)=\inf_{a,\psi}\lVert F+a+\nabla\psi\rVert_\infty$，$a$ 为常向量。$d_0(F)<\mu$ 时长度阶未归一压强为 $Q(F)/2-\mathcal A_F(\rho,h)$，$d_0(F)>\mu$ 时为正无穷。体积阶压强在 $d_0(F)\le\mu$ 时趋零，严格外区乘 $w^2$ 后下极限严格正，磁单位取 $w=1$、裸点取 $w=\log(2+R)$ |
 
 ## A 稀疏选列
 
@@ -907,6 +909,7 @@
 | G241 | [方涡反射阵列](work/failure/fold.md)、[带空隙的真空磁窗](work/failure/gap.md)及[单窗的面积阶能带](work/failure/record.md) | L93、G124、I40、D3、L2、G139、G114 | 固定质量的单侧 GG，任一固定实光滑紧支磁窗的 $M_R$ 有界。若 $\limsup_{h\downarrow0}g(h)/h^3=\infty$，可固定单位胞模板 $\chi$ 和空带参数，使 $R,j\to\infty,s\downarrow0$ 的某列上，$D=2^{j/3}$、$v=s\chi e_1$，有 $(j+1)^2D^{-3}\log(1+\lVert\mathbf1_{K_R\le CD^2(j+1)^2}\psi_{R,j}\rVert^2)\to\infty$。前一步及其无空带镜像成双的每胞对数矩均至多一，未证所需能带上界 |
 | G242 | [固定中性探针的多处阈值](work/gauge/coincidence.md)与[接近谱底的局部换荷](work/gauge/preparation.md) | G240、P29、P32–P33、P35、G122 | 同 G240。对每个 $b\ne0,\delta>0,0<\eta<1$，有同一中性正收缩。每个固定 $k$ 的远隔复制在总荷 $c$ 及单次总能量截止下，令 $L=km_b+m_{c-kb}$，低于 $L-k\delta$ 的联合范数平方趋零，截到 $L+k\delta$ 下极限至少 $(1-\eta)^k$，对 $c$ 一致。放宽双锥直径可局部制备荷 $b$，真空成功率至少 $1-\eta$，任意有限平均能量正规态的平均增量与 $m_b$ 乘成功概率相差至多 $\eta$ |
 | G243 | [平均一荷的局部制备与荷方差](work/gauge/variance.md) | G242、G122、M63 | 同 G242，双锥大小不限，局域操作有有限个确定整数荷的 Kraus 元，真空输出总荷 $Q$ 满足 $E Q=1$。任一 $\lambda\ge0$，平均能量加 $\lambda\operatorname{Var}Q$ 的下确界为 $\inf_{n\ge1}(m_n/n+\lambda(n-1))$。零惩罚得平台半宽，若限定方差小于一的固定上界，则零费用等价于单位荷零隙 |
+| G244 | [整张阵列的方涡占位](work/failure/occupation.md) | G241 | 同 G241。若三次上界失败，存在固定紧支光滑无散零均值方涡窗及 $R,u\to\infty$ 的一列，使每个 $R,u$ 先按二幂扩阵，全部胞读数绝对值大于 $u$ 的联合概率按胞数开根后极限至少 $e^{-C}$。未得排除此事的联合尾界 |
 
 ## D 反项与连续极限
 
@@ -1203,6 +1206,7 @@
 | L175 | [指数权端点叠加](work/uniform/resolvent.md)及[真实荷率的冻结温度夹界](work/uniform/tuning.md) | L173–L174、L148、L11、L157、G87、L149 | 同 L174，$W_*=\max\{w,\lambda^{-1},m^{-4}\log(2/m)\}$，$s=a_1/W_*$。以 $\sum_{j\ge0} e^{\alpha j}H_j(c)=D/(sm^{5/2})$ 定 $\alpha$，则 $h_{*,w}\le M_{b,w}/\lvert b\rvert\le\alpha<M(c+a_2m^{5/2}/W_*)$ 且 $M(c)-\alpha\ge a_3A(c)m^{5/2}/W_*$。$w,\lambda w$ 充分大时还有 $M(c+C/w)\le h_{*,w}$。未与余弦 XY 定标匹配 |
 | L176 | [中心相位与调和长波](work/lattice/shifted.md)及[中性点对的二阶球谐](work/lattice/quadrupole.md) | L167、L171、D54、L85、M63 | 同 L171，保留热磁真空与中性扇区等式，无需纯磁通反射稠密。去相位单极以送远一枚总反荷读取。加一枚间距 $s$ 的中性点对，二阶球谐差 $d_b(s)$ 实解析，$d_b(s)/s\to-b^2a_b^3(\Lambda_b-1/(c_e^2w))/5$。L171 的等号成立当且仅当 $d_b$ 在任一非空开区间恒零 |
 | L177 | [旁侧实楔的真空估计](work/realpacket/tilt.md)及[只检验观察长度的交替正方形](work/realpacket/once.md) | P35、R72、P34、G208、L114、M63、L85、R56、L96、P28–P29、P33、P37、L82、P32 | 齐次 GG 的可微或单侧真空，质量可随 $R$ 在实紧段内改变。固定整数荷 $b\ne0$，若 $S_b(r)\le C(R/r)^p S_b(R)$ 于 $1\le r\le R$ 且只在 $R$ 有 $T_b(R)\le C S_b(R)^2$，则任意给定小双锥 $O$ 在 $RO$ 内有局部换荷收缩，并有 $R^3 G(t,h/R)\ge c\lvert h\rvert-C_0$ 及 $R^3 A(t,c/R^2)\le C_0$ |
+| L178 | [二点双对数积分与局部时间窗](work/realpacket/filter.md) | L177、L82、P29 | 同 L177，保留一枚交替正方形，将二点幂比改为 $\int_0^1\log(1+\log(S_b(vR)/S_b(R)))\,dv$ 一致有界。宽度 $C_2 R$ 的双锥中仍有光滑换荷收缩和原压强下界，积分在零处一致可积时双锥可取任意小的固定倍率 |
 
 ## P 两侧比较
 
