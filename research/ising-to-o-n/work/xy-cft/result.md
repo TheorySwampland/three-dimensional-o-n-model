@@ -63,6 +63,7 @@
 | P32 | [普通桥分离切口](drift/barrier.md)给所有半径的 $b_R\gtrsim R^{-2}\log^{-A}(2R)$ | [真点镜](../large-charge/pointmirror.md)、格点开迹 | 无 |
 | P33 | [指定环带交点](axis/annulus.md)。两条独立普通桥或无限臂在 $Q_R\setminus Q_m$ 至少 $c\log(R/m)$ 个交点，例外概率至多 $C(m/R)^\eta$ | [内部标记](axis/marked.md) | $R$ 取正下密度集，起点相距至多 $m$ |
 | P34 | [根闭迹中途停止](arm/free.md)给任意充分稀疏的预选二进半径表上的标记普通桥占据指数下尾 | [任意选层](arm/arbitrary.md)、[弱腿传递](arm/inherit.md) | W，指定起图完整邻域及两条弱腿初值。无需 H |
+| P35 | [联合纪录下尾](arm/joint.md)在正下密度的二进尺度中允许预选任意充分稀疏子表，保留 P34 的指数下尾 | [随机留锥](drift/aperture.md)、[根内暂停](arm/pause.md)、[行和串接](arm/stitch.md) | 无 W 或 H。测量位置和起图按该文所列 |
 
 P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正密度集合未必相交，不能据此删掉 P7 的条件。
 
@@ -114,8 +115,9 @@ P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正�
 | D40 | [真格点谐波](harmonic.md)。所有固定整数荷 $u_k(n)=\sqrt{E[z_0^k\bar z_{ne_1}^k]}$ 正规变化于 $-L_k$，单位谐波全部联合分离核及差商全列收敛到同一磁径向空间中的单重底层初级，且 $D_2<3/2$ | D16、D20、D21、D39、[真端降能](surface/descent.md)、[有限带](stress/volume.md) | W、C、H、[单盒磁分箱恢复 (P)](entropy/grid.md)。另有[只取单端磁投影](surface/all.md)的证明，以 $B>0$ 和[整格正场](wall.md)代替 H 与 (P) |
 | D41 | [两硬壳的传递](wire.md)及[一维近似](fused.md)。每个非零荷的任意有界 $Q_r$ 读数有唯一的中心谐波系数，尺度 $n$ 的相对预测余量有任意小于本荷底隙的正幂降 | D40、[小接线](smoothing/pin.md)、[壳预测尾](screen/low.md) | W、C、H、单盒 (P) |
 | D42 | [真角律的全变差展开](record.md)。各固定非零荷在多盒上按中心核乘局部系数测度分解。两盒的完整律去独立项后以一荷及其共轭为首项，其余有统一相对幂降 | D41、[中性底界](endpoint/parity.md)、[任意低次插入](stress/polar.md)、[六面传递](screen/crossbox.md) | 同 D41。盒半径可各自变化 |
+| D43 | [标记相遇](endpoint/coincidence.md)。仅 W 即得 $1<2\Delta<D_2<3/2$。D13 只余局部平方，二点碰撞带可取任意小于 $3-2D_2$ 的正幂降 | D10、P34、[首达前占据](endpoint/arrival.md)、[相遇集打包](endpoint/packing.md)、[首段内的相遇团](endpoint/chronology.md)、[配偶标记](virial/couple.md) | W。无需 C、H、$B>0$ 或匹配检验 |
 
-D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为唯一的融合系数，D10 将其与单格真二荷的放大极限识别。
+D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。D4 的双边常数经 D5、D7 提升为唯一的融合系数，D10 将其与单格真二荷的放大极限识别。
 
 ## 从格点取条件共形子列
 
@@ -198,6 +200,7 @@ D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为�
 | L24 | [内外两组能量动量](energy/constant.md)在全部低能输入上以伸缩指数精度拼回格点生成元。由[矩形环](energy/ring.md)给[移动的积分 Ward](energy/ward.md)和磁平移 | L14、L15、[真实磁酉](energy/radius.md) | 内外能量保留带权压强余项。积分式取 G4 的非高斯复返磁极限，不需共形或一致热迹 |
 | L25 | [高频磁包](surface/ballistic.md)与[光锥边缘](surface/half-wave.md)。在固定能动量差轮廓下，局部能量动量在单磁腿空间按半波传播读出，误差控制全部输出 | L24、[物理带](energy/bandwidth.md) | H 及幂律磁二点和相应局域磁代数，先送格距再升频，尚未给低能局部应力 |
 | L26 | [全部四磁点](kelvin/magnetic.md)固定分离比下的格点正交旋转误差 $O(R^{-7/2-\delta})$，任意阶位置导数再降同阶 | G3、L20、[复角换序](kelvin/splice.md)、[多端](kelvin/fan.md) | 无。取快速下降实插值 |
+| L27 | [带形截断](kelvin/line.md)与[八阶磁旋转](kelvin/eight.md)给固定形状四、六、八点按盒单位的相对旋转误差 $O(R^{-1-\delta})$、$O(R^{-1/2-\delta})$、$O(R^{-\delta})$ | L26、[低能谱锥](modular/vector.md) | 无。相对量用 $a_R^{k/2}$ 作分母 |
 
 ## 从删边到应力和 Ward 恒等式
 
