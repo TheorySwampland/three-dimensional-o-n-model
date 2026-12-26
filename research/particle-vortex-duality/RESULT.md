@@ -32,6 +32,12 @@
 | L1 | [余弦 XY 的整数面模型与中性反射空间](work/lattice/cosine.md) | S3、I1 的有限边尾界，质量另用 M1 | 精确 Bessel 权，$\partial=-d^*$，保留绕数或指定自由边界 |
 | L2 | [GG 软标量的对偶自旋表示及 Coulomb 因子](work/lattice/maxwell.md) | G1 的原格定义、Poisson 求和 | 有涡线代价的 Villain 权，未等同 L1 |
 | L3 | [裸单极的近对角障碍](work/lattice/defect.md) | L2、径向矩与移弦 | 固定 $e$，$dm=q$ 的裸定义，允许乘法定标和指定范围内的接触反项 |
+| G4 | [有隙磁通的低动量界、解析性与轴向谱](work/gauge/momentum.md) | G1、线性谱隙如 G2 | 不用一般旋转，方差另有 $2(e/2\pi M)^2\Vert\operatorname{curl}h\Vert_2^2$ 上界 |
+| G5 | [从分离流矩恢复全接触](work/gauge/contact.md) | 守恒、振荡界及反射 | 两侧满足所列矩界，纯流或已消去带源右端的差核 |
+| P1 | [全尺度匹配的必要条件](work/match/scale.md) | S5、G1。质量部分用 G2 或 G4 | 互离完整四点匹配强制 $e^2 L\to\infty$ 及 $ML=O(1)$。固定深 Higgs 窗不相容，未排除临界红外对偶 |
+| L4 | [有活动标量的特制格点规范实现](work/lattice/soft.md) | L1、M1 | 固定非二次面权和协变角截断，额外有隙因子的旋度按 $O(\sqrt a)$ 退出。未把作用量改成 L2 |
+| M3 | [热侧整层二荷幂降和严格磁化率增益](work/mass/plane.md) | M2、T1、临界增长纪录 | 原格估计，指数为某个正数 |
+| M4 | [热磁可见质量与各荷谱底](work/mass/limit.md) | M1、M2、按荷配对 | 需保住宏观二阶矩。可见磁质量与原格缩放质量的等号另有判据 |
 
 ## 交接
 
