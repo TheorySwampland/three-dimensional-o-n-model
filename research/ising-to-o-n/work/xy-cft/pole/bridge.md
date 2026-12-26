@@ -19,13 +19,14 @@ $$
             \langle Y(0) Z(a)\bar Z(b)\bar Y(T e)\rangle .
      \quad}                                                         \tag{1}
 $$
-两极限均对单位方向 $e$ 和形状紧集一致。$Y$ 是真格点二荷极限。式 (1) 的原格极限不要求先固定远近尺度比。特别由[三荷裂一腿 (1)](../virial/split.md#单点下界)和[三荷比的降阶 (3)](../winding/third.md#只有一枚反号标签留在内端)，对 $|b|=1$，$0<|a|<c_0$，
+两极限均对单位方向 $e$ 和形状紧集一致。$Y$ 是真格点二荷极限。式 (1) 的原格极限不要求先固定远近尺度比。特别由[三荷裂一腿 (1)](../virial/split.md#单点下界)，对 $|b|=1$，$0<|a|<c_0$，
 $$
-         \limsup_{R\to\infty}\gamma_R
-               \lesssim |a|^{-\alpha} L(a,b)\lesssim 1,\qquad
-            \gamma_R=\sqrt{k_3(R)g_R}/b_R^2 .                     \tag{2}
+   \limsup_{r\to\infty,\ R/r\to\infty}
+    \frac{C(3x-[rb]-2Re_1)}{b_r b_R^2}
+                 \lesssim |a|^{-\alpha} L(a,b)\lesssim 1 .
+                                                                  \tag{2}
 $$
-首个比较可取 $b=e_2$，或在所引降阶的固定几何内移动。这里并未断言中项在 $a\to0$ 时为小量。
+这里并未断言中项在 $a\to0$ 时为小量。要把左端换成三荷比 $\sqrt{k_3(R)g_R}/b_R^2$，尚需额外下界。[背景两核的乘积](../winding/third.md#两侧各挪一枚标签)只给普通二点平方，单独使用会多留下一个 $g_r$。
 
 ## 内部两腿的相对连续性
 
