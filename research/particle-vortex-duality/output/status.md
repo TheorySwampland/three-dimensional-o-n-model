@@ -2,7 +2,7 @@
 
 **研究推导，待复核。** [已证输入及固定版本](../input/README.md)与[依赖图](../RESULT.md)分列。以下只选能独立使用的结论，各处条件随原命题保留。
 
-**标准齐次模型的完整对偶仍然开放。** 目前，余弦 XY 已有非平凡单流和一批尺度上的严格两流下界。局域算符、多流和连续阈值有各自的充分条件。规范侧，固定深 Higgs 窗口的尺度与所求匹配不相容。允许专设周期标量质量时，可以在同一份 Maxwell 格点模型内实现临界与无序侧的一族对应。
+**标准齐次模型的完整对偶仍然开放。** 目前，余弦 XY 已有非平凡单流和一批尺度上的严格两流下界。局域算符、多流和连续阈值有各自的充分条件。规范侧，在同一齐次处方上已有有隙窗口和正 Maxwell 留数的半轴。几种响应边界都在有限的物理质量段，是否重合仍未知。允许专设周期标量质量时，可以在同一份 Maxwell 格点模型内实现临界与无序侧的一族对应。
 
 ## 使用同一个电荷单位
 
@@ -44,20 +44,44 @@ $$
 
 **从 Ising 迁来的温度形变。** [T19](../work/thermal/sparse-flow.md) 只假设临界柱曲率超过大门槛的下密度足够小。由磁增长纪录、单键热预测和积分热对选出一条共同列及单位 $T_R$。每个有限 $t\ge0$ 取 $\beta_R(t)=\beta_\chi-t/T_R$，临界磁单位不变，保留非高斯磁场、非零局部流、接触和连续不减的 $\mathfrak m(t)=\lim Rm(\beta_R(t))$。两流谱底为 $2\mathfrak m(t)$。尚缺真实临界柱条件，也未证有有限 $t$ 使 $\mathfrak m(t)>0$。逆质量选温可以预设 $\mu$，不能据此推断热剂量有限。若有统一柱界与热尺度，某个 $1<y<2$ 使 $(Rm)^y$ 在每个紧剂量段[一致 Lipschitz](../work/thermal/lipschitz.md)，且质量本身的剂量导数在 $L^p$ 中强收敛，$1\le p<y/(y-1)$。另有[正质量磁场的无零盘](../work/mass/zero.md)，仅用实际磁化率与相关长度，无须柱条件。各档条件见[温度形变](../work/thermal/README.md)和[磁质量](../work/mass/README.md)。
 
+**判据与可见阈值。** [M39](../work/mass/probe.md) 对任意无序温度列，无须柱界，给出 $\liminf R m>0$ 的充要检验。它同时检查一个缩放正场的横向质量和零场附近的压强二差。若已有同列压强极限，后一项可改成原点的四阶 Peano 展开。[M49](../work/mass/fixed.md) 在 $R m$ 有正下界和有限上界、当温一个倍率的接线曲率有界时，只要归一整层磁和有非零的正质量谱极限，其可见谱底处就有正原子。尚需额外输入才能认定它在 $\lim Rm$，也未断言它孤立。
+
+**用净流读出磁质量。** 加临界柱界且 $\beta_R\ge\beta_\chi/2$，全格真空净流的连续极限决定同列的 $\lim Rm$。给定非零的光滑紧支圆环切向窗 $F=u(r,z)e_\theta$，[I41](../work/insertion/vortex.md) 用各倍率同一形状的窗求得 $L^{-3}\log\mathbb E e^{sX(F(\cdot/L))}$ 的极限，正剂量零区端点为 $\lim Rm/\|u\|_\infty$。这和由一流两磁读出的可见谱底使用不同的测量。对 $0<\lim Rm<\infty$，[I43](../work/insertion/maxwell.md) 还给出小剂量下的长度阶首项及高斯涨落。
+
 ## 标准规范模型的窗口
 
 [原 Maxwell 积分的精确变换](../work/lattice/maxwell.md)给带涡线权的 Villain 角模型。固定半径也会留下涡线代价。[规范侧导读](../work/gauge/README.md)列明深 Higgs 构造中两套量词。[D22](../work/diagonal/unique.md) 在指定周期耗尽、反项校准、格距序列及有隙窗口内给连续磁通律唯一性的推导。[D23](../work/diagonal/reconstruct.md) 在同一窗口加入真实质量导数场。两项均使用新增的逐层估计，超出已形式化声明。沿[全部实质量](../work/gauge/thermal.md)可同取联合聚点，另有从给定基线[逐块改权至全空间](../work/gauge/exhaustion.md)的极限。两种顺序有[同一份压强](../work/gauge/limit.md)。在[压强](../work/diagonal/bulk.md)可微的每一点，**热场与磁通的[全部联合律](../work/gauge/unique.md)唯一**。所有有限实质量至多留下可数个可能折点，在折点向左或向右逼近各有唯一联合律。尚未证明折点确实存在，也未认定不同相的分界必是折点。
 
 [全轴严格响应](../work/current/strict.md)给压强在紧区间上强凸，每个非零横向窗的方差有正斜率下界。每个这样的窗在全部周期聚点都有严格四阶。压强可微点与折点的两侧真空有[共同局域热场与守恒流](../work/gauge/local.md)，未假设这些质量下有正隙。这里的反射空间由中性场生成，仍缺缩放带荷单极和与 XY 的同列识别。
 
-**普通齐次模型的固定层。** [L37](../work/lattice/gap.md) 从两个方向的中性磁通隙推出非零磁荷的指数率下界。[L38](../work/lattice/condensation.md) 在另一端给裸单极长程序，再由 [L39](../work/lattice/stiffness.md) 推得全横向响应。横向响应阈值与单极长程序阈值有相同的首阶裸质量，现有误差在物理质量单位下仍发散，两个阈值是否相等也未知。
+**同一配平处方的固定格距结论。** 对 Goldstein–Guevara 的原齐次模型，取固定 $\kappa$ 和所需的充分小 $d,e>0$，$\epsilon=d5^{-N}$，$g_N=e\sqrt\epsilon$。在每层冻结的中心上加 $\tfrac12t\epsilon^2\sum_x\rho_x^2$。[L37](../work/lattice/gap.md) 从两个方向的中性磁通隙推出非零磁荷的指数率下界。[L38](../work/lattice/condensation.md) 和 [L39](../work/lattice/stiffness.md) 的早期回路估计给两个阈值相同的首阶裸质量，余项换成物理质量平方单位仍可发散。进一步，在同一处方下已有以下一致界。
+
+* [G61](../work/current/floor.md) 给全频横向方差正下界的阈值 $t_{{\rm C},N}$ 一个有限的物理质量上界。[L63](../work/current/ordered.md) 用固定大小的[单极核心](../work/diagonal/core.md)和[绕孔的联络](../work/current/frame.md)把裸单极长程序也推进到固定物理质量。存在有限 $t_0$，对所有充分细层有
+    $$
+                 t_{N,{\rm H}}\le t_{{\rm C},N}
+                       \le t_{{\rm mon},N}\le t_0 .
+    $$
+    左端是[已控制的有隙参考层](../work/gauge/coulomb.md#正响应的阈值)，有有限的校准极限。对 $t\ge t_0$，固定 $N$ 及端点先沿所有正方偶环面送体积，再对端距取下确界，单位反荷二点下界 $b_N>0$ **允许依赖层数**。
+* [D44](../work/diagonal/penetration.md) 对充分大且固定的 $t$，在每层沿共同容许的周期边长给贯穿磁通配分比的离散高斯上下界。单位周期代价线性增长、逆边长衰减及恒磁源平台三个阈值也在有界物理质量段。此项保留原文的容许边长条件。[D45](../work/diagonal/magnet.md) 在固定参数下另给指定三向磁密度的凸自由能。
+* 这些界未证明各阈值聚并或各自唯一收敛。即使固定格距上已有长程序，也不能从 $b_N$ 推出去格距后有非零点状单极。[L53–L55](../work/lattice/sector.md) 在带荷谱底有物理上界后构造连续磁通表示，在有隙真空的额外条件下由[无穷远磁通](../work/lattice/infinity.md)区分整数荷。带荷态的[短距定位代价](../work/lattice/recovery.md)与[时间零磁通双交换子](../work/lattice/commutator.md)已有计算，仍需把局域带荷场和单位荷的 XY 磁场对应起来。
+
+**先取连续律的两端。** 设 $Y=J/c_e$，$c_e=e/(2\pi)$。左右单侧真空有[动能单位的质量谱](../work/gauge/spectrum.md)，协方差为 $\Pi_T(p)\int |p|^2/(|p|^2+M^2)\,d\rho_t(M)$。记 $w_t=\rho_t(\{0\})$，$\chi_t=c_e^2\int M^{-2}d\rho_t(M)$。下表的 $W$ 为三分量标准白噪声，$P_T$ 为横向投影。各项均在去格距后送 $L\to\infty$。
+
+| 单侧真空的条件 | 磁通长波律 | 已有的收敛 |
+| --- | --- | --- |
+| $\chi_t<\infty$ | [G63](../work/guard/normal.md) 给 $L^{-1/2}J(h(\cdot/L))\Rightarrow\sqrt{\chi_t}\,W(\operatorname{curl}h)$ | 联合律和二阶矩。无需正隙，允许平方可积且旋度平方可积的窗 |
+| 任意 $t$ | [G55](../work/current/boost.md) 给 $L^{-3/2}Y(h(\cdot/L))\Rightarrow\sqrt{w_t}\,W(P_T h)$ | 每份单侧真空方差确定，任意平方可积窗，含联合矩与有限源整函数 |
+
+[G54](../work/current/coulomb.md) 给出两个有限的连续质量边界 $t_{\rm fin}\le t_{\rm C}$。前者以下 $\chi_t<\infty$，后者以上 $w_t>0$，任意周期连续聚点在后一开区间也有全横向方差下界。故 $L^{-1}J(h(\cdot/L))$ 的非退化有限二点匹配只可能发生在两界之间或端点。尚未证明边界重合，也未得临界流所需的 $\rho_t([0,M])\sim c M$。这些连续边界与上面的固定层边界尚不能互换。
+
+[大正质量的谱重](../work/convex/residue.md)给 $1-w_{t\pm}\sim e^2/(24\pi\sqrt t)$，并给全部动量的首项。热场与整数物质流的[联合短距律](../work/gauge/joint.md)共用一份布朗回路集，在短距 $r\downarrow0$ 与 $r\sqrt t\to m$ 的[有质量窗口](../work/gauge/crossover.md)中出现相应质量因子。[单极背景](../work/gauge/monopole.md)给出短距相对读数，未取代固定物理间隔的带荷极限。
 
 **匹配的必要条件。** 在观察长度 $L_l$ 下，设带单位荷的局部单极可按所述端点整饰，支持缩为一点，匹配同一 XY 列的分离二、四点，并有正距磁见证。由 [L20](../work/lattice/scale.md)，
 $$
          e_l^2L_l\longrightarrow\infty,\qquad
                    \limsup_l M_lL_l\le 2 M_{\rm vis}.
 $$
-第二项假设相应中性局部反射空间有隙下界 $M_l$。只比较真空流时，[完整四流](../work/match/scale.md)及[附条件的分离两流](../work/match/pair.md)有独立的尺度检验。固定深 Higgs 选数给不出所需尺度分离。若只要求严格分离的二点匹配，已有正距磁见证，则 [B24](../work/current/band.md#同一条磁列上的读法) 单独给出 $M_l L_l=O(1)$。这保留了向临界调质量后再取红外极限的可能。长波二阶归一后仍可比较[有隙 XY 四阶旋度系数](../work/insertion/susceptibility.md)和[深 Higgs 的系数](../work/gauge/coefficient.md)，尚无两者相等的论证。
+第二项假设相应中性局部反射空间有隙下界 $M_l$。只比较真空流时，[完整四流](../work/match/scale.md)及[附条件的分离两流](../work/match/pair.md)有独立的尺度检验。固定深 Higgs 选数给不出所需尺度分离。若只要求严格分离的二点匹配，有正距磁见证且没有磁原点接触，则 [P8](../work/current/atom.md) 也强制 $e_l^2 L_l\to\infty$。只用正距磁见证时，[B24](../work/current/band.md#同一条磁列上的读法) 单独给出 $M_l L_l=O(1)$。这保留了向临界调质量后再取红外极限的可能。长波二阶归一后仍可比较[有隙 XY 四阶旋度系数](../work/insertion/susceptibility.md)和[深 Higgs 的系数](../work/gauge/coefficient.md)，尚无两者相等的论证。
 
 ## 可实现的格点对应
 

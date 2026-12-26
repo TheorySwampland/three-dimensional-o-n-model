@@ -361,9 +361,9 @@
 | G53 | [逐个消去稀疏孔相位](work/current/mixing.md)与[在孔附近压平梯度](work/current/mask.md) | 纯有限格递推和几何，应用用 G44、G46、G50、G52 | 给定孔时相位影响可任意大。按无重复路径计数后，角导数的相位协方差有平均指数界。压平取势后外差分仍保留长波因子 |
 | G54 | [任意长波的磁通方差下界](work/current/patch.md)及[固定物理质量半轴上的 Coulomb 响应](work/current/coulomb.md) | G50–G53、G46–G47、G21–G23、G31–G32、D11、D20–D21 | 原 GG 固定小电荷，先热力学再去格距。充分大且有限的质量平方平移 $t$，两份单侧真空均有 $0<w_t=\rho_t(\{0\})<1$，$w_t\to1$。全部周期聚点有横向方差下界。临界非零流二点只能在两个有限边界之间，未证两者相等 |
 | G55 | [时间与空间的旋转排除长波方差混合](work/current/boost.md) | G23、G31、G33、D3–D4 的实时间重构，非退化性用 G54 | 任意单侧真空，$L^{-3/2}Y(h(\cdot/L))$ 全律趋于 $\sqrt{w_t}\,W(P_T h)$。无须正质量隙。允许质量与尺度联动，只需重标二点型逐窗趋于同一常数倍的横向投影 |
-| G56 | [带孔标量逆算子的平方](work/convex/inverse.md)与[大质量的 Maxwell 亏损上界](work/convex/trace.md) | G44、G50–G54、D23 的核逼近 | G54 参数，$t$ 充分大时 $1-w_{t-}\le C e^2/\sqrt t$，故每份周期候选都有同阶横向方差亏损上界。常数未取到首项 |
+| G56 | [带孔标量逆算子的平方](work/convex/inverse.md)与[大质量的 Maxwell 亏损上界](work/convex/trace.md) | G44、G50–G54、D23 的核逼近 | G54 参数，$t$ 充分大时 $1-w_{t-}\le C e^2/\sqrt t$，故每份周期候选都有同阶横向方差亏损上界。首项见 G67 |
 | G57 | [条件标量协方差](work/gauge/massive.md)及[热均值和压强的首项](work/gauge/asymptotic.md) | G30–G31、G34、G44–G46、D23、D24 | 固定处方，$t\to+\infty$。全部周期候选热均值密度为 $-e\sqrt t/(2\pi)+o(\sqrt t)$，共同压强为 $t^{3/2}/(6\pi)+o(t^{3/2})$ |
-| G58 | [有质量的联合短距律](work/gauge/crossover.md)和[磁通修正及移动质量谱](work/gauge/screening.md) | G48、G57、G21–G22、G31、D11、G39 | $r\downarrow0$，$r\sqrt t\to m$ 有限，热场与物质流共用质量 $m$ 的布朗回路律。$(\sqrt t/e^2)\rho_t(\sqrt t\,dz)$ 在严格正半轴有密度极限 $(1-4/z^2)_+/(8\pi z^2)$，故 $\liminf(\sqrt t/e^2)(1-w_t)\ge1/(24\pi)$，未排除正质量谱逃向零 |
+| G58 | [有质量的联合短距律](work/gauge/crossover.md)和[磁通修正及移动质量谱](work/gauge/screening.md) | G48、G57、G21–G22、G31、D11、G39 | $r\downarrow0$，$r\sqrt t\to m$ 有限，热场与物质流共用质量 $m$ 的布朗回路律。$(\sqrt t/e^2)\rho_t(\sqrt t\,dz)$ 在严格正半轴有密度极限 $(1-4/z^2)_+/(8\pi z^2)$，故 $\liminf(\sqrt t/e^2)(1-w_t)\ge1/(24\pi)$，正质量谱在零附近的加强见 G67 |
 | G59 | [任意格点电荷的实面提升与单侧混合](work/current/layer.md) | G26 的紧角模长部分、G21、G31 的正核、G33 的不变权重、D11、L39 的谱锥、任意块最大相关界 | 每个固定格距，任意 $g>0$、严格正四次系数。除至多可数质量外全部角与分支有周期局部总变差极限。可微点及单侧端点的模长实面联合律唯一、混合且有尺度一致的块相关界 |
 | G60 | [零动量乘子与全频下界](work/current/zone.md) | G59、L39 的反射序、D3、G22–G23、G44 | 固定层单侧真空有确定 Maxwell 长波律，方差为 $U$ 乘横向投影。全频下界 $W$ 满足 $cU\le W\le U$，若 $g^2\mathbb E\rho_0^2\to0$ 则 $W-U\to0$ |
 | G61 | [固定层全频响应阈值的有限物理质量上界](work/current/floor.md) | G59–G60、G54、G56、G24、G31、D21 | GG 同一冻结中心。$t_{{\rm C},N}$ 一致有界，固定大 $t$ 有 $1-Ce^2/\sqrt t\le\liminf_N w_N(t)\le\limsup_N w_N(t)\le w_{t+}<1$。未交换长波与连续极限 |
@@ -467,8 +467,8 @@
 | L36 | [去掉平行标签并保留放大的磁窗](work/current/mesh.md) | L35、S3，热微分另用 T14、T18 | 临界单位的有限磁窗及实相位无需柱界。相位导数用同列矩界。紧支热微分在局部热响应条件下成立 |
 | L37 | [中性隙给非零磁荷隙](work/lattice/gap.md) | L2、L9 的反射、L20 的路径移位 | 普通齐次固定层，两个轴的中性磁通隙足够。非零裸磁荷指数率不低于相应中性隙的一半 |
 | L38 | [齐次模型的裸单极长程序](work/lattice/condensation.md) | G25、L11 的模长比较、L2 | 固定充分小格点电荷，总裸质量系数高于文中门槛。有限个中性配置的下界可依赖格距，未给连续非零下界 |
-| L39 | [单极长程序到全横向响应](work/lattice/stiffness.md)与[Goldstone 留数](work/lattice/residue.md) | L37–L38、G21–G22、G26、面反射谱锥 | 齐次固定格距，反射条件如原文。横向正响应阈值不高于单极长程序阈值，共同首阶尚未定出有限物理质量 |
-| L40 | [固定层平移遍历](work/lattice/ergodic.md)及[点源看见磁荷谱底](work/lattice/spectrum.md) | L37、L39、L9、G26、D14 | 普通齐次层。点源率给整荷扇区谱底，谱加法另需中性混合，后者在小格点电荷下除至多可数质量成立 |
+| L39 | [单极长程序到全横向响应](work/lattice/stiffness.md)与[Goldstone 留数](work/lattice/residue.md) | L37–L38、G21–G22、G26、面反射谱锥 | 齐次固定格距，反射条件如原文。横向正响应阈值不高于单极长程序阈值，裸质量首阶的加强见 G61 和 L63 |
+| L40 | [固定层平移遍历](work/lattice/ergodic.md)及[点源看见磁荷谱底](work/lattice/spectrum.md) | L37、L39、L9、G26、D14 | 普通齐次层。点源率给整荷扇区谱底，谱加法另需中性混合，后者在小格点电荷下除至多可数质量成立，单侧加强见 G59 和 G62 |
 | L41 | [冻结齐次端的长程序与刚度等价](work/lattice/villain.md) | L1、L22、L39、镜像质量层与两流解耦 | 严格冻结、对偶自由盒耗尽。未把逆向移至可动标量 |
 | L42 | [局部改势与高斯回路](work/lattice/string.md)、[格步带荷质量](work/lattice/upper.md)和[热场加法中心](work/lattice/center.md) | L40、L2、L23、D6、D9、D13–D14、D19、G27 | 固定 GG 与有界物理质量平移，每个固定非零荷 $M_{d,N}\le C\sqrt g$ 按格步计。未给有界物理质量 |
 | L43 | [只扣 Coulomb 自能的额外衰减](work/lattice/attenuation.md) | L42、L2、L23、G8 | 同一 GG 族的中性点荷配置，固定物理分离处仅扣点自能仍有幂次损失，可加固定多个光滑磁通插入 |
