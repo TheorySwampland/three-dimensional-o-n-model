@@ -9,5 +9,6 @@
 | T3 | [单盒恢复与两道硬端](radius.md)给 $\lambda_2=D_2$。仅 $\lambda_2>2\Delta$ 即有全部倍率 $W_1(s,R)\asymp a_R/a_s$ | W、H，[分离密度强收敛](../pressure/kernel.md)、[偶部算子界](../witten/even.md)、[两枚普通腿](../smoothing/ladder.md)。第一步用 (P)，末步不需要 |
 | T4 | [条件信息的代价](cost.md)允许已有白表同时接触两端真角，信息密度正部有高于一次的矩，只付精度和间隙倒数的固定幂 | W、H，[空盒的预测](../tilt/gaussian.md)、[删边支配](../../ising-ii/annulus/twist.md) |
 | T5 | [穿带的真钉扎](plate.md)使新增真盒可以全部留在旧真角以外，普通桥避开两类真角的相对质量小于任意负幂 | W、H，[自由薄片](../separated/plate.md)、[逐带撤剂量](../fractal/series.md)，用该文的长度比条件或固定剂量的正场检验 |
+| T6 | [固定精度分隔](notch.md)允许已知真角穿过两端和较弱白表贯穿全域。任意强度白表下的真端信息至多为强度和间距倒数的固定幂 | W、[固定剂量的正场检验](../winding/replace.md)、T4–5、[相对信息稀释](../fractal/gain.md)、[贴边估计](../separated/raw-touch.md)、[两端回推](../tilt/iterate.md) |
 
 在 W、H 下，[缓冲内保留弱磁窗](../fractal/block.md)及[逐带稀释](../fractal/series.md)已给对数幂精度的屏蔽。在 W 下另有[自由环的正场压强检验](../winding/replace.md)时，[柱曲率推论](../surface/warm.md)和[两端逐层回推](../tilt/iterate.md)给固定精度逼近及 (P)。正场检验仍待证明。
