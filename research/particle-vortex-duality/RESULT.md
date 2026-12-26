@@ -140,7 +140,7 @@
 | R13 | [磁对 Casimir 的零投影](work/radial/casimir.md)和[质量乘子](work/radial/weight.md) | R1 的磁模板、I9 或 I13、R10 谱法 | 另需投影后的内外荷关系，根 Casimir 指数矩是未证的充分条件 |
 | G14 | [粗标签变分](work/gauge/label.md)、[二阶修正](work/gauge/self.md)、[两条传播线](work/gauge/dispersion.md)、[低能谱](work/gauge/density.md)及[同族截短](work/gauge/restriction.md) | G9、G12、D4、末层谱估计 | 同一族的弱耦合列，$(M-1)^2 d\rho/e^2$ 在有限质量区间的极限及阈下误差。原谱未缩放时的粒子问题另计 |
 | G15 | [Cartesian 变换](work/gauge/cartesian.md)与[全动量首项](work/gauge/stieltjes.md) | G14、D12、G12 | 用实测二次系数定标，$e\to0$ 一致控制 Stieltjes 余项 |
-| D13 | [物理质量平方改变的稳定区间](work/diagonal/stability.md) | D9、D12、G2 | 另选中心反项的末层提取系数为零。$|t|\le c e^2/\delta_0$，仍在有隙窗内 |
+| D13 | [物理质量平方改变的稳定区间](work/diagonal/stability.md) | D9、D12、G2 | 另选中心反项的末层提取系数为零。$\lvert t\rvert\le c e^2/\delta_0$，仍在有隙窗内 |
 | D14 | [压力二次差](work/diagonal/pressure.md)、[分离估计](work/diagonal/separated.md)与[质量导数的连续标量](work/diagonal/response.md) | D13、D5–D6、反射棋盘估计 | 同列质量族的密度与磁通混合矩，非零二次涨落。仅由零动量还不能排除纯接触 |
 | L16 | [长波的裸总磁通及外荷](work/lattice/infrared.md)与[移动的长短距离窗口](work/lattice/overlap.md) | L12 或 L14–L15、G2、P3，移动短距另用 D12 | 改面权，$\log R\ll 5^N\ll R$ 时同列裸流读数直接给 XY。固定原电荷而规范物理长度趋无穷 |
 | L17 | [单面局部观测与接触项](work/lattice/local.md) | L5、L15，单谐波另用 D10 | 改面权，紧链角与模长单独不承载该单极 Ward |
@@ -150,6 +150,13 @@
 | L19 | [局部荷在能带中的下界与 Maxwell 带荷板](work/lattice/charge.md) | L18 的板反射，实时间另用局部荷交换子和能量界 | 正密度的尺度，区分实时间条件与规范积分估计 |
 | L20 | [异号及复端点](work/lattice/shell.md#任意符号的局部端点与-xy-磁配对)与[两尺度和可见谱](work/lattice/scale.md) | L19、S5 的磁配对、G2，整饰读联合变量时另用 D5 | 只取匹配的分离磁二、四点就要求 $e_l^2 L_l\to\infty$。另有中性局部隙时 $\limsup M_l L_l\le 2 M_{\rm vis}$。排除原 GG 固定深 Higgs 选数的任意观察长度 |
 | L21 | [物理质量与面温度的混合导数](work/lattice/mass.md) | L15、D13–D14 | 齐次卷积模型，两种参数的局部混合配分导数指数小。[格点导读](work/lattice/README.md)按比较对象索引 |
+| H4 | [平面二阶判据](work/shell/second.md)、[弱磁窗与稀疏抽样](work/shell/soft.md)与[两壳亲和](work/shell/affinity.md) | H2–H3 的接线与近反射，另用一臂幂上界 | 全尺度的柱曲率有界等价于一张平面的接线密度或一荷预测二阶有界。弱场判据仍为条件 |
+| H5 | [接线的好尺度](work/shell/checkpoint.md)与[前缀预测](work/shell/sparse.md) | H2、A3 的选中心 | 柱曲率经验分布在同一前缀列紧，给任意高比例中心的两向轻幂包络，取齐次温度上确界 |
+| I16 | [轴向重构](work/insertion/axis.md)与[静态偏移](work/insertion/bias.md) | I15、S3、B4 | 稀疏波形压强条件，沿轴实现局域荷。偏移生成元在共同型域上凹。二点无二次接触时仿射 |
+| T15 | [两侧压强和曲率](work/thermal/pressure.md)、[前缀接线](work/thermal/prefix.md)与[磁流温窗](work/thermal/cold.md) | T14、H2 的接线、I15 的反射 | 两侧真实温度的自由态统一估计，降温侧容许自发磁化 |
+| T16 | [局部增量](work/thermal/increment.md)、[体压强](work/thermal/bulk.md)与[零场磁化率](work/thermal/equation.md) | T14–T15、同向场 Ginibre | 升温且有柱界和热尺度。在同列减去一阶和单胞真空二次，磁增压可交换体积与格距极限 |
+| T17 | [任意稀疏受控环带](work/thermal/annular.md) | T14–T15 | 有号整空间热表，远端的降温正部在所列环带内服从热尺度条件 |
+| M13 | [自由横宽的一荷能量](work/thermal/strip.md)与[化学势压强的零区](work/thermal/chemical.md) | H2 的柱条件、扇区转移、M1 | 仅需临界柱曲率一致有界。压强零区读原格缩放质量。磁流合成空间的谱底下界不假定最小谱权可见 |
 
 ## 交接
 
