@@ -23,3 +23,4 @@
 * [切向标签](label.md)、[原格反集中](atom.md)给真实有隙预测的取值复杂度下界。再加标准柱曲率有界，[单层带噪](dimension.md)达到一步均方精度至少要正幂个任意实线性方向，[两层](compression.md)至少要 $c\log L/\log\log L$ 个。未限制任意慢趋零的逼近。
 * [有号小簇](signed.md)用[平面低频局部化](frequency.md)和[各盒独立反号](sign.md)，接[协方差椭球](ellipsoid.md)及[可变阶矩](moment.md)。[共同噪声](aperture.md)与[留域权](weighted.md)可[冻结低频](coherent.md)。剩余高频峰用[两层读数的高斯替换](replacement.md)，基于[有留白的分部积分](steinline.md)和[行对集中](stripmoment.md)。
 * [真实乘积比较](product.md)也见[平行全格试验](../screen/parallel.md)。[任意扭角](orbit.md)适用于有荷读数。[有限阶噪声逆向比较](reverse.md)及[一般单层的障碍](obstruction.md)与[二次读数](low.md)、[齐次型](rank.md)、[互离一维窗](axis.md)分别处理较小子类。
+* [稀疏盒的全条件总变差](broad.md)在远整半空间上有伸缩一致的偏差尾，由[切向 Hilbert 值平移平均](sparse.md)得到。[共同稀疏读数](join.md)将双层的秩界升到正幂，允许真实高斯缝，但另需其系数分成低频及稀疏部分。[少方向增量](increment.md)在整缝参数中找到一处，近似其条件预测必须有显著平面波方向或付出显式误差。
