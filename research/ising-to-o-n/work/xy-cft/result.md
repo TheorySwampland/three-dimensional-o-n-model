@@ -746,3 +746,13 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X292 | [逐条配偶](twoleg/stieltjes.md)后，同起始窗的余图配分均值相邻比为平方场强的 Stieltjes 变换，测度支在零到原始二点之间 | X276、[多元稳定性](../large-charge/uniformtilt.md) | 有限铁磁图。尚未控制零点附近的谱质量 |
 | X293 | [镜距与宽度的二维轮廓](aperture/rectangle.md)在严格间隙内有零矩形交叉差。[纪录下整段的横向质量](aperture/mass.md)在 $M=\Lambda_L(s)=\Lambda_{\le s}$ 足够大时给 $r m_T(h_r)\le M^{-\delta}$，同时 $\Lambda_L(r)\ge cM^\delta$ | X162、X198、X257、[局部计时](twoleg/local.md)、[外壳分片](winding/crown.md) | W、H，$sM^{-B}\le r\le sM^{-A}$，任意 $0<A<B<1/[3(2-D_2)]$。长窗结论不依赖二维轮廓 |
 | X294 | [逐段收窄](multiplication/taper.md)、[斜切伸长](multiplication/hinge.md)和[分散弱根阵列](multiplication/array.md)给[任意荷增量](multiplication/cone.md) $\lambda_{j+k}\le p_j+Ck^{3/2}$，共轭差 $D_*(\theta)\gtrsim\theta^3$，不超过 $\theta$ 的额外斜率至少有 $c\theta^2$ 枚 | X198、X241、X274、[重数](aperture/slope.md) | W、H 且 U 失效，$C$ 与 $j,k$ 无关。尺度倍率以外的常数可以依赖荷数。仍须排除这一额外重数 |
+
+## 薄集上的真磁场与条件余链
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X295 | [穿面散布](mask/scatter.md)后，可将[两排短竖墙](membrane/comb.md)稀疏到[切向投影互离的小片](membrane/crown.md)仍保留有框双板的第一轮主项 | X253–254、[公共框](mask/frame.md)、[外真角](mask/far.md) | W、U。尚须估计小片间的有号配对 |
+| X296 | [穿面集的正维质量](mask/tree.md)给[随机薄集](mask/cantor.md)上的磁场芽恢复。对每个预定 $A$ 可取 $\theta>0$，$k$ 份上盒维数至多 $2-\theta$ 的计划之并，对一侧磁词的整面预测误差为 $O(k^{-A})$ | X295、[多盒单面](entropy/grid.md)、[开带分隔](entropy/domain.md) | W、U。保留选集计划，在有界区域量上盒维数。全部 $k$ 的事件域之并生成整面芽 |
+| X297 | [整串白报告](mask/tail.md)在任一上盒维数小于二的紧集上实现磁场芽。[单档得分](membrane/germ.md)强收敛并按包含关系作条件投影。[跨参数版本](mask/version.md)选出与局部共形换元相容的共同 Borel 代表 | X120–122、[薄壁](membrane/area.md)、[局部得分](gradient/uniform.md) | W、U。平面上的法向得分为零，靠近平面时目前只给定性小量。一般零概率事件未作跨律识别 |
+| X298 | [一份图标签](clock/label.md)与[逐层留孔](clock/nest.md)把多时刻小孔比较归到对数似然在 $[n/2,n]$ 时一份白表上的标签相关。[两组异号簇](density/sign.md)在有隙分隔时有相对同号的乘性下界 | X231–232、X264、[整色及开闭](risk/uncolored.md) | 报告应用用 W、U。标签尾已得任意负幂，还缺所需近指数界。异号簇比较的带须离开已读区 |
+| X299 | [每胞保留一份报告](sampling/resident.md)把共形归到[本胞至多五份副本的单纯同伦](sampling/column.md)。[实读护带](sampling/buffer.md)给后验协方差对数上界，故[单胞原函数](sampling/cone.md)在新自然盒数为 $o(\log M)$ 或新精度为旧表的 $o(1/\log M)$ 倍时有界 | X149、X264–265、[条件分歧](isolation/visit.md) | W、U。不须多层似然检验。共同的二阶和四阶费用尚未扩到全程所需的增精度范围 |

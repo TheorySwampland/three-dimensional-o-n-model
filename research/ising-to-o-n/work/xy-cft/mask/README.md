@@ -16,5 +16,10 @@
 | Ma10 | [停后硬壳积分](prefix.md)在任意到达停时的局部前缀上只付尺度比的固定幂 | W、U、[多尺度访问阶乘矩](../aperture/factorial.md)、[好盒换端](../screening/growth.md)、[单根条件](../screening/single.md) |
 | Ma11 | [首次穿面后的再访](return.md)使普通桥的全部穿面点挤在直径 $r$ 内的概率有严格幂降 | W、U、Ma10、[双端命中](../screening/layer.md)、[一访比较](../wire/root.md)、[单面高矩](../hitting/plane.md)、[删圈保护](../fractal/protect.md) |
 | Ma12 | [面孔的严格面积增益](hole.md)给贴面磁窗的两侧条件协方差 $(r/N)^{2+\delta}$，单平面漏孔的磁词预测二阶误差为 $(r/N)^{1+\delta/2}$ | W、U、Ma10–11、[条件普通桥](../separated/aperture.md)。容许厚带内阶梯，双板错开版本使用幂间隙 |
+| Ma13 | [面上命中的片数](scatter.md)除幂小例外至少为尺度比的正幂，Bernoulli 稀读真角或相应薄白片仍保留整面预测 | W、U、Ma11–12、[真实计划](../paths/height.md)。用于[有框的远离小片](../membrane/crown.md) |
+| Ma14 | [触面集上的质量分布](tree.md)满足统一的正维幂界。嵌套选择并 $k$ 份可给任意指定的 $k^{-A}$ 回避率，保留概率依赖 $A$ | W、U、Ma13。沿自适应停时依次选择后代，不在给定稀有前缀后要求一致成功 |
+| Ma15 | [一列随机薄集的磁场芽](cantor.md)对一侧磁词恢复整面预测，误差 $C_A k^{-A}$，选集局部上盒维数可固定为 $2-\theta(A)$ 以下 | W、U、Ma14、[多盒预测](../entropy/grid.md)及[开带分隔](../entropy/domain.md) |
+| Ma16 | [薄集上的白报告尾](tail.md)在原律下实现整个磁场芽。整串得分至多 $C_{p,\epsilon} k^\epsilon$，平面法向尾得分为零 | W、U、[薄壁计算](../membrane/area.md)、[单档局部化](../gradient/uniform.md)。只在同一报告记录上跨律微分 |
+| Ma17 | [可跨参数使用的芽代表](version.md)给出原分布空间上与共形换元相容的 Borel 子域。其完备化为整个芽，代表沿同一份场的局部共形流强连续 | W、U、Ma16。得分与[薄集的强收敛](../membrane/germ.md)中相同。只在原律下零测的差在邻近参数下小于任意指定幂 |
 
 Ma9 的[交错配对 (7)](frame.md#同一个反对称核)仍须给出 $o(N)$。Ma12 能压低两侧同时经过一个孔的条件协方差。将它用于[阶梯推进 (5)](../membrane/front.md#条件预测的交错一次差)时，还要处理得分增量乘一侧条件变化的项。单凭一侧增益，尚未证明第一轮的有号求和消失。
