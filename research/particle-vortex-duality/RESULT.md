@@ -323,8 +323,11 @@
 | G51 | [活动塔的逐层正积分](work/gauge/tower.md)及[真实活动积分的局部导数](work/gauge/smooth.md) | G40 的改窗、G45、G34、GG 的局部解和系统估计 | 固定质量紧段或 G45 选数。在可容许小场中距移除区足够远的站上，负对数与折叠作用之差有任意幂小的一二阶导数，二阶另有粗格距离指数尾。逐坐标，无体积因子 |
 | G52 | [局部曲率强凸](work/convex/curvature.md)、[折叠角响应](work/convex/response.md)及[孔相位和真实导数](work/convex/phase.md) | G45–G46、G38、G50–G51 | G45 选数。仅需局部小面及面块均方。固定孔相位时二阶响应有指数尾与加权二次差界，按团积分相位后对各孔常值的梯度满足 Ward，另留相位协方差 |
 | G53 | [逐个消去稀疏孔相位](work/current/mixing.md)与[在孔附近压平梯度](work/current/mask.md) | 纯有限格递推和几何，应用用 G44、G46、G50、G52 | 给定孔时相位影响可任意大。按无重复路径计数后，角导数的相位协方差有平均指数界。压平取势后外差分仍保留长波因子 |
-| G54 | [任意长波的磁通方差下界](work/current/patch.md)及[固定物理质量半轴上的 Coulomb 响应](work/current/coulomb.md) | G50–G53、G46–G47、G21–G23、G31–G32、D11、D20 | 原 GG 固定小电荷，先热力学再去格距。充分大且有限的质量平方平移 $t$，两份单侧真空均有 $0<w_t=\rho_t(\{0\})<1$，$w_t\to1$。全部周期聚点有横向方差下界。临界非零流二点只能在两个有限边界之间，未证两者相等 |
+| G54 | [任意长波的磁通方差下界](work/current/patch.md)及[固定物理质量半轴上的 Coulomb 响应](work/current/coulomb.md) | G50–G53、G46–G47、G21–G23、G31–G32、D11、D20–D21 | 原 GG 固定小电荷，先热力学再去格距。充分大且有限的质量平方平移 $t$，两份单侧真空均有 $0<w_t=\rho_t(\{0\})<1$，$w_t\to1$。全部周期聚点有横向方差下界。临界非零流二点只能在两个有限边界之间，未证两者相等 |
 | G55 | [时间与空间的旋转排除长波方差混合](work/current/boost.md) | G23、G31、G33、D3–D4 的实时间重构，非退化性用 G54 | 任意单侧真空，$L^{-3/2}Y(h(\cdot/L))$ 全律趋于 $\sqrt{w_t}\,W(P_T h)$。无须正质量隙。允许质量与尺度联动，只需重标二点型逐窗趋于同一常数倍的横向投影 |
+| G56 | [带孔标量逆算子的平方](work/convex/inverse.md)与[大质量的 Maxwell 亏损上界](work/convex/trace.md) | G44、G50–G54、D23 的核逼近 | G54 参数，$t$ 充分大时 $1-w_{t-}\le C e^2/\sqrt t$，故每份周期候选都有同阶横向方差亏损上界。常数未取到首项 |
+| G57 | [条件标量协方差](work/gauge/massive.md)及[热均值和压强的首项](work/gauge/asymptotic.md) | G30–G31、G34、G44–G46、D23、D24 | 固定处方，$t\to+\infty$。全部周期候选热均值密度为 $-e\sqrt t/(2\pi)+o(\sqrt t)$，共同压强为 $t^{3/2}/(6\pi)+o(t^{3/2})$ |
+| G58 | [有质量的联合短距律](work/gauge/crossover.md)和[磁通修正及移动质量谱](work/gauge/screening.md) | G48、G57、G21–G22、G31、D11、G39 | $r\downarrow0$，$r\sqrt t\to m$ 有限，热场与物质流共用质量 $m$ 的布朗回路律。$(\sqrt t/e^2)\rho_t(\sqrt t\,dz)$ 在严格正半轴有密度极限 $(1-4/z^2)_+/(8\pi z^2)$，故 $\liminf(\sqrt t/e^2)(1-w_t)\ge1/(24\pi)$，未排除正质量谱逃向零 |
 
 ## D 反项与连续极限
 
