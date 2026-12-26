@@ -32,5 +32,10 @@
 | Ma26 | [双白环的真盒条件相关](buffer.md)给任意两枚局部读数 $R^{-q+\epsilon}$，均可使用共同的固定个真角长方体；加上真盖后对全部远端任意快降 | W、U、[有硬角的四倍环](../paths/height.md)、[匹配根矩](../witten/lattice.md)、[普通桥的条件比较](../separated/aperture.md)。按实际样本取平均 |
 | Ma27 | [整面及外片上的镜奇投影](remote.md)允许中面无限，离开半径 $P$ 的真表在一阶中给严格超过一的距离幂 | W、U、Ma24–26、[中带和真角盖](../comparison/cap.md)。角投影前先对额外噪声积分 |
 | Ma28 | [无限中面与两张紧片](middle.md)有投影相容的联合法向得分 $T$，$\|T\|_{1+\eta}\le C_\epsilon s^{-\epsilon}$。半径 $P$ 的有框报告得分向目标芽的投影误差至多 $C_\epsilon s^{1/2-\epsilon}P^{-\delta}$ | W、U、Ma24、Ma27、[薄壳四项差](../membrane/shell.md)。$\eta>0$ 可依赖 $\epsilon$，未给整面版本的二阶上界 |
+| Ma29 | [两侧严格相加及单枚外腿](leg.md)给出中面变量 $U_s(A)$，对任意单侧磁词预测 $f$ 有 $E[fU_s(A)]=B_s(f,A)/s$。直径 $s$ 的单位质量窗给 $C s^{-\Delta}$ | W、U、Ma28、[整面极限](../membrane/limit.md)。$U_s$ 仍可读整面 |
+| Ma30 | [单差的逐级夹层估计](octave.md)给有界密度窗 $\|U_s(A)\|_{1+\eta}\le C_\epsilon s^{1/2-\Delta-\epsilon}$，外来预测的单差为 $O_\epsilon(s^{3/2-\Delta-\epsilon})$ | W、U、Ma26–29、[三层分胞](../membrane/tile.md)、[单差](../comparison/single.md)、[两端奇部](../witten/gap.md)。尚差 $\Delta-1/2$ 的幂到一次 |
+| Ma31 | [整面磁场芽乘子的有限传播](causal.md)使双热端的单磁迹配对 $\langle(1-P_s)A,fg\rangle$ 有一次展开 | W、U、Ma12、[谱锥](../../ward/flux/cone.md)、[分离芽之并](../membrane/germ.md)。小孔外测试可分别由四个横向半平面生成 |
+| Ma32 | [单磁腿得分在整面上的投影](root.md)有 $1\le p<2$ 的矩界。半径 $r$ 的有界密度窗费用 $C_{p,\epsilon}r^{3-\Delta}(r/s)^\epsilon$ | W、U、Ma25–29。仅提高乘入磁腿再投影后的矩 |
+| Ma33 | [单磁腿的孔外高阶近似](puncture.md)给任意有限个热预测的乘积 $F$ 以 $b_s(F,A)=s\ell(F,A)+O(s^\gamma)$，可取 $1<\gamma<\min(2,2-\Delta+\kappa)$ | W、U、Ma28–32、[空球单根](../gradient/regular.md)。尚未消去一次系数 |
 
 Ma9 的[交错配对 (7)](frame.md#同一个反对称核)仍须给出 $o(N)$。Ma12 能压低两侧同时经过一个孔的条件协方差。将它用于[阶梯推进 (5)](../membrane/front.md#条件预测的交错一次差)时，还要处理得分增量乘一侧条件变化的项。单凭一侧增益，尚未证明第一轮的有号求和消失。

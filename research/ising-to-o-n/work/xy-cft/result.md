@@ -1021,3 +1021,14 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X433 | [一次热终点](weakform/heat.md)的范数损失可由[固定的楔制备](weakform/mirror.md)和五个酉算子的乘积比较 | X432、[楔的模中点](action/README.md) | W。只须一份固定相对步长，保留一阶差的符号条件 |
 | X434 | [相反楔上的迹公式](pairball/trace.md)将 $P_u-\mathcal R$ 表成真应力迹在光面上的交换子积分。[磁点中点](pairball/midpoint.md)同时读出虚轴增长。[轴上势的联系](pairball/bridge.md)排除 X349 的零旋度例 | X393、X394、X348–349 | W。前两项无需四点共形。最后一项另用四点共形和 $B_{\rm mag}=0$。相反楔尚未给 X388 的同槽符号 |
 | X435 | [类空转移动量](pairsector/ray.md)上的横向无迹应力只付一次能量。[局部时间片](pairsector/advance.md)可归到局部平移荷的一次相对下界 | X391–393 | W。类空上界不覆盖类时频率和迹，未得所需相对下界 |
+
+## 正时间预测上的对称型和单差的一次极限
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X436 | [正侧几何导数扣除各缝得分](membrane/reflection.md)给反射空间的对称型 $Q$。[实际整面向量](membrane/vector.md)和[单侧有隙时的正则](membrane/endpoint.md)将第二槽延到整面的 $L^p$ | X340–341、X381–382、[时间仿射正型](coboundary/affine.md) | W，$p$ 充分大。正时间平移平均后代表具有低于半阶的时间正则。未证 $Q$ 为正，也未证传播交换余项消失 |
+| X437 | [上、下端片得分相加](mask/leg.md)定义真实中面变量 $L_s(A)=sU_s(A)$。[逐级加入两盖](mask/octave.md)得单差 $O_\epsilon(s^{3/2-\Delta-\epsilon})$。[一枚磁腿的高矩](mask/root.md)可取任意 $p<2$ | X381、X383、[真面预测](mask/entry.md) | W，单腿密度有界、半径 $r\ge s$ 时 $\Vert L_s(A)\Vert_p\lesssim r^{3-\Delta}(r/s)^\epsilon$。未断言 $U_s(A)$ 强收敛 |
+| X438 | [任意平面紧片芽的有限传播](mask/causal.md)允许对两侧都付小孔误差。[孔外测试的高阶近似](mask/puncture.md)使 $E[F L_s(A)]=s\ell(F,A)+O_\gamma(s^\gamma)$ | X437、[面上小孔](mask/hole.md)、[空球高阶差](channel/mesoscopic.md) | W，$F$ 具有各阶矩及二阶小孔误差 $O(r^\sigma)$、$\sigma>\Delta$，$1<\gamma<\min\{2,1-\Delta+\sigma\}$。含任意固定个有隙预测的积 |
+| X439 | [小盖与开孔](membrane/curvature.md)给正侧向量的 $E[r_F P_s A]$ 一次展开，余量 $O(s^{1+1/20})$ | X436、X352、[整面后远端](mask/remote.md) | W，正侧磁词有固定时间间距。给单个热测试对一枚磁迹的导数，独立于 X438 的孔外测试论证 |
+| X440 | [带热增量的邻面截断](comparison/weighted.md)使两份预测差之积可截到邻片，误差 $O_\epsilon(sR^{-1+\epsilon})$。[一枚磁迹跨两端](membrane/crossing.md)据此得到 **$C_s^{(1)}(f,g;A)=s\ell(fg,A)+O_\epsilon(s^{2-\Delta-\epsilon})$** | X353、X382、X437–438、[整面加权比较](comparison/cap.md) | W。$f,g$ 为正时距单侧磁词的整面预测。截断式在 $R\ge s^{-\eta}$ 取充分接近一的矩。单差极限对乘积本身线性，仍待消去 |
+| X441 | [法向旋转和 $Q$ 的交换](membrane/boost.md)在正时间光滑体窗上给切向特殊共形的等时作用，留下 $-\ell(fg,x_i a)$ | X436、X440 | W。两份法向差商同时取同一步长，不要求它们各自有导数。仍有单差和传播两项需要处理 |

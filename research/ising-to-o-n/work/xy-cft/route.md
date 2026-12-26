@@ -164,7 +164,11 @@ $$
 $$
      C_s^{(1)}(f,g;A)=B_s(f,Ag)-B_s(Af,g)
 $$
-并对磁迹反复作同一差分。[邻面真片的投影](comparison/cap.md)控制实际外框。[共用一张中面](membrane/double.md)后偶阶有额外 $\sqrt s$ 的增益，允许任意小幂损失。[同胞的反号与异胞的随机二分](comparison/single.md)给单差的 $s^{1-3\Delta/5-\epsilon}$，足以处理[三阶的邻近对](membrane/triple.md)。所有二阶及更高阶差除以 $s$ 均消失。尚缺单差的极限、该极限对完整整面芽的作用及由此推出 $D=0$ 的机制。不能直接假设线性磁迹生成整面芽。
+并对磁迹反复作同一差分。[邻面真片的投影](comparison/cap.md)控制实际外框。[共用一张中面](membrane/double.md)后偶阶有额外 $\sqrt s$ 的增益，允许任意小幂损失。[同胞的反号与异胞的随机二分](comparison/single.md)给单差的 $s^{1-3\Delta/5-\epsilon}$，足以处理[三阶的邻近对](membrane/triple.md)。所有二阶及更高阶差除以 $s$ 均消失。对单差，[有孔测试](mask/puncture.md)给单侧预测的一次展开。[带权邻面截断](comparison/weighted.md)保留了两份热增量的乘积，故[一般单差](membrane/crossing.md)也有
+$$
+          C_s^{(1)}(f,g;A)=s\ell(fg,A)+O_\epsilon(s^{2-\Delta-\epsilon}) .
+$$
+这里 $f,g$ 是两侧正时距外来磁词在整面上的预测。$\ell$ 依赖它们在真实中面上的乘积。待证明 $\ell=0$ 以及从磁乘子的交换差回到整个 $D$ 的步骤。不能直接假设线性磁迹生成整面芽。
 
 ## 反向曲率的两个方向
 

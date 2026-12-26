@@ -29,3 +29,9 @@
 | M23 | [混合二阶交换子](double.md)在外来词离本面有正间距时为 $O_\epsilon(s^{5/2-q-\epsilon})=o(s)$。任意偶数阶比 M22 第一行多 $1/2$ | M1–3、M19、M22、[双白环](../mask/buffer.md)、[截断与读盖](../comparison/cap.md)。先截上板再扩框，对下板单独用真盖。奇数阶仍留共同下端权重 |
 | M24 | [对称两层的分胞预测](tile.md)在 $h=s^{2/5}$ 胞上用 $0,\pm h/\log^4(e/s)$ 三层，给任意一组归一磁差的条件均值二阶界 $C_\epsilon(s/h)^{1/2-\epsilon}$。允许切向远真角 | M23、[有盖的双白环](../mask/buffer.md)。近胞用缩小真盖，远胞回到实际二点差。可先加白盖再删去未用胞 |
 | M25 | [三枚磁迹的混合交换子](triple.md)为 $O_\epsilon(s^{3-13\Delta/5-\epsilon})=o(s)$。合并 M22、M23 得任意二阶以上均为 $o(s)$ | M24、M7、[单差](../comparison/single.md)、[双白环](../mask/buffer.md)。三组随机互离胞只付一次整组预测。近对均值乘单差，中心化近对用局部相关平方和 |
+| M26 | [反射空间的对称型](reflection.md)由正侧几何导数扣去本侧各缝得分得到。其等时乘子交换差精确给出法向速度项，传播交换差再多出 $B_t$ | M19–21、[时间仿射正型](../coboundary/affine.md)。不需等时磁迹稠密。尚未证明正性或消去传播项 |
+| M27 | [对称型的真实向量](vector.md)对每个正间距磁词 $f$ 给 $q_f\in L^{1+\beta}(\mathcal J_0)$。单层 $B_t(g,A)$ 的向量范数允许 $t^{-\epsilon}$ | M26、[远端镜奇投影](../mask/remote.md)、[无限中面](../mask/middle.md)。不要求整面迹生成。未得二阶算子界 |
+| M28 | [单侧正间距](endpoint.md)时，$B_s(g,f)$ 对完整下端 $g$ 的向量满足 $\|k_s(f)\|_{1+\beta}\le C_\epsilon s^{1/2-\epsilon}$，正时间平移平均后的 $q_f$ 在同类空间具有任意低于半阶的时间正则 | M23、M26–27。扩框时上片始终局部。距单磁迹所需 $\Delta$ 尚差 $\Delta-1/2$ |
+| M29 | [正侧得分配单枚磁迹](curvature.md)的时间高阶差为 $O(s^{1+1/20})$，故 $E[r_F P_s A]$ 有一次展开。正时间平移平均的 $f$ 对应 $B_s(f,A)/s$ 有极限 | M27–28、[真外角高阶差](../channel/mesoscopic.md)、[开孔预测](../mask/hole.md)、[读盖二阶](../mask/entry.md)。先减去漏孔预测，再加局部双盖。未消去一次系数 |
+| M30 | [单差跨过两个热预测](crossing.md)有 $C_s^{(1)}(f,g;A)=s\ell(fg,A)+O_\epsilon(s^{2-\Delta-\epsilon})$ | M23、[带权截断](../comparison/weighted.md)、[单磁迹及孔外近似](../mask/puncture.md)。两热差与一磁差的乘积在给盖后再分邻孔。三差一起扩框。未证 $\ell=0$ |
+| M31 | [旋转与对称型的交换](boost.md)在正时距体窗上给切向特殊共形的等时作用，差项恰为 $-\ell(fg,x_i a)$ | M26–28、M30。将两枚法向差商用同一步长相加，未假设它们各自可微，亦未证明传播项消失 |
