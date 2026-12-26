@@ -63,6 +63,14 @@
 | M8 | [曲线的实际单流连续性与全阶响应](work/mass/source.md) | M7、I1 的小参数矩界、虚偏移单调性 | 在 A3 列可用，区分单流连续与一般高阶的子列选择 |
 | R5 | [特殊共形半群差分](work/radial/damping.md)和[截断荷交换子](work/radial/cutoff.md) | R3 的几何、磁共形表示 | 应力共形荷判据的辅助估计 |
 | R6 | [从磁应力识别原格流](work/radial/stress.md)及[纯磁板输入](work/radial/implementation.md) | R1、I6、R5 | 需磁应力和能量正则性，未以内部流替代应力 |
+| T6 | [从单标预测产生分离热核](work/thermal/kernel.md)、[逐阶 Ward 减除](work/thermal/subtraction.md) | S3、T3 的格点界、T5 的流单标 | 可再共同抽列，免去预给分离核和流热双标预测 |
+| T7 | [热对的小幂估计](work/thermal/pair.md)和[自由盒的一阶预测](work/thermal/collar.md) | T6、I8、删边和小接线估计 | 统一柱曲率及文中热尺度条件下，剩下各类单标的有限盒一阶预测 |
+| T8 | [单胞热差与质量比较](work/thermal/cell.md) | T3 的尺度和预测、S1 的格点电荷 | 另需壳上复源热差检验，给质量量级与磁化率量级 |
+| T9 | [热态平面小片与零动量原子](work/thermal/visibility.md) | M2、M4、平面预测 | 固定精度有限磁词逼近给 $a\gtrsim X_R/R$，可独立于 T8 使用 |
+| L7 | [整数扇区总变差与实际背景比值](work/lattice/window.md) | L5、L6 的截断法 | 卷积作用量，$ae(a)^4\to0$，无需预有多流极限或多标记估计 |
+| L8 | [多标记树界的推广](work/lattice/mark.md)、[连续余项的识别](work/lattice/residual.md) | L6、指定 GG 气体构造 | 识别依赖另证的多标记输入 (T)，不能只援引两标记声明 |
+| L9 | [两种反射和连续张量分解](work/lattice/positive.md) | L6、L7，识别为原 GG 另用 L8 | 需要相应的联合极限。分母选为同一模型的磁通小数部分时不需要 L8 |
+| L10 | [热算符为面磁通平移](work/lattice/temperature.md) | L5、L7 | 适用非均匀温度，核对同面多次插入 |
 
 ## 交接
 
