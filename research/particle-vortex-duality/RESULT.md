@@ -1389,6 +1389,8 @@
 | U88 | [同团多实验的整表乘子抵消](work/localcost/balance.md) | U43、U47–U48、U44、U4–U5 | 固定 $T$，有限组中性格表实验，每类团逐格照抄，可取格等距和反号，宏观团间距有正下界。每团按 $TL$ 缩放、荷除以 $L^2$ 后总变差有界并弱趋于给定模板，各类不计正负的出现次数按 $c_a$ 加权为零。$N,L\to\infty$ 任意联动，整表乘子组合除以 $L^3$ 趋于 $P_2/(2CT)+\lambda P_{3/2}$，不要求团内 Dini 条件 |
 | U89 | [源外能量](work/localcost/exterior.md)、[局部同荷的能量差](work/localcost/interior.md)和[临界测度荷团的相互作用](work/localcost/interaction.md) | U88、U58、U43、U78、S32、U60 | U88 的次数条件用于互离紧支有限带号测度团。临界三半次最小能量的组合给出有限相互作用数 $\mathfrak D$，与共同磨光及参考实验选择无关，有共同总变差界和固定分离余量时对模板弱星收敛连续。可有无穷的单团自能。GG 另假设小源三次律时，重标密度的同一组合亦趋于 $\mathfrak D$ |
 | U90 | [任意带号荷团的真实配分比](work/localcost/ratio.md) | U88–U89、U64、P20、U60、U47、U19、P27、S32、P23、S12、S34、U61、U73、U78 | 原 GG 取小源三次律，U88 的实际表先送 $N,L$ 再送 $T$，只需逐次弱星极限。裸配分的 $\sum_a c_a\log z_N(q_a)/L^3\to-\mathfrak D$，指定实验的归一磁通律乘该配分组合后好率为相对费用加 $\mathfrak D$。S12 同 $c_*$ 的 XY 先固定有限点模板后逼近，或最后撤去单位阵列磨光，亦得同一公式。未及任意增长荷的单次 XY 极限 |
+| U91 | [相互作用的力与应力](work/localcost/force.md)及[镜像荷团的格步差](work/localcost/mirror.md) | U89–U90、U58、U60、U64、M65、L84、P23 | 互离团的刚体参数上 $\mathfrak D$ 局部 $C^{1,1}$，导数只用团外临界最优磁通的应力。U90 的 GG 实验取正侧团与反号镜像，$h=\epsilon/(TL)$、间隔 $2jh\to d>0$，真实裸配分 $f(j)$ 的 $-\Delta_j\log f/(2hL^3)$ 在正紧段一致趋于相互作用导数 $K_\mu'(d)$，$d K_\mu'(d)$ 在远处分离极限只读净荷 |
+| U92 | [大荷点词的联合谱及横动量涨落](work/localcost/spectrum.md) | U91、R72、S12、G228、M65、U90、S15 | S12 真谐波 XY 与同 $c_*$ 小源三次律、点核全旋转的 GG，各荷先去格距。$n/L^2\to b\ne0$，$s=L^3$，XY 取 $D=1$，GG 取 $D=TL$ 且最后送 $T$。在距离 $dD$ 点态，$(Y,P)=D(E,p)/s$ 的速度 $s$ 好率在 $y>\lvert p'\rvert$ 为 $dy-\alpha-\alpha\log(d\sqrt{y^2-\lvert p'\rvert^2}/\alpha)$，$\alpha=2a_*\lvert b\rvert^{3/2}/\sqrt{4\pi}$。$\sqrt s P$ 趋于协方差 $\alpha d^{-2}I_2$ 的中心高斯，未给同阶能量涨落 |
 
 ## 交接
 
