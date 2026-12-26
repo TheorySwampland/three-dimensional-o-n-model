@@ -1,0 +1,95 @@
+# 研究结果与直接依赖
+
+[问题定义](ENTRY.md) · [按主题查阅](README.md) · [未证步骤](HANDOFF.md)
+
+按有向无环图排列。每行依赖栏的编号都指向更早的行，表示从这些前提推出本行。只列关键数学依赖，基础文献和逐式调用见链接正文。旧结果按用途合为输入节点，新推导均待复核。反例和未证命题不作为前提。除非另写，格点模型采用三维最近邻、任意固定有限 $N\ge2$，$m=m_*(\beta)$，$\pi$ 是零场偶周期极限。
+
+## 输入
+
+| 编号 | 可用结论和适用范围 | 依赖 |
+| --- | --- | --- |
+| A1 | [阈值和分类](input/README.md#哪些温度必须分清)给 $0<\beta_*\le\beta_c$、两端发散、磁化连续。分类只用于平移不变态。XY 已知无重入 | 已有结果 |
+| A2 | [任意边界与自由盒](input/README.md#任意临界边界)区分 Goel 书面稿的符号条件、面积平均与平稳形式化范围。自由盒已有 $N\le4$ 与 $N\ge12$ | 已有结果 |
+| A3 | [真实场标记路](../ising-to-o-n/work/continuity/real-wick.md)及[球面配对](../ising-to-o-n/work/continuity/return.md)允许任意实场 | 旧稿 |
+| A4 | [零场盒子与正场压强](../ising-to-o-n/work/periodic-threshold/field.md)、[块最大相关](../ising-to-o-n/work/continuity/maximal.md)及[非零动量比较](../ising-to-o-n/work/periodic-threshold/response.md) | A1 |
+| A5 | [同号荷与条件圆周](work/disorder/average.md)在 $\mathcal D_N$ 给 $M(h)\gtrsim h^{5/11}$ | A1 |
+| A6 | [可和区稳定性](work/anisotropy/matrix.md)、[有限程增键](work/anisotropy/range.md)与[正场复邻域](work/disorder/analytic.md) | A1 |
+| A7 | [有序分支](work/thermal/README.md)内的温度微分、[短频带](work/thermal/short.md)、[小场系数](work/thermal/correction.md)与[周期能量](work/thermal/excess.md) | A1，A3 |
+| A8 | XY 的[严格幂次](work/xy/endpoint.md)、[电缆](work/xy/cable.md)和[平行键判据](work/fidelity/matching.md)。后者以阈值分开为假设 | A1 |
+| A9 | $m=0$ 时[弱场上界](../ising-to-o-n/work/uniform-phase-diagram/ordering/bubble.md)、[平面交换](work/center/exchange.md)及[自由盒扫描](work/center/sequence.md) | A1，A3 |
+| A10 | [半格重采样](work/inequality/half.md)在 $N\ge3$ 保留原记录时可增温 | A1 |
+| A11 | [真实场的开路步数](work/disorder/duration.md)与[有限磁化率的温度导数](work/disorder/slope.md) | A1，A3 |
+
+## 真实格点上的阈值和重入
+
+| 编号 | 结果 | 依赖 |
+| --- | --- | --- |
+| B1 | [逐频谱导数](work/response/band.md)在有序紧区间上给低频连通谱迹严格随场减小及统一余项 | A6，A7 |
+| B2 | [长键点积](work/response/distance.md)在 $r\to\infty$、$hr^2\to0$ 时增量等价于 $(N-1)m^3hr/(8\pi\rho^2)$。最近邻右导数为 $m'/3$ | B1，A7 |
+| B3 | [温度积分](work/response/criterion.md)在 $R\asymp P^{-1/3}$ 用同一长键区分两种失败。有限右端强制负部发散，负部有界时阈值差强制正部比值积分为 $O(h^{2/33})$ | A1，A4，A5，B2 |
+| B4 | [长管反射](work/contraction/interval.md)在 $N\ge3$、$\beta\in\mathcal D_N$ 给每个大尺度 $R\,G(R e_1) X_{R^{0.9998}}\gtrsim1$，$X$ 为盒内二点和 | A4，A5 |
+| B5 | [实场弱层](work/doubling/sheet.md)给三向 $\beta/N\le0.183$ 或两向 $0.253$、竖向 $0.05$ 以下指数混合，可有正交输运 | A3 |
+| B6 | [高斯切面](work/doubling/plane.md)把零场周期能量差分解为单面信息与补读另一面的预测增益 | A7 |
+| B7 | [仅穿一次的圈](work/doubling/crossing.md)把预测增益夹在绕数方差和真实单圈期望之间 | A3，B5，B6 |
+| B8 | [连续片段](work/doubling/trail.md)在各键强度不超过 $0.253N$ 时对圈及开路的偏向片段给指数界，应用于单穿圈 | B5，B7 |
+| B9 | [零场压强二阶差](work/pressure/fold.md)在二阶差商有界的发散点给 $S\gtrsim\lvert\Delta\beta\rvert^{-3/4}$，$S$ 为单分量磁化率 | A1，A11 |
+| B10 | [分层温度积分](work/pressure/layer.md)给 $S^{-11/8}\log^{-3/16}(2+S)$ 零扩展属于局部 $W^{1,2}$，允许发散集不连通 | A6，B9 |
+
+## 改动模型和条件记录
+
+| 编号 | 结果 | 依赖 |
+| --- | --- | --- |
+| C1 | [稀疏活动点](work/contraction/mask.md)在周期发散点增加各向同性有限程键，密度乘行和达到 $C R^{-9/8}$ 即有序 | A5，A6 |
+| C2 | [逐块完美匹配](work/contraction/permutation.md)将每活动点新增度压至六，得到某个固定匹配表的空间平均有序。未控制指定环境 | C1，A6 |
+| C3 | [有限标签](work/resample/label.md)给 $N\ge3$ 的条件圆周耦合增益 | A10 |
+| C4 | [标签分离](work/resample/separation.md)给重入或发散后恢复可和所必需的跨温度指数分离 | A1，C3 |
+| C5 | [逐角分配](work/resample/toss.md)使字母表不依赖温差，给固定表及递增表的真温度导数 | C3 |
+| C6 | [同温记录](work/resample/source.md)恢复平面二点、磁化及 $m=0$ 时的磁化率。温度改变后仍有记录改权费用 | A1，C4，C5 |
+
+## XY 的实心盒
+
+| 编号 | 结果 | 依赖 |
+| --- | --- | --- |
+| D1 | [部分电缆](work/solid/cable.md)用热响应控制弱键上全部或部分半径路径的双向相对熵 | A8 |
+| D2 | [重抽根闭迹](work/solid/renewal.md)给删点后盒和及每点受损概率控制 | A8 |
+| D3 | [联合降键](work/solid/contrast.md)在假设阈值差下，在同一图上实现大负曲率及全盒小热响应 | D1，D2，A8 |
+| D4 | [均匀薄层](work/solid/layer.md)在两种键强的实心盒内实现同类矛盾所需配置，原二点相对损失至多 $R^{-1+o(1)}$ | D1，D3，A8 |
+| D5 | [空边报告](work/solid/vacancy.md)在小固定报告率下给任意报告条件的 Ginibre 比较、真空格条件及稀疏匹配影响界 | D3，D4 |
+| D6 | [全层报告](work/solid/report.md)对真空和有源似然比给伸缩指数例外界，允许自适应揭示 | D4，D5 |
+
+## 任意零磁化边界
+
+| 编号 | 结果 | 依赖 |
+| --- | --- | --- |
+| E1 | [稀疏输运](work/sampling/sparse.md)以任意点集的相对熵控制整根自旋不等的最少期望数 | A6，A9 |
+| E2 | [迭代选层](work/sampling/surface.md)将内盒熵和固定偏差异常点数压到 $O(R^{2-1/39689})$ | E1 |
+| E3 | [长符号臂](work/sampling/cluster.md)控制低于面积阶的稀疏平均，各中心可预选不同轴。仍非固定中心 | E1，E2 |
+| F1 | [单腿配对](work/sign/subspace.md)给实际无无穷开簇方向的线性子空间 | A3 |
+| F2 | [平面投影](work/sign/plane.md)给三、四分量在所列符号条件下的长度序与平方亏量传播 | A1，A2，F1 |
+| F3 | [消去余项](work/sign/sweep.md)在有限标记核及削弱后尾均值为零的条件下得精确配对，并传给条件圆周图 | A3，F1，F2 |
+| F4 | [单轴](work/sign/hemisphere.md)使三分量一轴无异号共存即唯一，任一共同闭半球外界固定窗收敛 | A2，F2，F3 |
+| F5 | [部分配对](work/sign/partial.md)使四分量一轴无无穷簇、另一不平行轴无异号共存即唯一 | F1，F3，F4 |
+| F6 | [中性删点](work/sign/neutral.md)用于三、四分量。四分量外自旋可取三维子空间中的共同闭半球 | F2，F3，F4 |
+| F7 | [均值张成空间](work/sign/mean.md)从有限削弱后均值的正交补恢复配对方向 | F1，F3，F6 |
+| F8 | [接触边积](work/sign/contact.md)以实际异号无穷簇接触的加权乘积放宽三分量和 XY 轴条件 | F1，F4 |
+| F9 | [正交轴](work/sign/project.md)在四分量以一根无无穷簇的轴与垂直轴上可积的接触边积识别参考态 | F1，F5，F8 |
+
+## 普通自由盒定心
+
+| 编号 | 结果 | 依赖 |
+| --- | --- | --- |
+| G1 | [整倍荷](work/centerstep/repeat.md)允许有荷背景，$N\ge4$、$m=0$ 时给四次谐波增压 $O(\lvert t\rvert^{3/2})$ | A9 |
+| G2 | [单向平方费用](work/centerstep/cost.md)在 $N\ge5$ 控制偏移平面间的半径耦合 | A9，G1 |
+| G3 | [中间频段](work/centerstep/band.md)使 G2 的指数可取任意 $\kappa<20/49$ | G1，G2 |
+| G4 | [分组实根](work/centerstep/group.md)给中心化二次谐波高矩 | A9，G1 |
+| G5 | [两类探针](work/centerstep/detail.md)同时控制普通读数与二次谐波的后验方差和扫描前下尾 | G4，A9 |
+| G6 | [整列与三轮扫描](work/centerstep/join.md)使平面数的充分门槛降到 $321/62$ 以上，尚不能用五个平面 | A9，G5 |
+
+## 尚未闭合的目标
+
+| 目标 | 可从哪些结果接续 | 仍须证明 |
+| --- | --- | --- |
+| $\beta_*=\beta_c$ | B3，B4，B9，B10，C2，C6。XY 另有 D4–D6 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| 排除重入 | A1，B3，B6–B8，C4，C6 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
+| 任意临界 Gibbs 态唯一 | E2，E3，F4–F9 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
+| $5\le N\le11$ 自由盒定心 | A2，G3，G6 | 从半径费用推到角配分，或再降低平面数门槛 |
