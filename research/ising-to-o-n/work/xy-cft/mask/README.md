@@ -37,5 +37,10 @@
 | Ma31 | [整面磁场芽乘子的有限传播](causal.md)使双热端的单磁迹配对 $\langle(1-P_s)A,fg\rangle$ 有一次展开 | W、U、Ma12、[谱锥](../../ward/flux/cone.md)、[分离芽之并](../membrane/germ.md)。小孔外测试可分别由四个横向半平面生成 |
 | Ma32 | [单磁腿得分在整面上的投影](root.md)有 $1\le p<2$ 的矩界。半径 $r$ 的有界密度窗费用 $C_{p,\epsilon}r^{3-\Delta}(r/s)^\epsilon$ | W、U、Ma25–29。仅提高乘入磁腿再投影后的矩 |
 | Ma33 | [单磁腿的孔外高阶近似](puncture.md)给任意有限个热预测的乘积 $F$ 以 $b_s(F,A)=s\ell(F,A)+O(s^\gamma)$，可取 $1<\gamma<\min(2,2-\Delta+\kappa)$ | W、U、Ma28–32、[空球单根](../gradient/regular.md)。尚未消去一次系数 |
+| Ma34 | [多层得分向量](vector.md)有 $1<p<2$ 阶矩，$r_F$ 费用至多为各层最小间隙的任意小反幂 | W、U、Ma25–29、Ma32、[正侧词向量](../membrane/vector.md)。固定模板 $q_f$ 有相同矩阶 |
+| Ma35 | [共同平移外框](average.md)给 $1<b<2$ 的 $\|k_s(f)\|_b\le C_\epsilon s^{1/2-\epsilon}$，$r_F,q_f$ 有低于半阶的时间正则 | W、U、Ma7、Ma34、[临时真盖](../comparison/cap.md)、[端点扩框](../membrane/endpoint.md)。须在整批求和之前保持同一得分 |
+| Ma36 | [局部任意磁读数的阵列](array.md)有 Ma7 的协方差界，并将 $\|U_s(A)\|_b\le C_\epsilon s^{1/2-\Delta-\epsilon}$ 扩至 $1<b<2$ | W、U、Ma7、Ma26、Ma30、Ma35、[偶部的两端估计](../witten/gap.md)。未对每个原格任意真角函数使用极限行和 |
+| Ma37 | [只在开孔平面一侧的半壳](hemisphere.md)分隔上侧远端与中心孔，条件互信息随精度任意快降 | W、U、Ma12 的薄带长走、[穿带回避](../transmission/plate.md)、[固定精度](../transmission/notch.md)、[多段分隔](../transmission/ramp.md)。已知孔外真角，可在其上加厚 |
+| Ma38 | [给定孔外平面的两个无界远端](exterior.md)有条件互信息及平均绝对条件协方差 $O(r^{2+\delta})$，任意整面热预测有严格优于一次的孔模 | W、U、Ma12、Ma26、Ma37、[加厚域预测](../aperture/germ.md)。仅给四份记录时再用[面角投影](../fixed/footprint.md)。不含两侧联合测试的总变差 |
 
 Ma9 的[交错配对 (7)](frame.md#同一个反对称核)仍须给出 $o(N)$。Ma12 能压低两侧同时经过一个孔的条件协方差。将它用于[阶梯推进 (5)](../membrane/front.md#条件预测的交错一次差)时，还要处理得分增量乘一侧条件变化的项。单凭一侧增益，尚未证明第一轮的有号求和消失。

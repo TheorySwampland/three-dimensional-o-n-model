@@ -54,6 +54,8 @@ $N_0=1$。$\lambda_j$ 是[内外硬端的最优一致幂](../smoothing/ladder.md
 | T27 | [平稳计划](stationary.md)。固定误差预算后可用一档平稳高度，任意两端距离 $M$ 个单位，计划平均的条件互信息至多 $Ce^{-cM}$。允许穿带真角，所有磁聚点有相应上界 | T26、[探测整盒](../sampling/probe.md)、[逐棵计数](../multiplication/uniform.md#多个初始外点逐棵计数)、[整表紧性](../pressure/report.md)、[单盒预测](../aperture/cube.md)的内缩方法。不依赖 W |
 | T28 | [同厚度的逐框增量](frame.md)。对孔外测试将单枚磁腿的增量定位于真磁环带。扣去首磁项后全部小框的配对趋零 | W、T27、[薄壳四项差](../membrane/shell.md)、[无限中面](../mask/middle.md)、[空球预测](../gradient/regular.md)、[奇部余隙](../separated/spectrum.md)。未处理与外测同量级的框 |
 | T29 | [单枚磁腿的孔外光滑核](exterior.md)。孔径 $d$，在孔内有直至高度零的奇延拓，$k$ 阶导数的 $L^r$ 范数至多 $C d^{1-\Delta-k}$，$1<r<2$。任意有限个有正时间余量的磁词预测之积可在点尺度取一次项 | W、[单腿矩](../mask/root.md)、[孔外实差商](../mask/puncture.md)、[四份孔外记录](../mask/causal.md)。未证一次系数为零 |
+| T30 | [联合律的秩与后验总变差](rank.md)。固定正距时，联合密度在真实边缘积下的一阶秩误差按任意负幂下降。孔外一次点值可配对任意两侧正距和孔外联合读数 | 秩界只用 H、[多道删边权](../entropy/nearly.md)。开孔另用 W、U、[单侧正距盒](../membrane/half.md)、[一次点值](../membrane/puncture.md) |
+| T31 | [逐环条件秩](segment.md)。允许预读固定个长方体上的真角，包括开孔中面。内外尺度比 $u$，平均变差误差 $u^N$ 只需 $C_N(1+\log(1/u))$ 的条件秩。单侧测试可提升到双侧总变差 | 秩只用 T26、H、[删边比较](../../ising-ii/annulus/twist.md)。三维外域应用另用 W、U、[两侧远记录](../mask/exterior.md) |
 
 ## 高阶路线的余项
 

@@ -1137,3 +1137,15 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X504 | [整补去掉远因子](pulserow/far.md)及[凸片的楔交提升](pulserow/convex.md)给原格和磁压缩间的双向实现。[漏孔整面和双热盒](hitting/gap.md)给真空小事件在物理局部态上的消失 | X493、X490、X503、X447 的[真空零事件](hitting/lift.md) | 每个聚点，读数留几何余量。末项的两侧盒与中面有正时间间隙 |
 | X505 | [所有仿射基线给出的未平均模形式](fixed/tomography.md)满足 $k_{\ell_b}-k_{\gamma,\ell_b+f}=\sqrt p\int f\,d\mu\sqrt p$，$\mu$ 是总量一、平移协变的正算子值测度 | X495、X493 | 任意磁聚点，同一份所选近光试验。尚未由此认定模群保持磁子空间 |
 | X506 | [两边有光滑余量的粗糙切口](secant/rim.md)允许中央为 Borel 图。[任意起点的长时间窗](selection/near.md)上，$v\to0$、$T\to\infty$ 时 $F_v-X$ 的平均下极限非负 | X485–486、X496、[折线截断](selection/straight.md) | 原格。长窗结论仍不够给固定局部时间窗的斜率下界 |
+
+## 开孔一次项和三维外域
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X507 | [多层得分的矩](mask/vector.md)及[共同平移外框](mask/average.md)给 $k_s(f)$ 在 $L^{2-\eta}$ 中有半次幂减任意小量的上界。[局部磁读数组](mask/array.md)给 $\|U_s(A)\|_{2-\eta}\lesssim_\epsilon s^{1/2-\Delta-\epsilon}$ | X437–440、[临时真盖](comparison/cap.md) | W，热预测及固定层表按文中分别取值 |
+| X508 | [方孔外的一次点值](membrane/puncture.md)给相容的 $\Lambda_{x,r}$，其 $L^{2-\eta}$ 范数至多 $C_\eta r^{-\Delta}$，与线性面迹正交。[有隙上盒](membrane/half.md)的孔响应有 $O(r^{1+\kappa})$ 的二阶界 | X438、X440、X462、[双白环](mask/buffer.md) | W，热预测乘积配对的极限按窗积分即 $\ell$ |
+| X509 | [单侧半壳分隔](mask/hemisphere.md)和[无界远端](mask/exterior.md)在给定孔外平面时给两端条件信息和平均绝对条件协方差 $O(r^{2+\delta})$，覆盖任意整面热预测 | X411 的穿带方法、X418、[薄带长走](transmission/plate.md) | W。中面挖孔后，单侧任意外部可由本侧的壳来分隔 |
+| X510 | [真实联合密度的一阶秩](twoleg/rank.md)有任意负幂误差。[逐环条件秩](twoleg/segment.md)允许预读固定张数的穿带真角长方体，尺度比 $u$ 时平均变差误差 $O_N(u^N)$ 只需秩 $C_N(1+\log(1/u))$ | X411、X367、[逐次删边](entropy/nearly.md) | 秩为有号乘积项数。两项秩界本身无需 W |
+| X511 | [整个三维外域上的点值](membrane/outside.md)给 $\|\|\mathcal L(Y\mid X)-\mathcal L(Y\mid\mathcal O_{x,r})\|_{\rm TV}\|_2\lesssim(r/R)^{1+\kappa}$，$Y$ 可读 $Q_R(x)$ 外全部磁场。一次项有相容的 $L^{8/7}$ 代表，范数 $O(R^{-\Delta})$ | X508–510、X494 的面投影 | W。还未证明该点值在三维内部的局域实现或为零 |
+| X512 | [等时应力通量](pruning/flux.md)与[迹的镜奇配对](pruning/odd.md)、[开缝方片的独立运动](pruning/patch.md)给[正侧得分的迹公式](pruning/half.md) | X440、X436、[单应力 Ward](separated/sensor-ward.md) | W。正距磁词配任意充分高矩的中面读数 |
+| X513 | [带高度权的真空向量](pruning/potential.md)将应力二次矩形式与膜上 $Q$ 的差写成同一批中面乘子的弱极限。单差一次项等于接触项减两份时间差的乘积极限，空间截断的乘子有精确紫外对数系数 | X512、X440 | W。先撤紫外和远端截断，再送时间差到零，尚未得所需消去 |

@@ -35,3 +35,6 @@
 | M29 | [正侧得分配单枚磁迹](curvature.md)的时间高阶差为 $O(s^{1+1/20})$，故 $E[r_F P_s A]$ 有一次展开。正时间平移平均的 $f$ 对应 $B_s(f,A)/s$ 有极限 | M27–28、[真外角高阶差](../channel/mesoscopic.md)、[开孔预测](../mask/hole.md)、[读盖二阶](../mask/entry.md)。先减去漏孔预测，再加局部双盖。未消去一次系数 |
 | M30 | [单差跨过两个热预测](crossing.md)有 $C_s^{(1)}(f,g;A)=s\ell(fg,A)+O_\epsilon(s^{2-\Delta-\epsilon})$ | M23、[带权截断](../comparison/weighted.md)、[单磁迹及孔外近似](../mask/puncture.md)。两热差与一磁差的乘积在给盖后再分邻孔。三差一起扩框。未证 $\ell=0$ |
 | M31 | [旋转与对称型的交换](boost.md)在正时距体窗上给切向特殊共形的等时作用，差项恰为 $-\ell(fg,x_i a)$ | M26–28、M30。将两枚法向差商用同一步长相加，未假设它们各自可微，亦未证明传播项消失 |
+| M32 | [孔外一次点值](puncture.md)给 $\Lambda_{x,r}\in L^{2-\eta}(\mathcal O_{x,r})$，范数至多 $C_\eta r^{-\Delta}$，孔缩小时按条件投影相容。与任意热预测乘积配对的极限积分恰为 $\ell$ | [孔外多项式](../mask/puncture.md)、[空球位置差](../gradient/regular.md)、M30。与孔外磁迹正交。尚未取得三维内盒上的表示 |
+| M33 | [任意正距真盒的小孔响应](half.md)对一侧有界测试仍有二阶 $O(r^{1+\kappa})$，允许测试读取整个正距盒。由此把 $\ell$ 点值延到正负两侧各自任意高矩读数 | M32、[双白环](../mask/buffer.md)、[穿孔普通桥](../mask/hole.md)。两侧按各自范数计，不预设三维内盒表示 |
+| M34 | [任意三维外域的后验总变差](outside.md)在二阶至多 $C(r/R)^{1+\kappa}$，无竖直间隙。一次点值对整个外域有 $L^{8/7}$ 代表，范数至多 $C R^{-\Delta}$，与零面孔外点值相容 | M32、[面角投影](../fixed/footprint.md)、[半壳下的单侧预测](../mask/exterior.md)、[多段条件秩](../twoleg/segment.md)。未证明该代表只读盒表面 |
