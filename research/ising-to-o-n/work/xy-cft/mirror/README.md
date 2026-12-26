@@ -4,9 +4,9 @@
 
 ## 共形判据
 
-* [平衡荷表](charge.md)从[非高斯复返场](../../non-gaussianity/recurrence/strict.md)出发，每个所测偶阶只需一张平衡荷表。对数尺度高斯平均后，一枚欧氏外腿沿双向射线的加权倒半径展开在零处收敛，即得该阶及以下的共形律。无界多个阶即可。只测六点且[应力系数 $B>0$](../stress/diagonal.md#模板和四磁腿量)也够。
+* [平衡荷表](charge.md)从[非高斯复返场](../../non-gaussianity/recurrence/strict.md)出发，每个所测偶阶只需一张平衡荷表。对数尺度高斯平均后，一枚欧氏外腿沿双向射线的加权倒半径展开在零处收敛，即得该阶及以下的共形律。无界多个阶即可。若再有[应力系数 $B>0$](../stress/diagonal.md#模板和四磁腿量)，只测四点即够。
 * 证明依次用[高斯尺度平移](logarithm.md)、[实时间管域](tube.md)、[两两类空内腿的相位](spacelike.md)与[长环带拼接](annulus.md)。已有伸缩律时不用尺度平均。可从[双向单腿预测](../surface/orbit.md)或[两段射线的交替和](../surface/gap.md)进入。
-* [六点以内的局部应力](six.md)只在三腿径向空间取通量。[近等时解析延拓](slab.md)穿过高阶点表的凸包，给出全阶共形及[真实面对角模板](../stress/diagonal.md)的 Ward 等式。
+* [四点共形与非零应力](scalar.md)推出全阶共形及[真实面对角模板](../stress/diagonal.md)的 Ward 等式。[局部应力](six.md)与[穿过凸包](slab.md)先给六点版本。[平面合成向量](four.md)、[转动通量](rotation.md)将剩余输入降到[一个六点数](flux.md)，再由[各向同性](isotropic.md)、[散度平方](gradient.md)和[两条轴的反射](scalar.md)消去。
 * 对任意实时间次序，另有[模谱的对数尾](hardy.md)、[稀疏频带](octave.md)、[逐质量初值的辅助空间支撑](shell.md)与[稀疏类空增长](growth.md)。它们给出比类空检验更广的一次投影信息。
 
 ## 格点与局部估计
