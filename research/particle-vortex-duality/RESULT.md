@@ -78,6 +78,11 @@
 | D5 | [联合局部律与格点反射](work/diagonal/local.md) | D1、D2、带局部插入的气体推论 | 新增到模长与键读数的推导 |
 | D6 | [冻结每层反项后取任意边长](work/diagonal/freeze.md) | D5、压力比较 | 逐层固定一个反项聚值；不推出反项或连续极限唯一 |
 | D7 | [任意局部读数的红外界](work/diagonal/infrared.md)与[密度集中](work/diagonal/density.md) | D5、D6、径向矩界 | 未另重标的标量密度在所选聚点退化 |
+| G6 | [粗面高斯比较](work/gauge/coarse.md)与[二次响应严格正](work/gauge/axis.md) | G1、G2、G4、末层气体界 | 固定 $\kappa,\delta_0$ 后足够弱耦合，独立于面对角路线 |
+| G7 | [驻点二次型](work/gauge/hessian.md)、[粗采样唯一性](work/gauge/sampling.md)及[弱耦合极限](work/gauge/weak.md) | G6、G1、坐标反射 | 先去格距，再 $e\to0$，$2\pi J/e$ 给质量一的 Proca 场强对偶 |
+| G8 | [带磁荷的双副本与四阶正性](work/gauge/duplicate.md) | L2 的模型、G1，任意非梯度窗严格性另用 G2、D3 | 先固定格点的 Gram 核，后作连续推论 |
+| P3 | [无序 XY 横向系数](work/gauge/susceptibility.md)与[共同的长波涨落](work/gauge/infrared.md) | S3、M1、S5、G2、G4、G6 | 长度各取 $L=\lambda\Xi$，共同放大 $\sqrt\lambda$，得白噪声旋度。未放大同趋零 |
+| P4 | [四阶响应的低频阶数](work/gauge/quartic.md) | P3 的聚簇、G8、D3、XY 双副本与局部环 | 固定参数，区分非零四阶累积量与低频首个非零阶 |
 
 ## 交接
 
