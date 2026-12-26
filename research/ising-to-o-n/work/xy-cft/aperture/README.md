@@ -14,6 +14,7 @@
 | Ap8 | [混合表的单腿夹角](angle.md)。共用任意同心窗背景，单腿变宽的归一镜像内积至少是 $c_k a_D/a_d$。多腿版用两侧交叉差，另有宽度增量的一阶上盖 | W、[混合反射](../twoleg/reflection.md)、[任意整数背景](../winding/quorum.md)、[双份 Ginibre](../../infrared/charged.md)。对数轮廓结论还用[一枚中介](../twoleg/mediate.md)和[两窗混合](../twoleg/mixture.md) |
 | Ap9 | [镜距和窗宽的二维轮廓](rectangle.md)。镜距增量按硬壳指数收费，严格间隙区的矩形交叉差为零。允许原镜距参数的跳跃 | W、H、Ap8、[分离盒](../screen/period.md)、[同号团原格下界](../multiplication/lower.md)和[累积夹角](../twoleg/angle.md) |
 | Ap10 | [纪录以下一整段的齐次质量](mass.md)。对任意 $0<A<B<1/[3(2-D_2)]$，纪录 $M=\Lambda_{\le s}=\Lambda_L(s)$ 充分大时，$s M^{-B}\le r\le s M^{-A}$ 整段都有 $r m_T(H_r)\le M^{-\delta}$，某个 $\delta>0$ | W、H、[自由环与横向指数质量](../operator/mass.md)、[外壳分片](../winding/crown.md)、[两团局部计时](../twoleg/local.md)。不依赖 Ap9 |
+| Ap11 | [非均匀纵场的平均剂量](average.md)。单环直接曲率足够小时，$r m_T(C b_p)\gtrsim p-1$，$b_p^p=r^{-3}\sum_i w_i^p$，$1<p\le2$。Ap10 的整段上，若压强足够小，$a_r\sum_i w_i$ 按任意小的正次幂对数加权后必须是纪录的正幂量级或更大 | H、[两横号](../operator/pivot.md)、[格块链](../smoothing/mass.md)与[右半平面估计](../../lee/slit.md)。对数加权用 W 和[三组场比较](../../lee/phase/rayleigh.md) |
 
 将 Ap7 的选盒用到 Ap6 可以把[时间零原子的下界 (7)](short.md#用三半覆盖和原图行和改善幂)加强为 $c_b K^{-(3/2-\Delta)b^2}$。
 

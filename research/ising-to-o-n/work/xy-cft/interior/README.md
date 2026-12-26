@@ -16,5 +16,6 @@
 | I10 | [同位二荷附普通腿](fusion.md)。格点二荷体窗和 $j$ 枚普通正腿的单镜范数及真壳一阶预测，固定倍率 $K$ 先取格距极限，至多 $C_j K^{-p_{j+2}}$ | W、H、[近对预测](../witten/pair.md)、[真二荷识别](../pole/harmonic.md)、[严格上端](../endpoint/coincidence.md)、[伸缩展开](../separated/spectrum.md)、[磁团主幂](../multiplication/lower.md) |
 | I11 | [时间标记处的余图](mark.md)。扣路后仍保留高荷普通磁团响应的标记质量，以远处硬端为单位，在倍率上有任意负幂 | I10、[同场一访](../arm/pairing.md)、[分离预测](../screen/period.md)、[两团留盒](../twoleg/shell.md)。阶数随所需幂次选取 |
 | I12 | [倍率与格距同时变化](uniform.md)。改用同宽镜像磁窗，扣路前后相对响应和时间标记的乘积平均在任何尺度比上有任意负幂，须在给定区间内选一枚镜距。标记位置可逐点指定 | [共同背景的同号上界](../../embedding/association/harmonic-fold.md)、[宽度](../twoleg/width.md)、[镜距选择](../twoleg/height.md)、I11 的真实切口。不依赖 I10 的极限论证 |
+| I13 | [逐路混合半径](content.md)。同时为每一宏观连通子集给出 $1+\sigma$ 阶分散概率。保有正曲率的删弱环在任意 $1+\sigma+\xi$ 阶有正内容，$\xi<\lambda_2$，点数至少 $c l^{1+\sigma}/b_l$ | H、I9 的多目标估计。环结论另用 W、[一盒命中](../hitting/radial.md) |
 
 [尺度比上的增长下限](../saddle/average.md)取遍全部原格半径。I1 尚不能把只依赖 $s$ 的任意小对数幂费用换成只依赖尺度比的费用。[无标记的单端检验](../pruning/window.md)要求给定分隔带与终端窗留出固定正间隙。I6 的方向时间允许根到观测区有截断，但截断与盒半径之比仍进入误差，因此尚不能推出该检验。

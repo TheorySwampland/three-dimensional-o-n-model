@@ -776,3 +776,18 @@ D3 单独尚允许次幂漂移与 $D_2=3/2$。D43 进一步排除后一等号。
 | X307 | [两次实投影](fixed/half.md)的和不超过热准备本身的平方范数，即有整段平静场上的严格单调量。可只测[两列热导数](fixed/packet.md)，或只测[一个窄能窗](fixed/poisson.md)负余量的积分。取等场伸缩不动，非白时全词共形 | X182、X246、[严格单调量的选择](fixed/order.md) | 方差单位任意聚点。原格平静到投影上界尚缺。全列仍需势、同场端点和局部访问输入 |
 | X308 | [全部有限盒的对数密度坐标](relative/metric.md)给实际增益、后验割线、逐固定盒的紧性和任意指定有限维切空间的正定配对 | X227、X283 的[有限割线](relative/section.md)、[逐盒折扣](isolation/discount.md) | 已不要求错配预测极限、H 或 W。实际选择还须一次大盒相对尾或逐盒相对步长、有限投影漂移及互易 |
 | X309 | [正场分段平方和](cofinal/square.md)在无界二进压强纪录 $A_n$ 上迫使至少 $c A_n$ 条[短的奇绕圈段](cofinal/fast.md)以固定正概率同时出现，厚 $n/4$ 内的原始访问次数各至多 $C\chi_h$ | X281、[有场稀释](../walsh/finite/route/thinning.md)、[两片访问](../walsh/finite/mass.md) | 无需 W，$\chi_h$ 为所选周期盒的横向磁化率。还须排除这样的圈族 |
+
+## 在同一环上分辨柱曲率和正场检验
+
+沿用 $a_s^2=G_\infty(0,se_1)$、$b_s^2=K_\infty(0,se_1)$ 及 $\Gamma_s=s^3b_s$。在 X310–311 中只假设 W。
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X310 | [带场单根](column/annulus.md)将 U 等价为 $a_s K_{u+v}(x,v)\le C K_{u+v}(x,F_s)$。$x$ 在 $\partial Q_{3s}$，内外两端 $v,u$ 均硬正钉，$F_s$ 是两端间一张固定体窗 | X136、X206、[保护后命中](screening/layer.md)、[全场一访](wire/field.md) | 内端 $Q_s$，外端 $Q_N^c$，$N\ge4s$，可在 $Q_{3s}$ 外删弱。常数一致先推出 H。未得此界 |
+| X311 | [实际时间的同环判据](column/clock.md)令 $E(t)$ 为贯穿路在中环时间不超过 $t\Gamma_s$ 的未归一质量的上极限。H 等价于某个 $t>0$ 有 $E(t)<\infty$，U 等价于 $E(0+)=0$，还等价于允许保护盒外有正纵场的命中常数有界 | X118、X206、X310、[硬端时间](screening/time.md)、[二荷定标](arm/calibrate.md) | 先硬化再增大半径。无界纪录时总时间积分至多 $C_\epsilon\Gamma_s T^{D_2/3+\epsilon}$，总质量至少 $cT$。未将均值界改成无原子 |
+| X312 | [带场合并恒等式](column/excess.md)用真实同号两腿控制贯穿簇在两座自适应小窗的接触，窗宽下探至 $s J^{-\zeta}$，$\zeta<1/(2-D_2)$ | X269、X271、[前段补开](row/prefix.md)、[磁矩标记](wire/marker.md) | W 及柱曲率无界纪录，$J=T^{1/3}$，$s\asymp R/J$。未获无条件接触权上界 |
+| X313 | [带荷角速度](surplus/allocation.md)将标签余图损失分解为分配方差减双层条件均值方差。[同点二荷](surplus/angle.md)损失不超过实际时间。[两组场端的重复配偶](pulse/route.md)方差由两组间横向贯穿量支付 | X266、[双层贯穿](amplitude/share.md)、[端荷模长](charge/domination.md)、[二分匹配](../sector/matching.md) | 有限图。两腿损失的比较要求两组覆盖全场。重复数还可留第三组场 |
+| X314 | [单环的混合压强](operator/pivot.md)有 $cT_r(w)^2\le F_r(w)\le 2\log(2) T_r(w)$。一次小压强已给横向指数质量下界。[平均剂量](aperture/average.md)允许对任意 $1<p\le2$ 以 $L^p$ 平均代替最大场强，代价 $p-1$ | X257、X293、[横号](smoothing/mass.md)、[纵横比较](../lee/partner.md) | H。W 下 X293 的整段半径、所有该文的对数加权预算内的非均匀场都须有压强正下界。未得首次小压强 |
+| X315 | [两种高荷的三半主幂](multiplication/power.md)给 $c j^{3/2}\le\lambda_j\le p_j\le C j^{3/2}$，且 U 等价于 $\limsup_j\lambda_j/p_j=1$ | X198、X294、[逐壳估计](../../../particle-vortex-duality/work/shell/charge.md)、[中介](hitting/median.md) | W、H。尚未将两个主幂的最高阶系数作同一物理读数 |
+| X316 | [逐径首达](hitting/radial.md)与[逐路分散](interior/content.md)使正接线的删弱环支持 $1+\sigma+\xi$ 阶 Frostman 概率，$\sigma>0$ 固定、$\xi<\lambda_2$。点数至少 $c l^{1+\sigma}/b_l$ | X236、X273、[小硬端](smoothing/ladder.md) | 逐路只用 H，合成用 W、H。已严格高于二维，未到体积阶 |
+| X317 | [只读边观测的半径](pruning/radius.md)得到铁磁细分图，半径分布满足 FKG，增边给原半径的随机支配 | X291 | 有限图。剩余固定半径下的半边角差协方差未定号 |
