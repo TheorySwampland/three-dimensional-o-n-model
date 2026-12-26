@@ -28,6 +28,14 @@ $$
 $$
 的代表，这时只取倍率至少二、各壳不重叠的尺度。因为追加的开壳连同内沿 $\mathcal J_s$ 已包含外沿 $\mathcal J_{2s}$，上述分隔仍成立。以下两种状态任选其一。也可平移中心并作格轴及内部正交变换。
 
+由[开外部的识别](outside.md)，实际有 $\widetilde{\mathcal O}_s=\mathcal O_s$，故对 $s<t$，
+$$
+    \mathcal X_{s,t}=\mathcal I_t\cap\mathcal O_s
+         =\mathcal J_s\vee\mathcal M(Q_t\setminus\overline Q_s)
+         =\mathcal J_t\vee\mathcal M(Q_t\setminus\overline Q_s).
+$$
+最后一个等式是对偶方向，在 $\mathcal O_s$ 中把磁窗切成开壳和 $\mathcal O_t$ 两部分，再投到 $\mathcal I_t$。两端状态因此可借开壳磁记录互相确定。这仍未去掉任一端状态。
+
 ## 每一尺度的两份权
 
 固定 $b\ge128$，$s_i=b^i$，$i=0,1,\ldots$。用原格 $Q_{s_i}$ 外第一整层真角，或用 $s_i$ 到 $2s_i$ 的整张真壳。每种 $X_{s_i}$ 的有界变量均可由相应真角强逼近，由[真边界内外层](boundary.md#强收敛)和 (1)。具体可先在状态上取可数稠密有界坐标，选保持公共上界的强逼近。按需可加可数多个已指定有界变量的逼近。

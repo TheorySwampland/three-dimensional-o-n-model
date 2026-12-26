@@ -88,6 +88,8 @@ $$
 
 ## 极限中的真边界记录
 
+再加标准柱曲率上界时，[真补集强收敛](outside.md)已给 $T_D=P_{\mathcal M(\overline D^c)}$。以下只用 (C)。
+
 在 (3) 中令 $E$ 同心缩小到 $D$。由全格距极限的伸缩协变，$P_{\mathcal M(E)}\to P_{\mathcal M(D)}$ 强收敛，确实它们由强连续的伸缩群共轭得到。因此 $T_D$ 也与 $P_{\mathcal M(D)}$ 交换。写
 $$
        \mathcal J_D=\{A\in\mathcal M(D):T_D\mathbf1_A=\mathbf1_A\}.
