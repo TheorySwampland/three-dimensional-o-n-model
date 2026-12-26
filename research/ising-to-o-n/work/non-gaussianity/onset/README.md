@@ -5,7 +5,7 @@
 ## 零场与增长
 
 * [块二次倾斜](block.md)证明对每个固定有限 $N\ge3$，$\neg\mathrm W$ 等价于块二次倾斜在临界剂量的方差放大倍数有有限下极限。条件高斯自由场定理的 $L^{-5}$ 方差正极限前提在指定态不成立。[相对平坦的磁谱](../newton/slice.md)给出用自身方差时一种高斯子列的充分条件。
-* [共同小胞](../returnpath/cell.md)和[最长的游程](../returnpath/growth.md)给全部固定有限 $N\ge3$ 的 $x\ge1+e$，$e>0$ 为绝对常数。对 $N=3,4$，[保留两外臂](../splice/excursion.md)给 $x>1+13/2000$，[共同余表](../splice/common.md)将其提高到 $x>1+9/500$。均不假设 W。尚未从普通盒和得到可积二荷纪录。
+* [两处首交](../returnpath/power.md)给全部分量 $p>1$，[游程次序](../returnpath/order.md)给 $x\ge85/76$。都不用 W。W 下[回归纪录](recurrent.md)可在两个尺度方向取同一增长幂。[镜像窗](gap.md)给三、四分量的充分条件，只需比较真实触面和单层线性预测。
 * [首达点前方](../continuation/first.md)已将 W 下的归一近场上界压至 $O(r/\sqrt{\Phi(r)})$，同时给出连续换时反例。[真实前缀和面终点](../overlap/prefix.md)在 $\rho<2$ 时保留首达入步，给出联合密度比较。[面终点的幂尾](../overlap/face.md)改用独立面积作参照。尚无匹配的近场下界。
 
 ## 余图与压力
@@ -15,7 +15,8 @@
 1. [极点尺度的磁预测](../blocktilt/pole.md)、[任意支撑的推广](../blocktilt/shift.md)、[余图小亏损](../largefield/remainder.md)、[预定子窗](../largefield/subwindow.md)和[实虚横源](../largefield/mixed.md)给出[一访行和分块复制](../largefield/row.md)，适用于全部固定有限 $N\ge3$。支撑外的推广使用附加混合四阶条件，$p>3/2$ 时可选共同子列。
 2. [余图端点对](../overlap/density.md)对 $N=3,4$ 证明了[续稿末批](../continuation/link/README.md)中另加的密度紧性。[边缘与初图比较](../overlap/margin.md)可在一端覆盖全部分量。有限图比较方式另见[混合行](../newton/row.md)。
 3. [单侧预测](reflection.md)对全部固定有限 $N\ge3$ 排除余张量在两窗上复制第二份独立 Wick 平方。[磁投影迁移](../harmonic/lift.md)表明 $N=3,4$ 时若余图有两块瓶颈，则短距再定标后必有这样的复制律。另一条证明结合[匹配平方](../duplicate/square.md)与[余图矩下界](../duplicate/window.md)，不需耦合两份振幅。
-4. 因此 $N=3,4$ 的[全耦合双层压力](../harmonic/lift.md#排除两块与全耦合压力)只剩秩一主项。还需独立的临界估计来反驳该行为。高分量的余图二荷方差上界与分离窗乘积仍须另证。
+4. 因此 $N=3,4$ 的[全耦合双层压力](../harmonic/lift.md#排除两块与全耦合压力)只剩秩一主项。还需独立的临界估计来反驳该行为。
+5. [多窗截取](../largefield/cut.md)排除全部分量的三块分割。[两块条件经验律](../largefield/saturate.md)与[真实强场反射](../harmonic/mirror.md)之间还须撤去筛选。
 
 ## 单圈与多臂
 

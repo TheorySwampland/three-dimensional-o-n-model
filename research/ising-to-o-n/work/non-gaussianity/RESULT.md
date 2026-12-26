@@ -16,6 +16,7 @@
 | A6 | A1、[正交亏损](traceaxis/exchange.md) | [相邻频谱相对平坦](newton/slice.md)给一条牛顿高斯子列，允许红外振幅趋零 |
 | A7 | A1、[快纪录亏损](positive/active.md)、[跨尺度比较](summable/strict.md) | $N=3,4$ 有 $p\le x<2$，不能靠假定 $p=2$ 获取任意快的纪录 |
 | A8 | A3、[角图停留](continuation/decay/color.md)、[联合估计](continuation/decay/joint.md) | $\neg\mathrm W$ 必有 $\limsup (R^3b_R)^{11}/(R^9 X_R^3)>0$，特别 $p\ge9/8$ |
+| A9 | A7 中的[离散远端行](slow/far.md)、[删槽逐时界](slow/cap.md)、[低阶插入](positive/insert.md) | [离散末步](onset/jump.md)只按选列后的七与八次范数因子支付末步，允许保留信号有大跳。这里修正离散接口，不是 A7 的新前提 |
 
 ## 增长与首达
 
@@ -35,6 +36,9 @@
 | B10 | [首交三荷](newton/growth.md)、[轴向比较](newton/axis.md) | [同时比较两种荷](newton/third.md)给 $11x\le22p-6$，特别 $x=2$ 时 $p\ge14/11$ |
 | B11 | B6、[长折返](overlap/return.md) | [首越后段不按幂放大](overlap/front.md)在 $N=3,4$ 的 $x=1$ 反设下成立。这一反设已被排除，未延伸到 B9 的实际范围 |
 | B12 | B3 的真迹行、[带权变差](arrival/frontcost.md) | [十六阶行矩](splice/variation.md)在慢增长时去掉真首达前历史最高层的间隙，仍有权。另有[高分量的变表比较](splice/ambient.md) |
+| B13 | B3、[标记穿越的七表](splice/seven.md)、[长游程](splice/travel.md)、[同终点估计](returnpath/terminal.md) | [逐段调号](splice/row.md)给 $x\ge51/47$，再经[余表五阶](splice/five.md)和[双出现字](returnpath/order.md)得 $x\ge85/76$ |
+| B14 | B3、[高荷分离](newton/charge.md)、[两根弱端](overlap/metric.md)的标签选择 | [任意指定配对](returnpath/pair.md)逐边付普通磁权、逐处付额外荷权，至多损失任意小幂。另有[两个中心](returnpath/triangle.md)、[错开位置](returnpath/offset.md)及[所有配对的和](splice/density.md) |
+| B15 | B10 的轴比较、[二荷纪录比例](newton/count.md)、[同表短步链](overlap/contact.md) | 在磁上指数二、$p\le3/2$ 时，[指定列的公共点](newton/contact.md)有更强覆盖限制。另有[多处融合](newton/fusion.md)、[同入格盒](overlap/cover.md)及[两次卷积](newton/convolution.md) |
 
 ## 桥、圈和磁链
 
@@ -52,6 +56,11 @@
 | C10 | A1、[全格定量旋转](../../../phase-diagram/work/neutrality/rotation.md)、[分离标签](twoplane/envelope.md) | [保留磁分母](onset/radial.md)给任意距离上 $K_{ij}/G_{ij}\lesssim Y_r/X_r$ 和混合一访，其中 $Y_r$ 为二荷盒和。不需 W 或纪录 |
 | C11 | [两点硬命中](continuation/ising/pair.md)、[叶子实现](fock/leaf.md) | 全有限图的整体分隔集比较与时间衰减比较等价，逐点套用可失败。[强边收缩](schur/contraction.md)可把障碍带到加权三维格图 |
 | C12 | C11、[高斯槽](../continuity/real-wick.md) | [矩阵路径和](onset/slot.md)给整体比较的充分条件及起点切线。[大剂量](schur/dose.md)在临界大环面上要求各点剂量都有足够大的下界 |
+| C13 | C3、B8、[二荷旋转](../../../phase-diagram/work/neutrality/record.md) | [回归纪录](onset/recurrent.md)可在同一极限令两端 $G(t)=t^{\beta-3+o(1)}$，$p\le\beta\le2$。$\beta=2$ 给牛顿，$\beta<2$ 给 C6 的严格幂上界与[有限扭角](continuation/link/flux.md)的无限谱条件 |
+| C14 | C3、C9、[逐表追加](nullcone/append.md)、[新增桥计数](nullcone/count.md) | [全部分量投影](nullcone/full.md)给[真前缀末标记](nullcone/prefix.md)及未动侧[全部占用预解式](nullcone/entrance.md)。[扫掠核](nullcone/landing.md)给常数一的势序 |
+| C15 | C14、C7 的平面条件 | [真面时钟](nullcone/face.md)给首达条件指数律。[六腿二次型](nullcone/negative.md)到[自选终点压缩](nullcone/compress.md)，给定首达报告的整行可由细胞平均按总变差恢复 |
+| C16 | C11、C12 | [秩一新边](fock/arm.md)的任意多条同端桥可共同削弱，含[对数凹单点权](fock/axis.md)。[两处剂量](fock/two.md)满足整体比较。[带场平均逆阵](schur/precision.md)的逐步加强不成立 |
+| C17 | C3、[薄磁端](replica/roughend.md)、[单层预测](continuation/ising/plane.md)、[相对增长](continuation/ising/growth.md)、[无接触传递](continuation/scales/interval.md) | [一对镜像窗](onset/gap.md)在 $\rho<2$ 的纪录上有 $H\ge L-o(B)$。若全尺度另有 $B-H\ge(1+\epsilon)(B-L)-o(B)$，则 W 强迫所有磁极限牛顿且 $p=x=2$，与 A7 在三、四分量冲突 |
 
 ## 极点尺度与双层压力
 
@@ -70,12 +79,17 @@
 | D9 | D1、D8 | [排除两块](harmonic/lift.md#排除两块与全耦合压力)，包括依赖全部旧桥和时间的分割 |
 | D10 | D7、D9、[双层判据](continuation/hidden/mix.md)、[平方尾](continuation/space/read.md) | $N=3,4$ 的[全耦合精确压力](harmonic/lift.md#排除两块与全耦合压力)只有秩一项，排除[末批](continuation/link/README.md)余下的秩二分支 |
 | D11 | D4、[旧端的密度尾](overlap/margin.md) | [给定旧桥追加任意固定对数](largefield/append.md)及[推迟揭示](largefield/delay.md)将一般分量的标签换位化为行重叠的分割检验 |
-| D12 | D6、[平移一根腿](duplicate/shift.md)、[分离差分](symmetric/chart.md)或 C10 | [异常点对](onset/exception.md)在 $N\ge4$ 时不需无纯接触，尚需控制余下点对 |
+| D12 | D6、[平移一根腿](duplicate/shift.md)、[分离差分](symmetric/chart.md)或 C10 | [异常点对](onset/exception.md)在 $N\ge4$ 时不需无纯接触。其余点对见 D15 |
 | D13 | C5、C8、[全轴报告](blocktilt/soft.md) | [分层等势盒](blocktilt/screen.md)在 $\liminf b_R/g_R>0$ 时给 $E=0$、$\alpha=1/\sqrt2$，允许磁核为任意正 Yukawa 混合 |
+| D14 | D1、[近场实源](blocktilt/probe.md)、[逐质量能量](blocktilt/energy.md) | [薄柱误差](blocktilt/defect.md)结合[带权预测](blocktilt/weighted.md)在[磁谱总质量有限](blocktilt/finite.md)时给 $E=0$，不要求 $b_R/g_R$ 有正下界 |
+| D15 | D4、D6、D12、[局部双访能量](harmonic/energy.md) | [单访与双访](harmonic/sharp.md)及[三腿谱估计](duplicate/spectral.md)给全部分量强场余图的平均二荷锐上界，D7 中的端点密度紧性也[推广到全部分量](largefield/README.md) |
+| D16 | D15、[内区插值](harmonic/chart.md)、[分离磁核](harmonic/point.md) | [直接在极点场反射](harmonic/mirror.md)取 $N\ge4$，排除无筛选的两窗横向双副本律 |
+| D17 | D5、D15、[一双访与任意单访](largefield/star.md) | [有界点对](largefield/bound.md)与[条件角截取](largefield/cut.md)排除三块。[只留一窗不截边缘](largefield/spare.md)给[两块事件上的小窗经验律](largefield/saturate.md)。另有[带时间的多窗投影](largefield/decorate.md) |
+| D18 | D6、D15、D17 的同号补齐 | [两个分离小窗上的逐表分解](duplicate/factor.md)在依测度意义下成立。提升到联合律仍需积分估计 |
 
 ## 尚缺的蕴含
 
 * B8、B9、B10 到可积纪录。已得 $p>1$，可积纪录由 $p>3/2$ 保证。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
-* B6、C7 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
-* D5、D6 到高分量的 D7、D8。平均磁核和单份余图的二荷矩约束有区别。
+* B6、C15 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
+* D16、D17、D18 到高分量的两块排除。还要将 D17 的经验律撤去分割事件。即使排除两块，全耦合压力中标签密度的平方尾仍须处理。
 * D10 到反驳 W。当前精确压力是 Wick 反设下的必要条件。最终只要任一路径得到 A3 的正上极限即可。
