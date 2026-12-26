@@ -215,6 +215,9 @@
 | R20 | [各剂量的严格热响应](work/radial/monotonicity.md) | R19、T18 | 分磁与流两类，各须任一温变见证。任意有限剂量段上有相应严格下界 |
 | R21 | [椭球坐标及一次抵消](work/radial/ellipse.md)与[远磁腿及二次抵消](work/radial/far.md) | R13 的谱法、I6、H7、磁共形及单磁楔局域化 | 一致正弦模条件。原单流的远磁腿有球对称首项。另加正 Casimir 参数的所述系数至多变号一次即可得电流初级见证 |
 | R22 | [自旋分离](work/radial/harmonic.md)、[后裔权](work/radial/descendant.md)、[平均谱下界](work/radial/average.md)和[有限区间](work/radial/interval.md) | R21、B2、H7、共同磁对空间 | 磁共形与正弦模条件，无应力。$\Delta<3/4$ 有后裔和的统一常数，$\Delta<1$ 仍可用足够长的质量比区间 |
+| R23 | [余弦展开](work/radial/cylinder.md)、[高自旋数列](work/radial/ladder.md)与[不同维数计数](work/radial/density.md) | R21–R22 | 磁共形与正弦模条件，$1/2<\Delta<1$。双腿反对称通道若满足文中计数条件，则 $B_J>0$，伸缩平均的两腿三点为规范形状 |
+| R24 | [球面保持群](work/radial/orbit.md)、[球平均虚平移](work/radial/angular.md)、[全自旋系数](work/radial/helicity.md)与[取等选列](work/radial/attain.md) | R21–R23、R1 | M 与 (S)，系数绝对可和用 $\Delta<3/4$。对数平均达到磁模板常数时才由此选出完整的原流 |
+| R25 | [四次角差](work/radial/gap.md)及[偶自旋整列原子](work/radial/tower.md) | 非高斯磁共形列、相邻荷曲率与 $B_J>0$，可用 R23 | 无须柱界。任一荷曲率为零，迫使中性对称双腿对每个偶自旋 $l\ge2$ 有维数 $l+2$ 的可见初级。未排除整列 |
 
 ## G 规范场与响应
 
@@ -253,6 +256,8 @@
 | G31 | [有隙回归](work/gauge/return.md)、[异质量正核](work/gauge/pair.md)及[全轴联合唯一性](work/gauge/unique.md) | G30、G28、D23、G21 | 指定 GG 处方。压强可微点的全部周期近似和改权耗尽给同一份热场磁通联合律。折点的左右联合律唯一，未排除其它均值 |
 | G32 | [逐窗斜率下界与压强强凸](work/current/strict.md) | G31、G22、D20、G27 | 任意紧质量段上的全部周期聚点。每个横向非零的固定窗，二点和实特征各有严格的增量下界。未给电荷或观察尺度一致的常数 |
 | G33 | [联合遍历](work/gauge/ergodic.md)、[标量无接触](work/gauge/atom.md)和[全轴的局部中性场](work/gauge/local.md) | G31–G32、G29、D15、G18 | 含可微点及两侧真空，未加质量隙。热场无接触及所有有旋窗的磁通严格四阶也适用于折点中间周期聚点 |
+| G34 | [软钉格林核](work/gauge/green.md)、[内盒条件高斯](work/gauge/cavity.md)、[细层误差](work/gauge/increment.md)与[短距热场极限](work/gauge/wick.md) | D9、D12、D23–D24、G27、G29–G31、G33 | 固定 GG 参数、任一实质量及周期候选。热场缩放趋向自由复标量的 Wick 平方，与 Maxwell 短距场及原背景独立 |
+| G35 | [短距热核、谱重与质量差](work/gauge/short.md) | G34、G33、D3 | 可微点及两侧真空，$\widehat C_T(p)\sim e^2/(2\lVert p\rVert)$，$\sigma_T([0,L])\sim e^2 L/\pi$。热协方差的质量差另有幂次改进 |
 
 ## D 反项与连续极限
 
@@ -286,6 +291,7 @@
 | D26 | [磁通平方周期源](work/diagonal/quadratic.md)与[折点斜率](work/diagonal/endpoint.md) | D25、G31 | 小实源。压强的两侧源斜率是两个单侧真空的磁通方差除以盒体积。可微点的联合唯一性允许趋零的额外周期源 |
 | D27 | [折点选择](work/diagonal/coexist.md)、[次梯度](work/diagonal/face.md)和[端值事件](work/diagonal/selection.md) | D26、G31、G33 | 若有折点。允许有限环面上质量随体积逼近每层质量，能实现整个热密度均值区间。二维次梯度另准许趋零的周期平方源 |
 | D28 | [联合空间的偶扇区隙判据](work/diagonal/even.md) | G31 的正核、G30 的径向序 | 具反射正性的联合真空。联合正隙等价于热场和磁通平方的两类正指数率，未在任意质量证明两者成立 |
+| D29 | [经验热密度条件律](work/diagonal/fiber.md)与[和表示唯一时的遍历性](work/diagonal/sum.md) | D27、G31、G33 | 折点周期候选，对不变热信息作条件仍受两侧有序夹持。经验密度支撑每个和只有一种无序表示时，几乎处处得到有序遍历分解 |
 
 ## L 格点对偶
 
@@ -330,6 +336,11 @@
 | L37 | [中性隙给非零磁荷隙](work/lattice/gap.md) | L2、L9 的反射、L20 的路径移位 | 普通齐次固定层，两个轴的中性磁通隙足够。非零裸磁荷指数率不低于相应中性隙的一半 |
 | L38 | [齐次模型的裸单极长程序](work/lattice/condensation.md) | G25、L11 的模长比较、L2 | 固定充分小格点电荷，总裸质量系数高于文中门槛。有限个中性配置的下界可依赖格距，未给连续非零下界 |
 | L39 | [单极长程序到全横向响应](work/lattice/stiffness.md)与[Goldstone 留数](work/lattice/residue.md) | L37–L38、G21–G22、G26、面反射谱锥 | 齐次固定格距，反射条件如原文。横向正响应阈值不高于单极长程序阈值，共同首阶尚未定出有限物理质量 |
+| L40 | [固定层平移遍历](work/lattice/ergodic.md)及[点源看见磁荷谱底](work/lattice/spectrum.md) | L37、L39、L9、G26、D14 | 普通齐次层。点源率给整荷扇区谱底，谱加法另需中性混合，后者在小格点电荷下除至多可数质量成立 |
+| L41 | [冻结齐次端的长程序与刚度等价](work/lattice/villain.md) | L1、L22、L39、镜像质量层与两流解耦 | 严格冻结、对偶自由盒耗尽。未把逆向移至可动标量 |
+| L42 | [局部改势与高斯回路](work/lattice/string.md)、[格步带荷质量](work/lattice/upper.md)和[热场加法中心](work/lattice/center.md) | L40、L2、L23、D6、D9、D13–D14、D19、G27 | 固定 GG 与有界物理质量平移，每个固定非零荷 $M_{d,N}\le C\sqrt g$ 按格步计。未给有界物理质量 |
+| L43 | [只扣 Coulomb 自能的额外衰减](work/lattice/attenuation.md) | L42、L2、L23、G8 | 同一 GG 族的中性点荷配置，固定物理分离处仅扣点自能仍有幂次损失，可加固定多个光滑磁通插入 |
+| L44 | [中间距离的磁行列式](work/lattice/determinant.md)及[单极回路的连续热迹](work/lattice/holonomy.md) | L42–L43、D7 | 先热力学极限，轴向反荷对 $1\ll R\ll g^{-1/3}$ 格步，扣除完整 Coulomb 能后等于 $(e^{-b_d}+o(1))R^{-4C_d}$。$C_d>0$，只读短物理距离 |
 
 ## P 两侧比较
 
