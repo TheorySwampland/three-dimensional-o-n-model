@@ -131,6 +131,8 @@
 | B73 | [真实单磁原子的保留](work/separation/residue-flow.md)及[短距极限的有限精度检验](work/separation/lens.md) | B72、M1、M13、M41、M49、M53、M55、M92、T7、B69、I7、H1、小接线严格幂 | 同 B72 实际升温，$0<c_0\le Rm_{\rm ax}\le C_0$ 时原格零横动量层原子 $a(b_R)\asymp R^2v_R^2$，$\chi(b_R)\asymp X_R$，正质量极限保留正原子。另在 $s m_{\rm ax}\to0$ 时，只用柱界、同色互离二点趋于正指数幂律及一流两磁壳预测误差 $O(h^A)$，$A>100/(2\gamma-1)$，$\gamma>1/2$ 为小接线指数，即有 $\liminf a(b_s)/(s^2 v_s^2)>0$ |
 | B74 | [小热剂量下互离磁窗与流窗的临界极限](work/separation/tangent.md) | T12、T14、I4、I7、H1、B67 | 三维自由 XY 的临界标准柱界及 T14 热单标条件 $d_0<2$，$b_s\le\beta_\chi$ 且 $(\beta_\chi-b_s)T_s\to0$。按临界磁单位及实际温度的键流，有限组互离小盒中磁流矩与临界之差趋零，含同流窗固定阶相位微分的接触项。互离点核在分离紧集上一致成立，无需磁上指数小于一 |
 | B75 | [两端去接线的单磁下界](work/separation/connector.md)及[接线盒点积的负二次幂界](work/separation/wire-pole.md) | B72–B73、M1、M13、M27、M49、M55、局部钉扎密度及接线预测 | 自由 XY 临界标准柱界下，$\beta_\chi/2\le b\le\beta_\chi$、$m=m_{\rm ax}(b)$、$p\ge1000s$，分别接成两个自由角的盒点积至少 $c(s/p)^2 e^{-mp}$，不限制 $ms$。另取 B73 短距检验的互离二点及一流两磁近似，$sm\to0$，允许临界，则轴向单磁点积 $G_b(n)\ge c v_s^2(1+n/s)^{-2}e^{-mn}$ 对全部 $n\ge s$ 一致 |
+| B76 | [高质量子列的余流检验与磁质量](work/separation/ascent.md) | R38–R39、R10、T14、B72–B75、I4、M4 | 临界自由 XY 标准柱界、同列共形磁矩、$1/2<\Delta<1$、磁应力四点 $B>0$、热单标 $d_0<2$。若独立余流满足 $\liminf_{U\to\infty}\rho_{\mathcal R}([0,U])/U=0$，则有界非负升温剂量下 $Rm_R$ 有界，$n\ge R$ 时 $G_{b_R}(ne_1)\gtrsim v_R^2(1+n/R)^{-2}e^{-m_Rn}$。共同极限 $Rm_R\to\mu$ 时 $M=\mu$，$\mu>0$ 保留正原子，无需磁上指数 |
+| B77 | [一荷低能带的单层高矩](work/separation/narrow.md)与[保留真原子谱权的有界角片](work/separation/bounded.md) | M1、M4、M55、M58、整层 Markov 性 | 无序自由 XY，无需柱界。每个 $2<p<8$ 有 $\eta_p>0$，充分小 $m$ 时荷 $\pm1$ 的 $[m,(1+\eta_p)m]$ 能带一致满足 $\lVert f\rVert_p\le C_p\lVert f\rVert_2$。$Rm$ 在正紧段时对任意 $\epsilon>0$ 可取一致有界的时间零一荷片，原格零横动量谱顶权至少 $(1-\epsilon)^2R^2$。$Rm\to\mu>0$ 且有 M58 的三轴点流能带界即得两种原流分离谱底 $2\mu$，无需另加接线条件 |
 
 ## I 多流与局域性
 
@@ -274,6 +276,8 @@
 | H42 | [整数绕数和真周期四流](work/shell/circle.md)与[周期和全格的依赖清单](work/shell/dependency.md) | H37、A3、和差定向及柱曲率比较，清单另列 H36、H38–H41 | 有限铁磁余弦 XY 图上整数值 Fourier 流读数 $W$ 满足 $\kappa_4(W)\ge2v^2e^{-2\pi^2v}$，$v=EW^2$。临界一枚二进好柱 $r$ 在周期 $2^h r$、固定 $h\ge8$ 时给绕数四阶累积量正下界，H37 的周期分离极限中四流连通核非恒零，无需普通磁场见证 |
 | H43 | [球面磁矩常数与高荷跃迁](work/shell/surface.md) | S15、S23–S25、球面正性 | 同 S24，$h=\Delta$，$\rho=2/(2-h)$，单位荷场的球面概率平均 $M$ 满足 $a=\lim_{t\to\infty}t^{-\rho}\log E e^{t\Re M}\in(0,\infty)$、$\lVert M\rVert_n\sim(a\rho)^{1/\rho}(n/e)^{h/2}$。径向能量不超过 $\Lambda$ 的压缩满足 $\lVert E_\Lambda M^q E_\Lambda\rVert\le[C(q+(1+\Lambda)^{2/3})^{h/2}]^q$，$q\ge1$ |
 | H44 | [高荷之间的同号球面腿](work/shell/ladder.md)及[固定轻荷的点态下界](work/shell/satellite.md) | H43、S12、S24–S25、S28、差荷交换 | 同 H43，固定正整数 $q_i$，$q=\sum q_i$、$\sigma=\sum L_{q_i}$、$R_j=1+L_j$。两高荷 $j-q,-j$ 之间的 $q$ 条单位球面腿平均至少 $c_\eta R_j^{-q(q-h)-\eta}$。球面点间距至少 $\delta>0$ 时，轻荷 $q_i$ 的点态核在 $cR_j^{-q^2-\sigma-\eta}$ 与 $CR_j^\sigma$ 之间，$j\ge q$，任意 $\eta>0$。无需一致高荷谱隙 |
+| H45 | [真二荷的体积分与圆柱强场](work/shell/bulk.md)及[球面二次型的最优跃迁](work/shell/potential.md) | S12、S15、S30、H44、真二荷严格端点及磁芽分隔 | 同 S12，$q=1,2$、$\rho=(1-L_q/3)^{-1}$。真荷体窗在原磁场中局部实现，圆柱单位长度压强 $P_q(\lambda)\sim A_q\lvert\lambda\rvert^\rho$。球面概率平均在 $\operatorname{Dom}D^{1/2}$ 上为连续二次型，平均能量至多 $E$ 的单位态上其模的上确界渐近为 $C_q^* E^{L_q/3}$，$C_q^*=\rho(\rho-1)^{1/\rho-1}A_q^{1/\rho}$，无需二荷平方可积球面迹 |
+| H46 | [窄能带和小荷窗口的最优球面磁型](work/shell/band.md) | H45 | 任取 $w(E)\to\infty$，可选 $\epsilon(E)\downarrow0$。限制到空间旋转标量、$\lvert D-E\rvert\le\epsilon(E)E$、$Q\in q\mathbb Z$ 且 $\lvert Q\rvert\le w(E)E^{1/3}$ 时，H45 的渐近常数不变，硬截能 $D\le E$ 亦同。可选相差 $q$ 的两个荷块中单位向量达到相应下界，未要求为单独本征态 |
 
 ## M 质量与阈值
 
@@ -405,6 +409,8 @@
 | M127 | [一枚方差校准整段质量](work/mass/calibrate.md) | M73、M71、M18、L93、G21–G22、G91、B2 | 齐次 GG 任一固定处方先连续再取任意 $R_j\to\infty$。若目标质量谱乘子族随参数连续不减、彼此不同且局部一致受 $Cp$ 控制，同列在稠密参数集已逐正频率匹配，则按任一固定有旋窗方差调温即给两侧乘子在参数和正频率紧集上一致匹配，方差跳幅趋零。未据此识别不可见的低谱端 |
 | M128 | [一条有隙匹配列决定下侧接近方式](work/mass/approach.md) | M127、M18、M73、G22、D76、M64 | 同 M127 的 GG，$R_j$ 递增且 $R_{j+1}/R_j\to1$。若每个尺度一份质量的乘子趋于有隙目标 $F(p)\asymp p^2/(1+p)$，则 $F(p)/p$ 严格递增至 $K\in(0,\infty)$，质量从下方趋于唯一有限 $t_*$。任意 $t\uparrow t_*$、$R\to\infty$，$R/\ell_h(t)\to a\in(0,\infty)$ 时两侧乘子趋于 $aF(p/a)$，比值趋无穷时趋零，趋零时仅得下极限至少 $Kp$ |
 | M129 | [校准后的带荷磁通与积分热响应](work/mass/dose-source.md) | M127–M128、L93、G21、G96、L81、T18 | 若 M127 同列同稠密参数及同一调温已有真空归一的中性整数点表实源配对收敛，目标连续且标度单位不随质量变化，则任一允许调温在参数紧段上一致匹配。实开盒收敛传至复管紧集及源导数。目标严格正时，先积分热响应、再耗尽热盒、最后送观察尺度，得到目标端点对数差，未得逐点热斜率 |
+| M130 | [一般磁盒和的横色质量下界](work/guard/chord.md)及[正场屏蔽的柱曲率代价](work/guard/cost.md) | M103–M104、M119、M38、正交端穿越与临界盒和估计 | 临界自由 XY，$a_s^2=X_s/s^3$、$H_s=1/(s^3a_s)$、$L_s=1+(s/X_s)\sum_{j\ge0,\,2^j\le s}2^{-j}X_{2^j}$。标准柱一致有界时，$s\min(m_T,m_T^{\rm fr})(H_s)\gtrsim1/(\sqrt{L_s}\log(2+s))$ 对任意矩形自由柱宽一致。另仅取柱曲率 $\mathcal T_s=s^{o(1)}$ 及 $X_s=s^{p+o(1)}$，全格有 $\log m_T(h)/\log h\to2/(3+p)$ |
+| M131 | [正场扭角代价和化学势增压](work/guard/helical.md)及[全部格点频率的两种极化](work/guard/polarization.md) | M130 的盒和单位、H39、H1、I52、实角及虚角比较 | 临界 XY 取 $h=H_s$，$X_{\lfloor\delta s\rfloor}\le(1-\eta)X_s$。只在 $s,As$ 两尺度有柱界即给刚度 $\rho(h)\asymp s^{-1}$、实扭角代价 $F_h(k)\asymp s^{-3}\min(1,s^2\lvert k\rvert^2)$。全尺度柱界下令 $p=\lvert2\sin(k/2)\rvert+s^{-1}$，平面波流方差与 $p\lvert u_\perp\rvert^2+\lvert u_\parallel\rvert^2/(s^3p^2)$ 同阶，$\lvert u\rvert\le c_*p$ 时相位平均的实角代价及实增压亦同 |
 
 ## T 温度形变
 
@@ -439,6 +445,7 @@
 | T27 | [全段质量幂的 Lipschitz 界及导数收敛](work/thermal/lipschitz.md) | T26、T25、M28 | T25 的假设下，$m_R^y$ 一致 Lipschitz，$m_R$ 在 $1\le p<y/(y-1)$ 的 $W^{1,p}$ 强收敛。正质量段容许斜率向下跳，不保证有正质量点 |
 | T28 | [远热预测的平方积分](work/thermal/budget.md)、[真实比热](work/thermal/capacity.md)及[反向 Hölder](work/thermal/reverse.md) | T13–T16、T18、T25 | 统一柱和热尺度，无磁尺度与正隙要求。全紧剂量段 $P_R\to P$ 强收敛于某个 $p>1$ 的 $W^{2,p}$，保留单胞二次减除 |
 | T29 | [热信号的同时存在](work/thermal/signal.md)和[全格距热律的压强放缩](work/thermal/scale.md) | T28、T12、T14、M17 | 远热核非零等价于 $P''(0)>0$，允许无穷。另有全格距临界热二点及升温压强时定出热幂和压强形式。热信号本身尚未推出正质量 |
+| T30 | [双角平方与最低中性偶标量的单重性](work/crossover/simple.md) | XY 径向谱和融合、荷一底层单重性、双副本实投影 | 临界自由 XY 共形磁子列，$1/2<\Delta<3/4$，磁二点平方局部无对角损失，径向每个有界能带有限维。若内部 $O(2)$ 不变部的去真空底 $d<2$，则该层单重，实中性磁词投影系数同号或为零。未预设最近邻能量或两枚磁点可见此层 |
 
 ## R 径向识别
 
