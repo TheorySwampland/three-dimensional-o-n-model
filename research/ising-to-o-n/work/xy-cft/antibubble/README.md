@@ -19,3 +19,4 @@
 | B13 | [齐次场内的二荷中介](mediator.md)给点积端向量的有界同壳范数及分离两壳内积。固定倍率的中性局部表在内半径可撤场 | B8、[真中介](../pole/interval.md)、[中间宽度](../pole/mesoscopic.md)、[小目标占据](../pressure/visit.md) | W，齐次场 $m\asymp a_s$。撤场式 (7) 对一枚真二荷的位置用有界密度平均 |
 | B14 | [正场内半径的重叠](interior.md)在交点来源的两份二荷中读到与零场无穷远二荷相同的全部固定重叠矩 | B10、B12、B13、[远二荷](../endpoint/tail.md)、[重叠混合](../endpoint/order.md) | W，齐次场 $m\asymp a_s$，内半径 $r\to\infty,\ r/s\to0$ |
 | B15 | [实际交点的四条分支有统一总时间下尾](tail.md)，给出[交替相遇的条件 (L)](../conductance/alternate.md) | B7、B8、B10–B14、[重叠二择一](../endpoint/order.md) | W，齐次场 $m\asymp a_s$，不预设 $hms^3$ 下界。未指定哪一条分支，未得两条分支的下尾 |
+| B16 | [场端开迹的指数时间律](exponential.md)给出按条数取样的 $\ell/\chi\Rightarrow\mathrm{Exp}(1)$。磁化对数斜率有正下界时，重复标号的时间质量也有正下界 | B1、[两层弱耦合](../arm/vacuum.md)、[两次独立配对](../../lee/partner.md)、[一阶投影](../conductance/variance.md) | 式 (1) 的平方和小量，含 W 且 $q\to0$ 的情形。尚需从一条开迹的时间转到真实交点 |
