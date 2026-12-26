@@ -52,7 +52,7 @@ $$
 $$
 把差改为任一项本身时上界改成 $O(1)$。特别 $\int L\,d\gamma=\mathbb E e^{b^{\mathsf T}\mathcal Y}$ 有界且至少一。
 
-为证 (3)，用 [ $B_n,T_n$ 的记号](all.md#结论)。以 $F$ 为例，$D_n F$ 的二次均值范数是
+为证 (3)，用[$B_n,T_n$ 的记号](all.md#结论)。以 $F$ 为例，$D_n F$ 的二次均值范数是
 $$
      \frac1{\sqrt{n!}}\left\|
         A^{\otimes n}\sum_{l\ge0}
@@ -81,7 +81,7 @@ $$
 $$
                 \log L(H)\ge-\log2-2C'\operatorname{dist}(H,E).
 $$
-该距离有一致的全部固定实指数矩。简证如下，对标准独立高斯 $G,G'$ 和任意一 Lipschitz 常数至多一的函数 $f$，有
+该距离有一致的全部固定实指数矩。简证如下，对标准独立高斯 $G,G'$ 和任一 Lipschitz 常数至多一的函数 $f$，有
 $$
        \mathbb E e^{t(f(G)-\mathbb E f)}
            \le\mathbb E e^{t(f(G)-f(G'))}\le e^{\pi^2t^2/8}.
