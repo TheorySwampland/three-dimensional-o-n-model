@@ -171,6 +171,11 @@
 | G17 | [四阶上界](work/gauge/envelope.md)与[任意源](work/gauge/generator.md) | G9、G12、G14 | 固定有限组 Schwartz 复源的生成函数，四次以上的剩余为电荷平方的小量 |
 | G18 | [截肢后三四点首项](work/gauge/amputation.md)与[整段交换式](work/diagonal/exchange.md) | G17、D16、G16 的参数差，整段另需 D18 | 弱耦合下四点首项在连续测试取等。对标量槽可用二阶单位球 |
 | L22 | [细分面](work/lattice/subdivision.md)、[规则立方格](work/lattice/block.md)与[逐细面接触](work/lattice/fine.md) | L2、S3、正场边界衰减 | 二次 Maxwell 与通常软标量，前者改变胞结构，后者块周期两种系数。块面总通量和外荷接余弦 XY。逐细面光滑测试另有显式局部项 |
+| M14 | [因果分布的扩维波方程与单流谱上界](work/thermal/commutator.md) | 实时间谱锥、局域荷与能量域，如 I6–I7 | 单流时间分量阈值不超过任意可见非零荷的两倍谱底。局域性若仅沿坐标轴，另用一轴小动量 |
+| M15 | [两磁投影与分离三点的指数](work/current/threshold.md) | M14 的频谱引理、M4 的磁配对与 I13 的型 Ward | 一流两磁即给投影谱底 $2M$，$M$ 为连续可见磁质量。原流有 $2\mu$ 到 $2M$ 两个界，纯磁饱和或 $\mu=M$ 时取等 |
+| H7 | [固定荷的径向态数和大荷配分](work/shell/entropy.md) | H6、薄环外幂上界 | 同一共形子列，所述好尺度比例。荷数不超过小常数乘能量的三分之二次幂时的上下界 |
+| I17 | [正磁源 Sobolev 界](work/insertion/source-norm.md)与[混合词法向高频](work/insertion/normal.md) | I15–I16 | 单周期波形，法向消失另要无二次接触、磁单位界与等时无质量 |
+| R17 | [热磁向量和剩余总谱重](work/radial/lift.md) | R15、R16 的磁包方法 | 无须取等。起点为给定的临界维二磁初级。一般未证迁移向量自身守恒 |
 
 ## 交接
 
