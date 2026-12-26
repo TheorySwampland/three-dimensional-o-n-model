@@ -53,8 +53,10 @@ P4 约束一枚根上的盒和，P6 控制一批根的整个历史。两个正�
 | D4 | [连续场双端](exact.md)在固定正距处，宽度 $u,v$ 独立，四点正窗平均 $\asymp(uv)^\alpha$。上界允许每腿定点 | D2、D3 | W |
 | D5 | [双荷 Gram](pole/gram.md)使[单端四点首项](pole/asymptotic.md)精确存在，$\epsilon^{-\alpha} F(\epsilon A,B)\to\lvert a_1-a_2\rvert^\alpha h(B)$，不假设共形 | D3、D4 | W，另一端保持分离 |
 | D6 | [各整数荷扇区的径向谱底](convex.md)由同号纯磁词决定，$L_{k+1}+L_{k-1}\ge2L_k$。若 $k\ge2$ 且 $L_k=k\Delta$，则该点没有谱原子 | G1、G7、F3、[共同背景折叠](../embedding/association/harmonic-fold.md) | C，$1<q<2$。不要求 W 或离散谱 |
+| D7 | [两团反号上界](pole/neutral.md)及[双端强点裂](pole/strong.md)给 $\Psi=\lim_{h\to0}\lvert h\rvert^{-\alpha} Z(x)Z(x+h)$ 的反射向量与正二点 $c_2\lvert x-y\rvert^{-2D_2}$ | D3 至 D5、[六面预测](../continuity/prediction.md) | W |
+| D8 | [任意多槽强插入](several.md)。$\Psi,\bar\Psi$ 与普通磁腿的分离混合核各自独立缩宽，含所有中心导数。若另有 C，则 $\Psi$ 为标量初级 | D7、[反射折叠](../embedding/association/harmonic-fold.md) | W，无需 H 或 C |
 
-D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数本身不给唯一的融合系数。
+D3 尚允许次幂漂移与 $D_2=3/2$。D4 的双边常数经 D5、D7 提升为唯一的融合系数，尚须把融合场与单格真二荷的放大极限识别。
 
 ## 从格点取条件共形子列
 
