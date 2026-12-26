@@ -9,6 +9,8 @@
 
 **临界零场二荷与真实邻温。** [两枚外腿](work/fieldpower/outer.md)和[场与温度的应用](work/fieldpower/thermal.md)给全分量的磁化下界改进因子及二至四分量真实磁化率倒数的连续模。因子只用 $\beta_*$ 的二荷比。[真实倒数界](work/pressure/envelope.md)把该因子在磁化下界中的次数提到一。$N\ge3$ 时还可用[任意盒连续模](work/pressure/modulus.md)，所需观测尺度由真实磁化定标。若该比可任意小，$M(h)/h^{5/11}$ 趋于无穷。若仅在一列场上同阶，[邻温零场盒和](work/fieldpower/single.md)在全部 $N\ge3$ 也至多损失四次对数。保留原表时，[留盒步数](work/percolation/envelope.md)及[轴向质量](work/percolation/time.md)另给全分量的弱侧界。
 
+**真实局部改键。** [三个短表](work/targetclock/chart.md)和[逐键窗口](work/targetclock/reserve.md)在二至四分量给出边长 $t$ 的盒中各键独立改动 $c/(t^3 B(t))$ 后的多点界，允许改向。三、四分量的[两枚远端](work/targetclock/distant.md)从盒外任意远处读取，过点量仍有双边。
+
 **双向检验。** [一层实自旋](work/thresholdshell/layer.md)在给定有限体积增压下逐点区分无磁化发散温度。[同一张有限温度表](work/thresholdshell/equivalence.md)只取一个增压，主命题成立时上极限至多零，失败时某个区间的下极限至少 $7/142$。尚缺反向的实际数值上界。
 
 **四倍周期。** [两个端点](work/thresholdshell/period.md)从发散到可和、从有序到无磁化时，无权有号积分都至少按对数增长。[增压带上的积分](work/thresholdshell/common.md)还能看见正测度的无磁化发散点，但同时受到有序内部的影响。
