@@ -258,6 +258,8 @@
 | G33 | [联合遍历](work/gauge/ergodic.md)、[标量无接触](work/gauge/atom.md)和[全轴的局部中性场](work/gauge/local.md) | G31–G32、G29、D15、G18 | 含可微点及两侧真空，未加质量隙。热场无接触及所有有旋窗的磁通严格四阶也适用于折点中间周期聚点 |
 | G34 | [软钉格林核](work/gauge/green.md)、[内盒条件高斯](work/gauge/cavity.md)、[细层误差](work/gauge/increment.md)与[短距热场极限](work/gauge/wick.md) | D9、D12、D23–D24、G27、G29–G31、G33 | 固定 GG 参数、任一实质量及周期候选。热场缩放趋向自由复标量的 Wick 平方，与 Maxwell 短距场及原背景独立 |
 | G35 | [短距热核、谱重与质量差](work/gauge/short.md) | G34、G33、D3 | 可微点及两侧真空，$\widehat C_T(p)\sim e^2/(2\lVert p\rVert)$，$\sigma_T([0,L])\sim e^2 L/\pi$。热协方差的质量差另有幂次改进 |
+| G36 | [一个单位热盒与逐动量严格响应](work/current/response.md) | G22、G27、G31–G32 | 固定处方。在几乎每个正动量平方上，质量导数几乎处处严格为正，逆函数绝对连续。对所有质量区间共用至多可数个可能平台动量。未读零动量 |
+| G37 | [层间自由投影](work/gauge/transport.md)、[真实局部一步](work/gauge/step.md)、[质量差的常量项](work/gauge/reduction.md)及[热均值](work/gauge/mean.md) | G34、G30、D12–D13、D23–D24、G27 | 同层比较两质量，先送体积、再去格距、最后缩短物理长度。固定阶相位不变的局部粗标量多项式差首项由热场均值差决定 |
 
 ## D 反项与连续极限
 
@@ -292,6 +294,9 @@
 | D27 | [折点选择](work/diagonal/coexist.md)、[次梯度](work/diagonal/face.md)和[端值事件](work/diagonal/selection.md) | D26、G31、G33 | 若有折点。允许有限环面上质量随体积逼近每层质量，能实现整个热密度均值区间。二维次梯度另准许趋零的周期平方源 |
 | D28 | [联合空间的偶扇区隙判据](work/diagonal/even.md) | G31 的正核、G30 的径向序 | 具反射正性的联合真空。联合正隙等价于热场和磁通平方的两类正指数率，未在任意质量证明两者成立 |
 | D29 | [经验热密度条件律](work/diagonal/fiber.md)与[和表示唯一时的遍历性](work/diagonal/sum.md) | D27、G31、G33 | 折点周期候选，对不变热信息作条件仍受两侧有序夹持。经验密度支撑每个和只有一种无序表示时，几乎处处得到有序遍历分解 |
+| D30 | [联合经验量的序](work/diagonal/empirical.md)和[同步端点](work/diagonal/extreme.md) | D27、D29、G33 | 周期候选中只按经验热密度向本质上下端倾斜，同时达到所有磁通平方读数的相应本质端点，无须和表示唯一 |
+| D31 | [共存响应的两端线段检验](work/diagonal/contrast.md) | D26–D27、D29 | 若有折点。倾斜压强的方向导数检出磁响应偏离两端内插的第三周期遍历态，允许趋零的周期平方源 |
+| D32 | [纯角累积 Hessian 与复行列式](work/current/hessian.md) | D9、D12–D13、D21、D23、G34 的软钉界 | 无移除递推，高处角数据的二阶响应与一个软钉复标量的对数行列式二阶导之差为 $O_\eta(g_h^{2-\eta}+a_h^2)$。固定键数，间距任意 |
 
 ## L 格点对偶
 
