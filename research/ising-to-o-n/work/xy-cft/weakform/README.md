@@ -37,3 +37,10 @@
 | Wf31 | [实际磁输入的非零迹](trace.md)。只需 $\sum_{n\ge1}e^{-(1-2d)n}D_n[v]$ 有限的能量域向量在图闭包中含一枚非零迹纯磁窗，或归一磁迹后非磁部分可趋零 | W、Wf28、[一条磁轨道](../modulus/one.md)、[第一次磁投影](../copy/single.md)。不要求角向界或初始半径矩 |
 | Wf32 | [一枚楔内磁制备](probe.md)。取任意非负非零紧支实窗，仅需两份实时间酉之差的加权积分有限，或两个截面的模共轭配对损失一阶系数可和。点磁版本有精确的横向系数 | Wf28、Wf31、[一次质量坐标](../atlas/causal.md)、[楔带中点](mirror.md)。尚未得加权可和性 |
 | Wf33 | [任一光面开盒的低频检验](filter.md)。只对盒内 $H_0=P_u$ 集中在 $\lambda\pm\lambda^{4/5}$ 的输入，验一次模共轭乘积的低频平均范数下界严格正，即得全阶共形。也可固定一份热时间与能量的乘积验范数下界 | Wf28–30、Wf32 的物理分解、[光向复制](../copy/pair.md)、[开盒平滑](../copy/window.md)。无需指定正下界数值，缺口为该下界 |
+| Wf34 | [整锥的终端热损失](terminal.md)。将 $T$ 推到无穷，$D_\infty^0$ 等于整锥模共轭与外截锥模共轭之差加退化部的单一正积分。非零边界点给共轭向量两份二次矩之和的下界 | W、Wf32、[整锥标准部分](../atlas/detector.md)。终端积分的有限性未证 |
+| Wf35 | [高相位上的整锥偏移](offset.md)。偏移 $B_\infty$ 在 $e^{-itQ_0}w$ 上下控物理角向一次项。一片光面开盒上的局部无穷小上界足够给共形。对一枚非负实磁窗只须 $tB_\infty[e^{-itQ_0}\xi]$ 下极限有限 | W、Wf31–34、[角向一次项复制](../copy/shape.md)。另得整锥共轭磁窗在有限二次矩时与原窗的线性项精确反号。未证所设偏移界 |
+| Wf36 | [整锥偏移的低谱概率](probability.md)。若不共形，每片非空光面开盒内都有 $H_0/\lambda$ 依概率趋一的单位输入，模偏移大于 $c_O\sqrt\lambda$ 或落在非标准部分的概率趋一 | Wf35、[总推进复制](../copy/fiber.md)。不要求整锥偏移有一阶矩。尚未得任一盒里的低谱正概率 |
+| Wf37 | [小半径磁高斯的首项系数](coefficient.md)。令 $M(u)=(1+u)^d\|e^{-uQ}g\|^2/\|g\|^2$。小半径 $\liminf_{u\to\infty}M(u)$ 由一次二次矩亏损严格下控，达到一即共形。大半径 $\lim_{v\uparrow1}M(-v)=\rho(1)$ | W、[解析嵌入](../atlas/causal.md)、[贴边联合律](../atlas/spectrum.md)。未得小半径同系数上界，已免热耗散条件 |
+| Wf38 | [一枚磁点的光面方差](variance.md)。$\ker R\cap\operatorname{ran}I=0$。在 $g$ 上 $\operatorname{Var}(Q)\ge (\mathbb E Q)^2/d$，取等即共形。一次任意参数 $e^{-uQ}g\propto g_s$ 也足够。物理模中点有精确横向修正 | W、[单点高斯场](../modular/weyl.md)、[本质自伴磁场](../modular/local.md)、[切开式](../copy/harmonic.md)。不要求压强。未证反向方差比较 |
+| Wf39 | [整锥辛补与反向支撑](reverse.md)。整锥模共轭磁腿去掉相位后，实部加虚部乘半径平方变量的 Hilbert 变换，不再把半径向内移动。允许同时施以任意实参数的模偏移 | W、Wf34、[实楔形](../coboundary/real.md)、[一次 Hankel 表示](../atlas/causal.md)。未将模共轭腿认作实向量 |
+| Wf40 | [模偏移权的解析插值](poisson.md)。把外整锥偏移律转成一次解析向量范数的显式 Poisson 下盖，由此 $\lim_{\lvert t\rvert\to\infty}\lvert t\rvert b_o(t)=\gamma_o/\pi$，包含无穷。实边漏失另受退化份额与偏移尾概率控制 | Wf39、[整锥谱律](../atlas/spectrum.md)、[逐频下极限](../atlas/lower.md)。未证 $\gamma_o=0$ |

@@ -1195,3 +1195,18 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X542 | [固定支线滑动圆弧](secant/slide.md)给同号力的平均公式。[平静窗的全部物理半径](secant/quiet.md)在移动割线取等时保留同一标量势 | X496、[三档半径](fixed/kernel.md)、[两种力](secant/join.md) | 后项需平静性及移动卷积局部取等，尚未推出同场端点比较 |
 | X543 | [五份单点互信息](aperture/entropy.md)给预测 Cauchy 缺口加精确尺度差。其平稳非正平均可迫使支集共形。[近切球的二阶检验](aperture/tangent.md)给二点和四点共形 | X442–443、X418 | 条件检验，两种缺口的上界都尚未证明 |
 | X544 | [切平面圆盘](aperture/disk.md)和[避开一条大圆](aperture/equator.md)使趋向球面的任意稀疏列上比一切幂小的预测缺口足以给该球取等。[移动球心](aperture/offset.md)只需一只球就给全阶共形 | X443、X543、[相位传递](surface/propagation.md) | 不需 W。固定球的取等仍开 |
+
+## 单磁热轨道和整锥偏移
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X545 | [分数次损失](copy/lossrate.md)与[固定热长的端点](copy/endpoint.md)将 X478 的增长上极限放宽至下极限。或对每个 $h<d$ 证明 $\|g\|^2-\|e^{uQ/(1+u)}e^{-H}e^{-uQ}g\|^2=O_h(u^{-2h})$ 即得 C | X478、X475 | W。未得所需速度 |
+| X546 | [分段内移的并与交](copy/path.md)给共同能量下界，交代数循环时还给上界并有 C。[单一重复的实空间交](copy/pathreal.md)只须复张成闭包中有一枚纯磁窗 | X475–477、[抛物线](modular/drift.md) | W。交的非退化性未证 |
+| X547 | [两方向的共同正量](copy/dual.md)与截锥搬动相容。[磁高斯上的详细平衡](copy/balance.md)约束两份伸缩谱 | X546、[相位速度](action/speed.md) | W。未证明两方向压缩相同，不能直接作整函数拼接 |
+| X548 | [整锥偏移](weakform/offset.md)及[低谱概率](weakform/probability.md)要求不共形时每片光面开盒内均有能量集中于 $\lambda\to\infty$ 的输入，模偏移超过 $c\sqrt\lambda$ 或在非标准部分的概率趋一 | X477、X430 | W。用低偏移的统一正概率足以判 C，不需偏移有一阶矩 |
+| X549 | [首项系数](weakform/coefficient.md)及[单磁高斯的方差](weakform/variance.md)给 $\operatorname{Var}_g Q\ge(E_g Q)^2/d$。取等或 $(1+u)^d\|e^{-uQ}g\|^2/\|g\|^2$ 在无穷的下极限为一即得 C | X431、X475、[磁半径](atlas/causal.md) | W，未证反向 |
+| X550 | [双线磁测试](modulus/profile.md)、[全部截面的角轮廓](modulus/angular.md)及[单向卷积的逆](modulus/dense.md)给[贴边亏损的高度比较](modulus/monotone.md)，$\sup_{1\le Y\le L}\ell(Y)\le C_d\ell(L)$ | X431、[贴边谱](atlas/spectrum.md)、[实投影](coboundary/real.md) | W，内外半径分别成立 |
+| X551 | [带权一次嵌入](modulus/terminal.md)和[点磁模共轭比](modulus/large.md)在 $b\ge B_d$、所有 $s>0$ 给 $1-p_s^\Delta\rho_b(s)\ge c_d\delta(p_s-1)^2/(bp_s)$ | X479、X549–550 | W，$p_s=1+b(1-e^{-s})$。取等即共形，未得实际下界 |
+| X552 | [反向支撑](weakform/reverse.md)、[偏移权的解析插值](weakform/poisson.md)给 $\lim_{\lvert t\rvert\to\infty}\lvert t\rvert b_o(t)=\gamma_o/\pi$，允许无穷。[大质量频率](weakform/channel.md)还读出偏移的有限谱轴及[类时重数](weakform/timelike.md) | X477、[整锥](atlas/detector.md) | W。没有假定整锥标准部分占满 |
+| X553 | [解析左逆](modulus/inverse.md)给尾投影压缩与正矩的相对下界。[两组 Bessel 边界](modulus/bessel.md)在离零测试上交织全部阶质量，[临界质量尾](modulus/mass.md)在高斯态有精确极限 | X551–552、[算子笔](atlas/pencil.md) | W。左逆需外标准权重非零，交织没有无条件延至非零迹 |
+| X554 | [一次半径的实时提升](pairball/lift.md)和[自旋二跳跃](pairball/rim.md)排除外楔交半径在磁一次上的统一严格缩短，并给解析嵌入在边缘的幂下界 | X394、[磁对平面谱](pairball/plane.md)、[严格上界](stress/anomaly.md) | W 和磁四点共形。排除 X519 静态例的紧内段实现，尚未排除幂级趋零 |
