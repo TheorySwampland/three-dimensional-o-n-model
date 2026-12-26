@@ -11,5 +11,6 @@
 | W5 | [一端控制的低阶](anchor.md)。一枚任意弱端，另一端为完整近点或有一荷下界的共同场点，则普通桥的一访保留在有固定比例二荷时间的路上，且控制一段低于一次的矩 | W4、[差向开迹](../../large-charge/dipole.md)、[普通桥低阶时间](../pressure/mass.md)及[一根外腿的裂腿](../pressure/holder.md)。共同场点读完整增广桥 |
 | W6 | [双弱端的一访分布](root.md)。$h_i=C(2i-x-y)$ 在完整小窗的每个内点不少于其平均的固定倍，且相对大小为 $t$ 的任意子集最多承载 $C_\zeta t^\zeta$ 比例，可取任意 $0<\zeta<1-2D_2/3$ | W4、[共同标记转向](../../large-charge/jointgate.md)、[分离项的未用坐标](../../non-gaussianity/fourarm/sparse.md)及[严格二荷指数](../endpoint/coincidence.md)。只用 W |
 | W7 | [双弱端的相对低阶时间](low.md)。去掉 W5 中另一端的条件，仍有 $\int Z^p\lesssim_p\int Z$ 对全部 $p>1-\kappa$ 成立，$\kappa>0$。有固定比例二荷时间的路之质量与归一一访总量可比 | W4、W5 中的有限图式及 W6。只用 W。增广图读完整桥 |
+| W8 | [双窗合并的反向与横向损失](loss.md)。双窗同号响应与普通桥造成的两点亏损均可反控归一一访。新增固定剂量场时，横向核的下降、同号磁矩及归一一访可比 | W4、W6、W7、[正场实路](../arm/vacuum.md)。两座体窗可分开，新增剂量有固定上界 |
 
 尚需排除这些磁化很小的活端。齐次正场估计见[重复配对的条件方差](../antibubble/scale.md)与[正场频率比较](../conductance/frequency.md)。
