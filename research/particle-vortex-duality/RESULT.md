@@ -1228,6 +1228,8 @@
 | P42 | [两组虚角正场](work/shell/offset.md)、[方片短柱](work/shell/panel.md)及[外势对偶](work/shell/prepare.md) | S12–S15、M99 的磁柱读数、H53–H54、I37、正场端点配对 | 临界 XY 的 S12 条件。单位方片的实时间磁代数，紧化能量 $D_\epsilon=H+\epsilon J$。任何有界自伴交换子外势 $Y\le D_\epsilon-mQ$ 的真空均值至多 $-(c_*-\delta)m^3$，先定 $\delta$ 再取充分小的固定 $\epsilon$、大 $m$ |
 | P43 | [单位方片的最优通道](work/shell/channel.md) | P42、P32 的相加、P39 的磨光、S15、H54、磁场实时间域及共形作用 | 同 P42。在边长 $W$、时间半宽 $s$ 的开盒里制备平均荷 $b$，总能量至少 $a_*\lvert b\rvert^{3/2}/(W+2s)$。任意固定 $s>0$ 可按 $a_*\lvert b\rvert^{3/2}/W$ 取得渐近上界，故有可平铺的局部操作渐近取等。只指定平均荷 |
 | P44 | [从纯单位点得到小源压强的准确单侧界](work/match/sharp.md) | S12–S15、P20、P27、P33–P35、P37–P43 | 临界 XY 用 S12。连续齐次 GG 固定一份质量及单侧，只要求定标后互离 $\pm1$ 纯核有全尺度匹配。则 $\liminf G(t,H)/\lvert H\rvert^3\ge c_*$、$\limsup A(t,B)/\lvert B\rvert^{3/2}\le a_*$。移动列另用正方形上界，先取长距再取大剂量。未证反向不等式或匹配前提 |
+| P45 | [置入另一份状态的局部荷代价](work/match/import.md) | P41、S12、I7、I16 | S12 的 XY。$K\ge0$ 可为任意辅助算子，$D=H-\mu Q+K$。第一份真空中的方片收缩列只需有有限 $D_+$ 期望，便有有限 $H,K,\lvert Q\rvert$，且带准确系数的局部静态下界对其输出成立 |
+| P46 | [化学势基态与真空方片的置换代价](work/match/ground.md) | P45、P39、P43 | S12。局部正规空间不变的 $H-\mu Q$ 基态，单窗可积、密度 $b$。局部收缩列在两份内方片的边缘分别受基态与真空支配，成功率趋一或正成功率加均方遍历时，每面积每次成功的联合生成元代价至少 $a_*\lvert b\rvert^{3/2}-\mu b+c_*\lvert\mu\rvert^3$，外缓冲相对宽度最后降到零。未给低代价置换存在 |
 
 ## U 大磁荷与单点定标
 
