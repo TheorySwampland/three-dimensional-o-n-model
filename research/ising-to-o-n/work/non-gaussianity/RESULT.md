@@ -138,6 +138,8 @@
 | B92 | B91、[两组外腿的合并](duplicate/gate.md)、[删失位](reconnect/bit.md) | [相对定向](duplicate/relative.md)在四分量将正交亏损化为有界单位流的预测二阶矩。[秩一增边](duplicate/coupled.md)使两个流平方在同一个报告试验中可判别 |
 | B93 | [实锥](../continuity/cone-source.md)、B3 的逐腿上界 | [多仿射消去近对](fock/resolvent.md)与[匹配累积量](fock/cumulant.md)在全部分量宽纪录给 $k\ge3$ 的磁累积量及 Wick 张量 Hilbert–Schmidt 范数界，W 下趋零 |
 | B94 | B93 的锥展开、[两块根谱](fock/pencil.md)、[整盒熵的回填](matched/entropy.md) | [全阶反射薄层](fock/layer.md)和[创新矩](matched/moment.md)只要 $G_{ij}/g_R\lesssim(R/(1+d(i,j)))^\rho,\ \rho<2$，给全部固定有限分量磁单位下任意固定精度报告相对匹配高斯的对数似然全部固定阶矩，无需 W |
+| B95 | B92 | [换份圈集](duplicate/reroute.md)把同图双源与两份独立源之间的差写成保留原定向的换份计数差 |
+| B96 | B94 的反射薄层 | [内部迹](harmonic/contraction.md)及[双层配分](harmonic/overlap.md)对独立或互为镜像的两层，在全部固定有限分量保持精确的二次迹主项。W 下固定正距和小剂量可换同格距联合高斯 |
 
 ## 桥、圈和磁链
 
@@ -254,6 +256,8 @@
 | C109 | C3、[真面条件磁律](positive/mirror.md) | [带内磁创新](frame/strip.md)对任意正 Yukawa 混合同时逼近两端预测。第二面可测的有号权若满足磁矩的反射内积公式，则给定第一面后可把带内磁窗按高斯积分消去 |
 | C110 | B89、C109、[分离磁链](duplicate/mixed.md)、[真面触达](positive/gain.md) | [余张量的条件二阶矩](frame/predict.md)对 $3/2<\rho<2$ 的宽纪录成立。给定全部磁预测，二荷预测去掉磁平方预测后的协方差恰为余核反射值。在 D93 的饱和情形，真根触面上界可扣去严格正数 |
 | C111 | B93、B94、C3 的宽纪录 | [匹配高斯](matched/channel.md)及[自适应试验](matched/adaptive.md)在 W、全部分量 $3/2<\rho<2$ 纪录给整盒报告总变差与相对熵趋零，均值、协方差及中心化高阶张量按全部格点的平方和恢复。格点精度单位为 $1/(R^3g_R)$ |
+| C112 | B94、C111、[真面高斯](positive/mirror.md) | [给定全部真面](matched/plane.md)后，距面固定正距的任意有限磁精度整盒报告在总变差和熵下恢复高斯条件律，允许多质量磁谱 |
+| C113 | C110、C112、C111 的自适应试验 | [反侧二荷](matched/remote.md)在任意这类报告下的预测由高斯磁预测的二次型给出，余项预测全部消失 |
 
 ## 极点尺度与双层压力
 
@@ -363,6 +367,7 @@
 | D100 | B90、C3、[反侧近点](blocktilt/satellite.md)、D93 的三点 | [重根的正方向导数](frame/bound.md)在四分量、宽纪录整核饱和时给单圈三点至多两份 Wick 值。仍需缩小常数或加强下界 |
 | D101 | D98、D99 | [八次式的三份删腿商](overlap/envelope.md)给出三个末图二荷比与单圈三点的联合判据。三比全一时容许三点达四份 Wick 值 |
 | D102 | C110、C111、[分离多圈](blocktilt/anchor.md) | [两点软命中](blocktilt/receiver.md)及[分离核的反射复制](blocktilt/replicate.md)在 W、所有 $N\ge3$、$3/2<\rho<2$ 二荷纪录且 $\liminf b_R/g_R>0$ 时给 $K=2\alpha^2G^2,\ \alpha=1/\sqrt2$。因此 D91 的直连稀疏须在放大的内端有 $b_r/g_r\to0$ |
+| D103 | D97 至 D99 | [分臂的第三个时间](overlap/trident.md)和直连末图新开桥二访取磁链值，三份删腿商的符号本身还不能消去稀疏性 |
 
 ## 尚缺的蕴含
 
