@@ -2200,3 +2200,11 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1127 | [两半预测缺额](closure/far.md)及[移口的线性代价](closure/linear.md) | X1120、[正转移](entropy/ratio.md) | 反例条件。预测面离删键按宽度的对数增长时仍有负幂损失 |
 | X1128 | [远处换图](extended/port.md)和[无限柱切段](extended/axial.md)给[整带的极端比值](extended/sheet.md)。[格长比较](equator/level.md)、[单板](equator/cylinder.md)给[同时三个方向](equator/slab.md)，[帽内窄圆环](sixshell/rim.md)保留大部分报告 | X1110、X1117、X1119、X1121–1123 | 稀有测试反例的必要条件，按幂预设磁带。各板仍绕满横截面 |
 | X1129 | [逐边 Schur 权给正转移短步的准确幂](extended/schur.md)，可[改变无限柱的一条横向周期](extended/circumference.md) | [正转移](entropy/ratio.md)、[无限柱切段](extended/axial.md) | 缝宽与周期可比。不限于稀有测试反例 |
+
+## 同外圈下的真实试验
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1130 | [在第二份真后验上按色补读](trial/color.md)给**[只要求第一份表在局部受支配的整盒对数下界](trial/bound.md)** | X1124–1125、[预读整格胞](analytic/entropy.md) | 单向下界。两表同外圈，局部半宽 $O(L^4)$，例外质量按 $L$ 指数小，不付格胞原格面积 |
+| X1131 | [同一不动律的双向代表列](trial/orbit.md)给[带原函数的三个平移差及小势](trial/flux.md) | X1130、X1125、X1101–1102、[固定参照的分解](rarity/lift.md) | 双向对数步内的同参距离上盖及三次投影配准。每一份有限表只检验局部即可消去平移差 |
+| X1132 | **[整盒所有高比值归到局部或远外圈](trial/pair.md)**，可直接用于 X1110 的极端部分 | X1130–1131、[覆盖数](equator/sparse.md) | 无高能磁带要求。用在稀有粗层测试上尚需估计各项的条件概率 |
