@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**三、四分量沿固定被动键的活动方向已有完整阈值证明候选。** [H743](work/track/boundary.md) 对任意 $\gamma\ge\kappa>0,\ u\ge0$ 给出临界图 $A(\kappa,u)$。活动磁化率发散恰在 $\gamma\ge A$，严格大于 $A$ 时一定有序，$A>\kappa$ 时起点磁化为零。各向同性最近邻问题还须控制 $\kappa$ 随 $\gamma$ 一同移动的效应。
+
 **严格易面下的分类及连续性对所有有限 $N\ge3$ 有研究证明候选。** H741 借[投影梯度的额外正项](work/track/cost.md)在活动零场确定整个被动联合律，再用平稳条件角分类，见 [H742](work/track/phase.md)。这是平移不变态结论。H739–H740 还给出[单周期可和检验及任意边界](work/track/all.md)。
 
 四分量单点势证明中，原先用于负矩的被动边导数不能直接换成单点导数。H735–H738 通过[保留长连接](work/track/latch.md)和[共同平移步列](work/track/bypass.md)补齐了[下降事件的估计](work/track/reserve.md)，已改入 H733。
