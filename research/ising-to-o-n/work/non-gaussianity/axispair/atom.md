@@ -56,7 +56,7 @@ $$
        \|J(I-S_{\pm t})\|_{\rm HS}^2 &\to A(1-v(t)).
  \end{aligned}
 $$
-这是因为 $(I-R_s)^*(I-R_s)=I-\operatorname{Re}R_s$，而 $\operatorname{Re}\operatorname{tr}(R_s JJ^\top)\to A u(s)$；另一边同理。因此 $\operatorname{tr}(R_s J S_{\pm t}J^\top)$ 与 $A$ 只差 $O(\sqrt{c_1}A)+o(1)$。二次起的行列式余项仍至多 $O((stA)^2)$。原来的正反两角之差和[圆周系数 (3)](ghost.md#两次实场各保留同号标签)便给所说结论。
+这是因为 $(I-R_s)^*(I-R_s)=I-\operatorname{Re}R_s$，而 $\operatorname{Re}\operatorname{tr}(R_s JJ^\top)\to A u(s)$。另一边同理。因此 $\operatorname{tr}(R_s J S_{\pm t}J^\top)$ 与 $A$ 只差 $O(\sqrt{c_1}A)+o(1)$。二次起的行列式余项仍至多 $O((stA)^2)$。原来的正反两角之差和[圆周系数 (3)](ghost.md#两次实场各保留同号标签)便给所说结论。
 
 从 $s=c_2/\sqrt{V(h,h)}$、$t=c_2/\sqrt r$ 开始，必要时减小 $s$ 使 $stA\le c_2$，$c_2$ 为充分小的绝对正数。则 $1-u(s)\le s^2 d_{f|h}/2\le c_2^2/2$，$1-v(t)\le\epsilon+c_2^2/2$。所以
 $$

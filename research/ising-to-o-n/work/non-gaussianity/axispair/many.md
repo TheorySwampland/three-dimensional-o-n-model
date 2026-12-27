@@ -6,7 +6,7 @@ $$
           \lambda=\gamma_1(f,f),\quad U=V(f,f),
           \qquad \theta_k=\frac{2}{k(k+1)} .
 $$
-$\gamma_j(h,f)$ 是[两荷源的倒根](pencil.md)；同窗实场配分的因子为 $1+\gamma_j(f,f)t^2/2$。星号是全部指定桥读完的余图。
+$\gamma_j(h,f)$ 是[两荷源的倒根](pencil.md)。同窗实场配分的因子为 $1+\gamma_j(f,f)t^2/2$。星号是全部指定桥读完的余图。
 
 ## 结论
 
@@ -88,4 +88,4 @@ $$
 $$
 若 $\epsilon^{\theta_k}\le c_0/2$，则 $A\lesssim k\lambda\epsilon^{1+\theta_k}$。否则原来的两份估计已足够。由 $\lambda\le U$ 即得 (2)。
 
-在 $B_i/P_i\le1/2$ 的部分按 (2) 逐二进档求和；其余部分的 (3) 左侧每项至多为 $C(P_i-B_i)$，全部差的和由 (1) 至多为 $k\lambda$。这给出 (3)。
+在 $B_i/P_i\le1/2$ 的部分按 (2) 逐二进档求和。其余部分的 (3) 左侧每项至多为 $C(P_i-B_i)$，全部差的和由 (1) 至多为 $k\lambda$。这给出 (3)。

@@ -112,7 +112,7 @@ $$
          q=\epsilon(1+P_*)^{-1/2},\qquad
                  s^2d_{f|w}+t^2d_{w|f}\le5\epsilon .
 $$
-两份亏损均正时把两项均取 $2q\sqrt{P_*}$；含零项时仍可满足上界。由 (5)，
+两份亏损均正时把两项均取 $2q\sqrt{P_*}$。含零项时仍可满足上界。由 (5)，
 $$
       \frac{A(0)-A(\pi)}{Z_f(t) Z_w(s)}
           =4q+O(q\epsilon),\qquad
