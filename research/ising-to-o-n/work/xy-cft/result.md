@@ -1552,3 +1552,22 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X774 | [随机嵌套格片](operator/cantor.md)及[两份局部面记录的拼接](clock/pair.md)使不同点不能只落在维数过低的集合内。[多孔的联合扭转](surplus/twirl.md)按各孔半径比的 $4\Delta_2$ 次幂和控制信息 | X759、X722、X747、X743 | 前项在任一磁聚点。后项在不动场，限各处的局部对称 |
 | X775 | [给定振幅的同向接线](density/submodular.md)具有次模代价。[两份偏心环](mask/twin.md)把异常质量送到同一半空间的六道缝 | X758、X698、X757 | 仍需在内洞图上恢复删键后的反向比较 |
 | X776 | [平面后裔消去](oddgain/plane.md)、[首窗](oddgain/window.md)与[四级后裔](oddgain/strip.md)给[全秩三维初级的扭度重心](oddgain/primary.md) $6-192/(\pi^4 C_T l)+O(l^{-1-\gamma})$ | X763、X753、X627–628 | 充分大自旋的维三双标记首窗。未排除低层谱的退化 |
+
+## 固定图列、欧氏全图与角势坐标
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X777 | [首根处的频率和](hitting/residue.md)及[半数图列的单点交换](hitting/sequence.md)使 X748 只用一列预定图 | X768–769、X748、X710 | 图外点及原图中占用点先定。未排反序 |
+| X778 | [两套同心环的维三变分](screening/annulus.md)和[频率首项](screening/frequency.md)给[固定正窗的名次导数](screening/ranking.md)，可读[实际二进长段的步速](screening/dyadic.md) | X768、X726、X730、X737 | 选定微小非静止整轨和足够晚的原格段。不涵盖所有访问步 |
+| X779 | [真实球面点场](copy/cylinder.md)与[等半径换序](copy/euclidean.md)给[任意欧氏球中的收敛展开](copy/fusion.md)，覆盖完整物理空间 | X750、X761、X691 | 共形不动场及分离配置。逐个有限能带有共同上盖 |
+| X780 | [热板短边](pairsector/thermal.md)及[轮廓换序](pairsector/boundary.md)给[无权积分的局部 Ward](pairsector/linearward.md)。[有限缩放比](pairsector/split.md)控制分裂真空上的远移 | X750、X762、X728 | 仅用应力积分判等还须证明磁对的能量图范数界 |
+| X781 | [局部读数的物理实现](pairball/purify.md)给[径向展开](pairball/radial.md)。[壁振幅](pairball/wall.md)与[两壁混合](pairball/mix.md)在 $d_\chi<3$ 时要求向内分位数增长 | X751、X779、X722、X694 | 须有局部自由壁一阶上盖。未统一各格距分位数 |
+| X782 | [小盘测量制备](surplus/prepare.md)可到任意幂，[相位稀疏逼近](fixed/sparse.md)有探针代价。[稀网预读](operator/twin.md)有两壳幂界 | X774、X747、X751、X693 | 前两项于不动场。两壳允许指定稀网 |
+| X783 | [分层筛选](multiplication/sieve.md)与低次数回拉交换。[稀疏整盒](guard/packet.md)可保留任意深度历史 | X771、X773、X732 | 若各层有共同有限半宽可得势，一般指数尾仍有损失 |
+| X784 | [每阶 Appell 配对](relative/appell.md)均消去相应投影。[真面两侧](modulus/seam.md)及[交叉报告](rayleigh/wall.md)把 Casimir 差化为跨面项 | X756、X770、X738 | 尚未得到有号尾控制或贴面局部化 |
+| X785 | [正剂量补偿到整张高斯表的模量](aperture/modulus.md)给两种步长的定量关系 | X735–736、X754、X740 | 尚用整表导数包络。未给相对定长坐标 |
+| X786 | [两个守恒塔](oddgain/light.md)在[中性及二荷磁对高自旋](oddgain/magnet.md)的初级扭度中给不同首项 | X776、X627–628 | 共形不动场，不要求单重 |
+| X787 | [半径差的绝对连续性](secant/density.md)排除奇异部，[逐角频率](secant/harmonic.md)控制径向正则性。[跨边小盒](secant/state.md)与[临界指数核](secant/kernel.md)给角势的单侧局部变分 | X764、X766、X703 | 任一聚点。仍需掌握跨场曲线 |
+| X788 | [短管二进合并](membrane/binary.md)允许[活动原子成团](membrane/cluster.md)。[模带](membrane/band.md)与[空间差集](membrane/difference.md)提供无 W 的小量 | X745、X747、X767 | 重叠时保留联合真空均值，先定原子数 |
+| X789 | [无穷远的标量投影](selection/far.md)定义[有号熵读数](selection/valuation.md)。[重叠窗口](selection/primitive.md)及[两份补片](selection/dual.md)将两处变化传回单片 | X766、X746、X692 | 单片取 $d>2$ 标量初级及直线圆弧图形。未使用单片裸熵 |
+| X790 | [矩阵槽增读](cofinal/tower.md)和[跨场共同阶数](cofinal/slot.md)使[可和割线](cofinal/slope.md)给[固定矩阵坐标的一阶势逼近](cofinal/coordinate.md) | X767、X681–682、X746 | 在同一伪距离下，还须取得实际方向的一阶配对 |
