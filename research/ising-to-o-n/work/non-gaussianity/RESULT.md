@@ -474,6 +474,12 @@
 | C267 | C213、C266、[同表染色](traceaxis/color.md) | 若奇异末段有正质量，在[先到点](axispair/peak.md)和[只加回中段的分块图](axispair/segment.md)上都须有两点响应上冲。三四分量，宽纪录上的有效空带 |
 | C268 | C267、[共同负窗](traceaxis/exchange.md) | 在[同一份报告图](rise/common.md)上，奇异位置之前任选固定多枚时间，全部位置对的真实二点都须远超 $b_s^2/g_s$。在末图只加回相应中段也成立 |
 | C269 | C205、C264 | [一枚弱时间的经验平均](flux/empirical.md)允许用该时间所在格点挑选额外窗。[有序二访的联合总变差](flux/rowwise.md)适用于任意弱端和固定光滑终窗 |
+| C270 | C265、C269 | [同一条直连桥的两处占时](flux/retouch.md)在两弱端三份双臂有任一正底时成立，不限直连桥总质量 |
+| C271 | C269、[批量标签交换](../xy-cft/endpoint/groups.md) | 保留[任意固定批标记和终点](flux/batch.md)后，可按这些位置选额外普通桥的联合位置测试。[奇异时间的信息](flux/compress.md)仍须发散 |
+| C272 | C267 | [独立重抽的公共点](axispair/mutual.md)及[两份停留的交叠](axispair/dose.md)在奇异中段发散，适用于每张单轴或圆周分块 |
+| C273 | C267、[半径导数](traceaxis/slope.md) | [独立拆段](axispair/heat.md)和[一刀两侧](axispair/seam.md)的真实配分比迫使跨时刻二荷大。[去余表分母](axispair/raw.md)与[近距两头](axispair/near.md)保留中段，尚缺独立二荷的控制 |
+| C274 | C267、C268 | [先积掉整段](rise/buffer.md)用两份带标记的真实桥比较。两刀以外的条件配分比除以 $d$ 必须发散，不用 $d$ 的正底。反过来在 $d$ 有正底时只须约束两头间带两腿的混合导数 |
+| C275 | C239、C273、C274、[磁行相对误差](overlap/relative.md) | [保留中段](rise/hold.md)在 $d$ 有正底时只付跨过整个中段的真空二荷及单个左端响应。普通桥另得报告后按格胞体积的小集界 |
 
 ## 极点尺度与双层压力
 
