@@ -201,3 +201,11 @@
 | E195 | **[同一球面上任意多枚真实磁点的预定高矩只按腿数指数增长](mollify.md)**。无多球事件假设 | [球面分隔](../tag/wall.md)、[整球二阶](../leaf/ball.md)、[反射二点核](../leaf/legmoment.md)、[内端加链](../leaf/slot.md)、[高处重选](../analytic/highcut.md)。同一光滑差窗逐腿换成高带余项，最后在整球上插值 |
 | E196 | **[一只球内任意腿数、链数及标记数都可保留原图权取高矩](superpose.md)** | E195、[两次换截止](../tag/double.md)、[第一枚切口](../leaf/legmoment.md)。可预定矩阶，不使用多球事件输入 |
 | E197 | [固定数目分离球的改图与任意多外标签](assembly.md)，每球内支数不限 | E196、[两球](../leaf/twin.md)、[穿面分解](../leaf/arc.md)。球数上限须先于模板及报告倍率给定 |
+| E198 | [正驻定磁面在任意一以上阶有严格的高带衰减，私有修正压到方盒面后同样有弱矩收缩](tube.md) | [磁谱任意高截止](../analytic/highcut.md)、[真实低层的高矩](../analytic/packetmoment.md)、[球面及方盒芽](../tag/wall.md)、[压缩单格](../modulus/moment.md) |
+| E199 | **[驻定端的整胞谱低至任一严格大于一的矩](weak.md)**。三次簇允许分裂和略高于三 | E198、[驻定整胞二阶](../analytic/stationarypacket.md)、[低层根左逆](../analytic/frameinverse.md)。报告倍率可在矩阶以前固定 |
+| E200 | [移动三次磁窄带有真实整盒响应、任意预定密度矩及连续检测](transit.md) | E198–199、[高矩提升](../analytic/packetmoment.md)、[条件协方差](../equator/columnpair.md)。响应传递一级须将向量乘实际窄带矩阵 |
+| E201 | **[实际链减一份正驻定律，在所有有界柱上一致为磁窄带响应加超一次余项](pivot.md)**。任意物理荷，输入任意 $\rho>1$，余项幂任意小于 $\min(2,\rho)$ | E199–200、[两端势及同一补读次序](../joining/order.md)、[熵势更新](../equator/balance.md)、[反向公式](../equator/columnpair.md)。驻定律可随窗口变化，每个窗口内保持同一份 |
+| E202 | **[严格超一次幂传给全部略低矩和全部半宽](fraction.md)**。原权不变，$\rho\le2$ 到 $s<\rho$ 可取任意小于 $\rho/s$ 的幂 | E200–201、[整批的条件增量](../equator/sparse.md)。$\rho>2$ 时给出显式插值幂 |
+| E203 | **[驻定响应每个预定有限矩只付体积开根](circle.md)**。实际减驻定的略低矩在小幂盒亦有相同上盖和超一次余量 | E200–202、[逐档完整环](../tag/local.md)。随意慢的增长盒保持 E194 的体积幂 |
+| E204 | **[实驻定参数切向恰在能量三，满维时整个三次簇不分裂](tangent.md)**。驻定族各预定混合矩按参数距离和体积开根计 | E201、E203、[整盒全纯性](../leaf/report.md)、[满维图](../transport/sheet.md)。先由复上盖和概率性得平方根的 Lipschitz 界 |
+| E205 | [驻定端可替代固定基点压低真实原格正底外行](wind.md)。高度仍只付互距的近 $\rho/2$ 次 | E133–135、E198、[实际联合核](../analytic/magnetickernel.md)。只需固定两段热步作预定精度的有限维逼近 |

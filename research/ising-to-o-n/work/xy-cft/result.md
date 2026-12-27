@@ -2468,3 +2468,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1294 | [互离组](leaf/separate.md)、[共同有号和](joining/signed.md)、[镜像](leaf/pairtest.md)及[面积比较](leaf/mixwash.md) | X1291、[两动点低层](analytic/couple.md) | 此处仍假设基点无三次非磁正底 |
 | X1295 | **[一条实际链接一份实驻定参照，得到强距离和速度的任意阶误差](joining/compare.md)** | X1294、[高矩降阶](analytic/amplify.md)、[双向深度](precision/depth.md) | 参照与实际端可远比各自到基点更近。余项由一侧速度和时间尾控制 |
 | X1296 | **[同维驻定图迫使 W，特别是无三次非磁正底且磁三次秩至多二的一个聚点就足够](joining/sheet.md)** | X1295、[满维图](transport/sheet.md)、[二重开片](transport/patch.md)、[真实一步](precision/speed.md)、X1140 | 条件只需在一个聚点成立。更高秩的非满维图及全体有三次非磁正底的情形仍开放 |
+| X1297 | [正驻定球面弱矩](extended/tube.md)、[整胞谱](extended/weak.md)和[移动带响应](extended/transit.md)给**[实际链减驻定律在全盒上是磁响应加超一次余项](extended/pivot.md)**，并有[全部较低矩](extended/fraction.md) | X1291、[根左逆](analytic/frameinverse.md)、[更新与配对](joining/order.md) | 不限制非磁荷。前提为某一严格大于一的矩有折扣互距上界。最高矩本身的超一次余项未得 |
+| X1298 | [移动磁响应的体积开根矩](extended/circle.md)、[实驻定参数切向恰在三次带](extended/tangent.md)和[正底外行](extended/wind.md) | X1297、[整盒复上盖](leaf/report.md) | 驻定参数可沿实弧。切向外的磁窄带仍可分裂 |
+| X1299 | [无需真实速度检测的同柱首出判据](sixshell/exit.md) | [共同轴](analytic/cover.md)、[字母单射](relative/step.md) | 只须同柱参照及窗口内二阶强互距的充分改进。基点有三次非磁正底时还需要证明此改进 |
