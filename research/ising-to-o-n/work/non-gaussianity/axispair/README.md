@@ -63,3 +63,4 @@
 * [同时刷新](../rise/transit.md)、[共用内档](../rise/range.md)、[多步报告](../blocktilt/adaptive.md)与[共同扣除](../blocktilt/finefan.md) → [真实三荷三条磁腿同形 (1)–(3)](flat.md#结论)。全分量，在 W 下同时纪录中只须去掉上密度零的下标。三荷按真实二点开根，三条磁腿均给普通核。
 * [同形](flat.md)、[真实分离上界](exterior.md)、[分离二荷](../frame/rigid.md)与[单中心磁阶](../blocktilt/degree.md) → [一处真三荷的全色分离张量 (1)–(2)](projection.md#结论)。用三荷真单位确定一枚三荷与任意一、二荷的配对。两枚三荷仍须另证。
 * [单中心分离](projection.md)、[内档高矩](../rise/range.md)与[实际时间](../traceaxis/active.md) → [三臂时间集中 (1)–(4)](clock.md#结论)。中心体积平均，单壳用不同的两枚无迹张量消掉闭圈，异壳只舍余图非负项，不需磁核平方可积。
+* [三臂时间集中](clock.md)与[两次开块切口](../replica/vanishing.md) → [五条路径的时间下界 (1)–(2)](join.md#真路径下界)。再加原图双三荷只余一根互配的输入 (3)，即得[余项消失与真面取等 (4)–(5)](join.md#若两枚三荷只余一根互配)。
