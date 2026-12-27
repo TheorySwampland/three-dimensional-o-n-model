@@ -210,6 +210,8 @@
 | B161 | [普通和二荷逐腿权](armmass/commonthird.md)、[六面传播](../continuity/prediction.md) | [镜像分母](axispair/wedge.md)配合[反射转向](axispair/turn.md)给[混色三荷](axispair/exterior.md)的真单位上界。所有固定有限分量，不用 W，内档可用任一固定正指数的二荷纪录 |
 | B162 | B160、B161、[两团比较](onset/pin.md)、[三色检验](blocktilt/testcharge.md)的代数 | [不借 W 的投影](axispair/positive.md)与[两次冻结近腿](axispair/ratio.md)给[三荷下指数小于六的选择](axispair/selection.md)，经 B161 适用全部有限分量 |
 | B163 | B74、B162、[余图两色分格](axispair/visibility.md)、[单标签交换](../xy-cft/endpoint/groups.md) | [一近一远的实际桥](rise/transit.md)和[合并内档](rise/range.md#任意固定阶数共用一张表)把共同二荷指数降至任意 $\rho>\max(3/2,\sigma/3)$，使用真三荷乘二荷比包络的下指数小于 $\sigma<6$。三四分量 $p=9/8$ 时有正对数下密度，可取 $\rho<19/10$ |
+| B164 | B161–B163、[双胞分格](fock/bottleneck.md)、[六面传播](../continuity/prediction.md) | [两座小盒的轴向分离](rise/arch.md)、[单点三荷的伙伴](rise/line.md)给严格向外幂下一列带中逐腿可和的上界。[共同方向伙伴的内边商](rise/first.md)不增，两枚真三荷只有一根互配时也能保留其余四份普通伙伴费用，全部有限分量 |
+| B165 | [两团](onset/pin.md)、[普通桥的绝对时间](traceaxis/active.md) | [相隔两条独立原图桥](axispair/barrier.md)在 $p<3/2$ 且 $d_R/d_r\to0$ 时通常相距幂长，共表压制须来自沿迹削弱半径的配分有负混合导数，全部有限分量 |
 
 ## 桥、圈和磁链
 
@@ -505,6 +507,10 @@
 | C288 | C287、[第三根的实际单位](blocktilt/native.md) | [三臂终点联合位置](harmonic/nativerow.md)为两份普通行和一份增量行的对称积，允许保留一至两枚任意弱腿。[一枚二荷](harmonic/nativemark.md)给增量行的强一次收敛 |
 | C289 | C288、[终点壳](duplicate/thirdshell.md) | [线性回拉](harmonic/linearpull.md)、[多处标记](harmonic/nativelist.md)与[实际终点](harmonic/nativeend.md)消去单个真实三荷与分离二荷之间的修正，仍允许第三根行变化 |
 | C290 | B163、B79、C197 的移峰、[固定倍率](blocktilt/carrier.md)、[幂下界](reconnect/polynomial.md) | [共同三荷纪录的向外幂](rise/range.md#向外幂)在三四分量、$x<2$ 下为 B163 的无穷多个尺度补上严格向外幂。若只剩稀疏列，则有磁核极限在零点附近平方可积 |
+| C291 | C289、[同点磁槽](fock/prism.md) | [三荷与二荷的全部磁阶](harmonic/nativegrid.md)及[两枚真实三荷](harmonic/nativeboth.md)在有效图上把未知项缩为两条增量行及一根互配，三四分量 |
+| C292 | C142、B161–B163、[固定倍率](blocktilt/carrier.md) | 原图上[共同纪录除去稀疏半径](axispair/flat.md)，三枚磁腿同形。[单中心](axispair/projection.md)与[三臂壳钟](axispair/clock.md)将真实三荷放入磁 Wick 投影，不要求 $d>0$，全部有限分量 |
+| C293 | C292、[五条真路径](axispair/join.md)、[双极点](harmonic/nativepair.md) | [实偶源的两侧比较](harmonic/nativeside.md)、[反射消去余项](harmonic/nativemirror.md)给[真三荷取等](harmonic/nativejoin.md)，进而有[任意多处分离词](axispair/fullword.md)及整面预测。原图，全部有限分量，三荷二点以 $k_s$ 归一 |
+| C294 | C205、假设余图上已知 C293 的至多两处高荷的纯平面分离点版本 | [当前图三色磁槽](harmonic/nativeseed.md)从点表恢复，无需在接触处积分三荷。假设的余图输入仍需证明 |
 
 ## 极点尺度与双层压力
 
