@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+全分量原表的单向输运已由[零场的多臂界](work/manyaxis/star.md)归到近乎不受任何四轴重采改变的单调事件。这样的事件也可以从[无色圈](work/manyaxis/loop.md)读出，并能一次[忘掉许多细柱](work/manyaxis/strip.md)。五分量以上尚缺足够的重采混合。
+
 在四分量互补平面减键后若仍无序，[任意弱外端](work/enhancement/port.md)对未动盒的两座正比例内窗同时给出行比较。由此在整个正减键区间，[真实二点](work/enhancement/ridge.md)有严格好于二次幂的下界。未推到原始各向同性发散点。
 
 有序区的一处重接给[带原点通场腿的严格正响应](work/relink/tag.md)。不加该腿的响应与它的比值趋于刚度的导数，尚缺带腿到原差的符号传递。[跳率恒等式](work/relink/clock.md)与[非负鞅](work/relink/score.md)把代价放在实际减时路径上。[给定别处重叠后的反例](work/relink/fold.md)排除了另一种逐条件正性。
