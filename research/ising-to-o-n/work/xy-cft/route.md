@@ -171,7 +171,7 @@ $$
 $$
 矩阵包含所有实对称三次态，速度只沿磁层和非磁三次正底层。即使两端都有非磁荷，也能在[一个完整谱窗](extended/endpoint.md)中同时取得两处零端。按绝对速度取样，极限方向只能在[三点零锥](occupation/physical.md)上。
 
-用[真角上逼近非磁荷的投影](witness/pair.md)，两枚同轨道正底场夹住的磁测试可在真空中同时趋零。[混合积分模掉所有磁三次反项后仍单射](witness/injective.md)，由此有限个[实际磁矩和混合商](extended/coordinate.md)给出全部可达速度的坐标。可达秩一时，即使整张矩阵秩可变，[固定直线的两端估计](occupation/sign.md)也使整段长度有界。若唯一方向非磁，混合坐标在同一磁秩片两端同为零。若唯一方向是磁方向，只留下[解析不动弧](analytic/selection.md)。完整判据见 [X1060](witness/choice.md)。
+用[真角上逼近非磁荷的投影](witness/pair.md)，两枚同轨道正底场夹住的磁测试可在真空中同时趋零。[混合积分模掉所有磁三次反项后仍单射](witness/injective.md)，由此有限个[实际磁矩和混合商](extended/coordinate.md)给出全部可达速度的坐标。可达秩一时，即使整张矩阵秩可变，[固定直线的两端估计](occupation/sign.md)也使整段长度有界。若唯一方向非磁，混合坐标在同一磁秩片两端同为零。若唯一方向是磁方向，只留下[解析不动弧](analytic/selection.md)。在[可达二维的长度估计](occupation/plane.md)中，对整张矩阵的环境维数作归纳，只须可达平面上限制的三次式不为立方。完整判据见 [X1060](witness/choice.md) 和 [X1077](occupation/active.md)。
 
 [强源整圈](equator/loop.md)把不动场上的内在角势认同于球面常数项的相反数。[有限长度的极限段](equator/ascent.md)上角势不减，两端同势不动则中间也不动。[双向复返路径](passage/complete.md)及[共同平均的检验](analytic/current.md)约束了秩一解析弧的反复移动。尚缺排除这种移动及多重可达方向上的抵消。
 
