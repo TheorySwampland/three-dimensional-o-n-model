@@ -289,6 +289,8 @@
 | I129 | [给定外部横簇后抽去纵色进出段](work/insertion/excursion.md) | I118、I111、XY 磁场定标、臂事件与配对重抽 | 临界自由 XY，非零全格距磁极限，窗口和保护尺度满足 $L\ge C_1D$、$W_L\le\epsilon a_D$、$U_L D^3b_D\le\epsilon$。内区仅在投影覆盖连续 $D$ 层的集合 $S$ 减弱振幅。给定外部横振幅与外部 FK 边，不给符号，则任一外根簇在窗内 $0\le f_i\le D^{-3}$ 的振幅加权质量条件均值，至多为命中 $S$ 或其外邻点的局部概率乘 $C a_D H_{C_3D}\log(2+D)$。无需全尺度柱界 |
 | I130 | [盘上全部涂抹绕数](work/bound/disk.md)与[单窗的切换及远尾常数](work/bound/area.md) | I43、I92–I93、I109、I119、I105、I46、I94 | 自由 XY，标准柱界，$Rm_{\rm ax}\to\mu>0$，先取真空流极限再送 $L$。光滑收缩到平面、盘附近为正投影。速度 $L$ 的绕数分布好率为 $w=u\,dy+h\,\nu$ 下 $\mu\lvert D\tilde u\rvert+\lVert h\rVert_{L^2(\nu)}^2/(2a_2)$ 的最小值，$u$ 整数值且延零。$n\to\infty,n=o(L^2)$ 的速度 $nL$ 只余实值变差项。单窗长度尾率为 $\mu x/d-\mu^2q/(2d^2)+O(1/x)$，$d$ 为面积周长比上确界，$q$ 为 Maxwell 方差 |
 | I131 | [单个径向窗的无限次整数切换](work/bound/ring.md) | I130、I93、I109 | 同 I130。正且严格递减至零的径向窗，盘内积分 $A(r)$ 满足 $A(r)/r$ 有唯一内最大点 $r_0$、$A''(r_0)<0$。先取每个固定门槛的长度尾率，再送门槛。足够远处每对相邻整数绕行分支恰切换一次，$x_j=\alpha q+(j+1/2)A(r_0)+O(j^{-1})$，导数向下跳跃为 $\kappa A(r_0)/j+O(j^{-2})$ |
+| I132 | [法管中的长度标定](work/bound/normal.md)、[稳定的空间闭线整数分支](work/bound/filament.md)及[多条优选闭线的切换](work/bound/resonance.md) | I93、I109、I105 | 同 I130 的无序真空。中心线有恰两个非退化高度临界点，切向饱和的一形式在离线处有二次缺额，允许细管内充分小 $C^3$ 扰动和管外固定余量。充分远尾率有相邻整数分支逐次切换。有限条互离取同一饱和值的线，$z=x-\alpha q$，尾率减 $\alpha x-\alpha^2q/2$ 与 $\operatorname{dist}(z,S)^2/z$ 同阶，$S$ 为各圈读数的非负整数和，充分大相邻值间至少一次导数下跳 |
+| I133 | [任意打结闭线的三倍长度上界](work/bound/excursion.md) | I109、I119、I93、I105、I92、I46、I132 | 同 I130。任意三维整数闭流 $N$ 和平方可积 $B$，含 $N+\operatorname{curl}B$ 的强弱开集在速度 $L$ 的对数下界为 $-3\mu\lVert N\rVert_{\rm TV}-\lVert B\rVert_2^2/(2a_2)$。中间速度 $nL$ 对任一守恒有限实向量测度 $T$ 有 $-3\mu\lVert T\rVert_{\rm TV}$ 下界，未将三倍减为一倍 |
 
 ## A 稀疏选列
 
