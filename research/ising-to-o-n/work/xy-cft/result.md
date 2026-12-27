@@ -1754,3 +1754,16 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X896 | **[三次单态的平面响应](operator/jet.md)及[单实色平面同核](operator/axisplane.md)** 的零空间与三维双色点矩相同 | X871、X870、X715、X837 | 后者的内部对称只需带号置换。仍需从实际差商取得这类初级响应 |
 | X897 | [球面磁窗的一侧热界](hitting/pulse.md)给[严格正窗的球柱谱隙](hitting/tilt.md)及[两份强场基态重叠](hitting/overlap.md) | X812、X610–614、[正场壳](screening/wall.md) | $D-tX(g)$ 的两扇区能隙均与 $t^{1/(3-\Delta)}$ 可比，强度至少为一 |
 | X898 | [空环两边的逆密度尾](operator/radialtail.md)在联合律相对边缘积的密度低于 $e^{-u}$ 时给乘积概率 $\le C\exp(-c(t\wedge1)^{4/5}u^{2/5})$ | X888、X837、[径向热迹](copy/purity.md) | $t$ 为对数空宽。需有真实空环或能把部分固定叶与候选合组，未得负幂可积 |
+
+## 真实角梯度、短距词和磁门的局部变化
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X899 | [短距磁词](copy/collision.md)、[实半径插值](copy/interpolate.md)和[微小整轨的正隙词](copy/travel.md)给固定平滑滤谱量 $h^{1-o(1)}$ 量级的端差 | X867、X860、X730 | $h$ 是微小整轨的有限迹长度，两端均有不动极限。显式交织资料仍用相应带稳定 |
+| X900 | [指数加权域](pairsector/exponential.md)、[双份局部交换](pairsector/swap.md)和[分数幂容差](pairsector/fractional.md)配[低带全荷读出](pairsector/band.md)将[分裂真空判据](pairsector/gate.md)放宽至 $\exp(C E^\alpha)$，$\alpha<2/3$ | X866、X803、X697 | 两磁腿的条件增长上盖仍未证 |
+| X901 | [小本征值的条件信息差](cofinal/surprise.md)与[纯辅助前缀熵](cofinal/circuit.md)给[逐对场的磁门模量](cofinal/duet.md)，有界费用的熵在差商范数中相对紧 | X868、X862 | 角势模量须磁网完备，且尚缺近优门费的增长率 |
+| X902 | [单槽变化](selection/channel.md)和[只在对易子检验](selection/lift.md)消去近优仪器的局部变分。[变宽切缝](membrane/pinch.md)改进[低带信息界](selection/energy.md)为 $C(w^{-2}+(1+L)^3)$ | X873–874、X829 | 负阶强极限可取任意 $s>3/2$，单槽变化仍计向量图阶费用 |
+| X903 | [实际磁门展开](cofinal/series.md)、[圆柱中间频率收益](cofinal/radial.md)及[全有序延拓](cofinal/ordered.md)将[割线分成共同初态与逐门局部变分](cofinal/retarded.md) | X899、X902、X868、X860 | 共同磁维数、所列实际割线界及 $\lambda_A=0$。固定仪器和正边缘余量 |
+| X904 | [切点两翼的变宽](membrane/sector.md)、[径向及时间负阶等价](membrane/sobolev.md)给短弧梯度范数 $O(h(1+\log(1/h))^{1-m/3})$。[实际前缀](membrane/prefix.md)可令双重误差绝对可和 | X902、X874、X864 | $m>6$。固定仪器端的精度须依角长选取。仍未计入门费 |
+| X905 | [外部标量扣除](secant/residue.md)、[时空尾](membrane/spacelike.md)和[共同核](membrane/common.md)下的**[整圈真实梯度](secant/graph.md)** 在普通 $d\ge3$ 标量的全部共形子空间上消失。[圆柱初始项](secant/cylinderpulse.md)据此消去 | X904、X875、X903 | 先按光滑共同初态。未将仪器余量、近优费用和变化的共同核同时配平 |
+| X906 | [跨边短帽](selection/patch.md)与远处的条件信息为 $O(a^{4/3})$，[局部改动](selection/spike.md)的标量响应有 $7/6-\epsilon$ 次界 | X902、X832 | 前者为宽高 $O(a)$ 的直边或圆弧小帽，后者还用凸片夹逼 |
