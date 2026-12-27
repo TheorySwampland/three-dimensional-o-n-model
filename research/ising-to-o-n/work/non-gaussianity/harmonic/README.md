@@ -106,3 +106,14 @@
 | [整列三荷对二荷](nativegrid.md)、[双三荷的磁矩](nativeboth.md) | 一臂终点壳、多行线性回拉、[实稳定磁阶](../forecast/weight.md) | 三四分量有效图，两端各自的余行之外只多一根互配。若余行趋同于普通行，则这根互配至少为普通核 |
 | [同侧的全色式](nativeside.md)、[异色三荷的反射矩阵](nativemirror.md) | [单三荷投影](../axispair/projection.md)、[真实混色上界](../axispair/exterior.md)、[反号线性回拉](../blocktilt/invert.md) | 全部分量原图在三臂同形纪录上，反射 Cauchy 消去横向磁源二次项 |
 | [原图的分离式与常数](nativejoin.md) | 异色三荷的反射矩阵、[解析平移](../axispair/wedge.md)、[五条真路径](../axispair/join.md) | 加[共用内档](../rise/range.md)后，$a=1/\sqrt6$，定标真实三荷二点等于 $G^3$。由[分离词](../axispair/fullword.md)可取任意多枚真三荷。未要求未定标的三荷二点与磁二点三次幂同阶 |
+
+## 真三荷的内档及弱端改价
+
+以下传至当前图时用三四分量的有效空带、W 及严格向外幂。[分离平面输入 H](nativeseed.md#所需的平面输入)和带权矩为另外列明的条件。两种报告都按实际三荷单位 $\sqrt{k_s/6}$，不要求三荷达到二荷比平方的上界。
+
+| 结果 | 直接输入 | 推论 |
+|---|---|---|
+| [分离辅助点](nativeseed.md)、[弱端改价](nativeweak.md) | H、[多处删腿](../fock/palette.md)、[多行回拉](linearpull.md) | 无弱端的至多两处高次平面表给全三色磁槽。弱端只在接入三荷时更改一条边的价格 |
+| [按次序抵消](nativeclock.md) | 弱端改价、[两臂场比较](../fock/prong.md)、带权矩 M | 空间响应与普通占时的加权二阶差趋零，改价依格胞测度消失 |
+| [带权停法](nativestop.md) | 按次序抵消、[小壳钟](../fock/clockmap.md)、[换两臂](../fock/quench.md)、两桥弦 S 一致可积 | 任意真实停法有[一访绝对连续性](../frame/column.md#尚未消去的量)，只需在与终窗有高度间隙的区域取得 M、S |
+| [内档的常数腿](innerprice.md)、[四分量的整层上界](innerband.md) | [磁纪录转换](../newton/minor.md#跨距)、[共用内档](../rise/range.md)、[一列带的两槽](../rise/debt.md) | 对任意内半径都保留每处真实三荷价格 $\sqrt{k_s}(s/d)^{\sigma/2}$。辅助窗移至更短的磁纪录，只要求本地一、二荷正底 |
