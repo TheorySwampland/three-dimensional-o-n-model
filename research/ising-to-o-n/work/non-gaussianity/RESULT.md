@@ -145,6 +145,9 @@
 | B99 | B95、[独立桥交叠](symmetric/shell.md) | [实际激活](duplicate/star.md)、[直线段](duplicate/corridor.md)及[分管手术](duplicate/bundle.md)在四分量可积纪录上给直到对数长度的同时激活交叠。W 要求大量线段能被同一次换份移走。[盒外判据](duplicate/outside.md)与[自选分隔集](duplicate/separator.md)控制交点周围删除后两块同时断开的质量 |
 | B100 | B85、B86、[无色染色](coloring/limit.md) | [四分量的真实二次势](fock/pressure.md)在宽纪录给中心化单圈二次和去对角、无色圈换权及扣去二次项的配分极限，不用 W |
 | B101 | B94、B98 | [分层精度](harmonic/intensity.md)将匹配 Rényi 积分上界的指数增量放到 $c/T$。[高精度条件矩](harmonic/high.md)允许随实际停止精度计费，未给任意增长速度的收敛 |
+| B102 | B89、[相向测试](flux/facing.md) | [两侧之间的一枚二荷](flux/bridge.md)允许两侧任意指数倒数和小于一。一枚中间点在真面预测上的乘法因此可反复使用 |
+| B103 | B97、B100 的圈分格、[正间隙](../continuity/prediction.md) | [按距离分档](blocktilt/shell.md)在所有固定分量、$3/2<\rho<7/4$ 下给无色圈二次和的中心化近对方差界，不用 W |
+| B104 | B97、B100、[两平面染色](traceaxis/color.md) | [两份圈表的差](blocktilt/fair.md)在四分量宽纪录给中心化二次和的全部固定矩及近对消去，可在固定批同窗磁桥后使用 |
 
 ## 桥、圈和磁链
 
@@ -272,6 +275,14 @@
 | C120 | B93、B98、C116 | [多层矩阵](harmonic/matrix.md)、[重叠白噪声](harmonic/white.md)与[三阶正则行列式](harmonic/det.md)允许平方迹发散。[平滑增边](harmonic/envelope.md)给严格低于磁极点的整个区间 |
 | C121 | C115、B93、[普通区间增长](continuation/scales/interval.md) | [扣除两对](blocktilt/cancel.md)和[同时扣二点](blocktilt/dimer.md)在无纯接触子列的 W 下给全部固定有限分量、各固定阶真实二荷的标量及反射级数去对角 |
 | C122 | B100、C3、[多桥时间](nullcone/full.md) | [三阶](fock/cubic.md)与[四阶](fock/quartic.md)在四分量 W 下使真实正负对称二次势对磁矩的这两阶响应取高斯值 |
+| C123 | B94、B98、B102、C109 至 C112 | [四个象限](flux/quadrant.md)、[同侧报告](flux/wing.md)和[夹在真面与报告之间](flux/across.md)给 W 下任意固定有限分量的真面和磁报告联合预测，可保留一枚二荷的余项 |
+| C124 | C121、C3 | [一般混合系数](blocktilt/joint.md)在区间增长条件下允许全分量扣二点后仍带固定批磁腿 |
+| C125 | B104、C115、C3 | [随机分格](blocktilt/partition.md)及[两份独立符号](blocktilt/product.md)在四分量去掉 C124 的区间增长假设，真实小剂量两平面势下磁矩恰为预解式高斯值。[变方向](blocktilt/ordered.md)允许二阶对称无迹阵张量积单位阵，另有全矩阵势逐项式 |
+| C126 | B100、B104、C115、C125、B102 | [真面解析逼近](frame/analytic.md)给四分量真实小剂量的真面归一似然及各阶系数的平方一致可积，还有势下中心二次和的高矩 |
+| C127 | B100、C3、[零势追加](saturation/loop/carry.md) | [分离平面荷表](fock/carry.md)给三、四分量宽纪录上普通桥后的追加式，四分量另给二次和中心差。[真实势下界](fock/lower.md)先给 C125 的非负窗单向式 |
+| C128 | C125、C127、[单色长边](unmarked/extra/join.md) | 四分量下[带势再加一条桥](blocktilt/return.md)、[固定批占用](blocktilt/path.md)及[撤势的追加式](blocktilt/martingale.md)允许保留旧桥全部格步，分开真实余图配分比、重整系数和单圈四访 |
+| C129 | B97、[分离永久式](frequency/permanent.md) | [分格抽取不同圈](forecast/batch.md)在 W 下给宽纪录上全部分量无色圈的 $\sum_\gamma\min(\ell_\gamma^4,\ell_\gamma)$ 具有小正指数矩 |
+| C130 | [有序指数](flux/README.md)、[振幅报告](symmetric/projection.md) | [创新导数](flux/innovation.md)在三四分量 W 和可积纪录下要求真实振幅协方差的有序指数以二阶矩放大 |
 
 ## 极点尺度与双层压力
 
@@ -385,6 +396,8 @@
 | D104 | D103、[双臂矩](overlap/limb.md) | [双臂末图的真实三点](overlap/circuit.md)在四分量起恢复原图三点。三分量还有与第三次占时共同的误差 |
 | D105 | D98、D99、D103、D104 | [分臂系数](overlap/fiber.md)、[末图同窗新桥](overlap/shadow.md)和[真实终端](overlap/terminaltriple.md)保留三位置修正。在[四分量](overlap/passivepair.md)可逐格消去，[一般分量](overlap/marginal.md)可平均任一处再消去 |
 | D106 | C3、C110，另有 D105 的带双弱腿情形 | [反对称靠拢](overlap/antisymmetric.md)给余核的一处检验。无双弱腿时，全部分量只须将一枚磁腿靠拢同侧真二荷并控制一个混合矩 |
+| D107 | C110、C114 | [双根触面](forecast/pair.md)给全分量整核饱和时一次量与两圈质量间的行列式限制。加强到全空间压缩尚要在近场下给两圈上界 |
+| D108 | D100、C126、[条件卫星](blocktilt/satellite.md)、[两正两负](duplicate/square.md) | [反号倾斜的局部判别式](frame/compress.md)在四分量宽纪录、整核饱和时给三点的融合值 $H(x,y,z)/G(x-y)\to16\alpha^3 G(x-z)^2$，是两份 Wick 值 |
 
 ## 尚缺的蕴含
 
