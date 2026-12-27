@@ -63,3 +63,4 @@
 * [一枚自由端与三个磁势](capacity.md#结论)在三四分量中用[两块振幅](../frame/product.md)和[横向报告](four.md)，给出 $S(f,g;h,k)\lesssim\|Gf\|_\infty\|Gg\|_\infty\|Gh\|_\infty\int k$。最后一枚测试在报告中保持独立，允许任意窄。
 * [正漂移的任意形状窗](spread.md#结论)将[三份磁势](capacity.md)与[回归增长](drift.md)相接。在三四分量的正漂移分量，$|S(f,g;h,k)|\lesssim\|f\|_p\|g\|_p\|h\|_p\|k\|_1$，其中 $p=3/(\beta+c)$，$c>0$ 可显式选取。$\beta<3/2$ 时两种配对的奇异值都严于磁谱幂。
 * [格点上的任意末点](site.md#结论)把[三份磁势](capacity.md)、[真实报告幂界](../harmonic/power.md)和[分离插值](spaced.md)合用。三四分量在格距极限以前只需将三个势的费用改为 $\max(\|K|u|\|_\infty,\eta^\epsilon\|u\|_\infty)$，最后一根腿可以直接取任意单点。
+* [格点球质量上界](thin.md#结论)允许四根格窗满足 $\int_{B_r}|u|\lesssim r^\sigma$，$\sigma>3\rho/2$，无额外高度门槛。对全部 $N\ge3$，改变[粗糙标记](../harmonic/rough.md)的自由点测度，在亏损首次达到固定大倍数时应用[一次真报告](signal.md)，得 $|S_R|\lesssim\eta^4$。
