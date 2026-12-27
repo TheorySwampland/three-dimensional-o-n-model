@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+在同一假想无序带下，[真实活动小接线](work/passage/wire.md)从半径 $s$ 到 $R$ 的曲率至多 $C(s/R)^{1/2+\epsilon}$，可传回原温并带任意被动正场。处理多处硬端先要[给定厚层投影后切断被动角](work/passage/belt.md)。在原温仅有发散时，[整壳串联](work/passage/chain.md)已经给出环带曲率的一致正下界。
+
 在三、四分量[假想的无序带](work/passage/scale.md)内，[按横向行上盖反复删点](work/rowfield/weight.md)已给出所需的一次和。带内几乎每个减量上真实齐次小场满足 $h m s^3\asymp1$，冻结角图的环带和标准柱曲率有界。对每个更小减量直到原温，**真实**活动硬端的环带曲率有界。带内好参数的真实全同向一臂还与零场二点平方根同阶。前提含 $\beta\in\mathcal D_N$ 及某个正减量上仍无序，尚未排除此带。
 
 高分量四轴重采方面，[秩至多四](work/manyaxis/gram.md)或[弱底图加任意强度非负秩一项](work/manyaxis/background.md)均给出全函数一致谱隙。按真实五分量做逐层均场极限时，[全部确定矩阵](work/manyaxis/matrix.md)的二阶判据都有余量，不能由确定矩阵直接推断按可见列改变的 Hessian。
