@@ -48,5 +48,8 @@
 | [A42 根标签](tag.md) | [奇流上界](../density/crossing.md)、[真实开迹](../risk/jointarms.md) | 逐振幅只列实际经过的根，未选组从每项全部撤去。按访问比例的对数平均插标签，不受根度数影响 |
 | [A43 指定回路的另一色](mixed.md) | A41–42、[单色切口](../clock/double.md)、[去端交比](../density/bare.md)、[环带树](../density/forest.md) | 一圈标签配对与各内根另一色交比同时过阈值时，保留回路和最小树的两份空间幂 |
 | [A44 随机稀疏组](packing.md) | A42–43、[有限远端](../density/anchor.md) | 各尺度任意选取、允许看过样本，另一色坏格中有充分大互距及 Assouad 计数的一批可同时在本色各自同号，真实损失按严格幂下降。尚缺整套覆盖 |
+| [A45 单调重采](update.md) | [无号端](../density/anchor.md)、[格条件](../stress/label.md)、[带外振幅](../entropy/tube.md) | 全正参考上改变内盒振幅，使一色对远方接线关联低于一且该色振幅只减。可试算全部历史，只按保留的有限方案计费 |
+| [A46 两色区间](interval.md) | [点对比值](../twoleg/link.md)、[去端交比](../density/bare.md)、[有限外端](../density/anchor.md) | 每色构造一份上半连续区间，距离受比值控制，区间宽不能同时非零。单色正宽集合有另一色总交比下降的覆盖 |
+| [A47 线上的阈值](seamline.md) | A46、[强伙伴的面积界](../pulserow/image.md)、[带外振幅](../entropy/tube.md) | 可取阈值使同时取不到严格号的点组成零维紧集，每一点有一色区间为单点且无远处强伙伴。未证此集可去掉 |
 
 [各向条带率](../comparison/tilted.md)和[盘上的两根直臂](../cofinal/conditional.md#两根直臂直到相切点)给出的同列比较已足够使用 A28。由[平静列和轨道的两头](../screening/gap.md#平静列和轨道的两头)，每个平静极限及任一聚点的伸缩轨道两端的聚点均满足 A28 的取等条件。与[物理射线](../surplus/ray.md)合用，可走[轴应力迹](../pairsector/flat.md)得到整个平静集上的共形性，另可由 A29–32 读出真实局部速度。

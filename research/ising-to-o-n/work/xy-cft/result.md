@@ -1718,3 +1718,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X875 | [欧氏远端](cofinal/far.md)、[单片时间带](membrane/right.md)、[短角平均](membrane/temporal.md)与[共同实时间 Cauchy 平均](selection/poisson.md)将整圈消去传至全欧氏半空间积分 | X873–874、X862、X864 | $d\ge3$，有界径向权，Cauchy 核先定正宽。两场差商仍须处理时间生成元变化 |
 | X876 | [远近探针商](hitting/quotient.md)和[单面推进](hitting/slide.md)给[晚期段值域的极小集判据](hitting/range.md)与[几乎处处步长的区间判据](hitting/interval.md) | X842、X610–614 | 一份原格静态正场，后者的极限集或上盒维数零，或含区间 |
 | X877 | **[完全指定的正场布置](hitting/countable.md)** 下，一列轴向相邻磁化比的聚点集或可数且只在一聚集，或在一的两侧任意邻域内含区间。前者等价于 W | X876、X841、X842 | 允许 $z_n=n^{20}e_1$ 与 $H_x\le C(1+\vert x\vert)^{-2}$。尚未排除后者 |
+
+## 单远盒与完整物理空间的判据
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X878 | [单调重采](armmotion/update.md)配[两色区间](armmotion/interval.md)、[联合像面积](pulserow/image.md)和[线阈值](armmotion/seamline.md)，另有[细分树剪枝](density/prune.md) | X844–848、X775 | 阈值遗留零维紧集，每一点至少一色无远处强伙伴 |
+| X879 | [空间无界带](twoleg/strip.md)与[单边无界镜面的绕行](pulserow/detour.md)给一侧删弱的稀有事件比较。[自由参考的二阶密度](density/mirror.md)、[局部一阶试验](density/reset.md)允许量子读数 | X848、X757、X693 | 原格无需 W。正侧读数可联合任意大固定镜面，未控制整面尾的相对影响 |
+| X880 | **[只需一只远盒](twoleg/space.md)** 的跨面检验即推出所有磁聚点的完整物理空间等于磁空间。另可将[偏心六片移入正角](mask/quadrant.md) | X879、X775、X781 | 条件。负侧改用截短镜面核时，固定截断下绝对小量不足以保留原图的零极限 |
+| X881 | [球面赤道的共同二值记录](twoleg/belt.md)与[单极帽消去](mask/cap.md)给额外物理荷的必要条件 | X839、X499、X697 | 不动场。尚未同时删去两个极帽 |
+| X882 | [消去尺度步的慢分量](surplus/drain.md)给[有限磁迹预测镜像盒](surplus/bank.md)，仅用对数多个平面线性窗的三角多项式，所有固定阶余量至多 $C_{\lambda,p}M^\lambda(b_D/b_s)^2$ | X837、X624、X412 | 观测模去空间法反射，各中间尺度需可用有限表。沿任一聚点有足够小的区间满足 |
