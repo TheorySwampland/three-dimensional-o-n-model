@@ -31,3 +31,4 @@
 
 * [两外腿同一零方向](../blocktilt/diamond.md)、[同号微分](../../continuity/cone-source.md)、[合格图上的分离角词](../frame/chamber.md) → [弱桥两枚时间之间的末图二点 (1)–(4)](chord.md#有限图比较)。按 $b_s^2/g_s$ 支付分离点对，不从弱端的自配方差收费。
 * [末图的两档界](../frame/fresh.md)、[共表染色](../traceaxis/color.md)、[两横对比较](../overlap/weighted.md) → [余桥交给补块的终窗能量 (2)](occupation.md#将整条主桥交给补块)。在报告后把全部余量加回补块仍有小能量。[两枚条件终点](occupation.md#改用条件终点的一个充分条件)的尺度界可充分排除末段奇异，尚缺此界。
+* [末图的两档界](../frame/fresh.md)、[双角比较](../duplicate/angle.md)、[平面荷与补块](../saturation/weak/passive.md) → [末图任意有界方差探针 (1)](dual.md#末图任意有界方差窗)与[第一刀提前结束 (4)](dual.md#只含真实核的三次式)。核改为物理二点，三次式不再涉及停法。
