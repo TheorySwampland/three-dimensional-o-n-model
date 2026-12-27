@@ -4,7 +4,14 @@
 
 直接入口为[共形不动场与长窗](comparison/fixed.md)、[全尺度增长](result.md#全尺度增长与原格正场压强)及[逐聚点的应力](result.md#任一磁聚点的应力接触与迹)。唯一性现有三处可接续。
 
-**[局部选择定理](comparison/choose.md)** 已去掉独立的割线假设。若 W 失败，必有一份不动场的 Cantor 集，逐点至少有一项成立。第一，有[最低能量恰为三的非磁物理荷](extended/bottom.md)。第二，内部及立方不变的磁维三层至少二维。若第一项不成立，[恰二维时](mobility/metric.md)三点张量的[二元三次式](mobility/choice.md)还须有重因子。第三，该层一维且自三点和四点球孔有限部分同时为零。所以例外至多可数就能推出 W。例外集的大小尚未确定。
+**[局部选择定理](mobility/cube.md)** 已去掉独立的割线假设。若 W 失败，必有一份不动场的 Cantor 集。对其中每个场，记 $r$ 为磁空间内同时具有内部和立方对称性的维三层重数，至少发生以下一项。
+
+* 有[底能恰为三的非磁物理荷](extended/bottom.md)。
+* $r\ge3$。
+* $r=2$，三点张量给出的二元三次式为实线性式的立方，含零式。
+* $r=1$，自三点与[四点球孔有限部分](copy/subtraction.md#四点数)同时为零。
+
+因此这些例外至多可数便足以推出 W。尚未确定例外集的大小。二维结论利用[两球心的相反伸缩](mobility/metric.md)和[允许速度转向的全段长度上界](mobility/double.md)。
 
 固定零场自由态的磁化率端点 $\beta_\chi$。相图研究有[它与体磁化阈值相等的候选证明](../../../phase-diagram/work/scalar/threshold.md)，此处不以该等式为输入。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**已得到非高斯共形子列和 W $\Rightarrow$ C 的推导。尚未证明全格距唯一性。**
 
@@ -12,7 +19,7 @@
 
 | 方向 | 已有推导 | 决定下一步的缺口 |
 |---|---|---|
-| 实际格距的选择 | [连续角势](secant/continuity.md)可由[三个固定回路](secant/readout.md)一致逼近。[两类局部排除](selection/level.md#轴迹判据后的简化)足以给 W | 在上述三类例外内排除固定势的连通片、势值弧以及同一水平的反复通过 |
+| 实际格距的选择 | [连续角势](secant/continuity.md)可由[三个固定回路](secant/readout.md)一致逼近。[两类局部排除](selection/level.md#轴迹判据后的简化)足以给 W | 在上述四类例外内排除固定势的连通片、势值弧以及同一水平的反复通过 |
 | 实际速度 | [真实无迹应力的散度](copy/peak.md)给[有限维方程](copy/history.md)。在一维情形，[同段磁坐标](comparison/variation.md)控制总变差，[原格四点变分](copy/correct.md)控制端差 | 处理多维速度的方向变化、退化零点，以及完整物理空间中的额外荷 |
 | 局部尺度步 | [实际一步势差](comparison/step.md)和[共形 Casimir 递推](modulus/angularshift.md)将双向缓增的实际方向压成仿射族，斜率来自[一个维三投影](modulus/driftindex.md) | 排除归一差集中在大盒稀有事件，消去线性漂移，识别常项并接[有限阶判据](relative/barrier.md) |
 | 不动场的可辨认性 | [首根有限表](comparison/centroid.md)能辨认全部磁维三方向。[微小整轨](pairball/peak.md)上按应力迹归一不损失物理范数，可由[固定正窗](screening/dyadic.md)读出磁投影 | 排除迹方向全落在额外物理荷的三次层。排除[单远盒删键后出现的稀有质量](twoleg/space.md)已足够，现有[面对角半侧比较](comparison/tube.md) |
