@@ -1862,3 +1862,15 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X959 | [正柱的端室](mask/ledge.md)经[横向压退](mask/piston.md)后，异常只区分下端面的自由与正场。[加长横裂](mask/crack.md)使严格内切口即能激活读数，可移到另一侧的任意开矩形 | X958、X938–939 | 只对矩形内上确界。两侧边界一自由一正，尚未建立镜像比较 |
 | X960 | [固定比例的单盖预测](armmotion/adjacent.md)及[两盖相位差](surplus/clash.md)可在[薄长方壳](surplus/spreadcap.md)上对半径 $r\le c\sqrt u$ 保留平方误差 $Ce^{-c/u}$ | X935–936、X510、X693 | 真律下判同相，两孔量子插入后多一枚特征标值 |
 | X961 | [外孔插入穿盖](armmotion/travel.md)、[单盖只留固定方环](surplus/outercap.md)和[外端再移到固定高度](armmotion/exterior.md)使带荷相位误差在盖外距离 $s$ 时至多 $C\exp(-c\min(s,1/s)/u)$ | X960、X936、X693 | 一份中央插入静止，须非负核或小支撑。尚未消去其相位 |
+
+## 最低荷的环熵与三次底荷的定位
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X962 | [保留指定单色的荷制备](oddgain/margin.md)覆盖所有物理荷。[真角环均值](oddgain/identify.md)辨认到共轭，增添局部相位后辨认每个荷 | X895、X916–917 | 不动场，正底态在整面单色上有常数密度上界 |
+| X963 | [有限词](clock/word.md)、[完整环的相对熵率](clock/rate.md)与[最低荷的两侧分类](oddgain/classify.md)给 $h_C=h_A=d$ 及 $q(S_\chi)=u^{d+o(1)}$。[环收缩](oddgain/contraction.md)不随词长损失 | X962、X917 | 最低非平凡荷。两侧后验质量之和为 $1-O(u^\delta)$ 的概率趋一，单侧只得 $u^{o(1)}$ |
+| X964 | [三道单色环](clock/three.md)将真图中近乎相同的内外判号传到两孔量子插入后的同层两侧 | X935、X895、[两张切口](clock/shell.md) | 固定单色接线费用阈值内，尚未证明插入后这些费用紧 |
+| X965 | [入口链的半径估计](pairball/decoder.md)和[子球的相位](pairball/phase.md)经[随机分割](pairball/regular.md)得到[两角权重合](pairball/overlap.md)的限制。[复次数读数](pulse/mode.md)给固定低频的近似协变式 | X920–921 | 三次底荷的调和分支。二阶小量未给各角权上的一致小量 |
+| X966 | [同一角的位置后验](pulse/counterpart.md)配[平面预解式](fixed/green.md)、[深度比](fixed/depth.md)和[两外点路径](fixed/bridge.md)使[定位分支](fixed/endpoint.md)在各指定时刻相同。[平面正热与平移](pulse/translator.md)的端点混合算子范数等于全变差 | X965、X918 | 调和输入的时间平均，端点为一阶和上确界。全部实频率有近似本征向量 |
+| X967 | [最终物理单位的驻定选择](fixed/station.md)分出端值全零和全无穷两支。[有限带消项](pulse/subunit.md)及[真壁倒振幅](pulse/walltime.md)在零支给低于一次的全部正矩 | X918–921 | 只重选最外层。在驻定律下，非零调和投影须正底矩无穷。有限时间退出仍未消去 |
+| X968 | [正底点后验的小球集中代价](pairball/concentration.md)及[非负原格读数的径向正锥](pairball/shell.md) | X921、X916、[真壁展开](pairball/radial.md) | 前者未排除重尾，后者须有自由壁预测一阶上界 |
