@@ -2,22 +2,27 @@
 
 [证明路线](route.md)分开说明全格距选择和给定唯一性后的共形证明。[结果与依赖清单](result.md)按上游结论、推导入口和外加条件排列。
 
-直接入口为[共形不动场与长窗](comparison/fixed.md)、[全尺度增长](result.md#全尺度增长与原格正场压强)及[逐聚点的应力](result.md#任一磁聚点的应力接触与迹)。目前最短的选择路线见[可达秩判据](witness/choice.md)和[可达平面的限制](occupation/active.md)。
+**研究推导，待复核。三维临界零场自由 XY 的[全部磁场聚点均为非高斯共形场](equator/global.md)，角势相同。全格距唯一性 W 尚未证明。**
 
-**若全格距唯一性 W 失败，就有一份不动场的 Cantor 集，其中每个场都满足下列两项之一。** $r$ 是内部及立方对称的磁三次层实维数，$h$ 是非磁三次正底态的实对称轨道数。
+固定最近邻模型的磁化率端点 $\beta_\chi$，以一只真实磁窗的方差为一确定单位。$K$ 是所有晚期聚点，$F$ 是其中按归一伸缩不动的场。现有推导给
+$$
+       K=F,\qquad m(P)=-\mathcal F(P)=m_\infty\quad(P\in K),\qquad
+                         \int_{t_0}^\infty H_\nu(t)^2dt<\infty .
+$$
+$t$ 为对数格长，$H_\nu$ 为真实应力散度的[自由壁包络](equator/step.md)，$\nu>0$ 任取。证明用[整圈取值](equator/loop.md)、[原格有号二次增量](equator/step.md)和[峰宽分摊](equator/peak.md)。每份固定互离磁矩的格长导数也平方可积。平方可积仍允许沿同一水平无限缓慢移动。当前局部选择见[可达秩判据](witness/choice.md)和[可达平面的限制](occupation/active.md)。
+
+**若全格距唯一性 W 失败，就有一份同势值的非退化紧连通不动场集，其中每个场都满足下列两项之一。** $r$ 是内部及立方对称的磁三次层实维数，$h$ 是非磁三次正底态的实对称轨道数。
 
 * $r=1,h=0$，实际格长逼近一条[解析不动弧](analytic/selection.md)。沿弧的解析漂移芽为零，磁方向与任意两枚完整对称三次态的三点系数为零。
 * $r+h\ge2$。若 $r+h=2$，三点张量在可达平面上的三次式必须是[实一次式的立方](occupation/active.md)，含零式。这一限制允许任意多个三次激发态。更高维仍有[方向分布限制](occupation/physical.md)。
 
-[完整物理速度](extended/matrix.md)和[混合配对的单射](witness/injective.md)使实际速度的磁及非磁部分可分别用固定有限表检出。即使还有底能低于三的其它物理荷，仅有一条非磁可达线也已排除。[有限绝对长度的极限曲线](equator/ascent.md)上角势不减，等势不动端之间全段不动。跨势值的有序下降只能落入上述第二项。例外集至多可数即足以推出 W，其大小仍未知。
+[完整物理速度](extended/matrix.md)和[混合配对的单射](witness/injective.md)使实际速度的磁及非磁部分可分别用固定有限表检出。即使还有底能低于三的其它物理荷，仅有一条非磁可达线也已排除。[有限绝对长度的极限曲线](equator/ascent.md)上角势不减，等势不动端之间全段不动。跨势值的有序下降已由[全局结论](equator/global.md)排除。例外集至多可数即足以推出 W，其大小仍未知。
 
-固定零场自由态的磁化率端点 $\beta_\chi$。相图研究有[它与体磁化阈值相等的候选证明](../../../phase-diagram/work/scalar/threshold.md)，此处不以该等式为输入。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**已得到非高斯共形子列和 W $\Rightarrow$ C 的推导。尚未证明全格距唯一性。**
-
-[不动场定理](comparison/fixed.md)给出每个归一伸缩不变概率的支集全由共形不动场组成，磁维数严格在 $(1/2,3/4)$ 内。任意长对数时间窗中，原格磁场律离这一紧集有固定正距的时间占比趋于零。[应力迹的轴窗](pairsector/flat.md)还给出整条轨道直臂取等当且仅当该场本身共形不动。长窗占比仍允许例外时刻和不同的共形不动场。
+本路线不依赖[与体磁化阈值相等的候选证明](../../../phase-diagram/work/scalar/threshold.md)。相关入口还有[非高斯重构](../non-gaussianity/README.md#当前结论)、[共形不动场与长窗](comparison/fixed.md)、[全尺度增长](result.md#全尺度增长与原格正场压强)及[逐聚点的应力](result.md#任一磁聚点的应力接触与迹)。磁维数满足 $1/2<\Delta<3/4$。
 
 | 方向 | 已有推导 | 决定下一步的缺口 |
 |---|---|---|
-| 实际格距的选择 | [连续角势](secant/continuity.md)可由[三个固定回路](secant/readout.md)一致逼近。[两类局部排除](selection/level.md#轴迹判据后的简化)足以给 W | 在上述两类例外内排除固定势的连通片、势值弧以及同一水平的反复通过 |
+| 实际格距的选择 | [连续角势](secant/continuity.md)可由[三个固定回路](secant/readout.md)一致逼近。[两类局部排除](selection/level.md#轴迹判据后的简化)足以给 W | 在上述两类例外中排除同一势值的非退化紧连通片 |
 | 实际速度 | [真实无迹应力的散度](copy/peak.md)给[有限维方程](copy/history.md)。在一维情形，[同段磁坐标](comparison/variation.md)控制总变差，[原格四点变分](copy/correct.md)控制端差 | 排除沿[同势解析弧的复返](passage/complete.md)及[多重速度的抵消](occupation/physical.md) |
 | 局部尺度步 | [实际一步势差](comparison/step.md)和[共形 Casimir 递推](modulus/angularshift.md)将双向缓增的实际方向压成仿射族，斜率来自[一个维三投影](modulus/driftindex.md) | 排除归一差集中在大盒稀有事件，消去线性漂移，识别常项并接[有限阶判据](relative/barrier.md) |
 | 不动场的可辨认性 | [首根有限表](comparison/centroid.md)能辨认全部磁维三方向。[微小整轨](pairball/peak.md)上按应力迹归一不损失物理范数，可由[固定正窗](screening/dyadic.md)读出磁投影 | 排除迹方向全落在额外物理荷的三次层。排除[单远盒删键后出现的稀有质量](twoleg/space.md)已足够，现有[面对角半侧比较](comparison/tube.md) |
