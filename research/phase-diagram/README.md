@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+四分量若互补平面减键后仍有无序温带，则带内几乎处处的固定表磁二点有[共同的端点因子](work/enhancement/factor.md)，在[一致的正负矩](work/enhancement/unit.md)的范围内无需任何幂损失。[任意固定枚分离磁腿](work/enhancement/leg.md)仍逐端使用相同因子。该温带的存在性尚未确定。
+
 对所有有限分量，[全部坐标绝对值的对数方差](work/polarlog/axis.md)可用于[同强度正场的方向比较](work/polarlog/turn.md)，也有[撤场估计](work/polarlog/weight.md)。四分量若存在互补减键仍无序的开区间，[场幂](work/enhancement/flow.md)和[磁窗浓缩](work/enhancement/tail.md)给出附加限制。
 
 **三、四分量在原始平面表上，冻结后加任意弱易轴即有序**，见[研究稿 H314](work/original/order.md)。这去掉了 H275 所需的互补平面减键。抽表温度和条件普通键参数均为原来的 $\beta$。起点仍要求 $\beta\in\mathcal D_N$ 且 $m_*(\beta)=0$。这条结果没有将易轴换成各向同性温差。
@@ -318,6 +320,8 @@ $$
 [四轴二部行列式](work/center/determinant.md)、[双平面绕数](work/center/winding.md)及[两槽删除](work/interface/minor.md)保留场角及化学势响应。[辅助方阵](work/interface/reservoir.md)可读一般图上任意有限分量的中性荷。
 
 ## 临界边界
+
+沿自由盒定心，新增[加列预测](work/centerlift/column.md)及[无权梯度放大](work/centerlift/rough.md)两项必要条件。另一边已将三张平面的充分条件归结到[单层高频观测](work/centerlift/noise.md)的附加信息。[六次谐波的二次体增压](work/centerlift/six.md)将所需幂降到严格大于 $1+33/68$。
 
 **接线与定心。** XY [两色线网](work/wall/wire.md)可在保留有限批正接线比的条件下改键。[半侧截长](work/wall/detour.md)和[镜像位置判别](work/wall/orientation.md)限制了双切环异常，尚未控制完整切面。普通自由盒的[双向停止](work/centerlift/stop.md)给出中心异常的另一项必要代价。
 
