@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+四分量 H306 温带内，H448–H450 把[同号点裂及最高次消失](work/enhancement/top.md)带到真实平稳表的有限历史常数部分。非高斯样本可由二荷对数包络的一个正增量识别。另有[多点同号团](work/enhancement/bundle.md)在条件角图上的[全部正矩](work/enhancement/tangle.md)。
+
 五分量起，四轴重采只须给定[互补圈的普通访问数](work/manyaxis/counts.md)便仍有反向格条件。这让[不带停留时间的单圈方差检验](work/manyaxis/discrete.md)和自由盒的访问数问题使用同一类记录。
 
 自由柱中的无色表还可只留[删留后的整数访问数](work/centerlift/erase.md)。对实际输入，依次自选点位时的[相对熵费用](work/centerlift/repair.md)至多为常数乘平均读取点数。因此若定心失败，保留正比例判别熵至少需平均读取 $L\log L$ 阶的位置。
