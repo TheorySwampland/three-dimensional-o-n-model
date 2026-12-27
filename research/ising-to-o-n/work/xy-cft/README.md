@@ -15,6 +15,10 @@ $t$ 为对数格长，$H_\nu$ 为真实应力散度的[自由壁包络](equator/
 
 **[一个聚点的秩一判据](renewal/rank.md)**。设 $r$ 是内部及立方对称的磁三次层实维数，$h$ 是非磁三次正底态的实对称轨道数。若有任一聚点满足 $r\le1,h=0$，就有 W。这里允许非磁的三次激发以及底能低于三的荷，无须另检验磁方向上的自三点或四点数。
 
+**[二重磁中心的单点检验](transport/patch.md)**。若有一份 $r=2,h=0$ 的聚点，则 W 失败迫使过此点有一张二参数的解析磁矩图，三次带的能量减三矩阵 $D_*$ 在图上恒零。沿任一[常控制](transport/order.md#显式的有限阶判别)验出该矩阵的任一非零系数就足以证明 W。这个检验只用一点。
+
+**[任意重数的驻定解析集合](transport/README.md)**。由[逐弧首项](transport/order.md)和[收敛法向方程](transport/inverse.md)，中心形式方程的[根式有收敛生成元](transport/reduced.md)，全部磁矩和字母柱在[同一张约化图](transport/graph.md)上解析。若 W 失败，从任何开片都可再取一份非空开片，使其中[每个连通聚点集](transport/restrict.md)都落在一张光滑解析图上，允许额外荷。尚未证明图中所有实参数给正概率，也未排除实际格距以比到图上各固定点的任意幂更小的速度反复经过同一片。
+
 [同外圈的补角试验](trial/README.md)将整盒的概率比归入局部费用与远外圈，允许整盒比值任意大。局部稀有事件有两种处理。一种以[同心报告壳](renewal/README.md)反复给出下一层的小概率事件，另一种按[镜像两处](extended/reflection.md)同时出现的概率改善自由壁上盖。两种方法都排除了原有的[秩一解析弧](analytic/selection.md)非退化穿越。
 
 若 W 失败，**每个**聚点均须有 $r\ge2$ 或 $h\ge1$。在[同窗的可达层选择](occupation/active.md)所给的非退化集合中，还须 $r+h\ge2$。若 $r+h=2$，三点张量在可达平面上的三次式须为实一次式的立方，含零式。更高维仍有[方向分布限制](occupation/physical.md)。
@@ -27,7 +31,7 @@ $t$ 为对数格长，$H_\nu$ 为真实应力散度的[自由壁包络](equator/
 |---|---|---|
 | 实际格距的选择 | [连续角势](secant/continuity.md)可由[三个固定回路](secant/readout.md)一致逼近。[两类局部排除](selection/level.md#轴迹判据后的简化)足以给 W | 排除高磁重数或含非磁三次正底的同势值连通片 |
 | 实际速度 | [真实无迹应力的散度](copy/peak.md)给[有限维方程](copy/history.md)。在一维情形，[同段磁坐标](comparison/variation.md)控制总变差，[原格四点变分](copy/correct.md)控制端差 | 排除[多重速度的抵消](occupation/physical.md)与非磁三次正底的持续作用 |
-| 局部尺度步 | [实际一步势差](comparison/step.md)和[共形 Casimir 递推](modulus/angularshift.md)将双向缓增的实际方向压成仿射族，斜率来自[一个维三投影](modulus/driftindex.md) | 排除归一差集中在大盒稀有事件，消去线性漂移，识别常项并接[有限阶判据](relative/barrier.md) |
+| 局部尺度步 | 无非磁三次正底时已得[真实柱任意固定阶](taylor/center.md)及[整张表到约化图的距离](analytic/proximity.md)。同窗的不动场之间允许任意额外荷 | 控制[带号参照](leaf/rectangle.md)与实际样本的相对误差，排除无限阶平坦运动 |
 | 不动场的可辨认性 | [首根有限表](comparison/centroid.md)能辨认全部磁维三方向。[微小整轨](pairball/peak.md)上按应力迹归一不损失物理范数，可由[固定正窗](screening/dyadic.md)读出磁投影 | 排除迹方向全落在额外物理荷的三次层。排除[单远盒删键后出现的稀有质量](twoleg/space.md)已足够，现有[面对角半侧比较](comparison/tube.md) |
 
 **只读一份实正场的原格判据。** 在边长 $2^n$ 的立方体内按[预定的一列图](hitting/bias.md)选一半格点。施加沿第一分量的同强正场，强度取所选点总磁化在零场下的第一分量标准差的倒数。在图外比较指定点与一条线段上各点的第一分量磁化，记低于指定点的比例为名次。**W 等价于每个充分晚的固定探针的名次随 $n$ 收敛**，也等价于它在一切等长连续段上的平均之差随段长一致趋零。这里没有使用未知的磁维数。还可检验[同体积首根的次序](comparison/order.md)或[一格换位](hitting/sequence.md)。各判据仍缺实际跨尺度比较。

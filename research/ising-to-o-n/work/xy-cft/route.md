@@ -100,6 +100,15 @@ flowchart TD
     PR --> DR["多壳与镜像分别压低稀有事件"]
     AR --> DR
     DR --> GR["一处磁秩至多一且无非磁三次正底即唯一"]
+    DR --> TT["增长盒的相对精度和真实柱任意固定阶"]
+    TT --> TC["三次带与驻定一步导数交织"]
+    TC --> TO["解析磁控制给漂移在每条形式弧的首项"]
+    TO --> TS["终点检验、法向补秩和收敛弧"]
+    TS --> TZ["约化驻定集合解析，整张表同时收敛"]
+    TT --> TP["同片不动场的强表比较"]
+    TZ --> TP
+    TP --> TL["每个小连通聚点集落在共同解析图上"]
+    TL -. "排除平坦运动及非磁底态的持续作用" .-> W
     GR -. "排除高磁秩与非磁三次正底覆盖全部聚点" .-> W["全格距唯一 W"]
     W --> C["共形极限 C"]
     F --> C
@@ -119,6 +128,12 @@ flowchart TD
 ~~~
 
 单根命中、相对增长、柱曲率、正场检验及白报告分隔均有原格证明。对一条给定的磁场收敛列，可在没有 W 时传递单盒预测、真角联合密度及局部 Markov 分隔。在[旋转和平移的二阶恒等式](pairsector/rigid.md)中使用[双网分隔](pulse/rigid.md)及[原格镜奇增益](oddgain/mirror.md)，可用无散运动构造[局部平移与有限双锥时间片](pairsector/motion.md)。[五点外链](pairsector/chain.md)及[迹的实时间原函数](pulse/trace.md)给每一磁聚点的守恒应力，含跨聚点的伸缩关系。[球面代表](pairsector/primitive.md)给[同区从属](pulse/domain.md)，[单应力 Ward](pulse/contact.md)允许任意磁碰撞。[中面法向变分](pruning/edge.md)与[平面完整模对数的形变](membrane/graphlog.md)也已传至每份聚点。精确伸缩则只在不动场上使用。
+
+## 从实际柱到约化驻定集合
+
+1. [增长盒的相对精度](precision/ratio.md)和[同一片的一步检测](precision/speed.md)给[有限维中心方程的任意固定阶](taylor/center.md)。在无非磁三次正底的开片上，若 W 失败，则[稠密多点的驻定方向集必须连通一对对径方向](taylor/direction.md)。
+2. [驻定弧上的交织](taylor/metric.md)、[磁表的严格响应](leaf/formal.md)及[字母辨认](leaf/return.md)给[沿弧的漂移首项](transport/order.md)。用高幂代入接一段[终点控制](transport/terminal.md)，孤立弧就有[满秩法向方程](transport/rank.md)。[带有阶数移位的隐函数](transport/inverse.md)给收敛弧。复形式分支上的[满秩解析族](transport/wedge.md)使[约化理想](transport/reduced.md)及[全部磁表读数](transport/graph.md)同时解析。
+3. [真实场的整表比较](analytic/proximity.md)在邻近不动场间达到任意预定阶，即使有非磁三次正底也可在共同片上使用。把[消元得到的对易场](leaf/commute.md)用于[各个连通聚点集](transport/restrict.md)，沿任何一次短邻域访问，极限聚点均在同一张光滑解析图上。对实际运动还要控制整表误差相对于速度的大小。
 
 ## 先在原格取得的统一界
 

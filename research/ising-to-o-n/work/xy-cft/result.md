@@ -4,6 +4,8 @@
 
 固定零场最近邻铁磁模型在磁化率端点 $\beta_\chi$ 的全格自由态。不识别 $\beta_\chi$ 与磁化阈值。除注明的已有定理外，以下均为研究推导，待复核。**X1081 已得[全部磁聚点非高斯共形且角势相同](equator/global.md)，原格速度平方可积。全格距唯一性仍缺对同一势值不动场族的选择，[X1140](renewal/rank.md) 和[镜像归纳](extended/simple.md)已排除磁三次秩一且无非磁三次正底的聚点发生穿越。其余可达秩判据见 [X1060](witness/choice.md) 及 [X1077](occupation/active.md)。[X1093 的单点条件](packing/depart.md)另从完整三次层的三四点张量给出 W。X575–577、X599–601 已有逐聚点应力、同区从属与单应力分布 Ward 式。**
 
+**最新的解析路线。** [X1159](transport/order.md) 把漂移首项转成解析控制。[X1160](transport/patch.md) 给二重磁中心的单点检验。[X1165](transport/arc.md) 和 [X1168–1169](transport/graph.md) 给任意重数的约化驻定集合和整表收敛。[X1174](transport/restrict.md) 把真实连通聚点集放到光滑子图上。各结论仍待复核，尚未排除无限阶平坦运动。
+
 按编号前后排列有向无环图。每行的箭头从「上游」各项指向本行，只列本表所用的主要数学输入，细部见各行链接。「外加条件」写明该行结论适用的情形，条件判据本身不证明条件成立。沿用上游的证明方法时以本行所列适用范围为准。几种证明分行列出。
 
 * $z_x=s_x^1+\mathrm i s_x^2$，$G(x)=\langle z_x\bar z_0\rangle$，$K(x)=\langle z_x^2\bar z_0^2\rangle$。$X_R,Y_R$ 依次是两核在半径 $R$ 格盒上的和，$a_R=X_R/R^3$，$b_R=\sqrt{K(Re_1)}$，$d_R=b_R/a_R$。$p_-,p_+$ 为 $\log_R X_R$ 的下、上极限。
@@ -2291,3 +2293,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1173 | [全维图的共同原点](transport/anchor.md)及**[无非磁三次正底时满秩柱像不含开球](transport/void.md)** | X1146、X1160、X1171 | 后者不要求漂移恒零。未证像的面积为零 |
 | X1174 | **[每个开片中可在较小片上使每个连通聚点集共用一张光滑解析磁图](transport/restrict.md)**，各图的共同柱原点构成零维集合 | X1153、X1166、X1169、X1172–1173 | W 失败的必要条件，允许任意非磁荷。保留维数 $k=1$ 时有真实相对开解析弧。未排除从外部反复经过该片 |
 | X1175 | [保留真实未动字母](leaf/size.md)和[局部区域求导](leaf/region.md)给[整盒各阶系数增长](leaf/history.md)。[无分母子式](leaf/minor.md)给[一侧带号的矩形传播](leaf/rectangle.md) | X1153–1154、X1158、[完整报告圈](relative/matched.md)、[四角条件耦合](armmotion/rectangle.md) | 需要解析图上统一的球孔等式及所用祖先盒归一差的矩上盖。允许带号参照，尚有对数距离的范围限制 |
+
+## 同参磁速度和两处联合事件
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1176 | [用首磁层作局部迭代](extended/label.md)，给[固定实际柱的指数精度读数](extended/report.md)、[冻结后的一步二次误差](extended/letter.md)及[真实整盒总变差](extended/variation.md) | X1154、X1162、[物理偏移表](extended/offset.md) | 允许任意非磁荷，固定柱的一步误差常数可按盒体积指数增长 |
+| X1177 | [非磁点在真壁一阶的小量](extended/small.md)使[整盒步上的非磁速度另付正幂](extended/gain.md)，经[高度积分](extended/integrate.md)得[同参磁速度的上盖](extended/angle.md) | X1156、X1162、X1176、[整盒配对](equator/reverse.md) | 两向正底量的近二次，另付总速度乘横向正幂及任意高幂。需要同参柱配准 |
+| X1178 | [真实磁秩一解析弧内部的逐时刻配准](extended/interior.md)和[非负正底量对全速度的限制](extended/positive.md) | X1166、X1177、[可达层收缩](extended/reduce.md) | 允许多枚正底，尚缺法向量沿长时间的控制 |
+| X1179 | [有限串双口振幅](closure/chain.md)给[共面双口的共同二值记录](closure/label.md)。[指定中带重抽](sixshell/repair.md)和[相对面的两个缺口](sixshell/window.md)给[同面两帽对数尾的充分条件](sixshell/diagonal.md) | X1167、[联合谱锥](../ward/flux/cone.md)、[整带分隔](relative/bandcut.md) | 第一条需排除共同非退化记录，第二条的条件上盖尚未证明 |
+| X1180 | [稀疏多份拷贝将实带号表的一盒负质量放大](leaf/replica.md) | X1154、X1158、[真空替换](leaf/slot.md) | 若总变差在无界半径列只有多项式增长，则已是概率。尚未取得这一增长上盖 |
