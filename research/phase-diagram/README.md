@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+[三访分档](work/targetclock/ramsey.md)用同一桥上的取样替代三分量缺失的[实号单调](work/approach/scalar.md)，只需两根最强空轴。[实际键的双向窗口](work/approach/sandwich.md)在三、四分量的可和侧给 $S L_*\gtrsim\operatorname{dist}^{-2}$，其中 $L_*$ 是真桥平均步数。[有场位移](work/approach/budget.md)另保留两个标记间的体积。
+
 在同一收缩段反设下，[两种相对幂](work/enhancement/turn.md)和[齐次场两荷分解](work/enhancement/loft.md)已移到有限尺度。后续[加权斜率](work/enhancement/sandbar.md)允许普通与二荷的单点端因子没有统一高矩。
 
 尝试将 H743 定量化时，[收缩段反设](work/enhancement/stair.md)是从活动发散点增键 $q$ 后的磁化可以比每个固定的 $\exp(-q^{-A})$ 都小。已取得[方向混合误差](work/enhancement/mist.md)、[两个绝对幂](work/enhancement/mantle.md)和[有限尺度的自由盒放大](work/enhancement/lantern.md)。[反对称角 Gram](work/enhancement/stride.md)给出了增大中性窗的工具。
