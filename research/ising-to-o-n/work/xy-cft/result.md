@@ -1493,3 +1493,18 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X735 | [重叠](column/overlap.md)、[补偿](column/compensate.md)和[整表展开](column/hermite.md)给[几何递增报告](column/ladder.md)多项式费用。[双网](column/split.md)可分割 | X705、X684 | 稠密表另付体积指数 |
 | X736 | [对齐单网](aperture/growth.md)、[相对熵](aperture/divergence.md)及[交换平方和](aperture/exchange.md)控制增读误差 | X705、X716 | 尚缺坏事件上的同阶闭合 |
 | X737 | [跨场的单色有限表](screening/uniform.md)可用纯第一色基场多项式作系数一致逼近双色响应 | X726、X710、X722 | 一致下界还须排除整份三能方向隐入非磁荷 |
+
+## 缓增割线的仿射性与几何低带响应
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X738 | [共同前缀](interior/switch.md)使[光滑核换表](rayleigh/switch.md)保持根总差的局部势等价类。[横切片](rayleigh/slice.md)可在带内改写稀疏叶 | X733、X670–671、X708 | 指定匹配通道及祖先矩。未将全部叶同时钉住 |
+| X739 | **[共形 Casimir 方程](modulus/casimir.md)及[伸缩与旋转递推](modulus/angularshift.md)给 $\nu_j=\nu_0+jD_z$**，有界双向切向恒定 | X738、X708、X715、X672 | 用真实得分与四配置估计，不须预设单根有势。仍须去掉缓增斜率和识别不变项 |
+| X740 | [扣除驻定多项式的补读](multiplication/chain.md)给各阶有号余项的大盒迭代。[补测的单位窗](column/unit.md)与[远端加权](guard/weight.md)缩小所需输入 | X716–717、X734–736 | 仍有矩阶损失，非任意远端给定 |
+| X741 | [有限能带的实代数判据](relative/certificate.md)将三点二次式和四点有限部的共同零集的对径连通性化为奇齐次多项式和低能谱余量 | X709、X718、X731 | 还须取得所列严格不等式 |
+| X742 | [类空缩点](copy/identify.md)与真磁欧氏插入一致。[实际无迹应力的散度差](pairsector/detect.md)和固定场的一次矩分别检出可见迹 | X728、X722、X663 | 对实际列使用相对迹条件，未检出非磁标记 |
+| X743 | [多孔面靶](clock/strip.md)和[两组孔的条件熵](surplus/ribbon.md)控制共同标签。[正侧壁柱开两处短缝](twoleg/pillar.md)仍激活稀有能带 | X721、X725、X693、X702 | 先给孔隙条件。后者为稀有态反设下的必要条件 |
+| X744 | [两段弦的递推](secant/flank.md)给[内在势时间模量 $8/15$](secant/holder.md)，[盘上两处向外的完整模变化](secant/average.md)按半径积分一阶相消 | X703、X676、X680 | 任一聚点，先取固定正几何 |
+| X745 | [模生成元的强一阶](membrane/strong.md)、[两侧余量](membrane/collar.md)和[四角模读数](membrane/corner.md)支持[活动原子](membrane/turn.md)及[整圈多片替换](membrane/pass.md) | X704、X680、X681 | 多片替换按可见角非退化和端点条件。尚未覆盖整圈任意纠缠方向 |
+| X746 | [补片滤取低谱](cofinal/filter.md)、[远端收缩](cofinal/event.md)、[预读后信息矩](cofinal/moment.md)及[远端量子扰动](selection/remote.md)给[条件信息的整带响应](cofinal/band.md) | X703、X681、X692、X693 | 不动场固定谱带上连续且短管尾可和，无需真空开缝速率。尚缺真实割线的共同梯度控制 |
+| X747 | [对易因子的模四分之一范数](membrane/quarter.md)给两远盘信息 $O((R/d)^{4\Delta})$ | 一般标准包含，应用用 X695、X692、X656 | 远盘估计在不动场 |

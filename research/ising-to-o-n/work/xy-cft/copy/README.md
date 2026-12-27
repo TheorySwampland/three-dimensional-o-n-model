@@ -67,3 +67,7 @@
 | R54 | [全部物理荷的径向热迹](purity.md)。完整物理空间 $\log\operatorname{rank}E_{\le L}\le C(1+L^{2/3})$，任意正时间有共同热迹界。甚至只用一组正交态在两份正时间上的平均能量界 | [物理共形群](../fixed/group.md)、[真盘精确对偶](../cofinal/exact.md)、[一侧矩阵互信息](../modular/matrix.md)、[带参考的低能信息](../action/direct.md)、[全尺度压强](../cofinal/bound.md) |
 | R55 | [完整物理球谱逐重数连续](physical.md)。全体正时间热迹及导数连续，有限能带的各局域收缩压缩矩阵集同时 Hausdorff 连续 | R49–50、R54、[物理反演](../fixed/inversion.md)、[物理共形群](../fixed/group.md)。对物理空间没有标签例外 |
 | R56 | [有限带上的紧交换群像](subgroup.md)。每个近场的群像经趋于恒等的酉识别可精确包含在基场的群像中，在任一紧族有稠密的逐带稳定点 | R50、R55、[三以下的磁谱带](../oddgain/band.md)。尚未排除能量三起的非平凡特征标在极限中变为不动 |
+| R57 | [自由盒内单量子切口的一致可积尾](slit.md)足以推出全部物理空间就是磁空间 | [对角积分](../twoleg/slit.md)、[板核](../charge/harmonic.md)、[局部磁分箱](../aperture/cube.md)。仅有切口的一阶上界不够，反向尾还开 |
+| R58 | [单位盘四分之一模幂的定量右逆](frame.md)。算子单位球的输出投到 $D_{\rm p}\le L$ 含半径 $e^{-C(1+L)^2}$ 的二阶球。半径 $r\le1$ 的小盘另付 $r^L$，允许选定荷 | R54–55、[小片迹距](../twoleg/positive.md)、[物理共形群](../fixed/group.md)。用伸缩群的满宽解析带及盘模条带 |
+| R59 | [全部物理荷的类空缩点](spacelike.md)。任意 $n$ 枚有限能态在严格类空构形有共同配对，能量上限总和为 $L$ 时费用至多 $e^{C n(1+L)^2}a^{-L}$，$a$ 为最小间隙的小倍数，随场及物理有限带态连续 | R55、R58、[正离片的乘积](../cofinal/experiment.md)。未给重叠支撑的算子值分布 |
+| R60 | [同一平面上的磁缩点识别](identify.md)。R59 限到磁子空间即真磁欧氏有限能插入，给三点系数的共同界及随场连续 | R59、[分离解析图](../../ward/flux/chart.md)、[磁有限带插入](../isolation/band.md)、[欧氏模流](../energy/radial.md)。以古典伴随矩阵同时消去所有非目标低态 |
