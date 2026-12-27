@@ -5,3 +5,5 @@
 * [独立两荷源](../../continuity/cone-source.md)、[留数](../frame/slope.md)、[正交二次型](../traceaxis/exchange.md) → [正源乘积近似 (3)](angle.md#正源上的乘积分解)，保留第一窗的同窗亏损及第二窗的局部亏损。
 * 正源乘积近似、[场腿转角](../../../../phase-diagram/work/rootwave/phasefield.md)、[无碰撞概率](../duplicate/interpolate.md) → [两窗第一零点与任意固定纯荷 (1)–(2)](angle.md#结论)，任意有限 $N\ge2$，对数界。
 * 两窗第一零点、[平移平均](../frame/span.md) → [内外尺度的平均相对误差 (2)](scale.md#不用-w-的平均界)。再加 W、[分离二荷](../frame/rigid.md)、[内缩](../blocktilt/inside.md) → [宽纪录比值判据 (1)](scale.md#结论)，$N\ge3$。
+* [两荷稳定逼近](../../continuity/cone-source.md)、[三元行列式](../fock/pencil.md)与[条件圆周转角](../harmonic/aperture.md) → [额外首根的逐对界 (2)](spike.md#两个方向上的结论)。若单轴配分为高斯乘同一个秩一修正，则两轴也如此，且修正核逐对受背景二点控制。
+* [弱端末图](../unmarked/extra/weak.md)、[活动腿交错与拼接](../overlap/interlace.md)、[秩一方向](../spur/direction.md) → [自选窗的后验二点公式 (1)](prefix.md#结论)。加上额外首根的逐对界、[整行总变差](../overlap/margin.md) → [全部前缀的终点分布 (2)–(3)](prefix.md#回到整行)。
