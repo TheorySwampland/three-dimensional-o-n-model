@@ -2230,3 +2230,5 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 |---|---|---|---|
 | X1143 | [未配准的整表检验](precision/input.md)和[有界项始终乘完整镜像对](precision/double.md)使误差可压至[任意高幂，壁上相对于不动律只付常数](precision/scale.md) | X1131–1133、X1136、X1139 | 任意磁三次秩。实际传递有任意一个严格大于三的可用幂，窗口内有共同距离上盖 |
 | X1144 | **[半宽 $d^{-\tau}$ 内两侧对数比至多 $d^{\sigma/2}$，合计例外质量小于任意预定的 $d^M$](precision/ratio.md)** | X1143、[固定磁带](multiplication/weak.md) | 所需窗口长度为依赖 $M$ 的固定倍对数。$\tau,\sigma$ 可不依赖 $M$，没有所有阶共同的收敛半径 |
+| X1145 | [整盒一次式在原 $\rho$ 阶概率根距离上的误差](precision/tangent.md)，达到半峰的盒半宽有界 | X1144、X1102、[全部矩的谱尾](relative/variation.md) | 所需窗口距离上盖与当前层同阶。任意磁重数 |
+| X1146 | [从最近出界取得双向余量](precision/depth.md)及**[任意磁重数的真实一步检测与有限柱配准](precision/speed.md)** | X1145、X1081、X1096、[真实表方程](analytic/drift.md)、[固定核插入](analytic/limit.md) | 无非磁三次正底的基点。速度包络不被时间尾盖住时有 $w\lesssim d^\gamma$ 及 $d\asymp\lvert x-x_*\rvert$ |
