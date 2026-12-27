@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+四分量的[钉绝对纵坐标](work/rim/pin.md)给出本点场导数的真实二阶响应界。[已走臂](work/approach/cleared.md)之外要压的是带宏观外腿的两项超额。圆周删路若只用[剥后次数](work/enhancement/pinwheel.md)，即使在有界度的真边例子上也会有指数损失。另有[球面热时间的升维匹配](work/manyaxis/heatslot.md)和[双副本的奇重链](work/manyaxis/oddbridge.md)。
+
 [十点图](work/coneprobe/mesh.md)给出放开正半定后的形式轴反例。删去一个位置还剩一圈就可能出现反号。实际槽协方差和球面图的三路比较都仍未定。
 
 两根强空轴的开路步数已有[无体积项二阶矩](work/approach/extent.md)，代价比目标多 $S^\epsilon$，纯圆周可用[先删端臂](work/approach/remainder.md)。[形式轴稳定性](work/coneprobe/branch.md)对删一处可断开所有圈的二分块成立，仍需处理一般槽图。[零场圆周偶矩条件](work/turn/ladder.md)的部分情形见 H900–H904。
