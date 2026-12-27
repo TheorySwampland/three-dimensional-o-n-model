@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+一般分量的四轴重采有[连续薄化判据](work/manyaxis/flow.md) H404。由[停留时间的方差界](work/manyaxis/sieve.md)可只查无色圈的形状。另由[条件集中的重标](work/manyaxis/paint.md)可在原周期上改动少量长圈，甚至[插入开放路径](work/manyaxis/mark.md)。
+
 有序退去方向，H396–H398 将[两点的时间密度](work/relink/sequence.md)落实在一条路上，按原点的[离散曲率](work/relink/curvature.md)能恢复多插一条腿时的严格正项。角积分的[空间一阶贡献](work/relink/linear.md)可定号，且有[比热下界](work/relink/plane.md)，余项仍有待处理。全分量 $N\ge3$ 另有任意[横向窗和容量的温度模](work/relink/window.md)及[任意阶空间差分和谱估计](work/relink/weight.md)。
 
 普通指数图在[每点入射耦合之和充分小](work/extremal/weak.md)时有同一比较，无需限制回路数。这由[两种路径熵](work/extremal/route.md)给出。定图任意正耦合还有 $-\log h_n=\ell n\log n+O(n)$，相邻根比较的对数余量 $U_n=\ell\log n+O(1)$，$\ell$ 是最少边数。
