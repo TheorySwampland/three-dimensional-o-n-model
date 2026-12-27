@@ -13,7 +13,7 @@
 
 **可和分支的绝对响应。** [轴向二点尺度](work/thermalrow/axis.md)经[实路径移动](work/thermalrow/middle.md)和[圆周平均](work/thermalrow/circle.md)给出[按位移和键距的平方和](work/thermalrow/sum.md)。任意各自选符号的全格真键响应按磁点位移的二范数至多为磁化率乘同温比热加一的平方根再乘常数。[同尺度能量截断](work/thermalrow/fejer.md)在磁化率倍增时直接扣除近块方差，去掉原来的对数损失。
 
-**四分量的冻结平面。** 在 $N=4$ 零磁化发散点，[整盒旋转再用最后离开](work/enhancement/weak.md)给出按原温度抽半径、降低圆周耦合后的退火指数衰减。退火磁化率和指数质量的阈值已定位。尚需证明强侧有序及与真实变温的比较。
+**四分量的冻结平面。** 在 $N=4$ 零磁化发散点，[整盒旋转再用最后离开](work/enhancement/weak.md)给出按原温度抽半径、降低圆周耦合后的退火指数衰减。退火磁化率和指数质量的阈值已定位。另在减弱互补平面耦合后，[不动活动块的上尾控制](work/enhancement/passive.md)和[负矩比较](work/enhancement/negative.md)给出[先按无势律抽表再施加条件易轴](work/enhancement/frozen.md)的逆磁化矩。尚需证明强侧有序及与真实变温的比较。
 
 **有序相内的零场长键。** [分别调和](work/rigidity/harmonic.md)将[两枚磁点和短键同阶分离](work/rigidity/dipole.md)的首项定为牛顿场之差的模平方乘刚度温导及正因子。[逐方向结果](work/rigidity/transport.md)还给出[过点和过键两种镜面检验](work/rigidity/mirror.md)，允许长键两端对称分居短键两侧。
 

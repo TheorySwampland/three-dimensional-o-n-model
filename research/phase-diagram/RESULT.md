@@ -1155,12 +1155,15 @@
 | H253 | [磁化率分子的逐边次数](work/twomark/slope.md)，同时对全部真键取齐次温导、求和全部磁点之后仍有负系数，负部相对量可达总次数的一次幂 | H252 |
 | H254 | [远处局部记录的严格随机序](work/rigidity/order.md)。在刚度温导非零的有序点，原点正星改权使横纵轴的远盒长度及开边按相反方向变化 | D97，H250，H251，[根响应](work/anisotropy/root.md)，原单元的[荷轴](../ising-to-o-n/work/embedding/charge-axis.md)与[有序磁窗](../ising-to-o-n/work/uniform-phase-diagram/ordered/window.md) |
 | H255 | [给定整份两端记录的相对响应](work/rigidity/port.md)，在配套开边核下长连接的比例首项对任意弱的端口一致 | H239，H250，H251，H254 |
+| H256 | [固定被动平面的减键](work/enhancement/passive.md)，四分量发散点上易轴磁化对任意弱单点势有依赖该减键量的幂下界 | [四分量易轴](work/disorder/four.md)，[半径辅助权](work/disorder/sprinkle.md)，[上尾代价](work/anisotropy/scale.md)，[小场偶读数](work/anisotropy/even.md) |
+| H257 | [正矩转负矩](work/enhancement/negative.md)，只改变被动平面强度，控制另取条件圆周的磁化和零场二点 | H256，[上尾代价](work/disorder/sprinkle.md)，[场带](work/disorder/band.md) |
+| H258 | [先冻结后加易轴](work/enhancement/frozen.md)，四分量零磁化发散点先减弱另一平面再抽无势表，条件磁化的某阶逆矩小于任意逆场幂 | H256，H257，[四分量易轴](work/disorder/four.md)，[场带](work/disorder/band.md) |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51，H82–H89，H139，H222–H225，H243–H249。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51，H82–H89，H139，H222–H225，H243–H249，H256–H258。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
 | 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H139，H216，H217，H226–H242，H250，H251，H254，H255 | 一般 $N$ 的共线短长键检验 H238、单侧预测 H242 或条件符号簇 H251 需控制相应温度积分，或直接比较真实记录。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215，H218–H221 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G118 | 提高放大偏移允许范围或增强平面合并的收益 |
