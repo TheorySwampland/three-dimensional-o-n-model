@@ -151,6 +151,10 @@ $$
 
 ### 从实际概率差到固定点的局部选择
 
+[实际弧的两次谱筛选](comparison/arc.md)和[真实微小整轨的三臂展开](copy/fourpoint.md)现在给出一份[共用的条件选择定理](comparison/select.md)。在不动连通分支内只用定性磁割线。进入一维实际弧时，一份移动根滤波器消去低端读数，再用同一滤波器消去一阶响应中的低根。进入局部完全不连通的集合时，用[真实根的次序](copy/exit.md)从一次访问中的四个不同不动点提取两端都恰在三的整轨。两个分支在对称三层秩一时都要求自三点和四点有限部分同时为零。
+
+Ising 的 [actual_relative](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/ActualRelative.lean#L28) 由后验唯一取得真实中心图的相对形式，[weak_control](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Selection/ChartFinal.lean#L18) 再用解析性得到控制。上述条件定理绕开构造解析图这一步，代价是另须限制三层的重数和实数值。下文保留直接从原格形成相对估计的路线。
+
 [实际重块](relative/step.md)给固定有限字母的更新。在[真实分隔](relative/matched.md)和[逐格补读](interior/ladder.md)下，若按步长归一的盒得分有某个 $p>1$ 的多项式矩并控制相应祖先层，则[四配置](armmotion/rectangle.md)使根差分指数局部。[一次补读的分解](comparison/step.md)再给
 $$
              h=\partial(D/b^3)+T h^+ .
