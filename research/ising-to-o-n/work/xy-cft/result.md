@@ -2313,3 +2313,11 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1183 | [随参照移动的投影](analytic/mobile.md)、[子位移平均](analytic/carrier.md)、[平移误差](analytic/phase.md)给[实际低层的有限观测](analytic/signal.md)与[两条实际链的递推](analytic/couple.md)，进而有**[两动点的柱速度差](analytic/twostep.md)** | X1124–1125、X1133、X1146、[真实低层识别](equator/reverse.md) | 实际参照无非磁三次正底，混合矩接近二，双向折扣窗口。两律互距可远小于各自到基点的距离，尚未消去大盒峰 |
 | X1184 | [常控制的正底归零](extended/straight.md)和[解析提升](extended/lift.md)得到[多正底下的中性误差](extended/section.md)。[任意阶实际位移](extended/series.md)、[当前表移位群](extended/clock.md)给[有限步对所有固定次导数的检验](extended/sample.md) | X1162、X1176–1178、[完整物理运动](extended/offset.md) | 解析提升另有横向积分要求。移位按速度的任意固定阶，不要求额外积分 |
 | X1185 | [上半截面恢复共同位](closure/surface.md)与[两侧负号](closure/negative.md)经[整簇强度](closure/intensity.md)给**[一枚负号整簇中两条异侧的口到口开路](closure/signal.md)**。另有[两帽的定尺度检验](sixshell/link.md) | X1179、[两色振幅](../os/cluster.md)、[真球](clock/trace.md) | 第一条是额外荷的必要条件，第二条尚缺一份定尺度的反向比较 |
+
+## 高矩实际一步和共同条件
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1186 | [多位真壁的高矩对角项](analytic/diagonal.md)、[实际低层字母](analytic/subcell.md)及[标量臂的平均](analytic/pile.md)给[空盒散度](analytic/void.md)及[单格长历史](analytic/longcell.md)的高矩分解 | X1183、X1133、[标量臂](analytic/point.md)、[实际梯度](extended/history.md) | 无非磁三次正底，任意磁重数，一阶的指数小余项另计 |
+| X1187 | **[相邻真实步的概率差有任意固定有限矩的速度上界](analytic/score.md)** | X1186、[整盒的领口分解](analytic/report.md)、[真实整链](analytic/chain.md) | 每个矩阶先选小折扣指数。跨时刻用各步之和，未以端点柱距替代总长度 |
+| X1188 | [远端投影按本地环带付费](adaptive/local.md)，共同条件下同时出现许多高费用点的概率指数小 | X1181–1182 | 逐次改变条件时，混合矩本身不保证相同上盖 |

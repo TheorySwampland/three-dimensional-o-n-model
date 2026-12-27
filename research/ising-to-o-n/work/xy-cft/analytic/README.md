@@ -101,6 +101,12 @@
 | A91 | [实际低层矩阵和有限柱观测有共同指数尾，固定长度极限的系数有单侧左逆](signal.md) | A88–90、[磁标签](../modulus/label.md)、[高层估计](../equator/reverse.md)、[低带单射](../pruning/relevant.md) |
 | A92 | [两份移动真律的势差有同一低层递推，系数由有限柱上盖](couple.md)，混合距离的矩取二或充分近二 | A56、A58、A90–91、[两律熵势](../equator/balance.md)、[真实反向一步](../equator/columnpair.md) |
 | A93 | **[两动点的柱速度差](twostep.md)** 满足 $\lvert\Delta u\rvert\le o(1)\lvert\Delta x\rvert+O(d^{1+c})$，全部固定柱有共同方向。允许互距远小于各自到基点的距离 | A91–92、[完整外部预测](../aperture/kernel.md)、[反向望远镜](../equator/reverse.md) |
+| A94 | [平移后一起预测的真壁和私人核在任意固定矩只剩一阶费用](diagonal.md)。先留一阶高层幂 $\alpha>3$，在更高的整数矩只计同一子位的对角项 | A34、A88、[带高度的真投影](../trial/rate.md)、[同时删边](../transmission/finite.md) |
+| A95 | [A91 的实际低层字母列在任意固定矩和层权下指数衰减](subcell.md)，原微观位移和低层系数不变 | A89、A91、A94 |
+| A96 | [有任意有界位置权的单条真实标量臂，乘以 $B^{3m}$ 后按体积平均，在任意固定矩指数衰减](pile.md) | A94、[共用磁模板](../extended/filter.md)、[带高度的传播](../extended/truncate.md) |
+| A97 | [空盒内散度的光滑积分有任意矩的速度主项及一阶指数小余项](void.md) | A11、A96、[梯度消元及准确穿过](../extended/history.md)、[粗化截断](../extended/truncate.md) |
+| A98 | [长历史的单格字母导数减领口具有同样的分解](longcell.md)。直接重启的初值只按一阶收缩 | A34、A94、A97、[一格实际递推](iterate.md) |
+| A99 | **[相邻真步的混合距离可取任意固定有限矩](score.md)**，各半宽 $L$ 统一为 $C_\rho(1+L)^4a(t)$。只在时间积分的坏项开根 | A97–98、[整盒领口](report.md)、[真步重启](chain.md)、[远端偶传播](../pulse/direction.md) |
 
 ## 适用范围
 
@@ -118,4 +124,5 @@
 * A76–83 与 A71–75 为两条独立路线。A83 先选磁表倍率 $B$，再令 $b$ 为其大幂，要求基点形式漂移全部为零。任意阶估计的常数可依赖基点。尚未把平坦误差直接判为零。
 * A84–87 取消 $F\equiv0$ 条件。不动场允许在有额外物理荷的共同片内取两点，实际场沿无非磁三次正底片的等比轴取样。到约化图的最近点在实部选择，未要求该点属于磁聚点集。
 * A88–93 用同一通道及两条真实访问，要求共同窗口和真实高度余量，$d$ 取折扣强距离上盖。没有要求强距离事先由固定柱差检出。
+* A94–99 仍只排除基点的非磁三次正底。A99 允许任意磁秩，且只对每个预定矩选定相应邻域及包络参数。沿同一段可对速度求和，尚未反过来用两端的互距上盖整条路径长度。
 * A13 对非静止实段也成立。尚未将有误差的受控方程化成精确的有限维中心漂移，也没有由此得到 [Ising 型真实相对配对](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/ActualRelative.lean#L28)。全格距唯一性仍待证明。
