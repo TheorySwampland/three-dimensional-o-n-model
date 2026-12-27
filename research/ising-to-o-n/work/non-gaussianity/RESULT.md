@@ -287,6 +287,14 @@
 | C132 | B100、[两块投影](symmetric/projection.md) | [无色圈交叠](flux/color.md)、[按表匹配](flux/pairing.md)及[逐份换号](flux/sign.md)在四分量 $1<\rho<9/8$ 给同圈四访和两份条件余项的费用。两个条件均值的配对尚需估计 |
 | C133 | C125、C126、C129、[三类短表](../../../phase-diagram/work/targetclock/chart.md) | 四分量[小圈中心量](forecast/score.md)及[受控区间](forecast/interval.md)给[一致解析邻域](forecast/radius.md)。[固定端交换](fock/pin.md)与[真实开桥](fock/barrier.md)排除短表先触顶，从而[延拓磁链](forecast/branch.md)至正磁极点之前 |
 | C134 | C133 | [去二点压强](forecast/pressure.md)在四分量以距离磁极点的相对差 $\delta$ 计，配分至多 $C\delta^{-2}$，对称非零窗至少 $c\delta^{-1}$ |
+| C135 | C131、C132 的换号、[两份复制](duplicate/relative.md) | 三四分量可积纪录上，[留空盒](flux/hole.md)、[短程](flux/range.md)、[传递](flux/propagate.md)与[删去一组报告](flux/remove.md)把剩余高谱归到[逐对分离的协方差回路](flux/separated.md)，每一端都可保留空盒 |
+| C136 | C131、C135 | [扣掉本胞](flux/subtract.md)、[近处条件矩](flux/local.md)、[有限胞读数](flux/dictionary.md)与[跨胞净信息](flux/entropy.md)在三四分量 $1<\rho<9/8$ 扣除真实边缘和局部熵。[反向下界](flux/inverse.md)要求净信息按亏损倒数增长 |
+| C137 | B89、B94、B98、C3、C111、[相向测试](flux/bridge.md) | [整盒分离张量的回归](blocktilt/projector.md)给全分量的实报告后验。[附加变量的行积分](frame/marginal.md)和[交错的空带](frame/interleave.md)允许各测试点两侧同时放置固定精度报告 |
+| C138 | B93、B94 的[块谱界](fock/pencil.md) | [换测度](forecast/weight.md)使稳定矩的全阶 Wick 界容许任意有界的 Hilbert–Schmidt 协方差误差。[一步 Hermite 等式](forecast/signal.md)在不定双线性型下逐段重新居中，允许外点插入 |
+| C139 | C137 的单侧系数、C138、[逐点实锥](blocktilt/boost.md#实锥) | [逐点虚角的有号回归](forecast/complex.md)在报告协方差有统一正底时给出匹配实高斯律下的依概率收敛，不要求有号配分是概率密度。所有外点在同一反侧 |
+| C140 | C3、C137 | [中垂面报告](blocktilt/bisect.md)用实根卫星多项式控制二荷余核，适用于实方向报告 |
+| C141 | C3、C139、C140 的卫星 | [虚角的两行判别式](blocktilt/boost.md)与[单侧多层小球](frame/fan.md)给所有宽纪录 $K=G^2,\ \alpha=1/\sqrt2$。每层只取小精度，层间的双线性协方差改变量趋近秩一 |
+| C142 | C141、C110、[混色磁链](duplicate/mixed.md) | [分离二荷与真面预测](frame/rigid.md)在所有固定有限分量、W、$3/2<\rho<2$ 的宽纪录上给任意分离混色词的 Wick 式和单侧词的条件 Wick 式。$b_{tR}/g_{tR}$ 相对 $b_R/g_R$ 在固定紧倍率段一致趋于一，仍不判定体积分布的接触项 |
 
 ## 极点尺度与双层压力
 
@@ -405,6 +413,16 @@
 | D109 | C3、[条件卫星](blocktilt/satellite.md)、[两正两负](duplicate/square.md)，四分量另用[真面剂量](frame/dose.md) | [单轴条件四次式](blocktilt/last.md)在任意有限分量的整核饱和下给合点上界，结合真实剂量排除四分量饱和。另有[各色开边](blocktilt/bond.md)的预测约束 |
 | D110 | D109 的四次式、B89、[单副本换基](../large-charge/oddchannel.md) | [单轴 Walsh](fock/walsh.md)在偶指标逐份保持实根性与对角二荷反射内积。W、全部有限 $N\ge3$、$3/2<\rho<2$ 宽二荷纪录上 $K\not\equiv4\alpha^2G^2$ |
 | D111 | D91 的必要条件、D110 | [普通真桥小盒二访](frame/saturation.md)在 W 下去掉内端可积条件，$s,t,R$ 均为宽纪录时，定时概率及归一各阶矩均为 $b_R^2/(b_sb_t)$ 量级，可用合点根 |
+| D112 | D109、D110 的换基 | [近对反射](blocktilt/offset.md)与[偏离上界的尺度](blocktilt/surplus.md)量化非饱和性。[留轴矩阵鞅](blocktilt/reservoir.md)和[恢复误差](blocktilt/obscure.md)给非零余核的限制，该分支已由 C141 排除 |
+| D113 | D110 的换基、C3 | [偶磁表](fock/even.md)、[奇指标](fock/odd.md)、[双相判别式](fock/phase.md)及[内部协方差扣除](fock/subtract.md)给变换后的磁预测及二荷插入的正性约束 |
+| D114 | D113 | [强平移](forecast/displace.md)及[余项不变](forecast/constant.md)允许非零余核。[两次翻转](forecast/flip.md)、[真实纵场](forecast/move.md)及[逐阶换权](forecast/ladder.md)在面窗与远点退耦时恢复远二荷预测 |
+| D115 | C6、C74、[换端](replica/witness.md) | [真首达的整球](overlap/whole.md)和[正距离](overlap/distance.md)在磁谱总质量无限时将真首达点与完整可见轨迹分开。[局部擦环](overlap/localpair.md)及[合并后的无序资料](overlap/absorb.md)仍给相交费用 |
+| D116 | D115、C74 | [真点辅助桥](overlap/needle.md)和[反对称判据](overlap/spectral.md)显示，至少有两种磁质量时，真首达的反对称量从未动侧靠近与先取格点重合的值不同 |
+| D117 | D115、D113 的换基 | [同胞面端](frame/face.md)和[近面起窗](fock/shore.md)给整面相同格胞的首达质量上界。[有号面窗](fock/trace.md)、[整个未动侧](fock/sweep.md)及[深度分层](fock/depth.md)给首达向量在磁空间的投影上界 |
+| D118 | C8、[磁极点](arrival/polemode.md)、B92 | [三份正核](duplicate/polegram.md)、[双活轴主类](duplicate/poleclass.md)和[松开端口](duplicate/unpair.md)给全分量极点上的主字符。三四分量另有[一块换份](duplicate/flip.md)的整批定向耦合 |
+| D119 | [振幅格条件](../os/vector/cluster.md)、[无序对正性](discovery/gap.md) | [高偶荷投影](duplicate/harmonic.md)在 $N=2,3,4$ 有限图上按磁亏损乘对数控制全部单点 $2k$ 荷线性空间对磁 $2k$ 次幂的投影平方，$k\ge2$ |
+| D120 | [磁极点](arrival/polemode.md)、[方差比较](arrival/bochner.md)、[取点](cascade/alarm.md) | [反对称颜色余量](harmonic/skew.md)及[允许不同圈重叠](harmonic/mark.md)给磁极点上的方差、删量约束 |
+| D121 | C74、D115、[同侧触面](../continuity/real-wick.md) | [两刀排除横向偏移](overlap/excursion.md)证明，真首达时若可见右点恰在面上，则为可见首次越面且两种位置相同 |
 
 ## 尚缺的蕴含
 

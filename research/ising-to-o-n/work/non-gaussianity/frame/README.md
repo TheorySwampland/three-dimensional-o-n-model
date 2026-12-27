@@ -13,6 +13,8 @@
 | D90 | [双臂后的圈](../overlap/ordered.md)、[同臂二访](../overlap/center.md)及[终点壳平均](../overlap/shell.md)给 $C\le4\alpha$ 的平均上界 |
 | D91、D109 至 D111 | 合用后[稀疏必饱和](saturation.md)，与[单轴 Walsh](../fock/walsh.md)矛盾。只用[实锥条件四次式](../blocktilt/last.md)和[真面预测](layer.md)，无需内端可积 |
 
+由 C137 至 C142 还有更强的结论。在整个宽纪录范围，[有号回归](../forecast/complex.md)经[逐点实锥与卫星](../blocktilt/boost.md)和[一端多层报告](fan.md)给出[分离二荷的 Wick 公式](rigid.md)。仅假定 W 已将 $K$ 固定在下界 $G^2=2\alpha^2G^2$，并得到对任意分离词的真面预测。与此相邻的[附加变量估计](marginal.md)和[交错的实报告](interleave.md)不需要把所有点置于报告区的同一侧。
+
 在 D91 的直连稀疏反设下，D95 的[逐点取等和独立窗](../overlap/translate.md)继续确定双臂与两枚标记的全磁矩。还有[反射复制](../blocktilt/replicate.md)的 D102，稀疏时必有 $b_t/g_t\to0$，参见[磁报告](../matched/README.md)。仅假设整核饱和时，D94 的[四角不等式](../overlap/square.md)给出三点常数上界，仍与 D93 的下界相容。
 
 另有一条有限图路线。[二阶端点矩阵](contact.md)的[一行](row.md)可计算真实占时留取位，[三阶矩阵](ordered.md)精确表达两次标记顺序及余图二荷，可用来估计[首达概率](../duplicate/capacity.md)和[末次离开前的占时](../duplicate/backward.md)。D91 的推导不需要三阶压缩。
