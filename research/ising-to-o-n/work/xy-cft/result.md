@@ -2423,3 +2423,7 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1251 | [整批隐藏转移](leaf/whole.md)和[冻结输入的交换](sixshell/frozen.md) | X1244、[局部核](relative/matched.md) | 重新预测的振幅尚须控制 |
 | X1252 | [可预定任意高的谱截止](analytic/highcut.md)给[驻定弧内外事件的相对乘积界](analytic/highmix.md)，加性误差可取任意指定空间幂 | X1248–49、[模板更换](analytic/spectrum.md) | 小参数半径允许依赖所选幂。仍需给定环带后的比较 |
 | X1253 | [稀疏整块的转移](leaf/block.md)和[预报连续偏高的三维局部反例](sixshell/wire.md) | X1251、[原始后缀](sixshell/gap.md) | 反例底图和边权随体积变，不排除同一临界 XY 的结论 |
+| X1254 | [低带的切面读数](leaf/glass.md)、[环带插入收缩](leaf/instrument.md)、[驻定场上的二阶字母核](leaf/actual.md)和[一面真壁的预测](leaf/mirror.md) | X1252、[场的球芽](multiplication/germ.md) | 完整外幂的连乘还需空隙。真壁要求微观反射对称 |
+| X1255 | [一条内沿的读口](closure/margin.md)、[四分之一域](closure/quadrature.md)和[两张图的交换开路](closure/exchange.md) | X1243、[同一底能的位移](closure/chain.md) | 有正宽的内沿，宽度趋零时尚需一致比较 |
+| X1256 | [条件读回](extended/readback.md)、[低行登记](extended/register.md)和[延迟压缩](extended/delayed.md)给[高矩](extended/moderate.md)、[局部代表](extended/canonical.md)。[重排](extended/lump.md)、[整盒和](extended/shellsum.md)、[加权似然](extended/weighted.md)及[小事件的真二阶](extended/truth.md)给[模平移差的实际二阶界](extended/square.md) | X1245、[反号偶上盖](analytic/wash.md) | 允许全部物理荷。上界仍含完整三次行 |
+| X1257 | [逐档耦合](frontier/sweep.md)、[延后第二类标记的连通树](frontier/tree.md)及[整带清单](frontier/crossing.md)给**[条件分隔的固定深度稀疏判据](frontier/renew.md)** | X1253、[锥形先决](leaf/cone.md)、[逐档实验](interior/ladder.md) | 需要一份有原始分隔的正近似及互离坏事件的乘积界 |
