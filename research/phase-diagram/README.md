@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+[固定投影后的纵向符号](work/approach/screen.md)给出跨边界的逐记录多项式放大界。[球谐串联](work/manyaxis/heatcount.md)另有超几何次数公式，[弱并联](work/manyaxis/harmonicjoin.md)可在任意球谐起始次数上保留热核幂界。
+
 三、四分量在有限各向同性图上已有[整星逐色比较](work/enhancement/peel.md)及[纵向多项式版](work/enhancement/powers.md)，只用被测点的度数和总作用上界。[多处改动](work/enhancement/sleeve.md)可作相对比较，另有[任意多个远隔树的奇偶估计](work/enhancement/frond.md)。四分量的[完整边缘](work/rim/marginal.md)允许任意有界测试及任意高次外腿。这些估计控制热导数的绝对值，未给各向同性升键的正下界。
 
 [三个非负窗的反例](work/coneprobe/three.md)排除在两根最强空轴上补形式轴后直接使用三角形的整函数稳定性。可以只检验三份窗的同一复参数，窗在每一点可以任意接近同比例。原来的真实三空轴结论保留。
