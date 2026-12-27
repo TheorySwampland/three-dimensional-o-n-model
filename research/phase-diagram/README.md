@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+[四分量](work/stream/transfer.md)与[三分量](work/stream/axis.md)的实际活动平面现可传递固定温差。若 $M(\beta,\beta-q_*,0)=0$，则充分小的固定 $s>0$ 有 $M(\beta+s,\beta,0)=m_*(\beta+s)=0$，不要求 $\beta$ 在发散区。核心是将有序插入的真活动键响应压在[半径响应与原二点](work/stream/step.md)内，不再损失对数。这条方向比较还不能从各向同性开区间无序得到正减量无序。
+
 [真实单镜传递](work/relay/mirror.md)在三、四分量的假想无序带内也有了研究证明。先用半径表熵界控制[被动钉扎的联合密度](work/relay/price.md)，再从一批套环中选一对壁。真实全自旋的[远端预测](work/relay/strong.md)及[有限矩位置差分](work/relay/power.md)可用于低于体积幂的中性记录。传递式对有界插入保留任意多项式余项。
 
 在[零场表的有序耦合](work/shield/radial.md)上，整座内盒的两向相对熵已趋零。[定表角图的强预测](work/enhancement/sand.md)给任意磁聚点两侧共同的面芽，真实全自旋在磁柱上的投影也收敛。在[被动硬壁的环内](work/enhancement/islet.md)可改用确定的有限磁分箱，不要求环上的极限磁律与原磁聚点相同。
