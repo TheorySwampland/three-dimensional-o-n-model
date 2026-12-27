@@ -64,3 +64,4 @@
 | L58 | **[一侧或两侧为正驻定律的相对小事件洗去](mixwash.md)**。正驻定侧占优的符号只用一次内外估计 | L56–57、[共同次序](../joining/order.md)、[薄圈下界](../joining/thin.md)、[面积计数](../analytic/area.md)、[实际侧的平方 Hellinger 余量](../analytic/wash.md) |
 | L59 | **[非磁三次的单壁检验可贴一整张平面，外加五面的预测有倒数矩下界](dome.md)**。只按真面密度平方重抽时，可能失掉的质量精确给出远端条件协方差 | [中心分位数与密铺](../pulse/cube.md)、[长方体真壁](../pulse/shape.md)、[物理角上的条件振幅](../fixed/test.md) |
 | L60 | **[一只固定形状的闭壁费用检验无穷占据](firstmoment.md)**。在任一遍历的最外层驻定选择上，只须该形状的真壁预测二阶费用在正质量样本内有限 | L59、[热过度性](../pairball/excess.md)、[实际占据与调和投影](../pairball/lifetime.md)、[单位加倍](../fixed/station.md)。未给出闭壁二阶上盖，有限时无标记退出仍需另证 |
+| L61 | **[全体保球运动和样本共用入口测试](common.md)**。任意概率混合仍有一以下矩，驻定平均给一份零伸缩权且平移热调和的函数 | [低带相消](../fixed/power.md)、[完整热迹](../copy/purity.md)、[子球作用](../pairball/affine.md)。仅在[单位加倍](../fixed/station.md)的零端值分支，未排除非零函数 |

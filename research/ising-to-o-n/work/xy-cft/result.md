@@ -2493,3 +2493,7 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1317 | **[单个聚点无可独自保留的三次正底轨道就有 W，且反例须有真实窗口上可见的高壁值](activation/visible.md)** | X1312、X1316、[有限高度消去](extended/admissible.md)、X1298 | 不限磁重数。未排除真实可见的三次非磁正底 |
 | X1318 | [两实际时刻的互距次数](extended/polar.md)、[后验余项求差](extended/versus.md)、[共同选势](extended/partner.md)给[实际整柱和漂移高阶割线](extended/secant.md) | X1305、X1309 | 共同驻定参照，互距下限可取任意预设大次幂 |
 | X1319 | [共同光滑延拓上的误差变化](extended/elastic.md)和[相对熵扣除磁项后的近似数据处理不等式](extended/entropy.md) | X1305–1306、X1318 | 保留互距的二次及到驻定律距离的近 $\rho-1$ 次，未得严格压缩 |
+| X1320 | [同一异常下每条外横带都有恢复密度趋零](closure/ribbon.md)、[普通中面的最坏角](closure/shock.md)和[两份外角的预定内测](closure/hinge.md)给[单份真实板上的两种固定检验可以互换](closure/diagonal.md) | X1310、[内端热半幅](density/swap.md)、[原板横移](twoleg/pass.md) | 互换条件质量下界可依赖所选的横带 |
+| X1321 | [全体保球运动及样本的共同入口测试](leaf/common.md)，以驻定平均取一份热调和函数 | [低带相消](fixed/power.md)、[物理热迹](copy/purity.md)、[单位加倍](fixed/station.md) | 真壁端值为零的分支。未排除正底矩无穷的非零函数 |
+| X1322 | **[只有近处的一项要高于三的衰减，额外幂误差几乎不损失地传到最高矩](activation/cap.md)** | X1316、[两端余项相乘](equator/remainder.md)、[三以下传递](trial/rate.md) | 高幂项只作用于一份细层检验，另一个因子取较远的旧壁 |
+| X1323 | **[W 失败则能在一份小字母事件的预测上看见三次非磁正底，所需高度降至近负 $\rho$ 次](activation/height.md)** | X1317、X1322、X1313、X1298 | 高度下界近负 $\rho/2$ 次。字母事件在实际端的概率介于近 $2\rho$ 和近 $\rho$ 次之间 |
