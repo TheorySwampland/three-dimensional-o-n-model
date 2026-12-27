@@ -1090,6 +1090,9 @@
 | H188 | [长度通道的高频信息](work/pressure/laguerre.md)用 Laguerre 系数支付近邻读数在两种转移中的阶乘费用 | [两层梯度](work/radial/gradient.md)、[二值探针](work/center/probe.md) |
 | H189 | [正场热涨落中的磁化因子](work/pressure/pilot.md)在全分量得 $M p_{\beta\beta}\lesssim h^{-5/9}$，压强梯度有一致四分之一温度模 | A3，H187，H188，[后验分块](work/anisotropy/posterior.md)，原单元的正场能量方差 |
 | H190 | [有序集边缘及真键响应](work/pressure/quarter.md)在 $N\ge3$ 零磁化点两侧给任意 $\theta<7/104$ 的磁化上界，所有分量的全温区真键对数响应五次方可和 | A14，H152，H154，H157，H164，H189 |
+| H191 | [低于体积幂的历史界](work/scalar/history.md)在 XY 给任意磁聚点上整球预测的强二阶预紧及非零性 | [原单元的单镜传递](../ising-to-o-n/work/xy-cft/screen/crossbox.md)，[后验矩](../ising-to-o-n/work/xy-cft/channel/power.md)，[强投影](../ising-to-o-n/work/xy-cft/aperture/germ.md) |
+| H192 | [不动场记录上的首标量](work/scalar/unit.md)给两磁点协方差及任意下一半径的范数比 | H191，[有限带定号](../ising-to-o-n/work/xy-cft/oddgain/control.md) |
+| H193 | [从光滑角对回到最近邻键](work/scalar/plant.md)，若 XY 各磁聚点伸缩不变则真实键能必有非零首标量振幅，给两键、两外腿及整个局部单态的幂 | D72，H191，H192，[首层间隔](../ising-to-o-n/work/xy-cft/oddgain/band.md) |
 
 ## 尚未闭合的目标
 

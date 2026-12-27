@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**XY 最近邻热响应。** [整球记录](work/scalar/history.md)与[首标量定号](work/scalar/unit.md)连接原格和共形谱。若每个磁聚点都伸缩不变，[固定一次窗宽](work/scalar/plant.md)给真键对两枚远处磁腿的非零响应，幂严格低于三。只知长对数窗中不动场附近的时间占比趋一，尚不能逐次应用。
+
 **临界零场二荷与真实邻温。** [两枚外腿](work/fieldpower/outer.md)和[场与温度的应用](work/fieldpower/thermal.md)给全分量的磁化下界改进因子及二至四分量真实磁化率倒数的连续模。因子只用 $\beta_*$ 的二荷比。[真实倒数界](work/pressure/envelope.md)把该因子在磁化下界中的次数提到一。$N\ge3$ 时还可用[任意盒连续模](work/pressure/modulus.md)，所需观测尺度由真实磁化定标。若该比可任意小，$M(h)/h^{5/11}$ 趋于无穷。若仅在一列场上同阶，[邻温零场盒和](work/fieldpower/single.md)在全部 $N\ge3$ 也至多损失四次对数。保留原表时，[留盒步数](work/percolation/envelope.md)及[轴向质量](work/percolation/time.md)另给全分量的弱侧界。
 
 **零场真键。** [径向方差](work/pressure/radius.md)把真键加权和的方差控制在辅助磁窗方差的立方根乘一个加权平方和内，适用全部有限分量。[零磁化点的真实扰动](work/pressure/leverage.md)可在 $R$ 盒逐键改动 $c R^{-7/3}$，[任意系数的指数矩](work/pressure/weight.md)只用 $\ell^{9/7}$ 范数。尚缺真实响应下界。
