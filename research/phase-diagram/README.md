@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**四分量的弱块反向比较已有[双重指数的范围](work/stream/surplus.md)。** 用[同一角图上先求行和](work/stream/row.md)和[有限搜索](work/stream/brief.md)，在 $\delta=\gamma-\kappa+u$、$\ell=1+\log(\min(V,1/h))$ 且 $\delta(1+\log\ell)^B\le1$ 时，活动点积对两块键的响应绝对值都和单点势响应同阶。[正场相界](work/stream/stroke.md)满足相同局部条件时斜率不损对数。各向同性基点减被动键 $s$ 后的磁化至多为加 $Cs$ 单点易面后的磁化加 $K\exp[-\exp(c s^{-\eta})]$。尚未判定两块响应相减的符号。
+
 [固定投影后的纵向符号](work/approach/screen.md)给出跨边界的逐记录多项式放大界。[球谐串联](work/manyaxis/heatcount.md)另有超几何次数公式，[弱并联](work/manyaxis/harmonicjoin.md)可在任意球谐起始次数上保留热核幂界。
 
 三、四分量在有限各向同性图上已有[整星逐色比较](work/enhancement/peel.md)及[纵向多项式版](work/enhancement/powers.md)，只用被测点的度数和总作用上界。[多处改动](work/enhancement/sleeve.md)可作相对比较，另有[任意多个远隔树的奇偶估计](work/enhancement/frond.md)。四分量的[完整边缘](work/rim/marginal.md)允许任意有界测试及任意高次外腿。这些估计控制热导数的绝对值，未给各向同性升键的正下界。
