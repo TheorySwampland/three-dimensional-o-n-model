@@ -18,3 +18,7 @@
 | Tg6 | [进入别的待测胞的次数](branch.md)及[各层分别停止](stop.md) | Tg2、Tg5、[辅助图权](../leaf/attach.md) |
 | Tg7 | **[任意停止反链的概率幂](probability.md)**。最细待测层增大时与目标律的差有额外下降 | Tg6、[末端配对](../leaf/terminal.md)及[实际共同尺度](../leaf/zoom.md) |
 | Tg8 | **[驻定弧的整圈分隔](local.md)**。允许两端任意细记录 | Tg7、[深组](../leaf/under.md)、[微层以下](../frontier/bottom.md)、[原格试验](../interior/ladder.md) |
+| Tg9 | **[完整带允许球面、长方体、下闭预读和变尺度网](wall.md)**，驻定弧有球面及长方体 Markov 性 | Tg8、[切面](../analytic/openring.md)、[共同预读](../analytic/graded.md)、[变尺度网](../sixshell/net.md) |
+| Tg10 | [逐层常数分摊和局部极限](translation.md#直角域上的常数分摊)，[微观各阶系数有指数精度](rate.md) | Tg4–7、[双端式](../realization/solve.md) |
+| Tg11 | **[正试验自微观尺度起逐层平移不变](translation.md#消除来自远端分块的相位)**，固定柱在共同小球全纯 | Tg9–10、[基点任意阶差分](../channel/spacing.md) |
+| Tg12 | **[每一层的格面反射正性](face.md)** | Tg10–11、[对称的校准](../realization/reflection.md) |
