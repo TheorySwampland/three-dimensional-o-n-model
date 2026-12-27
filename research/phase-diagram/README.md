@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+在同一收缩段反设下，[两种相对幂](work/enhancement/turn.md)和[齐次场两荷分解](work/enhancement/loft.md)已移到有限尺度。后续[加权斜率](work/enhancement/sandbar.md)允许普通与二荷的单点端因子没有统一高矩。
+
 尝试将 H743 定量化时，[收缩段反设](work/enhancement/stair.md)是从活动发散点增键 $q$ 后的磁化可以比每个固定的 $\exp(-q^{-A})$ 都小。已取得[方向混合误差](work/enhancement/mist.md)、[两个绝对幂](work/enhancement/mantle.md)和[有限尺度的自由盒放大](work/enhancement/lantern.md)。[反对称角 Gram](work/enhancement/stride.md)给出了增大中性窗的工具。
 
 三、四分量在首次发散点的足够小邻域，以 $S=M_0/h$、$m=\Theta(u)S$ 和参考平均步数 $L_*$，[真实正场宽度](work/approach/splitwidth.md)至少为 $c\min\{u,\log(2+m/L_*)/m\}$。三分量先把两根强轴的差额并到一根轴上，使用[一根最强轴的路长](work/approach/strong.md)。
