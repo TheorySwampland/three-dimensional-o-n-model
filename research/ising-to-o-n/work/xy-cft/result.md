@@ -2232,3 +2232,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1144 | **[半宽 $d^{-\tau}$ 内两侧对数比至多 $d^{\sigma/2}$，合计例外质量小于任意预定的 $d^M$](precision/ratio.md)** | X1143、[固定磁带](multiplication/weak.md) | 所需窗口长度为依赖 $M$ 的固定倍对数。$\tau,\sigma$ 可不依赖 $M$，没有所有阶共同的收敛半径 |
 | X1145 | [整盒一次式在原 $\rho$ 阶概率根距离上的误差](precision/tangent.md)，达到半峰的盒半宽有界 | X1144、X1102、[全部矩的谱尾](relative/variation.md) | 所需窗口距离上盖与当前层同阶。任意磁重数 |
 | X1146 | [从最近出界取得双向余量](precision/depth.md)及**[任意磁重数的真实一步检测与有限柱配准](precision/speed.md)** | X1145、X1081、X1096、[真实表方程](analytic/drift.md)、[固定核插入](analytic/limit.md) | 无非磁三次正底的基点。速度包络不被时间尾盖住时有 $w\lesssim d^\gamma$ 及 $d\asymp\lvert x-x_*\rvert$ |
+
+## 三次中心的各阶实际方程
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1147 | [联合表上的准确补读差及高矩小势](taylor/local.md)与[形式前缀原函数](taylor/prefix.md) | X1131、X1144、[鞅差总和](equator/balance.md)、[多项式层权](relative/graded.md) | 任意磁秩，仍取无非磁三次正底基点的共同对数窗口 |
+| X1148 | [实际条件对数和后验的 Taylor 公式](taylor/posterior.md)给[势及归一泛函的两组真实递推](taylor/update.md) | X1147、[内部对数](equator/columnpair.md) | 真实律只在两端使用，误差可取任意固定幂 |
+| X1149 | **[任意固定阶的有限维漂移与全部柱泛函](taylor/center.md)**。中心参数为实际磁三次层，可直接换到真实柱 | X1145–1148、[全部矩下的势谱](relative/variation.md)、[反向收缩](relative/graded.md) | 形式方程唯一，未给统一解析半径 |
+| X1150 | [一步导数与幺幂标记的交织及正配对](taylor/metric.md)，得到按阶的反对称误差控制 | X1149、[驻定两点互易](weakform/reciprocity.md)、[复弧整依赖](weakform/jet.md) | 同一规则预留中央一位。先求导再取驻定商 |
+| X1151 | [真实柱的共同嵌入与时间尾](taylor/chart.md)给**[任意无非磁三次正底开片内稠密的对径连通正式方向](taylor/direction.md)** | X1149–1150、[方向](relative/direction.md)、[实形式取弧](relative/arc.md)、[共用标记](relative/family.md) | W 失败的必要条件。磁重数为二时要求中心漂移在该稠密集上所有阶为零 |
