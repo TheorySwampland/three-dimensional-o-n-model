@@ -154,6 +154,8 @@
 | B106 | B105、[平移平方](../continuity/cone-source.md) | [去掉未知色的指数边](flux/factor.md)、[逐因子的等号](flux/incidence.md)允许同时测未报告两轴的内积。所得边因子有固定的归一式 |
 | B107 | [宽纪录上的普通核](twoplane/regular.md)、[磁红外消失](summable/vanish.md) | [真边交换子](overlap/commutator.md)迫使两外端反对称连通四点的逆磁核范数按 $R g_R$ 的负幂增长，不使用 W |
 | B108 | [实际中段](armmass/middle.md)、[异号外臂的旧界](armmass/seventh.md)、[单边重数](../switch/visit/mark.md)、[带窗高荷](slow/quartic.md) | [两头共用磁场](armmass/paired.md)在所有分量按三、四荷的几何平均控制中段二荷积分。三四分量保留四荷的 $1/5$ 次幂，同尺度费用至多 $C R^6 b_R^{22/5} g_R^{-6/5}$，不加小幂 |
+| B109 | B89、B102 | [延长条件链](frame/fold.md)对任意可逆链给两端相隔多走 $2l$ 步后的联合概率下界。在 $1<\rho<2$ 纪录上，真面中间二荷插入保留两端联合概率任意接近一次的幂，角频率层与单轴 Walsh 层可在横向平均后使用 |
+| B110 | [实场交错](traceaxis/tilt.md)、[两枚正平方](largefield/boost.md) | [冻结横向振幅](axispair/freeze.md)以两份斜率比较两律亲和度。[仅一枚正根](axispair/spike.md)给两窗常数十六。[首根分裂](axispair/pencil.md)用两类源对同一张表作比较。[两窗模型](axispair/example.md)及其[角系数](axispair/test.md)、[整张单位球表](axispair/array.md)说明只用列出的锥与角条件仍允许反向斜率，例子的相互作用不同于原图 |
 
 ## 桥、圈和磁链
 
@@ -341,6 +343,14 @@
 | C180 | C172、C173 | [单点行](harmonic/row.md)、[多阶混合](harmonic/mixed.md)、[后验](harmonic/after.md)及[整函数系数](harmonic/entire.md)允许[后取标记](harmonic/choice.md)。由[倒根部分和](harmonic/kyfan.md)得含重根分支的高频响应界 |
 | C181 | C164、C165、C173 | [归一四阶的奇异值](forecast/frequency.md)给同对或补偿后的频率界。[可见根二次和](forecast/square.md)有限时小窗可见四阶获得严格小量 |
 | C182 | C175、C164 | [双荷双窗的三角结构](forecast/diagonal.md)刻画大窗三次内窗一次的亏损趋零时的次数限制，次数相等部分由两个单向配分确定 |
+| C183 | C142、C144、[实锥](../continuity/cone-source.md)、[指数项](onset/type.md) | [单个角平面](frame/circle.md)、[层间不变](frame/stationary.md)及[失去二阶矩时的最低次项分离](frame/arc.md)在全部宽纪录给真层角指标的稳定整函数及完整磁反射等距。给定平行层间不变的指数项，普通磁整函数仍有原均值 |
+| C184 | C183、C143，或 C183、[可积纪录](blocktilt/vanish.md) | [对侧真实磁平方](frame/absorber.md)在可积纪录给指数项的吸收上界和面窗恒等。用[单段真实势](frame/cone.md)及[分段拼接](frame/glue.md)在四分量可去掉可积性 |
+| C185 | C179、C168 | [三次对二次](duplicate/prism.md)经[两枝](duplicate/branch.md)、[同一臂上的标记](duplicate/strand.md)与[指定终点](duplicate/thirdshell.md)给真实三臂单位下的余项恰为零，允许三阶相对响应趋零 |
+| C186 | C185、C178、C168 | [逐点比较](blocktilt/compare.md)、[原点下界](blocktilt/corner.md)、[三层乘积](blocktilt/middle.md)、[旁观臂](blocktilt/bystander.md)和[判别式](blocktilt/discriminant.md)在全分量给三荷真实单位的尺度传递。二荷比 $q$ 趋零时内外三荷比上限为 $(3/4+o(1))q^2$，假设两层内核各有向外正则半径 |
+| C187 | C185、C179、C168 | [固定数目弱臂](blocktilt/armbound.md)、[单处真点](blocktilt/armresponse.md)及[多枚真二荷](blocktilt/armend.md)将宽纪录的真实单位传递扩展到任意固定阶，全分量，内核有向外正则半径。[三次原点](duplicate/residue.md)给指定云的相对递增系数 |
+| C188 | C164、C165、C181 | [分开可见磁谱](forecast/projection.md)、[逐阈值比较](forecast/spectrum.md)及[两份内外窗](forecast/double.md)控制自由磁腿。[三层壳](forecast/shell.md)给[近场消失](forecast/contact.md)，由[实横向报告](forecast/union.md)与[同时取上界](forecast/cascade.md)得到连续宽纪录上的幂界 |
+| C189 | C173、C175 | [两份三比一亏损](harmonic/bilateral.md)给相对主根与二次和上界。[频带](harmonic/phase.md)和[高阶同号腿](harmonic/charge.md)给小损失时的增长区间，作用于有限图 |
+| C190 | C173、C168 | [一根弱腿](harmonic/weak.md)与[报告以后](harmonic/weakpost.md)保留极限磁整函数。[同心壳](harmonic/halo.md)和[外部消去](harmonic/outside.md)给单远腿的四阶节省，从而得[弱外腿整函数分离](harmonic/decouple.md) |
 
 ## 极点尺度与双层压力
 
@@ -491,6 +501,11 @@
 | D141 | D138、D139、[交换性](fock/exchange.md) | [首达后小胞](fock/cell.md)与[裸辅助表](fock/drift.md)的一访下界经[反号直连腿](fock/residue.md)，得到[一访的精确替换](fock/contact.md)。在正首根分支扣除任意固定批裸桥，保留共同续走倍率。[五分量二访](fock/gram.md)亦有相应下界 |
 | D142 | D139、[有号探针](arrival/linear.md) | [任意多枚真点](overlap/forest.md)允许保留原桥续走权。[多点消去](overlap/orthogonal.md)对裸表上的[第三点](overlap/third.md)给例外方向平方和界 |
 | D143 | [逐列减速](discovery/column.md)、[向量估计](flux/stripvector.md) | [同一份逐面时钟](flux/stripprice.md)、[稀疏方向](flux/striprare.md)、[系数分档](flux/stripband.md)及[分离格柱](flux/stripcross.md)将三四分量 $\rho=1+\eta$ 的判据归到[一张薄层上](flux/stripmass.md)相对协方差的高于一次的矩，需 $\eta$ 对应该矩阶充分小 |
+| D144 | D141、D134、B110 | [首根的前缀条件](axispair/prefix.md)和[横向报告](axispair/report.md)把真实两窗斜率约束带回首达前缀 |
+| D145 | D141、D139、[可积纪录的二荷](blocktilt/vanish.md) | [在当前图合并](overlap/merge.md)及[前缀换端](overlap/stitch.md)把[裸表后的时间律](overlap/trace.md)确定为参考桥加一次拼接。全分量可积纪录，保留此前固定批裸桥的格点资料 |
+| D146 | D145、B110 | [负平方势](overlap/tilt.md)将极点余量换为[开侧跳率](overlap/levy.md)上的逐对界，给[入口密度的指数矩](overlap/poisson.md)和[途中记忆](overlap/markov.md) |
+| D147 | D141、D139 | [奇数枚磁腿](fock/cluster.md)、[磁窗穿过内盒](fock/open.md)、[有号场](fock/signed.md)及[同向比较](fock/align.md)在至少五分量给宽纪录零倍率的换端。加上[任意内势](fock/killed.md)，真桥的二点改变量仍只有一行 |
+| D148 | D143 | [同向实场](flux/stripfield.md)和[双份同一时钟](flux/twinscan.md)、[远对尾部](flux/twintail.md)、[两份标记](flux/twinmark.md)把三四分量快纪录的反设传到[稀疏位](flux/twinbit.md)或[分离小盒](flux/twincell.md)的无自适应实验。可积纪录另有[单次位标号](flux/twinmargin.md)和[邻点传递](flux/twinlocal.md) |
 
 ## 尚缺的蕴含
 
