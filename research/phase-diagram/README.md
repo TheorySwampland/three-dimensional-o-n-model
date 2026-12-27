@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H676–H679 给假想带一条不要求标量原函数局域化的判据。先用[有宽度的应力窗](work/track/packet.md)证明[迹与共形性的等价](work/track/trace.md)，再用[迹的时间导数](work/track/axis.md)作四次权的解析试验。所需物理网输入包括实际角上界。
+
 H669–H675 在三、四分量[假想带](work/passage/scale.md)的活动磁聚点上，先由[给定原表的双网](work/enhancement/wave.md)和[二阶速度修正](work/flat/shear.md)取得相对局域守恒张量。在另加共形的聚点上，单网足以识别[首标量](work/flat/first.md)，其能量严格低于三。此处未用全部聚点共形。
 
 H662–H668 从[同一块活动端板](work/track/thermal.md)给周期压强与热迹。三、四分量假想无序带内，量子记录保留全部球面坐标，[单位速度](work/track/plate.md)和[正距信息](work/track/rank.md)已接到原单元的物理网路线。各结论为研究推导，尚依赖所引原稿。
