@@ -21,7 +21,7 @@ $$
        F_I&=\pi[X^2Y^2\prod_{i\in I}U_i V_i],&
        D_I&=\pi[X^3Y^3\prod_{i\in I}U_i V_i],\\
        H&=F_\varnothing=b_s^2,&
-       L&=\max_{i=2,3} F_{\{i\}},\qquad J=\{2,3\}.
+       J&=\{2,3\}.
  \end{aligned}
 $$
 这些量都是配反射共轭的平方范数。有

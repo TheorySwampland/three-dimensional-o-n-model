@@ -57,3 +57,4 @@
 * [一、二荷逐点界](../armmass/commonthird.md)、[平面振幅 FKG](../../os/vector/cluster.md)、[稳定表](triple.md) → [反射转向 (2)–(5)](turn.md#结论)。三、四分量不借 W，二荷内档仅须任意固定指数的纪录，三荷仍按真二点给价。(4) 的三点转向适用于全部有限分量。
 * [三点转向](turn.md)、[两团下界](../onset/pin.md)、[六面传播](../../continuity/prediction.md) → [两尺度上界 (1)](ratio.md#两尺度上界)。全部有限分量，无 W。三荷内向指数小于七时，外端自动满足小于三的二荷纪录。关键是逐次保留上一对近腿。
 * [两色分格](visibility.md)、[任意指数内档](turn.md)、[两团](../onset/pin.md)、[两极点](../harmonic/nativepair.md) → [真三荷投影 (1)](positive.md#假设与结论)。三、四分量，外端二荷纪录只须指数小于三，整份证明去掉 W。
+* [逐对冻结](ratio.md)、[任意指数内档](turn.md)、[投影下界](positive.md) → [三荷下指数小于六 (1)](selection.md#结论)。三、四分量无 W，有正对数上密度的真实三荷投影。加[最小二荷增长](../fock/row.md)时为正对数下密度，外二荷指数可趋近 $37/16$。
