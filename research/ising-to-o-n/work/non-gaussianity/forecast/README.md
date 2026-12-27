@@ -72,3 +72,4 @@
 * [两窗第一零点的幂界](pairlaw.md#结论)在[两份单腿亏损](../harmonic/bilateral.md)之外另证 $\omega^8\lesssim R_f R_w/L^4$，适用于全部 $N\ge2$ 和任意有限铁磁球面图。两种荷的行列式在固定半径上只需估计交叉块经过主块时的加权平方和。
 * [逐档计数](binwise.md#结论)从[两窗幂界](pairlaw.md)再取两段相邻的反向角。令 $q=\sqrt{R_fR_w}/L^2$，则两窗配分归一倒根超过 $t$ 的枚数至多 $Cq/t^4$，特别 $(M/L^2)^6\lesssim R_f R_w/L^4$。
 * [短谱带间的平方运输](transport.md)在[两份单腿亏损](../harmonic/bilateral.md)和[反向谱隙](../harmonic/resonance.md)上，将整个倒根质量移到 $C\,dv/v$ 以下。每个 $[t,2t]$ 内的对数位移平方费用为 $O(q/t)$，各聚集区间的质量超过容积时可按三次合计。
+* [全色首根小场](color.md#结论)把[任意位置的中心累积量](allroot.md)和[逐行总变差](cone.md)相接。在所有 $|H_i|\le c_N f_i/\sqrt{\lambda_f}$ 的复色格点背景，任意颜色、任意位置读数的中心累积量均按原图取模方差有界，宽纪录还有协方差差的算子界。
