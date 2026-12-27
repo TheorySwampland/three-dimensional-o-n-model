@@ -24,6 +24,7 @@
 | P16 | [自由端整截面相对同截面无限柱的反向对数矩](cylinder.md)及低能态稀有性的排除 | [四段迂回](../entropy/log.md)、[补棱与迭代](../entropy/iterate.md)、[热对角与自由端](../operator/return.md) |
 | P17 | [双曲球卷积的严格正平方根](hyperbolic.md) | [临界体积律](../oddgain/volume.md)、一维高斯混合 |
 | P18 | [三能稀有记录的等变点与方向信息下界](escape.md) | [稀有载体](../oddgain/carrier.md)、[临界体积律](../oddgain/volume.md)、[物理荷](../fixed/part.md) |
+| P19 | [正侧壁的镜像柱与无限静止正盖](roof.md) | [正壁两缝归约](../twoleg/pillar.md)、[薄层迭代](../separated/plate.md)、[联合谱锥](../../ward/flux/cone.md) |
 
 P1、P4 中的二元严格性可先单独使用，分别进入[物理协变性](../armmotion/boost.md)和[曲边精确对偶](../cofinal/exact.md)。P3 讨论磁空间上的扩网，P5–11 的主线在物理空间上完成。[磁空间的薄口版本](frame.md)及[条件几何模型](opening.md)独立保留，P10 用后者的抽象比较和光坐标计算。P7 用 P6 中的物理切口和模群。[单侧费用](../screening/rail.md)的前两节只须 P5–6、开片传播与直缝，P8 无须先有 P9。P9 以后才使用有界臂的额外费用，P11 才需两侧交换次序。
 

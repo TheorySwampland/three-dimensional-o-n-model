@@ -1521,3 +1521,20 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X753 | [双标记的角模](oddgain/matrix.md)、[运动径向参数](oddgain/moving.md)及[固定径向参数](oddgain/legendre.md)给逐自旋正性与高频应力首项 | X731、X627–628 | 尚未给出所需的低自旋四点约束 |
 | X754 | [真实 Hellinger 余项](multiplication/hellinger.md)与[次指数盒权](multiplication/rare.md)把同阶逃逸限制在指数罕见记录。[独立块重抽](aperture/resample.md)和[强度平均](aperture/strength.md)给同阶收缩，[单位窗高秩](column/rank.md)可控 | X736、X740、X732 | 还须对坏路和块外条件作估计 |
 | X755 | [各阶光滑换表](rayleigh/jet.md)、[一次矩谱](sampling/moment.md)和[单格平移校准](sampling/axis.md)及[仪器导数](sampling/derivative.md)给新的提升条件。[Casimir 右端与维三的周期配对](weakform/gap.md)在字母间隙恒定 | X738–739、X733、X715 | 周期配对尚未消去单个能量三投影 |
+
+## 稀疏面片、漂移系数及整圈几何
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X756 | [漂移投影](modulus/driftindex.md)及[一次矩谱](sampling/vector.md) | X739、X755、X715 | 未证漂移为零 |
+| X757 | [内洞到外部](armmotion/outer.md)和[双切环](armmotion/annulus.md)使跨层任意幂只差共同事件排除 | X614、X641、X627、[配分](stress/common.md) | 给定不动场 |
+| X758 | [正壁短室](mask/bridge.md)及[镜像柱](pulserow/roof.md)可用[三面延长](twoleg/rectangle.md)比较 | X743、X702、X725 | 两柱事件未必含正质量镜像乘积 |
+| X759 | [稀疏面片](operator/mesh.md)与[小面积开集](clock/scatter.md)可恢复磁记录，[互离多孔](surplus/spaced.md)有线性总相关上盖 | X721、X743、X693 | 未恢复整物理网 |
+| X760 | [无限指定](guard/infinite.md)有远端幂衰减 | X734、X668、X622 | 逐层稀疏 |
+| X761 | [双锥展开](copy/ope.md)、[跨时段荷](copy/segment.md)、[双权平衡](fixed/balance.md)及[单侧正锥](pulse/orthant.md) | X750–751、X729、X730、X701 | 须识别位置差 |
+| X762 | [应力矩的条件刚性](pairsector/variation.md)及[单态上缝合](pairsector/sew.md)用纯应力及另加一对磁腿的响应检出维三单态 | X728、X715、X742 | 只测纯应力还差磁对能量图界、局域传递和远端向量上盖 |
+| X763 | [统一扭度隙](oddgain/twist.md)与[扭度变换](oddgain/transform.md)给[高自旋谱窗的全秩负偏移](oddgain/shift.md) | X753 | 涉及后裔，尚未排除全部边缘方向 |
+| X764 | [同弦圆盘](secant/crescent.md)、[内帽](secant/notch.md)给[径向正角测度](secant/radial.md)及[几乎处处全步长导数](secant/point.md) | X744–745、X703 | 任意聚点。尚未排除半径联合测度的奇异部 |
+| X765 | [圆盘短管的多点接触](membrane/slice.md)、[平滑乘积](membrane/prepared.md)及[近三半阶的模余项](membrane/smooth.md)控制带远槽的形变 | X745、X747 | 依各文的能量域与间距 |
+| X766 | [共同半径消去](cofinal/cancel.md)、[外部效果](cofinal/label.md)和[有限矩阵试验](cofinal/menu.md)把[分离楔](selection/wedge.md)及[正时距插入](selection/euclid.md)接到整套有号读数 | X746、X681、X704 | 正时距解析，尚无全空间积分驻值 |
+| X767 | [弧管分步形变](membrane/flank.md)、[接触替换](membrane/collision.md)、[共用外测](cofinal/actual.md)及[三份菜单](cofinal/triple.md) | X765–766 | 固定原子数及分离条件 |

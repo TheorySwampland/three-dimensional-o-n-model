@@ -42,5 +42,7 @@
 | [A36 根商配对](pairing.md) | A35、[维三根商](../multiplication/contact.md) | 一只有界内盒与完整外表给真实的正配对。局部标记作用于相同的维三根商，只证实部一步的驻定响应 |
 | [A37 祖先四角](rectangle.md) | [实际固定通道](../relative/step.md)、[匹配分隔](../relative/matched.md)、[有限盒得分](../modulus/score.md) | 多项式盒权真实割线只需向细层追溯两重对数深度，即有任意分离块的指数小混差与根梯度的指数空间尾。没有使用最坏外表 |
 | [A38 真实增读链](chain.md) | A37、[分档补读](../interior/ladder.md)、[整盒峰](../interior/history.md)、[混合根差](../comparison/step.md) | 各个对数尺度整盒的低阶归一差在无固定窗信号时消失。若高阶峰仅在大盒上取得，归一差必集中于稀有事件 |
+| [A39 单列内洞](outer.md) | [不动场应力](../oddgain/fixed.md)、[匹配分隔](../relative/matched.md)、[外球界](../stress/cap.md)、[整面以外的平方预测](../stress/outside.md) | 任一共形不动场列上，内盒任意删边后远处全角事件概率的上极限至多为真空概率上极限的平方根乘常数。尚未同时切外盒 |
+| [A40 双切传播](annulus.md) | A39、[外盒反向](../entropy/iterate.md)、[共同事件](../stress/common.md)、[实际乘积](../sampling/visit.md) | 若能排除两张壳共同读出的不变非平凡事件，则双切环在该场列上相对真空一致绝对连续。实际访问上可取任意空间幂及任意固定的预测权矩 |
 
 [各向条带率](../comparison/tilted.md)和[盘上的两根直臂](../cofinal/conditional.md#两根直臂直到相切点)给出的同列比较已足够使用 A28。由[平静列和轨道的两头](../screening/gap.md#平静列和轨道的两头)，每个平静极限及任一聚点的伸缩轨道两端的聚点均满足 A28 的取等条件。与[物理射线](../surplus/ray.md)合用，可走[轴应力迹](../pairsector/flat.md)得到整个平静集上的共形性，另可由 A29–32 读出真实局部速度。
