@@ -111,6 +111,14 @@
 | A101 | [反向一步和任意多步的实际测试允许对偶矩](duality.md)，只在概率比坏集使用预选的模上盖 | A93、[两律整盒对数](../equator/columnpair.md)、[好集比较](../equator/overlap.md) |
 | A102 | [从高一档的混合距离 $d$ 降到目标矩，得到真实强表距离 $O(\lvert\Delta x\rvert+d^{3/2})$](amplify.md) | A91–93、A95、A100–101、[真实熵势更新](../equator/balance.md) |
 | A103 | **[真实短段的两端配准](segment.md)**。任意磁秩下，柱差之外，任意固定强矩的余项可小于实际段长的任意预定幂。一步速度差同样只余 $o(1)\lvert\Delta x\rvert$ 及该幂 | A99、A102、[双向时间余量](../precision/depth.md)、[实际柱检测](../precision/speed.md) |
+| A104 | [原始局部有号和在两份实际律的典型记录上控制对数比方向](signed.md)。只对超过任意预定负幂的地方比值单独检验 | A92、[普通平移差](../trial/flux.md)、[地方支配下界](../trial/bound.md) |
+| A105 | [整盒似然可按有界个互离小组的有号总和检验](clump.md)。可为不同组同时选一档空隙 | A104、[真实二阶起步](../equator/remainder.md)、[同时删边](../transmission/finite.md) |
+| A106 | **[两枚同号小组的完整镜像](reflect.md)**。同层强迫联合对数比的符号，细层用同一检验上盖整对概率差，任一额外坏点保留两枚旧壁再切 | A104–105、[双侧镜像](../precision/double.md)、[互离两盒](../equator/remainder.md) |
+| A107 | [扩大缓冲带后逐步消去两侧的小组异常到任意幂](absorb.md)，不先控制两律共有的任意稀有事件 | A106、[整壁传递](../screen/crossbox.md)、[格胞镜的取整](../extended/reflection.md) |
+| A108 | [同一薄外圈下的条件似然比较](thin.md)。两侧分别独立抽内表，单向比较转成交换两槽的密度上盖 | A104、A107、A61 的有限空间改写、[着色试验](../trial/color.md) |
+| A109 | [外圈高似然只按面积和厚度收费，定位到一份对数盒的阈值损失任小](area.md) | [稀疏补读](../equator/sparse.md)、[每次局部增读](../equator/excision.md)、A59 |
+| A110 | **[两动点的对数盒相对精度](wash.md)**。每个预定 $M$ 下有 $\mu\{\lvert\log(p/q)\rvert>d^{\tau_*}\}\le d^M$，$\tau_*$ 可与 $M$ 无关 | A108–109、[偶表平方根密度的全矩](../replica/entropy.md)、[反号商的严格幂](../risk/flags.md) |
+| A111 | **[两端强表按柱配准，余量只用两端速度及时间尾的任意幂](uniform.md)**。任意磁秩，允许相距任意远的两次访问 | A103、A110、[双向时间余量](../precision/depth.md)、[柱检测](../precision/speed.md) |
 
 ## 适用范围
 
@@ -130,4 +138,5 @@
 * A88–93 用同一通道及两条真实访问，要求共同窗口和真实高度余量，$d$ 取折扣强距离上盖。没有要求强距离事先由固定柱差检出。
 * A94–99 仍只排除基点的非磁三次正底。A99 允许任意磁秩，且只对每个预定矩选定相应邻域及包络参数。沿同一段可对速度求和，尚未反过来用两端的互距上盖整条路径长度。
 * A100–103 的输入只需两条实际链共享规则。短段应用中长度用各步柱位移模与可和时间尾之和。若两端柱差小于段长的所有幂，A103 还没有用两端柱差本身控制强表互距。
+* A104–111 解除 A103 的短段要求。两端须趋于同一无非磁三次正底的基点，且附近同用指定的实际报告规则。对小于两端速度之和的所有幂的互距，A111 仍保留所写的余量。
 * A13 对非静止实段也成立。尚未将有误差的受控方程化成精确的有限维中心漂移，也没有由此得到 [Ising 型真实相对配对](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/ActualRelative.lean#L28)。全格距唯一性仍待证明。

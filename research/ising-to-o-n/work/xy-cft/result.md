@@ -2340,3 +2340,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1195 | **[任意相对阶的解析漂移和相对配对](transport/force.md)**。实步的误差为相对指定高阶加任意阶绝对量。[整表及固定柱的解析代表](transport/thick.md)计到漂移首次出现前一阶 | X1194、[共同中心配对](taylor/metric.md)、[逐弧字母恢复](leaf/return.md) | 真实步应用到无非磁三次正底处。对小于所有柱距幂的实际速度，尚缺相对精度 |
 | X1196 | [非中性距离对整盒一步的增益](extended/increment.md)给[真实同参的磁速度与高矩距离上盖](extended/match.md) | X1190、X1178 | 允许非磁底。仍有非中性坐标的近二次误差 |
 | X1197 | [真实双后验在多壳上的交叉误差矩](leaf/alarm.md)与[同一份条件下的外移投影](leaf/outward.md) | X1181、X1188 | 完整内外端，整圈激活时未去掉最小原子代价 |
+
+## 两次访问与任意有限格胞树
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1198 | [局部有号和](analytic/signed.md)、[有限小组](analytic/clump.md)、[同号镜像](analytic/reflect.md)及[远近吸收](analytic/absorb.md)把整盒两动点的似然交给[同薄圈内表](analytic/thin.md)和[面积估计](analytic/area.md)。得[对数盒的相对精度](analytic/wash.md)和**[任意两端的共同柱配准](analytic/uniform.md)** | X1189、[同圈试验](trial/bound.md)、[反号偶表](replica/entropy.md) | 无非磁三次正底。取消段长，实际端点可来自两次不同访问。保留两端速度与时间尾的任意固定幂 |
+| X1199 | [第一核的高矩](extended/volume.md)及[恢复原矩与原盒权](extended/mutual.md)给[两个端点的共同折扣距离](extended/pair.md)。另由[两帽对齐后的割线](sixshell/secant.md)消去任意额外荷下的归一柱步差 | X1190、X1193 | 前者还付非中性距离，后者须给与互距相适应的双向窗口，独立使用 |
+| X1200 | [多口树](closure/tree.md)、[各口分组的共同判据](closure/partition.md)及[沿空带移动](closure/packet.md)给[两色负号同时接另一口](closure/simultaneous.md) | X1191、[异色双臂](risk/bands.md) | 尚不能把一维的可和估计铺满二维开口 |
+| X1201 | [母格空带及活动组](leaf/collar.md)能将局部新壳的宽度放至任意大的固定值。[任意格胞树的几何](adaptive/mesh.md)给**[每次只启用一枚新字母的总费用](adaptive/insert.md)** | X1181、X1197、[局部导数](leaf/region.md) | 可以保留不在当前路径上的已读细枝。激活最外一份预留壳时仍不保证有新的分隔 |
