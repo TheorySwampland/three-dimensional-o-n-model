@@ -8,7 +8,7 @@ $$
 $$
 特别地，任何非参考纯态都必须在每根预选轴上几乎必然有异号无穷簇共存。相应地，任意确定性外自旋只要落在**一个**闭半球中，任意深内点上的固定窗口边缘均一致趋于 $\pi$ 的边缘，收敛取总变差。半球可随盒改变。
 
-[Goel 定理 7.1、8.1、9.1](https://doi.org/10.5281/zenodo.25484460)在三分量的 $0<\beta\le\beta_c$ 分别取两个闭半球相交、两根正则轴和两根轴不共存，均需两法向不平行。这里把三个条件都减为一根轴。引用其数学稿的单轴比较，未将上述定理计入[作者的形式化覆盖范围](https://github.com/david44hello/paper_xy_heisenberg_continuous_transition/blob/89ea0f5e6550058334c6b799cef09db5001f4281/lean/README.md#L19-L27)。这个结论仍没有排除任意外自旋下的异态。
+[Goel 定理 7.1、8.1、9.1](https://doi.org/10.5281/zenodo.25484460)在三分量的 $0<\beta\le\beta_c$ 分别取两个闭半球相交、两根正则轴和两根轴不共存，均需两法向不平行。这里把三个条件都减为一根轴。引用其数学稿的单轴比较，三项原条件的[后续形式化](https://github.com/david44hello/paper_xy_heisenberg_continuous_transition/blob/5fb26b337a22a44b4f54289f248707120d21184b/lean/RegistryChallenge.lean#L557-L596)见[输入](../../input/README.md#任意临界边界)。这个结论仍没有排除任意外自旋下的异态。
 
 ## 同一份条件圆周图
 

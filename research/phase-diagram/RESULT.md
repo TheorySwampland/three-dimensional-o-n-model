@@ -9,7 +9,7 @@
 | 编号 | 可用结论和适用范围 | 依赖 |
 | --- | --- | --- |
 | A1 | [阈值和分类](input/README.md#哪些温度必须分清)给 $0<\beta_*\le\beta_c$、两端发散、磁化连续。分类只用于平移不变态。XY 已知无重入 | 已有结果 |
-| A2 | [任意边界与自由盒](input/README.md#任意临界边界)区分 Goel 书面稿的符号条件、面积平均与平稳形式化范围。自由盒已有 $N\le4$ 与 $N\ge12$ | 已有结果 |
+| A2 | [任意边界与自由盒](input/README.md#任意临界边界)区分 Goel 的符号条件、面积平均与指定中心，附后续形式化范围。自由盒已有 $N\le4$ 与 $N\ge12$ | 已有结果 |
 | A3 | [真实场标记路](../ising-to-o-n/work/continuity/real-wick.md)及[球面配对](../ising-to-o-n/work/continuity/return.md)允许任意实场 | 旧稿 |
 | A4 | [零场盒子与正场压强](../ising-to-o-n/work/periodic-threshold/field.md)、[块最大相关](../ising-to-o-n/work/continuity/maximal.md)及[非零动量比较](../ising-to-o-n/work/periodic-threshold/response.md) | A1 |
 | A5 | [同号荷与条件圆周](work/disorder/average.md)在 $\mathcal D_N$ 给 $M(h)\gtrsim h^{5/11}$ | A1 |
@@ -1149,12 +1149,14 @@
 | H247 | [两距离的圆周平均](work/thermalrow/circle.md)，固定半径插入保留实际预测界和对距离比可和的余项 | H162，H245，H246 |
 | H248 | [位移和能量壳同时平方和](work/thermalrow/sum.md)，全格真键先分别取绝对值再按位移平方求和只付同温比热，发散点近壳小阶无需相对增长 | A6，B110，H163，H183，H245，H247 |
 | H249 | [同尺度立方体方差](work/thermalrow/fejer.md)，扣除近块的绝对响应和实际倍增估计去掉对数，给定半径上界时端点余量有显式下界 | A2，A11，B110，H18，H163，H185，H248 |
+| H250 | [任意两个远窗的零场响应](work/rigidity/probe.md)，取向平均后由两纯态均值的球面梯度内积给出方向系数，测试可只要求先验可积 | H234，H239–H241，原单元的[有序旋转](../ising-to-o-n/work/uniform-phase-diagram/ordered/rotation.md) |
+| H251 | [真实横轴符号簇的长连接](work/rigidity/cluster.md)，原点星局部得分的条件增量测出刚度对数温导，负部判据只留一根轴的长度表 | H239，H242，H250，原单元的[横轴符号唯一](../ising-to-o-n/work/continuity/resample.md)与[刚度边缘](../ising-to-o-n/work/uniform-phase-diagram/ordering/stiffness.md) |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
 | $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51，H82–H89，H139，H222–H225，H243–H249。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
-| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H139，H216，H217，H226–H242 | 一般 $N$ 的共线短长键检验 H238 或单侧预测 H242 需控制相应温度积分，或直接比较真实记录。XY 已有 |
+| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H139，H216，H217，H226–H242，H250，H251 | 一般 $N$ 的共线短长键检验 H238、单侧预测 H242 或条件符号簇 H251 需控制相应温度积分，或直接比较真实记录。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215，H218–H221 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G118 | 提高放大偏移允许范围或增强平面合并的收益 |
