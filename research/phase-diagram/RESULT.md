@@ -1162,6 +1162,13 @@
 | H260 | [镜面截长](work/wall/detour.md)，双切环异常会使原律镜面后验全变差在每个固定截长上都有至少指数阶的常高度尾 | H220，原单元的[绕行](../ising-to-o-n/work/xy-cft/pulserow/detour.md)与[远尾](../ising-to-o-n/work/xy-cft/density/tail.md) |
 | H261 | [辨别两种镜像删弱](work/wall/orientation.md)，在上述异常下整面加一侧能辨别，有限截长和两侧紧表仍有正错误率 | H220，H260，原单元的[角度比较](../ising-to-o-n/work/ising-ii/annulus/twist.md)和[柱比较](../ising-to-o-n/work/xy-cft/twoleg/pillar.md) |
 | H262 | [全纯相位的双向停止](work/centerlift/stop.md)，将自由盒中心异常的必要二次费用限于被取消的停止或反向停止 | G27，G28，原单元的[全纯相位](../ising-to-o-n/work/longitudinal-zero/phase.md)、[停止](../ising-to-o-n/work/longitudinal-zero/probe-stop.md)、[正倾斜](../ising-to-o-n/work/longitudinal-zero/probe-tilt.md)与[分解](../ising-to-o-n/work/infrared/hodge.md) |
+| H263 | [角内的正负矩](work/enhancement/sector.md)，固定外层表只增单位角的平方势，即可比较另一符号图的正矩与负矩 | F230，H257 |
+| H264 | [两张长度表之间的场](work/enhancement/bridge.md)，把随机少量增键变成第一张表的外场，配合短路得零场二点下界 | [标量纵向三角](work/anisotropy/triangle.md) |
+| H265 | [冻结圆周零场纵向二点](work/enhancement/pair.md)，减弱另一平面后再加条件易轴，在多项式大的自由盒中有固定阶负矩的子幂上界 | H257，H258，H263，H264，[标量比较](work/axis/comparison.md)，[四分量易轴](work/disorder/four.md) |
+| H266 | [低磁化倾斜和水平带](work/enhancement/band.md)，按同阶对数计算有序耦合中各处改动及邻点的费用 | H257，[振幅揭示](work/disorder/axis.md)，[磁化水平带](work/disorder/band.md)，[对数权](work/disorder/sprinkle.md) |
+| H267 | [提升冻结圆周邻域磁化的负矩](work/enhancement/box.md)，邻域可依赖矩阶，固定后小场费用小于任意逆场幂 | H256–H258，H266，[对数权](work/disorder/sprinkle.md) |
+| H268 | [有界总场的磁化测试](work/enhancement/probe.md)。给定第一张表，对无场下第二张表取平均，冻结号磁化的邻域平均仍有任意固定负矩 | H258，H265–H267 |
+| H269 | [从固定盒中一个高点到有序](work/enhancement/iterate.md)，随机长度的符号图在邻域下尾条件下任意增键即有正的平均磁化 | F74，[标量纵向三角](work/anisotropy/triangle.md) |
 
 ## 尚未闭合的目标
 
