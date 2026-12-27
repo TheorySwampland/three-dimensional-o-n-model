@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+[逐层均场反例](work/manyaxis/hierarchy.md)排除了 H371 在所有有限图和所有有号矩阵上的统一证明。条件维数 $d=2,3,4$ 时单列比值无界，$d=5,\ldots,9$ 时也有 $V>3W$。原格点及先在可见轴上平均的版本仍需分别处理。
+
 三、四分量中，活动星的第一次数矩可用[周边两步点积](work/upgrade/moment.md)表示。卷积有界的核已能[传递固定温差](work/upgrade/tail.md)，最近邻尚缺[特定的零场混合四阶估计](work/upgrade/curvature.md)。
 
 四分量减键带的[单表有序时间](work/enhancement/refund.md)和[锥内长段](work/enhancement/prism.md)已可用于磁场高斯的典型经验根。仍需跨过非高斯的历史段。
