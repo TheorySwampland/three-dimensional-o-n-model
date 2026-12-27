@@ -187,6 +187,10 @@
 | B138 | [同一位置的球面条件](traceaxis/slope.md)、B133 | [钉点后第一刀](harmonic/gate.md)给任意有限分量真到达时的全部同号插入，以及任意候选集的加权三次矩 |
 | B139 | B124、B125、B130、B138、[同点切口](twoplane/cut.md) | [失效尺度的二点下降](frame/drop.md)与[真实终点和切口](frame/ticket.md)在三四分量完整盒上控制普通磁表的位置误差。以真实切口为中心，保留首越量级的筛选，若两个增长幂均趋 $9/8$ 则有效尺度至少保留 $11/24-o(1)$ 倍总层数的对数下降。未转成筛选代价 |
 | B140 | B122、B132、B139 | [一批窄带](frame/stack.md)对三四分量的条件角表给跨尺度任意固定次的乘积界。[首越筛选](frame/stripprice.md)在四分量完整盒中允许任意固定多枚带号二荷与普通腿，按高度分组，保留 B139 的真切口费用。用二荷时仍需向外幂 |
+| B141 | B137、[同向投影](../../../phase-diagram/work/oneaxis/signed.md) | [同向壁费用](fock/price.md)给三四分量外壁磁化平方上界 $\min\{R a_R,R^{-2\gamma}\}$，$\gamma<7/71$。可把 C224 用于任意旧图及一批幂小尺度 |
+| B142 | B122、B140、[触壁根圈](fock/ghost.md) | [按各自邻距](fock/sizes.md)、[实轴换色](fock/axle.md)及[合并方向](fock/balance.md)在三分量可积纪录给整盒切口的二荷下降费用，允许任意预设的联合权，绝对值在位置和外 |
+| B143 | B138、[角荷几何平均](../../../phase-diagram/work/fieldpower/ribbon.md)、[半径导数](traceaxis/slope.md) | [沿桥变差](harmonic/variation.md)及[真二荷](harmonic/priced.md)控制三四分量对固定起点的磁响应。反读时[先合并全部入口](harmonic/passage.md)将一面首达代价转为带附加臂的根闭迹 |
+| B144 | [两侧实配对](../continuity/real-wick.md) | [带同号臂的触面费用](harmonic/screen.md)及[两侧过割](harmonic/rowgap.md)在全分量有限反射图给有重数的半正定余量和逐位置的二次矩 |
 
 ## 桥、圈和磁链
 
@@ -419,6 +423,16 @@
 | C225 | B135、[分离磁点](forecast/spaced.md)、[中心化](harmonic/strong.md) | [增大的实场段](forecast/deep.md)在可积纪录上让中心化全磁矩的平方和逼近达到最近根且 $t^2D\le D^\epsilon$ 的范围 |
 | C226 | C225、B135、[分离位置](harmonic/chart.md) | [盘内增长阶数](forecast/rise.md)把整轴盘系数的有效次数提高到小幂，适用于内区的分离真点 |
 | C227 | C103 的两刀、C104 的两组平均、C106 的末图终端 | [再用带场平面](duplicate/recycle.md)在 $N\ge4$ 宽纪录排除真实普通桥信号下一访相对新增桥的奇异部分。可用真点起步、不同终窗，未要求三角圈的可积性，尚未转给任意弱端 |
+| C228 | C224、C212、C223 | [每个前缀](fock/future.md)的时间高矩及[另开普通桥](fock/subsequent.md)的有序时间在同向外壁磁化足够小时成立。在[可积两点边缘](fock/fiber.md)条件下恢复任意弱桥的分段占时 |
+| C229 | C205、C228、B141 | 真实早段与终点的[空盒](overlap/vacant.md)、[细格胞](overlap/mesh.md)、[真实终点](overlap/fine.md)、[倒读](overlap/reverse.md)和[多层独立](overlap/tower.md)。由[更早的首入](overlap/door.md)去掉两种尺度间的额外限制。弱端、实际终点和此前整份步列可留在同一读数 |
+| C230 | [可见续路](duplicate/visible.md)、[普通桥整盒命中](transport/box.md) | [迟时空隙](overlap/late.md)与[固定比例监测](overlap/monitor.md)在全分量原图普通桥上，先取固定比例再送零，控制后段时间及终点相对于早段格点轨迹的距离和多胞报警费用 |
+| C231 | [局部桥](overlap/localpair.md) | [两条路的无序资料](overlap/route.md)允许在指定点的两条路径访问中保留合并的箭头和时间，推迟局部配对的选择 |
+| C232 | B138、B143、C200 | [反向命中](harmonic/backhit.md)给到无穷桥的命中响应。三四分量的[环带变差](harmonic/drift.md)在无死亡时将 $39p-7x<36$ 的幂增益传到首达以前的固定旧点 |
+| C233 | C225、C226 | [增长场](forecast/beyond.md)、[近对及外带](forecast/collar.md)、[高模矩](forecast/band.md)、[严格阶乘估计](forecast/remainder.md)将全分量可积纪录上的磁场比较延伸到四阶单位以外 |
+| C234 | C233、[相反频率](forecast/fourier.md) | [两类斜率](forecast/slope.md)、[非负矩阵比较](forecast/sparse.md)和[增长次数](forecast/extent.md)将可积纪录的协方差平方和逼近推至实场 $D^{-3/8+\epsilon}$，主场 $O(D^{-1/3})$ 的余模矩达 $D^{-1+\epsilon}$ 阶 |
+| C235 | C233、[两种打乱](harmonic/erase.md) | [指定整数](forecast/integer.md)、[分色端点](forecast/table.md)、[加场报告](forecast/carry.md)、[追加代价](forecast/loss.md)及[停止估计](forecast/reserve.md)控制超过四阶单位的实际桥表 |
+| C236 | C234、C235 | 由[重新选取实场](forecast/profile.md)及[打乱旧表](forecast/shuffle.md)给 $m\asymp D^{-2/3}$ 时的显式正态位移，旧端两种似然之比由一维和决定 |
+| C237 | C236、[回归](onset/recurrent.md) | [双向重访](forecast/radial.md)排除开集内亏损与方差平方一致可比。[加倍检验](forecast/detect.md)、[两段根谱](forecast/outer.md)和[上界](forecast/criterion.md)联系可积纪录上端点总变差及倒根平方质量在零位的原子。尚缺真实两律的正重叠 |
 
 ## 极点尺度与双层压力
 
