@@ -283,6 +283,10 @@
 | C128 | C125、C127、[单色长边](unmarked/extra/join.md) | 四分量下[带势再加一条桥](blocktilt/return.md)、[固定批占用](blocktilt/path.md)及[撤势的追加式](blocktilt/martingale.md)允许保留旧桥全部格步，分开真实余图配分比、重整系数和单圈四访 |
 | C129 | B97、[分离永久式](frequency/permanent.md) | [分格抽取不同圈](forecast/batch.md)在 W 下给宽纪录上全部分量无色圈的 $\sum_\gamma\min(\ell_\gamma^4,\ell_\gamma)$ 具有小正指数矩 |
 | C130 | [有序指数](flux/README.md)、[振幅报告](symmetric/projection.md) | [创新导数](flux/innovation.md)在三四分量 W 和可积纪录下要求真实振幅协方差的有序指数以二阶矩放大 |
+| C131 | C130、[振幅树](cascade/tree.md) | [有限有序积](flux/product.md)及[高谱门槛](flux/threshold.md)在三四分量可积纪录上把亏损趋零化为后验协方差高谱 $3/2$ 次和的时间积分发散 |
+| C132 | B100、[两块投影](symmetric/projection.md) | [无色圈交叠](flux/color.md)、[按表匹配](flux/pairing.md)及[逐份换号](flux/sign.md)在四分量 $1<\rho<9/8$ 给同圈四访和两份条件余项的费用。两个条件均值的配对尚需估计 |
+| C133 | C125、C126、C129、[三类短表](../../../phase-diagram/work/targetclock/chart.md) | 四分量[小圈中心量](forecast/score.md)及[受控区间](forecast/interval.md)给[一致解析邻域](forecast/radius.md)。[固定端交换](fock/pin.md)与[真实开桥](fock/barrier.md)排除短表先触顶，从而[延拓磁链](forecast/branch.md)至正磁极点之前 |
+| C134 | C133 | [去二点压强](forecast/pressure.md)在四分量以距离磁极点的相对差 $\delta$ 计，配分至多 $C\delta^{-2}$，对称非零窗至少 $c\delta^{-1}$ |
 
 ## 极点尺度与双层压力
 
@@ -398,6 +402,9 @@
 | D106 | C3、C110，另有 D105 的带双弱腿情形 | [反对称靠拢](overlap/antisymmetric.md)给余核的一处检验。无双弱腿时，全部分量只须将一枚磁腿靠拢同侧真二荷并控制一个混合矩 |
 | D107 | C110、C114 | [双根触面](forecast/pair.md)给全分量整核饱和时一次量与两圈质量间的行列式限制。加强到全空间压缩尚要在近场下给两圈上界 |
 | D108 | D100、C126、[条件卫星](blocktilt/satellite.md)、[两正两负](duplicate/square.md) | [反号倾斜的局部判别式](frame/compress.md)在四分量宽纪录、整核饱和时给三点的融合值 $H(x,y,z)/G(x-y)\to16\alpha^3 G(x-z)^2$，是两份 Wick 值 |
+| D109 | C3、[条件卫星](blocktilt/satellite.md)、[两正两负](duplicate/square.md)，四分量另用[真面剂量](frame/dose.md) | [单轴条件四次式](blocktilt/last.md)在任意有限分量的整核饱和下给合点上界，结合真实剂量排除四分量饱和。另有[各色开边](blocktilt/bond.md)的预测约束 |
+| D110 | D109 的四次式、B89、[单副本换基](../large-charge/oddchannel.md) | [单轴 Walsh](fock/walsh.md)在偶指标逐份保持实根性与对角二荷反射内积。W、全部有限 $N\ge3$、$3/2<\rho<2$ 宽二荷纪录上 $K\not\equiv4\alpha^2G^2$ |
+| D111 | D91 的必要条件、D110 | [普通真桥小盒二访](frame/saturation.md)在 W 下去掉内端可积条件，$s,t,R$ 均为宽纪录时，定时概率及归一各阶矩均为 $b_R^2/(b_sb_t)$ 量级，可用合点根 |
 
 ## 尚缺的蕴含
 
@@ -405,6 +412,6 @@
 * B37、B70、B71 到可积纪录。一般 $p\ge9/8$，$x=2$ 时 $p=2$。可积纪录由 $p>3/2$ 保证，在 W 下只需 $x>7/4$，三四分量由 B79 降到 $x>5/3$。B74、B75、B77 的等幂情形待排除，高分量可尝试 B78 的重抽上界或 B81、B82 的带标记比较。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
 * B6、C15、C21、C34、C53 至 C56、C60 至 C65、C67 至 C81、C84 至 C94、B41、B44 至 B57、C99 至 C107、B69、B73、B76 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
 * C13 的非牛顿回归须同时满足 C20、C29、C30、C32、C39、C41、C43、C45、C46、C48、C49、C52、C57、C118、C119。任取一路给相反的有界性或消失估计，即可排除此分支，仍要处理牛顿回归。
-* D91、D102 到仅有宽纪录时的真二访下界。由 B97 和 C114，若在分层小盒的强精度上仍有近等势的磁预测上界，D102 可去掉荷比限制。要在可能没有局部二阶矩的情形排除整张核饱和，或只排除它与直连稀疏同时成立。
+* D111 给的是指定桥在远处小盒内的占时。对手中已读至首次触面的前缀作相同的估计仍有缺口。首达点周围的终窗依赖落点，余图还取决于整个前缀。
 * D75 至 D79 到反驳 W。两条独立随机测度组成对角矩阵也能实现对称化与接触极限，仍须用逐点压缩或真桥的空间限制。
 * A11、D31 至 D74 到反驳 W。全部分量的精确压力是 Wick 反设下在可积纪录上的必要条件。最终只要任一路径得到 A3 的正上极限即可。

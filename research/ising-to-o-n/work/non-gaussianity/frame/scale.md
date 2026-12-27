@@ -30,4 +30,4 @@ $$
 $\langle z_x z_{x'}\bar z_{\vartheta x}\bar z_{\vartheta x'}\rangle$。
 取热力学上极限，用[两团逐点上界 (1)](../onset/pin.md#结论)，得到未归一质量至多 $C b_R/d_s$。除以桥质量即得结论。
 
-最后用 $\mathbb E Y\asymp\delta$、$\mathbb E Y^k\lesssim_k\delta$ 和 Cauchy 即得 (1) 其余两式。$t\asymp R$ 时，去掉 $Y<c'$ 的一次矩损失至多 $C c'\delta$，去掉 $Y>C'$ 至多 $C\delta/C'$，故有定时概率下界。若 $t/R$ 趋零，则 (1) 中的 $u$ 也可能趋零。在 W 下去掉这个损失的一个情形见[内端可积纪录](saturation.md)。
+最后用 $\mathbb E Y\asymp\delta$、$\mathbb E Y^k\lesssim_k\delta$ 和 Cauchy 即得 (1) 其余两式。$t\asymp R$ 时，去掉 $Y<c'$ 的一次矩损失至多 $C c'\delta$，去掉 $Y>C'$ 至多 $C\delta/C'$，故有定时概率下界。若 $t/R$ 趋零，则 (1) 中的 $u$ 也可能趋零。在 W 下，[单轴 Walsh 与小盒放大](saturation.md)对三处均有 $3/2<\rho<2$ 的宽纪录去掉这一损失。

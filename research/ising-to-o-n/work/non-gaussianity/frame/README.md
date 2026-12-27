@@ -1,6 +1,6 @@
 # 真桥小盒的时间
 
-主结果是[内端可积时的二访下界](saturation.md)。取三维最近邻零场球面、固定有限整数 $N\ge3$，在偶周期磁化率端点先取原温度的周期热力学极限。W 表示每条自身方差归一的磁场极限四点都为 Wick 值。下表按[结果清单](../RESULT.md)的依赖编号组织。各项为研究推导，待复核。
+主结果是[宽纪录上的二访下界](saturation.md)。取三维最近邻零场球面、固定有限整数 $N\ge3$，在偶周期磁化率端点先取原温度的周期热力学极限。W 表示每条自身方差归一的磁场极限四点都为 Wick 值。下表按[结果清单](../RESULT.md)的依赖编号组织。各项为研究推导，待复核。
 
 | 从哪一步出发 | 可用的结论 |
 | --- | --- |
@@ -11,12 +11,12 @@
 | D85、D87 | [一格点的极点](../overlap/pole.md)和[直连末图一访](../overlap/passive.md)迫使两臂同时有正时间。[交叉判别式](../overlap/discriminant.md)允许两枚不同终窗 |
 | D88、D89 | [第三色与粗格点窗](filter.md)给单弱桥的有序终端方向。[逐格同向](ray.md)用真实接合过小引出三列的比例关系。[三处相容性](tiling.md)用正定性迫使 $C_i\simeq A_i$ |
 | D90 | [双臂后的圈](../overlap/ordered.md)、[同臂二访](../overlap/center.md)及[终点壳平均](../overlap/shell.md)给 $C\le4\alpha$ 的平均上界 |
-| D91、D93 | 合用后[稀疏必饱和](saturation.md)，内端可积时与 D69 矛盾。[真面与半空间](half.md)给仅有宽纪录时必须超过的单圈三点门槛 |
+| D91、D109 至 D111 | 合用后[稀疏必饱和](saturation.md)，与[单轴 Walsh](../fock/walsh.md)矛盾。只用[实锥条件四次式](../blocktilt/last.md)和[真面预测](layer.md)，无需内端可积 |
 
 在 D91 的直连稀疏反设下，D95 的[逐点取等和独立窗](../overlap/translate.md)继续确定双臂与两枚标记的全磁矩。还有[反射复制](../blocktilt/replicate.md)的 D102，稀疏时必有 $b_t/g_t\to0$，参见[磁报告](../matched/README.md)。仅假设整核饱和时，D94 的[四角不等式](../overlap/square.md)给出三点常数上界，仍与 D93 的下界相容。
 
 另有一条有限图路线。[二阶端点矩阵](contact.md)的[一行](row.md)可计算真实占时留取位，[三阶矩阵](ordered.md)精确表达两次标记顺序及余图二荷，可用来估计[首达概率](../duplicate/capacity.md)和[末次离开前的占时](../duplicate/backward.md)。D91 的推导不需要三阶压缩。
 
-四分量另有[真实势的磁预解式](../blocktilt/product.md)和[真面解析逼近](analytic.md)。整核饱和时，[单向导数](bound.md)给所有三点至多两份 Wick 值。[互补平面的条件判别式](compress.md)证明靠拢两点时系数恰好趋于两份 Wick 值。若能把[双根触面](../forecast/pair.md)的同时触面质量压到该页的门槛，则可从 D93 的半空间测试排除这一分支。
+四分量另有[真实势的磁预解式](../blocktilt/product.md)和[真面解析逼近](analytic.md)。整核饱和时，[单向导数](bound.md)给所有三点至多两份 Wick 值。[互补平面的条件判别式](compress.md)证明靠拢两点时系数恰好趋于两份 Wick 值。[磁极点之前](../forecast/branch.md)的预解式不需整核饱和。上述饱和分支现已由 D110 排除。
 
 这里的定时概率在无筛选的指定桥上。首达一张面以后，给定全部旧路的续桥用的是一张不齐半径表。尚不能对这种续桥直接套用 D91。最终仍须按 A3 在自身方差单位证明四点亏损的正上极限。
