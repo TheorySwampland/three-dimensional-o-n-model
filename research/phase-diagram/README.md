@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+有序退去方向，H396–H398 将[两点的时间密度](work/relink/sequence.md)落实在一条路上，按原点的[离散曲率](work/relink/curvature.md)能恢复多插一条腿时的严格正项。角积分的[空间一阶贡献](work/relink/linear.md)可定号，且有[比热下界](work/relink/plane.md)，余项仍有待处理。全分量 $N\ge3$ 另有任意[横向窗和容量的温度模](work/relink/window.md)及[任意阶空间差分和谱估计](work/relink/weight.md)。
+
 普通指数图在[每点入射耦合之和充分小](work/extremal/weak.md)时有同一比较，无需限制回路数。这由[两种路径熵](work/extremal/route.md)给出。定图任意正耦合还有 $-\log h_n=\ell n\log n+O(n)$，相邻根比较的对数余量 $U_n=\ell\log n+O(1)$，$\ell$ 是最少边数。
 
 对三分量起的热核图，[回路数固定而各边充分长](work/extremal/long.md)时全部 $h_n^{1/\lambda_n}$ 递增，允许非串并块和任意长短比，且可作 H386 的内部替换。若最小费用的整数流有分路，[独立加入一条路的互信息](work/extremal/shift.md)在三分量的费用临界等号下仍有增益。若全走主路，则[首次改道](work/extremal/bypass.md)随荷数增加迅速变得便宜。
