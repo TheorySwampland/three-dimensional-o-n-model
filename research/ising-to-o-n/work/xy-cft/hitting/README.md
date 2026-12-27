@@ -37,6 +37,8 @@
 | Ht31 | [两盘分离极限](separate.md)。纯第一色真空投影的局部期望保持一对互离物理盘。把两盘移远，回到两份物理空间得与各自独立共形作用对易的正交投影 | [完整物理网共形群](../fixed/group.md)、[精确对偶](../cofinal/exact.md)、[真空分裂](../pulserow/annular.md)。物理 $h$ 层只有原两腿时，$Y\otimes Y$ 轨道上只能取零或一 |
 | Ht32 | [两盘真空差的首项](first.md)。$R^{2h}(\omega_R-\omega_\otimes)$ 在完整物理张量上范数收敛，极限在自伴 $Z$ 上由 $C\|Zo\|$ 控制。若磁输入的第一色期望在乘积真空上与距离无关，则 Ht31 的投影在 $\mathcal Y\otimes\mathcal Y$ 上为一 | Ht31、[原格量子两片](../twoleg/matrix.md)、[物理首层](../screening/low.md)、[局部平移](../pairsector/translate.md) |
 | Ht33 | [第一色与横色反射偶态](even.md)。在每个共形不动磁聚点，纯第一色词的径向闭包恰等于横色反射偶态。全部第一色矩加一对横色矩已辨认完整磁场 | Ht31–32、[磁输入的独立平均](../pairsector/translate.md)、[物理首层](../screening/low.md)、[实时间强局域性](../modular/local.md)。不假定物理空间等于磁空间 |
+| Ht34 | [一位固定重块](one.md)。纯第一色的一位实际访问在共形片上辨认终点。每个有限径向能带上的局部字母柱像恰为横色反射偶部 | [固定通道](../relative/step.md)、[第一色重构](../screening/rebuild.md)、Ht33。只对有共同最低奇层隙的片作实际更新 |
+| Ht35 | [第一色整环的障碍](blind.md)。即使给出环中全部第一色、横色无号开闭、内簇号和整环任意固定个二值答案，两个纯第一色端点给定环后的总变差缺陷仍可有常数下界。Ht34 的终点两端只读字母亦然 | Ht33、[球面芽](../multiplication/uniform.md)、[原格矩形预测](../aperture/cube.md)。未排除给每胞一枚外连簇号 |
 
 [完整窗的无零原子检验](../pruning/window.md)仍须控制整条普通桥在指定分隔带上的短时间。[按首次损失停止](../twoleg/clock.md)已有另一份候选证明。Ht5 控制的是给定前缀的均值，计入所有后来的返回。即使到达带的内侧才停，Ht3 仍成立，故不能直接逐层作为首次穿越的成功率相乘。
 
