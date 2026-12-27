@@ -2253,3 +2253,14 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1155 | [保正磁环带](extended/bright.md)和[实表控制的三次正底行](extended/lamp.md)允许[另付正幂的标量和闭矢量传递](extended/reserve.md)及[带非中性误差的相对精度](extended/relative.md) | X1136、X1143–1145、[跨面磁测试](witness/pair.md)、[偏移读数](extended/offset.md) | 允许非磁三次正底。非中性误差指数可很小 |
 | X1156 | [保正的单轨道投影](extended/orbit.md)、[正反真空坐标](extended/ray.md)给[任意两端幂另付两向乘积](extended/both.md)及[有限磁柱的近二次不足](extended/product.md) | X1155、[高带模板](rarity/transfer.md) | 用由幂决定的有限组真空坐标。尚未消去该乘积 |
 | X1157 | [有限上墙](closure/stem.md)、[贴壁细棱](closure/rim.md)及[外场下指数变小的恢复事件](closure/witness.md)，另有[局部换核](sixshell/change.md)和[只读单帽的四形式](sixshell/path.md) | X1137、X1142、[正场壳](screening/wall.md)、[四形式](weakform/tetrahedron.md) | 保留各自的几何缺口。尚未证得完整空间等于磁空间 |
+
+## 由形式驻定回到解析磁表
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1158 | [单柱重复及空隙和](leaf/seed.md)、[局部插入](leaf/local.md)给**[任意阶驻定字母泛函等于全纯磁读数](leaf/return.md)** | X1153–1154、[正式整格谱](relative/variation.md) | 指定通道，所有盒共享磁表解析域，正性半径可依赖盒 |
+| X1159 | **[任意形式弧从解析磁表的三次带读出中心漂移首项](transport/order.md)** | X1149–1150、X1153、X1158 | 实或复。每条弧按自己的路径作提升 |
+| X1160 | [中心漂移全零等价于同维数的解析磁图](transport/sheet.md)。若 W 失败，**[每个无非磁三次正底的二重磁中心都须满足这一条件](transport/patch.md)** | X1140、X1151、X1159 | 单个这样的点上，一枚矩阵元沿任一常控制的任一非零系数已足以推出 W。未证该系数必存在 |
+| X1161 | [局部后验步](analytic/corner.md)、[两个端点](analytic/endpoint.md)和[消元的逆](analytic/close.md)给[长链割线](analytic/tail.md)及[实际三次带的超一次精度](analytic/matrix.md) | X1144–1146、X1152、[磁表方程](analytic/drift.md) | 先固定字母倍率再选消元倍率。单链，不含全部图的强余项 |
+| X1162 | [保正标记的消元链](extended/chain.md)给[两向正底的全纯读数](extended/scalar.md)及[各自在本方向严格正的斜率](extended/slope.md) | X1155–1156、[联合表](extended/network.md) | 适用非磁三次正底。其余底能的坐标在可达层导数为零，尚缺对真实绕行的排除 |
+| X1163 | [无场中心管与纵向两端](closure/tube.md)，[完整中带的选择](sixshell/choice.md)和[相位平均后的源差](sixshell/phase.md) | X1157、[同外总差](weakform/path.md) | 前者横向失去平移，后者尚需处理换带取决于报告的导数 |
