@@ -1,6 +1,16 @@
 # 角势平静处的伸缩律
 
-三维自由 XY 在 $\beta_\chi$。以下为研究推导，待复核。输入为[物理角试验](../selection/endpoint.md)中的同一条格距列及[欧氏磁场的任意聚点](../../os/field.md)。未预设全格距唯一性 W。**尚未由原格证明平静场满足单窗取等，也没有证明运动切口的全部几何比较。**
+三维自由 XY 在 $\beta_\chi$。以下为研究推导，待复核。取[欧氏磁场的任意聚点](../../os/field.md)和一份实现它的物理网。不预设全格距唯一性 W。
+
+## 真实双锥和整网
+
+若在整条伸缩轨道上有[直臂取等](../surplus/rigid.md#结论)，则有以下推论。
+
+* [射线等式](../surplus/ray.md#射线与半径)和[圆盘四角](../armmotion/end.md#从稠密半径到任意角区)给出[有界剖面排序](ceiling.md)及[真实双锥上的角排序](height.md#圆周上的逆半径)。结合[应力迹的无漂移检验](../pairsector/flat.md)，得到该轨道只有一份共形不动场。
+* 对[热探针](../armmotion/heat.md)的模对数，[同一函数的两向角平均](diameter.md)和[矩形差与反演](inverse.md)确定全部竖直长盘的二次式。由[整锥标准](../armmotion/future.md)、[两锥互逆](opposite.md)及[时间半圆延拓](scale.md)，整锥模群在全部物理空间上逐开区实行真实伸缩。这个网结论只使用上述两项几何取等。
+* 在任一伸缩不动聚点上，[竖直盘的磁一次差](primary.md)使局部平均趋向轴向磁点时的向量误差为 $O(\epsilon^{1-\Delta})$。[偏心盘](equal.md)将这一条轴搬到所有时向，故原磁网 $M$ 与磁外网 $\mathcal N$ 在每个开区相同。这里用到真实场的伸缩律。
+
+以上未由单个有限时间窗的取等推断整段取等，亦未比较两份不同的共形不动场。下文的单窗和有限表是另外的充分条件。
 
 ## 同一光面上的真模群
 
@@ -14,7 +24,7 @@ $$
          V_h(t)=U_h(1-e^{-t})V_0(t),\qquad
          V_f(t)V_m(-t)=V_M(t)V_h(-t).
 $$
-$U_h(s)$ 关于剖面线性合成，任意两群彼此交换。正反两开区代数对偶。两网经[紧群的不动部分](lift.md)联系。它们在此处的位置不同于最初由磁场测试生成的网，尚未由此识别原磁网在每只双锥或每份截锥上的代数。
+$U_h(s)$ 关于剖面线性合成，任意两群彼此交换。正反两开区代数对偶。两网经[紧群的不动部分](lift.md)联系。对尚未判为不动的场，这些模群结论使用磁外网。
 
 * [真实图的约化](reduction.md)用同一开片的外部补全和整片的发展。它直接给图及模酉在磁空间上约化。[有界剖面取等](fold.md)只用局部四模形式等式和振幅减半，得到几何内区恰为外楔光面群构造的代数。
 * [两条交叉线](cross.md)直接用真实四切分模酉的乘积，接至多一次增长的切口。[固定纵深的光带](../aperture/strip.md)、[切圆盘](../aperture/cap.md)和[抛物线取等](../aperture/quadratic.md)给全部连续二次增长切口。
@@ -116,7 +126,15 @@ $$
 | [Borel 交并](cap.md) | [光面测度](../action/moment.md)、[纯抛物线](../aperture/quadratic.md) | 可测交并仅需前项。正反几何内区另用纯抛物线 |
 | [物理代数的提升](lift.md) | Borel 交并、[物理网及局部荷支撑](../armmotion/boost.md) | 任意连通开区的物理单次压缩等于磁外网，物理光面交并和对偶 |
 | [物理模群](sector.md) | 物理代数的提升、[有界物理搬动](../pulserow/profile.md) | 任一固定物理空间的全部荷，二次增长可测剖面的模酉、光面平移和矩 |
+| [有界角剖面](ceiling.md) | [去除射线高度](../surplus/ray.md)、[圆盘四角](../armmotion/end.md) | 同一物理网的角改动，含上半连续阶梯 |
+| [真实双锥](height.md) | 有界角剖面、圆盘四角 | 正二次剖面的裁剪极限，圆周连续函数的排序 |
+| [双向角均值](diameter.md) | 真实双锥、[任意锚点](../armmotion/heat.md#任意锚点) | 两个端点读取同一时移后的二次矩 |
+| [反演](inverse.md) | 双向角均值 | 盘直径大于源直径，盘位置任意 |
+| [两锥互逆](opposite.md) | 反演、[局部速度](../armmotion/future.md#真实局部速度) | 两侧负谱尾与奇次矩，全部物理空间的酉恒等式 |
+| [物理伸缩](scale.md) | 两锥互逆、[开覆盖生成](../armmotion/boost.md) | 逐开区的代数等式。单独使用时没有给出点场权重 |
+| [磁一次差](primary.md) | 反演、[一次生成元](../modular/projection.md#一次空间的模流只用二点)、真实伸缩律 | 磁维数在 $(1/2,1)$，无接触 |
+| [原磁网等于磁外网](equal.md) | 磁一次差、有限倾角均值、整向量 | 任一伸缩不动聚点，所有开区域 |
 
 ## 与 Ising II 的衔接
 
-[角势取等](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/AngularEquality.lean#L62)先取同一格距列的场、费用和网络预算。[预算饱和](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/MaskedSaturation.lean#L39)比较脉冲与条带，再用同一网的[双锥读数](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Height.lean#L24)推出[取等场不动](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/AngularFixed.lean#L36)。本组把可以单独使用的原格直臂极限、接触量和磁场投影分开。若要按这条几何路线接回上表，还须使原格负项和运动切口在同一可用网中相合，见[薄口比较](../armmotion/window.md)、[八段增长](../armmotion/growth.md)及[周期脉冲](../armmotion/period.md)。尤其未把平面直臂取等直接当成两处光向改动的四模等式。
+[角势取等](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/AngularEquality.lean#L62)先取同一格距列的场、费用和网络预算。[预算饱和](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/MaskedSaturation.lean#L39)比较脉冲与条带，再用同一网的[双锥读数](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Height.lean#L24)推出[取等场不动](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/AngularFixed.lean#L36)。在 XY 中，[运动表的全部输入](../armmotion/end.md#运动表的全部输入)和[帐篷加总](../surplus/packet.md)把平面费用接到同一网的射线及圆盘取等。上表的角排序同时供[应力迹](../pairsector/flat.md)和[两端反演](inverse.md)使用。

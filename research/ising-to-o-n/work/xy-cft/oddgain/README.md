@@ -18,3 +18,9 @@
 | O12 | [逐不动场正定标](fixed.md)给 $B,B_J,C_T,C_J$ 连续且有统一有限正上下界，全部有限带态有球面真律的所有固定矩。O10 可逐不动场使用 | 无 W。O5–6、[球面真应力](../pairsector/germ.md)、[消迹](../pairsector/orbit.md)、[单应力 Ward](../pulse/contact.md)与[径向带](../stress/volume.md) |
 | O13 | [全整数自旋守恒初级](conserved.md)在整个磁词空间只有真角流和真应力，各一份 | O12、[两腿筛选](../surface/spin.md)和[双散度](../separated/collision.md)。适用于每个共形不动场 |
 | O14 | [边缘角矩](angular.md)给维三标量同能零模的共形交换律与守恒层消失。二次球谐对标量、应力的对数配对是全体边缘态的定标内积 | O12、[应力重数](../stress/single.md)及[磁模板](../isolation/band.md)。尚缺与实际无权割线的连接 |
+| O15 | [中性正锥](neutral.md)的每个支撑对满足任意中性词的二阶行列式等式，并给一荷外积在 $2\Delta+1$ 的约束 | O12、半和差角的同函数积分平方 |
+| O16 | [内部单态最低层](simple.md)是唯一全空间不变标量 $\varepsilon$，$2\Delta<d<3$。它对一切中性磁点词非负，对两磁点严格正 | O15、O13 和[应力三点定标](../stress/diagonal.md)。逐共形不动场，未指定原格键能振幅 |
+| O17 | [荷底层任意中性表的严格正性](positive.md)给全部互离构形真空值与 $\varepsilon(\infty)$ 振幅均严格正 | O15–16、[各荷底态](../surface/atom.md)、[相邻单腿转移](../surface/curvature.md) |
+| O18 | [整球的同一对内外权](sphere.md)把并排两子球和一母球用同一组权上盖。权的同点乘积可积，外删权还统一可积 | [厚方环](../smoothing/collar.md)、[单侧可测](../aperture/germ.md)与[反向删边](../smoothing/box.md) |
+| O19 | [三球的稀有事件](rare.md)统一排除整球真记录上能量严格低于三的低态质量逃逸 | O18、[谱计数](../stress/volume.md)。各不动场共同成立，体积打包只用严格低于三 |
+| O20 | [三以下谱带不逃逸](band.md)给全体 $P$ 的球面低态强二阶预紧、避谱截线下的秩局部恒定，首中性能量及系数连续、下一层和自旋一短层有统一正隙 | O16、O19、[强分箱](../aperture/cube.md)和[球投影](../aperture/germ.md) |

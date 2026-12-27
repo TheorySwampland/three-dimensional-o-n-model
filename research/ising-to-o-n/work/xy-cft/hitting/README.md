@@ -31,6 +31,8 @@
 | Ht25 | [边带相位抵消](collar.md)。非平凡对角对称在任意正余量 $\eta$ 内的局部实现必弱趋零，与宽 $O(\eta)$ 边带的量子读数配对至多 $O(\sqrt{\eta\log(e/\eta)})$。精确收圈若有非零交织即排除该对称 | 伸缩不动的磁聚点、[紧对角群](../comparison/symmetry.md)、[局部实现](../screening/local.md)、[正伸缩群](../cofinal/dilate.md)、[平面量子最大相关](../../ising-ii/maximal.md)。未证明能取非零极限 |
 | Ht26 | [同一荷群中的共同标签](label.md)。两只正距方孔的标签取遍同一离散群，编号差给出全局对角对称的特征标。伸缩不动时直边间隙 $s$ 处每个固定荷平移的平均 Hellinger 平方为 $O(s\log(e/s))$，$d$ 个独立荷给条件熵下界 $\frac d2\log(1/(s\log(e/s)))-C$ | [两孔表示](../armmotion/product.md)、[局部相位](../screening/local.md)、[本征支撑](../armmotion/boost.md)、Ht25。第一项逐聚点，未排除非平凡荷群 |
 | Ht27 | [每胞一枚横色外连簇号](seed.md)。两位等变报告在同一真自旋耦合下距理想正弦核至多 $C\epsilon\lambda^3$，可作真实重块的入口，终点律仍能辨认双色场 | [穿越簇数尾](../risk/truncated.md)、[单轴开边](../risk/uncolored.md)、[逐聚点真盒分隔](../aperture/cube.md)。终点项另用[真实重块的局部条件](../relative/step.md)，尚未限制成整表只问一对 |
+| Ht28 | [单轴加一对横色](axis.md)。若在全部纯第一色及加一对第二色的矩上相同的两份共形聚点不同，则中性偶与二荷的磁对共同初级谱在 $(d,j)$ 上 Zariski 稠密。扣去第一色径向投影后仍成立 | [径向有限带](../multiplication/uniform.md)、[奇层首项](../stress/fusion.md)、[原格同号四点](../exact.md)、[两荷比](../aperture/kernel.md)。未排除共同谱稠密 |
+| Ht29 | [有限能带内的导数秩](jet.md)。Ht28 的两场若不同，扣去第一色径向投影的两磁腿在能量 $L$ 内各自到 $c L/\log^2L$ 阶的导数联合线性无关。共同初级谱至少有 $c L^2/\log^4 L$ 组不同的维数与自旋 | Ht28、[两端缓冲](../stress/radial.md#两个任意径向态的分离配对)、两份复半径的解析传递。未给四点系数加权的正比例 |
 
 [完整窗的无零原子检验](../pruning/window.md)仍须控制整条普通桥在指定分隔带上的短时间。[按首次损失停止](../twoleg/clock.md)已有另一份候选证明。Ht5 控制的是给定前缀的均值，计入所有后来的返回。即使到达带的内侧才停，Ht3 仍成立，故不能直接逐层作为首次穿越的成功率相乘。
 

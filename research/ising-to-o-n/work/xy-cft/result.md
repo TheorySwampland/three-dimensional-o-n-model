@@ -1362,3 +1362,22 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X649 | [任意格位进位](surplus/digit.md)、[错开中央空位](weakform/digit.md)与[连续位置](surplus/position.md)给[驻定核的光滑性](weakform/smooth.md)，[短簇展开](weakform/cluster.md)给所需角矩和体积分的有限部 | X648、X631、X514、X627 | 在分离构形上。单点高层标记按去掉所碰输出的版本使用。有限部尚待与弧导数比较 |
 | X650 | [梯度零时的归一响应](multiplication/null.md)及[反向接触构造](multiplication/contact.md)得维三层上的 $\ker\mathcal V=\ker\partial U_3$，同时是实际一阶根方向的核 | X646–648、X631、[参照扣除](isolation/insertion.md) | 固定场首阶。未假设该核为零 |
 | X651 | [由离散倍率校准一枚磁腿](weakform/axis.md)将驻定互易化到响应等式和角矩。[共同有限弧代数](weakform/jet.md)允许只取能被一元复弧分开的商 | X130、X649、Ising 复弧整依赖及 Artin 逼近 | 要求与各截断共用的配对及响应公式。尚缺从原格进入有限维解析截面 |
+
+## 角势的连续性、球谱与实际相对切向
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X652 | [两端各有稀疏取等直径](pairsector/sparse.md)即可使单个聚点共形不动。近零用上抬及去高，近无穷用下压及倾斜盘的裁剪等式 | X624、X598、X607–608 | 两端每一邻域各有不可数多个取等半径。未证明单侧小半径足够 |
+| X653 | [两次相反推进](pairsector/boost.md)对同侧、异侧及跨线的两处薄带给 $C(1+K)h^2$ 条件信息。[长直臂](selection/rod.md)满足 $\sup_P e_P(v)=o(\log v)$ | X591、X558–560、X564、X536 | 无 W。前项用间隙为一，一端长 $K$，另一端不限长，条件底按文中取 |
+| X654 | [同次下降的三类访问](secant/crossing.md)与[单步导数和上升轨道](secant/rise.md)给不唯一的必要条件。若 $F$ 无非退化连通紧集，则必须有同一水平的 Cantor 集及局部任意小的严格上升轨道 | X624、X630、X612–613 | 仍需排除这些局部通过 |
+| X655 | **[内在角势在全部磁聚点上连续](secant/continuity.md)**，未来极限点也读出 $m_+$。用[直臂与两块弓形](secant/bow.md)分解短弧，平均割线在紧时间窗一致逼近，指数核给出单步极限 | X645、X597、X591、X646 | 无 W。固定表的误差门槛可推迟，未给所需格距起点的增长率 |
+| X656 | [竖直盘的一次差](fixed/primary.md)和[倾斜盘等号](fixed/equal.md)使**每个不动场的原磁网等于磁外网**。[圆反演的物理实现](fixed/inversion.md)作用在整个时间零物理网 | X625、X611、X609、X564 | 不要求 W。没有由磁层结论消去完整物理空间的额外特征标 |
+| X657 | [盘模四分幂与球面能量](fixed/cayley.md)和[有界量子算子的球面标记](fixed/readout.md)给固定谱带的真实读数。[补片一阶响应](cofinal/effect.md)在有限条件信息处以相对熵差控制余项 | X648、X627、X591 | 前项为不动场。后项在物理网中不要求不动，补片扰动有界 |
+| X658 | [完整模对数的一阶相消](selection/first.md)和[盘的径向形变](selection/direction.md)给连续方向的一阶聚值正线性及转角平均的唯一值 | X648–649、X645 | 不动场。前项要求两处改变条件信息为 $o(h)$，未由此控制单侧全部熵导数 |
+| X659 | [内部中性正锥](oddgain/neutral.md)给[最低非真空单态单重](oddgain/simple.md)，为 $2\Delta<d<3$ 的标量 $\varepsilon$。[中性荷词严格正](oddgain/positive.md)覆盖互离非空中性荷底态点词的真空值和首标量振幅 | X627–628、[荷谱](surface/curvature.md) | 在每个共形不动场的磁词空间上。原格最近邻能量的振幅另问 |
+| X660 | [同一个球的内外权](oddgain/sphere.md)和[三球排除稀有低态](oddgain/rare.md)给[严格低于三的球面谱带](oddgain/band.md)跨不动场强紧性。$d$ 和首耦合连续、上下谱隙一致 | X651、X413–414、[小盒反向](smoothing/box.md) | 跨场用真球面读数，谱投影的截断端点须避开谱。计数未覆盖能量恰为三 |
+| X661 | [低态中的小概率正算子](copy/effect.md)与[统一制备](copy/prepare.md)使[全部有限带超积的闭包](copy/sector.md)等于极限物理空间内某闭子群的不动空间，额外态只能整份按特征标出现 | X634、X648、X590、X500 | 跨不动场。未证明所有这些特征标都平凡 |
+| X662 | [可数球谱坐标](copy/spectrum.md)及[持续能级的割线](copy/level.md)给同能三点的球均值矩阵。[单轴加一对横色](hitting/axis.md)若未能辨认，必有大量共谱，[两端全部导数](hitting/jet.md)给低带定量秩下界 | X627–628、X609、[一阶响应](isolation/continuum.md) | 割线须有相对高能尾和维三表示。共谱条件尚未排除 |
+| X663 | [轨道导数的平方上盖](pulse/response.md)用迹二点的指数卷积。[归一迹的可见极限](pulse/direction.md)在共形场附近落到能量三层，固定时间的磁矩差商是 $t\mathcal V_z$ | X599–601、X624、X627、X514 | 条件为折扣包络及足够小指数。[伸缩与特殊共形同测](pulse/moment.md)可检出可见标记。未保证 $z$ 非零或单用 $\mathcal V_z$ 无核 |
+| X664 | [实际得分的四次式](aperture/score.md)、[短表换律](aperture/transport.md)与[转动二阶式](aperture/casimir.md)给[相对的球面预测](aperture/relative.md)。由[网距交界](aperture/belt.md)及[变网距表](aperture/ring.md)得**[原格磁点差商的维三响应](aperture/response.md)** | X514–515、X413、X627、[参照扣除](isolation/insertion.md) | 趋于共形不动场的原格列，使用含局部增删读数的增强步长。步长的反向可见性未证 |
+| X665 | [楔推进能量](aperture/boost.md)、[双锥单点模核](aperture/diamond.md)与[真格单点圆盘](aperture/site.md)给独立检验。[零向旋转轨道](copy/orbit.md)及[小谱带算子](copy/aperture.md)可[制备低质量磁束](copy/ray.md) | X544、X549、X587、X526 | 按 W 的模谱分析使用。X610 的共形推导不以这些条件为前提 |
