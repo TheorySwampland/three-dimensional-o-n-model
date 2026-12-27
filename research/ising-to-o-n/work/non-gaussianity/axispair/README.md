@@ -59,3 +59,4 @@
 * [两色分格](visibility.md)、[任意指数内档](turn.md)、[两团](../onset/pin.md)、[两极点](../harmonic/nativepair.md) → [真三荷投影 (1)](positive.md#假设与结论)。三、四分量，外端二荷纪录只须指数小于三，整份证明去掉 W。
 * [逐对冻结](ratio.md)、[任意指数内档](turn.md)、[投影下界](positive.md) → [三荷下指数小于六 (1)](selection.md#结论)。三、四分量无 W，有正对数上密度的真实三荷投影。加[最小二荷增长](../fock/row.md)时为正对数下密度，外二荷指数可趋近 $37/16$。
 * [异距逐点权](../armmass/commonthird.md)、[六面传播](../../continuity/prediction.md)、[谱锥](../../ward/flux/cone.md) → [任意侧小团分离 (2)](wedge.md#一个小团与任意侧的其余点) → [一、二荷词的镜像下界 (1)](wedge.md#结论)。全部有限分量，无 W。只让最近点的伴点靠近，允许同层有其它点。
+* [小团分离与镜像下界](wedge.md)、[反射转向](turn.md) → [任意指数的全分量混色三荷价格 (1)](exterior.md#分离上界) → [全分量真投影 (3)](exterior.md#真三荷的可见性)。无 W，将上述不等式中的三四分量限制去掉，未更改最小增长时三荷指数的已有适用范围。
