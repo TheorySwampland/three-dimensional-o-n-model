@@ -1,104 +1,125 @@
-# 两条振荡磁腿的补偿及频率界
+# 逐档计数两种荷源的倒根
 
-**研究推导，待复核。** 取[两次横向报告](four.md#四阶型)的三维最近邻零场、偶周期磁化率端点的周期极限、固定有限 $N\ge3$、W、宽二荷纪录及共同极限。以下用完整四阶型，不扣掉根谱在无穷远的余项。写 $A(fg;uv)$ 表示[正交配对亏损](pump.md#结论)。在一对内并列的字母代表两枚测试，括号内的乘法或作用于窗的乘法均为逐点乘法。
+**研究推导，待复核。** 在[两窗第一零点](pairlaw.md#结论)的同一张图上，除了第一枚根，还可以控制每个量级上的根数。这里选取两段靠近反向场的实角，弧长由附近的根数决定。比较行列式时直接用两个角的预解式之差，避免对每一枚根重复收取全部交叉项。
 
 ## 结论
 
-设主窗单位的径向磁核 $G$ 满足
+仍令 $L=G(f,w)>0$，将 $Z(u f/L,w)$ 负实根的模倒数按重数列为 $\gamma_j$。写
 $$
-           G(x)\lesssim |x|^{\sigma-3}\quad(0<|x|\le1),
-                     \qquad 1<\sigma\le2 .
+           q=\frac{\sqrt{R_f R_w}}{L^2},
+                 \qquad m=\frac M{L^2}=\sum_j\gamma_j^2.
 $$
-总可取 $\sigma=3-\rho$。在开盒内取光滑紧支窗 $a,f,g,\chi,\psi$，$a\ge0$，并在其余四窗支撑的一个邻域上严格为正。用 $\odot$ 表示放进同一对的对称积，按线性延拓 $A$。写
+在任意零场有限铁磁球面图，$N\ge2$，有数值常数 $C$ 使
 $$
-       L_f(h)=h\odot f-(h\phi_f)\odot a,
-               \qquad \phi_f=Gf/Ga .
+       \boxed{\qquad
+         \#\{j:\gamma_j\ge t\}
+              \le C\min\{t^{-1},q\,t^{-4}\}\qquad(t>0).
+          \qquad}                                                  \tag{1}
 $$
-取含盒子的固定大平坦环面，$e_j(x)$ 是频率 $j$ 的指数函数。以下双线性型 $D(h,k)$ 中每一份都有估计
+因此
 $$
  \boxed{\qquad
-  |D(\chi e_j,\psi e_l)|
-       \le C_M(1+|j|+|l|)^{-\sigma}(1+|j+l|)^{-M}
-                 \qquad (M\ge0).
-       \qquad}                                                     \tag{1}
+   m^6\le C\frac{R_f R_w}{L^4},\qquad
+   m\le C\min\left\{
+          \left(\frac{\sqrt{D_f} R_w}{L^3}\right)^{2/11},
+          \left(\frac{\sqrt{D_fD_w}}{L^2}\right)^{1/5}
+                   \right\}.
+   \qquad}                                                         \tag{2}
 $$
+第一项允许交换 $f,w$。比[只用第一零点](pairlaw.md#结论)的幂更大。对任意 $1<p<4$，另有
+$\sum_j\gamma_j^p\le C_p q^{(p-1)/3}$。这些结论只从 (1) 积分，分界取 $q^{1/3}$，再用 $R_f^2\le D_f M$ 及其交换式。空表或 $q=0$ 时由所引结果直接成立。
 
-* $D(h,k)=A(fg;hk)$，两条振荡腿在同一对。
-* $D(h,k)=A(L_f(h);L_f(k))$，振荡腿分开，各与另一条腿一起补偿。可对 $f$ 极化。
-* $N\ge4$ 时还可取 $D(h,k)=A(L_f(h);L_g(k))$，无须对 $f,g$ 对称化。
+## 固定一个量级
 
-若仅在一侧补偿，即 $D(h,k)=A(L_f(h);kg)$，(1) 以 $\sigma/2$ 代替 $\sigma$ 成立。各常数允许依赖固定窗。
+取 $L=1$。因 $\sum_j\gamma_j\le1$，只须对每个固定 $0<t\le1$ 证明 $[t,2t]$ 内根数至多 $C q/t^4$，再向大处二进求和。按[两窗缩放](pairlaw.md#结论)取
+$$
+                  R_w=q/t,\qquad R_f=q t .
+$$
+沿用[行列式 (4)](pairlaw.md#两个相反符号的方向)的逼近下标 $n$ 与两个主块 $A,B_0$、交叉块 $C$。在各自本征基中，令 $\alpha_i$ 为 $A$ 的谱，$a_i$ 为 $C$ 相应行的平方模；另将 $B_0$ 的谱和 $C$ 的相应列平方模也列入同一表 $(\alpha_i,a_i)$。只在数根时用 $A$ 的一份谱，不数零。设
+$$
+           y_i=\alpha_i/t,\qquad
+           e_i=\frac{\alpha_i a_i}{(1+y_i)^2}.
+$$
+[交叉项的二次差分](pairlaw.md#只给穿过主块的交叉项付费)取 $s=1/t$，保留其中两个分母，就有
+$$
+                     \limsup_n\sum_i e_i\lesssim q t .             \tag{3}
+$$
+这里没有使用 $\alpha_i\lesssim t$。
 
-因此前三种型局部化后都满足
-$$
-  |D(\chi h,\psi k)|\lesssim
-                \|h\|_{H^{-\sigma/2}}\|k\|_{H^{-\sigma/2}},
-        \qquad s_n\lesssim n^{-\sigma/3}.                          \tag{2}
-$$
-这里 $s_n$ 是 $L^2$ 上相应算子的奇异值，按降序计。若 $\sigma>3/2$，它们的局部核均有平方可积密度。单侧补偿同样有 (2) 的半指数版本。
+记 $n_t(A)$ 为 $A$ 在 $[t/2,3t]$ 内的本征值数。原表在 $[t,2t]$ 内的根数至多为
+$\liminf_n n_t(A)+2 R_w/t$。具体地，[主块比较 (5)](pairlaw.md#两个相反符号的方向)将未加背景的根表换成 $A$ 的表，每个值只会下降，全部降幅之和至多 $R_w+o_n(1)$。原表的每个指定根在逼近上可取趋于它的根，故掉到 $t/2$ 以下时各付 $t/2-o_n(1)$。剩下的代价 $2R_w/t\le2q/t^4$。因此以下只数 $1/2\le y_i\le3$ 内的 $A$ 谱。
 
-## 两根或三根横色
+## 比较两个角
 
-先设 $|j|,|l|\asymp m\ge1$。取实窗 $h,k$，分别为 $\chi e_j,\psi e_l$ 的实部或虚部，且允许以固定光滑因子乘它们。两种窗和它们的有界线性组合 $H$ 满足
+在 $[1/2,3]$ 取 $x$，置 $r=1/(t x)$。对 $0<\delta\le1/10$，令
 $$
-                 \|H\|_\infty\lesssim1,\qquad
-                 \|G H\|_\infty\lesssim m^{-\sigma}.               \tag{3}
+     u_j=r e^{\mathrm i(\pi-j\delta)},\quad v_j=\bar u_j,\qquad
+     X_j=(I+u_j A)^{-1},\quad Y_j=(I+v_j B_0)^{-1},\qquad j=1,2 .
 $$
-确实正 Yukawa 混合核满足 $|\nabla^q G(x)|\lesssim_q |x|^{\sigma-3-q}$，逐项微分后用 $G(x/2)$ 控制即可。以光滑截断分出 $|x-y|\lesssim m^{-1}$ 的核直接积分，在余下部分按频率方向分部积分超过 $\sigma$ 次，给 (3)。$G f,G a$ 在所需区域都光滑，可将导数换到测试上。
+[实角斜率](pairlaw.md#固定半径上的斜率)的证明给 $-\Phi'(\theta)\le C r$。固定 $t$ 以后，$r$ 在正实紧段上，$Z$ 在所用的共轭参数上为正，逼近紧集一致。因此
+$$
+ \log|P_n(u_2,v_2)|-\log|P_n(u_1,v_1)|
+                            \le C r\delta+o_n(1)                   \tag{4}
+$$
+对 $x,\delta$ 一致。
 
-由[有号两腿的界 (1)](pump.md#结论)及极化，$|A(fg;hk)|\lesssim m^{-\sigma}$。这里 $f,g$ 只须一致有界。为将振荡腿分开，取 $q=1$ 或 $2$，要求 $q+2\le N$。平行写 $f_1=f,f_2=g$，$H_1=h,H_2=k$，若 $q=1$ 则只用第一项并允许 $H_1=h+k$。取小的固定 $\alpha>0$，在 $1+q$ 根横色上取
+在[Schur 补](pairlaw.md#第一零点产生的变化)中，令
+$W(X,Y)=\det(I+r^2 X C Y C^\top)$。先比较
 $$
- \begin{aligned}
-  b&=(a,\alpha f_1,\ldots,\alpha f_q),\\
-  c_i&=(-\alpha H_i\phi_{f_i},0,\ldots,H_i,\ldots,0),\\
-  B&=b+\sum_i t_i c_i,\qquad
-  E=(2a,0,\ldots,0)-B .
- \end{aligned}
+ \frac{W(X_2,Y_1)}{W(X_1,Y_1)}
+ =\det\left[I+r^2(X_2-X_1)C
+           (Y_1^{-1}+r^2 C^\top X_1 C)^{-1} C^\top\right].
 $$
-每处 $c_i^\top G b=0$。故在 $a$ 有固定正底且包含其余窗支撑的闭邻域上，
-$$
-         E^\top G B
-              =a\,Ga-\alpha^2\sum_i f_i\,G f_i+
-                     O\big((|t|+|t|^2)m^{-\sigma}\big)>0
-                    \qquad (|t|\le c\,m^{\sigma/2})
-$$
-只要 $\alpha,c$ 足够小。用的是 (3)，因为一次大项 $-c_i^\top G b$ 精确消掉。于是该邻域上取 $Q=EE^\top/(E^\top G B)$，邻域外其余各窗已消失，此时 $B=E=(a,0,\ldots,0)$，只取 $Q_{00}=a/(G B_0)$，其它项取零。$G B_0$ 在全盒均有正底，由 (3) 及 $Ga$ 的正底得到。因此 $Q$ 为连续的逐点半正定横色块，$(I+QG) B=(2a,0,\ldots,0)$。
+同样可换角色再改动 $Y$。上式的逆阵范数至多 $C_0/\delta$。事实上 $X_1$ 的每个本征值都在辐角 $[-\pi+\delta,0]$ 的扇形内。$Y_1^{-1}$ 是单位阵加同一扇形中的矩阵，故旋到该扇形的角平分线上读实部，至少有 $\sin(\delta/2)I$。用 $X_2,Y_1$ 的组合或共轭扇形也适用。因此这些比都存在。
 
-按[同一报告的次序 (3)](pump.md#同一报告的次序)，令横色整体再乘 $s\in[-1,1]$，时间窗取足够大的正常数。读 $P$ 的 $s^4$ 系数，便得
+用对角基，
 $$
-       \left|A(W;W)\right|\lesssim1,\qquad
-       W=\sum_{\lambda=0}^q B_\lambda\odot B_\lambda .
+     |(X_2-X_1)_{ii}|
+          \le \frac{C_1\delta\, y_i}{(x-y_i)^2+\delta^2}.
 $$
-这是 $O(N)$ 配对恒等式，$P$ 在纯横色的值是各有序颜色对 $A$ 的和。时间窗另加 $u f'+v g'$，其中 $|u|,|v|\le1$，$f',g'$ 是任意单位球内实连续窗。取 $s^2 u v$ 项也得 $|A(W;f'g')|\lesssim1$。两次均可用固定次数多项式插值，且在改变 $s,u,v$ 时不改动 $Q$。于是
+确实分子至多 $r\delta\alpha_i$，两个分母平方为 $(1-r\alpha_i)^2+2r\alpha_i(1-\cos(j\delta))$。在比值中循环移位，将 $X_2-X_1$ 的对角元绝对值开根分到两份 $C$ 上，额外相位不影响范数。和另一主块合计，两次行列式中的单位阵增量之迹范数和至多
 $$
-      W=W_0+2\alpha\sum_i t_i L_{f_i}(H_i)
-                +\sum_{i,j}t_it_j\sum_\lambda
-                                (c_i)_\lambda\odot(c_j)_\lambda ,
-        \qquad W_0=\sum_\lambda b_\lambda\odot b_\lambda .
+   C_2 t^{-3}\sum_i
+              \frac{(1+y_i)^2 e_i}{(x-y_i)^2+\delta^2}.             \tag{5}
 $$
-$A(W;f'g')$ 的一次系数给单侧补偿界 $O(m^{-\sigma/2})$。$A(W;W)$ 的二次系数为 $O(m^{-\sigma})$。其中含 $W_0$ 的项在另一对内有两枚振荡腿，按本节首个 $A$ 估计已是 $O(m^{-\sigma})$。扣去后恰给
-$$
-          |A(L_{f_i}(H_i);L_{f_j}(H_j))|\lesssim m^{-\sigma}.
-$$
-只用两根横色时，在 $H_1$ 上极化便可用两份不同的振荡窗。最后按复多线性延拓。
+若此量小于 $1/2$，两次改变所产生的对数模误差合计至多为其两倍。
 
-## 总频率的衰减
+## 根数决定弧长
 
-说明如何保留完整的 $\sigma$ 而又能在共同平移时反复求导。先把两份振荡窗的光滑包络分别改写为 $(Ga)\chi_0,(Ga)\psi_0$，即将原包络各除一次 $Ga$ 得到新包络。此时补偿项成为
+以下 $n$ 充分大，$\operatorname{tr}A\le2$，故 $n_t(A)\le4/t$。固定小数值 $\epsilon>0$，对上述范围内的每个 $A$ 谱点 $x$，取最大整数 $m_x\ge1$ 使
 $$
-        L_f((Ga)h)=((Ga)h)\odot f-((Gf)h)\odot a .
+    \#\{y\text{ 属于所数的表}:|y-x|\le\epsilon t m_x\}
+                                                \ge m_x .
 $$
-故待估量是 $a,f,g,\chi_0,\psi_0$ 中的定次多项式。上节的同频带估计对其任意固定极化仍成立，包括对 $a$ 的极化。确实对有限多份可能带号的 $a$ 方向，另取一份非负光滑紧支窗，在所需全部支撑的一个邻域上为一，以它为中心作小的实扰动，所得仍可用上节。读最高次项及各混合项即可。
-
-将所有光滑输入同时平移小量 $z$。原始四阶型对内支窗的共同平移不变，见[光滑大窗](four.md#一条光滑大窗)。卷积 $G$ 在输入仍为内支时也与平移交换。故只平移全部光滑包络和低频窗，保持指数函数不动，读数恰好乘以 $\exp(\mathrm i(j+l)\cdot z)$。沿总频率方向反复求导，左侧只有上述多项式的极化，方向是各光滑输入的固定阶导数。故每一阶都有同一个幂次上界。两频率不在同一倍频带时，$|j+l|$ 控制大频率，用[有界窗比较](../summable/average.md#两对变量的正性)的常数界并多求几次导数即可。这证明 (1)。
-
-乘回两个半阶频率权后矩阵的行和、列和均一致有界，给 (2) 首式。去掉 $|j|\le m$ 或 $|l|\le m$ 的项，去掉的矩阵秩为 $O(m^3)$，余下算子范数为 $O(m^{-\sigma})$，给奇异值估计。
-
-## 尚存的一项
-
-对 $S(h,k;f,f)=A(h f;k f)$，单侧补偿两次给出
+根按重数计。取 $\delta_x=\epsilon t m_x\le4\epsilon$。在 $A$ 的主块中每枚根的对数模从第一个角变到第二个角都不减。离 $x$ 至多 $\delta_x$ 的每一枚都使对数模至少增加数值常数 $c_1>0$，因为该增量等于
 $$
-   S(h,k;f,f)=S(h\phi_f,k\phi_f;a,a)
-                          +A(L_f(h);k f)+A((h\phi_f)a;L_f(k)).
+    \frac12\log\left(
+         1+\frac{2xy(\cos\delta_x-\cos(2\delta_x))}
+               {(x-y)^2+2xy(1-\cos\delta_x)}
+                  \right) .
 $$
-后两项为半指数的误差。首项仍是另一份未补偿的半正定核。双侧补偿的全指数估计控制两次差，不能直接删去这个首项。
+另一主块的贡献也不减。取 $\epsilon$ 充分小，使 (4) 的 $C r\delta_x\le c_1m_x/4$。由 (4)、(5)，对每个这样的 $x$ 必有
+$$
+                     t^3\lesssim
+         \sum_i\frac{(1+y_i)^2 e_i}{(x-y_i)^2+\delta_x^2}.         \tag{6}
+$$
+只需 (5) 低于固定小门槛时的误差估计，这里不要求其线性控制任意大的对数模。
+
+按半径从大到小贪心选出彼此不交的区间
+$I_x=[x-\delta_x,x+\delta_x]$，其三倍覆盖原表。每个三倍区间所含的根数至多 $3m_x$，否则与 $m_x$ 的最大性冲突。对任意 $y\ge0$，在所选区间上求和，有
+$$
+     \sum_x \frac{m_x(1+y)^2}{(x-y)^2+\delta_x^2}
+                                                    \lesssim t^{-2}.
+$$
+当 $y>6$ 时用不交性给 $\sum m_x\lesssim t^{-1}$ 即可。否则用
+$$
+    \frac{m_x}{(x-y)^2+\delta_x^2}
+        \lesssim \frac1t
+                  \int_{I_x}\frac{dz}{(z-y)^2+t^2},
+$$
+这是由于 $\delta_x=\epsilon t m_x\ge\epsilon t$。现以 $m_x$ 乘 (6) 求和，再用 (3)，得到
+$$
+       \limsup_n n_t(A)\lesssim
+            \limsup_n\, t^{-5}\sum_i e_i\lesssim q\, t^{-4}.
+$$
+这就证明 (1)。对局部极限上的固定有限支撑窗，直接用根的紧集收敛，或先把计数门槛略微调低再取极限。
