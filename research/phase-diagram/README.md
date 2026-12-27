@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+三、四分量的冻结平面已从 H294 提升到[多项式逆矩](work/tree/power.md) H298。原表在零磁化发散点抽取，仅在冻结后稍增圆周边强。证明用[多对二点的生成树代价](work/tree/charge.md)限制一条路能访问的稀少改键，再选择总对数半径足够小的分离盒。
+
 三、四分量零磁化发散点上，允许在冻结后稍增键，原表上已有[整盒点对的逆矩](work/allowance/corridor.md)，对数小于任意固定正幂。证明先用[对数坐标输运](work/allowance/slack.md)控制整盒中的典型损失，再以逐段加宽的通道付稀少事件。这里每块方向数至多二。
 
 **有序区的真实配对。** [单点访问](work/rigidity/visit.md)和[有标记的场路](work/rigidity/strand.md)经[四横窗](work/rigidity/quartet.md)与[二阶转动](work/rigidity/lens.md)给出[共用场路、同闭圈](work/rigidity/joint.md)的远距首项。对 $N\ge3$，刚度已能用这两种概率之比测量。
