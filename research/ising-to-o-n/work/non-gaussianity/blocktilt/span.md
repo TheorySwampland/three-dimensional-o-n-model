@@ -13,7 +13,7 @@ $$
 $$
 不要求 $H$ 的支撑在任何预定的大盒内，也不要求其磁方差在内尺度单位下有界。
 
-特别取 $N=3,4$，内端还满足[精确系数 (1)](precision.md#结论)所需的可积纪录与向外正则半径，外端为宽纪录 $s$，$s/r\to\infty,\ d_s/d_r\to1$，其中 $d_r=b_r/g_r$。则
+特别，对任意固定 $N\ge3$，内端还满足[向外正则半径 (1)](horizon.md#结论)，外端为宽纪录 $s$，$s/r\to\infty,\ d_s/d_r\to1$，其中 $d_r=b_r/g_r$。则
 $$
                     \boxed{\qquad m_p(s)\gtrsim_p m_p(r).\qquad}     \tag{2}
 $$
