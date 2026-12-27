@@ -1125,6 +1125,9 @@
 | H223 | [迹上角图热响应](work/fieldpower/tube.md)，同时允许任意位置削弱，远距部分的能量协方差与半径 Hessian 的算子范数均按幂消失 | H222，原单元的[两颗星](../ising-to-o-n/work/non-gaussianity/fock/current.md)及角图能量比较 |
 | H224 | [磁窗的局部四次亏损](work/fieldpower/pole.md)改进单点四次幂下界。高响应点要共享配分零点，并有归一留数的空间差比较 | A5，H82，H84，H86，H89，原单元的[平衡实稳定逼近](../ising-to-o-n/work/continuity/cone-source.md)及[远距响应](../ising-to-o-n/work/non-gaussianity/fock/level.md) |
 | H225 | [双角展开固定场腿数](work/fieldpower/sector.md)，真迹上所有正窗的相对热导数平方和只付二倍荷比及任给小幂 | B162，H223，原单元的[两荷源](../ising-to-o-n/work/continuity/cone-source.md) |
+| H226 | [一份近邻能量带外部动量](work/thresholdshell/carrier.md)，各固定阶场波和温度微分的均值方向估计 | A7，特别是[变场传递](work/thermal/motion.md)、[加入频带](work/thermal/velocity.md)及[任意阶变温](work/thermal/smoothness.md) |
+| H227 | [慢变场下单键的局部能量](work/thresholdshell/directional.md)，给定方向的格边各阶场波系数与方向刚度响应，三向相加给刚度温导 | H226，A7，特别是[慢变场变分式](work/thermal/texture.md)及[单腿](work/thermal/reading.md) |
+| H228 | [两条横向腿在一条格边处成直角](work/thresholdshell/elbow.md)。全有限分量的真实三点主项，直角单键经归一给磁化对数的负温导 | H190，H216，H217，H227 |
 
 ## 尚未闭合的目标
 

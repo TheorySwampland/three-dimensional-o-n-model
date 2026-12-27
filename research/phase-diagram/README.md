@@ -13,7 +13,7 @@
 
 **XY 任意临界边界。** [内外密度](work/centerstep/annulus.md)和[几何分层](work/centerstep/geometric.md)使异常所需的单色接线分位数至少达到 $(\log R)^{5/6}$。[反向矩判据](work/centerstep/selection.md)允许阶数随半径下降。[异常纯态](work/centerstep/arm.md)在每个方向的正负号都必须有多条不交贯穿。旧版单侧熵的参考变动见[修正](work/centerstep/infimum.md)。对双切自由环，[有内洞的漏带](work/seam/omit.md)与[联合测试](work/seam/rejoin.md)使异常必须在每一小固定带宽留下条件独立重抽的零区。假定双切反向绝对连续，[两端带权密度](work/centerstep/peel.md)给出填孔的幂次误差，硬钉外角仍须带权。
 
-**有序分支。** [横向桥按壳删去最大项](work/thresholdshell/interior.md)后仍可检测刚度退去。[各轴真键](work/thresholdshell/axes.md)的场轴与桥轴在主阶抵消，尚缺总和正部的可积界。
+**有序分支。** [横向桥按壳删去最大项](work/thresholdshell/interior.md)后仍可检测刚度退去。[各轴真键](work/thresholdshell/axes.md)的场轴与桥轴在主阶抵消。[慢变场单键](work/thresholdshell/directional.md)已算出抵消后总和的主项，[两腿成直角](work/thresholdshell/elbow.md)时归一给 $-\partial_\beta\log m$，尚缺退序端点附近的单侧积分界。
 
 **XY 最近邻热响应。** [整球记录](work/scalar/history.md)与[首标量定号](work/scalar/unit.md)连接原格和共形谱。[全尺度真键幂](work/scalar/power.md)已把[固定一次窗宽](work/scalar/plant.md)的结论推广到每份不动聚点，不用 W。所有固定局部内部单态都有[统一的主方向及严格幂余项](work/scalar/local.md)，每张非零中性余弦表在该方向上的系数严格正。
 
