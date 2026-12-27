@@ -8,6 +8,8 @@
 
 最简统一检验见[逐点单层判别](work/thresholdshell/layer.md)和[双向有限周期判据](work/thresholdshell/equivalence.md)。后者在主命题成立与失败时有严格间隔。它已去掉有序内部的干扰，只用一个增压、同一张与外场和温度无关的测试函数。仍须给出有号温度积分的上界，或在格上另证单层判别取一的温度至多一个。注意式 (3) 是等价改写，本身不排除异常区间。
 
+在原温度的压强二阶差商趋于有限零场方差率时，[真实邻温比较](work/thresholdshell/tangent.md)已给 $t^{3/4} S(\beta\pm t)\to\infty$ 和全部固定阶增压剖面。三分量以上还有[有限块版本](work/targetclock/curvature.md)。尚未在 $\beta_*$ 证明所需曲率匹配。可和分支的[磁化率倍增](work/thresholdshell/escape.md)只付近块未读出的能量涨落。
+
 [四倍周期两端检验](work/thresholdshell/period.md)已把有序退去和从发散到可和的两项缩到 $4R$ 周期。[同一增压带](work/thresholdshell/common.md)包括正测度的无磁化发散点，但有序紧区间也强迫增长，不能在这条检验上对全部区间要求对数上界。
 
 若要保留 $R^{-1}$ 的长键系数并在全段发散时逐半径取下界，读[两个有限周期分支](work/response/alternative.md)。若阈值间遇到可和点，周期 $C R^2$、增压 $R^{-2}$ 的无权积分有 $3/16$ 倍对数下界，与[有序退去](work/response/offset.md)是同一个检验。仅在全段发散的另一种情形需要较大周期，[隔离壳](work/thresholdshell/guard.md)已可取 $R^{20}$，积分有 $R^{1/8}$ 下界。下一步宜利用实际壳上的空间分离与热响应，控制这个有号积分。

@@ -1079,6 +1079,13 @@
 | H177 | [单轴偶多项式](work/pressure/ninth.md)在 $N\ge3$ 由有界直径读数的两次分部得体积归一方差至多 $C(v x^7 y)^{1/9}\log^4(2v)$ | H158，H175，[带噪分部](work/anisotropy/projection.md) |
 | H178 | [同温盒和的真键复窗](work/pressure/leverage.md)在所有零磁化点可取逆宽 $R^2 X_R^{1/6}\lesssim R^{7/3}$，键能协方差 $O(r^{-4/3})$ | B244，H152，H164，H172，H176，[高斯支配](work/anisotropy/even.md)，原单元的荷交换和低分量键比较 |
 | H179 | [任意实表的指数矩](work/pressure/weight.md)在零磁化点由 $\ell^{9/7}$ 范数控制，给所有定阶角词的真键对数梯度 $\ell^{9/2}$ 界 | H155，H172，H176，H178 |
+| H180 | [正场的两根空轴](work/targetclock/transverse.md)对 $N\ge3$ 给温度与场的联合响应平方和上界，保留纵横核之差 | F164，H167，原单元的锥源逼近和正交亏损 |
+| H181 | [跨任意相区的磁核比较](work/targetclock/arch.md)只用两端磁化率和所跨区间的压强曲率质量，$N\ge3$ | A2，B110，H168，H180 |
+| H182 | [保留指定有限块的曲率](work/targetclock/curvature.md)给 $N\ge3$ 真实邻温的有限尺度下界，二阶差商与空间余项有幂时提高 $3/4$ | A5，A11，B110，F164，H18，H113，H157，原单元的两窗分解 |
+| H183 | [先逐键取绝对值](work/thresholdshell/whole.md)在可和点给全格真键响应的位移平方和界，允许按磁点对各自选键表 | B110，H154，H163，H164，H167，H170，原单元的近轴步差与单边重数 |
+| H184 | [同一层的两个距离](work/thresholdshell/layers.md)由两预测的乘积估计将点态界中的二阶差商降为同温比热 | B110，H154，H160，H162，H164，H183，原单元的反射预测 |
+| H185 | [只付近块外的能量涨落](work/thresholdshell/escape.md)在可和分支的磁化率倍增时扣除有限立方体方差 | A2，A11，B110，H18，H163，H168，H183，H184 |
+| H186 | [扣除共同曲率后的增压](work/thresholdshell/tangent.md)在二阶差商趋向有限零场方差率时给所有有限分量的邻温严格增益及全部定阶场导数比较 | A5，B9，B110，H18，H160，H185 |
 
 ## 尚未闭合的目标
 
