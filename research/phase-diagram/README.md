@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+假设可严格削弱另一平面而仍无序，四分量[实际升温的磁化上盖](work/loading/slope.md)可提高至 $\exp(-c b^{-p})$，$b$ 是增加的逆温，$1<p<3/2$ 任取。新步骤是[在变大球内重排角荷](work/loading/replace.md)并让[次数在多层上传播](work/loading/shell.md)，从而把单点代价的对数幂降到任意大于 $2/3$。
+
 在假设 H306 的四分量真实无序带中，[普通磁化率增长历史](work/enhancement/history.md)给出二荷历史及[所有朝向的比较](work/enhancement/azimuth.md)。磁高斯极限可用[有号报告](work/enhancement/filter.md)和[二荷秩一](work/enhancement/refocus.md)，非高斯极限则由[同表两桥](work/enhancement/suture.md)迫使二荷平方乘体积不小于任意负幂。这些结论要求相应历史及好参数，尚未排除该温带。
 
 自由盒定心的五至七分量缺口可用[短自由柱的正交转移](work/centerlift/channel.md)检验。给定全部无色配对后，[相对熵的收缩系数](work/centerlift/shape.md)至多为 $(N-4)/4$，与重访次数和图的大小无关。还需排除实际输入的熵集中在无色形状上。
