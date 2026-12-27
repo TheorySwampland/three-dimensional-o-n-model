@@ -14,7 +14,7 @@ H239–H242 还给[同阶长键](work/rigidity/dipole.md)和[两种镜面上的�
 
 有序退去还可从[横向桥中段](work/thresholdshell/interior.md)直接检测。[带动量的能量](work/thresholdshell/carrier.md)和[方向刚度](work/thresholdshell/directional.md)已补上宏观分离时的半幂。[全格绝对和](work/thresholdshell/absolute.md)进一步给任意边集的温导分布，删去两个渐增的端点邻域及任意 $o(R^3)$ 条边仍保留主体。现在只须估[单条格边的直角检验 (4)](work/thresholdshell/elbow.md#单键检验退序)在退序边缘的单侧积分。也可直接用[零场纵向远腿](work/thresholdshell/cusp.md#退序的必要符号)。若退序，三向最近邻能量与远处纵向自旋必须在趋近端点的一些开区间内严格负相关，归一化的首项负部不可积。[双能量键的六次幂](work/thresholdshell/specific.md)给出了有序内部能量谱的二阶正则性。[镜面投影下界](work/thresholdshell/lower.md)迫使有序退去时能量两点首项下极限的平方根也不可积。未得到边缘附近的一致常数。
 
-在原温度的压强二阶差商趋于有限零场方差率时，[真实邻温比较](work/thresholdshell/tangent.md)已给 $t^{3/4} S(\beta\pm t)\to\infty$ 和全部固定阶增压剖面。三分量以上还有[有限块版本](work/targetclock/curvature.md)。尚未在 $\beta_*$ 证明所需曲率匹配。可和分支的[磁化率倍增](work/thresholdshell/escape.md)只付近块未读出的能量涨落。
+在原温度的压强二阶差商趋于有限零场方差率时，[真实邻温比较](work/thresholdshell/tangent.md)已给 $t^{3/4} S(\beta\pm t)\to\infty$ 和全部固定阶增压剖面。三分量以上还有[有限块版本](work/targetclock/curvature.md)。尚未在 $\beta_*$ 证明所需曲率匹配。可和分支的[磁化率倍增](work/thermalrow/fejer.md)已有无对数的同尺度版本，H245–H249 还允许在全格上对每个磁点对独立选键表。尚缺端点的半径上界或真实热响应的反向估计。
 
 [四倍周期两端检验](work/thresholdshell/period.md)已把有序退去和从发散到可和的两项缩到 $4R$ 周期。[同一增压带](work/thresholdshell/common.md)包括正测度的无磁化发散点，但有序紧区间也强迫增长，不能在这条检验上对全部区间要求对数上界。
 
@@ -30,7 +30,7 @@ H239–H242 还给[同阶长键](work/rigidity/dipole.md)和[两种镜面上的�
 
 [分离点的任意权解耦](work/targetclock/independent.md)在二荷纪录上允许任意固定多枚一、二荷。方向差总能使用，真键的无条件版见[复窗上界](work/targetclock/plate.md)，还须估计指定逆温的温度曲率。
 
-[真键响应 (1)–(3)](work/targetclock/energy.md)在 $r$ 不超过两根磁腿间距的固定倍数时给出全位置逐点界。若比热有限且磁腿的尺度有相对下增长，内部全部真键的绝对响应和是 $o(a_d d^{3/2})$。在温度二阶差商有界处，[任意号表的整盒解耦](work/targetclock/quiet.md)去掉了相对增长条件，允许盒内 $O(d^{-3/2})$ 的复改键。还没有传到全格同时变温。方向差已有更强幂。关键仍是标量导数的下界及更远处的贡献。[从半空间预测到任意位置](work/targetclock/crossing.md)可换入任意局部读数。
+[真键响应 (1)–(3)](work/targetclock/energy.md)在 $r$ 不超过两根磁腿间距的固定倍数时给出全位置逐点界。在混合发散点，若立方能量的归一方差有界，[近壳求和 (4)](work/thermalrow/sum.md#零磁化发散点)已给内部全部真键绝对响应和 $o(a_d d^{3/2})$，无需相对下增长。在温度二阶差商有界处，[任意号表的整盒解耦](work/targetclock/quiet.md)去掉了相对增长条件，允许盒内 $O(d^{-3/2})$ 的复改键。还没有传到全格同时变温。方向差已有更强幂。关键仍是标量导数的下界及更远处的贡献。[从半空间预测到任意位置](work/targetclock/crossing.md)可换入任意局部读数。
 
 [交错转移的实窗](work/thresholdshell/contrast.md)及[角矩比](work/pressure/tilt.md)已把任意键表的二范数估计归到一个标量。对几乎每个逆温度，整个表都只付二范数与温度常数。[对数响应平方和](work/pressure/gradient.md)在指定临界点对方向差及标量的每步变化保持成立，尚缺长程标量的累积与符号。
 
