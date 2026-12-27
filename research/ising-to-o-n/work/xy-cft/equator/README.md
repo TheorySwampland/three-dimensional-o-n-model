@@ -56,3 +56,6 @@
 | E50 | **[挖孔后的极端似然比](excision.md)**。$B=c d^{-\beta}$，$R\le d^{-\eta}$，$0<\beta<\eta<1/500$。整盒 $\lvert\log(p/q)\rvert>B$ 的概率在体积上盖之外可再乘 $B^{-1+\delta}$，$\delta>0$ 任意固定 | E49、[逐档补读](../interior/ladder.md)、[真角两端乘积](../rarity/transfer.md)。共同顶部可按任意 $B^\alpha$ 粗化，$\alpha<1/3$。只用双盒乘积，尚需控制顶部的极端记录 |
 | E51 | [三条空缝中的周期比较](seam.md)。只要各轴留一条宽 $\delta N$ 的缝，周期律与全格律间的事件传递在对数上只损固定幂和 $\delta^{-A}$ | [热迹](../cofinal/bound.md)、[短隙比值](../entropy/ratio.md)、[六面消去](../entropy/log.md)、[补棱](../entropy/iterate.md)。未对无缝全环面断言同样的比较 |
 | E52 | [在旧缝上逐档减少报告](grade.md)。顶层倍率 $W$ 的有效表在每道缝保留宽 $cW$ 的真空隙，垂直于旧缝的两次改动仍有 $e^{-c g/W}$ 的平均分隔 | [相邻档](../interior/ladder.md)、[可预读的真实分隔](../analytic/entropy.md)、[厚边界](../relative/bandcut.md)。用两次大格胞试验，不在每层另付一次失配 |
+| E53 | [各个中间格长的共同高比值](level.md)。在粗测试条件下，细端阈值可增至 $S=H^{1-\nu}$，每一份预选保留了 $W$ 格顶表的增强记录都至少达到 $cS/W$，$W\le H^{1-2\nu}$ | E50 的整条路径、[稀有测试的整表](../rarity/gap.md)、[小盒尺度](../rarity/mesh.md)。允许不同相位和重新抽取的通道 |
+| E54 | [横向绕满的热步与单板](cylinder.md)。分子取周期，分母取双向无限真空柱，若干平行板的概率比极大时必有一张板自身给出高比值 | [非负张量配对](../rarity/vacuum.md)、[回返与隙](../operator/return.md)、[周期曲率](../cofinal/charge.md)。时间方向的首尾必须留出空隙 |
+| E55 | **[同时留下三个方向的单板](slab.md)**。周期分子配三个无限柱分母，稀有测试仍以 $c\lambda\pi$ 量级同时迫使各方向厚 $H^{1-\nu}$ 的某一单板似然对数超过 $H^{b_1}$ | E53–54、[内端换图](../extended/port.md)、[任意形状完整带](../relative/bandcut.md)。时间两端留完整护板。同向可重抽，$P$ 下单板事件本身的稀有性尚缺 |

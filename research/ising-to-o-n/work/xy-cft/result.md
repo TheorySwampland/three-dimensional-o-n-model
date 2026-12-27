@@ -2194,3 +2194,9 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1121 | [自由盒中的共同传递](rarity/vacuum.md)给**[任意多只格盒的独立抽样反向对数尾](rarity/grid.md)**，允许另一份实际律的小盒读数相对正常时作比较 | X1118、[热对角](operator/return.md)、[逐片补棱](entropy/iterate.md)、[单盒正矩](entropy/nearly.md) | 三轴直积切分，常数只损长宽比的多项式。原格不要求磁空间完备 |
 | X1122 | [周期缝的开合](equator/seam.md)给全格和周期格的两向负对数比较。[逐档取稀](equator/grade.md)在已有缝处保留较粗的实读 | [正转移](entropy/ratio.md)、[逐档补读](interior/ladder.md)、[任意形状带](relative/bandcut.md) | 前者各轴须有一缝，后者在旧缝处只按最粗格距给分隔指数 |
 | X1123 | [同一批稀有样本上的整表和开缝表](rarity/mesh.md)，两者须给出相隔任意固定对数幂的概率比 | X1110、X1121–1122 | 依缝宽选足够高的完整磁带。与 X1122 的条件指数仍不匹配 |
+| X1124 | [零场端面的平滑](analytic/spline.md)及[薄片](analytic/plane.md)给[所有位移的反射下界](analytic/slab.md)，由[横向和消失](analytic/contact.md)得**[实际势的全阶矩和指数层尾](analytic/absolute.md)** | X1114、[反向对数矩](entropy/iterate.md)、[内外密度](aperture/cube.md) | 同一充分晚的等比轴。去除势上盖的非磁底能条件 |
+| X1125 | [带补读的原混差](analytic/coarse.md)给**[平滑代表相邻步公式](analytic/commute.md)**，[长方体改写](analytic/rewrite.md)给两份样本上逐项准确的真角恒等式 | X1124、[整格胞预读](analytic/entropy.md)、[逐档补读](interior/ladder.md) | 平移差原函数有共同矩。地方补读近似的例外集限于本侧真实联合律 |
+| X1126 | [远处分盒](analytic/remote.md)给**[四处相离的小孔可免磁带](analytic/puncture.md)** | X1113、[有限高度限制](extended/restriction.md)、[同时切盒](transmission/finite.md) | 仍须处理共同顶部异常。外端包围中心时不能径用小盒式 |
+| X1127 | [两半预测缺额](closure/far.md)及[移口的线性代价](closure/linear.md) | X1120、[正转移](entropy/ratio.md) | 反例条件。预测面离删键按宽度的对数增长时仍有负幂损失 |
+| X1128 | [远处换图](extended/port.md)和[无限柱切段](extended/axial.md)给[整带的极端比值](extended/sheet.md)。[格长比较](equator/level.md)、[单板](equator/cylinder.md)给[同时三个方向](equator/slab.md)，[帽内窄圆环](sixshell/rim.md)保留大部分报告 | X1110、X1117、X1119、X1121–1123 | 稀有测试反例的必要条件，按幂预设磁带。各板仍绕满横截面 |
+| X1129 | [逐边 Schur 权给正转移短步的准确幂](extended/schur.md)，可[改变无限柱的一条横向周期](extended/circumference.md) | [正转移](entropy/ratio.md)、[无限柱切段](extended/axial.md) | 缝宽与周期可比。不限于稀有测试反例 |
