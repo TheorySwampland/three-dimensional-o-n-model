@@ -2395,3 +2395,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1223 | [移动表的中继](analytic/relay.md)、[校准](analytic/calibrate.md)和[单格局部插入](analytic/field.md)给[整周期式](analytic/periodic.md)及[全轴折回](analytic/atlas.md)，由[共同的核](analytic/era.md)得到**[实际一步的全矩阵在漂移理想中的解析表达](analytic/monodromy.md)** | X1218、[磁臂预解](copy/memory.md) | 使用带统一有界系数的商，须无非磁三次正底。一周期的实际序列仍可有非平凡的相位 |
 | X1224 | [齐次正层的一致指数矩](closure/uniform.md)和[两色无号 FK 表的极端交比](closure/unsigned.md) | X1217、[振幅格条件](../os/cluster.md#分量不等式) | 两端可另指定本色正簇。仍未给指定任意负号的交比 |
 | X1225 | [允许旧振幅含未公开读数的单次分数转移](leaf/hidden.md) | X1216、[共同条件核](leaf/stage.md) | 多次转移仍需核算分母的切换 |
+| X1226 | [非磁正底环带](extended/optic.md)和[末端次序](extended/glass.md)给[单端与不动律比较的稀有事件上盖](extended/dim.md)。两真实端可[共享历史](extended/share.md)并在[同一镜像程序上读到正底](extended/stereo.md) | X1215、[物理荷](extended/README.md)、[固定核](modulus/label.md) | 允许非磁三次正底。单端式依赖到基点的距离，两端式允许共同可见 |
+| X1227 | [两枚未知向量之间的磁面乘子](extended/beam.md)给[共同程序的完整物理向量相等](extended/identitywall.md)、[一枚共同投影传递整荷](extended/cyclic.md)和[向前史排除](extended/past.md) | X1226、[物理锥](cofinal/polar.md)、[磁面](armmotion/masa.md) | 任意非磁荷。受两枚比较高度的乘积限制 |
+| X1228 | [外端分数](sixshell/response.md)、[按时序装入条件积](leaf/amend.md)及[单次调整](leaf/adjust.md) | X1225、[多壳](leaf/shell.md) | 沿确定的互离壳，先后切换的失效后验已有乘积上盖。尚未把所有路径置于同一参考 |
