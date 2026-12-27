@@ -8,7 +8,7 @@
 
 最简统一检验见[逐点单层判别](work/thresholdshell/layer.md)和[双向有限周期判据](work/thresholdshell/equivalence.md)。后者在主命题成立与失败时有严格间隔。它已去掉有序内部的干扰，只用一个增压、同一张与外场和温度无关的测试函数。仍须给出有号温度积分的上界，或在格上另证单层判别取一的温度至多一个。注意式 (3) 是等价改写，本身不排除异常区间。
 
-有序退去还可从[横向桥中段](work/thresholdshell/interior.md)直接检测。[带动量的能量](work/thresholdshell/carrier.md)和[方向刚度](work/thresholdshell/directional.md)已补上宏观分离时的半幂。[全格绝对和](work/thresholdshell/absolute.md)进一步给任意边集的温导分布，删去两个渐增的端点邻域及任意 $o(R^3)$ 条边仍保留主体。现在只须估[单条格边的直角检验 (4)](work/thresholdshell/elbow.md#单键检验退序)在退序边缘的单侧积分。也可直接用[零场纵向远腿](work/thresholdshell/cusp.md#退序的必要符号)。若退序，三向最近邻能量与远处纵向自旋必须在趋近端点的一些开区间内严格负相关，归一化的首项负部不可积。未得到边缘附近的一致常数。
+有序退去还可从[横向桥中段](work/thresholdshell/interior.md)直接检测。[带动量的能量](work/thresholdshell/carrier.md)和[方向刚度](work/thresholdshell/directional.md)已补上宏观分离时的半幂。[全格绝对和](work/thresholdshell/absolute.md)进一步给任意边集的温导分布，删去两个渐增的端点邻域及任意 $o(R^3)$ 条边仍保留主体。现在只须估[单条格边的直角检验 (4)](work/thresholdshell/elbow.md#单键检验退序)在退序边缘的单侧积分。也可直接用[零场纵向远腿](work/thresholdshell/cusp.md#退序的必要符号)。若退序，三向最近邻能量与远处纵向自旋必须在趋近端点的一些开区间内严格负相关，归一化的首项负部不可积。[双能量键的六次幂](work/thresholdshell/specific.md)给出了有序内部能量谱的二阶正则性。未得到边缘附近的一致常数。
 
 在原温度的压强二阶差商趋于有限零场方差率时，[真实邻温比较](work/thresholdshell/tangent.md)已给 $t^{3/4} S(\beta\pm t)\to\infty$ 和全部固定阶增压剖面。三分量以上还有[有限块版本](work/targetclock/curvature.md)。尚未在 $\beta_*$ 证明所需曲率匹配。可和分支的[磁化率倍增](work/thresholdshell/escape.md)只付近块未读出的能量涨落。
 

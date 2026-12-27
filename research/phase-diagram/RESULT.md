@@ -1134,6 +1134,8 @@
 | H232 | [一枚纵波及一份指定短频带](work/thresholdshell/short.md)，能量本身可带外部动量，保留短频带的平方根增益 | H226，H229，H230，A7，特别是[短频带估计](work/thermal/short.md) |
 | H233 | [纵向单腿的动量卷积](work/thresholdshell/convolution.md)，对场取对数微分后获得首个依赖动量的系数 | H227，H230，H232，[变分式的迹](work/thermal/correction.md) |
 | H234 | [零场单键对纵向自旋的远距首项](work/thresholdshell/cusp.md)。三向相加后的负四次幂系数给刚度温导，有序退去需要远端负相关 | H227，H230，H231，H233，原单元的[刚度边缘](../ising-to-o-n/work/uniform-phase-diagram/ordering/stiffness.md) |
+| H235 | [两条实际能量各带动量](work/thresholdshell/twin.md)。两动量可高且相消，任意正阶慢变场导数及均值方向微分均给负二次上幂 | H226，H229，H230，A7 |
+| H236 | [有序区单键能量相关的六次幂上界](work/thresholdshell/specific.md)，允许任给小幂损失，正场至零场一致，全频率谱有场强一次展开 | H229–H231，H235，A7 的[能量谱](work/thermal/kernel.md) |
 
 ## 尚未闭合的目标
 
