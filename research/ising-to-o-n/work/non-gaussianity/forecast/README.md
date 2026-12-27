@@ -47,3 +47,4 @@
 * [两盒共同转移](union.md#设定和结论)使用[小盒放大](../harmonic/sieve.md)、[面对角线插值](../harmonic/rough.md)和[固定精度报告](../harmonic/report.md)，在内外倍率无界时保留联合亏损的额外幂。接[三张实横色壳](shell.md)，在[连续宽纪录区间](cascade.md#结论)得到两内两外物理亏损 $M_r$ 的幂次比较，含内外各自亏损及两个端点的费用。
 * [实场幂界与磁根质量](grain.md#结论)把[撤场磁化上界](../../../../phase-diagram/work/anisotropy/combine.md)与[化学势分割](../onset/chemical.md)合用。不用 W，在宽纪录上 $\Delta_R/g_R\gtrsim_\epsilon R^{14/71-\epsilon}$，且小于该阈值乘 $g_R$ 的谱质量有幂衰减。
 * [回归纪录上的四阶漂移](drift.md#结论)把[双向回归](../onset/recurrent.md)与[格点比较](tile.md)合用。$\Delta_R/(X_R/R^3)$ 在上升分量的平均对数增量非负。正时适用[三壳检验](contact.md)，为零时只剩四次指数且两内两外型达到磁核量级。三四分量中 $p>768/391$ 可取得正漂移。
+* [正漂移分量的近场幂](gain.md#结论)用[内端横色报告](pump.md)、[三壳检验](shell.md)和[回归样本](drift.md)。先在一座小胞把两内两外型按半径比较，再在可回访处取极大值。连续极限中全部近场半径均有严格幂增益，磁谱平均和单频也各有幂界。
