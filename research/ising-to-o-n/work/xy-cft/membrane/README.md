@@ -1,6 +1,6 @@
 # 薄壳分隔与第一轮得分
 
-以下为三维自由 XY 在 $\beta_\chi$ 的条件推导，待复核。统一假设[非零全格距极限 W](../normalization.md)和[有限自由环的固定剂量检验 U](../winding/replace.md)。这两项尚未无条件取得。记 $q=2\Delta\in(1,3/2)$。
+以下为三维自由 XY 在 $\beta_\chi$ 的条件推导，待复核。M1–42 统一假设[非零全格距极限 W](../normalization.md)和[有限自由环的固定剂量检验 U](../winding/replace.md)。后续的[原格输入](../twoleg/design.md#单步的原格输入)已给出 U。记 $q=2\Delta\in(1,3/2)$。
 
 | 编号 | 结果 | 上游与适用范围 |
 |---|---|---|
@@ -46,3 +46,22 @@
 | M40 | [真图与外表的信息差](information.md)。四张光滑图下侧同一张正距白表的互信息混合差为 $O_\epsilon(t^{2-\epsilon})$，允许间距按足够小正幂缩小 | M37–38、[条件信息的远端](../guard/translate.md)。先固定 $t$ 再送格距，外表在取图导数时固定 |
 | M41 | [互离水平薄层](seam.md)。两块高 $t$ 的上移新增域在给定下侧后的原格条件信息为 $O_\epsilon(t^{2-\epsilon})$，两份真实预测增量的交叉为 $O_\epsilon(t^{3/2-\epsilon})$ | M40、[薄带长走](../mask/hole.md)、[两根的贴边比较](../separated/raw-touch.md)、M39。两块支撑有固定正距 |
 | M42 | [相交图与转角](angle.md)。两图预测平方差的一次项由两速度之差的绝对值积分给出，绕直线的真欧氏角频率有精确的 $L^{-1}$ 尾系数 | M39–41、[正能量三矩](../pruning/density.md)。未把角频率与反射空间的旋转生成元相同化 |
+
+## 任意磁聚点
+
+以下不假设 W。各项为三维最近邻零场自由 XY 在 $\beta_\chi$ 的研究推导，待复核。
+
+| 编号 | 结果 | 上游与适用范围 |
+|---|---|---|
+| M43 | [正距两端竖移](vertical.md)。一端有界，另一端可取整半空间。共同律在全变差中解析，Fisher 及信息导数只付间距倒数的固定幂，一阶余项 $O(s^2\log(e/|s|))$ | [整面半群](../pruning/first.md)、[真实边缘的幂矩](../entropy/nearly.md)。反射分箱的指数常数只在复时间半圆的弧边使用 |
+| M44 | [真图和任意远端](external.md)。紧支图的互信息一阶项为正测度，余项 $O_\epsilon(d^{-C_\epsilon}|s|^{2-\epsilon})$。原格四图混合差允许外端任意改变私有处理 | M43、[双网递推](../pruning/tilt.md)、[相邻厚度插值](../pruning/first.md)。真实外端与整图相隔 $d$，先固定几何再送格距 |
+| M45 | [真角上盖后撤去](ceiling.md)。无 W 的两处新增域原格条件信息 $O_\epsilon(t^{2-\epsilon})$，允许另给高处私有记录。两份预测增量交叉 $O_\epsilon(t^{3/2-\epsilon})$ | M44、[薄缝普通桥](../separated/plate.md)、[有底表的原格分隔](../twoleg/ramp.md)。给出 M42 的紧支 Lipschitz 图版本，均为经典信息 |
+| M46 | [信息导数的局部型](chain.md)。任意远端记录 $Z$ 的导数由 $Q_h(f_i,\log(f_i+\lambda))$ 单调逼近，$f_i$ 为分箱的中面预测。测度绝对连续，无质量逃逸 | M43–44、[单图变分](../pruning/first.md)、[能量总量](../pruning/mass.md)。只得平方根能量下界，未排除跃变项 |
+
+## 物理平面上的条件信息
+
+| 编号 | 结果 | 上游与适用范围 |
+|---|---|---|
+| M47 | [两根相切曲臂](cone.md)。不动场上圆盘两翼长度 $u\le v$ 时，物理条件信息至多 $C u v\log(e/v)$，也给直臂初斜率误差 | [两次推进的斜翼估计](../pairsector/boost.md)、[物理反演](../fixed/inversion.md)、[平肩框](../secant/rim.md)。反演后的直线版对任一聚点成立 |
+| M48 | [完整模生成元的法向变分](graphlog.md)。任一物理聚点上，有界一致连续 $f$ 的完整模对数一阶项为 $2\pi(P_f^v+P_f^q)$。Lipschitz 图在稍高于一次的能量域上有二次余项 | [光面剖面](../pulserow/profile.md)、[楔模矩](../armmotion/moment.md)。两行 Tomita 图投影作 Fourier 配对，交叉的一次乘积逐点相消。不需要 W 或单侧熵导数 |
+| M49 | [完整模对数的二次项](second.md)。任意有界 Lipschitz 速度给 $2\pi i[P_f^v,P_f^q]$ 的形式二次系数，在 $\operatorname{Dom}H$ 有 $o(h^2)$，在 $\operatorname{Dom}H^{1+\eta}$ 有 $O_\eta(h^{2+\eta})$，$0<\eta<1$ | M48。闭因果影留横距平方，两次反向的交叉项与常数平移精确配平 |

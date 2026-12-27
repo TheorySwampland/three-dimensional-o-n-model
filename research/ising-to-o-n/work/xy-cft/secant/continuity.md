@@ -68,7 +68,7 @@ $$
    L_{T,w,v}(P)
      ={}&\frac{j(P;\varphi_T)-B_w(P;\varphi_T)}2\\
         &+\pi\int \varphi_T(t)
-              \iint_{t+u}^{\,0} f_{P,v}(s)\,ds\,d\nu(u)\,dt .
+              \int\!\left(\int_{t+u}^{\,0} f_{P,v}(s)\,ds\right)d\nu(u)\,dt .
  \end{aligned}                                                      \tag{4}
 $$
 内层记号表示先从 $s=t+u$ 到零积分，再按 $d\nu(u)$ 取平均。每个 $L_{T,w,v}$ 连续，因为两项端点只读[固定正角的物理信息](potential.md#在回路中保留径向项)，而积分项使用一根固定臂。将 $f_{P,v}$ 换成 $h_P$ 时值只会上升，记为 $L_{T,w,0}$。由单调收敛，$v\downarrow0$ 时逐场趋于该值。由 $m(S_bP)-m(S_aP)=\pi\int_a^b h_P$ 及 (3)，有

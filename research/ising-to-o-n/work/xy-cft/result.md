@@ -1396,3 +1396,16 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X673 | [驻定弧的体积和](relative/variation.md)、[核的直和](multiplication/quotient.md)及[局部插入的两尺度估计](weakform/insertion.md)给**[各阶两点互易与混合共形律](weakform/reciprocity.md)** | X631、X647–651 | 给定有限阶驻定势弧。以低一阶的自伴性选代表，不要求真实维三方向全可见 |
 | X674 | [固定盒 Taylor 系数的传递](multiplication/taylor.md)与[逐阶单矩升级](weakform/upgrade.md)可用三次权。[粗表回拉的私有噪声](weakform/private.md)在 $1<p<\infty$ 的算子范数指数下降 | X670–673、X614 | 升级须已有弱势及有源根方程。噪声须单点影响乘读位数平方根小于一，未除物理临界项 |
 | X675 | [有限阶相对配对](relative/finite.md)及[逐点穿越的障碍](relative/barrier.md)给 W 的局部充分条件。形式固定环维数至多一时可用各点自身的有限截断 | X651、X673、[访问选择](relative/README.md) | 还须物理坐标的峰步长可见、实际 Taylor 逼近及截面幂界或形式维数界。未证这些条件 |
+
+## 几何势的有限读数及中面变分
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X676 | [双向沿弦压平](secant/chord.md)与[三个固定回路](secant/readout.md)在整个 $K$ 上给 $m$ 的一致 $O(w^{1/32})$ 逼近。[伸缩时间的模量](secant/modulus.md)为 $O(\sqrt l(1+\lvert\log l\rvert)^2)$ | X655、X653、X597–598 | 幂次针对物理臂长和时间，未给原格门槛。由 X624 可用[两类排除](selection/level.md#轴迹判据后的简化) |
+| X677 | [与原图相隔的真角上盖](membrane/ceiling.md)允许先给远处私有记录。[信息导数](membrane/chain.md)由局部能量和分箱预测给出，绝对连续且无质量逃逸 | X411、X636、X643、[真图](membrane/external.md) | 无 W。未由平方根能量下界证明扩散链式法则 |
+| X678 | [镜奇配对](pruning/distance.md)给[任意磁聚点中面能量的应力表示](pruning/edge.md)。[单位面积热估计](pruning/area.md)和[切向频率控制](pruning/frequency.md)使[二次矩与特殊共形变分之差](pruning/bend.md)保留归一迹极限 | X600–601、X636、X643、X663 | 使用固定正距的光滑体窗，多项式乘积按文中分离条件。尚未证明差为零 |
+| X679 | [两处不等厚度的薄带](pairsector/boost.md#不等厚度和任意长的斜翼)使[相切曲臂](membrane/cone.md)的条件信息至多 $Cuv\log(e/v)$，$u\le v$。[固定半径比的短臂](cofinal/short.md)给 $O(h\log(e/h))$ 回路误差及精确二进差 | X653、X656–657、X632 | 直线估计无 W，圆盘用伸缩不动。补片试验先固定 |
+| X680 | [平直边界的完整模对数](membrane/graphlog.md)对法向速度 $f$ 有一次项 $2\pi(P_f^v+P_f^q)$；[二次项](membrane/second.md)为形式 $2\pi i[P_f^v,P_f^q]$。[两极点反演](selection/round.md)使圆盘连续径向的一阶形式唯一 | X658、X656、[光面平移](pulserow/profile.md)、[楔模矩](armmotion/moment.md) | 平面任一聚点，一阶有界一致连续，二阶有界 Lipschitz 且在能量算子域。圆盘用不动场 |
+| X681 | [正距互信息的端点比较](cofinal/first.md)和[物理一阶向量](cofinal/score.md)可[任意阶数跨场匹配](cofinal/match.md)。[分区乘积](selection/score.md)及[离切口小盒](selection/probe.md)在缩缝中可用同一扰动 | X629、X657、X591、X590 | 先固定正距片和扰动。匹配不保证正反位移相反 |
+| X682 | [规范分裂](cofinal/split.md)给[同一位移的有号一阶式](cofinal/average.md)和[局部酉乘积检验](cofinal/atom.md)。同形表 $N$ 个实位置的[方差比较](cofinal/replicate.md)将信息差控制为 $C(1+\log K)d_N/\sqrt N$ | X681、X679、X629、[最大相关](../ising-ii/maximal.md) | $d_N$ 为多位置共同输出的距离，可能随 $N$ 增大。未取得势差在实际步长单位下的高阶界 |
+| X683 | [全倍率真面熵](pulserow/tilt.md)给[有序访问中的熵代价](pulserow/ballot.md)。[自由端整截面的反向对数矩](pulserow/cylinder.md)排除同截面自由柱的稀有低能态 | X630、[六面预测](../continuity/prediction.md)、[补棱](entropy/iterate.md)、[热对角](operator/return.md) | 尚缺访问内的次线性熵上盖。柱结论没有涵盖整只球壳 |
