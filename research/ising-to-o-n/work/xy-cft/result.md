@@ -2282,3 +2282,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1169 | **[驻定解析集合上的磁表、字母图及精确切向方程](transport/graph.md)** | X1158–1159、X1164、X1168、[强单射](https://arxiv.org/pdf/2008.13130#page=5) | 读数的解析代表可跨过奇异点。实现真实概率的范围仍未知 |
 | X1170 | [逐阶势与得分](analytic/exponent.md)、[整圈条件分隔](analytic/regional.md)和[单腿后验](analytic/polynomial.md)给[同时控制对数多个局部项](analytic/boundedword.md) | X1144、X1149、[完整厚带](relative/bandcut.md) | 只给固定阶，常数可依赖于基点 |
 | X1171 | [每腿本圈预测的乘积上界](analytic/ring.md)及[多个远标记](analytic/many.md)给[增长腿数的磁矩](analytic/manyfield.md)及**[形式漂移全零时整张表范数上的任意阶实估计](analytic/full.md)** | X1152、X1158–1160、X1166、X1170 | 同片不动律允许非磁三次正底。实际序列仍要求无此正底。没有从平坦性推出偏差为零 |
+
+## 共同原点和实报告盒
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1172 | [约化代数中的高矩代入](analytic/remainder.md)、[多个标记](analytic/filtered.md)和[全纯代表](analytic/restricted.md)给**[任意磁秩和漂移下整张真实表到约化图的距离](analytic/proximity.md)** | X1149、X1166、X1168–1171 | 邻近不动场差为任意预定幂。实际场在无非磁三次正底时另付一步速度的固定幂 |
+| X1173 | [全维图的共同原点](transport/anchor.md)及**[无非磁三次正底时满秩柱像不含开球](transport/void.md)** | X1146、X1160、X1171 | 后者不要求漂移恒零。未证像的面积为零 |
+| X1174 | **[每个开片中可在较小片上使每个连通聚点集共用一张光滑解析磁图](transport/restrict.md)**，各图的共同柱原点构成零维集合 | X1153、X1166、X1169、X1172–1173 | W 失败的必要条件，允许任意非磁荷。保留维数 $k=1$ 时有真实相对开解析弧。未排除从外部反复经过该片 |
+| X1175 | [保留真实未动字母](leaf/size.md)和[局部区域求导](leaf/region.md)给[整盒各阶系数增长](leaf/history.md)。[无分母子式](leaf/minor.md)给[一侧带号的矩形传播](leaf/rectangle.md) | X1153–1154、X1158、[完整报告圈](relative/matched.md)、[四角条件耦合](armmotion/rectangle.md) | 需要解析图上统一的球孔等式及所用祖先盒归一差的矩上盖。允许带号参照，尚有对数距离的范围限制 |
