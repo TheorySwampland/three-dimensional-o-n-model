@@ -54,3 +54,5 @@
 | E48 | [大盒的有条件对数分解](ancestor.md)。整盒似然对数不超过局部半径的小倍数时，局部势和加外沿的余项在两律下都指数小 | E41、E46。仍要处理全盒极端比值的概率 |
 | E49 | **[任意稀疏位置集的距离](sparse.md)**。只按每层 $b^j h$ 的覆盖数付 $C h$ 盒的距离，$1<\rho\le2$，$h=C\log(e/d)$。间隔 $r$ 的薄面只付体积界的 $h/r$ | [逐档补读](../interior/ladder.md)、E41 的距离定义。无需势和异律后验上盖，未单用此步消去薄面 |
 | E50 | **[挖孔后的极端似然比](excision.md)**。$B=c d^{-\beta}$，$R\le d^{-\eta}$，$0<\beta<\eta<1/500$。整盒 $\lvert\log(p/q)\rvert>B$ 的概率在体积上盖之外可再乘 $B^{-1+\delta}$，$\delta>0$ 任意固定 | E49、[逐档补读](../interior/ladder.md)、[真角两端乘积](../rarity/transfer.md)。共同顶部可按任意 $B^\alpha$ 粗化，$\alpha<1/3$。只用双盒乘积，尚需控制顶部的极端记录 |
+| E51 | [三条空缝中的周期比较](seam.md)。只要各轴留一条宽 $\delta N$ 的缝，周期律与全格律间的事件传递在对数上只损固定幂和 $\delta^{-A}$ | [热迹](../cofinal/bound.md)、[短隙比值](../entropy/ratio.md)、[六面消去](../entropy/log.md)、[补棱](../entropy/iterate.md)。未对无缝全环面断言同样的比较 |
+| E52 | [在旧缝上逐档减少报告](grade.md)。顶层倍率 $W$ 的有效表在每道缝保留宽 $cW$ 的真空隙，垂直于旧缝的两次改动仍有 $e^{-c g/W}$ 的平均分隔 | [相邻档](../interior/ladder.md)、[可预读的真实分隔](../analytic/entropy.md)、[厚边界](../relative/bandcut.md)。用两次大格胞试验，不在每层另付一次失配 |

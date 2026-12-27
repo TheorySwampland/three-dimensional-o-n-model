@@ -2186,3 +2186,11 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1118 | [长路径上的预测在短路径必跳](rarity/train.md)给[多条平行空隙同时放大](rarity/stretch.md)的负对数概率传递 | [正步比较](locality/product.md)、[中板范数](locality/triple.md)、[实段外推](entropy/reverse.md) | 原格结论，所费固定多项式，无需 X1117 |
 | X1119 | [近端逐级偏心缩帽](sixshell/refine.md)保留完整中带 | X1112 | 最小帽仍有多枚探针 |
 | X1120 | [续场后的单口试验](closure/single.md)给[同层两处删键的平方尾交叠](closure/overlap.md) | X1115、[续场开窗](mask/window.md) | 反例必要条件。两处删键在横向投影分开 |
+
+## 多盒反向概率和真实接缝
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1121 | [自由盒中的共同传递](rarity/vacuum.md)给**[任意多只格盒的独立抽样反向对数尾](rarity/grid.md)**，允许另一份实际律的小盒读数相对正常时作比较 | X1118、[热对角](operator/return.md)、[逐片补棱](entropy/iterate.md)、[单盒正矩](entropy/nearly.md) | 三轴直积切分，常数只损长宽比的多项式。原格不要求磁空间完备 |
+| X1122 | [周期缝的开合](equator/seam.md)给全格和周期格的两向负对数比较。[逐档取稀](equator/grade.md)在已有缝处保留较粗的实读 | [正转移](entropy/ratio.md)、[逐档补读](interior/ladder.md)、[任意形状带](relative/bandcut.md) | 前者各轴须有一缝，后者在旧缝处只按最粗格距给分隔指数 |
+| X1123 | [同一批稀有样本上的整表和开缝表](rarity/mesh.md)，两者须给出相隔任意固定对数幂的概率比 | X1110、X1121–1122 | 依缝宽选足够高的完整磁带。与 X1122 的条件指数仍不匹配 |
