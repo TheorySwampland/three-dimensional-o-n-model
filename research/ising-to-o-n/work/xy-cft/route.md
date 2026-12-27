@@ -25,7 +25,12 @@ flowchart TD
     B --> F0["存在伸缩不变概率"]
     F --> CF["非高斯共形不动场与长窗占比"]
     F0 --> CF
-    F --> G["全列选择的两层读数"]
+    F --> G["固定势的连通片与跨势值的访问"]
+    F --> PS["完整物理共形群与球谱"]
+    PS --> H2["最低非真空层为两枚磁态"]
+    F --> RP["匹配后验与整格势的实谱"]
+    RP --> J["驻定势弧的各阶互易"]
+    J -. "实际强入口及有限阶横截条件" .-> G
     M --> G
     G -. "排除固定场族的局部访问" .-> W["全格距唯一 W"]
     W --> C["共形极限 C"]
@@ -35,9 +40,12 @@ flowchart TD
     F --> Z
     V --> EE["整条轨道取等当且仅当共形不动"]
     Z --> EE
+    EE --> G
+    M --> MC["全聚点上的连续势与三个固定回路"]
+    MC --> G
 ~~~
 
-单根命中、相对增长、柱曲率、正场检验及白报告分隔均有原格证明。对一条给定的磁场收敛列，可在没有 W 时传递单盒预测、真角联合密度及局部 Markov 分隔。在[旋转和平移的二阶恒等式](pairsector/rigid.md)中使用[双网分隔](pulse/rigid.md)及[原格镜奇增益](oddgain/mirror.md)，可用无散运动构造[局部平移与有限双锥时间片](pairsector/motion.md)。[五点外链](pairsector/chain.md)及[迹的实时间原函数](pulse/trace.md)给每一磁聚点的守恒应力，含跨聚点的伸缩关系。[球面代表](pairsector/primitive.md)给[同区从属](pulse/domain.md)，[单应力 Ward](pulse/contact.md)允许任意磁碰撞。同一场内的精确伸缩、中面法向变分及单磁高斯的模群检验仍使用 W。
+单根命中、相对增长、柱曲率、正场检验及白报告分隔均有原格证明。对一条给定的磁场收敛列，可在没有 W 时传递单盒预测、真角联合密度及局部 Markov 分隔。在[旋转和平移的二阶恒等式](pairsector/rigid.md)中使用[双网分隔](pulse/rigid.md)及[原格镜奇增益](oddgain/mirror.md)，可用无散运动构造[局部平移与有限双锥时间片](pairsector/motion.md)。[五点外链](pairsector/chain.md)及[迹的实时间原函数](pulse/trace.md)给每一磁聚点的守恒应力，含跨聚点的伸缩关系。[球面代表](pairsector/primitive.md)给[同区从属](pulse/domain.md)，[单应力 Ward](pulse/contact.md)允许任意磁碰撞。[中面法向变分](pruning/edge.md)与[平面完整模对数的形变](membrane/graphlog.md)也已传至每份聚点。精确伸缩则只在不动场上使用。
 
 ## 先在原格取得的统一界
 
@@ -70,7 +78,7 @@ $$
     e_P(v)/v\ge z(P)-C v^{\log_2(7/6)},\qquad
     \delta(P)=e_P'(0+)-z(P)\ge0 .
 $$
-同样的误差用于原格任一充分晚的时间窗，起点可依赖 $v$，允许把臂[任意缩短](screening/gap.md)。[整轨道增量](secant/flow.md)与[有隙回路](secant/potential.md)给有界上半连续内在势 $m$，满足
+同样的误差用于原格任一充分晚的时间窗，起点可依赖 $v$，允许把臂[任意缩短](screening/gap.md)。[整轨道增量](secant/flow.md)与[有隙回路](secant/potential.md)及[沿弦压平](secant/chord.md)给有界连续内在势 $m$，满足
 $$
         m(S_tP)-m(P)=\pi\int_0^t\delta(S_sP)\,ds .
 $$
@@ -83,11 +91,30 @@ $$
 
 ## 全格距选择的剩余问题
 
-[固定角逼近](selection/critical.md)使 $m$ 在 $F$ 上连续，且 $m(F)=m(K)$ 是闭区间。第二个读数在 $F$ 上是 $3-2\Delta$。[分层选择](selection/level.md)将 W 缩到以下三项。第一项要求固定 $m,\Delta$ 的不动场族没有非退化连通紧集。第二项要求固定 $m$ 后维数不覆盖区间。第三项只在每处 $m$ 像都含区间的紧子族上，要求有一处足够小的邻域，使一次晚期访问的极限不能在该子族内覆盖一段 $m$ 值。第二项亦可用该页的局部版本。若能排除每一完美子族里的某处反复访问，则可沿[可数交的原有判据](isolation/passage.md)比较。
+[连续角势](secant/continuity.md)在全部磁聚点 $K$ 上有[三个固定回路的共同近似](secant/readout.md)，物理臂长 $w$ 时误差为 $O(w^{1/32})$。还有[沿时间的模量](secant/modulus.md)。这两个估计都没有给出所需原格格距起点。$m(F)=m(K)$ 是闭区间。由整轨取等判据，[分层选择](selection/level.md#轴迹判据后的简化)现在只须两项。
+
+* 在固定 $m$ 的不动场中排除非退化连通紧集作为一列晚期访问的极限。
+* 对每个局部势值像都含区间的候选紧集，找出一处邻域，使一次晚期访问的极限与此集的交不覆盖一段势值。
+
+若已知 $m(F)$ 没有内点，就只须第一项。若 $F$ 全不连通而 W 失败，[上升轨道判据](secant/rise.md)还会给出同一水平附近任意小的严格上升轨道。只有在其每个相对迹峰都可见时，才可用[保留两个端点的维三速度曲线](pairball/passage.md)。
 
 也可以直接用[同次访问的有序有限样本](secant/visit.md)。若不唯一，必有共形不动场的 Cantor 集，在任意小的邻域中可选择更小的片，使其中每个有限有序词都在同一次实际访问上实现为极限。同一片可选一个臂读数标记顺序。因此一种充分条件是在每个这样的候选集中找到一个局部不能实现的有限词。
 
-[实际重块](relative/step.md)给弱拓扑上的有限字母更新。由[真实报告的匹配估计](relative/matched.md)可以在实律下控制远端后验和固定阶插入。[强坐标](relative/chart.md)及[局部配对](relative/README.md)还缺对实际步差一致的估计和标记互易。此处不把真实平均的指数小量直接用于任意指定的极罕见字母背景。
+### 从实际概率差到固定点的局部选择
+
+[实际重块](relative/step.md)给固定有限字母的更新。在[真实分隔](relative/matched.md)和[逐格补读](interior/ladder.md)下，若按步长归一的盒得分有某个 $p>1$ 的多项式矩并控制相应祖先层，则[四配置](armmotion/rectangle.md)使根差分指数局部。[一次补读的分解](comparison/step.md)再给
+$$
+             h=\partial(D/b^3)+T h^+ .
+$$
+$h,h^+$ 是相邻两步的根对数条件比方向，$\partial$ 把一枚势在全格平移后取同一处改字差并求和，$T$ 是对下一步的单块改动取平均后传回。$D$ 有指数局部尾。两份错位的传回项之差有势，单侧传回项尚未分别提升。直接将另一份整表钉死没有可用的似然上界。
+
+若每个时刻取得单矩及 $3+\eta$ 次层权的势，并有双向缓增控制，[实谱](modulus/moment.md)使割线恒定，只剩维三响应。另须保证某一固定读数能检出真实步长。原格还有[伸缩和特殊共形得分合测](aperture/axial.md)及[正场全段的读数](column/table.md)两种候选，分别要控制大表及无限读数的余量。
+
+一旦取得驻定势弧，[高阶标记](relative/lift.md)、[局部插入](weakform/insertion.md)及[轴配对](weakform/reciprocity.md)给每阶互易。为接回一次实际访问，可用[有限阶横截判据](relative/barrier.md)，仍需在峰附近证明相对 Taylor 余量及横截约束。[辅助模型](rayleigh/obstruction.md)说明平均分隔本身不足以保证共同解析半径。
+
+### 不动场之间的比较
+
+在任何一个不动场中，[原磁网等于磁外网](fixed/equal.md)，[完整物理空间的球谱](copy/physical.md)逐重数连续。对磁空间，[严格低于三的能带](oddgain/band.md)已控制。本征值等于三时须留意跨场的[额外特征标](copy/subgroup.md)。[原格量子首荷](twoleg/matrix.md)与[盘反演](screening/low.md)使完整物理首层恰为两枚磁态。由[双盘远移](hitting/separate.md)及[第一色局部平移](pairsector/translate.md)可以比较单色投影下的横色对。
 
 ## 两个无需再建的终点
 

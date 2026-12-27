@@ -2,11 +2,17 @@
 
 [证明路线](route.md)分开说明全格距选择和给定唯一性后的共形证明。[结果与依赖清单](result.md)按上游结论、推导入口和外加条件排列。
 
-近期入口为[共形不动场与长窗](comparison/fixed.md)、[全尺度增长](result.md#全尺度增长与原格正场压强)、[运动管和角势](result.md#物理运动管与全部格距的直臂下界)、[单应力与迹](result.md#任一磁聚点的应力接触与迹)及[唯一性的局部条件](selection/level.md)。
+直接入口为[共形不动场与长窗](comparison/fixed.md)、[全尺度增长](result.md#全尺度增长与原格正场压强)及[逐聚点的应力](result.md#任一磁聚点的应力接触与迹)。唯一性现有三处可接续。
 
 固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**已得到非高斯共形子列和 W $\Rightarrow$ C 的推导。尚未证明全格距唯一性。**
 
 [不动场定理](comparison/fixed.md)给出每个归一伸缩不变概率的支集全由共形不动场组成，磁维数严格在 $(1/2,3/4)$ 内。任意长对数时间窗中，原格磁场律离这一紧集有固定正距的时间占比趋于零。[应力迹的轴窗](pairsector/flat.md)还给出整条轨道直臂取等当且仅当该场本身共形不动。长窗占比仍允许例外时刻和不同的共形不动场。
+
+| 方向 | 已有推导 | 决定下一步的缺口 |
+|---|---|---|
+| 实际格距的选择 | [连续角势](secant/continuity.md)可由[三个固定回路](secant/readout.md)一致逼近。[两类局部排除](selection/level.md#轴迹判据后的简化)足以给 W | 在同一次晚期访问中排除固定势的连通片，以及能覆盖一段势值的反复通过 |
+| 局部尺度步 | [实际一步势差](comparison/step.md)、[整格实谱](modulus/moment.md)与[驻定势弧的互易](weakform/reciprocity.md)可接[有限阶判据](relative/barrier.md) | 排除步差逃向大盒，把单侧根方向提升成可求和的势，并从实际步得到有横截约束的有限阶展开 |
+| 不动场的可辨认性 | [完整物理谱](copy/physical.md)逐重数连续，[最低层](screening/low.md)只有两枚磁态。[原格特殊共形微分](aperture/axial.md)与伸缩响应合测可检出维三标记 | 找到能检测实际相对步长的有限组读数。区分完整物理谱、磁谱与一色可见谱 |
 
 **主问题。** 在同一自由态上证明非零全格距弱极限 W，并证明其分离磁核共形。W 已蕴含[任意确定性正单位下的非零子列分类](normalization.md)，见[形式化的全列推论](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Result.lean#L24)。[局域首零点收敛](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Result.lean#L19)和[两个独立格距的单侧反演比较](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Ball/Result.lean#L50)分别给出判据，尚缺原格比较。另一条路线是沿 [Ising II 的平面选择](../ising-ii/README.md)找伸缩不变律，再用[局部观测](entropy/README.md)和[极限律的孤立性](isolation/README.md)。
 
@@ -56,7 +62,7 @@ $\Lambda_L(r)$ 比较普通桥的命中质量和十倍盒内按二荷单位归�
 * [确定真号表](coboundary/grid.md)在每个体积约为 $X_R$ 的胞内读两位。按事先选定的位置，双镜整移和三次抽腿使体积特征函数及固定阶导数的误差至多 $C R^{-1/6}$。[单步反演响应](coboundary/summation.md)趋零就给各聚点共形，二进可和再给全格距唯一和竞争单位分类。另可只在[普通增长纪录](coboundary/record.md)上作[一格移动](coboundary/motion.md)。尚缺实际响应的消失和可和性。
 * 对[自由相对单位的两张原格](kelvin/blind.md)，若没有 W，[真实磁报告的重合](kelvin/superlinear.md)会在一批格距对上按严格超一次的指数下降。已有严格维数的伸缩协变场时，非共形会导致[一次指数的重合上界](kelvin/bilateral.md)。反向估计只对额外加噪的表成立。另有[实际四点有号累加](coboundary/offset.md)的共同平移差恒等式，尚缺对平移不变部分的控制。
 
-* 全格距选择需要控制长区间的增长和等式情形。[真余图行和](endpoint/uniform.md)将一致非高斯及普通超三半增长归到首越和两次换端，其中迟返已可用[遍历段上的实际估计](row/return.md)处理，尚缺首越平均和首入。沿 Ising II 的角熵方法已有[平带起步](action/start.md)、[圆角变分](modular/fillet.md)、[角输运](modular/angle.md)与[多边形估计](action/polygon.md)。它们按真实压强计费。在[维三响应秩至多一等条件](isolation/criterion.md)下可由[单场试验](isolation/weak.md)闭合晚期访问。角势比较和所需局部估计尚缺。
+* 全格距选择需要控制长区间的增长和等式情形。[真余图行和](endpoint/uniform.md)将一致非高斯及普通超三半增长归到首越和两次换端，其中迟返可用[遍历段上的实际估计](row/return.md)处理。全尺度增长已由[首越与亏损修正](aperture/drift.md)取得。沿 Ising II 的角熵方法已有[平带起步](action/start.md)、[圆角变分](modular/fillet.md)、[角输运](modular/angle.md)与[多边形估计](action/polygon.md)。它们按真实压强计费。在[维三响应秩至多一等条件](isolation/criterion.md)下可由[单场试验](isolation/weak.md)闭合晚期访问。[角势比较](secant/potential.md)已有，仍需所列局部条件。
 * 在正下密度的[二荷纪录尺度](winding/prefix.md)，[面上带噪磁报告](winding/layer.md)与整张真半空间之间的预测谱可随磁场列收敛，不要求标准柱曲率。[无噪声的逐点函数和](winding/additive.md)及[任意互离点对的二次词](winding/square.md)可用全部半径。任意真层函数的恢复仍待证明。
 * 给定伸缩协变场，可用[满表匹配](entropy/full.md)或[稀疏曲面](coboundary/cantor.md)检验共形，给定 H 后还可只问[一只自由盒的匹配样本](entropy/free.md)，仍缺实际小量。在 W、H、单盒 (P) 下，[平面三扇区](separated/sensor-cycle.md)把去迹降到[一个外微分谱隙](hodge/cycle.md)。也可只用[每格一位的固定表](hodge/bit.md)，按[真实后验方差](hodge/posterior.md)检验。
 
@@ -76,18 +82,18 @@ $\Lambda_L(r)$ 比较普通桥的命中质量和十倍盒内按二荷单位归�
 
 ## 全格距与竞争单位
 
-[平面选择与等式场 X126–X131](result.md#全格距选择的几何与等式场)沿 Ising II 分成三步。[同高延伸与圆角](secant/round.md)把短臂在极限中的损失精确定位到[零角质量](secant/limit.md)。[自适应开角](selection/transport.md)把压强波动放进开角，得到[单一物理试验](selection/endpoint.md)的选择条件。仍须比较割线与完整条带率、识别取等的伸缩律及平静端点。在等式族上，[相对配对](relative/README.md)允许有限维的连续驻定族，尚需建立原格访问所需的局部坐标和配对。
+[平面选择与等式场 X126–X131](result.md#全格距选择的几何与等式场)沿 Ising II 分成三步。[同高延伸与圆角](secant/round.md)把短臂在极限中的损失精确定位到[零角质量](secant/limit.md)。[自适应开角](selection/transport.md)把压强波动放进开角，得到[单一物理试验](selection/endpoint.md)的选择条件。现由[直臂下界](screening/gap.md)、[整轨取等](pairsector/flat.md)与[连续角势](secant/continuity.md)处理这些端点。在等式族上，[相对配对](relative/README.md)允许有限维的连续驻定族，尚需建立原格访问所需的局部坐标和配对。
 
 沿[平静窗口的取等与访问 X150–X155](result.md#平静窗口的取等与访问)，平均割线的差可分解为[方环闭口和近展开角](secant/ring.md)两项。已有[三档半径的单侧反演](fixed/kernel.md)及[等式场邻域的实际更新](relative/step.md)。两项均有额外输入，尚未给出全列选择。
 
 对[高斯备选 X132–X135](result.md#高斯备选与完整面)，若极限二点局部平方可积且普通历史有某一正幂，[整个盒外](current/outer-local.md)的有号磁预测误差控制盒内非负测试的自由方差。允许预测窗越过多张面。排除非单质量还缺[普通桥首次出盒时的两窗比较](current/outer-gap.md)。
 
-[条件唯一共形极限](transfer.md)按 Ising II 的量词分类所有正竞争单位。[非零全格距弱极限](normalization.md)已给伸缩律、实解析分离核、单层原格磁迹。结合盒和严格上极限得 **$1/2<\Delta<3/4$** 及二点局部平方收敛。另有[互补高荷端证明](endpoint/strict.md)。另有[原格半径对合](coboundary/bare.md)的两格距充要判据。仅有一个非高斯伸缩协变子列时，[单块微扰](kelvin/one.md)已使全部高荷同号点裂消失，不需原列增长率。
+[条件唯一共形极限](transfer.md)按 Ising II 的量词分类所有正竞争单位。[非零全格距弱极限](normalization.md)已给伸缩律、实解析分离核、单层原格磁迹。结合盒和严格上极限得 **$1/2<\Delta<3/4$** 及二点局部平方收敛。另有[互补高荷端证明](endpoint/strict.md)。[原格半径对合](coboundary/bare.md)的两格距充要判据。仅有一个非高斯伸缩协变子列时，[单块微扰](kelvin/one.md)已使全部高荷同号点裂消失，不需原列增长率。
 
 全格距收敛还给[真二荷指数](pole/exponent.md) $2\Delta<D_2<3/2$。严格上界由[独立桥相遇](endpoint/coincidence.md)得到，无需共形或柱曲率。另有[两团独立宽度的四点融合](exact.md)、[单格真二荷正规变化](pole/harmonic.md)和[二荷局部平方](integrated.md)。加共形即有[三荷严格谱隙](endpoint/gap.md)。再加标准柱曲率界可用[前三荷全正边界](crown.md)。在附加条件下还可用[匹配环](third.md)、[正场混合压强](wall.md)或[局限桥同步](endpoint/packet.md)控制三荷。全荷识别另有[中间正场证明](surface/all.md)。唯一性等价于[两个非负荷源的首根逐窗收敛](pole/direct.md)，可用[一份聚点的单侧平方](affine.md)识别。也可只读[一只球内的绝对磁化比](coboundary/zonoid.md)。加[反演比较](pole/inversion.md)等价于全部共形。可合成[单球内的单侧比较](pole/ball.md)、[固定有限点的一次因子](kelvin/marked.md)或[零点计数](zeros.md)。另见[首出与进入](exit/README.md)、[等式场的尺度漂移](isolation/README.md)。只问二点可用[一枚真层预测方差](axis/plane.md)或[无权正和](axis/trace.md)。
 
 ## 格点缺口与模板
 
-* [柱曲率](charge/README.md)、[周期热迹](winding/read.md)、[条带及圆盘熵](entropy/README.md)尚待实际界。已有[柱曲率次线性幂界](intersect/stiff.md)与[低能带磁窗界](charge/band.md)，另有[真平面单位速度](action/unit.md)。[真实局部酉群](modular/flow.md)、[带压强代价的正能量](modular/clip.md)和[逐边熵](action/edge.md)不需一致热迹界。在热迹条件下有[横向核性](action/rank.md)、[局部时间平移](energy/flow.md)和[两份正能量](energy/split.md)。
+* [柱曲率](charge/README.md)、[周期热迹](winding/read.md)、[条带及圆盘熵](entropy/README.md)的早期条件已分别由[全尺度上盖](operator/uniform.md)、[周期压强](cofinal/charge.md)和[逐档费用](selection/bootstrap.md)推进。其它读数包括[柱曲率次线性幂界](intersect/stiff.md)与[低能带磁窗界](charge/band.md)，另有[真平面单位速度](action/unit.md)。[真实局部酉群](modular/flow.md)、[带压强代价的正能量](modular/clip.md)和[逐边熵](action/edge.md)不需一致热迹界。在热迹条件下有[横向核性](action/rank.md)、[局部时间平移](energy/flow.md)和[两份正能量](energy/split.md)。
 * [匹配单环](smoothing/mask.md)可压到固定门槛。[白噪声报告的体积熵](concentration/dyadic.md)在严格维数的伸缩极限中已无需柱曲率。另见[逐点删减的非负能量](risk/energy.md)、[符号表的正负矩](channel/erasure.md)及[等概率事件](shell.md)。[交替分色的负相关](risk/opposition.md)限制了直接迁移 Ising 正关联的范围。
 * 磁场共形且四磁腿读数 $B>0$ 时，[六对面对角自旋](stress/diagonal.md)给 $C_T=9\Delta^2/(64\pi^2B)$，允许格步半径增长。此时各荷谱底都由[唯一](surface/simple.md)的[标量初级态](surface/atom.md)实现。同一条件已给[每荷严格凸及余谱隙](surface/single.md)。全格距共形、$B>0$、标准柱曲率和匹配单环下，[固定有限格步模板](stress/ratio.md)付一份慢变定标即给全部分离核和重叠磁窗单应力 Ward。若指定最近邻一圈，在全格距共形、$B>0$ 和标准柱曲率下，[单镜到六面](screen/crossbox.md)使固定一圈只须再验[反射取等](stress/gate.md)。另见[径向谱计数](screen/trace.md)和[真实局部角的整带估计](charge/chiral.md)。见[应力索引](stress/README.md)、[固定格步的两项检验](stress/trim.md)与[小洞删边](stress/hole.md)。

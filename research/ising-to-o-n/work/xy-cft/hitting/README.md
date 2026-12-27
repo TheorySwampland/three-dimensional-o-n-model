@@ -35,6 +35,8 @@
 | Ht29 | [有限能带内的导数秩](jet.md)。Ht28 的两场若不同，扣去第一色径向投影的两磁腿在能量 $L$ 内各自到 $c L/\log^2L$ 阶的导数联合线性无关。共同初级谱至少有 $c L^2/\log^4 L$ 组不同的维数与自旋 | Ht28、[两端缓冲](../stress/radial.md#两个任意径向态的分离配对)、两份复半径的解析传递。未给四点系数加权的正比例 |
 | Ht30 | [一侧光锥的共同谱质量](light.md)。Ht28 两场若不同，未读出磁对的平面谱有 $\int(\epsilon a)^{2m}(1-\epsilon)^{2a}w_0^{2b}\,d\mu_*\gtrsim1$，$m$ 任意固定正整数且 $w_0<1$ 足够近一 | Ht28、[平面正展开](../stress/contour.md)、[两端缓冲](../stress/radial.md)。含后裔，较小权仍可有对数增长 |
 | Ht31 | [两盘分离极限](separate.md)。纯第一色真空投影的局部期望保持一对互离物理盘。把两盘移远，回到两份物理空间得与各自独立共形作用对易的正交投影 | [完整物理网共形群](../fixed/group.md)、[精确对偶](../cofinal/exact.md)、[真空分裂](../pulserow/annular.md)。物理 $h$ 层只有原两腿时，$Y\otimes Y$ 轨道上只能取零或一 |
+| Ht32 | [两盘真空差的首项](first.md)。$R^{2h}(\omega_R-\omega_\otimes)$ 在完整物理张量上范数收敛，极限在自伴 $Z$ 上由 $C\|Zo\|$ 控制。若磁输入的第一色期望在乘积真空上与距离无关，则 Ht31 的投影在 $\mathcal Y\otimes\mathcal Y$ 上为一 | Ht31、[原格量子两片](../twoleg/matrix.md)、[物理首层](../screening/low.md)、[局部平移](../pairsector/translate.md) |
+| Ht33 | [第一色与横色反射偶态](even.md)。在每个共形不动磁聚点，纯第一色词的径向闭包恰等于横色反射偶态。全部第一色矩加一对横色矩已辨认完整磁场 | Ht31–32、[磁输入的独立平均](../pairsector/translate.md)、[物理首层](../screening/low.md)、[实时间强局域性](../modular/local.md)。不假定物理空间等于磁空间 |
 
 [完整窗的无零原子检验](../pruning/window.md)仍须控制整条普通桥在指定分隔带上的短时间。[按首次损失停止](../twoleg/clock.md)已有另一份候选证明。Ht5 控制的是给定前缀的均值，计入所有后来的返回。即使到达带的内侧才停，Ht3 仍成立，故不能直接逐层作为首次穿越的成功率相乘。
 

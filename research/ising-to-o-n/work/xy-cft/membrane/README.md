@@ -65,3 +65,4 @@
 | M47 | [两根相切曲臂](cone.md)。不动场上圆盘两翼长度 $u\le v$ 时，物理条件信息至多 $C u v\log(e/v)$，也给直臂初斜率误差 | [两次推进的斜翼估计](../pairsector/boost.md)、[物理反演](../fixed/inversion.md)、[平肩框](../secant/rim.md)。反演后的直线版对任一聚点成立 |
 | M48 | [完整模生成元的法向变分](graphlog.md)。任一物理聚点上，有界一致连续 $f$ 的完整模对数一阶项为 $2\pi(P_f^v+P_f^q)$。Lipschitz 图在稍高于一次的能量域上有二次余项 | [光面剖面](../pulserow/profile.md)、[楔模矩](../armmotion/moment.md)。两行 Tomita 图投影作 Fourier 配对，交叉的一次乘积逐点相消。不需要 W 或单侧熵导数 |
 | M49 | [完整模对数的二次项](second.md)。任意有界 Lipschitz 速度给 $2\pi i[P_f^v,P_f^q]$ 的形式二次系数，在 $\operatorname{Dom}H$ 有 $o(h^2)$，在 $\operatorname{Dom}H^{1+\eta}$ 有 $O_\eta(h^{2+\eta})$，$0<\eta<1$ | M48。闭因果影留横距平方，两次反向的交叉项与常数平移精确配平 |
+| M50 | [模群与模共轭](flow.md)。Lipschitz 速度的真实模群相对未动群、两份模共轭的乘积，在 $\operatorname{Dom}H$ 均有强一次和形式二次展开 | M48–49。保留图投影的另一个入口，利用两槽相同的余量上盖。没有使用单侧熵的可微性 |
