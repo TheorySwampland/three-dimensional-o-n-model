@@ -2427,3 +2427,8 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1255 | [一条内沿的读口](closure/margin.md)、[四分之一域](closure/quadrature.md)和[两张图的交换开路](closure/exchange.md) | X1243、[同一底能的位移](closure/chain.md) | 有正宽的内沿，宽度趋零时尚需一致比较 |
 | X1256 | [条件读回](extended/readback.md)、[低行登记](extended/register.md)和[延迟压缩](extended/delayed.md)给[高矩](extended/moderate.md)、[局部代表](extended/canonical.md)。[重排](extended/lump.md)、[整盒和](extended/shellsum.md)、[加权似然](extended/weighted.md)及[小事件的真二阶](extended/truth.md)给[模平移差的实际二阶界](extended/square.md) | X1245、[反号偶上盖](analytic/wash.md) | 允许全部物理荷。上界仍含完整三次行 |
 | X1257 | [逐档耦合](frontier/sweep.md)、[延后第二类标记的连通树](frontier/tree.md)及[整带清单](frontier/crossing.md)给**[条件分隔的固定深度稀疏判据](frontier/renew.md)** | X1253、[锥形先决](leaf/cone.md)、[逐档实验](interior/ladder.md) | 需要一份有原始分隔的正近似及互离坏事件的乘积界 |
+| X1258 | [连续有报告的实球带](sixshell/collar.md)、[分界字母接合](sixshell/seam.md)给[正驻定弧的逐层分隔](sixshell/filled.md) | X1254、[真带](leaf/shell.md) | 允许两层之间没有空隙，每个相当半径的层内位置数有固定上界 |
+| X1259 | [有限树的基点概率幂](leaf/power.md)、[空环树](sixshell/forest.md)和[压缩后的系数](sixshell/tensor.md)给**[正驻定律上不同尺度互离盒的稀疏积](sixshell/array.md)** | X1248、X1252、[全树插入](adaptive/insert.md)、[反向密度](entropy/iterate.md) | 位置间距任意，每盒固定有限深度。尚未同时保留微观原始状态 |
+| X1260 | [递归清单祖先计数](frontier/list.md)及**[把最细原始状态降到权重以下任意深处](frontier/bottom.md)** | X1257、[真实字母](leaf/actual.md) | 微观正权只读一层字母。要求在微观正试验上有 X1259 的有限树版本 |
+| X1261 | [完整环和字母核](analytic/magnetickernel.md)传到[球面芽的 Markov 性](analytic/openring.md)，给[整胞传递](analytic/stationarypacket.md)与[高矩的稳定层](analytic/packetmoment.md) | X1252、X1254、[原整胞](modulus/packet.md) | 条件推导，要求目标场的完整报告环有普通平均分隔 |
+| X1262 | [自检测](extended/trigger.md)、[激活的同号区](extended/activated.md)和[剩余的三次行](extended/unlit.md)给**[两份实际势差的二阶接近一次界](extended/sharp.md)** | X1256、[双端可读](extended/supply.md) | 允许全部物理荷。输入矩低于二则保留该矩阶一半减任意小量 |
