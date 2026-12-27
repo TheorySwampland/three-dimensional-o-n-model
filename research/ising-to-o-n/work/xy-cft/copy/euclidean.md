@@ -17,12 +17,12 @@ $$
   $$
   \boxed{\quad
     S(\mathbf x;\mathbf v)=
-       \langle\Omega,\phi_{v_m}(0,y_m)
-             e^{-(\tau_m-\tau_{m-1})H}\cdots
-             e^{-(\tau_2-\tau_1)H}\phi_{v_1}(0,y_1)\Omega\rangle .
+       \langle\Omega,\phi_{v_1}(0,y_1)
+             e^{-(\tau_2-\tau_1)H}\cdots
+             e^{-(\tau_m-\tau_{m-1})H}\phi_{v_m}(0,y_m)\Omega\rangle .
      \quad}                                                         \tag{1}
   $$
-  右边按[双热隙板](../fixed/board.md)计算。同一条时序中几个空间位置可以相同。没有用非磁物理态的经典概率解释。
+  右边按[双热隙板](../fixed/board.md)计算，邻槽之间各一份热平移。这里按 $\tau=-it$，故 $\partial_\tau\phi_v=\phi_{P_0v}=-[H,\phi_v]$，较大欧氏时间在右。旧稿首式排反，本式已更正。同一条时序中几个空间位置可以相同。没有用非磁物理态的经典概率解释。
 
 ## 球面方向是同一实时间图上的类空点
 

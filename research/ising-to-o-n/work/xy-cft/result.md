@@ -1910,3 +1910,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X987 | [离界高带](sampling/depth.md)、[移心路径](rayleigh/motion.md)和[改向](rayleigh/direction.md)给[无迹张量](sampling/tilt.md)。[双重零频](screening/zero.md)与[保球标量](operator/period.md)区分普通平方与反射平方 | X933–934 | 保球临界端项。外微分的反射平方可以非零 |
 | X988 | [有向平面积分](rayleigh/radon.md)给量纲三广义标量，[特殊共形误差](rayleigh/defect.md)与[一次球谐](rayleigh/bound.md)使切向和 Casimir 平方控制总零频。[四阶式](sampling/quartic.md)与[两中心元](rayleigh/gap.md)给严格下界 | X987、X932 | 尚不清楚联合谱投影是否保留单侧支撑。已有[单侧法向二阶稠密性](rayleigh/normal.md) |
 | X989 | [零频重抽](screening/redraw.md)、[内点微分](screening/point.md)及[对偶重写](screening/dual.md)接[标准四向量](operator/dual.md)。[旋转不变扰动](screening/perturb.md)和[球外提升](screening/exterior.md)检测横向项 | X987、X933 | [加法一形式逼近](sampling/approx.md)与[十种速度的限制](screening/velocity.md)表明只读速度表的提升遇阻。还可尝试[横向反对称方程](screening/transverse.md) |
+
+## 原格散度与同一次访问的选择
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X990 | [真格无迹应力](copy/stress.md)、[无散 Ward 式](copy/ward.md)及[实际磁矩的速度](copy/speed.md)给单点散度的归一响应。[原格散度峰](copy/peak.md)只余三次标量的梯度，并保留非零性 | X575–577、X715、X922、X954、[R108–111](copy/README.md) | 峰分类只要求单个不动基点物理等于磁。格距误差以对数格长的伸指数为界 |
+| X991 | [真实消元](copy/actual.md)及[一次平移](copy/transport.md)导出**[原格速度方程](copy/history.md)**，$v'=-D_*v+O(a^2)$，$D_*'=-4\pi\mathcal C(v)+o(a)$，$a\asymp\|v\|+\sigma$ | X990、X922–923 | 基点物理等于磁。维三层任意重数。$\sigma$ 只含格距误差和两端可积的尾 |
+| X992 | [空环修正](copy/empty.md)和[真实第三臂](copy/triad.md)给[三点系数与四点变分](copy/correct.md)，修正根满足 $\widetilde d'=-c_*v+O(a^2)$ | X991、X950–951 | 维三层秩一。自三点零时 $c_*'=4\pi I(P)v+o(a)$，不要求已取到一条非静止整轨 |
+| X993 | [标量速度的零点](comparison/stop.md)给[一次访问的单调磁坐标与割线](comparison/variation.md)，每一互离磁矩的总变差由同一坐标的端差上盖 | X991、X715 | 秩至多一，基点物理等于磁。段的两端趋于不动场，段内允许非不动点 |
+| X994 | **[不唯一迫使例外集含 Cantor 集](comparison/choose.md)**。每个可同段到达邻近不同不动点的基点，必有额外物理荷、对称维三重数至少二或秩一且自三点及四点有限部分同时为零 | X654、X992–993 | 去掉 X953 的独立割线前提。尚未排除这三类点形成连续统或同水平反复通过 |
