@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H687–H697 在三、四分量假想带的好参数上，把[预读后的条件信息](work/flat/cmi.md)、[真实白报告](work/flat/white.md)和[真量子面分离](work/flat/guard.md)传到[磁标签与有限孔](work/flat/label.md)。所得[物理局域网](work/flat/rotation.md)保留全部自旋的量子读数，只在活动磁子空间识别磁场。
+
 H680–H686 将[两端共形条件 (T)](work/enhancement/estuary.md)接到真实球面模型。三、四分量假想带中的峰值内段用[磁差分](work/enhancement/rudder.md)，外段用[低能带](work/enhancement/hull.md)及[远端作用](work/enhancement/berth.md)。若整轨两端都只能聚到共形点，便与[两个独立副本的同步正核](work/enhancement/duet.md)冲突。
 
 H676–H679 给假想带一条不要求标量原函数局域化的判据。先用[有宽度的应力窗](work/track/packet.md)证明[迹与共形性的等价](work/track/trace.md)，再用[迹的时间导数](work/track/axis.md)作四次权的解析试验。所需物理网输入包括实际角上界。
