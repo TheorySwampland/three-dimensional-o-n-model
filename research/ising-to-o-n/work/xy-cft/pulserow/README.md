@@ -30,6 +30,8 @@
 | P22 | [有限远端的响应比像为零长度集](ratio.md)及固定强度以上点的同时定向 | P21、[固定振幅下的接线亏损和](../density/anchor.md)、[实际号次模代价](../density/submodular.md) |
 | P23 | [两色强伙伴和正宽区间的联合像面积为零](image.md) | [区间构造](../armmotion/interval.md)、[裸交比](../density/bare.md) |
 | P24 | [读到半张无界镜面的半侧删弱比较](detour.md) | [分离配分比](../twoleg/pillar.md)、[切向谱锥](../../ward/flux/cone.md) |
+| P25 | [单面缺一孔时的比较和量子插入过孔](perforated.md) | [局部制备](../twoleg/outside.md)、[物理对偶](../cofinal/exact.md) |
+| P26 | [内外筒独立时间和有限正腰的稀有截面](double.md) | P24、[腰部非负切口](../mask/waist.md)、[正侧壁谱隙](../mask/pillar.md) |
 
 P1、P4 中的二元严格性可先单独使用，分别进入[物理协变性](../armmotion/boost.md)和[曲边精确对偶](../cofinal/exact.md)。P3 讨论磁空间上的扩网，P5–11 的主线在物理空间上完成。[磁空间的薄口版本](frame.md)及[条件几何模型](opening.md)独立保留，P10 用后者的抽象比较和光坐标计算。P7 用 P6 中的物理切口和模群。[单侧费用](../screening/rail.md)的前两节只须 P5–6、开片传播与直缝，P8 无须先有 P9。P9 以后才使用有界臂的额外费用，P11 才需两侧交换次序。
 

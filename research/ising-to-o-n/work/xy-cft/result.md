@@ -1815,3 +1815,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X932 | [三球面上的热浴](rayleigh/heat.md)、[共形偶部的快速衰减](screening/boost.md)与[近闭一形式](screening/orbit.md)给[整球运动](screening/sweep.md)及[群上四形式](screening/lie.md)的原函数 | X889、X822、X738 | 解在整份真场上，尚未局部化 |
 | X933 | [球外极点的三次系数](sampling/pole.md)及[保球分次](rayleigh/cartan.md)把纤维体积改写成扭曲微分。[最高次 Green 核](screening/green.md)与[二次矩阵逆](sampling/twist.md) | X932、X889 | 需逐阶支付横向导数，单有球外模型不充分 |
 | X934 | [标量后继](sampling/scalar.md)、[径向逆](sampling/radialkernel.md)、[张量核](sampling/tensor.md)和[横向 Codazzi 检验](screening/codazzi.md)给普通二次项的[末次散度界](sampling/last.md)，三次标量仍有[临界项](rayleigh/endpoint.md) | X933、X932 | 后者单独在极点重现维三值，仍须检验全部分量的相消 |
+
+## 有限正盖、无盖正壁与共同号
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X935 | [两个近盖](armmotion/lid.md)与[条件秩降到单盖](armmotion/single.md)给两孔共同号的条件方差上盖 $C_N(e^{-c/u}+(r/u)^N)$ | X499、X869、[条件秩](twoleg/segment.md) | 孔半径 $r<u/100$，真盖离面 $u$。未改到再给定稀有号值的条件律 |
+| X936 | [整面只漏一孔](pulserow/perforated.md)时可传递正距离删弱下的稀有事件，另有局部量子插入的实时间过孔 | X848、X879、X697 | 固定开孔，两侧热隙。只读同一层 |
+| X937 | [正腰部的一枚非负切口](mask/waist.md)、[额外正侧壁](mask/outer.md)及[内外独立热步](pulserow/double.md)将非磁荷压至正柱真空的稀有截面 | X880、X907、X879 | 有限腰部与无穷长正柱的测度比较尚缺，允许内外两筒独立取热时间 |
+| X938 | [切板分开两侧](twoleg/panel.md)和[单面有限正盖](twoleg/aperture.md)把一只远盒的异常留在整张真实截面 | X880、X907、[正背景下的分离改动](twoleg/pillar.md) | 只读正侧，但包括贴壁记录。不能用双份外部的乘积代替同一份外部 |
+| X939 | **[正盖与短正壁的反向检验](comparison/lid.md)**。若物理荷未尽，则同一单面测试在有盖正壁下趋零，在任意短对称正壁下保持正质量 | X938、X937、X880 | 可以在短壁端层上附加任意一份有界的对称外底。未得到对外底大小的一致下界 |
