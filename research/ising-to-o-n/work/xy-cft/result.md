@@ -2164,3 +2164,15 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1101 | [双向换律](equator/overlap.md)、[后验增量](equator/reveal.md)给**[真实势的相对传递](equator/balance.md)** | X1096、[相邻档实验](interior/ladder.md) | 两边各有带共同矩及指数尾的根对数势。一次余项在整格只留平移差 |
 | X1102 | [同一中心系数](equator/secant.md)及[相邻步下界](equator/velocity.md)给超一次速度上界。[内部对数式](equator/columnpair.md)及[反向预测](equator/reverse.md)给整盒概率的超一次余项 | X1101、X1082、[整格势谱](modulus/moment.md)、[反向局部性](relative/reverse.md) | 共同参照律，按割线大小的对数长度有缓增及两侧的势。配准后给低矩小量，尚未回到原矩阶 |
 | X1103 | [两色骨架](closure/skeleton.md)、[同伦延长](closure/deform.md)、[同片两次重采](closure/patch.md)与[外壳填入](closure/fill.md)给[四种号对都须穿过环](closure/arm.md) | X1084、[同向重采](armmotion/update.md)、[两色四份幂](density/bare.md) | 针对远盒反向比较的失败。四个分路的连通分量仍可能不同 |
+
+## 同参距离和稀有记录
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1104 | [禁用荷](extended/admissible.md)与[磁环带矩阵](extended/annular.md)经[逐步放大](extended/amplify.md)及[全纯读取](extended/stable.md)给[单轨道消元](extended/prune.md)和[进一步的单点选择](extended/trim.md) | X1094–1095、X1099 | 自身能生成三以下非磁底荷的一条三次正底轨道也能消去 |
+| X1105 | [两端反演](sixshell/fixed.md)及[单边改用副本](sixshell/replica.md)给消去漂移的单边比较条件 | X1089、[有限极点](modulus/finitepole.md) | 有真实中带，尚需单边换律。若有真实势则另可用 X1098 |
+| X1106 | [续场开窗](closure/price.md)及[正壁柱的去场短缝](closure/slot.md)使双缝激活的真空稀有质量至多二次 | X1084、[双缝](twoleg/pillar.md) | 已知固定缝宽时的正下界尚无共同速率 |
+| X1107 | [沿弧移动的参照](analytic/anchor.md)取得整盒估计，[任意稀疏表的补读](equator/sparse.md)按各层覆盖数给高矩费用 | X1102、X1082、X1097、[相邻档](interior/ladder.md) | 秩一时选足够大有限二面群。覆盖数上盖不要求单律势 |
+| X1108 | [真角两端概率的乘积上盖](rarity/transfer.md)允许另加任意低于完整磁带上限的空间幂误差 | [磁消元](copy/filter.md)、[完整物理带](extended/filter.md)、[有界点预测](aperture/principal.md) | 规定能量以下无额外物理荷。未逐值固定外角 |
+| X1109 | [同参割线的对数盒和小概率测试](rarity/peak.md)及[整盒对数式](equator/ancestor.md) | X1107、X1102 | 秩一非退化穿越内部，须有真实势。对数盒的上盖不用 X1108 |
+| X1110 | [细层资料的近远改动](rarity/guard.md)、[精确零梯度和小势](rarity/lift.md)使[条件于稀有测试的整盒似然比必须跳到极端](rarity/gap.md) | X1108–1109、X1101–1102 | 固定穿越内点，指定的高能带中无非磁物理荷。一侧实际样本读到整盒极端比值的概率仍待控制 |
