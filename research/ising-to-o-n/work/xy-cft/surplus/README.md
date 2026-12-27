@@ -57,5 +57,12 @@
 | S51 | [给定稀网的大协方差门槛](posterior.md)。小片半径 $r$，内外给定协方差超过任意固定正数的概率至多 $C_{b,\delta}r^b$，任取 $b<2\Delta$。同一上界传到[连续后验原子](../clock/atomic.md)所需的固定读数 | S40、[绕行代价](../operator/escape.md)、[两道壳](../operator/twin.md)、[分段分隔](../twoleg/ramp.md)、[面角投影](../fixed/footprint.md)。任一聚点有统一 $b>1$ |
 | S52 | [出框再回的二荷费用](return.md)。近端距 $l$，普通桥出半径 $R$ 的质量至多 $C g_l b_R/b_l$。S51 的阈值概率可取任意 $b<\Delta_2$，包括 $b>2\Delta$ | S51、[混合触面](../../embedding/association/probe-mirror.md)、[接线二荷](../aperture/kernel.md)、[固定场二荷率](../pairball/charge.md)。前项为原格 |
 | S53 | [整块中面和内侧真角](inside.md)。只测半径 $R$ 的中面与测整面相比，半径 $s$ 内双侧全部真角的后验全变差均方至多 $C_\varepsilon(b_R/b_s)^{1-\varepsilon}$ | S40、S52、[半壳分隔](../twoleg/raw.md)。无 W，$s\ge\sqrt R$ |
+| S54 | [一次换尺度的校正](drain.md)用有限枚等时线性磁窗的三角多项式消去法反射偶读数的慢分量，剩余整壁预测只付二荷比的平方和任小幂损失 | [轨道端点](../screening/gap.md)、[不动性](../pairsector/flat.md)、[法反射偶带](../operator/fold.md)、[两荷重接](../screen/pairflag.md)、[六臂传递](../screen/crossbox.md)。足够小的固定物理尺度 |
+| S55 | [多层校正的真条件核](bank.md)对全部测试同时成立，变差在外部实际律下保留任意固定阶矩，系数按真实边缘有二阶小量 | S54、[真盒预测](../aperture/kernel.md)、[位置平均](../channel/power.md) |
+| S56 | [旧读数的局部似然](grove.md)用最近邻有向森林计数，允许任意中心化有界函数，试读的新平面线性窗可重叠 | [真盒预测](../aperture/kernel.md)、[分片删边](../stress/volume.md)、[公平号幂矩](../fractal/buffer.md)。原格 |
+| S57 | [两维平面上的间隙和计数](fleet.md)按实际二荷比选取网宽和保留概率，给 S56 所用严格余量 | [两阶增长](../aperture/kernel.md)、[互离网及周期删带](../clock/limit.md)、[分档计数](../fractal/thin.md) |
+| S58 | [逐个真角表换成一枚磁窗位](exchange.md)控制有限远字母互信息，剩余分支只留真实壁的法反射轨道 | S55–57、[平方响应比较](../transmission/compare.md)。先送格距 |
+| S59 | [任一磁聚点的局部等时线性迹](trace.md)给每个开片 $\mathcal J(O)=\mathcal T(O)$ 及整面线性迹分隔 | S58、[实际二荷及删带网的恢复](../clock/limit.md)、[面角投影](../fixed/footprint.md)。不要求聚点不动，未排除非磁物理荷 |
+| S60 | [一张平面的标量投影](slice.md)用 $\cos(\lvert x\rvert^2)M^1+\sin(\lvert x\rvert^2)M^2$ 的分布决定任一磁聚点。允许限制在支撑维数小于二的固定有限能量测度 | S59、[物理网内在性](../cofinal/intrinsic.md)、[逐点解析延拓](../operator/plane.md)、[全尺度上幂](../fixed/continuous.md)。未要求聚点伸缩不动 |
 
 S1 至 S10 的推导没有使用标准柱曲率或固定剂量正场检验。S11 与 S12 使用了这两项由 W 推出的结论。S2 不直接涉及横向二阶矩长度，也没有把有限场上界传到全正边界。S5、S6 中的磁化指数用 $2\Delta$ 表示，避免与本页的正场参数 $q$ 混用。

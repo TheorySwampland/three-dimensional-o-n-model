@@ -51,5 +51,7 @@
 | [A45 单调重采](update.md) | [无号端](../density/anchor.md)、[格条件](../stress/label.md)、[带外振幅](../entropy/tube.md) | 全正参考上改变内盒振幅，使一色对远方接线关联低于一且该色振幅只减。可试算全部历史，只按保留的有限方案计费 |
 | [A46 两色区间](interval.md) | [点对比值](../twoleg/link.md)、[去端交比](../density/bare.md)、[有限外端](../density/anchor.md) | 每色构造一份上半连续区间，距离受比值控制，区间宽不能同时非零。单色正宽集合有另一色总交比下降的覆盖 |
 | [A47 线上的阈值](seamline.md) | A46、[强伙伴的面积界](../pulserow/image.md)、[带外振幅](../entropy/tube.md) | 可取阈值使同时取不到严格号的点组成零维紧集，每一点有一色区间为单点且无远处强伙伴。未证此集可去掉 |
+| [A48 抹去长连接](erase.md) | A45、[有限活跃号表](../density/anchor.md)、[同向合并](../twoleg/link.md) | 任一固定细骨架在保留外事件的正质量上可整体接成一色的一根，或给定任意固定互距后在不同片上用相反号，且可保留这一色的旧比值下界 |
+| [A49 偏移镜面](bridge.md) | [半侧绕道](../pulserow/detour.md)、[双删键的外尾](../twoleg/outside.md)、[偏心正角](../mask/quadrant.md) | 两侧测试转为有隙单面读数的两种充分条件。对共同方环核的一阶和二阶比值分开，尚缺在删键偏权下撤去远尾 |
 
 [各向条带率](../comparison/tilted.md)和[盘上的两根直臂](../cofinal/conditional.md#两根直臂直到相切点)给出的同列比较已足够使用 A28。由[平静列和轨道的两头](../screening/gap.md#平静列和轨道的两头)，每个平静极限及任一聚点的伸缩轨道两端的聚点均满足 A28 的取等条件。与[物理射线](../surplus/ray.md)合用，可走[轴应力迹](../pairsector/flat.md)得到整个平静集上的共形性，另可由 A29–32 读出真实局部速度。

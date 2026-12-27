@@ -12,15 +12,15 @@
 |---|---|---|
 | 实际格距的选择 | [连续角势](secant/continuity.md)可由[三个固定回路](secant/readout.md)一致逼近。[两类局部排除](selection/level.md#轴迹判据后的简化)足以给 W | 在同一次晚期访问中排除固定势的连通片，以及能覆盖一段势值的反复通过 |
 | 局部尺度步 | [实际一步势差](comparison/step.md)和[共形 Casimir 递推](modulus/angularshift.md)将双向缓增的实际方向压成仿射族，斜率来自[一个维三投影](modulus/driftindex.md) | 排除归一差集中在大盒稀有事件，消去线性漂移，识别常项并接[有限阶判据](relative/barrier.md) |
-| 不动场的可辨认性 | [首根有限表](comparison/centroid.md)能辨认全部磁维三方向。[微小整轨](pairball/peak.md)上按应力迹归一不损失物理范数，可由[固定正窗](screening/dyadic.md)读出磁投影 | 排除迹方向全落在额外物理荷的三次层。[双切自由环的共同事件](armmotion/annulus.md)若能排除，亦可消去[全部额外空间](copy/slit.md) |
+| 不动场的可辨认性 | [首根有限表](comparison/centroid.md)能辨认全部磁维三方向。[微小整轨](pairball/peak.md)上按应力迹归一不损失物理范数，可由[固定正窗](screening/dyadic.md)读出磁投影 | 排除迹方向全落在额外物理荷的三次层。排除[单远盒删键后出现的稀有质量](twoleg/space.md)已足够，现有[面对角半侧比较](comparison/tube.md) |
 
 **只读一份实正场的原格判据。** 在边长 $2^n$ 的立方体内按[预定的一列图](hitting/bias.md)选一半格点。施加沿第一分量的同强正场，强度取所选点总磁化在零场下的第一分量标准差的倒数。在图外比较指定点与一条线段上各点的第一分量磁化，记低于指定点的比例为名次。**W 等价于每个充分晚的固定探针的名次随 $n$ 收敛**，也等价于它在一切等长连续段上的平均之差随段长一致趋零。这里没有使用未知的磁维数。还可检验[同体积首根的次序](comparison/order.md)或[一格换位](hitting/sequence.md)。各判据仍缺实际跨尺度比较。
 
-还可在整张原格上[一次性指定平方可和的非负场](hitting/schedule.md)，它的布置和强度都不需要零场标定。只读轴上各 $2^n e_1$ 处的普通第一分量磁化，可分组作交错和。更简单的读法是取[一份固定场的相邻磁化比值](hitting/odometer.md)。W 等价于如下重现性质。给定长度和正误差，任意两段足够晚、足够长的比值序列中，各能找出一段给定长度的读数，二者逐项相差小于该误差。
+还可在整张原格上[一次性指定平方可和的非负场](hitting/schedule.md)，它的布置和强度都不需要零场标定。只读轴上各 $2^n e_1$ 处的普通第一分量磁化，可分组作交错和。更简单的读法是取[一份固定场的相邻磁化比值](hitting/odometer.md)。W 等价于如下重现性质。给定长度和正误差，任意两段足够晚、足够长的比值序列中，各能找出一段给定长度的读数，二者逐项相差小于该误差。还可改为[只问一列比值有哪些聚点](hitting/countable.md)。选取指定的衰减场和 $n^{20}e_1$ 处的读数，W 成立时比值的聚点集可数，唯一积聚点为一。否则在一的两侧任意小邻域都含区间。
 
 **零场的键判据。** 取同一方向的最近邻自旋点积减去零场均值。只在互离的二进有理位置读偶数个这样的键，将乘积期望除以轴距 $2^n$ 的两键协方差的相应次幂。[W 等价于这些实数各自收敛](comparison/bond.md)。这里用到每份磁聚点的[内在热方向](comparison/thermal.md)，以及在不动场上[一枚标量的全部分离点矩确定磁场](pairsector/double.md)。尚未证这些键读数收敛。
 
-**平面上的磁信息。** 对任一共形不动磁场，[整面和球面的磁芽](clock/trace.md)均由该面上两色线性磁迹生成，因而给定这些线性迹就能分隔两侧。进一步，[每个平面开片上的磁角记录也由片内线性迹生成](clock/atomic.md)，可以去掉外环。完整物理空间可能仍有额外荷。
+**一张平面上的磁信息。** 在[任意磁聚点](surplus/trace.md)上，每个平面开片内的两色等时线性迹生成该片磁角。整面给定这些值就能分隔两侧。[随位置转动的单一投影](surplus/slice.md) $\cos(\lvert x\rvert^2)M^1+\sin(\lvert x\rvert^2)M^2$ 的平面律已能辨认任意两份聚点，甚至可限制到指定的零面积载体。若只比较共形不动场，[一色平面磁矩](operator/plane.md)已足够，同一批磁矩还[检测维三标量方向](operator/axisplane.md)。这里仍允许完整物理空间有额外荷。
 
 **主问题。** 在同一自由态上证明非零全格距弱极限 W，并证明其分离磁核共形。W 已蕴含[任意确定性正单位下的非零子列分类](normalization.md)，见[形式化的全列推论](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Result.lean#L24)。[局域首零点收敛](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Result.lean#L19)和[两个独立格距的单侧反演比较](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Ball/Result.lean#L50)分别给出判据，尚缺原格比较。另一条路线是沿 [Ising II 的平面选择](../ising-ii/README.md)找伸缩不变律，再用[局部观测](entropy/README.md)和[极限律的孤立性](isolation/README.md)。
 
@@ -33,7 +33,7 @@ $$
 
 **每份磁聚点上的共同结论。** 给定任意一条磁场收敛列，可用[联合重构](companion.md)和[内在二荷](drift/intrinsic.md)的历史条件。[正场局部限律及压强](operator/field.md)由同一份零场磁律决定。[单盒磁恢复 (P)](aperture/cube.md)、[多盒强投影及开区 Markov 分隔](aperture/local.md)均无需 W。对两只充分远的真盒，[二阶预测](multiplication/uniform.md)还可用不依赖格距的有限秩逼近。[局部平移荷及双锥时间片](pairsector/motion.md)也可在任一聚点上构造。这里用[无散运动的局部插入](pairsector/sensor.md)。任意[有界局部面芽乘子](comparison/germ.md)都属于原磁网相应的实时间邻域。极限之间的识别仍待证明。
 
-**逐聚点的应力与角流。** [五点公式](pairsector/chain.md)提取[无散速度所见的对称无迹部分](pairsector/shear.md)。[空间平均](pulse/disk.md)和[标量原函数](pulse/trace.md)给出对称守恒、与磁场类空交换的应力候选，具有三次能量界。[球面代表](pairsector/primitive.md)与[双侧真空换序](pulse/domain.md)给涂抹闭包的同区从属。[单应力 Ward 式](pulse/contact.md)含全部磁碰撞，[迹二点](pairsector/orbit.md#迹的单个正数)恰在共形不动场上消失。多应力接触仍待处理。另有[内在的真角流](oddgain/current.md)及[四次幂比较](oddgain/spectrum.md)。
+**逐聚点的应力与角流。** [五点公式](pairsector/chain.md)提取[无散速度所见的对称无迹部分](pairsector/shear.md)。[空间平均](pulse/disk.md)和[标量原函数](pulse/trace.md)给出对称守恒、与磁场类空交换的应力候选，具有三次能量界。[球面代表](pairsector/primitive.md)与[双侧真空换序](pulse/domain.md)给涂抹闭包的同区从属。[单应力 Ward 式](pulse/contact.md)含全部磁碰撞，[迹二点](pairsector/orbit.md#迹的单个正数)恰在共形不动场上消失。对共形不动场，[全部实时间测试张量的一次能量界](pairsector/linear.md)已给出同时作用于所有物理荷的局部酉运动。多应力接触仍待处理。另有[内在的真角流](oddgain/current.md)及[四次幂比较](oddgain/spectrum.md)。
 
 **从 W 接到应力。** 给定 W，[小盒命中](twoleg/grid.md)与[柱纪录排除](comparison/entry.md)给出[标准柱曲率界 H](../os/vector/twist.md)，再推得正场检验 U，进而有[单盒磁恢复 (P)](tilt/iterate.md)、[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。由[实时间应力](pairsector/wightman.md)及[环带耗散](pairsector/damping.md)还得到有限双锥的局部时间片。由[真实轴窗上界](surplus/rigid.md)可得共形，因而有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
 

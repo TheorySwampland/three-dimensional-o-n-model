@@ -1767,3 +1767,14 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X904 | [切点两翼的变宽](membrane/sector.md)、[径向及时间负阶等价](membrane/sobolev.md)给短弧梯度范数 $O(h(1+\log(1/h))^{1-m/3})$。[实际前缀](membrane/prefix.md)可令双重误差绝对可和 | X902、X874、X864 | $m>6$。固定仪器端的精度须依角长选取。仍未计入门费 |
 | X905 | [外部标量扣除](secant/residue.md)、[时空尾](membrane/spacelike.md)和[共同核](membrane/common.md)下的**[整圈真实梯度](secant/graph.md)** 在普通 $d\ge3$ 标量的全部共形子空间上消失。[圆柱初始项](secant/cylinderpulse.md)据此消去 | X904、X875、X903 | 先按光滑共同初态。未将仪器余量、近优费用和变化的共同核同时配平 |
 | X906 | [跨边短帽](selection/patch.md)与远处的条件信息为 $O(a^{4/3})$，[局部改动](selection/spike.md)的标量响应有 $7/6-\epsilon$ 次界 | X902、X832 | 前者为宽高 $O(a)$ 的直边或圆弧小帽，后者还用凸片夹逼 |
+
+## 全聚点的平面磁迹与单远盒换表
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X907 | [同一细骨架上抹去一色长连接](armmotion/erase.md)，及[硬钉四组交线](mask/notch.md)后在余壳保留异常质量 | X878、X880、[细棱接线](mask/wire.md) | 先有固定正的异常质量再取小宽度，原测试须内部转动不变 |
+| X908 | [无限柱壁与正场下的面对角半侧](comparison/tube.md)各给一次精确换表或一次整段解析传递 | X879、X880、[分离改动](twoleg/pillar.md) | 柱壁无端盖，沿第三轴无界。半侧限 $x+z\ge0,x\le R$，改动处 $x>R$ 要有余量 |
+| X909 | [整面远尾](density/tail.md)、[偏移镜面的两种充分条件](armmotion/bridge.md)及[相图组的漏带反例门槛](../../../phase-diagram/work/seam/rejoin.md) | X879–880、X869、[两道半壳](../../../phase-diagram/work/seam/half.md) | 固定截断的反向传递缺随截断增长的统一性。真空和删键律的平方根乘积近似不能直接换权 |
+| X910 | [平面弱报告的有向森林界](surplus/grove.md)、[网宽及保留率](surplus/fleet.md)给[整网换表的信息上界](surplus/exchange.md) | X882、X869、X839 | 真实二荷比网宽。预留固定远字母，先送格距 |
+| X911 | **[任一磁聚点的每个平面开片上，两色等时线性迹生成局部磁角](surplus/trace.md)**，整面给定后两侧条件独立 | X910、X869、X494 | 不假定聚点不动。不排除物理额外荷 |
+| X912 | **[一张平面上的一份标量迹判等](surplus/slice.md)**，固定方向场 $\cos(\vert x\vert^2)M^1+\sin(\vert x\vert^2)M^2$ 的分离点矩或所列标量投影律确定任意磁聚点 | X911、X870、[物理网内在性](cofinal/intrinsic.md) | 点矩只需一份维数大于一的点集。标量律允许有限能量测度，尚未证原格收敛 |
