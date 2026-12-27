@@ -1976,3 +1976,10 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1018 | [整壁旋度](extended/curl.md)与[完整物理峰](extended/peak.md)在全部物理空间得到三次梯度，保留非零性。[零秩局部静止](extended/quiet.md)只须非磁空间无能量恰好为三的态 | X990、[真实球面态](pairball/radial.md) | 基点为任一不动场。未断言非磁三次梯度能由磁矩检测 |
 | X1019 | [标量和矢量的共同消元](extended/filter.md)、[单腿消去](extended/contact.md)给[三次速度](extended/history.md)及[空环四点变分](extended/triad.md)。**[按低带作局部选择](extended/choice.md)** 将 X994 的物理例外限制在非磁能量至多三 | X1018、X991–994、[低荷下界](pairball/charge.md) | 有维三方向时只要求非磁物理空间在三及以下为空。非磁例外若出现，能量至少为 $2\Delta_2>2$ |
 | X1020 | [真弧平均](selection/hinge.md)和[正角表](equator/coarse.md)给 $m(P)+\mathcal F(P)\le0$。[双支点](equator/pivot.md)把薄口费用中 $w/l^2$ 改为 $w/l$ | X1000、X998、[两支点](entropy/band.md) | 反向所缺恰为 $h\lesssim T^{-\sigma/(3-\Delta)}$ 的非负角损失，任取 $0<\sigma<1/3$ |
+
+## 多维速度的反演误差
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1021 | [两团磁点按每腿自己的二点单位作原格反演](mobility/kelvin.md)，内外交换误差至多 $C q^8(H_\nu(t)+e^{-ct^\xi})$ | X990、[远端偶预测](pulse/direction.md) | $1\le q\le\exp(c_0t^\xi)$，不需选定基场。$c_0,c$ 可依赖固定模板 |
+| X1022 | [小盘的真实卷积与消极点的三圆估计](mobility/transpose.md)给 $D_*-D_*^{\mathsf T}=O_\theta(a^\theta)$，以对称部分代入速度方程只付 $O(a^{1+\theta})$ | X1021、X991 | 任给 $1/2<\theta<1$，预选足够高的消元截止。基点物理等于磁，任意对称维三重数 |
