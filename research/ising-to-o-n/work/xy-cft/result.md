@@ -2264,3 +2264,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1161 | [局部后验步](analytic/corner.md)、[两个端点](analytic/endpoint.md)和[消元的逆](analytic/close.md)给[长链割线](analytic/tail.md)及[实际三次带的超一次精度](analytic/matrix.md) | X1144–1146、X1152、[磁表方程](analytic/drift.md) | 先固定字母倍率再选消元倍率。单链，不含全部图的强余项 |
 | X1162 | [保正标记的消元链](extended/chain.md)给[两向正底的全纯读数](extended/scalar.md)及[各自在本方向严格正的斜率](extended/slope.md) | X1155–1156、[联合表](extended/network.md) | 适用非磁三次正底。其余底能的坐标在可达层导数为零，尚缺对真实绕行的排除 |
 | X1163 | [无场中心管与纵向两端](closure/tube.md)，[完整中带的选择](sixshell/choice.md)和[相位平均后的源差](sixshell/phase.md) | X1157、[同外总差](weakform/path.md) | 前者横向失去平移，后者尚需处理换带取决于报告的导数 |
+
+## 从任意形式方向取得收敛弧
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1164 | [高幂代入给弧终点的新控制](transport/terminal.md)及[法向微分的消失阶](transport/linear.md) | X1159、[共同的等式代数](taylor/metric.md) | 任意磁秩。允许多重零，不先假定驻定集合光滑 |
+| X1165 | [孤立弧的法向秩](transport/rank.md)配合[收敛级数的隐函数](transport/inverse.md)，得**[任意实或复形式驻定弧都可保留指定有限阶改成收敛弧](transport/arc.md)** | X1164、[形式素理想](relative/family.md)、[短控制](analytic/flow.md) | 因而 X1151 的全部方向都能用解析弧实现。正向一步精确成立，尚无共同实区间的全盒正性 |
+| X1166 | [允许非磁三次正底的同片不动律](extended/fixed.md)经[一份共同消项多项式](extended/extract.md)取得[固定磁点表的全阶割线](extended/jet.md)及[可求长不动路径方程](extended/arc.md) | X1149、X1155、X1159、[同窗](extended/README.md) | W 失败时，若某片形式驻定维数至多一，内有真实相对开解析弧。仍需排除实际样本沿弧移动 |
+| X1167 | [单口硬正面再开镜像口](closure/latch.md)及[整带翻转的单个选带差](sixshell/gate.md) | X1163、[板内平移](mask/window.md) | 双口同时命中稀有事件及单个全局选带的影响仍未消去 |
