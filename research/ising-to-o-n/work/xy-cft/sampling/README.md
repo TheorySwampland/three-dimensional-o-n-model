@@ -55,3 +55,4 @@ S1–3 使用有界空间深度，支撑代价以末层整胞数支付。S4–6 
 | S40 | [按半径选均方权](predict.md)给实际一步反向预测在大半径上的压缩 $Cb^{-\sigma}$，$1<\sigma<2\gamma$。平稳固定律上同一 Banach 空间指数收敛 | S39、[匹配分隔](../relative/matched.md)、[擦除中心](../relative/reverse.md)。每权至少一，有共同 $p>1$ 阶矩。权可依赖访问，没有获得跨先验的解析代换 |
 | S41 | [逐共形场的任意幂](radial.md)可在同一平稳链中取 S39 任意 $s$，以及 S40 任意 $\sigma,p>1$ | S39–40、[径向有限带的矩](../oddgain/fixed.md)、[真实重启](../relative/step.md)。所需起始半径允许依赖给定场，尚未传给实际访问 |
 | S42 | [整格势的固定 Banach 范数](potential.md)保留全部非衰减投影及算子范数指数尾，亦有同一梯度商结论。允许输入有任意单个高于一次的矩与严格高于三次的空间权 | S41、[整格实谱](../modulus/packet.md)、[有限矩读数](../modulus/moment.md)和[高矩提升](../relative/variation.md)。尚须有势提升 |
+| S43 | [错位读数的三角恒等式](loop.md)给每条短边的逐位置得分差。绕三角的一次空间矩有共同指数局部势，绕整格的进位项为负的真实根差 | [实际补读](../comparison/step.md)、[相邻位移](../rayleigh/shift.md)。整格回路另有两项邻接校正，未由短三角消去 |

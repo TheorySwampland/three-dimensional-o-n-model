@@ -1476,3 +1476,20 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X723 | [体积律的可读部分](fixed/part.md)按正底射线取一完整物理荷。[等变球内点](pulserow/escape.md)使方向平均相对熵斜率至少为二。[双曲卷积](pulserow/hyperbolic.md)及[正跳过程](pairball/levy.md)实现抽象体积等式 | X701、X692、X656、X500 | 双曲模型不属 XY。体积饱和、保球对称和正热步本身尚不够 |
 | X724 | [任意平衡标号的严格正核](oddgain/strict.md)和[有限带插值](oddgain/control.md)使去真空的内部单态齐次层仅首标量能在所有同步正读数上保持正号 | X659、X627–628、X600–601 | 未推出单个中性复磁词的同类结论 |
 | X725 | [正侧壁稀有态的角动量系数](mask/fourier.md)受有界整数流测试控制，具有一致平移抵消 | X702、[簇号倾斜](clock/cosh.md) | 尚未排除该能级 |
+
+## 单色有限检测、完整迹方向与正式余项
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X726 | [径向留数](screening/tangent.md)与[连续对称平凡](screening/discrete.md)使第一色磁矩检出全部对称维三方向 | X710、X712、X715、X692、X700 | 逐固定场，内部带号置换不变 |
+| X727 | [半数格胞的首根簇](comparison/centroid.md)可用 $r+1$ 张同体积单色图，根簇重心比值检测全部 $r$ 个维三方向 | X726、X711、[插入](isolation/insertion.md)、[次数](isolation/grading.md) | 用同一小圆，由[简单性](hitting/simple.md)可取简单首根 |
+| X728 | [真应力生成全部内部单态](pairsector/neutral.md)。[任一非恒定单态标量初级或真应力](pairsector/double.md)的全体分离点矩分别确定磁场 | X691、X695、X712、X659 | 不动场，按文中共同单位。未给跨场定量逆 |
+| X729 | [对称核的正性与单重底层](fixed/cone.md)覆盖每个物理荷。[体积测度](fixed/mass.md)给临界荷的线性低带上界。[物理低带的正效果](pulse/effect.md)及[两孔投影](pulse/phase.md)可测局部稀有性 | X723、X691、X692、X721 | 余孔与控制圈依赖位置。尚未消掉全部隐藏荷 |
+| X730 | **[完整物理空间的相对迹无范数损失](pairball/physical.md)**，因而[微小整轨每一刻都是峰](pairball/peak.md)，对数速度的各正阶导数一致趋零 | X722、X692、X663、X690、X715 | 近固定场的相对迹包络。仍可能是能量恰为三的非磁物理标量 |
+| X731 | [正式弧的四点积分](relative/fourth.md)、[径向热谱](relative/heat.md)、[对称插入](oddgain/paired.md)和[交比的符号](oddgain/sign.md)给首方向的谱约束，含自旋二接触 | X718、X673、X627–628 | 假定有正式驻定弧。高谱尾可截去，未给谱排除 |
+| X732 | [回拉的正向误差](weakform/defect.md)和[严格双向势](weakform/closure.md)给低于三的任意层权。[正式仿射扩张](multiplication/affine.md)把高阶弱势降回一次 | X708、X715–717 | 还差临界层权或排除一次仿射漂移，另需盒权与非消失 |
+| X733 | [稀疏纯表](interior/pure.md)及[任意终端小位移](rayleigh/shift.md)可取[预定全部读位的树](rayleigh/tree.md)。[三角回路](sampling/loop.md)给错位的局部势校正 | X706、X671 | 需各自的匹配菜单，未消去整圈一次矩 |
+| X734 | [菜单字母费用](guard/size.md)为负对数的固定幂。[单轴终点根条件比](hitting/root.md)必有长尾 | X706、X713 | 有限窗口逐值控制未给出全表控制 |
+| X735 | [重叠](column/overlap.md)、[补偿](column/compensate.md)和[整表展开](column/hermite.md)给[几何递增报告](column/ladder.md)多项式费用。[双网](column/split.md)可分割 | X705、X684 | 稠密表另付体积指数 |
+| X736 | [对齐单网](aperture/growth.md)、[相对熵](aperture/divergence.md)及[交换平方和](aperture/exchange.md)控制增读误差 | X705、X716 | 尚缺坏事件上的同阶闭合 |
+| X737 | [跨场的单色有限表](screening/uniform.md)可用纯第一色基场多项式作系数一致逼近双色响应 | X726、X710、X722 | 一致下界还须排除整份三能方向隐入非磁荷 |
