@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+自由柱中的无色表还可只留[删留后的整数访问数](work/centerlift/erase.md)。对实际输入，依次自选点位时的[相对熵费用](work/centerlift/repair.md)至多为常数乘平均读取点数。因此若定心失败，保留正比例判别熵至少需平均读取 $L\log L$ 阶的位置。
+
 H434–H438 的[任意扣量表](work/relink/chess.md)有严格棋盘界。对单路的[真实终时得分](work/relink/arrival.md)，三分量在零磁化集附近的原点访问项严格有利，未访问项还须比较。另有[同点的精确平方和](work/relink/self.md)，将退序的必要发散压到非对角项。
 
 假设可严格削弱另一平面而仍无序，四分量[实际升温的磁化上盖](work/loading/slope.md)可提高至 $\exp(-c b^{-p})$，$b$ 是增加的逆温，$1<p<3/2$ 任取。新步骤是[在变大球内重排角荷](work/loading/replace.md)并让[次数在多层上传播](work/loading/shell.md)，从而把单点代价的对数幂降到任意大于 $2/3$。
