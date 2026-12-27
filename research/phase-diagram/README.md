@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+在[热核单边](work/extremal/strand.md)上，一荷、二荷各有两个端部正级数。二荷多出一项[删边底图真桥的总耗时](work/extremal/flat.md)。在同一批路径上读指定第三点的访问，还能得到任意偶次球谐的等频率部分。所有系数源于[同一顶点的多臂正谱](work/extremal/slot.md)。
+
 全分量原表的单向输运已由[零场的多臂界](work/manyaxis/star.md)归到近乎不受任何四轴重采改变的单调事件。这样的事件也可以从[无色圈](work/manyaxis/loop.md)读出，并能一次[忘掉许多细柱](work/manyaxis/strip.md)。五分量以上尚缺足够的重采混合。
 
 在四分量互补平面减键后若仍无序，[任意弱外端](work/enhancement/port.md)对未动盒的两座正比例内窗同时给出行比较。由此在整个正减键区间，[真实二点](work/enhancement/ridge.md)有严格好于二次幂的下界。未推到原始各向同性发散点。
