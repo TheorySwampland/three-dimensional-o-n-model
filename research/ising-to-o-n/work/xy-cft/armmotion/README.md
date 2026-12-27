@@ -32,5 +32,9 @@
 | [A26 前缘整图](tube.md) | A22–24、[曲边精确对偶](../cofinal/exact.md)、[补有限光边](../pulserow/seam.md)、[同列直臂](../selection/contact.md) | 全部严格速度的运动臂拼接、整管两种读法、盘外去一臂和真实直臂上界。半径无例外 |
 | [A27 有限切口](finite.md) | A26、[带帽对偶](../pulserow/capped.md)、[互补端与相对闭性](../pulserow/complement.md)、[单侧费用](../screening/rail.md) | 从两根平直臂逐侧转到任意有限字，不先假定局部替换或同步比较 |
 | [A28 圆盘四角式](end.md) | A2–3、A25–27、[等末端局部性](../pulserow/replace.md)、[完整平带](../screening/strip.md)、[幂次递推](../selection/pulse.md)、[恒速试验](../screening/gap.md)、[四模群](../fixed/matrix.md) | 实际运动给每一聚点的直臂初斜率下界。若在几乎每一半径斜率取等，则物理网满足全部连续角剖面的四角模群公式 |
+| [A29 截锥的一阶矩](moment.md) | A22、[光面模群](../pulserow/profile.md)、[二次剖面](../fixed/sector.md) | 两根光方向上的二次形式域传递，任意物理局部光滑图向量在各锚点、各系数的截锥上有模对数绝对一阶矩 |
+| [A30 热探针](heat.md) | A22、A29 | 任意复局部图向量加正热后，在大于源半径的任意平移竖直盘上有指数尾。时间光滑时可撤热保留所有阶，截锥仍保留绝对一阶 |
+| [A31 整锥标准](future.md) | A30、[双向反演](../fixed/inverse.md)、[连通区磁外网](../fixed/lift.md) | 物理未来锥标准，模群真实伸缩各平移，生成元在全部局部光滑图向量上为两只内盘的生成元差 |
+| [A32 局部速度](velocity.md) | A22、A30、[轴谱统一控制](../fixed/continuous.md)、[真面实现](../comparison/tilted.md) | 任一聚点的两盘模差作用于磁窗，真面有界实量子算子逼近只损对数幂。另有 A31 时即真伸缩速度 |
 
-[各向条带率](../comparison/tilted.md)和[盘上的两根直臂](../cofinal/conditional.md#两根直臂直到相切点)给出的同列比较已足够使用 A28。由[平静列和轨道的两头](../screening/gap.md#平静列和轨道的两头)，每个平静极限及任一聚点的伸缩轨道两端的聚点均满足 A28 的取等条件。尚需从物理角公式得到真磁场上的相应约束。
+[各向条带率](../comparison/tilted.md)和[盘上的两根直臂](../cofinal/conditional.md#两根直臂直到相切点)给出的同列比较已足够使用 A28。由[平静列和轨道的两头](../screening/gap.md#平静列和轨道的两头)，每个平静极限及任一聚点的伸缩轨道两端的聚点均满足 A28 的取等条件。与[物理射线](../surplus/ray.md)合用，可走[轴应力迹](../pairsector/flat.md)得到整个平静集上的共形性，另可由 A29–32 读出真实局部速度。

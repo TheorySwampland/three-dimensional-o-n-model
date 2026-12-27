@@ -6,7 +6,7 @@
 
 固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**已得到非高斯共形子列和 W $\Rightarrow$ C 的推导。尚未证明全格距唯一性。**
 
-[不动场定理](comparison/fixed.md)给出每个归一伸缩不变概率的支集全由共形不动场组成，磁维数严格在 $(1/2,3/4)$ 内。任意长对数时间窗中，原格磁场律离这一紧集有固定正距的时间占比趋于零。这允许例外时刻，也允许不同的共形不动场。
+[不动场定理](comparison/fixed.md)给出每个归一伸缩不变概率的支集全由共形不动场组成，磁维数严格在 $(1/2,3/4)$ 内。任意长对数时间窗中，原格磁场律离这一紧集有固定正距的时间占比趋于零。[应力迹的轴窗](pairsector/flat.md)还给出整条轨道直臂取等当且仅当该场本身共形不动。长窗占比仍允许例外时刻和不同的共形不动场。
 
 **主问题。** 在同一自由态上证明非零全格距弱极限 W，并证明其分离磁核共形。W 已蕴含[任意确定性正单位下的非零子列分类](normalization.md)，见[形式化的全列推论](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Result.lean#L24)。[局域首零点收敛](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Result.lean#L19)和[两个独立格距的单侧反演比较](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Ball/Result.lean#L50)分别给出判据，尚缺原格比较。另一条路线是沿 [Ising II 的平面选择](../ising-ii/README.md)找伸缩不变律，再用[局部观测](entropy/README.md)和[极限律的孤立性](isolation/README.md)。
 
@@ -25,7 +25,7 @@ $$
 
 ## 从原格比较接两项目标
 
-**全列选择。** [上半壳振幅](guard/amplitude.md)与[带保护的四项切分](guard/strip.md)在每个固定方向恢复完整条带率。[方环开缝](guard/ring.md)及[局部费用求和](selection/bootstrap.md)给各档几何费用和方环闭口信息的一致上盖，[扣周长圆盘熵](secant/exponential.md)有指数矩。原来的两处链式方向问题见[结果清单](result.md)。[多孔对称](comparison/symmetry.md)和[斜矩形开缝](comparison/tilted.md)使每个聚点上的原格条带率一致趋于该场的磁率，覆盖全部方向。[任意长窗](selection/near.md)已有平均下界。[直臂及其端点](selection/contact.md)已由同一磁聚点决定，[任一伸缩不动场](surplus/balance.md)有直臂初斜率等于磁条带率。[真实运动表](armmotion/end.md)给[全格距直臂下界](screening/gap.md)及[内在角势](secant/potential.md)。[分层选择](selection/level.md)剩下固定角势和磁维数下的连通性及相应的局部访问问题。
+**全列选择。** [上半壳振幅](guard/amplitude.md)与[带保护的四项切分](guard/strip.md)在每个固定方向恢复完整条带率。[方环开缝](guard/ring.md)及[局部费用求和](selection/bootstrap.md)给各档几何费用和方环闭口信息的一致上盖，[扣周长圆盘熵](secant/exponential.md)有指数矩。原来的两处链式方向问题见[结果清单](result.md)。[多孔对称](comparison/symmetry.md)和[斜矩形开缝](comparison/tilted.md)使每个聚点上的原格条带率一致趋于该场的磁率，覆盖全部方向。[任意长窗](selection/near.md)已有平均下界。[直臂及其端点](selection/contact.md)已由同一磁聚点决定，[任一伸缩不动场](surplus/balance.md)有直臂初斜率等于磁条带率。[真实运动表](armmotion/end.md)给[全格距直臂下界](screening/gap.md)及[内在角势](secant/potential.md)。[分层选择](selection/level.md)和[有序样本](secant/visit.md)把缺口放到共形不动场族的局部访问中。
 
 **从 W 推共形。** 在任一伸缩不动场上，[匀速运动的两翼](armmotion/end.md)和[射线等式](surplus/ray.md)给[双锥的角排序](fixed/height.md)。[一次和全词的同一轴窗](surplus/rigid.md)依次给出严格单调量和全磁矩共形性。W 时场必不动。
 

@@ -1,6 +1,6 @@
 # 三维自由 XY 原格镜奇与内部流
 
-取三维最近邻铁磁 XY 在 $\beta_\chi$ 的零场自由态。以下均为研究推导，待复核。没有使用非零全格距磁极限 W。$a_s^2,b_s^2$ 为一荷、二荷轴向二点。
+取三维最近邻铁磁 XY 在 $\beta_\chi$ 的零场自由态。以下均为研究推导，待复核。O1–9 无需非零全格距磁极限 W，O10–11 使用 W。$a_s^2,b_s^2$ 为一荷、二荷轴向二点。
 
 | 编号 | 结论 | 上游和范围 |
 |---|---|---|
@@ -13,3 +13,8 @@
 | O7 | [全部尺度的四次幂与横向谱](spectrum.md)给 $K_{11}(ne_1)\asymp n^{-4}$、$\widehat K(p)\asymp \lvert p\rvert\Pi_{\xi^\perp}$。每份磁聚点决定一份质量测度 | O5、[正质量表示](../kelvin/flux.md)。未证四次幂前系数的全列极限 |
 | O8 | [长波净荷的联合高斯分解](normal.md)给正场两号端表全部局部函数平均以外的独立方差 $\rho_*=\lim_{p\uparrow1}\rho(p)$ 和漏率 $w/R^2$ 时的预测上界 | [半空间界](../operator/activity.md)、[净荷能量](../operator/dipole.md)、[变分值](../operator/prediction.md)。未定 $\rho_*$ 是否为零 |
 | O9 | [单镜行列式扇区的二次幂](determinant.md)给两色内部各奇、空间一坐标镜奇的真盒 $t_h+m_h\lesssim (r/h)^2\lVert F\rVert_6$ | O1 的纪录、[整壳磁预测](../aperture/kernel.md)、[穿面正性](../../ising-iii/current.md)、[流预测](../mirror/ordered.md)。一般不能再加正幂 |
+| O10 | [两层旋转通量](rotation.md)排掉单镜二次层的全部非平凡切向旋转表示。内部同时反号偶、绕镜面法向平均为零的镜奇真磁读数有严格高于二次的幂 | W、O1、O9、[真场伸缩](../separated/spectrum.md)、[带迹应力](../separated/sensor-ward.md)。不要求共形 |
+| O11 | [双切向镜奇的原格及物理热夹](axial.md)给内部同时反号偶、双切向分别奇、时间偶的真角读数 $2+\delta$ 次，含整表和任意物理输入 | W、O10、[强分箱](../aperture/cube.md)和[自由盒转移](../stress/sandwich.md)。O9 的整表二次版无 W |
+| O12 | [逐不动场正定标](fixed.md)给 $B,B_J,C_T,C_J$ 连续且有统一有限正上下界，全部有限带态有球面真律的所有固定矩。O10 可逐不动场使用 | 无 W。O5–6、[球面真应力](../pairsector/germ.md)、[消迹](../pairsector/orbit.md)、[单应力 Ward](../pulse/contact.md)与[径向带](../stress/volume.md) |
+| O13 | [全整数自旋守恒初级](conserved.md)在整个磁词空间只有真角流和真应力，各一份 | O12、[两腿筛选](../surface/spin.md)和[双散度](../separated/collision.md)。适用于每个共形不动场 |
+| O14 | [边缘角矩](angular.md)给维三标量同能零模的共形交换律与守恒层消失。二次球谐对标量、应力的对数配对是全体边缘态的定标内积 | O12、[应力重数](../stress/single.md)及[磁模板](../isolation/band.md)。尚缺与实际无权割线的连接 |
