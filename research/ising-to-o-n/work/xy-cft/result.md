@@ -1349,3 +1349,16 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X641 | [真实访问的跨层乘积](sampling/visit.md)在同一真实重块链上给局部小概率权 $E\prod h_j\le b^{-s\#J}$，任意 $s<4\gamma$。可在原点再加任意非负权 | X614、X622、[自由盒](entropy/iterate.md)、[内孔](risk/affinity.md) | 需文中局部逼近尾及预定权。加权版通常付起点自由盒的期望 |
 | X642 | [稀薄方向的解析交叉差](rayleigh/letter.md)和[一般局部插入](rayleigh/insert.md)给共同空间指数。[后验中心化](rayleigh/center.md)将有界有限程方向 $k$ 阶成本压到 $C^{k+1}(k!)^3$ | X614、[局部揭露](sampling/probe.md) | 仅前项的受限方向有共同解析半径。一般方向的阶数损失未消去 |
 | X643 | [平面能量的零、一次矩](pruning/mass.md)给总量 $H$ 和旋转生成元 $L_i$，正密度在半径 $L$ 以远的质量为 $O_\epsilon(L^{-3/2+\epsilon})$ | X636 | 任一磁聚点。未从此尾界取得二阶矩 |
+
+## 真实反向预测的谱和驻定标记
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X644 | [整锥形状的角扇区](modulus/sector.md)与[小半径平均](modulus/constant.md)给两项独立充分条件。[有限截面](weakform/transport.md)及[随机形状](weakform/sample.md)的二次运输界给[分数阶偏移损失](weakform/fraction.md)和[固定高度的逐频极限](weakform/pointwise.md) | X587–588、X545、X549 | W。逐频结论用标准部分占满，幂速另用偏移矩。X610 不依赖这些检验 |
+| X645 | [局域奇算子的磁系数](surplus/coefficient.md)是由一枚远磁窗确定的正规泛函，可读局域模速度和热磁点伸缩 | X632、X625、X502 | 单磁展开适用于任一聚点。精确伸缩另用整网伸缩 |
+| X646 | [真实后验的根梯度](modulus/letter.md)满足 $L\partial F=\partial\mathcal PF$。[球面能量读数](modulus/label.md)给任意固定有限能带联合满射的左特征映射。略过[正中央一格](modulus/hole.md)可取局部测试的右特征及余项 | X614、X154、X412–414、X627 | 固定共形聚点，不要求 W。根梯度商和未取梯度的整格势需分别处理 |
+| X647 | **[整格势的非衰减谱](modulus/packet.md)** 在对称势上是 $b^{3-\lambda}$，$\lambda\le3$ 为相同对称类的真实球能量。单位圆上只能有半单的一，中心为能量三层。[缓增解](modulus/chart.md)及[观测核](modulus/observed.md)给向强坐标传递的条件 | X646、X614、[偶层](stress/fusion.md) | 取根梯度后可能有核。未证实际强更新或全部非衰减方向在给定强图上可见 |
+| X648 | [中央留空的实矩提升](relative/lift.md)给各有限能带同一份全部固定矩的特征测试，幂零升阶有同秩正式标记。[分离乘积](relative/product.md)给逐级细分格点的核及离散倍率律，零阶是原球面芽的多点配对 | X646、X631、X614 | 高阶使用一份给定的驻定有限代数。未把该代数认成实际访问的解析截面 |
+| X649 | [任意格位进位](surplus/digit.md)、[错开中央空位](weakform/digit.md)与[连续位置](surplus/position.md)给[驻定核的光滑性](weakform/smooth.md)，[短簇展开](weakform/cluster.md)给所需角矩和体积分的有限部 | X648、X631、X514、X627 | 在分离构形上。单点高层标记按去掉所碰输出的版本使用。有限部尚待与弧导数比较 |
+| X650 | [梯度零时的归一响应](multiplication/null.md)及[反向接触构造](multiplication/contact.md)得维三层上的 $\ker\mathcal V=\ker\partial U_3$，同时是实际一阶根方向的核 | X646–648、X631、[参照扣除](isolation/insertion.md) | 固定场首阶。未假设该核为零 |
+| X651 | [由离散倍率校准一枚磁腿](weakform/axis.md)将驻定互易化到响应等式和角矩。[共同有限弧代数](weakform/jet.md)允许只取能被一元复弧分开的商 | X130、X649、Ising 复弧整依赖及 Artin 逼近 | 要求与各截断共用的配对及响应公式。尚缺从原格进入有限维解析截面 |

@@ -36,5 +36,10 @@
 | S30 | [一份低费试验](trial.md)。把首段以后的全部运动臂放入探针，在首段选一点加给定帐篷。若 $\alpha_R=z_R$，按步长正幂达到零费 | S29、[实际运动表](../selection/pulse.md)、[运动管](../armmotion/tube.md)、[带帽对偶](../pulserow/capped.md)、[相对闭性](../pulserow/complement.md)和[内矩阵](../screening/matrix.md) |
 | S31 | [物理网射线等式](ray.md)。在任一伸缩不变概率支集上，真截锥与任意正高度的管生成同一代数 | S28、S30、[真实物理群律](../armmotion/boost.md)、[物理剖面](../pulserow/profile.md)和 Ising 的通用四角模群定理。使用同一实际运动表 |
 | S32 | [不变律支集的共形性](rigid.md)。在所有倍率斜率取等的轨道上，轴二点给连续严格单调量，任一正时间步取等则伸缩不动、全部磁矩共形。任一伸缩不变概率的整个支集都取等 | S31、[圆盘四角](../armmotion/end.md)、[物理角高度](../fixed/height.md)、[轴窗判据](../fixed/axis.md)、[全词判据](../fixed/word.md)、[平静轨道](../screening/gap.md)。尚未排除不同磁维数间的单向过渡 |
+| S33 | [真面量子算子的有界局部代理](proxy.md)。任意原格方片上的量子收缩在给定面圈和三维整壁后用两边同一条件振幅，远端一阶配对误差保留原开孔的幂次 | [开孔真面 (1)](../twoleg/raw.md)、[真面振幅](../hitting/margin.md) |
+| S34 | [原格量子奇算子的一荷首项](leg.md)。真空波函数对所有远处真角的预测有共同线性系数，$L^{1+\delta}$ 误差比一荷单位另小固定幂。也给两端任意经典高矩读数版本 | S33、[真实首荷](../aperture/principal.md)、[接线谐波](../aperture/kernel.md)，均无 W |
+| S35 | [聚点的实际局部系数](coefficient.md)。正规泛函由一枚远磁窗的比值唯一确定，局域模速度可用共同系数替换。若物理整网有几何伸缩，则热磁点按精确幂变换 | S34、[原格局域实现](../comparison/tilted.md)、[真实热隙](../stress/heat.md)。伸缩应用再用[物理网伸缩](../fixed/scale.md)及[真面磁迹](../armmotion/velocity.md) |
+| S36 | [单点任意进位](digit.md)。驻定形式后验在任意位置上，积分掉所碰输出后保留任意能量下界的衰减。保留该输出时可取 $d<\beta=-\log_b\kappa$ | [未读中央](../relative/lift.md)、[单点条件消去](../relative/formal.md)、[根外球面](../modulus/packet.md)、[平移商](../weakform/digit.md) |
+| S37 | [驻定标记的连续位置](position.md)。任意层积分掉所碰输出后在格胞内 $C^\infty$，全读数在未读开集同样光滑，低层还可全空间 $C^{\beta-\lambda-\epsilon}$ 延拓，逐阶导数是升层标记 | S36、[空格的实际代表](../modulus/hole.md) |
 
 S1 至 S10 的推导没有使用标准柱曲率或固定剂量正场检验。S11 与 S12 使用了这两项由 W 推出的结论。S2 不直接涉及横向二阶矩长度，也没有把有限场上界传到全正边界。S5、S6 中的磁化指数用 $2\Delta$ 表示，避免与本页的正场参数 $q$ 混用。
