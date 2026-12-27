@@ -1,0 +1,20 @@
+# 在微观正权的粗化中保留字母
+
+**研究推导，待复核。** 目标是[固定数量层的局部输入](../frontier/bottom.md#足够的字母输入)。已有[磁窗的正试验](../realization/positive.md)和[目标场的稀疏事件积](../sixshell/array.md)，两项结论需要在同一次试验上使用。以下让微观正权只读真实基点的一层子字母。随升层保留每格字母，允许逐格稍改输出核。改动在细处以上按层数指数衰减，待取极限的任何固定层都仍用原通道。
+
+## 思路
+
+每个位置有一张无改动时的字母图 $U_t$。把所有位置的字母同时求和，必须准确回到[零场配分的更新](../realization/step.md)。其余的改动有一项危险的一次来源，一只子格的标记乘以许多相邻子格的主磁响应。借输出核的一点局部自由度，把给定位置的两色首磁投影校回原值。此后每只孤立单格的改动有严格下降，允许吸收到同一个迭代里。互离盒不必在同一层被读出，只在一份给定的[递归清单](../frontier/list.md)上保留早先结束的输入。最后才在实际基点用[有限树的概率幂](../leaf/power.md)。
+
+## 结果
+
+| 编号 | 结论 | 直接依赖 |
+|---|---|---|
+| Tg1 | [球面的直角域和小支撑取代](grid.md) | [零场取代](../realization/replace.md)、[球面](../massive/template.md)、[严格内支](../leaf/report.md) |
+| Tg2 | [保留全层字母仍可消去相同的真空因子](lift.md) | Tg1、[零场变换](../realization/step.md) |
+| Tg3 | **[首磁矩阵的调节及有字母方向的严格收缩](single.md)** | Tg2、[局部替换](../leaf/slot.md) |
+| Tg4 | [只读下一层子字母的微观权](start.md)张满全部反号偶低带 | Tg1、[实权菜单](../realization/input.md)、[局部响应](../massive/local.md) |
+| Tg5 | **[同一份正概率的无字母及有字母活动按层下降](decay.md)**，所有固定宏观层收敛到目标律 | Tg2–4、[右逆](../realization/right.md)和[双端调节](../realization/solve.md) |
+| Tg6 | [进入别的待测胞的次数](branch.md)及[各层分别停止](stop.md) | Tg2、Tg5、[辅助图权](../leaf/attach.md) |
+| Tg7 | **[任意停止反链的概率幂](probability.md)**。最细待测层增大时与目标律的差有额外下降 | Tg6、[末端配对](../leaf/terminal.md)及[实际共同尺度](../leaf/zoom.md) |
+| Tg8 | **[驻定弧的整圈分隔](local.md)**。允许两端任意细记录 | Tg7、[深组](../leaf/under.md)、[微层以下](../frontier/bottom.md)、[原格试验](../interior/ladder.md) |

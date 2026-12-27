@@ -8,6 +8,8 @@
 
 [全列选择的粗图](rigidity/README.md)记录已迁移的分工。[X1219–1220](rigidity/dissipation.md) 合用弱原函数和角势平方尾，只在速度低于到真实聚点集距离的预定幂时需要新的端点控制。这里要求没有非磁三次正底。
 
+**新驻定参照。** [X1248–1249](realization/README.md) 把通过真实聚点的收敛驻定弧实现为反射正的磁概率场。[X1257](frontier/README.md)、[X1266–1269](tag/README.md) 进一步得到同一报告的整圈分隔，连接[方盒与球面芽](analytic/openring.md)。仍须在给定一侧的资料下比较两份律的局部响应，或从[全部物理方向的实际割线](extended/pillar.md)排除无限阶绕行。
+
 按编号前后排列有向无环图。每行的箭头从「上游」各项指向本行，只列本表所用的主要数学输入，细部见各行链接。「外加条件」写明该行结论适用的情形，条件判据本身不证明条件成立。沿用上游的证明方法时以本行所列适用范围为准。几种证明分行列出。
 
 * $z_x=s_x^1+\mathrm i s_x^2$，$G(x)=\langle z_x\bar z_0\rangle$，$K(x)=\langle z_x^2\bar z_0^2\rangle$。$X_R,Y_R$ 依次是两核在半径 $R$ 格盒上的和，$a_R=X_R/R^3$，$b_R=\sqrt{K(Re_1)}$，$d_R=b_R/a_R$。$p_-,p_+$ 为 $\log_R X_R$ 的下、上极限。
@@ -2432,3 +2434,11 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1260 | [递归清单祖先计数](frontier/list.md)及**[把最细原始状态降到权重以下任意深处](frontier/bottom.md)** | X1257、[真实字母](leaf/actual.md) | 微观正权只读一层字母。要求在微观正试验上有 X1259 的有限树版本 |
 | X1261 | [完整环和字母核](analytic/magnetickernel.md)传到[球面芽的 Markov 性](analytic/openring.md)，给[整胞传递](analytic/stationarypacket.md)与[高矩的稳定层](analytic/packetmoment.md) | X1252、X1254、[原整胞](modulus/packet.md) | 条件推导，要求目标场的完整报告环有普通平均分隔 |
 | X1262 | [自检测](extended/trigger.md)、[激活的同号区](extended/activated.md)和[剩余的三次行](extended/unlit.md)给**[两份实际势差的二阶接近一次界](extended/sharp.md)** | X1256、[双端可读](extended/supply.md) | 允许全部物理荷。输入矩低于二则保留该矩阶一半减任意小量 |
+| X1263 | [小幂以上的激活](extended/higher.md)、[替代](extended/dressing.md)及[完整三次行额外幂](extended/overshoot.md)给[势差近一次的模与超一次的余项](extended/deposition.md) | X1262 | 需混合输入矩高于二 |
+| X1264 | [整盒和](extended/integrated.md)、[真实传递](extended/inflow.md)及[一格表示](extended/payload.md)经[极限](extended/pole.md)和[被遮蔽项](extended/mask.md)给**[完整物理三次方向的实际割线](extended/pillar.md)** | X1262、[整胞传递](analytic/carry.md) | 允许全部物理荷与二阶输入。非磁分量在磁柱中的小量还依赖一端偏移 |
+| X1265 | [剪枝](closure/prune.md)、[维数](closure/content.md)及[极小连通商只能是弧](closure/arc.md)给[严格 Hölder 位移的跳跃公式](closure/jump.md) | X1255、[双臂点](twoleg/link.md) | 尚未排除这样的弧 |
+| X1266 | [直角域](tag/grid.md)、[带字母的配分变换](tag/lift.md)及[一次首磁矩阵的校正](tag/single.md)，配以[一层子字母上的微观权](tag/start.md)，给**[有共同无源配分的正字母近似](tag/decay.md)** | X1246–48、[字母图](leaf/report.md) | 各固定宏观位置，微观通道可略作校正，校正按层数指数下降 |
+| X1267 | [末端的图和读数](leaf/terminal.md)及[附加位置](leaf/attach.md)保留[微观以下任意深的字母](leaf/deep.md)，给[缩短的祖先](leaf/zoom.md)和[深组联合估计](leaf/under.md) | X1259–60、X1266 | 分组以清单最深的代号确定 |
+| X1268 | [进入较粗待测格的次数](tag/branch.md)和[在各自层停止](tag/stop.md)给[微观格以上任意反链的概率幂](tag/probability.md) | X1266–67 | 概率幂用基点值，系数含树的大小 |
+| X1269 | **[同一正试验及目标实驻定场在完整报告带有宽度指数的条件分隔](tag/local.md)**。带两端可取任意细层，因而可用于 X1261 | X1257、X1260、X1266–68 | 要求收敛驻定弧和真实基点，满维图可用。尚需把同律的分隔接到换律精度 |
+| X1270 | [下闭的共同预读](analytic/graded.md)、[有限整层的条件信息](analytic/sketch.md)及[变尺度清单](sixshell/net.md)给[分级壁的法向分隔](sixshell/normal.md) | X1257、X1260、X1261、X1269 | 需在所用的预读中保留共同的局部试验及清单上盖 |
