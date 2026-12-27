@@ -2321,3 +2321,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1186 | [多位真壁的高矩对角项](analytic/diagonal.md)、[实际低层字母](analytic/subcell.md)及[标量臂的平均](analytic/pile.md)给[空盒散度](analytic/void.md)及[单格长历史](analytic/longcell.md)的高矩分解 | X1183、X1133、[标量臂](analytic/point.md)、[实际梯度](extended/history.md) | 无非磁三次正底，任意磁重数，一阶的指数小余项另计 |
 | X1187 | **[相邻真实步的概率差有任意固定有限矩的速度上界](analytic/score.md)** | X1186、[整盒的领口分解](analytic/report.md)、[真实整链](analytic/chain.md) | 每个矩阶先选小折扣指数。跨时刻用各步之和，未以端点柱距替代总长度 |
 | X1188 | [远端投影按本地环带付费](adaptive/local.md)，共同条件下同时出现许多高费用点的概率指数小 | X1181–1182 | 逐次改变条件时，混合矩本身不保证相同上盖 |
+
+## 两帽对齐与真实短段的配准
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1189 | [移动势的高矩估计](analytic/small.md)及[反向高矩](analytic/duality.md)给[两端强表距离的改进](analytic/amplify.md)，进而有**[实际段两端的高矩配准和速度差](analytic/segment.md)** | X1183、X1187 | 无非磁三次正底。柱差外只付任意固定次的段长幂，段内可折返。尚未去掉段长 |
+| X1190 | [非磁行对一般输入的估计](extended/row.md)、[私有核的正预测](extended/private.md)、[只扣磁层的衰减](extended/decay.md)给[单个势的费用](extended/budget.md)及[两动点差式](extended/twin.md) | X1183–1184、[偏移表](extended/offset.md) | 任意非磁荷及 $1<\rho\le2$。仍付参照非中性距离的近二次量 |
+| X1191 | [横场下盖](closure/orthogonal.md)、[负号簇尾](closure/reach.md)、[混合压差](closure/mixed.md)及[垂直屏的选择](closure/screen.md)给**[同一开闭表的三枚双侧整簇](closure/three.md)** | X1185、[双口](closure/label.md)、[正壁](closure/README.md) | 非平凡共同记录的必要条件。未排除两色混号 |
+| X1192 | [单个重抽的复时间移动](sixshell/walk.md)、[端面绝对连续](sixshell/endpoint.md)给[联合芽支撑行的两侧读法](sixshell/support.md)。[薄层](sixshell/tube.md)及[有限混合](sixshell/bin.md)、[角环投影](sixshell/chart.md)给[实际密度紧性](sixshell/compact.md) | X1179、[切口](twoleg/slit.md)、[球面芽](clock/trace.md)、[实际角表](interior/guard.md) | 使用指定真场及读区，不含独立后验的一般逆尾 |
+| X1193 | [第三份样本对齐两半支撑行](sixshell/align.md)，经[单环交换](sixshell/three.md)得**仿射切向的 $J(H)=0$** | X1179、X1185、X1192 | 要求[真实前史](rayleigh/switch.md)及两个点态的[四角条件](sixshell/diagonal.md)。只消去该切向的线性漂移 |
