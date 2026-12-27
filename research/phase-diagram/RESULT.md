@@ -1108,6 +1108,8 @@
 | H206 | [真实双副本的行列式](work/scalar/determinant.md)及小磁对零比值 | H194，H199，H202，H205，[半和差正核](../ising-to-o-n/work/xy-cft/oddgain/neutral.md) |
 | H207 | [传递内端向量系数](work/scalar/vector.md)在除以小距离后仍有相对小量 | H191，H192，H194，H202，H203，[双奇增益](../ising-to-o-n/work/xy-cft/oddgain/magnetic.md)，[自由盒反向](../ising-to-o-n/work/xy-cft/smoothing/box.md) |
 | H208 | [三维最近邻 XY 阈值重合](work/scalar/threshold.md)研究证明候选，未假设全格距极限。仍待独立复核 | A1，H194，H198，H199，H203，H204，H205，H206，H207 |
+| H209 | [不需全格距假设的真键幂](work/scalar/power.md)，XY 在 $\beta_\chi$ 的所有半径有统一相对上下幂，每份不动聚点有首标量定标 | H191–H193，H199，H202–H208 的尺度列反证 |
+| H210 | [所有固定中性读数](work/scalar/local.md)的同一主方向，余项小一个严格幂，每个非零中性余弦系数严格正 | D72，H192，H193，H203，H204，H209 |
 
 ## 尚未闭合的目标
 
