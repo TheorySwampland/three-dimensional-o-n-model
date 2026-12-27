@@ -121,3 +121,65 @@ $$
 $$
 
 最后 $|D_*(t,u)-D_0(t)|\lesssim u^2$ 一致。确实两次只用第 $i$ 层同其它层相接，按[壳间平方和](../frame/ring.md#壳算子)至多付 $C u^2$。次数 $k\ge3$ 时，至少有一枚标记在第 $i$ 层才有差。用循环移位固定这一枚，至多付 $k$ 倍。按所引处的块界，每一条边付 $C2^{-|j-j'|/2}$ 的三阶 Schatten 范数，三条边取三阶，其余用算子范数。固定一个端点的层号后，其余层号合计至多 $(C u)^k$，无需再付 $n$。按迹级数求和即证。于是对上述不等式乘 $e^{-t\ell}$ 并除以 (2) 即得 (5)。该式只在每层单独使用，没有将一圈各层的贡献视为独立。
+
+## 首轴为正时
+
+同一实验也直接给[双侧中偏差](../forecast/moderate.md#结论)的正轴对数上界与下界，且可把两侧误差都取为 $O(t+n t^3)$。具体地，置
+$$
+          T_+=\operatorname{diag}(1,3,-2+3\mathrm i,-2-3\mathrm i),
+        \qquad b_+(x)=\tfrac14(e^x+e^{3x}+2e^{-2x}\cos(3x)).
+$$
+$\operatorname{tr}T_+=\operatorname{tr}T_+^2=0$，令 $D_+$ 以这个矩阵代入 $D_a$ 的迹级数。则
+$$
+        R_H(t)e^{2D_0(t)-D_+(t)}
+               \le\mathbb E_\chi e^{t\ell}
+               \le R_H(t)e^{D_0(t)} .                               \tag{7}
+$$
+这里 $R_H(t)$ 按[参考读数](../forecast/variance.md#结论)的小正参数级数取值。
+
+事实上 $b_+(x)\ge b_0(x)^2$ 于 $x\ge0$。将两边乘 $4e^{2x}$，左端用 $\cos(3x)\ge1-9x^2/2$，只须
+$$
+             e^{3x}+e^{5x}+2-9x^2\ge 4 e^{2x} b_0(x)^2 .
+$$
+在零处前面零、一、二次导数相等。三至六次时右边的导数为
+$4(2^j+2\binom j4 2^{j-4})$，不超过 $3^j+5^j$。从七次起右端按 $4e^{4x}$ 的相应系数支付，$4\cdot4^j\le5^j$。
+
+虽 $b_+$ 的第四次系数为负，仍可在极限律求和。逐个圈的绝对级数至多 $1+\sum_{j\ge3}(4t l_\gamma)^j/j!$，如[有序圈的估计 (5)](twist.md#固定两块势后的极限)，用矩阵 $\operatorname{diag}(1,\omega,\omega^2,0)$ 在 $16t$ 的非负级数支付足够，首轴读 $16t$ 也盖过 $t$。故缩小 $t_0$ 后，在 (2) 左右同时把 $-t$ 的首轴换成 $t$、余下的 $b_a,D_a$ 换成 $b_+,D_+$ 即得等式。再用 Cauchy 得第一侧，后一侧仍由 $b_0\ge1$。由 $D_+(t)=O(nt^3)$，(3) 和 (4) 均可换成正轴版本。
+
+## 层数与剂量一起改变
+
+在 $\mathbb E_\chi 1$ 有统一正底时，还有一个保留参考三次项的区间。对 $0<t<t_0$，
+$$
+    \boxed{\qquad
+    \log\frac{\mathbb E_\chi e^{-t\ell}}{R_H(-t)}
+       \ \ge\
+       D_0(t)-C n t^4(1+n t^2)^3 .
+    \qquad}                                                        \tag{8}
+$$
+配合 (1)，两边相差的量在 $n^3 t^7\to0$ 时是 $o(n t^3)$。这一步只对负实轴使用。
+
+按 (5) 的带权概率，只须上控 $\widehat{\mathbb E}_t\sum l_\gamma^4$。确实
+$$
+       \log\frac{\mathbb E_\chi e^{-t\ell}}{R_H(-t)e^{D_0(t)}}
+          =\log\widehat{\mathbb E}_t C_0(t)^{-1}
+          \ge -\widehat{\mathbb E}_t\log C_0(t)
+          \ge - C t^4\widehat{\mathbb E}_t\sum_\gamma l_\gamma^4 .
+$$
+仍用原来乘 $\chi$ 后归一的概率 $\mathbb P$。给 $i_1\le i_2\le i_3\le i_4$，置 $Z=\sum_\gamma\prod_{a=1}^4 l_{\gamma i_a}$。由 (5) 及 Hölder 有 $\widehat{\mathbb E}_t Z\le C$。[末图上跨远壳的估计](../forecast/normal.md#末图上的圈不能同时在许多远隔的壳上花时间)另给
+$\|Z\|_{L^2(\mathbb P)}\lesssim e^{-c(i_4-i_1)}$。在原律下使用这一估计，不对倾斜后的末图假设同一衰减。
+
+因 $b_0(x)^2\le b_0(2x)$，由 (2) 和参考对数展开，
+$$
+          \widehat{\mathbb E}_t Z
+      \le \|Z\|_{L^2(\mathbb P)}
+          \frac{[\mathbb E_\chi 1\cdot R_H(-2t)e^{D_0(2t)}]^{1/2}}
+                     {R_H(-t)e^{D_0(t)}}
+      \lesssim e^{C n t^2-c(i_4-i_1)} .
+$$
+第一项的逐圈比较由 $b_0$ 中的四次倍数项及二项式和立即得出。合并两个界，跨度 $d$ 的四元组至多 $C n (1+d)^2$ 个，故
+$$
+      \widehat{\mathbb E}_t\sum_\gamma l_\gamma^4
+          \lesssim n\sum_{d\ge0}(1+d)^2\min(1,e^{C n t^2-cd})
+          \lesssim n(1+n t^2)^3 ,
+$$
+即得 (8)。
