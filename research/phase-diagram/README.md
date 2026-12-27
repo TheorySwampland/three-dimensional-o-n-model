@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H777–H782 给出[共同变温的方差](work/track/shared.md)及[固定活动键时的场比较](work/track/slant.md)。三、四分量在有序背景也有[严格易面撤场幂模量](work/track/rate.md)，零被动场时一致到各向同性。对[完整自旋的定向态](work/track/array.md)，任意稀疏点阵只付点数一次方。
+
 H770–H776 给出两种检验两键正关联的有限极小图。三、四分量按回路数取极小，[标记所接的边只可能是纯热段](work/enhancement/rind.md)。按[最少高斯标记](work/inequality/pole.md)取极小适用于全分量，所有点的邻居中都须有严格正费用的非边。还未排除这两类图。
 
 H755–H767 在任意有限分量数下给出[逐次读取整根自旋](work/manyaxis/successive.md)及[仅隐一轴时的整点输运](work/manyaxis/hamming.md)。H768–H769 对任意临界边界给出[更高的单色接线必要分位数](work/rim/budget.md)和[共享的跨环连续统](work/rim/family.md)，目前限于 XY。
