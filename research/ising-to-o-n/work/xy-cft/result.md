@@ -2006,3 +2006,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 |---|---|---|---|
 | X1029 | [平方速度消失时的单向穿行](mobility/ray.md)与[返回最大值的两侧费用](mobility/double.md)给整段绝对长度上界 | X1023 的慢轴及三次函数 | 二维，仅要求 $x\mapsto B(x)$ 单射。两端矩阵都要计入 |
 | X1030 | **[三类访问中二维只留一次式的立方](mobility/cube.md)**。W 等价于 $\mathcal D_2$ 至多可数，亦等价于其不含 Cantor 子集 | X654、X1026、X1028–1029、[固定闭谱窗](copy/spectrum.md) | 选相对开片，不对任意一对端点断言。仍余三次正底、重数至少三、二维张量有根空间及单重两数全零 |
+
+## 磁插入的解析路径与真缝的荷
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1031 | [任意多条消元链的数表](analytic/network.md)、[空隙计数](analytic/geometry.md)、[三处围道](analytic/resolvent.md)给[一次三次插入](analytic/insertion.md)在 Banach 空间尺度上的全纯界 | X922、X715、[单腿接触](isolation/insertion.md) | 首版基点物理等于磁。一次插入只损一级参数，未给原格步整体的解析性 |
+| X1032 | [有限控制路径](analytic/flow.md)和[真实端差的平均引理](analytic/average.md)给[全段不动的实际访问](analytic/visit.md)的解析恢复及秩一的全部阶必要条件 | X1031、X993、X990 | 任意秩要有界变差。秩一只要求段的极限全在不动集。一阶即自三点零 |
+| X1033 | [补缝的两孔配对](closure/seam.md)将锥场中的横向幂传至真实量子切口。[正场后的外部筛选](closure/effect.md)允许任意外测。[错位壁的可分反例](closure/block.md) | X1001–1002 | 沿缝可加硬钉，但尚无分隔面全覆盖。相位矩阵正性不推出单荷核正性 |
+| X1034 | [大圆加长](equator/shoulder.md)和[两次实源推进](equator/boost.md)给相对宽度平方乘对数的两端条件信息 | X1020、X996、[两次反向推进](pairsector/boost.md) | 整半球为参考。仍需合并全部位移并控制小角集中 |
