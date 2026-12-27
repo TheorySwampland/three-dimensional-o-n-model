@@ -1093,6 +1093,14 @@
 | H191 | [低于体积幂的历史界](work/scalar/history.md)在 XY 给任意磁聚点上整球预测的强二阶预紧及非零性 | [原单元的单镜传递](../ising-to-o-n/work/xy-cft/screen/crossbox.md)，[后验矩](../ising-to-o-n/work/xy-cft/channel/power.md)，[强投影](../ising-to-o-n/work/xy-cft/aperture/germ.md) |
 | H192 | [不动场记录上的首标量](work/scalar/unit.md)给两磁点协方差及任意下一半径的范数比 | H191，[有限带定号](../ising-to-o-n/work/xy-cft/oddgain/control.md) |
 | H193 | [从光滑角对回到最近邻键](work/scalar/plant.md)，若 XY 各磁聚点伸缩不变则真实键能必有非零首标量振幅，给两键、两外腿及整个局部单态的幂 | D72，H191，H192，[首层间隔](../ising-to-o-n/work/xy-cft/oddgain/band.md) |
+| H194 | [闭温带的相对幂与柱曲率](work/thresholdshell/inherit.md)把 XY 的同温度磁聚点及长窗结论延到两个起点之间 | A8，[同盒亏损](../ising-to-o-n/work/xy-cft/aperture/drift.md)，[不动场](../ising-to-o-n/work/xy-cft/comparison/fixed.md) |
+| H195 | [接线环温度积分](work/thresholdshell/annulus.md)给普通与二荷两半径比的跨温度次序，并控制每段的 $R g_R^2/b_R$ | H194，[行列式](../ising-to-o-n/work/infrared/sharpness/charge.md) |
+| H196 | [多点电压及方形环流](work/thresholdshell/circulation.md)以真空流的横向频率增量控制上述温度积分 | F20，H194，H195，[带场标记](../ising-to-o-n/work/infrared/sharpness/voltage.md) |
+| H197 | [开隙与磁四点](work/thresholdshell/witness.md)，至多可数的温度以外都须有不动场满足 $D_2\le4\Delta-1$ | H194，H195，H196 |
+| H198 | [开隙几乎处处的真球外预测](work/scalar/almost.md)对每个固定局部中性余弦表为 $O_\delta(R^{-3+\delta})$，真键协方差有三以下所有距离矩 | D68，H191，H192，H193，H194 |
+| H199 | [全尺度中性插入](work/scalar/peak.md)表明开隙几乎处处必有非固定聚点，且整球预测越过全部首标量幂 | H191，H192，H193，H194，H198 |
+| H200 | [单色冻结接线的分位数](work/centerstep/quantile.md)，XY 任意边界若不唯一，则固定正阶指数矩的对数至少为 $(\log R)^{3/2}$ 阶 | [壳层熵](work/interface/layer.md)，[单轴比较](../ising-to-o-n/work/xy-cft/risk/wiring.md)，[整层预测](../ising-to-o-n/work/xy-cft/entropy/tower.md) |
+| H201 | [两份任意角表的密度比](work/centerstep/annulus.md)及最坏边界总变差，费用只用单色分位数 | H200 |
 
 ## 尚未闭合的目标
 
