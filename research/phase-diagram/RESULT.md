@@ -1128,6 +1128,9 @@
 | H226 | [一份近邻能量带外部动量](work/thresholdshell/carrier.md)，各固定阶场波和温度微分的均值方向估计 | A7，特别是[变场传递](work/thermal/motion.md)、[加入频带](work/thermal/velocity.md)及[任意阶变温](work/thermal/smoothness.md) |
 | H227 | [慢变场下单键的局部能量](work/thresholdshell/directional.md)，给定方向的格边各阶场波系数与方向刚度响应，三向相加给刚度温导 | H226，A7，特别是[慢变场变分式](work/thermal/texture.md)及[单腿](work/thermal/reading.md) |
 | H228 | [两条横向腿在一条格边处成直角](work/thresholdshell/elbow.md)。全有限分量的真实三点主项，直角单键经归一给磁化对数的负温导 | H190，H216，H217，H227 |
+| H229 | [全频率的能量微分](work/thresholdshell/unrestricted.md)，任意场波上均值方向微分到 $R^{-3+\epsilon}$ | H226，A7，特别是[变向实场](work/thermal/tilt.md)与[频带矩](work/thermal/packet.md) |
+| H230 | [两条磁腿的全频率展开](work/thresholdshell/symbol.md)。两份真实纵向交矩、方向梯度及质量响应，余量一致包括一个高频率与一个低频率 | H226–H229，[全频率横向倒数](work/thermal/inverse.md) |
+| H231 | [单键温度响应的全格绝对和极限](work/thresholdshell/absolute.md)，两处零场局部项及显式空间密度。任意删去体积的无穷小比例后仍分别得到正负两部分的积分 | H216，H227，H228，H230，A7 |
 
 ## 尚未闭合的目标
 
