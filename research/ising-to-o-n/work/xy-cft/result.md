@@ -2144,3 +2144,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1086 | [半代数最小梯度的长度界](packing/gradient.md)和[多快谱下的慢线](packing/axis.md)把光滑三元式限到[一条完全平坦的临界线](packing/line.md) | X1085、X990、X1044–1045 | 环境三维，复二次方程 $B(z)z=0$ 只有零解 |
 | X1087 | [消元的非零四次项](packing/fourth.md)、[两条慢分支](packing/branch.md)给**[光滑三元式的统一 $p$ 变差界](packing/count.md)** | X1085–1086 | 实变量定理。要求三槽限制的定量对称性，尚须核对实际表的误差 |
 | X1088 | [实际亏损](equator/deficit.md)、[球面各位置的变分](equator/latitude.md)及[北极与平均](equator/center.md)给[磁压强的有限读取](equator/mean.md)和[同参压强的有号下界](equator/section.md) | X1054、X1070、X1078–1081 | 秩一非退化访问的内部子弧，平均窗内可取同一时刻对所有不动场给出下界，尚缺反向控制 |
+| X1089 | [真球后少数角帽的错配上盖](sixshell/clump.md)、[按局部验坏的反演交换](sixshell/swap.md)及[谱隙反例](sixshell/reset.md) | X1069、[内外双图](interior/sphere.md)、[热核](modulus/harmonic.md) | 条件相对配对。换位后抹去少数角块，至少一枚活动位在中间。尚缺补帽后四次配对的比较 |
+| X1090 | [任意三次标签的基点插入](extended/base.md)给 $D\mathfrak B_d\,\mathcal U u=-4\pi C_d(u)$ 及非磁商的偏导。[共同远壁](extended/terminal.md)、[旋转](extended/rotation.md)及[两三点形状](extended/shape.md)保留三层矩阵的全部小谱 | X1072–1073、[非磁商](extended/modulo.md) | 读数包括非磁三次激发。未要求方向真实可达 |
+| X1091 | [特殊共形壳的放大](extended/enlarge.md)及[回到单位三角形](extended/outer.md)给**[三槽限制下的定量 Codazzi 式](extended/codazzi.md)**及[四次有限部](extended/quartic.md) | X1090、X1072–1073 | 真实对称矩阵 $D_*$，所有非对称项有一自由槽先被 $D_*$ 作用，正三角形三点的一次导数另含定标旋转 |
