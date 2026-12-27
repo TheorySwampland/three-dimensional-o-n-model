@@ -76,7 +76,13 @@ flowchart TD
     RP --> FA["维三标记的磁矩响应单射"]
     J -. "实际强入口及有限阶横截条件" .-> G
     M --> G
-    G -. "排除固定场族的局部访问" .-> W["全格距唯一 W"]
+    PS --> EM["完整物理三次层的对称速度方程"]
+    T --> EM
+    EM --> AC["磁矩和非磁三次槽的有限坐标"]
+    N --> AC
+    AC --> DA["可达秩一只剩磁解析弧，较高秩须满足方向限制"]
+    G --> DA
+    DA -. "排除解析复返和多方向抵消" .-> W["全格距唯一 W"]
     W --> C["共形极限 C"]
     F --> C
     W --> P["磁维数与正单位分类"]
@@ -155,7 +161,19 @@ $$
 
 若该层至多一维，[两端误差下的标量速度](comparison/stop.md)把整段总变差控制在一枚[磁坐标的端差](comparison/variation.md)内。以此积分[真实格长的三点变分](copy/correct.md)，得[无额外割线的选择定理](comparison/choose.md)。若 W 失败，上述三类访问中的整份不动场集都落在例外内。完整依赖见 [X990–994](result.md#原格散度与同一次访问的选择)。
 
-[实际振幅的中位数](extended/median.md)与[高度截断](extended/truncate.md)把物理例外限于底能恰为三的非磁荷。用两个球心间的[相反伸缩](mobility/metric.md)，全部磁三次方向上的真实速度方程可取实对称根矩阵，误差仍为二次。在二维时，若 $B$ 是基点对称三点张量且 $x\mapsto B(x,\cdot,\cdot)$ 单射，[慢轴](mobility/axis.md)与[定比区间的长度](mobility/double.md)使两个根端同为零的访问必须退化。因此可以在三类访问中选取[共同谱窗内的非平凡子集](mobility/cube.md)，其中若有无三次非磁底荷的二维点，必须是三次式为立方的情形。目前仍需排除这种退化、较高重数、三次非磁正底或一维时两数同为零的大族。
+[实际振幅的中位数](extended/median.md)与[高度截断](extended/truncate.md)把物理例外限于底能恰为三的非磁荷。用两个球心间的[相反伸缩](mobility/metric.md)，全部磁三次方向上的真实速度方程可取实对称根矩阵，误差仍为二次。在二维时，若 $B$ 是基点对称三点张量且 $x\mapsto B(x,\cdot,\cdot)$ 单射，[慢轴](mobility/axis.md)与[定比区间的长度](mobility/double.md)使两个根端同为零的访问必须退化。因此可以在三类访问中选取[共同谱窗内的非平凡子集](mobility/cube.md)，其中若有无三次非磁底荷的二维点，必须是三次式为立方的情形。
+
+### 从完整物理速度到可达秩
+
+[完整对称速度方程](extended/matrix.md)用两枚实际物理三次表定标，在任一不动聚点旁有
+$$
+     v'=-D_*v+O(a^2),\qquad D_*'=-4\pi\mathcal C_P(v)+o(a).
+$$
+矩阵包含所有实对称三次态，速度只沿磁层和非磁三次正底层。即使两端都有非磁荷，也能在[一个完整谱窗](extended/endpoint.md)中同时取得两处零端。按绝对速度取样，极限方向只能在[三点零锥](occupation/physical.md)上。
+
+用[真角上逼近非磁荷的投影](witness/pair.md)，两枚同轨道正底场夹住的磁测试可在真空中同时趋零。[混合积分模掉所有磁三次反项后仍单射](witness/injective.md)，由此有限个[实际磁矩和混合商](extended/coordinate.md)给出全部可达速度的坐标。可达秩一时，即使整张矩阵秩可变，[固定直线的两端估计](occupation/sign.md)也使整段长度有界。若唯一方向非磁，混合坐标在同一磁秩片两端同为零。若唯一方向是磁方向，只留下[解析不动弧](analytic/selection.md)。完整判据见 [X1060](witness/choice.md)。
+
+[强源整圈](equator/loop.md)把不动场上的内在角势认同于球面常数项的相反数。[有限长度的极限段](equator/ascent.md)上角势不减，两端同势不动则中间也不动。[双向复返路径](passage/complete.md)及[共同平均的检验](analytic/current.md)约束了秩一解析弧的反复移动。尚缺排除这种移动及多重可达方向上的抵消。
 
 ### 从实际概率差到固定点的局部选择
 

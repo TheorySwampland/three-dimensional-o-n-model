@@ -22,3 +22,6 @@
 | E16 | [真实长度上的体源估计](density.md)。源尾为 $A(1+\lvert x\rvert)^{-4-\delta}$ 时控制真实曲线 Lipschitz 常数，中心扰动与远处换源的混合差指数小 | E14、E15、[普通体窗矩](../hitting/sphere.md)、[偶预测](../pulse/direction.md)。代价仅为 $A$ 的固定幂，允许任意固定阶参数导数 |
 | E17 | [角势在不动集上的 Lipschitz 延拓](extension.md)。用局部点均值的曲率变量定义全体磁聚点上的函数，沿任意真实有限长度段有共同上盖，导数在不动时刻几乎处处为零 | E12、E13、E16、[球面孔扣除](../hitting/marginal.md)、[互离窗逼近](../hitting/infinitesimal.md) |
 | E18 | **[有限长度的极限曲线只能沿角势上升](ascent.md)**。等势不动端之间的整段都不动。连续选点及有序 Cantor 反复下降上的每一场都有非磁三次底或至少二维的磁三次层 | E17、[连续角势](../secant/continuity.md)、[轴迹取等](../pairsector/flat.md)、[三类访问](../secant/crossing.md)、[秩一同段长度](../comparison/variation.md)。第一结论无重数假设 |
+| E19 | [交换两点的局部伸缩恒等式](dilation.md)。若能把真实磁归一的单迹配对经固定中心的特殊共形变换写成一份双迹配对，角势加端点校正后可读二次速度 | E12、E17、[实际磁权](../mobility/ward.md)。条件推导，原格双迹传递未在此假定成立 |
+| E20 | [正源下两枚磁三次标量](pair.md)。存在旋转协变的连通配对，近端扣真空后多于一次幂，正场远端指数小 | [单枚三次接触](../hitting/marginal.md)、[偶层下界](../stress/fusion.md)、[正场壳](../screening/wall.md) |
+| E21 | [球面对称化的真空系数](coefficient.md)。在 E19 的极限配对中，第三点交换抵消两份对数，正二次系数为 $\pi^4\|U\|^2/3$ | E19、E20。先对称截断，须在原格接入这种读取 |

@@ -2,16 +2,14 @@
 
 [证明路线](route.md)分开说明全格距选择和给定唯一性后的共形证明。[结果与依赖清单](result.md)按上游结论、推导入口和外加条件排列。
 
-直接入口为[共形不动场与长窗](comparison/fixed.md)、[全尺度增长](result.md#全尺度增长与原格正场压强)及[逐聚点的应力](result.md#任一磁聚点的应力接触与迹)。唯一性现有三处可接续。
+直接入口为[共形不动场与长窗](comparison/fixed.md)、[全尺度增长](result.md#全尺度增长与原格正场压强)及[逐聚点的应力](result.md#任一磁聚点的应力接触与迹)。目前最短的选择路线见[可达秩判据](witness/choice.md)。
 
-**[局部选择定理](mobility/cube.md)** 已去掉独立的割线假设。若 W 失败，必有一份不动场的 Cantor 集。对其中每个场，记 $r$ 为磁空间内同时具有内部和立方对称性的维三层重数，至少发生以下一项。
+**若全格距唯一性 W 失败，就有一份不动场的 Cantor 集，其中每个场都满足下列两项之一。** $r$ 是内部及立方对称的磁三次层实维数，$h$ 是非磁三次正底态的实对称轨道数。
 
-* 有[底能恰为三的非磁物理荷](extended/bottom.md)。
-* $r\ge3$。
-* $r=2$，三点张量给出的二元三次式为实线性式的立方，含零式。
-* $r=1$，自三点与[四点球孔有限部分](copy/subtraction.md#四点数)同时为零。
+* $r=1,h=0$，实际格长逼近一条[解析不动弧](analytic/selection.md)。沿弧的解析漂移芽为零，磁方向与任意两枚完整对称三次态的三点系数为零。
+* $r+h\ge2$。若 $r=2,h=0$，磁三次式必须是[实一次式的立方](mobility/cube.md)，含零式。若整个物理对称三次层只有二维，三点张量在可达层中须有非零根向量。更高维仍有[方向分布限制](occupation/physical.md)。
 
-因此这些例外至多可数便足以推出 W。尚未确定例外集的大小。二维结论利用[两球心的相反伸缩](mobility/metric.md)和[允许速度转向的全段长度上界](mobility/double.md)。
+[完整物理速度](extended/matrix.md)和[混合配对的单射](witness/injective.md)使实际速度的磁及非磁部分可分别用固定有限表检出。即使还有底能低于三的其它物理荷，仅有一条非磁可达线也已排除。[有限绝对长度的极限曲线](equator/ascent.md)上角势不减，等势不动端之间全段不动。跨势值的有序下降只能落入上述第二项。例外集至多可数即足以推出 W，其大小仍未知。
 
 固定零场自由态的磁化率端点 $\beta_\chi$。相图研究有[它与体磁化阈值相等的候选证明](../../../phase-diagram/work/scalar/threshold.md)，此处不以该等式为输入。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**已得到非高斯共形子列和 W $\Rightarrow$ C 的推导。尚未证明全格距唯一性。**
 
@@ -19,8 +17,8 @@
 
 | 方向 | 已有推导 | 决定下一步的缺口 |
 |---|---|---|
-| 实际格距的选择 | [连续角势](secant/continuity.md)可由[三个固定回路](secant/readout.md)一致逼近。[两类局部排除](selection/level.md#轴迹判据后的简化)足以给 W | 在上述四类例外内排除固定势的连通片、势值弧以及同一水平的反复通过 |
-| 实际速度 | [真实无迹应力的散度](copy/peak.md)给[有限维方程](copy/history.md)。在一维情形，[同段磁坐标](comparison/variation.md)控制总变差，[原格四点变分](copy/correct.md)控制端差 | 处理多维速度的方向变化、退化零点，以及完整物理空间中的额外荷 |
+| 实际格距的选择 | [连续角势](secant/continuity.md)可由[三个固定回路](secant/readout.md)一致逼近。[两类局部排除](selection/level.md#轴迹判据后的简化)足以给 W | 在上述两类例外内排除固定势的连通片、势值弧以及同一水平的反复通过 |
+| 实际速度 | [真实无迹应力的散度](copy/peak.md)给[有限维方程](copy/history.md)。在一维情形，[同段磁坐标](comparison/variation.md)控制总变差，[原格四点变分](copy/correct.md)控制端差 | 排除沿[同势解析弧的复返](passage/complete.md)及[多重速度的抵消](occupation/physical.md) |
 | 局部尺度步 | [实际一步势差](comparison/step.md)和[共形 Casimir 递推](modulus/angularshift.md)将双向缓增的实际方向压成仿射族，斜率来自[一个维三投影](modulus/driftindex.md) | 排除归一差集中在大盒稀有事件，消去线性漂移，识别常项并接[有限阶判据](relative/barrier.md) |
 | 不动场的可辨认性 | [首根有限表](comparison/centroid.md)能辨认全部磁维三方向。[微小整轨](pairball/peak.md)上按应力迹归一不损失物理范数，可由[固定正窗](screening/dyadic.md)读出磁投影 | 排除迹方向全落在额外物理荷的三次层。排除[单远盒删键后出现的稀有质量](twoleg/space.md)已足够，现有[面对角半侧比较](comparison/tube.md) |
 
