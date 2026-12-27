@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H716–H727 给出[平面交叉抵消](work/manyaxis/cancel.md)和[实际擦除差分](work/manyaxis/difference.md)。小阈值标记或独立稀疏投影有[一致单点谱隙](work/manyaxis/gaussianrow.md)。读完整自旋时，另有[任意稀疏设计](work/manyaxis/information.md)及[独立抽样](work/manyaxis/batch.md)的熵收缩。
+
 H703–H715 研究被动实场 $h$ 下的活动临界线。已在各向同性**有序点**取得[精确临界斜率](work/approach/slope.md)和[单点易面交换率](work/approach/site.md)。[真实场路的相对熵](work/approach/entropy.md)给扩散尺度紧性。在各向同性零磁化端还可用[统一红外消失](work/stream/slide.md)与[有限环面的能量层](work/approach/coarea.md)。
 
 H698–H702 从[逐尺度熵界](work/flat/budget.md)及[曲边信息](work/flat/joint.md)接到[光面与抛物线](work/track/light.md)。若再有[有限臂、条带输入 R](work/track/arm.md)与[固定角输运 S](work/track/limit.md)，则每条活动磁轨道在两端只能聚到共形点，与 H686 的假想带后果冲突。
