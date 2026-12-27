@@ -62,3 +62,5 @@
 | L56 | **[正驻定场的任意多互离小事件积](separate.md)**。距离大于局部半宽的 $d^{-\epsilon}$ 倍时，每只单独付 $C_J P(F_i)+d^J$，$J$ 任意预定 | 固定只数只用[径向谱窗](../analytic/highmix.md)。任意只数再用[同时失配估计](../analytic/portion.md)及[环内条件积](../tag/portion.md) |
 | L57 | **[正驻定侧的同号镜和小组消去](pairtest.md)**。正场直接以检验自身概率充当壁费用，细化后只须删去相交的有限末位 | L56、[反射正性](../realization/reflection.md)、[驻定试验](../sixshell/trial.md)、[实际侧原证明](../analytic/reflect.md)。要求[有号势 (1)–(3)](../analytic/signed.md)对所比较的两端成立 |
 | L58 | **[一侧或两侧为正驻定律的相对小事件洗去](mixwash.md)**。正驻定侧占优的符号只用一次内外估计 | L56–57、[共同次序](../joining/order.md)、[薄圈下界](../joining/thin.md)、[面积计数](../analytic/area.md)、[实际侧的平方 Hellinger 余量](../analytic/wash.md) |
+| L59 | **[非磁三次的单壁检验可贴一整张平面，外加五面的预测有倒数矩下界](dome.md)**。只按真面密度平方重抽时，可能失掉的质量精确给出远端条件协方差 | [中心分位数与密铺](../pulse/cube.md)、[长方体真壁](../pulse/shape.md)、[物理角上的条件振幅](../fixed/test.md) |
+| L60 | **[一只固定形状的闭壁费用检验无穷占据](firstmoment.md)**。在任一遍历的最外层驻定选择上，只须该形状的真壁预测二阶费用在正质量样本内有限 | L59、[热过度性](../pairball/excess.md)、[实际占据与调和投影](../pairball/lifetime.md)、[单位加倍](../fixed/station.md)。未给出闭壁二阶上盖，有限时无标记退出仍需另证 |

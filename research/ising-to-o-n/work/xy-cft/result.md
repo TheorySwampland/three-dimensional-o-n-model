@@ -2482,3 +2482,8 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1308 | **[主化以后连续除掉各坐标重数，实际一步为解析漂移加相对小量和窗口距离的近 $\rho$ 次](sixshell/divide.md)** | X1300、X1305–1307 | 已有该页的 Whitney 输入。不设非磁荷限制，保留独立的互距余项 |
 | X1309 | [驻定一侧的正似然峰](analytic/positivepeak.md)及[实际一侧只需控制双重触发](analytic/negativepeak.md) | X1297、X1305、[两端地方下界](joining/thin.md) | 任意 $\rho>1$。还要估计实际端较大的粗层事件和细层高阈值事件的联合质量 |
 | X1310 | [正时间口的竖直小矩形](closure/tablet.md)及[任一远坐标矩形删键都能检验同一异常](closure/remote.md) | X1293、[单远盒](twoleg/space.md) | 单片的方向大小任意但固定，未令面积为零 |
+| X1311 | [可贴真面单壁的测度变化](leaf/dome.md)和[闭壁一阶矩给无穷寿命的检验](leaf/firstmoment.md) | [物理角](fixed/test.md)、[过度性](pairball/excess.md)、[调和投影](pairball/lifetime.md) | 仍需在正质量样本上控制闭壁二阶费用 |
+| X1312 | [扣除有限阶后只剩实际端的双重正尾](sixshell/excess.md)，**[近主化重数的一个矩得到改进就有 W](sixshell/summation.md)** | X1305、X1308、X1309、[端点首出](sixshell/exit.md) | 允许非磁三次，条件为双重正尾或相应互距余项的严格改进 |
+| X1313 | [在近处寻找高比小盒](analytic/nearpeak.md)和[每个指定的更细层都须命中](analytic/localpeak.md) | X1305、X1309、[实际 Hellinger 估计](analytic/wash.md) | 非磁三次允许。所需实际空间幂可严格小于三 |
+| X1314 | [至多沿两处固定位置](analytic/twotrace.md)，[两盒似然对数之和保留任意给定系数](analytic/higherpeak.md) | X1313、[三处互离](analytic/remote.md)、[驻定高阶分隔](analytic/highmix.md) | 高比持续的实际概率仍待估计 |
+| X1315 | **[用祖先空隙及平移体积把高比对数放大到任意固定倍](sixshell/amplify.md)** | X1313、[稀疏祖先](extended/ridge.md)、[平移散布](equator/disperse.md)、[真实三处](analytic/remote.md)、[驻定内外分离](leaf/separate.md) | 细层盒半宽可为任意小的固定负幂，阈值系数先于空间和时间余量选定 |
