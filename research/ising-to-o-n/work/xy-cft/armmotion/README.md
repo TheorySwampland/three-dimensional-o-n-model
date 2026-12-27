@@ -53,7 +53,10 @@
 | [A47 线上的阈值](seamline.md) | A46、[强伙伴的面积界](../pulserow/image.md)、[带外振幅](../entropy/tube.md) | 可取阈值使同时取不到严格号的点组成零维紧集，每一点有一色区间为单点且无远处强伙伴。未证此集可去掉 |
 | [A48 抹去长连接](erase.md) | A45、[有限活跃号表](../density/anchor.md)、[同向合并](../twoleg/link.md) | 任一固定细骨架在保留外事件的正质量上可整体接成一色的一根，或给定任意固定互距后在不同片上用相反号，且可保留这一色的旧比值下界 |
 | [A49 偏移镜面](bridge.md) | [半侧绕道](../pulserow/detour.md)、[双删键的外尾](../twoleg/outside.md)、[偏心正角](../mask/quadrant.md) | 两侧测试转为有隙单面读数的两种充分条件。对共同方环核的一阶和二阶比值分开，尚缺在删键偏权下撤去远尾 |
-| [A50 双平盖](lid.md) | [分段报告](../twoleg/ramp.md)、[薄夹层串联](../separated/plate.md)、[共同号](../screening/gradient.md) | 两张离面 $u$ 的真盖给定后，面内正距两端的条件信息和共同号的条件方差按 $e^{-c/u}$ 下降，允许真角先读 |
+| [A50 双平盖](lid.md) | [分段报告](../twoleg/ramp.md)、[薄夹层串联](../separated/plate.md)、[共同号](../screening/gradient.md) | 两张离面 $u$ 的真盖给定后，面内正距两端的条件信息和共同号的条件方差按 $e^{-c/u}$ 下降，允许真角先读。球壳内相隔 $a$ 的两组给定两侧真记录时，条件信息上界为 $C(1+r/a)^2 e^{-ca/w}$ |
 | [A51 小孔单盖](single.md) | A50、[条件秩](../twoleg/segment.md) | 两个条件独立重复读数的判号误差可经有限秩换至单读数。两孔径 $r$ 小于盖距 $u$ 时，共同号仅用余面与一张盖可达 $C_N(e^{-c/u}+(r/u)^N)$ |
+| [A52 固定比例单盖](adjacent.md) | A50–51、[逐环的有限秩近似](../twoleg/segment.md) | 给定每个 $N$，两孔半径只须 $r\le c_N u$，单侧近孔上方的方盖和余面即可把共同相位平方误差降至 $C_N u^N$，$c_N$ 至少为指数级 |
+| [A53 一枚插入穿盖](travel.md) | A50–52、[两孔相位冲突](../surplus/clash.md)、[过孔换序](../pulserow/perforated.md)、[自由壁一阶积分](../twoleg/slit.md) | 分箱数不进入复时间上盖。非平凡荷使外孔插入移动到同一时间方向两张盖以外时，仍在一整段上有某幂下界，另一枚保持静止 |
+| [A54 外端的指数精度](exterior.md) | A53、[整外端的共同号](../surplus/outercap.md)、[物理谱锥](boost.md) | 另一枚切口在上盖或下盖之外且距盖 $s$ 时，带荷相位配对的误差至多为 $C\exp(-c\min(s,1/s)/u)$，可在同一竖线取两端 |
 
 [各向条带率](../comparison/tilted.md)和[盘上的两根直臂](../cofinal/conditional.md#两根直臂直到相切点)给出的同列比较已足够使用 A28。由[平静列和轨道的两头](../screening/gap.md#平静列和轨道的两头)，每个平静极限及任一聚点的伸缩轨道两端的聚点均满足 A28 的取等条件。与[物理射线](../surplus/ray.md)合用，可走[轴应力迹](../pairsector/flat.md)得到整个平静集上的共形性，另可由 A29–32 读出真实局部速度。

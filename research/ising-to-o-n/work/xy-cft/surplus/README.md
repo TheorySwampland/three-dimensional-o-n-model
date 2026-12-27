@@ -64,5 +64,9 @@
 | S58 | [逐个真角表换成一枚磁窗位](exchange.md)控制有限远字母互信息，剩余分支只留真实壁的法反射轨道 | S55–57、[平方响应比较](../transmission/compare.md)。先送格距 |
 | S59 | [任一磁聚点的局部等时线性迹](trace.md)给每个开片 $\mathcal J(O)=\mathcal T(O)$ 及整面线性迹分隔 | S58、[实际二荷及删带网的恢复](../clock/limit.md)、[面角投影](../fixed/footprint.md)。不要求聚点不动，未排除非磁物理荷 |
 | S60 | [一张平面的标量投影](slice.md)用 $\cos(\lvert x\rvert^2)M^1+\sin(\lvert x\rvert^2)M^2$ 的分布决定任一磁聚点。允许限制在支撑维数小于二的固定有限能量测度 | S59、[物理网内在性](../cofinal/intrinsic.md)、[逐点解析延拓](../operator/plane.md)、[全尺度上幂](../fixed/continuous.md)。未要求聚点伸缩不动 |
+| S61 | [远半空间的负对数尾](support.md)。紧处正权只需完整自由参考一阶有界，远端全真角即有两向一致绝对连续。投到磁空间严格正 | [壳预测尾](../screen/low.md)、[二荷平方](../screen/pairflag.md)、[真盒预测](../aperture/kernel.md)、[右半平面传递](../entropy/reverse.md)。未处理两端同时删弱的共同零集 |
+| S62 | [量子插入后两盖的预测相位](clash.md)。$r\le u/8$，原律两盖判得同相，零时两孔同时作相反荷插入后相差 $\chi(V)$，误差均为 $O(e^{-c/u})$ | S40、[两盖](../armmotion/lid.md)、[单次概率](../armmotion/single.md)、[两侧相位](../hitting/label.md)、[保正实现](../fixed/bright.md)。只给零时插入 |
+| S63 | [薄长方壳的预测](spreadcap.md)。S62 的指数误差可放大至 $r\le c_*\sqrt u$ | S39、S40、S62。半径不同时仍按两孔较大者计 |
+| S64 | [只给本孔固定方环和一张盖](outercap.md)。第二量子端允许整个固定方框外，仍有 S63 的指数误差及[有序核](outercap.md#有序核)统一收缩 | S40、S62–63、[双盖](../armmotion/lid.md)、[有限盖分箱](../armmotion/travel.md) |
 
 S1 至 S10 的推导没有使用标准柱曲率或固定剂量正场检验。S11 与 S12 使用了这两项由 W 推出的结论。S2 不直接涉及横向二阶矩长度，也没有把有限场上界传到全正边界。S5、S6 中的磁化指数用 $2\Delta$ 表示，避免与本页的正场参数 $q$ 混用。

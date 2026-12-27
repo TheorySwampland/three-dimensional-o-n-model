@@ -1851,3 +1851,14 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X953 | **[定性割线与单场选择](comparison/select.md)** 把连通分支和有序 Cantor 访问归到同一组单场检验，允许可数例外 | X952、X924、X654、X610 | 需同一非退化分支内的定性割线。还须控制多重、秩一两数全零及物理空间更大的点集 |
 | X954 | [双凸和离散混合导数](copy/degree.md)及[复角矩](copy/angle.md)给[随格长增长的抹窗旋转](copy/rotation.md)和[高斯报告共同运动](copy/report.md)误差 $O(\exp(-(\log R)^\epsilon))$ | X54、X410、[低能谱锥](kelvin/cylinder.md) | 报告数可取 $(\log R)^\epsilon$，单窗绝对值二点须有共同上界。整张更大网另需局部化 |
 | X955 | [一枚内部根下的大表刚性公式](copy/rigid.md)与五点无散链公式对网距 $h=\exp(-(\log R)^\epsilon)$ 有任意幂小误差 | X954、[报告分隔](pulse/rigid.md)、[刚性外链](pairsector/chain.md) | 总运动前有被保护根的导数，速度支撑附近保持完整 |
+
+## 下端面和两盖相位
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X956 | [单源的半空间比较](surplus/support.md)给双向一致绝对连续及截断负对数尾。[单侧核的截短](density/reset.md)仍留一项加权误差 | X909、X410、[高水平预测](screen/low.md) | 自由参考一阶预算和正距。混合切口接触近端测试时不能去掉预算 |
+| X957 | [内片及外环](pulserow/annulus.md)和[同层多片](pulserow/pack.md)必须同时出现短正壁有质量而长正壁真空稀有的事件 | X937–939、X702 | 假如存在额外物理荷。在 $2k$ 个固定互离截面可取其中 $k$ 个，不要求事件质量随片数一致 |
+| X958 | [有正板时的横带穿行](twoleg/pass.md)容许测试在带的两头联合读取。[移近负盖](density/lid.md)和[腰部交换](density/swap.md)把异常化成两副本的一对乘子。[只需一份副本留带](twoleg/junction.md)即可排除相应异常 | X938、X879、X909 | 贯通带须容得下移动组及固定余量。尚未保证乘子留带 |
+| X959 | [正柱的端室](mask/ledge.md)经[横向压退](mask/piston.md)后，异常只区分下端面的自由与正场。[加长横裂](mask/crack.md)使严格内切口即能激活读数，可移到另一侧的任意开矩形 | X958、X938–939 | 只对矩形内上确界。两侧边界一自由一正，尚未建立镜像比较 |
+| X960 | [固定比例的单盖预测](armmotion/adjacent.md)及[两盖相位差](surplus/clash.md)可在[薄长方壳](surplus/spreadcap.md)上对半径 $r\le c\sqrt u$ 保留平方误差 $Ce^{-c/u}$ | X935–936、X510、X693 | 真律下判同相，两孔量子插入后多一枚特征标值 |
+| X961 | [外孔插入穿盖](armmotion/travel.md)、[单盖只留固定方环](surplus/outercap.md)和[外端再移到固定高度](armmotion/exterior.md)使带荷相位误差在盖外距离 $s$ 时至多 $C\exp(-c\min(s,1/s)/u)$ | X960、X936、X693 | 一份中央插入静止，须非负核或小支撑。尚未消去其相位 |
