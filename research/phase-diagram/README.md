@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+五分量起，给定互补块到访数后有[两平面的凸序比较](work/manyaxis/balance.md)和[条件改权的体积输运](work/manyaxis/pressure.md)。若每条边已细分为足够多段且单步强度有界，[有号单列判据](work/manyaxis/wire.md)不需限制底图回路数。
+
 四分量真实减键无序带内，普通增长历史处可读[任意弱桥的分格时间和停后自选集](work/enhancement/mass.md)。在磁场高斯的典型经验根上，[真实的二荷磁链](work/enhancement/spine.md)给出所有含磁腿的联合累积量。
 
 在假设真实减弱互补块后仍无序的三、四分量发散点，现均有[严格优于一次的磁衰减](work/loading/window.md)和[随小场移动活动耦合的严格场幂](work/loading/field.md)。保留任意正的减量后，几乎每张真实表的冻结圆周磁化还有三次倒数在零场附近可积。三分量的[被动符号](work/loading/bridge.md)在任意固定正减量处逐表有指数边界估计。
