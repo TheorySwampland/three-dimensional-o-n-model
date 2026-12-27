@@ -37,6 +37,8 @@
 | A27 | A1、[两窗实对称表示](continuation/response/ising.md) | [磁根前缀和](blocktilt/fan.md)对正窗分解有 Ky Fan 型超可加性。在最近根倒数相对 $R^\Lambda$ 的向下纪录上，非空可见根表的倒数不属于 $\ell^{3/\Lambda}$ |
 | A28 | A25、有限区 Gibbs 性 | [逐层高斯切口](flux/rim.md)将给定整圈后的矩下降换成相邻两层函数的梯度预算。若有同文 (2) 的二阶平移连续性，[近簇平移](flux/slide.md)给出 A25 的全部预测界 |
 | A29 | A25、A28 的有限阶判据 | [相反半空间](flux/facing.md)、[外圈分面](flux/facet.md)给最小坏阶的可见性和条件信息限制。[半面截断](flux/wedge.md)先扣掉一张已知半面的似然 |
+| A30 | A25 的跨因子收缩、[两块投影](symmetric/projection.md)、[周期棋盘](cascade/visible.md) | 在三四分量的可积纪录上，[每盒固定次数的零场矩](frame/board.md)经[带噪声密度的逐盒合并](frame/contraction.md)足以给出严格亏损。$\rho<15/14$ 可只查七至十二阶，仍需对同时使用的格盒数一致 |
+| A31 | A30 | [逐层截断](frame/clip.md)容许删除固定低频读数极大的样本。[逐腿消矩](frame/high.md)只查全部腿都正交于指定多项式的部分，代价是允许一个确定相位并保留后代截断 |
 
 ## 增长与首达
 
@@ -149,6 +151,8 @@
 | B103 | B97、B100 的圈分格、[正间隙](../continuity/prediction.md) | [按距离分档](blocktilt/shell.md)在所有固定分量、$3/2<\rho<7/4$ 下给无色圈二次和的中心化近对方差界，不用 W |
 | B104 | B97、B100、[两平面染色](traceaxis/color.md) | [两份圈表的差](blocktilt/fair.md)在四分量宽纪录给中心化二次和的全部固定矩及近对消去，可在固定批同窗磁桥后使用 |
 | B105 | [自适应观察](../continuity/noisy-path.md)、[端点因子](cascade/extreme.md) | [最后一次负二次项](flux/penalty.md)可在终局除去，同时保留磁平方预测。增量精度条件需放宽 |
+| B106 | B105、[平移平方](../continuity/cone-source.md) | [去掉未知色的指数边](flux/factor.md)、[逐因子的等号](flux/incidence.md)允许同时测未报告两轴的内积。所得边因子有固定的归一式 |
+| B107 | [宽纪录上的普通核](twoplane/regular.md)、[磁红外消失](summable/vanish.md) | [真边交换子](overlap/commutator.md)迫使两外端反对称连通四点的逆磁核范数按 $R g_R$ 的负幂增长，不使用 W |
 
 ## 桥、圈和磁链
 
@@ -304,6 +308,13 @@
 | C148 | C142、C146、[两端小球](arrival/together.md) | [弱二荷最高项](blocktilt/survival.md)、[远端只读内盒常数](blocktilt/horizon.md)允许远两腿合点或彼此靠近，回归内核不要求牛顿，常数尚不定 |
 | C149 | C138、C139、[纵向场](harmonic/extend.md) | 可积纪录极点量级纵向实场的[分离读数](forecast/separate.md)、[卫星](forecast/satellite.md)、[选取未定系数](forecast/select.md)和[横向二点](forecast/transverse.md)在至少五分量恢复两枚横向二荷 |
 | C150 | C149 | [两荷的磁腿展开](forecast/expand.md)、[单端切断](forecast/screen.md)、[保留平均值](forecast/track.md)、[第三标号](forecast/top.md)给至少五分量[全词](forecast/word.md)。[一枚二荷](forecast/few.md)和[正负等行报告](forecast/aligned.md)再给[所有分量](forecast/axis.md)同横平面任意固定磁腿与二荷，范围 $t^4 d\le C$ |
+| C151 | C148、C139 | [任意弱远腿和固定内点](blocktilt/crown.md)、[同号切片的迹范数](blocktilt/traceclass.md)给全分量一根及两根弱远腿的内盒全阶 Wick 张量的相对 Hilbert–Schmidt 收敛 |
+| C152 | C151、[角 Gram](../xy-cft/endpoint/angle.md) | 三四分量、可积回归内端和宽纪录外端，[第一导数](blocktilt/derivative.md)、[合点平衡](blocktilt/balance.md)及[第二导数](blocktilt/curvature.md)给[真二荷与两根分裂腿的精确换算](blocktilt/precision.md)。允许两远端重合 |
+| C153 | C147、C151、C152 | [整批远腿](blocktilt/distant.md)及[无界倍率传递](blocktilt/span.md)在 $d_s/d_r\to1$ 时保留每个固定荷的最低响应，不需要中间全部尺度都是纪录 |
+| C154 | C138、C150 的实场估计 | [混色实场](forecast/palette.md)与[一维交错](forecast/interlace.md)给[高阶初值](forecast/tint.md)，在可积纪录上可[按磁亏损的精度回传有号报告](forecast/return.md)。标记和报告共用至多 $N-1$ 维 |
+| C155 | C154、[实锥](blocktilt/boost.md) | 宽纪录的[分离自由磁腿](forecast/spaced.md)与[二点的两份实平方](forecast/factor.md)保留磁亏损的幂。[交错四阶切片](forecast/crossed.md)给高秩情况下的整张平方和控制，三四分量还有额外幂 |
+| C156 | C111、C116、[去主模报告](skew/report.md) | [任意颜色方差下的磁极点](harmonic/quench.md)给可积纪录全分量的典型实场配分和阈值。阈值移到四点亏损平方根量级时有[精确剖面](harmonic/profile.md)和[未接场多桥的径向公式](harmonic/virtual.md) |
+| C157 | C150、[实场中心量](harmonic/half.md) | [实场的可用宽度](harmonic/width.md)在磁配分仍有相对高斯首项时，给中心化无迹张量的一阶涨落公式 |
 
 ## 极点尺度与双层压力
 
@@ -438,6 +449,12 @@
 | D125 | D124、C111 | [给定首达前缀](fock/report.md)的末图横向磁报告恢复高斯，允许包含终窗。[贴面层](fock/aperture.md)、[给定格路的薄盒](fock/noise.md)给近平面部分误差界 |
 | D126 | D115、D121 | [右端的法向关系](overlap/normal.md)、[有限总谱](overlap/creep.md)给首达近场同单位下界。[两次标记](overlap/strip.md)、[位置概率](overlap/tether.md)在无穷谱仍给含尺度损失的下界 |
 | D127 | C142、[同侧一流](flux/fock.md) | [三色反对称](overlap/wedge.md)及[闭壳通量](overlap/laplacian.md)区分真近邻和先取极限再合点的面投影，闭壳式不需格点流的振幅界 |
+| D128 | D125、D124 | [到面的二点](fock/boundary.md)及[高阶贴面矩](fock/forest.md)把末图报告的平方和控制推进到接触真面 |
+| D129 | D124、[单首根](spur/single.md) | [当前图的二点差](fock/spike.md)在未动开侧是至多秩一的强平方和修正。[高阶磁张量](fock/lock.md)给留两根空轴等情形，[一个方向的收缩](fock/null.md)给全部颜色。[首根消失时](fock/entire.md)全色整张表恢复 Wick |
+| D130 | D129、D117 | [反射能量](overlap/likelihood.md)用首达正反两向同点的条件代价把当前修正的限幅换成镜像能量 |
+| D131 | D127、C142 | [两色剩余协方差](overlap/remainder.md)上的真边散度在多质量时不消失，逼出[两端加逆磁核后的发散](overlap/inverse.md) |
+| D132 | C8、B105、B106、[磁极点](arrival/polemode.md) | [无横轴的辅助点](flux/cutcost.md)给可积纪录上全分量的有限图条件，跨边传递的总信息必须无界 |
+| D133 | C142、[角 Gram](../xy-cft/endpoint/angle.md)、[批量交换](../xy-cft/endpoint/groups.md) | 三四分量有[两枚分离二荷](duplicate/fourspread.md)的四腿跨距下界。[按外窗亏损定实场](duplicate/charged.md)在 $\sqrt\Delta b_r\le\epsilon b_s$ 时不用 W。[任意阶中介](duplicate/layer.md)在普通磁盒和可比的尺度段上传递同号磁表 |
 
 ## 尚缺的蕴含
 
