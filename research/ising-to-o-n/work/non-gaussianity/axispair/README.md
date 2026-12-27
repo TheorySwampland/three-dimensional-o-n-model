@@ -66,3 +66,4 @@
 * [三臂时间集中](clock.md)与[两次开块切口](../replica/vanishing.md) → [五条路径的时间下界 (1)–(2)](join.md#真路径下界)。再加[同侧全色](../harmonic/nativeside.md)、[横向消去](../harmonic/nativemirror.md)和[原图两枚三荷 (1)](../harmonic/nativejoin.md)给出的输入 (3)，即得[余项消失与真面取等 (4)–(5)](join.md#若两枚三荷只余一根互配)。
 * [真面取等](join.md)、[混色上界](exterior.md)和[解析平移](wedge.md) → [任意多处真三荷分离词 (1)–(3)](fullword.md#结论)。全色，三荷除真二点开根，任意词真面二阶恢复。真三荷和普通核的三次幂之比在固定倍率上趋于不变。
 * [一近一远](../twoplane/regular.md)、[两团上界](../onset/pin.md)与[真实桥密度](../traceaxis/active.md) → [远隔两独立桥迫使负径向混合导数 (1)–(2)](barrier.md#在独立抽取的原图桥上)。$p<3/2$、跨距二荷比趋零，不用 W。初图二荷不能支付中间图所需的负部。
+* [终窗方差下界](../slow/return.md)、[双角比较](../slow/angle.md)和[一切口高矩](../rise/transit.md) → [当前磁响应的三次时间积分 (1)–(2)](budget.md#有限图)。有限图用 Doob 对偶转移末图高矩，三维共同纪录不损失真实三荷单位。
