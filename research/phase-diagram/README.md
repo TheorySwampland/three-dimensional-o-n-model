@@ -397,6 +397,8 @@ $$
 
 ## 临界边界
 
+XY 若在临界还有其它 Gibbs 态，无穷多份只共用平方振幅的独立普通开闭必须在尺度极限中[共同含有横越整环的连通紧集](work/boundarylift/trace.md)。这里的交集只在尺度极限中要求，不要求同一条离散开路。
+
 在六、七分量的普通自由盒定心中，[一层同表双副本](work/centerlift/single.md)的增压与最优实场等价。进一步可只数[齐次场的热点](work/centerlift/homogeneous.md)，其中中间高度的计数压强仍缺。
 
 沿自由盒定心，新增[加列预测](work/centerlift/column.md)及[无权梯度放大](work/centerlift/rough.md)两项必要条件。另一边已将三张平面的充分条件归结到[单层高频观测](work/centerlift/noise.md)的附加信息。[六次谐波的二次体增压](work/centerlift/six.md)将所需幂降到严格大于 $1+33/68$。
