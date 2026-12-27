@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**四分量的右孤立点限制可撤。** H733–H734 通过[单点势积分](work/track/site.md)重新建立假想带输入。对三、四分量，周期发散分别等价于任意活动增键有序、任意单点易面有序和任意被动减键有序，见[四种表述](work/track/interval.md)。仍需研究各向同性方向。
+
 **三、四分量的易面判据已有研究证明候选，待复核。** [H732](work/track/plane.md) 把 $\beta\in\mathcal D_N$ 等价为保持活动平面不变、任意弱减键其余分量即有序。H728–H731 已补齐 R、S，H702 取得整轨两端共形，合 H686 排除真实无序减量带。这仍没有给各向同性升温方向的阈值重合或排除重入。
 
 H716–H727 给出[平面交叉抵消](work/manyaxis/cancel.md)和[实际擦除差分](work/manyaxis/difference.md)。小阈值标记或独立稀疏投影有[一致单点谱隙](work/manyaxis/gaussianrow.md)。读完整自旋时，另有[任意稀疏设计](work/manyaxis/information.md)及[独立抽样](work/manyaxis/batch.md)的熵收缩。
