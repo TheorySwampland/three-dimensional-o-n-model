@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H830–H837 以[一根强轴的记录矩阵](work/turn/slot.md)和[随机点增场](work/turn/sprinkle.md)给出全分量的[活动场撤去幂次](work/turn/power.md)。零被动场时在各向同性点和整个易面一致，任意间距的[定向态全变差](work/turn/array.md)只乘点数。
+
 H821–H826 把[真实两块的条件律](work/manyaxis/characteristic.md)放在可逆单调轨线上，扩展[原表带易轴的角荷](work/manyaxis/direct.md)。H827–H829 对自由定心给出[两端分别须有高费用返回开迹](work/rim/side.md)的条件，只在高次数时计入两臂的近邻接触。
 
 H813–H820 的[纯热时间归约](work/enhancement/coil.md)保留底图的回路数。三、四分量另有[电阻补偿后的极大图](work/enhancement/shunt.md)，在每条标记热臂上都能读到另一点积的严格负热导数。
