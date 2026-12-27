@@ -93,7 +93,14 @@ flowchart TD
     PV --> DP["从一个聚点出发的三类充分条件"]
     GF --> DP
     DP -. "找出一枚满足条件的聚点" .-> W
-    DA -. "排除解析复返和多方向抵消" .-> W["全格距唯一 W"]
+    S --> GE["平滑真面和完整报告环"]
+    GE --> EL["同外圈试验和三个平移差"]
+    EL --> PR["整盒概率比化为局部费用和外圈"]
+    DA --> AR["秩一磁弧上的柱配准"]
+    PR --> DR["多壳与镜像分别压低稀有事件"]
+    AR --> DR
+    DR --> GR["一处磁秩至多一且无非磁三次正底即唯一"]
+    GR -. "排除高磁秩与非磁三次正底覆盖全部聚点" .-> W["全格距唯一 W"]
     W --> C["共形极限 C"]
     F --> C
     W --> P["磁维数与正单位分类"]
@@ -192,7 +199,9 @@ $$
 
 用[真角上逼近非磁荷的投影](witness/pair.md)，两枚同轨道正底场夹住的磁测试可在真空中同时趋零。[混合积分模掉所有磁三次反项后仍单射](witness/injective.md)，由此有限个[实际磁矩和混合商](extended/coordinate.md)给出全部可达速度的坐标。可达秩一时，即使整张矩阵秩可变，[固定直线的两端估计](occupation/sign.md)也使整段长度有界。若唯一方向非磁，混合坐标在同一磁秩片两端同为零。若唯一方向是磁方向，只留下[解析不动弧](analytic/selection.md)。在[可达二维的长度估计](occupation/plane.md)中，对整张矩阵的环境维数作归纳，只须可达平面上限制的三次式不为立方。完整判据见 [X1060](witness/choice.md) 和 [X1077](occupation/active.md)。
 
-[强源整圈](equator/loop.md)把不动场上的内在角势认同于球面常数项的相反数。[有限长度的极限段](equator/ascent.md)上角势不减，两端同势不动则中间也不动。[双向复返路径](passage/complete.md)及[共同平均的检验](analytic/current.md)约束了秩一解析弧的反复移动。尚缺排除这种移动及多重可达方向上的抵消。
+[强源整圈](equator/loop.md)把不动场上的内在角势认同于球面常数项的相反数。[有限长度的极限段](equator/ascent.md)上角势不减，两端同势不动则中间也不动。[双向复返路径](passage/complete.md)及[共同平均的检验](analytic/current.md)约束了秩一解析弧的反复移动。现已可排除只有一条磁线且无非磁三次正底时的实际穿越。
+
+[平滑真面](analytic/absolute.md)和[相邻步传递](analytic/commute.md)在晚期实际链上提供具有共同矩的势。固定弧内一份不动报告律，通过实际穿越选取一枚定向柱作配准。[整盒割线](equator/reverse.md)使一次项消失，若实际速度非零，[对数半宽的稀有测试](rarity/peak.md)必须保留一份相对偏差。由[同外圈的补角试验](trial/bound.md)和[截断平移差](trial/flux.md)，祖先整盒的全部高比值只能来自[局部费用及远圈](trial/weight.md)。以[同心壳的迭代](renewal/step.md)或[镜像两处的归纳](extended/reflection.md)处理局部稀有费用，这份偏差不可能保留。由此有[单点秩一判据](renewal/rank.md)。还须处理高磁秩和非磁三次正底。
 
 ### 从实际概率差到固定点的局部选择
 
