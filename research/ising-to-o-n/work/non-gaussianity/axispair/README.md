@@ -56,3 +56,4 @@
 * [三色稳定检验](../blocktilt/testcharge.md)、[余图两色](../replica/vanishing.md)、[三荷指定配对](triple.md)、[普通桥分格](../twoplane/average.md) → [真三荷投影 (1)–(2)](visibility.md#结论)。向内二荷均为宽纪录时三荷指数可取六以下。另加[计入坏段](../blocktilt/payment.md) → [不合格内档版 (6)–(7)](visibility.md#在不合格内档的代价)，单列下指数小于四即有正对数上密度。
 * [一、二荷逐点界](../armmass/commonthird.md)、[平面振幅 FKG](../../os/vector/cluster.md)、[稳定表](triple.md) → [反射转向 (2)–(5)](turn.md#结论)。三、四分量不借 W，二荷内档仅须任意固定指数的纪录，三荷仍按真二点给价。(4) 的三点转向适用于全部有限分量。
 * [三点转向](turn.md)、[两团下界](../onset/pin.md)、[六面传播](../../continuity/prediction.md) → [两尺度上界 (1)](ratio.md#两尺度上界)。全部有限分量，无 W。三荷内向指数小于五时，外端自动满足小于三的二荷纪录。
+* [两色分格](visibility.md)、[任意指数内档](turn.md)、[两团](../onset/pin.md)、[两极点](../harmonic/nativepair.md) → [真三荷投影 (1)](positive.md#假设与结论)。三、四分量，外端二荷纪录只须指数小于三，整份证明去掉 W。
