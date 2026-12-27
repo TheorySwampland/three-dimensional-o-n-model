@@ -1941,3 +1941,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1003 | [平盖](surplus/skirt.md)和[抬高两荷](surplus/corridor.md)给[单删律的共同预测](surplus/pocket.md)。[直边接触](armmotion/touch.md)给相反荷收缩的乘积强星趋于一 | X960–961、X970、[单段分隔](twoleg/ramp.md) | 共同预测的符号在框宽 $L$ 内仍有 $c e^{-CL}$ 的误差下界。尚缺沿廊逐片代替的总误差 |
 | X1004 | [一条外臂](pulserow/branch.md)、[自由筒的开合](pulserow/joinfree.md)与[两墙开口](twoleg/neck.md)给[第二口的正沿插入](twoleg/insertcap.md)。[混合侧壁](density/mixed.md)和[反射双口](density/sleeve.md)允许切出两张自由侧壁 | X958–959、[分离费用](twoleg/pillar.md) | 仍需同一份检验接两室，未处理两份同时含自由切口的副本 |
 | X1005 | [下室的逐点比较](twoleg/ray.md)和[任意窄横带](density/band.md)得到[续场与开窗](mask/window.md)、[任意小贯板方柱](mask/rod.md)的激活差 | X1004、X959 | 假设有远盒交换异常。柱的横截面任意小而固定，仍须贯穿整个板宽 |
+
+## 径向白表和两色改号
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1006 | [单轴带外资料](aperture/sleeve.md)及[径向标记](aperture/radialmark.md)给[白表同阶转移](aperture/radialheat.md)。[追加密度矩](aperture/rent.md)和[补读](aperture/supplement.md)可去掉空隙，[逐层支付](aperture/expansion.md)允许[隐标记选表](aperture/selection.md) | [Ap72–79](aperture/README.md) | 需要在底表上控制合并事件的同阶界。追加费用按所在格数 |
+| X1007 | [逐步正交化](aperture/orthogonal.md)、[逐行优化](aperture/defect.md)和[非负锥](aperture/cone.md)将沿路费用限于出现负点积的行。[双角判别式](aperture/discriminant.md)和[半角概率](aperture/halfangle.md)给曲率亏损的两种表述 | [Ap59、Ap80–84](aperture/README.md) | 未控制沿路积累及双臂坏表的总质量 |
+| X1008 | [团体积下尾](column/volume.md)给[逆同轴场](column/opposite.md)、[线性增长窗](multiplication/frost.md)及[条件协方差限制](column/sure.md)。另有[单轴条件端的相加误差](multiplication/screen.md) | [全尺度单根](twoleg/complete.md)、[截断穿越](risk/truncated.md)、[实际簇](twoleg/link.md) | 选窗依赖振幅，未排除强接线 |
+| X1009 | [两色共同费用](multiplication/conflict.md)在[强耦合例](column/vortex.md)可达 $t\log t$。[薄环检验](column/slab.md)放宽单侧要求到 $o(t^{3/2}\log(2+t))$，[错层单轴](column/slit.md)给失败时的四种强接线 | X622、X1008、[祖先格检验](multiplication/lattice.md) | 例子未否定临界原格版本。未使四类通路集中到同一位置 |
+| X1010 | [单色补钉](column/fill.md)、[实角填充](column/lift.md)及[三组场腿](multiplication/third.md)给[双正背景增压](multiplication/positive.md)和[半圆端角曲率](multiplication/sector.md)的比较。[角二次型](column/occupy.md)允许自选分割树 | X1009、[接线触及](arm/wire.md)、[正背景](risk/background.md) | 仅在真实活跃支持上计费。未定号合并及真实边界延拓的相容性尚缺 |
