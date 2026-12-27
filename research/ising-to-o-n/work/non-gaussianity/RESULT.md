@@ -148,6 +148,7 @@
 | B102 | B89、[相向测试](flux/facing.md) | [两侧之间的一枚二荷](flux/bridge.md)允许两侧任意指数倒数和小于一。一枚中间点在真面预测上的乘法因此可反复使用 |
 | B103 | B97、B100 的圈分格、[正间隙](../continuity/prediction.md) | [按距离分档](blocktilt/shell.md)在所有固定分量、$3/2<\rho<7/4$ 下给无色圈二次和的中心化近对方差界，不用 W |
 | B104 | B97、B100、[两平面染色](traceaxis/color.md) | [两份圈表的差](blocktilt/fair.md)在四分量宽纪录给中心化二次和的全部固定矩及近对消去，可在固定批同窗磁桥后使用 |
+| B105 | [自适应观察](../continuity/noisy-path.md)、[端点因子](cascade/extreme.md) | [最后一次负二次项](flux/penalty.md)可在终局除去，同时保留磁平方预测。增量精度条件需放宽 |
 
 ## 桥、圈和磁链
 
@@ -295,6 +296,14 @@
 | C140 | C3、C137 | [中垂面报告](blocktilt/bisect.md)用实根卫星多项式控制二荷余核，适用于实方向报告 |
 | C141 | C3、C139、C140 的卫星 | [虚角的两行判别式](blocktilt/boost.md)与[单侧多层小球](frame/fan.md)给所有宽纪录 $K=G^2,\ \alpha=1/\sqrt2$。每层只取小精度，层间的双线性协方差改变量趋近秩一 |
 | C142 | C141、C110、[混色磁链](duplicate/mixed.md) | [分离二荷与真面预测](frame/rigid.md)在所有固定有限分量、W、$3/2<\rho<2$ 的宽纪录上给任意分离混色词的 Wick 式和单侧词的条件 Wick 式。$b_{tR}/g_{tR}$ 相对 $b_R/g_R$ 在固定紧倍率段一致趋于一，仍不判定体积分布的接触项 |
+| C143 | C142、C115、C133、C134 | [扣二点的行列式](frame/determinant.md)给任意有限分量的分离级数。四分量同向实势压强在极点的配分发散阶精确为一，[逐点变平面](frame/orbit.md)也可用到同向极点之前 |
+| C144 | C142、C117、[偶词的正核](fock/even.md) | [单轴 Walsh 平方尾](frame/tail.md)和[任意偶词](frame/word.md)给真面另一侧的纵轴偶词在真空测度下的二阶一致可积性及各阶极限矩公式 |
+| C145 | C142、C112 | [在两份记录之间合点](flux/germ.md)及[一端任意信道](flux/joint.md)给两枚近磁腿替代二荷的 $O(h^2)$ 误差 |
+| C146 | C3、C139、[实稳定平移](blocktilt/translate.md) | [微观纯荷的最高磁阶](blocktilt/degree.md)及[复场报告](blocktilt/cubic.md)将各次投影的形状化为同一条磁行的幂。对 [按真实响应归一](blocktilt/reach.md)的微弱信号仍可用[有号的最高系数](blocktilt/leading.md) |
+| C147 | C146 | [轴盒最低响应](blocktilt/carrier.md)、[不对称报告](blocktilt/unbalanced.md)给全分量每个固定荷在任意大固定倍率下的传递下界，常数独立于倍率上限 |
+| C148 | C142、C146、[两端小球](arrival/together.md) | [弱二荷最高项](blocktilt/survival.md)、[远端只读内盒常数](blocktilt/horizon.md)允许远两腿合点或彼此靠近，回归内核不要求牛顿，常数尚不定 |
+| C149 | C138、C139、[纵向场](harmonic/extend.md) | 可积纪录极点量级纵向实场的[分离读数](forecast/separate.md)、[卫星](forecast/satellite.md)、[选取未定系数](forecast/select.md)和[横向二点](forecast/transverse.md)在至少五分量恢复两枚横向二荷 |
+| C150 | C149 | [两荷的磁腿展开](forecast/expand.md)、[单端切断](forecast/screen.md)、[保留平均值](forecast/track.md)、[第三标号](forecast/top.md)给至少五分量[全词](forecast/word.md)。[一枚二荷](forecast/few.md)和[正负等行报告](forecast/aligned.md)再给[所有分量](forecast/axis.md)同横平面任意固定磁腿与二荷，范围 $t^4 d\le C$ |
 
 ## 极点尺度与双层压力
 
@@ -423,6 +432,12 @@
 | D119 | [振幅格条件](../os/vector/cluster.md)、[无序对正性](discovery/gap.md) | [高偶荷投影](duplicate/harmonic.md)在 $N=2,3,4$ 有限图上按磁亏损乘对数控制全部单点 $2k$ 荷线性空间对磁 $2k$ 次幂的投影平方，$k\ge2$ |
 | D120 | [磁极点](arrival/polemode.md)、[方差比较](arrival/bochner.md)、[取点](cascade/alarm.md) | [反对称颜色余量](harmonic/skew.md)及[允许不同圈重叠](harmonic/mark.md)给磁极点上的方差、删量约束 |
 | D121 | C74、D115、[同侧触面](../continuity/real-wick.md) | [两刀排除横向偏移](overlap/excursion.md)证明，真首达时若可见右点恰在面上，则为可见首次越面且两种位置相同 |
+| D122 | D119、[激活边](duplicate/flip.md) | [无序对中继](duplicate/relay.md)、[两点的纯四荷](duplicate/sew.md)在三四分量允许两点分开，代价随中继长度指数增长。[完整定向](duplicate/twist.md)允许保留实际合并有向流，得到共同扭转后的亏损界 |
+| D123 | C111、D120 的极点、[去主模](skew/report.md) | [未接场路径](harmonic/unseen.md)、[实场方向压强差](harmonic/anisotropy.md)达到阈值后必须增长。[固定精度](harmonic/refill.md)给逆磁亏损的对数下界，要求平方谱和受控 |
+| D124 | D115、D117 | [真首达各行](fock/parcel.md)、[逐路终窗](fock/register.md)、[无穷谱](fock/stratum.md)在未动侧给投影上界。[一次投影](fock/linear.md)后其余各磁阶消失 |
+| D125 | D124、C111 | [给定首达前缀](fock/report.md)的末图横向磁报告恢复高斯，允许包含终窗。[贴面层](fock/aperture.md)、[给定格路的薄盒](fock/noise.md)给近平面部分误差界 |
+| D126 | D115、D121 | [右端的法向关系](overlap/normal.md)、[有限总谱](overlap/creep.md)给首达近场同单位下界。[两次标记](overlap/strip.md)、[位置概率](overlap/tether.md)在无穷谱仍给含尺度损失的下界 |
+| D127 | C142、[同侧一流](flux/fock.md) | [三色反对称](overlap/wedge.md)及[闭壳通量](overlap/laplacian.md)区分真近邻和先取极限再合点的面投影，闭壳式不需格点流的振幅界 |
 
 ## 尚缺的蕴含
 
