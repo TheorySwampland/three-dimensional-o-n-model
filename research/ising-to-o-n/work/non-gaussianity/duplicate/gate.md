@@ -48,7 +48,7 @@ $$
 $$
                 D_\Gamma=2\sum_{\chi=-1} W_\Gamma(\eta).             \tag{3}
 $$
-这是[合并图正性](../../../phase-diagram/work/doubling/merged.md)在这两组活动腿上的形式，这里还保留了各点可以改变的离散数据。
+这是[合并图正性](../../../../phase-diagram/work/doubling/merged.md)在这两组活动腿上的形式，这里还保留了各点可以改变的离散数据。
 
 ## 在必经点翻转
 
