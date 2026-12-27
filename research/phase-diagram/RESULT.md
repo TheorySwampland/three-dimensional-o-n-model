@@ -1138,12 +1138,16 @@
 | H236 | [有序区单键能量相关的六次幂上界](work/thresholdshell/specific.md)，允许任给小幂损失，正场至零场一致，全频率谱有场强一次展开 | H229–H231，H235，A7 的[能量谱](work/thermal/kernel.md) |
 | H237 | [零场格轴能量相关的下界](work/thresholdshell/lower.md)，三向和的六次幂系数下极限控制刚度对数温导的平方，非驻点的对数衰减指数为六 | H216，H217，H227，H230，H231，H234，H236 |
 | H238 | [严格零场的共线检验](work/thresholdshell/collinear.md)，一个短键与一条远处长键的协方差除以真实二点差，读出刚度对数温导 | A2，H216，H230，H234，H236，[纵向尾](../ising-to-o-n/work/uniform-phase-diagram/ordered/tail.md) |
+| H239 | [零场双窗的分别调和性](work/rigidity/harmonic.md)及横向四阶的幂余量，有序紧区间上适用 | H158–H162，H228，H231，H236，H238，原单元的[有序磁窗](../ising-to-o-n/work/uniform-phase-diagram/ordered/window.md)和[平方场](../ising-to-o-n/work/continuity/massless-square.md) |
+| H240 | [两端同阶的严格零场长键](work/rigidity/dipole.md)与原点三向能量的协方差，首项为牛顿场之差的模平方乘刚度温导及正因子 | A2，H228，H234，H239 |
+| H241 | [单条实际格边的方向系数](work/rigidity/transport.md)由固定场的相邻尺度比较传回严格零场 | H227，H230，H231，H234，H236，H239，H240 |
+| H242 | [两种镜面的单侧预测](work/rigidity/mirror.md)，用条件方差迹及一个非负项测出刚度对数温导，给退序的必要积分 | A1，H238，H239，H241，原单元的[整层拼接](../ising-to-o-n/work/continuity/glue.md)与[刚度边缘](../ising-to-o-n/work/uniform-phase-diagram/ordering/stiffness.md) |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
 | $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51，H82–H89，H139，H222–H225。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
-| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H139，H216，H217，H226–H238 | 一般 $N$ 的共线短长键检验 H238 需控制负部温度积分，或直接比较真实记录。XY 已有 |
+| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H139，H216，H217，H226–H242 | 一般 $N$ 的共线短长键检验 H238 或单侧预测 H242 需控制相应温度积分，或直接比较真实记录。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215，H218–H221 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G118 | 提高放大偏移允许范围或增强平面合并的收益 |
