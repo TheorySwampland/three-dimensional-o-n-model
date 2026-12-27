@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+三、四分量中，活动星的第一次数矩可用[周边两步点积](work/upgrade/moment.md)表示。卷积有界的核已能[传递固定温差](work/upgrade/tail.md)，最近邻尚缺[特定的零场混合四阶估计](work/upgrade/curvature.md)。
+
 四分量减键带的[单表有序时间](work/enhancement/refund.md)和[锥内长段](work/enhancement/prism.md)已可用于磁场高斯的典型经验根。仍需跨过非高斯的历史段。
 
 普通指数图在固定拓扑、各边强度比有界且充分大时，[全部球谐关于球面谱的对数严格凸](work/extremal/strong.md)。中等次数读非线性电势，大次数由[平滑选路](work/extremal/second.md)直接控制相邻二阶差。
