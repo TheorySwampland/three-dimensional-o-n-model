@@ -123,3 +123,5 @@ $$
 [球面磁有限带的整圈公式](equator.md)由[球面单片](../selection/sphere.md)、半径窗导数和两槽恢复，把任意纬圈的真实信息表压至三个盘量。[同向源的相对模二次矩](variance.md)从[半球扰动](../hitting/hemisphere.md)传至任一真球帽，给同时覆盖柱时间平滑的盘外制备，算子范数 $e^{C k}$ 时向量误差 $O_T(1/k)$。
 
 [盘外制备下的两态信息连续性](branch.md)用带标号混合及分支的一次对数预算，将相对模矩传到真实有隙条件信息。以[单盘的应力公式](../selection/charge.md)和磁有限带整圈压住二进档的二次型和，[同向源态的纬圈回路](latitude.md)在完整网成立，值为 $2m+d_T(\theta-r)+d_T(\theta+r)-2\sin\theta\,d_T'(r)$，允许每份实际开口都用没有时隙的真源。尚未统一交换强场与缩角。
+
+[赤道删缝的应力接触项](crease.md)按[维三磁腿的环展开](../hitting/marginal.md)及均匀源校准求出 $h q M_q/3$。配合[球帽局部化](../hitting/localize.md)和[均匀参考态](../selection/reference.md)，得到 $d_T(r)=-2V B_P T^\nu\sin(r)/3+\mathcal F(P)+O(T^{-\zeta})$。因此完整物理网的强场态真实整圈，先缩角再增场时在紧内半径权上等于 $2[m(P)+\mathcal F(P)]$，仍须确定该差。

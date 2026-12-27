@@ -1920,3 +1920,14 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X992 | [空环修正](copy/empty.md)和[真实第三臂](copy/triad.md)给[三点系数与四点变分](copy/correct.md)，修正根满足 $\widetilde d'=-c_*v+O(a^2)$ | X991、X950–951 | 维三层秩一。自三点零时 $c_*'=4\pi I(P)v+o(a)$，不要求已取到一条非静止整轨 |
 | X993 | [标量速度的零点](comparison/stop.md)给[一次访问的单调磁坐标与割线](comparison/variation.md)，每一互离磁矩的总变差由同一坐标的端差上盖 | X991、X715 | 秩至多一，基点物理等于磁。段的两端趋于不动场，段内允许非不动点 |
 | X994 | **[不唯一迫使例外集含 Cantor 集](comparison/choose.md)**。每个可同段到达邻近不同不动点的基点，必有额外物理荷、对称维三重数至少二或秩一且自三点及四点有限部分同时为零 | X654、X992–993 | 去掉 X953 的独立割线前提。尚未排除这三类点形成连续统或同水平反复通过 |
+
+## 球柱上全部物理荷的强场分离
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X995 | [调和入口的低次矩](fixed/power.md)、[径向能量](fixed/dirichlet.md)、[保球轨道的局部高矩](fixed/fiber.md)及[无穷质量的入口路径](pairball/infinite.md)给两端的增长约束 | X967–968 | 调和分支。未获对全部球心相容的概率入口 |
+| X996 | [完整磁迹](fixed/field.md)和[各荷的热步](fixed/tilt.md)给[半球模生成元](fixed/araki.md)、[源态的 de Sitter 作用](fixed/desitter.md)。[正则性](fixed/regular.md)给原径向能量的临界阶 $2-\Delta$ | X946、X916、[欧氏换序](copy/euclidean.md) | 固定共形场。正则性针对非零源二阶可积窗 |
+| X997 | [单荷的增场比较](pairball/gap.md)、[完整正场热迹](pairball/heat.md)及[磁源的一侧热界](fixed/uniform.md)。[两磁腿读取径向能量](comparison/probe.md)可在[空白区的自然尺度](pairball/natural.md)付 $C_K\epsilon^{-3}(r/\epsilon)^{K-3}$ 的代价 | X996、X947、X977、[单镜标记](pairball/marker.md) | 完整物理空间。末式的磁窗依赖截止 $K>3$ 和基场 |
+| X998 | [预读真角的条件信息](hitting/condition.md)给**[正离两片的物理互信息](hitting/physical.md)** 及[远源混合导数](hitting/perturb.md)的指数上盖。[变窄间隙](hitting/narrow.md)可取 $b\ge m^{-\tau}$ | X980–981、[真角分隔](twoleg/ramp.md)、[上半壳分解](guard/amplitude.md) | $m=T^{1/(3-\Delta)}$，$0<\tau<1$。任意真角预读后仍是平均界，未给量子条件互信息 |
+| X999 | [欧氏换轴](pulse/turning.md)、[两端物理帽](pulse/cap.md)及[有限输出](fixed/information.md)在[长球柱](pulse/pillar.md)上给完整物理隙 $\gtrsim m$。[时变柱源](pulse/period.md)和[复扰动](pulse/source.md)给次奇异值平方和与非磁扇区导数的上盖 | X996–998、X981 | 纵向源在 $b_0 T,B_0 T$ 之间，$b_0>0$。非磁扇区相对磁首项 |
+| X1000 | [小帽](hitting/small.md)、[细管改源](hitting/localize.md)、[匀强参考态](selection/reference.md)和[应力接触](secant/crease.md)给强场纬圈的极限 $2[m(P)+\mathcal F(P)]$。[单条切口](selection/opening.md)只付两端费用 | X945–946、X977–979、X981、X998 | 先缩角再增场，半径紧内按测试读取。尚缺该和为零的论证 |
