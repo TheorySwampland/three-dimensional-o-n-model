@@ -2452,3 +2452,8 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1278 | [球面反射](leaf/ball.md)与[穿面字母](leaf/arc.md)给[两球任意改图](leaf/twin.md)。[球心磁点的任意高矩](leaf/legmoment.md)和[标记链的预定高矩](leaf/chain.md)可保留任意外端 | X1261、X1271 | 预定支数，链长任意。支持点数无上界时尚缺统一代价 |
 | X1279 | [带号总量的开根尾](extended/imbalance.md)、[两次外圈抽样](extended/repulse.md)、[小事件](extended/burden.md)和[截幅](extended/crop.md)给[重选的二阶代表](extended/ribbon.md)。[锁住根](extended/lock.md)、[低行](extended/rung.md)及[完整再表示](extended/rod.md)允许[有限维重新选取](extended/spine.md) | X1264 | 对自由一阶输入重建真实二阶，新的精度可弱于原精度 |
 | X1280 | [两档间隙](extended/inlet.md)、[同组触发](extended/bulge.md)和[降低高度](extended/flute.md)给**[不限制物理荷的两动点固定柱切向](extended/meter.md)**及[增长盒的全部略低矩](extended/uniformvol.md) | X1279、[磁响应识别](extended/pole.md) | 两端均实际，二阶互距控制窗内。固定柱误差为小量乘互距，未给统一额外幂 |
+| X1281 | [互离球的小事件输入](tag/sparse.md)经[两套谱截止](tag/double.md)给**[不收取外部字母费用的配对和按格数线性的总变差](tag/volume.md)** | X1274、X1278 | 条件式，要求多球联合概率由各自概率的某个固定正幂乘积控制 |
+| X1282 | [移位平均色序的熵势](analytic/trialsource.md)、[线性半宽盒的搬运](analytic/trialtransfer.md)和[整胞收缩](analytic/packetmoment.md)给**[正驻定律的未减势及各层共同矩](analytic/triallimit.md)** | X1275、X1277、X1281 | 只需 X1281 中固定倍层数半宽的盒 |
+| X1283 | [补读的前驱](sixshell/order.md)及[逐层试验](sixshell/draw.md)给**[正驻定律的地方下界](sixshell/trial.md)** | X1277、X1282 | 支撑半宽按截断量四次，常数与迭代长度无关 |
+| X1284 | [清空细骨架](closure/support.md)、[联通障碍](closure/obstacle.md)、[网格下密度](closure/net.md)及[极小集](closure/minimal.md)给[预定片的严格维数](closure/thin.md) | X1273、[两色截断](risk/bands.md) | 预定极小性尚需与依样本选择的集合接合 |
+| X1285 | **[两色强迫处可同时赋四向](closure/forced.md)**和[端组的全部旧号表](closure/palette.md) | X1284、[强点对的传递](twoleg/link.md) | 尚需把强迫集合外的其余点并回 |
