@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+向正被动场推广 H743 时，[四种硬端交比](work/screen/exchange.md)可由两束活动场的真实转角统一上盖。给两组都加很强的被动场，再在原位置钉活动方向，恰好得到四个同号费用的和。[真实环带](work/screen/period.md)和[三组转角集中](work/screen/threshold.md)以原表的角环和单点估计为输入。
+
 三、四分量上的[间隔代价](work/approach/loss.md)和[真端点限制](work/approach/reach.md)把开路二阶矩的损失收窄。若相界宽度过窄且满足所列矩尺度条件，[按续路改权](work/approach/age.md)后必须有正比例落在终点邻居行和异常大的前缀上。已有[诱导图反例](work/approach/comb.md)排除逐历史的简单二点比较。
 
 三、四分量在各向同性发散集合上有统一的[正场宽度上界](work/stream/quartic.md) $Q_h\le C h^{1/4}\log^{3/4}(e/h)$。对活动有序和周期发散两种相界都成立，允许各向同性发散集合有孤立点。用[未读内盒的同路权](work/stream/weak.md)把任意活动角词的被动场响应换作易面势响应。
