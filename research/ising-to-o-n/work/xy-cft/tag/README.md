@@ -22,3 +22,7 @@
 | Tg10 | [逐层常数分摊和局部极限](translation.md#直角域上的常数分摊)，[微观各阶系数有指数精度](rate.md) | Tg4–7、[双端式](../realization/solve.md) |
 | Tg11 | **[正试验自微观尺度起逐层平移不变](translation.md#消除来自远端分块的相位)**，固定柱在共同小球全纯 | Tg9–10、[基点任意阶差分](../channel/spacing.md) |
 | Tg12 | **[每一层的格面反射正性](face.md)** | Tg10–11、[对称的校准](../realization/reflection.md) |
+| Tg13 | [在更高谱隙上选双端层权，无字母活动有任意预定的下降幂](accelerate.md) | Tg4、Tg10、[重选高度](../analytic/highcut.md)、[双端式](../realization/solve.md) |
+| Tg14 | [一层子位在中间尺度上读回全低带](menu.md) | Tg4、Tg13、[换位](../realization/replace.md) |
+| Tg15 | **[合并每批活动子位后在下一个空隙前消去低带](gap.md)**。改动仅依赖子表，整组一次项保留高带幂 | Tg3、Tg14、[最近距离和](../leaf/slot.md) |
+| Tg16 | **[正试验从微观格起按任意预定幂收敛到目标驻定律](fast.md)**，保留平移不变、格面反射正和整带分隔 | Tg2、Tg5–15。先定幂，再定倍率。此处读数布局固定 |
