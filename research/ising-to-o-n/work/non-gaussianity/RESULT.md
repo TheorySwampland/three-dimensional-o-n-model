@@ -206,6 +206,10 @@
 | B157 | B156 的两次换端、[同纵轴截断](armmass/commonthird.md)、[批量换端](../xy-cft/endpoint/groups.md) | [唯一内边与一次割](rise/inner.md)在三四分量有限图上按每次重复付一份二荷比，指定内边逐条支付，可用最大生成树的平方和 |
 | B158 | B157、B118、[带内平移](frame/gap.md)、[动整行](frame/array.md) | [有效空带的多点费用](rise/cell.md)给同胞的逐行平方和及一枚任意弱外腿的价格。该页 (1) 另用 W 和 B79 |
 | B159 | B154 的合并、[三荷与旧点](harmonic/priced.md)、[半径导数](traceaxis/slope.md) | [旧点的低响应变差](axispair/aged.md)与[对数变化](axispair/temper.md)控制三四分量桥途中对先前真实位置的磁行，起端任意弱 |
+| B160 | [相邻荷商](blocktilt/derivative.md)、[同纵轴实稳定](blocktilt/diamond.md) | 有限图上按[真实三荷的增量](harmonic/increment.md)保留带臂时间的正项。[两根极点](harmonic/nativepair.md)把混合三荷系数和三条共表臂的一访联系起来，全部有限分量 |
+| B161 | [普通和二荷逐腿权](armmass/commonthird.md)、[六面传播](../continuity/prediction.md) | [镜像分母](axispair/wedge.md)配合[反射转向](axispair/turn.md)给[混色三荷](axispair/exterior.md)的真单位上界。所有固定有限分量，不用 W，内档可用任一固定正指数的二荷纪录 |
+| B162 | B160、B161、[两团比较](onset/pin.md)、[三色检验](blocktilt/testcharge.md)的代数 | [不借 W 的投影](axispair/positive.md)与[两次冻结近腿](axispair/ratio.md)给[三荷下指数小于六的选择](axispair/selection.md)，经 B161 适用全部有限分量 |
+| B163 | B74、B162、[余图两色分格](axispair/visibility.md)、[单标签交换](../xy-cft/endpoint/groups.md) | [一近一远的实际桥](rise/transit.md)和[合并内档](rise/range.md#任意固定阶数共用一张表)把共同二荷指数降至任意 $\rho>\max(3/2,\sigma/3)$，使用真三荷乘二荷比包络的下指数小于 $\sigma<6$。三四分量 $p=9/8$ 时有正对数下密度，可取 $\rho<19/10$ |
 
 ## 桥、圈和磁链
 
@@ -496,6 +500,11 @@
 | C283 | C280、C282、C252、C213 | [三臂的空间等式](harmonic/clockrow.md)及[每份报告的时间等式](harmonic/shellclock.md)排除全部奇异余时，恢复任意弱端到普通终窗的所有有序占时。三四分量、正二荷比、宽纪录及有效空带 |
 | C284 | C283、C222 的连续计算 | [单臂避锥](rise/horn.md)在 C283 条件下给磁盒和比的平方根费用，容许任意小幂损失，不需二荷可积 |
 | C285 | B79、B158、C280 的换臂 | [保留两次二荷比的树界](rise/string.md)给三四分量 $\rho<19/10$ 时 C280 的全部高矩及奇异时间以前的消失，允许 $b_s/g_s\to0$。该情形由 C168 可见 C283 的正系数另须改换单位 |
+| C286 | C281、C285 | [最初整段的预报](fock/opening.md)与[带弦的瞬时末段](fock/dispatch.md)去掉 C281 的附加条件，弱桥末端无响应原子 |
+| C287 | B158、B160、C205 | [实际三条臂的分离高矩](harmonic/nativecell.md)及[小集幂](harmonic/nativearea.md)在三四分量的有效空带给真三荷终点及时间的相对界，不要求二荷比正底 |
+| C288 | C287、[第三根的实际单位](blocktilt/native.md) | [三臂终点联合位置](harmonic/nativerow.md)为两份普通行和一份增量行的对称积，允许保留一至两枚任意弱腿。[一枚二荷](harmonic/nativemark.md)给增量行的强一次收敛 |
+| C289 | C288、[终点壳](duplicate/thirdshell.md) | [线性回拉](harmonic/linearpull.md)、[多处标记](harmonic/nativelist.md)与[实际终点](harmonic/nativeend.md)消去单个真实三荷与分离二荷之间的修正，仍允许第三根行变化 |
+| C290 | B163、B79、C197 的移峰、[固定倍率](blocktilt/carrier.md)、[幂下界](reconnect/polynomial.md) | [共同三荷纪录的向外幂](rise/range.md#向外幂)在三四分量、$x<2$ 下为 B163 的无穷多个尺度补上严格向外幂。若只剩稀疏列，则有磁核极限在零点附近平方可积 |
 
 ## 极点尺度与双层压力
 
