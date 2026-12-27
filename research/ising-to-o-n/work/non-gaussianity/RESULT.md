@@ -196,6 +196,8 @@
 | B147 | B146、[同迹游程](fock/jump.md) | [单向角矩阵](harmonic/chainrow.md)、[大跨度](harmonic/shortrange.md)和[逆序释放](harmonic/release.md)在全分量把首越响应上界归到一条普通桥的迹上，按两种次序分别去掉部分跨度。尚未控制所需的算子范数 |
 | B148 | [两份定向](../../../phase-diagram/work/neutrality/euler.md) | [异星混合导数](harmonic/arcpair.md)在固定圆周图将一荷的二次响应控制为增添一对二荷的费用 |
 | B149 | B147、B148 | [两次切开](harmonic/stretch.md)在 $p=x=9/8$ 时将实际首越后的大放大限于先近后远的一支带二荷的角表，适用全分量 |
+| B150 | B138、B139、B146、[整数凸性](../../../phase-diagram/work/fieldpower/ribbon.md) | [活动响应](rise/integer.md)在全分量给真实对数时间下所有整数 $m\ge2$ 的 $m^2-1$ 次矩。三四分量 B139 也允许所有这些整数 |
+| B151 | B146、B150、[末图两胞](arrival/rectangle.md)、[真点平均](arrival/frontcost.md) | [按最高层抽取](rise/layer.md)对真首达以前的响应变差给无权估计。三四分量 $p=x=9/8$ 且本列同幂时只余 $R^{19/32+\epsilon}$ 步，末段的响应放大待排除 |
 
 ## 桥、圈和磁链
 
