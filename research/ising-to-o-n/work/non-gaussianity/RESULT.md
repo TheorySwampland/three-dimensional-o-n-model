@@ -39,6 +39,7 @@
 | A29 | A25、A28 的有限阶判据 | [相反半空间](flux/facing.md)、[外圈分面](flux/facet.md)给最小坏阶的可见性和条件信息限制。[半面截断](flux/wedge.md)先扣掉一张已知半面的似然 |
 | A30 | A25 的跨因子收缩、[两块投影](symmetric/projection.md)、[周期棋盘](cascade/visible.md) | 在三四分量的可积纪录上，[每盒固定次数的零场矩](frame/board.md)经[带噪声密度的逐盒合并](frame/contraction.md)足以给出严格亏损。$\rho<15/14$ 可只查七至十二阶，仍需对同时使用的格盒数一致 |
 | A31 | A30 | [逐层截断](frame/clip.md)容许删除固定低频读数极大的样本。[逐腿消矩](frame/high.md)只查全部腿都正交于指定多项式的部分，代价是允许一个确定相位并保留后代截断 |
+| A32 | [同温选态](../continuity/sphere.md)、[跨尺度费用](summable/triangle.md)、[常数跨越](reconnect/backward.md)、[四荷接触](summable/third.md) | [零磁化集合上的一致消失](summable/uniform.md)把 A5 的红外消失推广至任意固定有限 $N\ge3$、任意正温紧区间内的全部零磁化点。先取各自的周期热力学极限 |
 
 ## 增长与首达
 
