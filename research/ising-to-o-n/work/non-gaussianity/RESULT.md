@@ -165,6 +165,8 @@
 | B117 | B115、B116、[弱腿分格](replica/continuation.md) | [交换后只保留一枚位置](frame/stay.md)在固定比例空带与两种增长条件下给三四分量的任意弱端续桥高矩，四分量另有定时概率。允许看过旧路选择端点及读取时刻，无 W |
 | B118 | B116、B117 | [任意短带](frame/thin.md)的整层空间可放非中性词。[分别选位置](frame/gap.md)与[接近同高时求和](frame/adjacent.md)给三四分量续桥的任意小集幂界，四分量还有弱端的同级换胞及小集响应 |
 | B119 | [色配对](../os/vector/cluster.md)、[纵轴](insert/phase.md) | [无迹二次词](flux/twinword.md)与[任意阶球谐](flux/twinrank.md)按删掉自身方块的普通磁核积和式计费。另得[矩阵场预解式](flux/twindet.md)和[圈表访问](flux/twincircle.md)，全分量，无 W |
+| B120 | B115、B116 | 三分量的[实参数](fock/julia.md)、[随机方向逐对读取](fock/reveal.md)和[同层移动](fock/smear.md)给[同窗中心化](fock/cyclecenter.md)。[真点一访](fock/dwell.md)将 B117、B118 的换胞及定时概率在 $\rho<2$ 时扩至三分量 |
+| B121 | B116、[有限图角荷稳定性](../continuity/cone-source.md) | [分组压强](frame/pressure.md)及[带内中心化](frame/center.md)使普通腿的插入在任意两张远层之间趋于原图均值乘整层转移，全部固定分量。三分量的[实锥插入](fock/pairpressure.md)、[随机角压强](fock/group.md)、[多仿式取根](fock/release.md)、[真点调制](fock/carrier.md)和[薄层积分](fock/ribbon.md)还允许法向分离的二荷。各自有向外幂条件 |
 
 ## 桥、圈和磁链
 
@@ -370,6 +372,9 @@
 | C198 | C193、B67 | [内层不借 W](blocktilt/interiorpower.md)改进三荷回路的两访幂。[坏尺度计数](blocktilt/payment.md)在 W 及三荷衰减下指数小于 $7/2$ 时给正上密度的宽纪录有真实三荷的可比磁投影 |
 | C199 | C194 | 零漂移时[缩去一对](forecast/touch.md)及[第二次缩窗](forecast/second.md)给近场幂。[秩一](forecast/rank.md)及[取均值](forecast/mean.md)识别外部两腿均为根处的磁势。[内窗换形](forecast/origin.md)另得一根外腿下的三次式 |
 | C200 | C196、C142、[首达核](fock/spike.md) | [无限桥的增长盒](harmonic/growing.md)给有序时间和命中之间的转换。由[远腿截尾](harmonic/censor.md)、[活动端](harmonic/intercept.md)、[单向投影](harmonic/project.md)得[到增长盒首出的全变差](harmonic/shell.md)。无死亡时还有[开侧的常数](harmonic/outward.md)与[无限桥的可见过程](harmonic/process.md) |
+| C201 | B118、B120、B121、C142 | [未动侧的分离角词](frame/chamber.md)在三四分量两种增长条件下允许读过旧路再选真点和普通磁窗。可对所有普通腿的联合位置取绝对误差。三分量在和原图的比较中无需 W |
+| C202 | C199、[异轴符号](frame/product.md) | [外腿的强极限](forecast/end.md)及[移动样本](forecast/joint.md)给零漂移的无穷远外腿。[连续能量例](forecast/energy.md)符合三比一检验，[异轴符号](forecast/sign.md)与[共同谱表](forecast/filter.md)在非牛顿零漂移下排除这类表示 |
+| C203 | C200、[首达磁阵](fock/spike.md)、[真点有号报告](fock/packet.md) | [去振荡](harmonic/oscillation.md)和[分开接法](harmonic/separate.md)给[首达后的远磁行](harmonic/adjoin.md)。[随机实根](harmonic/roottest.md)接[逐格占时](harmonic/arrival.md)，首达前全部资料与开侧一次时间标记的联合律按总变差还原到磁桥，不要求无死亡 |
 
 ## 极点尺度与双层压力
 
@@ -531,6 +536,7 @@
 | D152 | B114、D134 | [每条桥的一枚真实起点](axispair/hidden.md)在首根有正底时可预测续走倍率的条件均值，尚未控制给出整条路径的倍率 |
 | D153 | D151、B119 | [指定多枚符号](flux/twinleaf.md)、[逐步查询](flux/twinsearch.md)、[分离点表](flux/twingrid.md)排除相应深度的决策树及其叶上定次多项式 |
 | D154 | D149、D150 | [外端优化](overlap/outer.md)给杀死系数和时间余项界。[移动实标记](overlap/displace.md)和[后段补偿](overlap/compensate.md)限制首根消耗概率。另在至少五分量给[矩阵势](overlap/thermal.md)及[两层实角](overlap/layer.md)的额外核上界 |
+| D155 | D154 | [任意水位](overlap/perimeter.md)在参考桥少去的开侧区域控制旧表筛选后的额外系数，并把势送至无穷，得到入口投影与迹跳率的不等式。至少五分量 |
 
 ## 尚缺的蕴含
 
