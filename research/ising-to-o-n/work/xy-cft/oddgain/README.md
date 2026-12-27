@@ -46,3 +46,5 @@
 | O40 | [近守恒排除](short.md)给固定自旋初级离短表示的共同隙；[双点一致量化](common.md)使 O31、O36–38 的扭度隙与偏移估计可在全体不动场上统一 | O12–13、O20、O31、O36–39。全自旋统一仅对上述两类双点可见谱 |
 | O41 | [物理初级的局域选择](selector.md)把带荷局域齐次场读到同一能量和自旋，给两局域场交换子的平移不变外测 | [盘图选择](../pairball/physical.md)、[物理板](../fixed/board.md) |
 | O42 | [非磁荷通量](charge.md)及[实时间的两处接触](physical.md)把整数自旋守恒分类推进到完整物理空间 | O13、O41、[物理首层](../screening/low.md)、[完整共形 Ward](../pairsector/conformal.md)及[非磁底能](../fixed/cone.md) |
+| O43 | [球面真角流](internal.md)实施全部物理荷上的原内部转角，无依赖特征标的附加相位 | [完整欧氏场](../copy/euclidean.md)、[正底态](../fixed/cone.md)和[一枚初态的可达荷](../pairball/reach.md) |
+| O44 | [完整物理标量双点](scalar.md)给 $1<2h<7$ 同维同反号的标量初级的高自旋首窗，包括各非磁三次底态。能量三且连续转角不变时，负偏移窗按物理荷积分别给初级重数下界 | O34–38、O42–43、[完整物理融合](../copy/fusion.md)、[欧氏 Ward](../pairball/exterior.md) |

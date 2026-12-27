@@ -1583,4 +1583,19 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X795 | [面上振幅分档](pulse/packet.md)及[实际相对迹热板](pulse/slab.md)给相乘前后两个质量指数的差至多一 | X730、X761、X750 | 可用于趋向不动场的非静止行，尚未确定实际正质量指数 |
 | X796 | [三次荷真空振幅](fixed/ratio.md)按正比例截取后有唯一共同首项，方向为该荷正底态在单位球的体积平均 | X795、X751、X723、X761 | 各行均不动，该荷在极限子群上平凡。各荷的单位还未与迹速度等同 |
 | X797 | [相邻 Schur 补比值](copy/ratio.md)检测持续磁能级，[固定纤维的降维](copy/slice.md)至多用可见秩减一份磁矩 | X695、X715、X692 | 共同磁维数，定性割线非消失和一条非零能级约束 |
-| X798 | [相邻层均方费用](cofinal/cost.md)与[固定矩阵匹配](cofinal/response.md)给角势的实际割线和驻值检验 | X790、X746、X766 | 须有总费用相对上界及逐级标量匹配 |
+| X798 | [相邻层均方费用](cofinal/cost.md)与[固定矩阵匹配](cofinal/response.md)给角势的实际割线和驻值检验 | X790、X746、X766 | 同权反复计算旧信息，所控方向自动为零。非零方向须改权或改用单级增量 |
+
+## 微小整轨的三次底荷与真实局部仪器
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X799 | [逐行有界的真角标记](pairball/marker.md)及[全部时刻的中位数](pairball/median.md)给**微小非静止整轨中每一相对迹所见的额外物理荷都以三为底能，且该分量是唯一正底态的倍数** | X794、X781、X730、X750 | 仅限整轨趋于同一不动场。仍有三次项 |
+| X800 | [母盒中心平均](pulse/cube.md)及[真实平面振幅](pulse/lower.md)给单侧下界，[远端测量](pairball/faithful.md)控制严格外部 | X799、X795、X781 | 用临界荷的中心分位数条件。未给全面等式 |
+| X801 | [分离球的绝对矩](fixed/joint.md)给[不同荷振幅的比较](fixed/triangle.md) $t_{\alpha\beta}\lesssim t_\alpha t_\beta$ | X796、X794、X751 | 各行不动，非平凡两荷相乘的底能恰为三时比值趋零 |
+| X802 | [角流通量](oddgain/internal.md)给所有物理荷同一内部转角，无附加相位。[高自旋首窗](oddgain/scalar.md)适用于物理标量及三次正底 | X793、X792、X779、X751 | 共形不动场，守恒初级还对每个固定正自旋有跨场严格隙 |
+| X803 | [径向图上界](pairsector/compact.md)只需[一对反足磁腿](pairsector/antipodal.md)的[双端留数](pairsector/blocks.md)有多项式带间界 | X780、X762 | 该增长率未证。[应力二点系数](pairsector/coefficient.md)与[首中性标量互换](pairsector/epsilon.md)给无条件的响应检验 |
+| X804 | [有界生成元](copy/column.md)跨场强星，按[有限矩阵](copy/rate.md)与[径向时间窗](copy/rapid.md)能在固定词上取任意负幂误差 | X750、X779、X692 | 逐场标记物理球谱基，需群作用和三点数据 |
+| X805 | [局部词](cofinal/word.md)及[逐级严格正](cofinal/branch.md)给[固定线性仪器](cofinal/select.md)。[下降权重](cofinal/weight.md)修正旧读数的重复费用，保留高于一次的误差 | X804、X798、X790 | 仍缺跨尺度的真实词差商和短臂费用 |
+| X806 | [盘模径向导数的强连续](secant/family.md)给[完整迹方向上的两槽值](secant/trace.md)。[同心环的模边值](secant/cocycle.md)约束不同厚度的互信息梯度 | X787、X730、X746 | 完整范数未排除三次底荷 |
+| X807 | [类空折面的分隔](selection/bridge.md)及[有号标量读数](selection/sheet.md)给[固定边界的内部不变](selection/deform.md)。[整圈合并](membrane/many.md)可增加到 $h^{-a}$ 片，$a<1/8$ | X789、X788、X746 | 需严格类空，前项为能量高于二的标量 |
+| X808 | [同顶点双曲面](membrane/hyperboloid.md)上的[无穷远响应](membrane/mark.md)在[去截角](membrane/unclip.md)后为 $O_\epsilon(u^{1-\epsilon})$ | X789、X807、X746 | 仍需固定宽高比双曲面与单盘的识别 |
