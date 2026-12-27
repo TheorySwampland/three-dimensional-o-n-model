@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+三分量在发散点若减弱一根轴仍无活动有序，现有[同强度冻结后的逐端分解](work/loading/moment.md)和[两个壳和](work/loading/range.md)。即使相邻两点也用五条分离绕路，整次逆边权发散不影响结论。
+
 [同一磁化上盖也覆盖三分量](work/loading/plane.md)，这时被动块是一根实轴，球内只需[补全符号的奇偶](work/loading/sign.md)。三、四分量都可在零场原始表上冻结后读圆周磁化。三分量冻结符号已有的幂下界用的是另一份投影。
 
 四分量 H306 温带内，H448–H450 把[同号点裂及最高次消失](work/enhancement/top.md)带到真实平稳表的有限历史常数部分。非高斯样本可由二荷对数包络的一个正增量识别。另有[多点同号团](work/enhancement/bundle.md)在条件角图上的[全部正矩](work/enhancement/tangle.md)。
