@@ -7,3 +7,4 @@
 * 两窗第一零点、[平移平均](../frame/span.md) → [内外尺度的平均相对误差 (2)](scale.md#不用-w-的平均界)。再加 W、[分离二荷](../frame/rigid.md)、[内缩](../blocktilt/inside.md) → [宽纪录比值判据 (1)](scale.md#结论)，$N\ge3$。
 * [两荷稳定逼近](../../continuity/cone-source.md)、[三元行列式](../fock/pencil.md)与[条件圆周转角](../harmonic/aperture.md) → [额外首根的逐对界 (2)](spike.md#两个方向上的结论)。若单轴配分为高斯乘同一个秩一修正，则两轴也如此，且修正核逐对受背景二点控制。
 * [弱端末图](../unmarked/extra/weak.md)、[两枚辅助角](../returnpath/phase.md)、[秩一方向](../spur/direction.md) → [自选窗的后验二点公式 (1)](prefix.md#结论)。加上额外首根的逐对界、[整行总变差](../overlap/margin.md) → [全部前缀的终点分布 (2)–(3)](prefix.md#回到整行)。
+* [一枚球面端的正联合律](example.md#两窗联合律) → [完整场锥稳定逼近](example.md#整个场锥上的稳定逼近)与[两端全部 Fourier 标号](test.md#带一次因子的圆周权) → [反向角检验 (1)](test.md#两端相对角)。这些输入容许纵横响应比逼近 $-1$，例子未实现为球面铁磁图。
