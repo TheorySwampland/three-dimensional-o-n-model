@@ -2,7 +2,7 @@
 
 [入口](ENTRY.md)规定目标和范围。[输入](input/README.md)区分已有形式化结论与旧研究稿。[结果清单](RESULT.md)按依赖列出推导。[进展索引](README.md)按主题列出各条路线。本单元的新增数学论证均为研究稿，待复核。
 
-**两个主目标都未解决。** 在原模型中，XY 还差 $\beta_\chi=\beta_c$，无重入已知。对每个固定 $N\ge3$，仍须分别证明 $\beta_*=\beta_c$ 和排除重入，不能假定 $\mathcal D_N$ 连通。尚未证明任意临界 Gibbs 态唯一。
+**XY 的第一项目标已有研究证明候选，待复核。** 入口见[真实阈值](work/scalar/threshold.md)，依赖清单 H191–H194、H198–H199、H202–H208。对每个固定 $N\ge3$，仍须分别证明 $\beta_*=\beta_c$ 和排除重入，不能假定 $\mathcal D_N$ 连通。尚未证明任意临界 Gibbs 态唯一。
 
 ## 首先接续的全分量问题
 
@@ -37,6 +37,8 @@
 保留热导数的另一路见下节后的[邻温传递](work/fieldpower/reach.md)及[可变观测盒](work/pressure/modulus.md)。需在临界零场证明二荷比的衰减，或在无衰减的纪录上直接得到真实最近邻响应下界。
 
 ## XY 的有限盒问题
+
+[排除开隙](work/scalar/threshold.md)不要求全格距极限。重点连接是[极限轨道两端](work/scalar/orbit.md)、[主方向外的严格余量](work/scalar/line.md)及[一次向量系数回传](work/scalar/vector.md)。
 
 若有开隙，几乎每个温度都有[非固定聚点上的中性插入](work/scalar/peak.md)，同时须有共形不动场满足[二荷约束](work/thresholdshell/witness.md)。其中任一必要条件的普遍排除即可。另可在 XY 尝试压低[单色接线的高分位数](work/centerstep/quantile.md)，以解决任意角表的边界问题。
 

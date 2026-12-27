@@ -1,11 +1,13 @@
 # 相图研究进展
 
-问题和精确定义见[入口](ENTRY.md)。已形式化的起点和原单元研究稿见[输入](input/README.md)。以下新增结果均为数学研究稿，待复核。**阈值重合、一般分量数无重入及任意临界 Gibbs 态唯一性仍待解决。**
+问题和精确定义见[入口](ENTRY.md)。已形式化的起点和原单元研究稿见[输入](input/README.md)。以下新增结果均为数学研究稿，待复核。**XY 已有[阈值重合的证明候选](work/scalar/threshold.md)，待复核。** $N\ge3$ 的阈值重合及无重入、所有分量数的任意临界 Gibbs 态唯一性仍待解决。
 [结果清单](RESULT.md)按直接依赖排列各项推导。[本轮交接](HANDOFF.md)按主目标列出最短的未证步骤。固定分量数的直接尝试可先看[三维 XY 的稀疏匹配判据](work/fidelity/matching.md)和[一般分量数的真实温度导数](work/disorder/seam.md)。
 
 **可和温区的任意边界。** 研究稿[周期磁化率有限时的唯一性](work/response/summable.md)给出任意固定有限 $N$、$\beta\notin\mathcal D_N$ 时的 Gibbs 唯一性，任意外自旋下的实际符号单臂一致指数衰减。[整个内盒](work/response/interior.md)的全变差与相对熵均一致指数小。[正场与有效尺度](work/response/reach.md)将任意边界唯一性也扩展到齐次非零场。[转动已达簇](work/sign/revolve.md)在有空轴且场沿另一轴的分量至少为 $h>0$ 时，给出任意外界的单臂和内盒全变差界 $C e^{-chR}$，起始半径为 $C h^{-1}\log(2/h)$，这里 $h\le1$。[单臂](work/sign/annulus.md)和[固定窗最坏全变差](work/sign/sharp.md)具有横向轴质量给出的精确指数率。证明先用[横向二点的平方根差](work/sign/julia.md)，再按[接到外界的壳点数](work/response/animal.md)处理异号冲突。$\beta_c$ 处磁化率发散，仍须处理临界长臂。
 
 ## 磁化率与有序
+
+**XY 排除开温带的推导。** [峰值插入](work/scalar/peak.md)在[同一条极限轨道](work/scalar/orbit.md)内端显出首标量，在外端的归一化作用却为零。[消去主方向](work/scalar/line.md)和[当地有限矩界](work/scalar/remote.md)使双副本正性给出[行列式等式](work/scalar/determinant.md)。以[内端向量系数](work/scalar/vector.md)沿一枚磁腿微分该式，得到[矛盾](work/scalar/threshold.md)。没有要求 W。此链依赖原单元的共形不动场、同温度的延续以及新的格点推导，均须复核。
 
 **假想 XY 开温带。** [同温度延续](work/thresholdshell/inherit.md)及[真空流温导](work/thresholdshell/circulation.md)给[跨温度的磁四点约束](work/thresholdshell/witness.md)。几乎每个温度必须同时有[三次以下全部预测幂](work/scalar/almost.md)和携带[全尺度中性插入](work/scalar/peak.md)的非固定聚点。任意边界另看[单色接线高分位数](work/centerstep/quantile.md)与[内外真实密度](work/centerstep/annulus.md)。
 

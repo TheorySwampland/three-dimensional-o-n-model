@@ -1101,12 +1101,19 @@
 | H199 | [全尺度中性插入](work/scalar/peak.md)表明开隙几乎处处必有非固定聚点，且整球预测越过全部首标量幂 | H191，H192，H193，H194，H198 |
 | H200 | [单色冻结接线的分位数](work/centerstep/quantile.md)，XY 任意边界若不唯一，则固定正阶指数矩的对数至少为 $(\log R)^{3/2}$ 阶 | [壳层熵](work/interface/layer.md)，[单轴比较](../ising-to-o-n/work/xy-cft/risk/wiring.md)，[整层预测](../ising-to-o-n/work/xy-cft/entropy/tower.md) |
 | H201 | [两份任意角表的密度比](work/centerstep/annulus.md)及最坏边界总变差，费用只用单色分位数 | H200 |
+| H202 | [有限矩传递](work/scalar/transfer.md)，低于三次的历史上盖可从中间尺度的一组有限矩和单镜界传至真球 | H191，H194，H198 |
+| H203 | [极限轨道两端](work/scalar/orbit.md)，峰值插入内端为首标量，外端另有可持续的固定参考窗 | H192，H193，H194，H199，H202，[整轨有限增量](../ising-to-o-n/work/xy-cft/secant/flow.md)，[轴迹判据](../ising-to-o-n/work/xy-cft/pairsector/flat.md) |
+| H204 | [消去一维分量](work/scalar/line.md)后预测快于参考窗一个严格幂 | H191，H192，H202，H203，[首层间隔](../ising-to-o-n/work/xy-cft/oddgain/band.md) |
+| H205 | [归一化远端响应](work/scalar/remote.md)受当地自由盒有限矩控制，峰值插入响应为零，参考窗响应为一 | H199，H202，H203，H204 |
+| H206 | [真实双副本的行列式](work/scalar/determinant.md)及小磁对零比值 | H194，H199，H202，H205，[半和差正核](../ising-to-o-n/work/xy-cft/oddgain/neutral.md) |
+| H207 | [传递内端向量系数](work/scalar/vector.md)在除以小距离后仍有相对小量 | H191，H192，H194，H202，H203，[双奇增益](../ising-to-o-n/work/xy-cft/oddgain/magnetic.md)，[自由盒反向](../ising-to-o-n/work/xy-cft/smoothing/box.md) |
+| H208 | [三维最近邻 XY 阈值重合](work/scalar/threshold.md)研究证明候选，未假设全格距极限。仍待独立复核 | A1，H194，H198，H199，H203，H204，H205，H206，H207 |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51。XY 另有 D4–D6、D10–D17、D31–D95、D98–D111 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
 | 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G118 | 提高放大偏移允许范围或增强平面合并的收益 |
