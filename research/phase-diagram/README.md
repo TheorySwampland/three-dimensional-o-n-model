@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+四维单列反例的移动范围已有[固定最大度和强度的版本](work/manyaxis/degree.md)，另在一般图上可将测试限为[实际匹配的无权 Laplace 阵](work/manyaxis/match.md)。这两项限制分别使用。
+
 [逐层均场反例](work/manyaxis/hierarchy.md)排除了 H371 在所有有限图和所有有号矩阵上的统一证明。条件维数 $d=2,3,4$ 时单列比值无界，$d=5,\ldots,9$ 时也有 $V>3W$。原格点及先在可见轴上平均的版本仍需分别处理。
 
 三、四分量中，活动星的第一次数矩可用[周边两步点积](work/upgrade/moment.md)表示。卷积有界的核已能[传递固定温差](work/upgrade/tail.md)，最近邻尚缺[特定的零场混合四阶估计](work/upgrade/curvature.md)。
