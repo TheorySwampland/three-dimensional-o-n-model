@@ -953,6 +953,8 @@
 | G261 | [正质量开盒的内部热均值](work/convex/opentrace.md)与[均匀场的物质流面积](work/convex/openarea.md) | G138、D26、G45、G90、G44、G57、G46、D23、G37、G34、D11、G48、G58、G247 | 原 GG，$t=s/r^2$、$1\le s\le S$，边长 $Ar$ 的开盒在内层 $(1-\eta)Ar$ 保留标量，$0<\eta<1/8$。固定 $A$ 先热力学、去格距再送 $r\downarrow0$，共同中心的归一内部热均值与原真空之差为任意阶 $O(A^{-m})$。$s=1$ 的物质流有向面积按 $r^2$ 定标，二阶矩除以 $A^3$ 的下极限至少 $(1-2\eta)^3/(24\pi)$ |
 | G262 | [大正质量的恒磁源压强修正](work/convex/highbias.md) | G261、G110、G138、D11、G139、G67 | 原 GG 每组参数先热力学及连续。$t\to+\infty$、$\alpha=e^2/\sqrt t$，$\sigma_*=c_e^2(1-\alpha/(24\pi))$。对任意 $0<\lvert H\rvert=o(t)$，$G(t,H)=\sigma_*\lvert H\rvert^2/2+o(\alpha\lvert H\rvert^2)$，全部次梯度为 $\sigma_* H+o(\alpha\lvert H\rvert)$。$0<\lvert B\rvert=o(t)$ 的密度费用及梯度用倒数系数，未及同阶强场 |
 | G263 | [可测热窗的严格磁响应](work/convex/measurable.md) | G234、G31、G247、G258、G225–G226、G79 | 同 G234，$u$ 为有界非负紧支可测函数，$h$ 实平方可积且 $P_T h\ne0$。若 $\int u\lvert P_T h\rvert^2>0$，或有开球 $B$ 满足 $\int_B u>0$ 且 $\operatorname{curl}h=0$ 于 $B$，则平方磁读数、实指数和余弦三种响应均严格。同一热改权、磁窗紧集逐窗满足条件时，对质量紧段一致 |
+| G264 | [从互离纯角核控制小盒碰撞](work/critical/bootstrap.md)及[任意散开真实点表](work/critical/spread.md) | L126、L45、L93、G210、L137、L105、R72 | 连续齐次 GG，质量实紧段，$0<p<3/2$、$L^p s_L\ge c$、$a_L(r)=s_L(L/r)^p$。每个 $1\le r\le L$ 只在一立方检验固定比例分离的 $2k$ 个单位磁点的积分上界 $C(r^3a_L(r))^{2k}$。则直径任意、最小两点距截于 $L$ 为 $r\ge1$ 的 $k$ 点真实核，任意固定 $j$ 阶位置导数至多 $C_j r^{-j}a_L(r)^k$ |
+| G265 | [固定质量全尺度匹配的穿点条件](work/critical/regular.md)及[两磁腿的单流细管估计](work/critical/tube.md) | G264、R72、G210、G250、L144–L145、L93、P15、XY 端点界 | 固定质量，互异纯单位点核全尺度匹配 $\Delta\in(1/2,1)$ 的共形磁场，则任一 $\Delta<p<3/2$ 的纯点幂界成立，另有 $D_L\le A$ 可在 G250 直接穿点。用全旋转、$L^p s_L\ge c$、二点与四点最近距幂界及 $F_L(u)\le C(1+u)$，$1/2<p<3/4$ 时，两互离磁窗前去掉点对连线的半径 $a$ 细管，单流误差上极限为 $O(a^{3/2-2p})$，不需实源压强 |
 
 ## D 反项与连续极限
 
