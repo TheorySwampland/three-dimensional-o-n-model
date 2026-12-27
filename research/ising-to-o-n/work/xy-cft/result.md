@@ -1931,3 +1931,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X998 | [预读真角的条件信息](hitting/condition.md)给**[正离两片的物理互信息](hitting/physical.md)** 及[远源混合导数](hitting/perturb.md)的指数上盖。[变窄间隙](hitting/narrow.md)可取 $b\ge m^{-\tau}$ | X980–981、[真角分隔](twoleg/ramp.md)、[上半壳分解](guard/amplitude.md) | $m=T^{1/(3-\Delta)}$，$0<\tau<1$。任意真角预读后仍是平均界，未给量子条件互信息 |
 | X999 | [欧氏换轴](pulse/turning.md)、[两端物理帽](pulse/cap.md)及[有限输出](fixed/information.md)在[长球柱](pulse/pillar.md)上给完整物理隙 $\gtrsim m$。[时变柱源](pulse/period.md)和[复扰动](pulse/source.md)给次奇异值平方和与非磁扇区导数的上盖 | X996–998、X981 | 纵向源在 $b_0 T,B_0 T$ 之间，$b_0>0$。非磁扇区相对磁首项 |
 | X1000 | [小帽](hitting/small.md)、[细管改源](hitting/localize.md)、[匀强参考态](selection/reference.md)和[应力接触](secant/crease.md)给强场纬圈的极限 $2[m(P)+\mathcal F(P)]$。[单条切口](selection/opening.md)只付两端费用 | X945–946、X977–979、X981、X998 | 先缩角再增场，半径紧内按测试读取。尚缺该和为零的论证 |
+
+## 两孔相位和正壁开窗
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1001 | [接触集分离](oddgain/foot.md)给[留管的逆绝对连续](oddgain/corridor.md)，另有[外测压缩](oddgain/compression.md)。[同轴正源](oddgain/source.md)和[锥形直缝](oddgain/slit.md)使每个物理荷的相位商有下界 $c_\chi e^{-C(1+A^2)}$ | X916–917、X935、X963、[同层乘法](cofinal/multiply.md) | 共形不动场。锥的开度固定，密度至多 $A\lvert z\rvert^{\Delta-3}$。尚不能直接给分隔面加任意强度 |
+| X1002 | [三道单色检验](clock/three.md)只留一道完整环。[正场小窗](clock/powder.md)与[窄锥中的横向核](clock/slender.md)使补上直缝对远处真角的影响小于任意指定幂 | X964、[自然场环](twoleg/annulus.md)、[自由薄层](smoothing/strip.md) | 补缝只给绝对误差。未得到闭环不穿越负对数的紧性 |
+| X1003 | [平盖](surplus/skirt.md)和[抬高两荷](surplus/corridor.md)给[单删律的共同预测](surplus/pocket.md)。[直边接触](armmotion/touch.md)给相反荷收缩的乘积强星趋于一 | X960–961、X970、[单段分隔](twoleg/ramp.md) | 共同预测的符号在框宽 $L$ 内仍有 $c e^{-CL}$ 的误差下界。尚缺沿廊逐片代替的总误差 |
+| X1004 | [一条外臂](pulserow/branch.md)、[自由筒的开合](pulserow/joinfree.md)与[两墙开口](twoleg/neck.md)给[第二口的正沿插入](twoleg/insertcap.md)。[混合侧壁](density/mixed.md)和[反射双口](density/sleeve.md)允许切出两张自由侧壁 | X958–959、[分离费用](twoleg/pillar.md) | 仍需同一份检验接两室，未处理两份同时含自由切口的副本 |
+| X1005 | [下室的逐点比较](twoleg/ray.md)和[任意窄横带](density/band.md)得到[续场与开窗](mask/window.md)、[任意小贯板方柱](mask/rod.md)的激活差 | X1004、X959 | 假设有远盒交换异常。柱的横截面任意小而固定，仍须贯穿整个板宽 |

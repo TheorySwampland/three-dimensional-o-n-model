@@ -58,5 +58,6 @@
 | [A52 固定比例单盖](adjacent.md) | A50–51、[逐环的有限秩近似](../twoleg/segment.md) | 给定每个 $N$，两孔半径只须 $r\le c_N u$，单侧近孔上方的方盖和余面即可把共同相位平方误差降至 $C_N u^N$，$c_N$ 至少为指数级 |
 | [A53 一枚插入穿盖](travel.md) | A50–52、[两孔相位冲突](../surplus/clash.md)、[过孔换序](../pulserow/perforated.md)、[自由壁一阶积分](../twoleg/slit.md) | 分箱数不进入复时间上盖。非平凡荷使外孔插入移动到同一时间方向两张盖以外时，仍在一整段上有某幂下界，另一枚保持静止 |
 | [A54 外端的指数精度](exterior.md) | A53、[整外端的共同号](../surplus/outercap.md)、[物理谱锥](boost.md) | 另一枚切口在上盖或下盖之外且距盖 $s$ 时，带荷相位配对的误差至多为 $C\exp(-c\min(s,1/s)/u)$，可在同一竖线取两端 |
+| [A55 直边接触的两枚收缩](touch.md) | [触点移荷](../membrane/charge.md)、[物理楔](boost.md)、Connes–Størmer 齐性 | 两侧互反荷收缩的乘积强星趋单位。直廊两端反荷之积可逐片换成中性收缩的乘积，无范数增长 |
 
 [各向条带率](../comparison/tilted.md)和[盘上的两根直臂](../cofinal/conditional.md#两根直臂直到相切点)给出的同列比较已足够使用 A28。由[平静列和轨道的两头](../screening/gap.md#平静列和轨道的两头)，每个平静极限及任一聚点的伸缩轨道两端的聚点均满足 A28 的取等条件。与[物理射线](../surplus/ray.md)合用，可走[轴应力迹](../pairsector/flat.md)得到整个平静集上的共形性，另可由 A29–32 读出真实局部速度。
