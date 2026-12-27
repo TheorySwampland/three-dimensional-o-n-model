@@ -1886,3 +1886,14 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X973 | [正隙的反向概率尾](cofinal/reverse.md)、[粗参考给超一次余量](cofinal/reference.md)和[普通信息的一阶式](cofinal/dual.md)给[单向通道检验](cofinal/channel.md) | X972、X692 | 两私有通道在边缘积四分之一次幂距离内差 $O(b)$ 且固定词差 $o(b)$ 时，目标信息超额 $o(b)$ |
 | X974 | [任意形状的模传递奇异值](cofinal/nuclear.md)和[两侧径向传播之差](cofinal/transport.md)将对偶范数检验转到各频带 | X973、X692 | 允许次指数带损，仍须有合用的两侧真实通道 |
 | X975 | [首端逐级有限输出](cofinal/one.md)把整圈模图判据移至真磁网，允许测量增量的投影平方和有 $2^{-\theta n}$ 权，$\theta<1$ | X971–972 | 无须磁网完备。仍须单向量相对速度 |
+
+## 单盘应力和球面强场的整圈读数
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X976 | [局部改弧](secant/leaf.md)、[窄管真空行的强导数](secant/slope.md)和[交替弓形](secant/chamber.md)给角平均首导等于一份盘缩放导数 | X948、X940、X653 | 共形不动场，负阶径向图。包括低于三的部分 |
+| X977 | [折面改动](selection/fold.md)与[两侧移动窄带](selection/belt.md)给盘二次型在模流下不变。[扭度筛选](selection/twist.md)及**[一侧应力积分](selection/charge.md)** 给球帽的熵差等于盘内应力通量减相对熵 | X976、X948、X628、X750、X866 | 完整物理网，保留指定高径向图阶。球对称态应力项为 $\pi(1-\cos r)^2\langle D\rangle/(2\sin r)$ |
+| X978 | [同向源的相对模二次矩](secant/variance.md)、[盘外制备及两态连续性](secant/branch.md)推广到[任意有界体源](selection/prepare.md) | X946、X977 | 多项式场强代价。未给无隙两端的绝对信息上界 |
+| X979 | [磁有限带的整圈式](secant/equator.md)延伸到[未挖缝的球面源态](secant/latitude.md)，实际物理信息表在半径局部一阶范数单调趋于 $u_T(\theta-r)+u_T(\theta+r)-2\sin\theta\,u_T'(r)$ | X977–978、X946 | $u_T=m+d_T$。须固定场强后缩短角，按文中纬圈范围。尚不能交换强场与短角极限 |
+| X980 | [赤道两类复时间](hitting/angle.md)、[两帽的欧氏传递](hitting/transfer.md)和[无输出维数损失的互信息](hitting/mutual.md)在强场下给大圆分隔时的指数小量 | X946–947、X868 | 磁网，固定正间隙 |
+| X981 | [变强度球柱的周期迹](hitting/period.md)和[匹配切口的重叠](hitting/match.md)把[小圆分隔和挖缝](hitting/belt.md)纳入强场互信息上盖。[只改远处源](hitting/remote.md)时单帽态差比任意负幂小 | X980、X945 | 两帽分离用于磁网，单帽适用于完整物理网。尚缺相接的条件信息 |
