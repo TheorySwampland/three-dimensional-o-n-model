@@ -80,7 +80,7 @@ $$
       \mathbb E\left[Z_R Y_R\,
           \exp\{z(U_R(f)-m_R(f))-z^2 C(f,f)/2\}\right].
 $$
-每个固定窗的指数在 $z$ 的紧集上有任意固定阶范数界。对 $U_R$ 可将各轴及系数正负分开，用[实窗指数矩](../../../phase-diagram/work/targetclock/projection.md#格上估计)和固定盒磁单位的一致方差界，对 $m_R$ 再用 Jensen。因而 $L_{f,R}$ 局部一致有界，可在任一可数窗族同时取解析聚点 $L_f$。
+每个固定窗的指数在 $z$ 的紧集上有任意固定阶范数界。对 $U_R$ 可将各轴及系数正负分开，用[实窗指数矩](../../../../phase-diagram/work/targetclock/projection.md#格上估计)和固定盒磁单位的一致方差界，对 $m_R$ 再用 Jensen。因而 $L_{f,R}$ 局部一致有界，可在任一可数窗族同时取解析聚点 $L_f$。
 
 对实数 $x$ 有
 $$

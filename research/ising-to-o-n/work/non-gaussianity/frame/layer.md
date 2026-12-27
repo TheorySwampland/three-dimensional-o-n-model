@@ -34,7 +34,7 @@ $$
 $$
        \|P^l S_h Z\|_p\lesssim_{c',m,p}(R/h)b_R .
 $$
-用[层内谱锥](../../../phase-diagram/work/targetclock/projection.md#格上估计)，在能量 $E$ 上有 $|I-B_h|\lesssim h E$。因 $\|P^{\lfloor l/2\rfloor}Z\|_2\lesssim_{c'} b_R$ 由反射及纪录控制，另半段付 $E^m$，有
+用[层内谱锥](../../../../phase-diagram/work/targetclock/projection.md#格上估计)，在能量 $E$ 上有 $|I-B_h|\lesssim h E$。因 $\|P^{\lfloor l/2\rfloor}Z\|_2\lesssim_{c'} b_R$ 由反射及纪录控制，另半段付 $E^m$，有
 $$
          \|P^l (S_h-S_{2h})Z\|_2\lesssim_{c',m}(h/R)^m b_R .
 $$

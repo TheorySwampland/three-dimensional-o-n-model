@@ -13,7 +13,7 @@
 | D90 | [双臂后的圈](../overlap/ordered.md)、[同臂二访](../overlap/center.md)及[终点壳平均](../overlap/shell.md)给 $C\le4\alpha$ 的平均上界 |
 | D91、D93 | 合用后[稀疏必饱和](saturation.md)，内端可积时与 D69 矛盾。[真面与半空间](half.md)给仅有宽纪录时必须超过的单圈三点门槛 |
 
-在 D91 的直连稀疏反设下，D95 的[逐点取等和独立窗](../overlap/translate.md)继续确定双臂与两枚标记的全磁矩。仅假设整核饱和时，D94 的[四角不等式](../overlap/square.md)给出三点常数上界，仍与 D93 的下界相容。
+在 D91 的直连稀疏反设下，D95 的[逐点取等和独立窗](../overlap/translate.md)继续确定双臂与两枚标记的全磁矩。还有[反射复制](../blocktilt/replicate.md)的 D102，稀疏时必有 $b_t/g_t\to0$，参见[磁报告](../matched/README.md)。仅假设整核饱和时，D94 的[四角不等式](../overlap/square.md)给出三点常数上界，仍与 D93 的下界相容。
 
 另有一条有限图路线。[二阶端点矩阵](contact.md)的[一行](row.md)可计算真实占时留取位，[三阶矩阵](ordered.md)精确表达两次标记顺序及余图二荷，可用来估计[首达概率](../duplicate/capacity.md)和[末次离开前的占时](../duplicate/backward.md)。D91 的推导不需要三阶压缩。
 

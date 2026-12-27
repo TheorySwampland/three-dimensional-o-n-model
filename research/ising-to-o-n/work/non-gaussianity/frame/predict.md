@@ -35,7 +35,7 @@ $c>0$ 可依赖 $N,\rho$、纪录常数及 $x$ 到真面的距离。
 
 ## 先在第二面作预测
 
-各点与零面之间再选一张真面 $s>0$。把 (1) 中的 $\Theta_R$ 定义改用 $\Pi_s$，记为 $\Theta_R^s$。在每一面上，二荷预测的各阶界由[宽纪录预测](layer.md)给出。点磁预测可用[整层磁矩 (1)](../../../phase-diagram/work/targetclock/projection.md#格上估计)和[磁盒单位](../twoplane/regular.md)的 $R^{-3}X_R\lesssim g_R$。点磁预测的联合高斯性及在任一侧用内部光滑窗逼近，按[点预测](../positive/gain.md#一点的两种预测)用跨面二点即可。二阶逼近由高矩插值给出任意固定阶逼近。
+各点与零面之间再选一张真面 $s>0$。把 (1) 中的 $\Theta_R$ 定义改用 $\Pi_s$，记为 $\Theta_R^s$。在每一面上，二荷预测的各阶界由[宽纪录预测](layer.md)给出。点磁预测可用[整层磁矩 (1)](../../../../phase-diagram/work/targetclock/projection.md#格上估计)和[磁盒单位](../twoplane/regular.md)的 $R^{-3}X_R\lesssim g_R$。点磁预测的联合高斯性及在任一侧用内部光滑窗逼近，按[点预测](../positive/gain.md#一点的两种预测)用跨面二点即可。二阶逼近由高矩插值给出任意固定阶逼近。
 
 对上述位置和矩阵取有限实线性组合
 $$
