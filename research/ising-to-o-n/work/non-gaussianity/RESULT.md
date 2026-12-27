@@ -195,6 +195,7 @@
 | B146 | B138、B143 | [全程的活动响应](harmonic/ceiling.md)及[真首越最后一段](harmonic/spacing.md)在 $p=x=9/8$ 时，将三四分量首越的响应放大限于最后 $R^{11/16+\epsilon}$ 步 |
 | B147 | B146、[同迹游程](fock/jump.md) | [单向角矩阵](harmonic/chainrow.md)、[大跨度](harmonic/shortrange.md)和[逆序释放](harmonic/release.md)在全分量把首越响应上界归到一条普通桥的迹上，按两种次序分别去掉部分跨度。尚未控制所需的算子范数 |
 | B148 | [两份定向](../../../phase-diagram/work/neutrality/euler.md) | [异星混合导数](harmonic/arcpair.md)在固定圆周图将一荷的二次响应控制为增添一对二荷的费用 |
+| B149 | B147、B148 | [两次切开](harmonic/stretch.md)在 $p=x=9/8$ 时将实际首越后的大放大限于先近后远的一支带二荷的角表，适用全分量 |
 
 ## 桥、圈和磁链
 
@@ -443,6 +444,8 @@
 | C241 | C142、C201、B140 的分组矩、C240 的条件角矩估计 | [双平面转移](frame/tandem.md)在四分量有效空带恢复任意一批互离高度的一、二荷词，允许置于两个正交平面，含四次单位根所需的矩阵 |
 | C242 | C240、C241、[逐点的短带算子](fock/nested.md) | [圈时间幂和](fock/stock.md)、[等高和小圈](fock/height.md)恢复[弱首行和闭圈的完整递推](overlap/total.md)。[单位根矩母式](fock/unity.md)在四分量有到磁极点的开盘，三分量保留初表真空系数，有[两区交叉项](fock/bicolor.md) |
 | C243 | C242、C208、[首铃公式](growth/cone.md) | [壳算子和首铃](frame/ring.md)给出四分量[旧桥后任意弱起点的避锥幂](frame/lamp.md)。有效空带的宽纪录上，四次单位根使每枚圈的负轴因子至少为一，先固定层数再送格距，不要求二荷可积。指数尚未达到 C222 |
+| C244 | C240、C242、C243 的壳算子 | [极化磁源](fock/majorant.md)与[按分量求和](fock/shellsum.md)给扣去二点后的混色真空级数统一正半径。另有[次高项](overlap/penultimate.md)、[孤立强边](overlap/quota.md)及[同向求和](overlap/ring.md)给三分量同向单位根的上界 |
+| C245 | C242 至 C244 | [实轴鞍点](forecast/saddle.md)、[共轭薄层](forecast/stripe.md)及[两种真空的比对](forecast/mixed.md)给三分量[两侧偏差及避锥幂](forecast/bell.md)。同样无需二荷可积，不预设旧路后混合高阶真空的值 |
 
 ## 极点尺度与双层压力
 
