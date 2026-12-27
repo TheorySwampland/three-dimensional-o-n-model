@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+三、四分量零磁化发散点上，允许在冻结后稍增键，原表上已有[整盒点对的逆矩](work/allowance/corridor.md)，对数小于任意固定正幂。证明先用[对数坐标输运](work/allowance/slack.md)控制整盒中的典型损失，再以逐段加宽的通道付稀少事件。这里每块方向数至多二。
+
 **有序区的真实配对。** [单点访问](work/rigidity/visit.md)和[有标记的场路](work/rigidity/strand.md)经[四横窗](work/rigidity/quartet.md)与[二阶转动](work/rigidity/lens.md)给出[共用场路、同闭圈](work/rigidity/joint.md)的远距首项。对 $N\ge3$，刚度已能用这两种概率之比测量。
 
 **四分量的条件易轴有序。** 在无磁化发散点，先将一张平面减键任意小量，按无场无易轴真律抽另一张平面的长度。冻结这些长度后，任意小的单轴平方势就使[条件圆周的记录平均磁化为正](work/enhancement/order.md)。关键是[未切格面](work/bypass/block.md)和[两层费用](work/bypass/cost.md)给[固定邻域高点](work/enhancement/sign.md)，再用[逐次撤场](work/enhancement/iterate.md)。
