@@ -212,6 +212,9 @@
 | B163 | B74、B162、[余图两色分格](axispair/visibility.md)、[单标签交换](../xy-cft/endpoint/groups.md) | [一近一远的实际桥](rise/transit.md)和[合并内档](rise/range.md#任意固定阶数共用一张表)把共同二荷指数降至任意 $\rho>\max(3/2,\sigma/3)$，使用真三荷乘二荷比包络的下指数小于 $\sigma<6$。三四分量 $p=9/8$ 时有正对数下密度，可取 $\rho<19/10$ |
 | B164 | B161–B163、[双胞分格](fock/bottleneck.md)、[六面传播](../continuity/prediction.md) | [两座小盒的轴向分离](rise/arch.md)、[单点三荷的伙伴](rise/line.md)给严格向外幂下一列带中逐腿可和的上界。[共同方向伙伴的内边商](rise/first.md)不增，两枚真三荷只有一根互配时也能保留其余四份普通伙伴费用，全部有限分量 |
 | B165 | [两团](onset/pin.md)、[普通桥的绝对时间](traceaxis/active.md) | [相隔两条独立原图桥](axispair/barrier.md)在 $p<3/2$ 且 $d_R/d_r\to0$ 时通常相距幂长，共表压制须来自沿迹削弱半径的配分有负混合导数，全部有限分量 |
+| B166 | B164、[活动时间的绝对密度](traceaxis/active.md) | [预报三次积分](axispair/budget.md)由真三荷控制。[独立前缀的径向混合](axispair/preheat.md)在三四分量给单档 $e^l R^6 k_R g_R^{1/5}$，最小增长下达到临界幂 |
+| B167 | B164、[角方向和两块格条件](../os/vector/cluster.md) | [一至三荷混用的内边价格](rise/port.md)及[按各带差额连通](rise/debt.md)控制四分量整列的二阶槽，要求单带子表正底，单真点无 W 即可 |
+| B168 | B167、[实锥分组](fock/pairpressure.md)、[局部取根](fock/release.md) | [整层上任意真三荷的中心化](rise/slab.md)，四分量带两端用全部向量，不要求点的高度分离，单带子表正底如 B167 |
 
 ## 桥、圈和磁链
 
@@ -511,6 +514,14 @@
 | C292 | C142、B161–B163、[固定倍率](blocktilt/carrier.md) | 原图上[共同纪录除去稀疏半径](axispair/flat.md)，三枚磁腿同形。[单中心](axispair/projection.md)与[三臂壳钟](axispair/clock.md)将真实三荷放入磁 Wick 投影，不要求 $d>0$，全部有限分量 |
 | C293 | C292、[五条真路径](axispair/join.md)、[双极点](harmonic/nativepair.md) | [实偶源的两侧比较](harmonic/nativeside.md)、[反射消去余项](harmonic/nativemirror.md)给[真三荷取等](harmonic/nativejoin.md)，进而有[任意多处分离词](axispair/fullword.md)及整面预测。原图，全部有限分量，三荷二点以 $k_s$ 归一 |
 | C294 | C205、假设余图上已知 C293 的至多两处高荷的纯平面分离点版本 | [当前图三色磁槽](harmonic/nativeseed.md)从点表恢复，无需在接触处积分三荷。假设的余图输入仍需证明 |
+| C295 | C294、[一访相对方向](traceaxis/active.md) | [真三荷加一枚弱腿](harmonic/nativeweak.md)只在三次的位置改变一个收缩系数。[实际改价的抵消](harmonic/nativeclock.md)在带权响应有平方一致可积及同高小量 M 时给出空间等式 |
+| C296 | C295、[小壳钟](fock/clockmap.md) | [带权时间恢复](harmonic/nativestop.md#空间等式确定带权时间的位置)消去钟的位置歧义。另有[换臂的一侧](axispair/branch.md)。若再有两桥弦的一致可积性则得到任意报告选集的一访绝对连续性 |
+| C297 | C296 的时间恢复、[真实终点壳](frame/restart.md) | [两终窗交换](axispair/terminal.md)对固定连续位置测试允许任意真实报告，足够给全阶有序矩与终点，不要求两桥弦的一致可积性 |
+| C298 | B168、C293、[空带位置监测](frame/chamber.md) | [短带与整胞位移](rise/short.md)在四分量的共同纪录、严格向外幂上把真三荷传入有效图，给 C294 的 H |
+| C299 | B164、B167、[磁纪录转换](newton/minor.md) | [补常数腿](harmonic/innerprice.md)与[全部内档](harmonic/innerband.md)在四分量以二荷作分母，真三荷每处只付 $\sqrt{k_s}(s/d)^{\sigma/2}$，含[净荷的附窗](rise/cost.md) |
+| C300 | C298、C299、[两槽实参数](fock/julia.md)、[一次平方和](frame/array.md) | [近窗中心化速度](rise/near.md)同时保留各内档二荷正底与跨窗小量，[一次位移费用](rise/locus.md)在有效图只损一次二阶行和 |
+| C301 | C300、[最大生成树](fock/bottleneck.md) | [允许奇圈的指定配对](rise/knot.md)与[带权响应 (1)](rise/read.md#响应的同高质量)给 C295 所需的 M |
+| C302 | C297、C298、C301、[单臂费用](rise/horn.md) | [四分量共同纪录上的任意弱桥 (3)](rise/read.md#最后一枚时间和终点)给全阶真实次序和一段避锥费用，不需二荷比正底。多段的几何与总长度仍待处理 |
 
 ## 极点尺度与双层压力
 
