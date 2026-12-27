@@ -513,6 +513,10 @@ $$
 
 ## 临界边界
 
+[分离多窗](work/rim/cluster.md)允许二至四分量真正读取各个窗口内的全部自旋，每个奇窗至多留一枚标号。对临界 XY 的[自由参考态](work/rim/trace.md)，保留整张远截层的两色开闭、振幅及 $o(R^p)$ 处指定自旋，$p>1$，内窗给定不同角表所致的报告总变差仍趋零。还没有把它换成任意确定性外界。
+
+[少数锚点的比较](work/manyaxis/fewsigned.md)允许磁窗的较少一方有至多 $d-2$ 个位置，[分隔集](work/manyaxis/isthmus.md)还允许删锚后每个分量分别用一根不同的非负窗。[单列算子](work/manyaxis/localhessian.md)在小盒内可取任意 Hessian，未得到跨越全图的求和。
+
 XY 若在临界还有其它 Gibbs 态，无穷多份只共用平方振幅的独立普通开闭必须在尺度极限中[共同含有横越整环的连通紧集](work/boundarylift/trace.md)。这里的交集只在尺度极限中要求，不要求同一条离散开路。
 
 在六、七分量的普通自由盒定心中，[一层同表双副本](work/centerlift/single.md)的增压与最优实场等价。进一步可只数[齐次场的热点](work/centerlift/homogeneous.md)，其中中间高度的计数压强仍缺。
