@@ -1508,3 +1508,16 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X745 | [模生成元的强一阶](membrane/strong.md)、[两侧余量](membrane/collar.md)和[四角模读数](membrane/corner.md)支持[活动原子](membrane/turn.md)及[整圈多片替换](membrane/pass.md) | X704、X680、X681 | 多片替换按可见角非退化和端点条件。尚未覆盖整圈任意纠缠方向 |
 | X746 | [补片滤取低谱](cofinal/filter.md)、[远端收缩](cofinal/event.md)、[预读后信息矩](cofinal/moment.md)及[远端量子扰动](selection/remote.md)给[条件信息的整带响应](cofinal/band.md) | X703、X681、X692、X693 | 不动场固定谱带上连续且短管尾可和，无需真空开缝速率。尚缺真实割线的共同梯度控制 |
 | X747 | [对易因子的模四分之一范数](membrane/quarter.md)给两远盘信息 $O((R/d)^{4\Delta})$ | 一般标准包含，应用用 X695、X692、X656 | 远盘估计在不动场 |
+
+## 单点换位、物理荷的局域场和罕见记录
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X748 | [首根的一点响应次序](hitting/response.md)及[原格单点换位](hitting/swap.md)给 W 等价判据，只读原首根的正弦与两格点的配对或换后余弦 | X711、X727、X710、X627–628 | 未排除有相反余量的长段 |
+| X749 | [高阶核和根簇](screening/kernel.md)给[同一高阶累积量的有限表](screening/mask.md)，统一分开相距固定正数的不动场，逼近指定磁响应 | X726–727、X737、X730 | 首根导数在有隙片取，尚非原格步长单位 |
+| X750 | [双热板](fixed/board.md)和[局部共形点场](copy/covariant.md)覆盖所有物理有限能态。[十方向 Ward](pairsector/conformal.md)及[跨场强图连续](copy/continuous.md)适用于整物理网 | X691–695、X712、X722、X728 | 逐不动场，跨场有限带按指定能量界识别 |
+| X751 | [内部群分解](pairsector/internal.md)、[荷底严格正融合](fixed/fusion.md)、[非负核实现](fixed/bright.md)与[保球测度](fixed/weight.md)支持[远端转移](pairball/exterior.md) | X750、X729、X722 | 未排除非磁荷 |
+| X752 | [两孔荷质量](pulse/weight.md)有 $c\,u^{2d_\chi}$ 下界和高能尾估计。[分离真角胞](operator/harmonic.md)给共同角谐波的对数衰减 | X721、X729、X692 | 后项保留胞间隙 |
+| X753 | [双标记的角模](oddgain/matrix.md)、[运动径向参数](oddgain/moving.md)及[固定径向参数](oddgain/legendre.md)给逐自旋正性与高频应力首项 | X731、X627–628 | 尚未给出所需的低自旋四点约束 |
+| X754 | [真实 Hellinger 余项](multiplication/hellinger.md)与[次指数盒权](multiplication/rare.md)把同阶逃逸限制在指数罕见记录。[独立块重抽](aperture/resample.md)和[强度平均](aperture/strength.md)给同阶收缩，[单位窗高秩](column/rank.md)可控 | X736、X740、X732 | 还须对坏路和块外条件作估计 |
+| X755 | [各阶光滑换表](rayleigh/jet.md)、[一次矩谱](sampling/moment.md)和[单格平移校准](sampling/axis.md)及[仪器导数](sampling/derivative.md)给新的提升条件。[Casimir 右端与维三的周期配对](weakform/gap.md)在字母间隙恒定 | X738–739、X733、X715 | 周期配对尚未消去单个能量三投影 |

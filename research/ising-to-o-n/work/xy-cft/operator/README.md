@@ -55,3 +55,4 @@
 | O49 | [倒时间熵与一阶尾](residue.md)。$sE[W_s\log^+ W_s]$ 有界时，O46 只需完整两端行和一阶一致可积 | O47–48。实时间核的纯虚极点使主要贡献成为有界的真实热步 |
 | O50 | [短板全纯逼近和时间切面的费用](contact.md)。有界真角权与正离相位的欧氏时间配对为 Gevrey 二阶。若斜面附近的表以 $L\log L$ 切面费用达到 $e^{-cL}$ 精度，则可唯一延拓 | O29、[真表分隔](../pulse/rigid.md)、[全正一臂](../aperture/kernel.md)、[面芽插入](../comparison/germ.md)、[全尺度曲率](../cofinal/bound.md)。未证所列斜面精度 |
 | O51 | [小孔的非磁热范数与同层相位](annular.md)。局部任意量子收缩的非磁热范数和任意远端的相位差均为 $O((r/s)^{4\gamma})$，$4\gamma>2$。两孔同时缩小再乘第二份，保留全部幂次 | [双切口](../density/hole.md)、[任意切口](../surplus/plate.md)、[两孔坐标](../armmotion/product.md)、[物理协变](../armmotion/boost.md)、[实时间空档](../equality/phase.md)。尚无相邻片联合的同率比较 |
+| O52 | [薄层刚性取向](harmonic.md)。给每胞全部相对角及远处真实角，中心共同角的谐波仍有逐阶对数负幂，严格低于二维覆盖时有距离幂。有限角度换律的对数矩只按有效尺度比的对数计 | [曲率分片](../../lee/series.md)、[标签相位](../../lee/phase/rayleigh.md)、[整数流 Hessian](../../continuity/cumulant.md)、[纯虚偏移](../../lee/screen.md)、[严格小接线](../smoothing/pin.md)。不允许读尽胞间隙 |

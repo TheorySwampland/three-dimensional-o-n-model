@@ -13,7 +13,7 @@ $$
 则有绝对收敛的等式
 $$
            \boxed{\quad
-     \frac{2}{3\pi}\mathcal I(A)=\sum_{\lambda,l\ \mathrm{偶自旋}}
+     \frac{2}{3\pi}\mathcal I(A)=\sum_{\lambda,\;l\in2\mathbb Z_{\ge0}}
                                       b_{\lambda,l}L_{\lambda,l} .
                \quad}                                              \tag{1}
 $$
@@ -101,7 +101,7 @@ $$
          P_{2j}(\sqrt v)=\frac{(-1)^j}{j!}v^{1/2}
                     \partial_v^j\{v^{j-1/2}(1-v)^j\}.
 $$
-右边是次数 $j$ 的多项式，在一处归一，按权 $v^{-1/2}$ 与所有低次多项式正交，即可检验这一式。因 $\phi(v)$ 在 $\sqrt v$ 上光滑，$k\ge1$ 时 $\phi^{(k)}(v)=O(v^{1/2-k})$，故分部 $j$ 次无边界项，得到
+右边是次数 $j$ 的多项式，在 $v=1$ 处归一，按权 $v^{-1/2}$ 与所有低次多项式正交，即可检验这一式。因 $\phi(v)$ 在 $\sqrt v$ 上光滑，$k\ge1$ 时 $\phi^{(k)}(v)=O(v^{1/2-k})$，故分部 $j$ 次无边界项，得到
 $$
             L_{\lambda,2j}
               =\frac1{2j!}\int_0^1 v^{j-1/2}(1-v)^j
