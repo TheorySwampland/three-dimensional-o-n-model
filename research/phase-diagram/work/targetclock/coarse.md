@@ -134,7 +134,7 @@ $$
            L^2\lesssim t^3 X_t,\qquad
            \sum_{l=1}^t l^2D_l^2\lesssim X_t .
 $$
-事实上按二进区间分组，$l^3D_l^2$ 由 $m\le l$ 的各二进层 $m^3 g_m$ 乘 $C(m/l)^{2k-3}$ 之和控制，首层用常数。$2k>3$ 可求和。每个 $m^3g_m$ 由此尺度的一范数薄壳二点和支付，取一范数在 $[m/2,m]$，用[普通核的轴比较](../../../ising-to-o-n/work/non-gaussianity/onset/pin.md#结论)中的一范数下界。首式也可直接取 $D_t$ 的最大项。
+事实上按二进区间分组，$l^3D_l^2$ 由 $m\le l$ 的各二进层 $m^3 g_m$ 乘 $C(m/l)^{2k-3}$ 之和控制，首层用常数。$2k>3$ 可求和。说明 $\sum_{m\le t} m^3g_m\lesssim X_t$，和取二进数。对 $m$ 层的轴向转移，将能量按 $1/(2d)<E\le1/d$ 分层，$1\lesssim d\le m$，余下的 $E\le1/(2m)$ 并入末层。按[整体谱锥](../erosion/cone.md#回到任意转移向量)配合相隔两盒的平均，每层质量至多 $C d^{-3}\sum_{\eta d\le |x|_\infty\le d}G_0(0,x)$。确实取边长 $\lfloor c_0 d\rfloor$ 的两盒沿时间错开三倍盒长，$\eta,c_0$ 依次取足够小的固定正数，横向相位由谱锥控制，有限小 $d$ 用常数。乘回 $e^{-c m/d}$ 后按 $m$ 求和，$\sum_{m\ge d}(m/d)^3e^{-c m/d}\lesssim1$，各壳重叠有界即得。高能部分直接指数可和。首式也可直接取 $D_t$ 的最大项。
 
 把 (1) 第一行的 $c$ 再缩半。任取 $|\epsilon_e|\le1$，令 $J_e(\lambda)=J_e\exp(\lambda\epsilon_e/J_e)$ 于 $F$。当 $|\lambda|\le \delta=c'/\sqrt{t^3 X_t}$ 时，仍在已证窗口内。记 $Z$ 为配分，则
 $$

@@ -1074,6 +1074,11 @@
 | H172 | [二荷纪录的整盒复窗](work/targetclock/plate.md)对 $3/2<\rho<2$ 保留所有固定阶分离中心的一、二荷各自上界 | H140，H164，H166，H171，原单元的六标签式与逐腿权 |
 | H173 | [分离磁角词的实际解耦](work/targetclock/independent.md)在整盒平方根尺度对微观号表保留全部初值，真键要求温度二阶差商有界，方向差无此要求 | H165，H172，原单元的同号合点 |
 | H174 | [角流与两磁点的全尺度平方和](work/centerstep/solenoid.md)在 $N\ge4$ 零磁化点带对数权，中心异常迫使两腿对归一电流解耦 | A1，H147，H148，H151，H158，H160–H162，原单元的角流偏移和反射预测 |
+| H175 | [给定一列的正权](work/pressure/probe.md)由二次谐波估计条件核的九次方，并给出任意辅助窗的同号对角下界 | [记录下的两轴比较](work/anisotropy/virtual.md)、[置换圈](work/center/cycle.md)，原单元的双角 Gram 式 |
+| H176 | [零场径向能量界](work/pressure/radius.md)在全部有限 $N\ge2$ 控制任意真键加权和方差，只付辅助磁窗方差的立方根 | A13，H175 的双角论证，原单元的全维径向分部和独立点对角界 |
+| H177 | [单轴偶多项式](work/pressure/ninth.md)在 $N\ge3$ 由有界直径读数的两次分部得体积归一方差至多 $C(v x^7 y)^{1/9}\log^4(2v)$ | H158，H175，[带噪分部](work/anisotropy/projection.md) |
+| H178 | [同温盒和的真键复窗](work/pressure/leverage.md)在所有零磁化点可取逆宽 $R^2 X_R^{1/6}\lesssim R^{7/3}$，键能协方差 $O(r^{-4/3})$ | B244，H152，H164，H172，H176，[高斯支配](work/anisotropy/even.md)，原单元的荷交换和低分量键比较 |
+| H179 | [任意实表的指数矩](work/pressure/weight.md)在零磁化点由 $\ell^{9/7}$ 范数控制，给所有定阶角词的真键对数梯度 $\ell^{9/2}$ 界 | H155，H172，H176，H178 |
 
 ## 尚未闭合的目标
 
