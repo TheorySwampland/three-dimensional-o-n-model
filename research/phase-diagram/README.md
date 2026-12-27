@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H755–H767 在任意有限分量数下给出[逐次读取整根自旋](work/manyaxis/successive.md)及[仅隐一轴时的整点输运](work/manyaxis/hamming.md)。H768–H769 对任意临界边界给出[更高的单色接线必要分位数](work/rim/budget.md)和[共享的跨环连续统](work/rim/family.md)，目前限于 XY。
+
 H744–H750 在有序点附近同时保留场路的步数、端点和[布朗占用极限](work/approach/wave.md)，并以[两枚局部二荷](work/approach/rotate.md)控制长度矩。对角线上的真实热导数可由[钉根恒等式](work/approach/cavity.md)或[等温局部作用](work/enhancement/tide.md)继续。
 
 **三、四分量沿固定被动键的活动方向已有完整阈值证明候选。** [H743](work/track/boundary.md) 对任意 $\gamma\ge\kappa>0,\ u\ge0$ 给出临界图 $A(\kappa,u)$。活动磁化率发散恰在 $\gamma\ge A$，严格大于 $A$ 时一定有序，$A>\kappa$ 时起点磁化为零。各向同性最近邻问题还须控制 $\kappa$ 随 $\gamma$ 一同移动的效应。
