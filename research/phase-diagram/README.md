@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**有序区的真实配对。** [单点访问](work/rigidity/visit.md)和[有标记的场路](work/rigidity/strand.md)经[四横窗](work/rigidity/quartet.md)与[二阶转动](work/rigidity/lens.md)给出[共用场路、同闭圈](work/rigidity/joint.md)的远距首项。对 $N\ge3$，刚度已能用这两种概率之比测量。
+
 **四分量的条件易轴有序。** 在无磁化发散点，先将一张平面减键任意小量，按无场无易轴真律抽另一张平面的长度。冻结这些长度后，任意小的单轴平方势就使[条件圆周的记录平均磁化为正](work/enhancement/order.md)。关键是[未切格面](work/bypass/block.md)和[两层费用](work/bypass/cost.md)给[固定邻域高点](work/enhancement/sign.md)，再用[逐次撤场](work/enhancement/iterate.md)。
 
 **退序所需的真实长连接。** 若刚度温导为负，原点处正星改权使[远处两盒的横轴绝对值与内部开边联合增大](work/rigidity/order.md)，而给定[两端记录](work/rigidity/port.md)后的跨原点长连接概率严格下降。这里只比较固定大小的端盒，尚未控制中段。
