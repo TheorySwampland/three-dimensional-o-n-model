@@ -200,6 +200,8 @@
 | B151 | B146、B150、[末图两胞](arrival/rectangle.md)、[真点平均](arrival/frontcost.md) | [按最高层抽取](rise/layer.md)对真首达以前的响应变差给无权估计。三四分量 $p=x=9/8$ 且本列同幂时只余 $R^{19/32+\epsilon}$ 步，末段的响应放大待排除 |
 | B152 | B115、B117、[报告监测](arrival/monitor.md) | [同面旧端](flux/slice.md)、[移动镜面](flux/advance.md)和[入盒换端](flux/relay.md)给三四分量实际终点的指定高度费用。最后一项仍要求已读路径的全局高度约束 |
 | B153 | [联合小亏损](slow/sample.md)、[条件角图](amplitude/tilt.md) | [成对磁窗](flux/duo.md)在普通图给许多条件交叉二点同时偏小的任意幂代价，允许每对相关趋一 |
+| B154 | [同窗变差](continuation/energy/window.md)、[五次合并](splice/five.md)、[半径导数](traceaxis/slope.md) | 三四分量在[沿桥读另两根磁腿](rise/variation.md)时用共同角点得到实际核总变差，不计两根探针的自配方差，起端可以任意弱 |
+| B155 | B154、[后验熵](traceaxis/charge.md)、[向内增长](twoplane/regular.md) | [末图磁核的逐对熵](rise/spatial.md)对原图普通桥及任意分离真点成立，费用 $1+(X_s/s^{9/8})^{8/5}$，不需 W |
 
 ## 桥、圈和磁链
 
@@ -480,6 +482,8 @@
 | C273 | C267、[半径导数](traceaxis/slope.md) | [独立拆段](axispair/heat.md)和[一刀两侧](axispair/seam.md)的真实配分比迫使跨时刻二荷大。[去余表分母](axispair/raw.md)与[近距两头](axispair/near.md)保留中段，尚缺独立二荷的控制 |
 | C274 | C267、C268 | [先积掉整段](rise/buffer.md)用两份带标记的真实桥比较。两刀以外的条件配分比除以 $d$ 必须发散，不用 $d$ 的正底。反过来在 $d$ 有正底时只须约束两头间带两腿的混合导数 |
 | C275 | C239、C273、C274、[磁行相对误差](overlap/relative.md) | [保留中段](rise/hold.md)在 $d$ 有正底时只付跨过整个中段的真空二荷及单个左端响应。普通桥另得报告后按格胞体积的小集界 |
+| C276 | C273、C274、[两腿导数](traceaxis/slope.md) | [在中间加一刀](rise/between.md)，只留跨间段的真空二荷及两份单臂一访。在 $d$ 有正底时三笔费用必须至少有一项不紧 |
+| C277 | B155、C205、[前缀缺口](spur/lock.md) | [普通二点位置表](rise/spatial.md)在 $X_s=O(s^{9/8})$ 时，原图普通桥的每个报告上可依报告选小体积的位置对。有效图任意弱主桥也有内盒变差界 |
 
 ## 极点尺度与双层压力
 
