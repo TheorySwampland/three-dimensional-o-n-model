@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+对所有有限分量，[全部坐标绝对值的对数方差](work/polarlog/axis.md)可用于[同强度正场的方向比较](work/polarlog/turn.md)，也有[撤场估计](work/polarlog/weight.md)。四分量若存在互补减键仍无序的开区间，[场幂](work/enhancement/flow.md)和[磁窗浓缩](work/enhancement/tail.md)给出附加限制。
+
 **三、四分量在原始平面表上，冻结后加任意弱易轴即有序**，见[研究稿 H314](work/original/order.md)。这去掉了 H275 所需的互补平面减键。抽表温度和条件普通键参数均为原来的 $\beta$。起点仍要求 $\beta\in\mathcal D_N$ 且 $m_*(\beta)=0$。这条结果没有将易轴换成各向同性温差。
 
 若四分量真实模型在互补平面减键后仍保持无序，[真平面升温](work/enhancement/real.md)给磁化极小上界。几乎处处还有[中性响应约束](work/enhancement/budget.md)和[固定原耦合的角二点上下矩](work/enhancement/lower.md)。这一假设尚未排除。
