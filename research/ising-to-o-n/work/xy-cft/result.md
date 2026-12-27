@@ -2085,3 +2085,4 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1062 | [复返弧的共同平均](analytic/current.md)。磁与首单态维数的一二阶项有联合积分等式，有限反射 Gram 表有严格的二阶积分限制 | X1048、X1054、X1061 | 整个水平避开二重因子及较高例外。尚未导出矛盾 |
 | X1063 | [局部伸缩的交换式](equator/dilation.md)、[正场的二次配对](equator/pair.md)和[球面真空系数](equator/coefficient.md)给待接入的正系数 $\pi^4/3$ | X1037、X1052、[正场壳](screening/wall.md) | 双迹配对的原格识别仍为条件，未证明真实速度平方在整条半轴上可积 |
 | X1064 | [前几档的积分与传递次序](closure/order.md)给出筛选真角稀有质量的两种条件 | X1033、[逐边得分](density/score.md)、[单片能量积分](density/integral.md) | 尚未得到活动时间控制 |
+| X1065 | [正源下的移动真孔](closure/walk.md)和[两枚错开的锥形半壳](closure/gate.md)给出非磁荷质量在参数对角处的任意预定幂零点 | X1033、[细缝场的环](clock/slender.md)、[横色开簇](smoothing/mass.md) | 各幂需各自选定锥角。异参数时仍有正下界，归一与余面律依赖参数对 |
