@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+[同一磁化上盖也覆盖三分量](work/loading/plane.md)，这时被动块是一根实轴，球内只需[补全符号的奇偶](work/loading/sign.md)。三、四分量都可在零场原始表上冻结后读圆周磁化。三分量冻结符号已有的幂下界用的是另一份投影。
+
 四分量 H306 温带内，H448–H450 把[同号点裂及最高次消失](work/enhancement/top.md)带到真实平稳表的有限历史常数部分。非高斯样本可由二荷对数包络的一个正增量识别。另有[多点同号团](work/enhancement/bundle.md)在条件角图上的[全部正矩](work/enhancement/tangle.md)。
 
 五分量起，四轴重采只须给定[互补圈的普通访问数](work/manyaxis/counts.md)便仍有反向格条件。这让[不带停留时间的单圈方差检验](work/manyaxis/discrete.md)和自由盒的访问数问题使用同一类记录。
