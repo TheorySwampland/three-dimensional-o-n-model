@@ -7,11 +7,13 @@
 
 ## 磁化率与有序
 
+H916 的[正定反例](work/coneprobe/polygon.md)已经排除 H856 中任意实表的全槽稳定性。四个正多边形组的低阶效应趋于[只留简单开路](work/coneprobe/empty.md)，高阶尾由一次固定截断消去。同点全部槽共享源、三个给定光锥方向及真正的球面三路不等式仍须单独判断。
+
 四分量的[钉绝对纵坐标](work/rim/pin.md)给出本点场导数的真实二阶响应界。[已走臂](work/approach/cleared.md)之外要压的是带宏观外腿的两项超额。圆周删路若只用[剥后次数](work/enhancement/pinwheel.md)，即使在有界度的真边例子上也会有指数损失。另有[球面热时间的升维匹配](work/manyaxis/heatslot.md)和[双副本的奇重链](work/manyaxis/oddbridge.md)。
 
-[十点图](work/coneprobe/mesh.md)给出放开正半定后的形式轴反例。删去一个位置还剩一圈就可能出现反号。实际槽协方差和球面图的三路比较都仍未定。
+[十点图](work/coneprobe/mesh.md)给出放开正半定后的形式轴反例。删去一个位置还剩一圈就可能出现反号。正定版本另见 H916。
 
-两根强空轴的开路步数已有[无体积项二阶矩](work/approach/extent.md)，代价比目标多 $S^\epsilon$，纯圆周可用[先删端臂](work/approach/remainder.md)。[形式轴稳定性](work/coneprobe/branch.md)对删一处可断开所有圈的二分块成立，仍需处理一般槽图。[零场圆周偶矩条件](work/turn/ladder.md)的部分情形见 H900–H904。
+两根强空轴的开路步数已有[无体积项二阶矩](work/approach/extent.md)，代价比目标多 $S^\epsilon$，纯圆周可用[先删端臂](work/approach/remainder.md)。[形式轴稳定性](work/coneprobe/branch.md)对删一处可断开所有圈的二分块成立，一般槽图的反例见 H916。[零场圆周偶矩条件](work/turn/ladder.md)的部分情形见 H900–H904。
 
 **三、四分量实际格点，齐次场方向**的[真边与单点二荷响应](work/turn/bond.md)已经得到无损双向比较，四分量在各向同性线成立。做法是[遇到近场时标出一枚腿](work/turn/tag.md)，再在两块分别查高次数。不需要 H886 的一般图条件。温度导数仍取绝对值。
 
