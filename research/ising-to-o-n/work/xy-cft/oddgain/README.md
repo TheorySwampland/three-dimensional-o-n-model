@@ -57,3 +57,8 @@
 | O51 | [带噪线性观测](coding.md)给相位的条件均值上界 $C e^{-c/\eta}+C\eta\log\det(I+\Sigma)$，维数任意。更一般地，平方误差小于 $a/\eta$ 的候选信号数须超过 $e^{a/\eta}$ 才能可靠检验相位 | O50。$\Sigma$ 是单位独立白噪声加入前的磁信号协方差 |
 | O52 | [任意排列的双热板高矩](array.md)把 O50 的窄带抵消推到完整物理两端。能量不超过 $c\eta^{-2}$ 的双侧压缩指数小，二维等距放置可到 $c\eta^{-3}$ | O49–50、[原格整板](../stress/sandwich.md)、[物理首层](../screening/low.md) |
 | O53 | [保持一色的荷子群](onecolor.md)是给定该色及外圈后两次局部编号的全部可能差，独立于所选内部方向。其零化群正是局部实施相位只须单色加外环的一组全局对称 | [控制圈投影](../armmotion/product.md)、[共同编号](../hitting/label.md)、[磁迹的局部生成](../clock/atomic.md)。尚未判定子群 |
+| O54 | [物理时零环算子](annulus.md)把任意有界环内插入保范数上界地送到完整径向空间，与真实磁迹点场一致 | [盘模图](../copy/ope.md)、O46、[物理球壳](../copy/fusion.md) |
+| O55 | [每个局部保正制备都检出本荷底态](faithful.md)。平面磁点作用于带荷正底态，张成整荷或自逆荷的反演偶部。O53 的局部保色投影在每个容许荷上因此都给出底层 | O54、[类时平面生成](../operator/timelike.md)、[盘模与底层](../fixed/fusion.md) |
+| O56 | [任意局部轴及原格振幅](axes.md)给 $\Lambda^\perp$ 实施相位的读法。任意有限批互离内片各读一根预定轴，或在一道固定外环之外只读三维全图的一种振幅 | O53、[条件符号](../../embedding/gram.md)、[小接线的退火比较](../entropy/tube.md) |
+| O57 | [单色角环挑出的两孔荷支撑](hellinger.md)把固定荷的条件积概率下界从 $c u^{2d}$ 提至 $c u^{2d-\alpha}$，未通过该检验的部分上界为 $C u^{d+\beta}$，其中 $\alpha,\beta>0$ | O54–55、[三种环均值](../clock/palm.md)、[荷概率上下界](../pulse/weight.md)。逐场逐荷 |
+| O58 | [固定一色的荷子群吸收全部内部反射差](reflection.md)。任意 $V\in\Lambda^\perp$ 由整面一色和任意第三小片的另一色可读，故对 $O(2)$ 不变，$\Gamma/\Lambda$ 上的内部作用平凡 | O53、[两孔等价参考](../clock/fence.md)、[冻结振幅的符号接线](../entropy/tube.md) |

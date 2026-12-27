@@ -1786,3 +1786,17 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X913 | [稀疏强表的正负阶密度](aperture/sparse.md)、[双端带标记](aperture/marked.md)和[局部预测](aperture/posterior.md)给出[大阶尾](aperture/intense.md) | X891–893、X772 | 两项实测稀释精度。预测上盖不按总观测体积计费 |
 | X914 | [近轴符号转移](column/flip.md)与[条件横色的重叠](column/stable.md)。[全给真纵色](column/posterior.md)时横色负阶密度无强度门槛 | X893、X892、[横轴实稳定](pressure/longitudinal.md) | 部分纵色时须先在给定真纵色的律下平方，不能换成平方均值 |
 | X915 | [横向重叠按块求和](aperture/bands.md)、[算子与平方和两范数的折扣](column/trade.md)及[纵向输出后的径向增益](aperture/radialcost.md) | X913–914 | 逐输出可自适应控制，固定增益需排除坏输出 |
+
+## 临界荷的调和入口与微小整轨的真实谱坐标
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X916 | [真实物理环算子](oddgain/annulus.md)和[局部保正制备的底态系数](oddgain/faithful.md)将平面磁词的张成推广到带荷正底态 | X894、X870、X837 | 共形不动场。自逆荷保留反演偶部 |
+| X917 | [任意局部单轴](oddgain/axes.md)、[三种环均值](clock/palm.md)与[两孔概率下盖](oddgain/hellinger.md)区分单色角记录下的物理荷。[作用方向](clock/sense.md)及[内部反射差](oddgain/reflection.md) | X916、X895 | 一色保持子群吸收内部反射差，尚未排除非磁荷 |
+| X918 | [远壁端值](fixed/terminal.md)和[截断倒数](fixed/profile.md)配[平行面后验](pulse/posterior.md)，[无限占据](pairball/lifetime.md)给出非负热调和余量 | X849–850、X800 | 非平凡三次底荷的临界档。末端概率衰减尚未排除无限占据 |
+| X919 | [子球入口](pairball/affine.md)、[磁场序上盖](fixed/dominate.md)、[远环判别](pulse/separate.md)及[调和角权上的磁窗](fixed/ring.md)，给[大球逃逸](pairball/vanish.md)和[后方磁矩](pairball/rear.md) | X918、X812、X697 | 调和余量与正底的配对有限非零时，归一入口密度在大球上依真概率趋零 |
+| X920 | [入口链超幂增长](pairball/growth.md)、[固定重尾测试](fixed/heavy.md)、[真实无限占据的链](pairball/chain.md)限制调和候选 | X919、X918 | 需各自所列配对可归一，未排除稀有事件的全部贡献 |
+| X921 | [保球不变量](pulse/orbit.md)的[增长](fixed/orbit.md)和[标量 Casimir](pulse/casimir.md)给[低频谱障碍](fixed/frequency.md)及[整段尺度读数](fixed/clock.md) | X919–920 | 标量压缩，仍需一阶谱或保正性检验 |
+| X922 | [自由壁到球态](copy/relay.md)与[固定低带消元](copy/filter.md)给[各层余项导数](copy/marked.md)及**[实际低能谱坐标](copy/renew.md)**，[固定带交织资料](copy/ladder.md)端差为 $O(h)$ | X899、X880、X730、X860 | 只假定基点物理空间等于磁空间。微小整轨允许根分裂和变化的磁维数，端差用有限长度 |
+| X923 | [真实迹的递推](copy/memory.md)及**[有限维速度方程](copy/center.md)** 给 $v'=-D_*v+O(A)$ 和 $D_*'=-4\pi\mathcal C(v)+o(\sqrt A)$，$\|v\|\sim\sqrt A$ | X922、X730 | 基点物理空间等于磁空间。$D_*$ 在不动端为三次标量簇减三 |
+| X924 | [一维根的端点公式](copy/scalar.md)和[晚期访问的次序](copy/exit.md)使秩一非零自三点处同次访问的极限至多含两个不动场 | X923、X718、X655 | 仍须基点磁空间完整和局部不动集完全不连通。自三点零处只得弱次序 |
