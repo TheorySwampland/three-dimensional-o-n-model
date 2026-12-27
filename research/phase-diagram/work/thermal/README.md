@@ -6,6 +6,8 @@
 
 [零场纵向交矩](../thresholdshell/cusp.md)的首项把三向能量的远点相关化为刚度温导。[有序桥的全格绝对和](../thresholdshell/absolute.md)允许保留任意选出的部分键。
 
+[两份任意动量的能量](../thresholdshell/twin.md)给出[有序内部能量的六次幂衰减](../thresholdshell/specific.md)。[三向和的镜面下界](../thresholdshell/lower.md)在刚度非驻点达到相同的对数衰减指数。
+
 ## 实际增键
 
 对 $N=3,4,6$，有两种方法把磁腿放在热列的正交补上。

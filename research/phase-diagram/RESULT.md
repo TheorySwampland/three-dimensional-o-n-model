@@ -1136,6 +1136,7 @@
 | H234 | [零场单键对纵向自旋的远距首项](work/thresholdshell/cusp.md)。三向相加后的负四次幂系数给刚度温导，有序退去需要远端负相关 | H227，H230，H231，H233，原单元的[刚度边缘](../ising-to-o-n/work/uniform-phase-diagram/ordering/stiffness.md) |
 | H235 | [两条实际能量各带动量](work/thresholdshell/twin.md)。两动量可高且相消，任意正阶慢变场导数及均值方向微分均给负二次上幂 | H226，H229，H230，A7 |
 | H236 | [有序区单键能量相关的六次幂上界](work/thresholdshell/specific.md)，允许任给小幂损失，正场至零场一致，全频率谱有场强一次展开 | H229–H231，H235，A7 的[能量谱](work/thermal/kernel.md) |
+| H237 | [零场格轴能量相关的下界](work/thresholdshell/lower.md)，三向和的六次幂系数下极限控制刚度对数温导的平方，非驻点的对数衰减指数为六 | H216，H217，H227，H230，H231，H234，H236 |
 
 ## 尚未闭合的目标
 
