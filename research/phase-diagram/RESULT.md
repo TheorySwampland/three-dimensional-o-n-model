@@ -1445,6 +1445,14 @@
 | H543 | [真实活动平面和原温右邻的双重指数上界](work/upgrade/double.md)，固定温差仍未知 | H454，H520，H542 |
 | H544 | [双层内部换回边界带荷的真实流](work/upgrade/boundary.md)，四分量只付单层费用 | H518，原单元的[局部换位](../ising-to-o-n/work/embedding/energy.md) |
 | H545 | [有界面荷密度下局部过高次数的大偏差判据](work/upgrade/cell.md)，足以处理四分量固定温差，概率条件未证 | H493，H518，H539，H544 |
+| H546 | [固定内偏差要求每个内切口的大配分比](work/boundarylift/hole.md)，在 XY 磁化率起点对数至少为 $(\log r)^{5/2}$ 阶 | H211，H214，原单元的[全尺度曲率](../ising-to-o-n/work/xy-cft/operator/uniform.md) |
+| H547 | [停时后集中外次数表的约束](work/boundarylift/port.md)，允许少量定位点 | H546，[停时外多项式](work/radial/port.md)、[两列条件律](work/interface/posterior.md) |
+| H548 | [只付所有可能外次数表的数目](work/boundarylift/support.md)，不限制停时区域直径及总出容量 | H547，[容量记录](work/radial/tilt.md) |
+| H549 | [双流之并的任意有限预删点](work/boundarylift/cut.md)，以首份硬钉双角比较处理多点 | [一点例外](work/interface/dual.md)、原单元的[双角比较](../ising-to-o-n/work/ising-ii/annulus/twist.md) |
+| H550 | [预删点按点对磁关联总和付费](work/boundarylift/sparse.md)，允许无穷稀疏集 | H546，H549，原单元的[串联与分片](../ising-to-o-n/work/lee/series.md) |
+| H551 | [任意分量非唯一时的同向钉扎响应](work/boundarylift/pin.md)，在每个足够大环中检验 | H211，H525 的问题背景 |
+| H552 | [XY 单张外壁和连续的同向钉扎](work/boundarylift/onewall.md)，内侧只在原图和删盒图中选取 | H546，H551，原单元的[带背景的移动](../ising-to-o-n/work/xy-cft/risk/background.md) |
+| H553 | [非参考纯态的全部方向实际开路](work/boundarylift/ray.md)，XY 磁化率临界点在多项式尺度环内要求至少 $(\log r)^{3/2}$ 阶顶点不交路 | F8，F12，H211，H214，原单元的[两重余量](../ising-to-o-n/work/xy-cft/density/clean.md) |
 
 ## 尚未闭合的目标
 
@@ -1452,5 +1460,5 @@
 | --- | --- | --- |
 | $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51，H82–H89，H139，H222–H225，H243–H249，H256–H258，H263–H275，H290–H330，H335–H339，H347–H350，H353–H375，H382–H394，H403–H412，H414，H421–H433，H442–H512，H516–H520，H527–H545。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
 | 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H139，H216，H217，H226–H242，H250，H251，H254，H255，H276–H280，H340–H346，H376，H377，H380，H381，H395–H402，H434–H438，H513–H515 | 一般 $N$ 的共线短长键检验 H238、单侧预测 H242 或条件符号簇 H251 需控制相应温度积分，或直接比较真实记录。XY 已有 |
-| 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215，H218–H221，H259–H261，H283–H289，H521–H526 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
+| 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215，H218–H221，H259–H261，H283–H289，H521–H526，H546–H553 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G118，H262，H281，H282，H331–H334，H351，H352，H378，H379，H413，H415–H420，H439–H441 | 排除无色配对记录过多的似然信息，或提高放大偏移允许范围或增强平面合并的收益 |
