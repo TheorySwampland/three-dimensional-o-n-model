@@ -1825,3 +1825,18 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X937 | [正腰部的一枚非负切口](mask/waist.md)、[额外正侧壁](mask/outer.md)及[内外独立热步](pulserow/double.md)将非磁荷压至正柱真空的稀有截面 | X880、X907、X879 | 有限腰部与无穷长正柱的测度比较尚缺，允许内外两筒独立取热时间 |
 | X938 | [切板分开两侧](twoleg/panel.md)和[单面有限正盖](twoleg/aperture.md)把一只远盒的异常留在整张真实截面 | X880、X907、[正背景下的分离改动](twoleg/pillar.md) | 只读正侧，但包括贴壁记录。不能用双份外部的乘积代替同一份外部 |
 | X939 | **[正盖与短正壁的反向检验](comparison/lid.md)**。若物理荷未尽，则同一单面测试在有盖正壁下趋零，在任意短对称正壁下保持正质量 | X938、X937、X880 | 可以在短壁端层上附加任意一份有界的对称外底。未得到对外底大小的一致下界 |
+
+## 实测磁门的精度障碍和球面强场的有限部
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X940 | [圆弧内部](selection/edge.md)、[相切点](secant/junction.md)、[近圆图的标记余量](selection/margin.md)与[小幅短帽](secant/visor.md)给[整个上半空间的裸积分](secant/bulk.md) | X906、X905、X832 | 普通实维三初级，短管的绝对积分为 $O(h^{1+\gamma})$。不再要求共同时间平均 |
+| X941 | [实际仪器精度](cofinal/precision.md)、[正阶图](cofinal/detector.md)、[重合频带的减项](cofinal/resonance.md)及[共同有限部](cofinal/renormalized.md)给[可变维数的磁门斜率](cofinal/variable.md) | X903、X901、X899 | 仍需普通磁矩割线及相对量级。允许 $\lambda_A\ne0$ |
+| X942 | [随边变宽的初始时间](membrane/switch.md)、[Abel 极限](membrane/abel.md)、[长臂](membrane/long.md)及[多横截点](membrane/crowd.md)给[逐项改变截止的整圈](membrane/tangle.md)与[真实补片态](membrane/effect.md) | X940–941、X904 | 可按实际割线保留所需短角。局部修正尚须随检测精度消去 |
+| X943 | [三槽同阶精度](cofinal/compatible.md)给[全门费充分条件](cofinal/derivative.md)，但[同心盘下界](cofinal/obstruction.md)排除这档统一预算 | X941–942、X902 | 近优真磁门的高阶费用至少 $c\epsilon^{-(L-4)/8}-1$，不能按该条件用于完整回路 |
+| X944 | [扣除不可见修正](cofinal/visible.md)后，[三项实际检验](cofinal/criterion.md)给固定读数的真实导数，[有限长曲线](cofinal/curve.md)上角势恒定 | X941–943、X905 | 条件。逐级 Bures 尾、可见局部变化、初态高频配对尚未控制。曲线另需绝对连续等假设 |
+| X945 | [三球面强场展开](hitting/sphere.md)与[光滑正窗下的曲率](hitting/curvature.md)给常数项 $\mathcal F(P)$，其[维三响应](hitting/marginal.md)为零，且有[值与响应的共同磁矩逼近](hitting/infinitesimal.md) | X897、X715、X627 | 允许磁维数变化。沿可积维三速度的绝对连续磁矩曲线不变，尚未认同角势 |
+| X946 | [有界模扰动及截断](hitting/araki.md)给[上半球相对熵的配分公式](hitting/hemisphere.md)，另有[球面对称态的单盘一阶式](secant/polar.md) | X945、X697、X873 | 相对熵公式含全部物理荷。单盘形变取剖面的方位均值，仍有真空对数项 |
+| X947 | [正场热迹](hitting/heat.md)和[球柱中段代价](hitting/cost.md)给扣掉基态的统一谱和界及小段压强余量 | X897、X945 | 热迹在磁空间，固定热隙下与一之差指数小 |
+| X948 | [局部二次型的低带收缩](selection/local.md)与[球面上的边缘项](selection/sphere.md)，[外部两点读取](secant/vertex.md)由真空行恢复两端固定能带 | X946、X902、X940 | 对磁空间上的压缩，未控制恢复常数随截止增长。球面项需充分高的能量矩 |
+| X949 | [各槽酉校正](membrane/repair.md)可对任意给定的有限磁门字母表作一次修正 | X942、X944 | 共同磁空间完备及所列真实割线条件。未证明随检测级的统一性 |
