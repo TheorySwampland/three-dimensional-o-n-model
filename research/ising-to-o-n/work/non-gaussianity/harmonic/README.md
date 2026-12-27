@@ -98,3 +98,11 @@
 | [三臂末行](nativerow.md)、[一枚二荷](nativemark.md) | 一次增量、小集幂、[实平移](../duplicate/translate.md)、[两号报告](../forecast/screen.md) | 三个普通端按 $e_x,e_x,\ell_x$ 对称化，$\ell_x$ 在分离处一次强紧。另一处为真二荷时至多多一项非负修正 |
 | [多行线性回拉](linearpull.md)、[三色标记式](nativelist.md) | 一枚二荷、[反号回拉](../blocktilt/invert.md)、[多色真子表](../fock/palette.md) | 可同时取任意多枚分离真一、二荷，每枚二荷各至多一项修正 |
 | [指定一条真实臂的终点壳](nativeend.md) | 三色标记式、小集幂、[两次终点壳](../duplicate/thirdshell.md) | 全部上述修正为零。当前图上保留一条 $\ell_x$，未假定它等于 $e_x$ |
+
+## 两枚真三荷
+
+| 结果 | 直接输入 | 推论 |
+|---|---|---|
+| [整列三荷对二荷](nativegrid.md)、[双三荷的磁矩](nativeboth.md) | 一臂终点壳、多行线性回拉、[实稳定磁阶](../forecast/weight.md) | 三四分量有效图，两端各自的余行之外只多一根互配。若余行趋同于普通行，则这根互配至少为普通核 |
+| [同侧的全色式](nativeside.md)、[异色三荷的反射矩阵](nativemirror.md) | [单三荷投影](../axispair/projection.md)、[真实混色上界](../axispair/exterior.md)、[反号线性回拉](../blocktilt/invert.md) | 全部分量原图在三臂同形纪录上，反射 Cauchy 消去横向磁源二次项 |
+| [原图的分离式与常数](nativejoin.md) | 异色三荷的反射矩阵、[解析平移](../axispair/wedge.md)、[五条真路径](../axispair/join.md) | 加[共用内档](../rise/range.md)后，$a=1/\sqrt6$，定标真实三荷二点等于 $G^3$。由[分离词](../axispair/fullword.md)可取任意多枚真三荷。未要求未定标的三荷二点与磁二点三次幂同阶 |
