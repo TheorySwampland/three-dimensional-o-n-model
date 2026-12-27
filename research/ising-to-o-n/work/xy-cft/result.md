@@ -1671,3 +1671,16 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X848 | [有隙删键的物理制备](twoleg/outside.md)在空间镜正时无需反向矩。[两个正交镜面](twoleg/corner.md)允许半侧与另一段镜面合读 | X781、X693、X757、[楔反射](cofinal/mirror.md) | 两个方向仍需余量，未到一般两整层 |
 | X849 | [临界振幅的长方体饱和](pulse/shape.md)及[反向壁读数](pairball/reverse.md) | X800、X827、X799 | 固定长方体形状。尚缺有正质量的同档事件 |
 | X850 | [缺量的热过度性](pairball/excess.md)及[同一档的时间区间](fixed/interval.md)给升到截幅等式所需的条件 | X849、X827 | 还需排除不伴随小盒标记的退出等情形 |
+
+## 单盒换元和有孔表的初始补全检验
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X851 | [确定子格的低次正更新](guard/ladder.md)保留逐档补读，真实读位数 $O(b^{2h})$ 和总次数 $O(b^h)$ 同时达到 | X816、X706、X671 | 逐基点 $h=\Delta$。补读对数势无此次数保证 |
+| X852 | [再抽真样本](interior/ghost.md)、[大值截断](interior/cap.md)和[向祖先传递](interior/transfer.md)把二阶大盒非逃逸约为一只固定检测盒 | X818、X670、X772 | 仍需在任意三份外角下对同一局部读数作一次条件概率换元，使坏标记概率充分小 |
+| X853 | [低能测试](column/low.md)、[反向热流](multiplication/backward.md)及[少量双色补测](multiplication/auxiliary.md)有同阶估计 | X819、X818、X771 | 实际单色核或局部条件稀有。两侧不同后验仍须转移 |
+| X854 | [径向双路的交叉访问](column/touch.md)与[伸展指数障碍](column/crowd.md) | X819、X361–368 | 非负费用至少 $\exp(c\Gamma_L^2/L^3)$，无场原交叠项也可过大，需另取有号结构 |
+| X855 | [宏格路径计数](sampling/macro.md)允许 $O(\log N)$ 次换表后 $O(\log^3N)$ 个空缺。用[六份同域表的一次交错补全](weakform/six.md)也足以消漂移 | X824、X738 | 一般换表需几何和分隔相配。六份条件平均的次指数逆仍待求 |
+| X856 | [连续补孔的升降式](relative/refill.md)与[少数候选的条件投影](relative/gram.md) | X824、X855、[星形消孔](sampling/erase.md) | 未取得任意已读表下的逆界和例外概率 |
+| X857 | [四区管口](screening/pipe.md)、[私有补位](modulus/proxy.md)及[逐块路径的几何限制](screening/prism.md) | X824、X770 | 不论改读次序，总有一个候选项不能用完整实测环分隔。尚有密度与相消的可能 |
+| X858 | [局部能量乘子](pruning/capenergy.md)与[单磁腿的对数平移](weakform/logleg.md) | X822–823、X784 | 前者还留远区与常数项。后者只给带交换项的零式 |
