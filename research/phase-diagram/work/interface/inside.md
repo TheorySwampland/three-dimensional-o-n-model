@@ -1,6 +1,6 @@
-# 只给贯穿整个内带的簇标号及两侧损失的不对称
+# 只给贯穿整个内带的簇标号及两侧损失之和
 
-**研究推导，待复核。** 取[任意分量数的异常环带](neutral.md#环带和穿出簇号的全分量版本)，$m_*=0$，固定 $M$，按同一平面外投影 $u$ 的条件 XY 图计算。下面不再读从中截层穿到一侧的簇号，只读真正贯穿整个 $U$ 的簇号。真实样本在全格自由角图中的两色损失，在线性主项上完全来自内侧。即使把外侧换成自由环带，内侧损失也保留。相反只保留外侧而删掉内侧后，两色损失已很小。
+**研究推导，待复核。** 取[任意分量数的异常环带](neutral.md#环带和穿出簇号的全分量版本)，$m_*=0$，固定 $M$，按同一平面外投影 $u$ 的条件 XY 图计算。下面不再读从中截层穿到一侧的簇号，只读真正贯穿整个 $U$ 的簇号。修订后的式 (4) 给出两侧之和及内侧的单独下界。截去外侧会改变内盒的参考边缘，原先把外侧损失单独列作低阶的断言撤回。要选出内侧有大损失的带，另用[自由参考下确界](../centerstep/infimum.md#连通集的同类修补)。
 
 ## 取带和标号
 
@@ -29,10 +29,10 @@ $\rho$ 仍是 $P$ 上自由角图，$\lambda$ 为全格自由角图。省略角�
 给定 $T$，所有未读号的簇只可能接到 $U$ 的一侧，或两侧都不到。开边和闭边留下的内部权与相容符号赋值无关，故内区 $A_{l-1}$ 的自旋条件律与外围角表无关。在本段的角图中自旋只指角分量。这项共同条件律适用于 $\eta$ 和 $\lambda$，也适用于只截断远外侧的自由角图 $\lambda^{\rm in}$。后者从全格图删去 $P$ 的外缘接向更外部的边，保留全部内区。因而
 $$
       d_-\le D(\eta_T\Vert\lambda_T),\quad
-      d_-\le D(\eta_T\Vert\lambda^{\rm in}_T),\quad
+      d_-^{\rm in}\le D(\eta_T\Vert\lambda^{\rm in}_T),\quad
       D(\eta_T\Vert\lambda_T)\le d_+ .                            \tag{3}
 $$
-前两式由相同的内区恢复通道，末式由在 $A_h$ 内施加同一开闭通道。这里不要求 $T$ 可恢复 $U$ 中截层的完整自旋。
+这里 $d_-^{\rm in}=D(\eta_{A_{l-1}}\Vert\lambda^{\rm in}_{A_{l-1}})$，条件角律照旧平均。前两式由相同的内区恢复通道，分别对各自的参考使用。末式由在 $A_h$ 内施加同一开闭通道。这里不要求 $T$ 可恢复 $U$ 中截层的完整自旋。
 
 ## 两侧配分
 
@@ -57,8 +57,9 @@ $$
 有
 $$
   \boxed{\begin{aligned}
-     \mathbb E_\eta\ell_F &= d_-+O(d/M)+o_M(n),\\
-     \mathbb E_\eta[\ell_G+\ell_{G_0}+\ell_{F_0}
+     \mathbb E_\eta(\ell_F+\ell_G)&= d_-+O(d/M)+o_M(n),\\
+     \mathbb E_\eta\ell_F&\ge d_-^{\rm in}-C d/M-o_M(n),\\
+     \mathbb E_\eta[\ell_{G_0}+\ell_{F_0}
                          +a_F+b_F+a_G+b_G]&\le C d/M+o_M(n).
   \end{aligned}}                                                     \tag{4}
 $$
@@ -75,15 +76,14 @@ $$
 $$
             \mathbb E_\eta(L_{F_0}+L_{G_0})\le27d/M+o_M(n).
 $$
-这和单色差已处理 (4) 第二行除 $\ell_G$ 外的全部项。再由 (3)，
+这和单色差已处理 (4) 末行。再由 (3)，
 $$
   \begin{aligned}
-    \mathbb E_\eta r_{\rho,\lambda^{\rm in}}&\ge d_--9d/M,\\
-    \mathbb E_\eta r_{\lambda^{\rm in},\lambda}&\le d_+-d_-,\\
-    \mathbb E_\eta r_{\rho,\lambda}&\le d_+ .
+    \mathbb E_\eta r_{\rho,\lambda^{\rm in}}&\ge d_-^{\rm in}-9d/M,\\
+    d_--9d/M\le\mathbb E_\eta r_{\rho,\lambda}&\le d_+ .
   \end{aligned}
 $$
-代入两条交比式，用 (1) 和 $\ell_G\ge0$，即得 (4)。
+两条交比式相加，再用 (1) 给出总和式。第一条单独使用给出内侧下界。
 
 ## 固定内区异常的额外限制
 

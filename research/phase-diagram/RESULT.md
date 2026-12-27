@@ -1110,12 +1110,19 @@
 | H208 | [三维最近邻 XY 阈值重合](work/scalar/threshold.md)研究证明候选，未假设全格距极限。仍待独立复核 | A1，H194，H198，H199，H203，H204，H205，H206，H207 |
 | H209 | [不需全格距假设的真键幂](work/scalar/power.md)，XY 在 $\beta_\chi$ 的所有半径有统一相对上下幂，每份不动聚点有首标量定标 | H191–H193，H199，H202–H208 的尺度列反证 |
 | H210 | [所有固定中性读数](work/scalar/local.md)的同一主方向，余项小一个严格幂，每个非零中性余弦系数严格正 | D72，H192，H193，H203，H204，H209 |
+| H211 | [几何分层](work/centerstep/geometric.md)将 XY 异常所需相对熵提高到 $(\log R)^{5/2}$，冻结接线分位数至少 $(\log R)^{5/6}$ | H200，H201，[自由权和](../ising-to-o-n/work/xy-cft/smoothing/weight.md) |
+| H212 | [接触场的单对数损失](work/centerstep/disc.md)，两组反号源及横场同时变动，允许按样本选定 | [离散点半平面](work/interface/terminal.md)，[复参数](work/interface/mobius.md) |
+| H213 | [选定对数半径的环带](work/centerstep/selection.md)只需 $(\log R)^{-a}$ 阶反向矩，$a<3/2$。两侧接触场的共同下界 | H200，H211，H212，[异簇计数](work/interface/crossing.md) |
+| H214 | [对自由参考取下确界](work/centerstep/infimum.md)，可单取内侧。[两侧损失](work/interface/inside.md)修订为总和及单侧下界，连通集[选带](work/interface/surface-power.md)及[变场](work/interface/resilient.md)据此换尺度 | H211，H213，[单轴偏差](work/interface/sample.md)，[穿出簇号](work/interface/neutral.md) |
+| H215 | [逐号的贯穿](work/centerstep/arm.md)，XY 异常纯态每轴每号至少 $(\log R)^{3/2}$ 条不交开路。反向分量和为 $o((\log R)^{5/2})$ 的任意边界可排除 | H211，H214，[事后删边](work/interface/arms.md) |
+| H216 | [有序桥的中段热响应](work/thresholdshell/interior.md)，任意有限分量，扣两端并逐壳删去若干最大项，退序仍迫使正漂移积分发散 | A7，H151，[横向终点](work/thermal/endpoint.md)，[混合导数](work/thermal/mixed.md) |
+| H217 | [宏观分离的单键分量](work/thresholdshell/axes.md)，场轴及桥轴给相反的 $R^{-1}$ 主项，总和至多 $O_\epsilon(R^{-5/2+\epsilon})$ | H216，[有序旋转](../ising-to-o-n/work/uniform-phase-diagram/ordered/rotation.md)，[局部系数](work/thermal/reading.md) |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
 | $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
-| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
-| 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
+| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H216，H217 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
+| 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G118 | 提高放大偏移允许范围或增强平面合并的收益 |

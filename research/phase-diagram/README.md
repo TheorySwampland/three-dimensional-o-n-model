@@ -9,7 +9,11 @@
 
 **XY 排除开温带的推导。** [峰值插入](work/scalar/peak.md)在[同一条极限轨道](work/scalar/orbit.md)内端显出首标量，在外端的归一化作用却为零。[消去主方向](work/scalar/line.md)和[当地有限矩界](work/scalar/remote.md)使双副本正性给出[行列式等式](work/scalar/determinant.md)。以[内端向量系数](work/scalar/vector.md)沿一枚磁腿微分该式，得到[矛盾](work/scalar/threshold.md)。没有要求 W。此链依赖原单元的共形不动场、同温度的延续以及新的格点推导，均须复核。
 
-**假想 XY 开温带。** [同温度延续](work/thresholdshell/inherit.md)及[真空流温导](work/thresholdshell/circulation.md)给[跨温度的磁四点约束](work/thresholdshell/witness.md)。几乎每个温度必须同时有[三次以下全部预测幂](work/scalar/almost.md)和携带[全尺度中性插入](work/scalar/peak.md)的非固定聚点。任意边界另看[单色接线高分位数](work/centerstep/quantile.md)与[内外真实密度](work/centerstep/annulus.md)。
+**假想 XY 开温带。** [同温度延续](work/thresholdshell/inherit.md)及[真空流温导](work/thresholdshell/circulation.md)给[跨温度的磁四点约束](work/thresholdshell/witness.md)。几乎每个温度必须同时有[三次以下全部预测幂](work/scalar/almost.md)和携带[全尺度中性插入](work/scalar/peak.md)的非固定聚点。
+
+**XY 任意临界边界。** [内外密度](work/centerstep/annulus.md)和[几何分层](work/centerstep/geometric.md)使异常所需的单色接线分位数至少达到 $(\log R)^{5/6}$。[反向矩判据](work/centerstep/selection.md)允许阶数随半径下降。[异常纯态](work/centerstep/arm.md)在每个方向的正负号都必须有多条不交贯穿。旧版单侧熵的参考变动见[修正](work/centerstep/infimum.md)。
+
+**有序分支。** [横向桥按壳删去最大项](work/thresholdshell/interior.md)后仍可检测刚度退去。[各轴真键](work/thresholdshell/axes.md)的场轴与桥轴在主阶抵消，尚缺总和正部的可积界。
 
 **XY 最近邻热响应。** [整球记录](work/scalar/history.md)与[首标量定号](work/scalar/unit.md)连接原格和共形谱。[全尺度真键幂](work/scalar/power.md)已把[固定一次窗宽](work/scalar/plant.md)的结论推广到每份不动聚点，不用 W。所有固定局部内部单态都有[统一的主方向及严格幂余项](work/scalar/local.md)，每张非零中性余弦表在该方向上的系数严格正。
 

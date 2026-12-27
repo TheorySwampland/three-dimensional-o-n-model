@@ -8,6 +8,8 @@
 
 最简统一检验见[逐点单层判别](work/thresholdshell/layer.md)和[双向有限周期判据](work/thresholdshell/equivalence.md)。后者在主命题成立与失败时有严格间隔。它已去掉有序内部的干扰，只用一个增压、同一张与外场和温度无关的测试函数。仍须给出有号温度积分的上界，或在格上另证单层判别取一的温度至多一个。注意式 (3) 是等价改写，本身不排除异常区间。
 
+有序退去还可从[横向桥中段](work/thresholdshell/interior.md)直接检测。固定温度的逐键上界还差半幂，且有序边缘的常数未控。
+
 在原温度的压强二阶差商趋于有限零场方差率时，[真实邻温比较](work/thresholdshell/tangent.md)已给 $t^{3/4} S(\beta\pm t)\to\infty$ 和全部固定阶增压剖面。三分量以上还有[有限块版本](work/targetclock/curvature.md)。尚未在 $\beta_*$ 证明所需曲率匹配。可和分支的[磁化率倍增](work/thresholdshell/escape.md)只付近块未读出的能量涨落。
 
 [四倍周期两端检验](work/thresholdshell/period.md)已把有序退去和从发散到可和的两项缩到 $4R$ 周期。[同一增压带](work/thresholdshell/common.md)包括正测度的无磁化发散点，但有序紧区间也强迫增长，不能在这条检验上对全部区间要求对数上界。
@@ -40,7 +42,7 @@
 
 [排除开隙](work/scalar/threshold.md)不要求全格距极限。重点连接是[极限轨道两端](work/scalar/orbit.md)、[主方向外的严格余量](work/scalar/line.md)及[一次向量系数回传](work/scalar/vector.md)。
 
-若有开隙，几乎每个温度都有[非固定聚点上的中性插入](work/scalar/peak.md)，同时须有共形不动场满足[二荷约束](work/thresholdshell/witness.md)。其中任一必要条件的普遍排除即可。另可在 XY 尝试压低[单色接线的高分位数](work/centerstep/quantile.md)，以解决任意角表的边界问题。
+若有开隙，几乎每个温度都有[非固定聚点上的中性插入](work/scalar/peak.md)，同时须有共形不动场满足[二荷约束](work/thresholdshell/witness.md)。其中任一必要条件的普遍排除即可。任意边界可尝试将[单色接线的高分位数](work/centerstep/geometric.md)降至 $o((\log R)^{5/6})$，或取得[反向密度矩](work/centerstep/selection.md)。用到内侧反号损失时注意[参考更换](work/centerstep/infimum.md)，已撤回原图上外侧损失低阶的断言。
 
 [最近邻首标量](work/scalar/plant.md)先用大而固定的非负角对，从低于三次的预测记录往后连续放大，再用固定范围改路将记录移到最近邻键。该文假设每个磁聚点伸缩不变；后续[整轨的峰值反证](work/scalar/power.md)已去掉这一前提。
 
