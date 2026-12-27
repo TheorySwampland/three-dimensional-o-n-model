@@ -172,6 +172,11 @@
 | B124 | B122、B123 | [从带到空间](fock/spatial.md)准许真点在任意方向分离。[盒外预测](fock/exterior.md)对三四分量预定的普通磁窗给失效尺度数的幂次尾界，指数依赖失效比例 |
 | B125 | B124 | [含一枚圈的出盒费用](fock/boxclock.md)与[盒内位置表](fock/boxtable.md)给只留完整盒时四分量一正多负二荷与普通腿、三分量普通表等的联合位置比较。可用归一光滑旧端或未归一真点，误差依完整倍率按幂次下降 |
 | B126 | [有场真桥](../continuity/real-wick.md)、[振幅格条件](../os/vector/cluster.md) | [同时固定一组自旋](harmonic/forced.md)在有限图给定向响应的上界。三四分量还可控制在该集合上任意删弱长度后的磁二点 |
+| B127 | B125、[单轴实场](fock/ghost.md) | [三分量完整盒](fock/singlebox.md)保留一枚真二荷及任意固定数目普通端。按真二荷位置取绝对值，普通腿联合位置权事先给定 |
+| B128 | B126、[两块边强](plateau/radial.md) | [改动集两侧](harmonic/sandwich.md)给定半径表减弱后，磁二点的任一方向变化可由两端全正边界磁化的乘积控制。三四分量另有混合图的两种行积 |
+| B129 | [折返费用](overlap/return.md)、[共同交换](../xy-cft/endpoint/groups.md)、B37 | [以另一根作时间标记](harmonic/returnmark.md)在三四分量把远行项中的磁增长换成二荷时间增长。首越结论只在局部增长够慢时使用 |
+| B130 | [双角](reconnect/cluster.md)、[分离词上界](twoplane/envelope.md) | [分组的正交符号](fock/hadamard.md)给全分量条件圆周桥出盒质量的高矩，带 $1+R^2 B_R$ 因子。增长倍率不足时仍有损失 |
+| B131 | [两窗实场](largefield/gauss.md)、[同号矩阵](summable/average.md) | [最近磁根](forecast/first.md)在全分量给同号亏损的跨窗上界。在[首根以内](forecast/allroot.md)还控制任意颜色的混合累积量 |
 
 ## 桥、圈和磁链
 
@@ -393,6 +398,8 @@
 | C214 | C209、[可积末图](arrival/integral.md) | [有死亡时的开侧时间](harmonic/clocked.md)恢复到无穷远桥上的开侧占用律，允许零时间部分。在一般宽纪录[入口的零容量部分](harmonic/polarset.md)可用真实时间检测。[给定较小的前缀](harmonic/conevisit.md)得无穷桥几乎处处进入各开锥无穷多次 |
 | C215 | C210、[逐处交换](overlap/balance.md) | [分离位置的联合密度](overlap/marked.md)及[无穷远端的裸桥高矩](overlap/high.md)在真首达后保留至多 $N-1$ 个指定次序的格点，不限首根大小。更高阶只给紧性 |
 | C216 | C211、[格点报告](forecast/tile.md) | [逐格保留一根](forecast/site.md)、[球质量窗](forecast/thin.md)和[平移副本](forecast/pack.md)给全分量的单窗亏损上界。三四分量[逐点的四阶式](forecast/pinpoint.md)允许另三根都只付球质量，球指数需超过 $3\rho/2$ |
+| C217 | C213、[两枚反号插入](duplicate/predecessor.md) | [停下后的两份时间](frame/partial.md)在三四分量的有效尺度把常规时间和能再读到常规时间的终点相配。按前一枚时间抽停法，剩余奇异部分与完全没有常规时间的终点也满足同样的一阶式 |
+| C218 | C212、[反号比较](overlap/meeting.md) | [以弱端的横响应加权](overlap/weighted.md)控制带场条件角表在扣量前后的能量差。另开桥不占时的位置可在原表上测试 |
 
 ## 极点尺度与双层压力
 
