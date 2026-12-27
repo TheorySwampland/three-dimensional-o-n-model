@@ -2179,3 +2179,10 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1111 | [共同窗的相容轨道](extended/window.md)与[未出现时的坐标](extended/onset.md)给[任一相对开片上的单轨道判据](extended/single.md) | X1104、X1081、X1058–1060、X1055 | 片内无三次磁线，保留的非磁正底轨道中任意两条不相容。允许在一次访问内反复更换轨道 |
 | X1112 | [近端遮挡而保留完整中带](sixshell/side.md)及[只保护一处的局部变化](sixshell/local.md) | X1105、X1089、[切口分隔](relative/bandcut.md) | 两份更远的辅助报告不互换。尚未去除依赖活动位的遮挡 |
 | X1113 | [同一份粗细表上的逐孔比较](equator/excision.md)给整盒极端比值概率上盖 $C R^3 B^{-1+\delta}d^\rho L^{a\rho-3}$ | X1107–1109、[逐档补读](interior/ladder.md) | $B$ 为小负幂量级的对数似然阈值，需按幂选择完整磁带。X1110 所需升档倍率仍大于 $B^{1/3}$ |
+| X1114 | [固定真角面保留在势中](analytic/face.md)、[整块平移差](analytic/tile.md)经[两面检验](analytic/twice.md)给[大值集中项的递推](analytic/spike.md) | X1096–1097、[完整物理带](copy/physical.md) | 该集中项不要求无非磁三次正底。普通部分在局部平移差的商中尚缺收缩 |
+| X1115 | [母柱在背侧的单向支配](closure/back.md)允许在正柱尽头接任意铁磁端图，给[未读外臂的通带](closure/passage.md)及[沿带的解析移动](closure/slide.md) | X1106、[正室延长](twoleg/neck.md)、[单臂](pulserow/branch.md) | 背侧须保留母柱作用。取得的带仍有两条无界横场 |
+| X1116 | [一处固定分位数的指数放大](extended/cap.md)给真角两端事件积的任意严格小于一次的幂上盖，[近端逐级偏心缩帽](sixshell/refine.md)保留完整中带 | [两环](multiplication/ring.md)、[单轴比较](screening/cluster.md) | 尚待分位数检验 |
+| X1117 | [三段磁壁传递](rarity/pair.md)给**任意联合测试相对独立边缘积的正幂误差**及额外空间高幂 | X1108、[真空与其余层](copy/purity.md) | 附加幂按磁空间完备的高度选取，不计联合分箱数 |
+| X1118 | [长路径上的预测在短路径必跳](rarity/train.md)给[多条平行空隙同时放大](rarity/stretch.md)的负对数概率传递 | [正步比较](locality/product.md)、[中板范数](locality/triple.md)、[实段外推](entropy/reverse.md) | 原格结论，所费固定多项式，无需 X1117 |
+| X1119 | [近端逐级偏心缩帽](sixshell/refine.md)保留完整中带 | X1112 | 最小帽仍有多枚探针 |
+| X1120 | [续场后的单口试验](closure/single.md)给[同层两处删键的平方尾交叠](closure/overlap.md) | X1115、[续场开窗](mask/window.md) | 反例必要条件。两处删键在横向投影分开 |
