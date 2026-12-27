@@ -455,6 +455,12 @@
 | C252 | C248、C242 的跨区二访 | [同圈壳平均](fock/wake.md)证明跨区二访没有不可见余项。[从位置读时间](fock/clockmap.md)与[六次交替](fock/timed.md)在弱桥和每个可见圈上给两向几乎处处唯一性，不排除跳跃 |
 | C253 | C252、C243、C245、C246 | [三轴的补偿](fock/sectorprice.md)和[两侧锥壳](fock/arcclock.md)在真实内标两侧给指数尾。合用六访得到[时间平移正幂](fock/modulus.md)，先取格距极限再变时间差 |
 | C254 | C243 或 C247、[无源盒比较](slow/ball.md) | [对数圆柱](mellin/cylinder.md)、[半球角权](mellin/estimate.md)和[区间计算](mellin/estimate.py)经[相对扰动](mellin/perturb.md)给四分量[避锥指数 $0.126$](mellin/cone.md)。另需极限磁核在零点附近的所有二倍区间上接近 $r^{-15/8}$ 的比值，未要求严格齐次 |
+| C255 | C252、C253 | [短时跨区](fock/brief.md)和[局部维数](fock/localdim.md)给各侧时间与空间的进一步比较。磁核有内端指数 $\lambda$ 时几乎处处局部维数为 $3-\lambda$ |
+| C256 | C242、C245、C246、C253 | [四分量双侧正态](fock/twins.md)及[三分量两侧方差](fock/tangent.md)在内标前后给出同时涨落。四分量两侧极限独立，三分量仍有一份二次补偿 |
+| C257 | C248、C252 | [分量数阶的近对](harmonic/fusion.md)及[再添一阶的边权](harmonic/wordedge.md)把第 $N$ 阶误差 $\delta$ 归到弱桥末图二荷的壳平均 |
+| C258 | C257 | [两个壳](harmonic/twoshell.md)给真实闭圈壳量的离对角协方差 $2NU^2$，极限核平方局部可积时有二次均值极限。四分量另有[两平面差额](harmonic/twoblock.md) |
+| C259 | C217、C252 | [常规时间的末段](duplicate/lastclock.md)和[可预测时间集](duplicate/subclock.md)将任意弱桥一访绝对连续性归到排除终点前一整段奇异占时 |
+| C260 | C248、C259 | [只计常规时间的尾](duplicate/retime.md)用参考过程的一段表示缺失项。[末枚奇异时间](duplicate/finalmark.md)将 $N$ 阶共同误差同坏终点和最后一枚时间联系起来 |
 
 ## 极点尺度与双层压力
 
