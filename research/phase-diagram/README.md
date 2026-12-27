@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H744–H750 在有序点附近同时保留场路的步数、端点和[布朗占用极限](work/approach/wave.md)，并以[两枚局部二荷](work/approach/rotate.md)控制长度矩。对角线上的真实热导数可由[钉根恒等式](work/approach/cavity.md)或[等温局部作用](work/enhancement/tide.md)继续。
+
 **三、四分量沿固定被动键的活动方向已有完整阈值证明候选。** [H743](work/track/boundary.md) 对任意 $\gamma\ge\kappa>0,\ u\ge0$ 给出临界图 $A(\kappa,u)$。活动磁化率发散恰在 $\gamma\ge A$，严格大于 $A$ 时一定有序，$A>\kappa$ 时起点磁化为零。各向同性最近邻问题还须控制 $\kappa$ 随 $\gamma$ 一同移动的效应。
 
 **严格易面下的分类及连续性对所有有限 $N\ge3$ 有研究证明候选。** H741 借[投影梯度的额外正项](work/track/cost.md)在活动零场确定整个被动联合律，再用平稳条件角分类，见 [H742](work/track/phase.md)。这是平移不变态结论。H739–H740 还给出[单周期可和检验及任意边界](work/track/all.md)。

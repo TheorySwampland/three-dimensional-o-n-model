@@ -1644,12 +1644,23 @@
 | H741 | [严格易面的被动测试](work/track/cost.md)，全 $N\ge3$ 允许活动块外的局部微扰，每体积方差至多 $C\delta^{-1}t^{-2/3}$ | 原单元[投影分部](../ising-to-o-n/work/center-kernel/projection.md)、[整数荷下界](../ising-to-o-n/work/embedding/charge-axis.md)、[局部换位](../ising-to-o-n/work/embedding/energy.md) |
 | H742 | [严格易面的平移不变态分类及磁化连续性](work/track/phase.md)，一般有限 $N$ 亦允许被动实场，零被动场可连续回到各向同性边 | H741，H710 的方向选择，原单元[平稳环境定理](../ising-to-o-n/work/continuity/environment.md)、[尾拼接](../ising-to-o-n/work/continuity/glue.md)、[各向同性分类](../ising-to-o-n/work/continuity/sphere.md)，研究证明候选 |
 | H743 | [固定被动键的完整发散与有序阈值](work/track/boundary.md)，$N=3,4$，$h=0$，$A(\kappa,u)$ 联合连续，$\mathcal D_P$ 是其上闭区域，内部起点零磁化，出现任意正向余量即有序 | H455，H594，H647，H705，H732–H742 的证明，研究证明候选 |
+| H744 | [实场方向最强时的场路熵比较](work/approach/probe.md)，步数衰减与两端任意有界测试可以同取 | H710，H713，H715 的设定，原单元[实锥](../ising-to-o-n/work/continuity/cone-source.md) |
+| H745 | [步数及单点停留服从同一个极限指数变量](work/approach/tilt.md)，区分场路及活动路 | H710，H713–H715，H744 |
+| H746 | [停止时间、终点与占用的联合极限](work/approach/wave.md)，$B<m$ 时低频核为 $m^2/(m-B+\rho\,\lvert p\rvert^2)$，先取体极限 | H715，H744，H745 |
+| H747 | [三根空轴下的三条指定路](work/approach/triangle.md)，两处局部二荷同时保留于步数二阶矩 | [两次标记](work/disorder/interlacing.md)，[空轴比较](work/anisotropy/null.md) |
+| H748 | [两根共同最强空轴的版本](work/approach/pair.md)，保留第三条连接的自配费用 | H710，H747 |
+| H749 | [两根空轴及整份真实场作第三窗](work/approach/rotate.md)，各向同性时去除自配误差 | H747，H748，[同号源](work/anisotropy/harmonic.md) |
+| H750 | [场路步数与实场相界宽度](work/approach/width.md)，相界过窄时中间点须破坏一致可积性，三分量有附加检验 | A11，H645，H711，H714，H745，H747，H748 |
+| H751 | [真实温度微分的单根角图增益](work/approach/gain.md)，负项为到场开路过根的概率乘固定系数 | D97，F152，[过根交错](work/neutrality/interlace.md) |
+| H752 | [等温零场的垂直钉根恒等式](work/approach/cavity.md)，保留同一局部场图的两种四点 | F203，H751 |
+| H753 | [等温开链的线性局部作用](work/enhancement/tide.md)，两磁标签响应除以过点尺度后有光滑局部密度及 DLR 相容极限 | H680 的副本记号，原单元[倾斜](../ising-to-o-n/work/phase-diagram/tilt.md)与[开链切边](../ising-to-o-n/work/phase-diagram/reciprocal.md) |
+| H754 | [向内取远窗峰值](work/enhancement/horizon.md)，仅给定一个共形聚点时可构造非零相容磁作用 | H594，H618，H627，H680–H686，[首标量](work/flat/first.md) |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51，H82–H89，H139，H222–H225，H243–H249，H256–H258，H263–H275，H290–H330，H335–H339，H347–H350，H353–H375，H382–H394，H403–H412，H414，H421–H433，H442–H512，H516–H520，H527–H545，H554–H743。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
-| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H139，H216，H217，H226–H242，H250，H251，H254，H255，H276–H280，H340–H346，H376，H377，H380，H381，H395–H402，H434–H438，H513–H515，H703–H715，H732–H743 | 一般 $N$ 的共线短长键检验 H238、单侧预测 H242 或条件符号簇 H251 需控制相应温度积分，或直接比较真实记录。XY 已有 |
+| $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51，H82–H89，H139，H222–H225，H243–H249，H256–H258，H263–H275，H290–H330，H335–H339，H347–H350，H353–H375，H382–H394，H403–H412，H414，H421–H433，H442–H512，H516–H520，H527–H545，H554–H754。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H139，H216，H217，H226–H242，H250，H251，H254，H255，H276–H280，H340–H346，H376，H377，H380，H381，H395–H402，H434–H438，H513–H515，H703–H715，H732–H753 | 一般 $N$ 的共线短长键检验 H238、单侧预测 H242 或条件符号簇 H251 需控制相应温度积分，或直接比较真实记录。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215，H218–H221，H259–H261，H283–H289，H521–H526，H546–H553 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G118，H262，H281，H282，H331–H334，H351，H352，H378，H379，H413，H415–H420，H439–H441 | 排除无色配对记录过多的似然信息，或提高放大偏移允许范围或增强平面合并的收益 |
