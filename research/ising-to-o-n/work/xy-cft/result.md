@@ -2242,3 +2242,14 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1149 | **[任意固定阶的有限维漂移与全部柱泛函](taylor/center.md)**。中心参数为实际磁三次层，可直接换到真实柱 | X1145–1148、[全部矩下的势谱](relative/variation.md)、[反向收缩](relative/graded.md) | 形式方程唯一，未给统一解析半径 |
 | X1150 | [一步导数与幺幂标记的交织及正配对](taylor/metric.md)，得到按阶的反对称误差控制 | X1149、[驻定两点互易](weakform/reciprocity.md)、[复弧整依赖](weakform/jet.md) | 同一规则预留中央一位。先求导再取驻定商 |
 | X1151 | [真实柱的共同嵌入与时间尾](taylor/chart.md)给**[任意无非磁三次正底开片内稠密的对径连通正式方向](taylor/direction.md)** | X1149–1150、[方向](relative/direction.md)、[实形式取弧](relative/arc.md)、[共用标记](relative/family.md) | W 失败的必要条件。磁重数为二时要求中心漂移在该稠密集上所有阶为零 |
+
+## 磁表与非磁正底的细分
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1152 | [每腿的远标记](analytic/mark.md)及[两不动律的磁响应](analytic/extract.md)，保留[所有小间距](analytic/collision.md)。[任意位置的奇表](analytic/predict.md)、[远乘积](analytic/word.md)及[合并](analytic/merge.md)给**[当前实际磁坐标的同一割线](analytic/resolve.md)** | X1144–1146、[磁谱](modulus/packet.md) | 任意磁重数，实际窗口。先固定磁腿数，允许重合磁窗 |
+| X1153 | [局部消元](leaf/ideal.md)、[反对称换位](leaf/switch.md)、[活动腿](leaf/leg.md)给[任意短控制只依赖末位的解析图](leaf/commute.md)。[形式驻定根](leaf/formal.md)决定整张磁表的严格控制方程 | [磁插入](analytic/insertion.md)、[解析控制](analytic/flow.md)、[正式标记互易](weakform/reciprocity.md) | 第一部分在共同磁秩片上。形式部分不预设常秩，未要求任意形式路径收敛 |
+| X1154 | [低磁替换和全阶位置积分](leaf/slot.md)给[不动律的全纯字母读数](leaf/report.md) | X1153、[实核收缩](relative/step.md)、[接触](multiplication/contact.md) | 实际不动律、指定的一类通道。独立复表上并未要求正性 |
+| X1155 | [保正磁环带](extended/bright.md)和[实表控制的三次正底行](extended/lamp.md)允许[另付正幂的标量和闭矢量传递](extended/reserve.md)及[带非中性误差的相对精度](extended/relative.md) | X1136、X1143–1145、[跨面磁测试](witness/pair.md)、[偏移读数](extended/offset.md) | 允许非磁三次正底。非中性误差指数可很小 |
+| X1156 | [保正的单轨道投影](extended/orbit.md)、[正反真空坐标](extended/ray.md)给[任意两端幂另付两向乘积](extended/both.md)及[有限磁柱的近二次不足](extended/product.md) | X1155、[高带模板](rarity/transfer.md) | 用由幂决定的有限组真空坐标。尚未消去该乘积 |
+| X1157 | [有限上墙](closure/stem.md)、[贴壁细棱](closure/rim.md)及[外场下指数变小的恢复事件](closure/witness.md)，另有[局部换核](sixshell/change.md)和[只读单帽的四形式](sixshell/path.md) | X1137、X1142、[正场壳](screening/wall.md)、[四形式](weakform/tetrahedron.md) | 保留各自的几何缺口。尚未证得完整空间等于磁空间 |
