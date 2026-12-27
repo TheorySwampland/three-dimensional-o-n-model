@@ -137,3 +137,5 @@
 | [一根实场](pricefield.md) | [两块格条件](../spur/lock.md)、[共同染色](../traceaxis/color.md) | 含一次时间的直连桥末图再开一访只需 $A$ 和直连三次时间，无须两张平面 |
 | [双臂与直连高矩](companions.md) | 同号多点树、一根实场、[同侧热源](../overlap/heat.md)、[共同交换](../axispair/common.md)、[双臂报告](../rise/bulk.md) | $M\lesssim A$；按 $A$ 支付双臂与直连任意固定正整数阶时间，含小集和薄层折扣 |
 | [直连一访集中](residuefield.md) | 双臂与直连高矩、[有限磁阶](../insert/phase.md)、[两根交错](../rise/concentration.md) | 若双臂时间乘积积分为 $o(A)$，直连的一访集中于体积分数趋零的格点集，所有高于一次的时间矩均为 $o(A)$ |
+| [横场的局部高矩](fieldclock.md) | 双臂与直连高矩、直连一访集中、[局部标记](../rise/subset.md) | 任意标记集 $E$ 上按 $M+A_E$ 计价，界在全部第三轴实场中一致；单弱端两枚标记的对称误差在总变差下消失 |
+| [标记集的幂](layerspread.md) | 横场的局部高矩、同号多点树、[小集比较](../frame/adjacent.md) | 给足够大的奇阶矩保留 $\ell(E)^{k\xi}$ 或 $(\sigma+s^{-1})^{k\nu}$，$\xi<(3-\rho)/3$、$\nu<1/2$；普通弱腿及其一访密度均有 $L^{p<3/\rho}$ 界 |
