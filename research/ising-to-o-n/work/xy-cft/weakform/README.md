@@ -73,3 +73,5 @@
 | Wf60 | [从整块得分去掉私有相关](doob.md)。在反向所有细层相容的实际切向上，任一固定柱测试的响应可由物理得分配对恢复到指数误差，控制幂不要求得分的空间次数很小 | [四配置根差](../armmotion/rectangle.md)、[立方面压缩](../modulus/moment.md)。保留单通道、严格内支与有限群等变。尚未由该配对得到局部势 |
 | Wf61 | [临界回拉的正向误差](defect.md)。$R=b^{-3}B$ 时 $(\mathcal P R-1)R^n$ 在严格高于三次方的空间权中指数降。另有允许略降实矩和权的整份非衰减谱展开 | Wf56–58、[实矩下的谱](../modulus/moment.md)、[维三根检测](../modulus/detect.md)。使用同一个固定通道 |
 | Wf62 | [真实根的严格整格轨道](closure.md)。双向缓增切向在取梯度以前有严格 $\mathcal P H_j=H_{j+1}$、$\partial H_j=h_j$ 的势代表。一次补读势的 $J_3$ 为零 | Wf61、[一次补读](../comparison/step.md)、[四配置根控制](../armmotion/rectangle.md)。势在三次方以下，单点改字总差绝对收敛。临界权尚缺 |
+| Wf63 | [维三标量在字母间隙上的周期恒等式](gap.md)。Casimir 势与任意维三标量点态配对，作格平移和后在全部格间空隙上恒定 | [Casimir 势](../modulus/casimir.md)、[真场换表](../rayleigh/switch.md)、[薄片分解](../multiplication/slice.md)。要求来自有限盒实得分，尚未据此消维三读数 |
+| Wf64 | [闭四形式与线性漂移](tetrahedron.md)。维三 Casimir 读数恰为四点改写闭形式在伸缩与三个平移上的配对的三倍。若有限盒闭形式的逼近误差满足 (6)，则无仿射漂移 | [Casimir 势](../modulus/casimir.md)、[漂移系数](../modulus/driftindex.md)。固定共形聚点及光滑单格表。未证 (6) |

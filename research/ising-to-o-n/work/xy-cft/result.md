@@ -1538,3 +1538,17 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X765 | [圆盘短管的多点接触](membrane/slice.md)、[平滑乘积](membrane/prepared.md)及[近三半阶的模余项](membrane/smooth.md)控制带远槽的形变 | X745、X747 | 依各文的能量域与间距 |
 | X766 | [共同半径消去](cofinal/cancel.md)、[外部效果](cofinal/label.md)和[有限矩阵试验](cofinal/menu.md)把[分离楔](selection/wedge.md)及[正时距插入](selection/euclid.md)接到整套有号读数 | X746、X681、X704 | 正时距解析，尚无全空间积分驻值 |
 | X767 | [弧管分步形变](membrane/flank.md)、[接触替换](membrane/collision.md)、[共用外测](cofinal/actual.md)及[三份菜单](cofinal/triple.md) | X765–766 | 固定原子数及分离条件 |
+
+## 固定实正场的次序、四形式和高自旋谱
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X768 | [离散同心环的频率](hitting/frequency.md)与[一列点和一条线段的次序](hitting/ranking.md)给[固定半数图序列的正场判据](hitting/bias.md)。**W 等价于各探针的磁化名次比例收敛，也等价于其任意长移动平均趋同** | X710、X610、X624、X655、X711 | 场强为图上第一色磁和零场标准差的倒数。实际收敛未证 |
+| X769 | [球面角帽](screening/cap.md)给全族共同的简单首根窗，半体积可保留，同一开片内可选检测表 | X727、X749、X659 | 共形不动场，未给原格进入该片的速率 |
+| X770 | [四面体的闭四形式](weakform/tetrahedron.md)对伸缩和三次平移的维三读数给线性漂移。半径 $R$ 截断到有限闭形式的距离为 $o(R^{-4})$ 即足够 | X756、X739、X755 | 未从闭合误差取得距离估计 |
+| X771 | [单项只读次线性个位置的精确通道](pruning/degree.md)保留补读，[对位置筛选](pruning/filter.md)给闭根的一份部分势及明确剩项 | X706、X671 | 每个终端固定柱的传回项可积出，预读补集仍会变化 |
+| X772 | [真实次指数权](multiplication/gauge.md)、[重启后的增读](interior/reveal.md)及[外角的一枚软磁测试](column/test.md)控制大盒的能量和局部报告要求 | X754、X736、X684 | 尚未得任意外角的反向上盖及同阶非逃逸 |
+| X773 | [稀疏位置的收敛展开](guard/polymer.md)给[固定稀疏表的强规格与判等](guard/cantor.md)，容许固定大间距 | X760、X614、[单格缩小](channel/character.md) | 表的覆盖维数可任意小。未由此表取得封闭的尺度更新 |
+| X774 | [随机嵌套格片](operator/cantor.md)及[两份局部面记录的拼接](clock/pair.md)使不同点不能只落在维数过低的集合内。[多孔的联合扭转](surplus/twirl.md)按各孔半径比的 $4\Delta_2$ 次幂和控制信息 | X759、X722、X747、X743 | 前项在任一磁聚点。后项在不动场，限各处的局部对称 |
+| X775 | [给定振幅的同向接线](density/submodular.md)具有次模代价。[两份偏心环](mask/twin.md)把异常质量送到同一半空间的六道缝 | X758、X698、X757 | 仍需在内洞图上恢复删键后的反向比较 |
+| X776 | [平面后裔消去](oddgain/plane.md)、[首窗](oddgain/window.md)与[四级后裔](oddgain/strip.md)给[全秩三维初级的扭度重心](oddgain/primary.md) $6-192/(\pi^4 C_T l)+O(l^{-1-\gamma})$ | X763、X753、X627–628 | 充分大自旋的维三双标记首窗。未排除低层谱的退化 |

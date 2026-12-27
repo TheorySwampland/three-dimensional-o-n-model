@@ -66,6 +66,9 @@ $N_0=1$。$\lambda_j$ 是[内外硬端的最优一致幂](../smoothing/ladder.md
 | T39 | [量子切口的两侧积分](slit.md)。任意量子收缩的原格切口在两倍半径处有统一的一阶预测上界。先对壁核取迹范数仍成立 | [穿面信息密度指数矩](../surplus/seam.md)、[删边比较](../../ising-ii/annulus/twist.md)、H。不依赖 W |
 | T40 | [两片联合真空约化的首荷展开](matrix.md)。在迹范数中保留磁主项和相对幂误差。允许对两片作纠缠测试，两个半径可任意不同 | T39、[背向删边的加权转移](../operator/wall.md)、[真实一荷系数](../aperture/principal.md)、[原格两阶接线](../aperture/kernel.md)。不依赖 W |
 | T41 | [低能态的完整一荷项](band.md)。任意参考，谱带压缩有量子首荷项。平均能量至多 $e$ 时小片迹距离至多 $C\sqrt{eh}$，并有同阶下界例 | T40、[整板夹心](../stress/sandwich.md)。不依赖 W |
+| T42 | [磁压缩为零时的真空壁切口](vanish.md)。强实现的物理算子若磁压缩为零，固定正距真角壁上一阶预测趋零 | T26、T35、[半壁乘积检验](../surplus/sign.md)、[各聚点的面角表示](../armmotion/subsequence.md)。不依赖 W。全格真空结论尚未换成有限自由盒权 |
+| T43 | [正侧壁柱上两条短缝](pillar.md)。若自由端使无限正柱的中央稀有事件有正质量，则在无限正柱上开两条短缝、各接有限自由外图，仍可测出该事件 | [正柱热对角](../mask/pillar.md)、[混合压强](../risk/background.md)、[切向谱锥](../../ward/flux/cone.md)。不依赖 W |
+| T44 | [正室逐面延长](rectangle.md)。将正侧壁开口的长方体外图沿各方向独立延长到半无限板，得到多根镜像柱联合检验 | T43、[薄板接线](../separated/plate.md)、[多份镜像柱](../pulserow/roof.md)。不依赖 W。未将一般两柱联合事件换成一份事件的镜像积 |
 
 ## 高阶路线的余项
 

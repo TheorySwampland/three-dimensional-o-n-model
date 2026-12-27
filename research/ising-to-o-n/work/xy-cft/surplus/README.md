@@ -49,5 +49,6 @@
 | S43 | [允许全部余面控制](control.md)。任一非磁热向量的模方同真空律忽略一个小孔后的亲和度至多 $C(r/s)^{4\gamma}$。同一事件可同时容许任意一片丢失 | S42、[中面稀有事件](../operator/annular.md)、[两孔坐标](../armmotion/product.md)。尚不能一次丢掉整组 |
 | S44 | [两组孔的条件独立误差](ribbon.md)。薄带或均匀多孔 $X\cup Y$，两端有固定间隙 $10l$，条件互信息与重抽的平方 Hellinger 距离至多 $C\max(\lvert X\cup Y\rvert,h^2) (h/l)^\epsilon/l^2$ | S39–41、[半壁振幅](../guard/amplitude.md)、[多孔再访](../clock/strip.md)。无 W，控制极限真律零区及共同标签熵 |
 | S45 | [任意多互离孔的量子联合律](spaced.md)。给定同一真实余面，间隔 $20l$ 的 $N$ 只 $h$ 孔的经典及量子总相关至多 $C N(h/l)^{2+\epsilon}$，任意纠缠收缩对各孔条件根之积的误差按平方根计 | S39–41、S44、[多孔再访](../clock/strip.md)、[纯态熵](../guard/tail.md)。无 W，单片估计允许其它孔铺满无界外部 |
+| S46 | [多个局部对称的联合信息](twirl.md)。孔盘半径比 $s_i$，独立选各孔群元的 Holevo 信息至多 $C\sum_i s_i^{4\Delta_2}$。联合态变化至多此量开根。单孔任意效果有相对比较和任意幂加性尾 | 伸缩不动场。[带权矩阵](../membrane/quarter.md)、[远端低能表](../cofinal/filter.md)、[非磁荷隙](../pairball/charge.md)、[径向热迹](../copy/purity.md)。保留共同正距 |
 
 S1 至 S10 的推导没有使用标准柱曲率或固定剂量正场检验。S11 与 S12 使用了这两项由 W 推出的结论。S2 不直接涉及横向二阶矩长度，也没有把有限场上界传到全正边界。S5、S6 中的磁化指数用 $2\Delta$ 表示，避免与本页的正场参数 $q$ 混用。
