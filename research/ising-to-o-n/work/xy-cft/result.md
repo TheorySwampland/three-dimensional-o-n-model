@@ -1897,3 +1897,16 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X979 | [磁有限带的整圈式](secant/equator.md)延伸到[未挖缝的球面源态](secant/latitude.md)，实际物理信息表在半径局部一阶范数单调趋于 $u_T(\theta-r)+u_T(\theta+r)-2\sin\theta\,u_T'(r)$ | X977–978、X946 | $u_T=m+d_T$。须固定场强后缩短角，按文中纬圈范围。尚不能交换强场与短角极限 |
 | X980 | [赤道两类复时间](hitting/angle.md)、[两帽的欧氏传递](hitting/transfer.md)和[无输出维数损失的互信息](hitting/mutual.md)在强场下给大圆分隔时的指数小量 | X946–947、X868 | 磁网，固定正间隙 |
 | X981 | [变强度球柱的周期迹](hitting/period.md)和[匹配切口的重叠](hitting/match.md)把[小圆分隔和挖缝](hitting/belt.md)纳入强场互信息上盖。[只改远处源](hitting/remote.md)时单帽态差比任意负幂小 | X980、X945 | 两帽分离用于磁网，单帽适用于完整物理网。尚缺相接的条件信息 |
+
+## 径向交接与双重零频的共形误差
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X982 | [两齿之间](interior/tooth.md)、[切薄角块](interior/collar.md)及[两带间的混差](interior/sleeve.md)配[三窗](relative/sheet.md)、[留末一格](relative/last.md)、[首字远区](relative/remote.md)后，只须[有号投影](relative/signed.md)在[指定半径处](relative/singlecut.md)的单齿和间隙矩 | X927–931 | 径向交接的充分条件。尚需控制该处投影费用 |
+| X983 | [保护真端的谱隙](pruning/conditional.md)及[拆出报告对](interior/pair.md)保留其余字的零边缘。[一色体积](pruning/volume.md)、[高次棱柱](pruning/prism.md)及[弱高斯单格补字](pruning/weaksite.md)处理末位项 | X982、X926 | 每次只对所列投影收费。尚未给全链共同费用 |
+| X984 | [一色补读](weakform/brush.md)、[双壳提升](weakform/double.md)和[私有擦一格](weakform/mask.md)把双活动项保留为逐对格位的中心质量 | X983、X929 | 与旧方向严格交换的边提升，仍需消去或局部填充两份同时活动项 |
+| X985 | [整球磁接触](guard/contact.md)、[紧转动积分](guard/transgression.md)和[欧氏球壳的四形式](operator/mantle.md)分别读出两种体积差和两极的漂移 | X932、X930 | 给实际前史。未消去一次球谐余量 |
+| X986 | [定点磁导数](guard/orbit.md)、[两区混差](guard/patch.md)、[单球振荡](operator/cap.md)与[互离真球网](guard/mesh.md)给[原函数的局部化](guard/reveal.md) | X935、X932、X985 | 给定整网后逐格补读。整网条件均值本身尚不能局部分解 |
+| X987 | [离界高带](sampling/depth.md)、[移心路径](rayleigh/motion.md)和[改向](rayleigh/direction.md)给[无迹张量](sampling/tilt.md)。[双重零频](screening/zero.md)与[保球标量](operator/period.md)区分普通平方与反射平方 | X933–934 | 保球临界端项。外微分的反射平方可以非零 |
+| X988 | [有向平面积分](rayleigh/radon.md)给量纲三广义标量，[特殊共形误差](rayleigh/defect.md)与[一次球谐](rayleigh/bound.md)使切向和 Casimir 平方控制总零频。[四阶式](sampling/quartic.md)与[两中心元](rayleigh/gap.md)给严格下界 | X987、X932 | 尚不清楚联合谱投影是否保留单侧支撑。已有[单侧法向二阶稠密性](rayleigh/normal.md) |
+| X989 | [零频重抽](screening/redraw.md)、[内点微分](screening/point.md)及[对偶重写](screening/dual.md)接[标准四向量](operator/dual.md)。[旋转不变扰动](screening/perturb.md)和[球外提升](screening/exterior.md)检测横向项 | X987、X933 | [加法一形式逼近](sampling/approx.md)与[十种速度的限制](screening/velocity.md)表明只读速度表的提升遇阻。还可尝试[横向反对称方程](screening/transverse.md) |

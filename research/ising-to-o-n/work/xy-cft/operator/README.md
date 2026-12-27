@@ -75,3 +75,7 @@
 | O69 | [径向整壳的共同质量](ring.md)。分块为任意完整同心球壳，允许任意已固定的壳，只要候选与活动壳不相邻就有逆密度下尾。参考仅条件于已固定的两相邻壳 | O68、[共同前缀](../interior/switch.md)、[真实分隔](../relative/matched.md)。接[短闭链](../rayleigh/atomic.md)的条件核，尚需切向改分块 |
 | O70 | [候选可变的连续填孔](batch.md)。候选概率在每一未读分量的质量及删一位时的变化均至多 $\delta_m$，则连续段的对数费用仅 $O(1+\sum_m\delta_m)$。可保留初始误差及早先的特殊方向 | [连续填孔 R46](../relative/refill.md)、[近逆 R47](../relative/gram.md)、O69。第一步后利用上边界再作用为零 |
 | O71 | [完整单壳与两壁](collar.md)。任意保留一圈宽 $w$ 完整立方壳的子表给同一漂移检测，误差 $N^C e^{-cw}$。只用这圈壳时，内壁与外壁的四枚活动位分别给相反读数，可取对数平方厚度 | [真实换表](../rayleigh/switch.md)、[有孔配对](../comparison/star.md)、[星形链](../sampling/star.md)、[有限点](../modulus/finitepole.md)。未把壳上其余未微分的读数舍去 |
+| O72 | [球面任一侧的近闭四形式](mantle.md)。有真实前史时可取归一厚度 $N^{\epsilon-1}$ 的完整欧氏球壳，内外极点读数分别为 $-J(H)/3$ 和 $J(H)/3$。两圈壳间相差一份支在中间带的三形式的外微分，余项伸缩指数小 | O71、[实际四角](../armmotion/rectangle.md)、[共同前缀](../interior/switch.md)、[保球分次](../rayleigh/cartan.md)。推前后只保证多项式矩 |
+| O73 | [保球标量的双重零频](period.md)。取内球首单态的光滑代表乘保球推进体积元，作外微分。标量来源的反射正平方仍可严格为正，点态极限的相应系数为 $3-d$ | [保球分次](../rayleigh/cartan.md)、[标量端项](../rayleigh/endpoint.md)、[双重零频](../screening/zero.md)、[首单态](../oddgain/simple.md)。不排除先投维三通道 |
+| O74 | [保球标量测试的零化条件与绝对链](dual.md)。消去相对三形式外微分等价于标准四向量方程及一条横向散度式。由一份不含系数的绝对三链把同一方程移到真场加法一形式上 | O73、[标准扭曲](../screening/green.md)、[保球分次](../rayleigh/cartan.md)、[单点对偶](../screening/dual.md)。尚需一形式提升和空间导数控制 |
+| O75 | [一次整球原函数的小球振荡](cap.md)。检测漂移只须一份原函数在两个倍率磁测试下的配对差。真重抽一只球的振荡只付表单位体积。若可作相应局部分解则斜率为零，各局部项无须有运动导数 | [整球原函数](../screening/sweep.md)、[有限路表示](../guard/orbit.md)、[高带检测](../rayleigh/group.md)。未得整网投影的局部分解 |
