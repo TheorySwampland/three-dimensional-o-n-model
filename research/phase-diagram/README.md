@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+在固定正被动场的单点势开段反设下，[三分组行列式](work/screen/minor.md)保留一项表协方差，利用远侧两枚磁窗的集中恢复所需的一次尺度比。[两种相对幂](work/screen/base.md)和[真实齐次场定标](work/screen/scale.md)由此给出 H965–H970 的原表前提。
+
 [多圈穿越](work/screen/crossing.md)在固定半径下把每一圈的幂小量相乘，从而[正被动场屏蔽](work/screen/ring.md)不需要改变被钉的正交轴。结合[带场的被动层截断](work/screen/gap.md)，给出[两向熵、四种交比和同阶热迹](work/screen/density.md)的条件传递。
 
 向正被动场推广 H743 时，[四种硬端交比](work/screen/exchange.md)可由两束活动场的真实转角统一上盖。给两组都加很强的被动场，再在原位置钉活动方向，恰好得到四个同号费用的和。[真实环带](work/screen/period.md)和[三组转角集中](work/screen/threshold.md)以原表的角环和单点估计为输入。
