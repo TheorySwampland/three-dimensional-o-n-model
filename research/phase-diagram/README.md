@@ -11,6 +11,8 @@
 
 **零场真键。** [径向方差](work/pressure/radius.md)把真键加权和的方差控制在辅助磁窗方差的立方根乘一个加权平方和内，适用全部有限分量。[零磁化点的真实扰动](work/pressure/leverage.md)可在 $R$ 盒逐键改动 $c R^{-7/3}$，[任意系数的指数矩](work/pressure/weight.md)只用 $\ell^{9/7}$ 范数。尚缺真实响应下界。
 
+**真实温度。** [按预测扫描](work/pressure/order.md)和[长度报告的信息](work/pressure/laguerre.md)给全分量正场的[热涨落界](work/pressure/pilot.md) $M p_{\beta\beta}\lesssim h^{-5/9}$，从而在全温区压强梯度有四分之一温度模。任一零磁化点两侧另有[磁化上界](work/pressure/quarter.md)。[扣去共同曲率](work/thresholdshell/tangent.md)可传递增压剖面，所需二阶差商匹配在指定阈值仍未证明。
+
 **真键的方向差。** [方格上两对边的能量差](work/pressure/plaquette.md)在全温区、任意有限分量及齐次场有五次衰减。[每条键的共同标量](work/pressure/trace.md)留给立方体能量。[交错转移](work/thresholdshell/alternate.md)与[实表估计](work/thresholdshell/contrast.md)使任意加权方向差、标量梯度为次高斯。[真实改键](work/pressure/tilt.md)的角矩比和[逐键平方和](work/pressure/gradient.md)中只有剩余的标量项读取压强二阶商。这里还用了 [XY 全温区的撤场幂](work/response/fan.md)。
 
 **磁腿之间的热响应。** [整层磁预测](work/targetclock/projection.md)和[复平移圆盘](work/targetclock/crossing.md)允许两磁点分处局部观测的两侧。由此[逐键导数](work/targetclock/energy.md)的方向差保留 $r^{-5/2}$，共同项保留比热的跨尺度平方和。[轴交换差的全格响应](work/pressure/shear.md)可在正场求真实导数后再撤场。

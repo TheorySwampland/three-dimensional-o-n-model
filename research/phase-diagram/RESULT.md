@@ -1086,6 +1086,10 @@
 | H184 | [同一层的两个距离](work/thresholdshell/layers.md)由两预测的乘积估计将点态界中的二阶差商降为同温比热 | B110，H154，H160，H162，H164，H183，原单元的反射预测 |
 | H185 | [只付近块外的能量涨落](work/thresholdshell/escape.md)在可和分支的磁化率倍增时扣除有限立方体方差 | A2，A11，B110，H18，H163，H168，H183，H184 |
 | H186 | [扣除共同曲率后的增压](work/thresholdshell/tangent.md)在二阶差商趋向有限零场方差率时给所有有限分量的邻温严格增益及全部定阶场导数比较 | A5，B9，B110，H18，H160，H185 |
+| H187 | [按过去的长度分配热读数](work/pressure/order.md)在正场按预测磁化扫描匹配，异常点可推迟读取而不重复支付抽样率 | A13，H176，[顺序分部](work/center/triangular.md)，原单元的全维径向分部和独立点对角界 |
+| H188 | [长度通道的高频信息](work/pressure/laguerre.md)用 Laguerre 系数支付近邻读数在两种转移中的阶乘费用 | [两层梯度](work/radial/gradient.md)、[二值探针](work/center/probe.md) |
+| H189 | [正场热涨落中的磁化因子](work/pressure/pilot.md)在全分量得 $M p_{\beta\beta}\lesssim h^{-5/9}$，压强梯度有一致四分之一温度模 | A3，H187，H188，[后验分块](work/anisotropy/posterior.md)，原单元的正场能量方差 |
+| H190 | [有序集边缘及真键响应](work/pressure/quarter.md)在 $N\ge3$ 零磁化点两侧给任意 $\theta<7/104$ 的磁化上界，所有分量的全温区真键对数响应五次方可和 | A14，H152，H154，H157，H164，H189 |
 
 ## 尚未闭合的目标
 

@@ -18,6 +18,8 @@
 
 读[同增压检验](work/response/contour.md)、[两处定厚外壳](work/response/channel.md#同时检验最近邻与长键)与[未知温度版](work/response/parameter.md)。后者可取固定 $a<1/3$，在每个半径得到一张不随温度和磁场改变的有界标量函数 $W_R^\circ$，只读两处相距 $R$ 的薄壳组。相同函数在两份实际外部律上的期望差除以 $hM$，若阈值分离，在 $P_\beta(h)=u$、$R\asymp L u^{-1/3}$ 时有 (1) 的加权积分下界。若有序分支有有限右端，在 $R\asymp u^{-1/2}$ 有 (4)。两种检验均已吸收条件重构的误差。下一步可试按给定近壳后的单边条件似然分解此差，须保留远壳观察点的响应。一般的全变差数据处理仅给相反方向。
 
+沿实际正场，[磁化乘比热](work/pressure/pilot.md)已有全分量 $h^{-5/9}$ 上界。[有序边缘](work/pressure/quarter.md)用到更精确的 $M^3p_{\beta\beta}$，尚缺最近邻响应的方向。可尝试在扫描的推迟点保留同号谐波的场振幅。
+
 在指定的零磁化点，[零场高斯半径](work/pressure/radius.md)和[对原图用熵](work/pressure/leverage.md)给出全分量真键复窗，逆宽可取 $R^2 X_R^{1/6}$。对所有有限支撑的实表已有[加权指数矩](work/pressure/weight.md)，不需温度二阶差商假设。下一步可试把辅助场的方向选择用到温度与磁化的混合导数，保留同号二荷的实际大小。
 
 [分离点的任意权解耦](work/targetclock/independent.md)在二荷纪录上允许任意固定多枚一、二荷。方向差总能使用，真键的无条件版见[复窗上界](work/targetclock/plate.md)，还须估计指定逆温的温度曲率。
