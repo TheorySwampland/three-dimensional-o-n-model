@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+尝试将 H743 定量化时，[收缩段反设](work/enhancement/stair.md)是从活动发散点增键 $q$ 后的磁化可以比每个固定的 $\exp(-q^{-A})$ 都小。已取得[方向混合误差](work/enhancement/mist.md)、[两个绝对幂](work/enhancement/mantle.md)和[有限尺度的自由盒放大](work/enhancement/lantern.md)。[反对称角 Gram](work/enhancement/stride.md)给出了增大中性窗的工具。
+
 三、四分量在首次发散点的足够小邻域，以 $S=M_0/h$、$m=\Theta(u)S$ 和参考平均步数 $L_*$，[真实正场宽度](work/approach/splitwidth.md)至少为 $c\min\{u,\log(2+m/L_*)/m\}$。三分量先把两根强轴的差额并到一根轴上，使用[一根最强轴的路长](work/approach/strong.md)。
 
 **三、四分量在任意固定被动场的[活动相界](work/screen/graph.md)有统一的研究证明候选。** 固定 $\kappa>0,\ u,h\ge0$，在 $\gamma\ge\kappa$ 上，活动周期磁化率发散当且仅当 $\gamma\ge A_h(\kappa,u)$，而 $\gamma>A_h$ 即有活动自发磁化。任一发散点还可只增单点势、只减被动键或只减正被动场，任意小余量即有序。等强端的磁化单独读取。这个结论使用[带场的整轨反证](work/screen/orbit.md)，尚未判定活动、被动键同时等量增加时的方向。
