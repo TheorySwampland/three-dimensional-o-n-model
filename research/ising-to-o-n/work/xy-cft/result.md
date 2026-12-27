@@ -1638,3 +1638,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X830 | [盘模半周期与标量轴](secant/axis.md) | X806、X750 | 同心环响应以 $O_\epsilon(h^{1/2-\epsilon})$ 接到无穷远标量投影，常数项未自动消去 |
 | X831 | [双曲面圆盘](selection/hyperbola.md)及[分层窄环](selection/zero.md)给**单盘无穷远标量响应为零** | X807、X789、X808 | $d>2$ 的标量初级，要求时间反射实与盘模共轭固定 |
 | X832 | [局部共同解析](membrane/chart.md)、[圆盘公式](membrane/analytic.md)和[反演延伸](selection/centre.md)给**单盘标量响应在所有正时距消失** | X831、X789、X766 | 加楔模共轭实条件。覆盖能量三的磁实单态，尚未消去短管及跨场差商 |
+
+## 无外场的内在热方向和真键判据
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X833 | [同温度两端与正插入](../../../phase-diagram/work/scalar/orbit.md)、[外端作用](../../../phase-diagram/work/scalar/remote.md)、[同步行列式](../../../phase-diagram/work/scalar/determinant.md)及[一次方向差](../../../phase-diagram/work/scalar/vector.md) | X624、X659–660、X514、[相图 H191–H207](../../../phase-diagram/RESULT.md) | [阈值相等](../../../phase-diagram/work/scalar/threshold.md)为相图方向的研究证明候选。下游只用有限尺度的反证 |
+| X834 | [真键相对幂](../../../phase-diagram/work/scalar/power.md)及[任意固定中性余弦的严格正系数](../../../phase-diagram/work/scalar/local.md) | X833、X659、X660、X610 | 来自相图 H209–210，全尺度成立。在任一不动聚点上已有真键定标 |
+| X835 | **[内在热方向和连续尺度比](comparison/thermal.md)**。真键可在所有聚点用缩小的角对替代，包含非固定整轨 | X834、X624、X659、X660、X411–413 | 球外预测强二阶，角对在靠近不动场的内端起步。尚未将连续尺度比写成单一幂 |
+| X836 | **[零场真键偶数点矩的 W 判据](comparison/bond.md)**。单个方向、同一两键定标，任一非恒定中性余弦亦可。每份磁聚点给出所有分离真键矩 | X835、X728、X711、X610 | 仍需排除同一读数在某个阈值两侧反复形成任意长段 |
