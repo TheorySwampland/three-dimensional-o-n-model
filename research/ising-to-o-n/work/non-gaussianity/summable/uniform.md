@@ -59,5 +59,4 @@ $$
 
 已经对每个 $m_*=0$ 的温度得 $Rg(R)\to0$。若不能在 (1) 中对第一项取上确界，则有 $\beta_i\to\beta\in K,\ R_i\to\infty$，$R_i g_{\beta_i}(R_i)\ge c>0$。按[磁化连续性及同温唯一性](../../continuity/sphere.md#定理)，$m_*(\beta)=0$，$g_{\beta_i}(l)\to g_\beta(l)$ 对每个固定 $l$ 成立。由 (2) 得 $l g_\beta(l)\ge c/C$ 对所有 $l$ 成立，矛盾。对 (2) 的第一项按最大模分壳求和就得盒和式。
 
-这一推论只在无限体积态上把温度与测试尺度一起改变。它没有估计与周期边长同阶的测试，也未假定 $\mathcal D_N$ 是区间。按自身方差重新定标的非高斯性仍须另证。END
-wc -l summable/uniform.md; grep -nE '^#|undefined' summable/uniform.md
+这一推论只在无限体积态上把温度与测试尺度一起改变。它没有估计与周期边长同阶的测试，也未假定 $\mathcal D_N$ 是区间。按自身方差重新定标的非高斯性仍须另证。
