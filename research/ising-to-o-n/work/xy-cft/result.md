@@ -6,6 +6,8 @@
 
 **选择进展。** [X1304](arrival/select.md) 将缺口缩至每一聚点都有非磁物理荷底能恰好为三。任一聚点不具此退化时，由[真实一步的相对漂移](arrival/path.md)和[解析相对配对](transport/force.md)给 W，对称磁三次重数任意。此前 [X1159](transport/order.md) 和 [X1160](transport/patch.md) 给解析控制与二重磁中心的单点检验。[X1168–1174](transport/restrict.md) 使小连通聚点集落在光滑驻定解析图上。[X1194–1195](transport/force.md) 给形式漂移的解析替代。无非磁三次正底时，[X1207](analytic/measured.md) 在两次真实访问之间保持正配对，[X1210](analytic/whitney.md) 给任意有限阶的换基。
 
+[X1317](activation/visible.md) 进一步把单点条件放宽到每条三次非磁正底轨道自身能生成更低的非磁荷。反复穿出要求在真实访问中由高壁值读到三次正底，并且存在[至多两处集中的高比样本](analytic/twotrace.md)。[X1312](sixshell/summation.md) 给任意物理荷下只改进一个最高矩的充分条件。
+
 [全列选择的粗图](rigidity/README.md)记录已迁移的分工。[X1219–1220](rigidity/dissipation.md) 合用弱原函数和角势平方尾，只在速度低于到真实聚点集距离的预定幂时需要新的端点控制。这里要求没有非磁三次正底。
 
 **驻定参照。** [X1248–1249](realization/README.md) 把通过真实聚点的收敛驻定弧实现为反射正的磁概率场。[X1257](frontier/README.md)、[X1266–1269](tag/README.md) 进一步得到同一报告的整圈分隔，连接[方盒与球面芽](analytic/openring.md)。[X1291](tag/forest.md) 将真实正试验的精度提升到增长盒，[X1295](joining/compare.md) 得强距离上盖，[X1300–1303](arrival/README.md) 给极小漂移的相对精度。
@@ -2487,3 +2489,7 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1313 | [在近处寻找高比小盒](analytic/nearpeak.md)和[每个指定的更细层都须命中](analytic/localpeak.md) | X1305、X1309、[实际 Hellinger 估计](analytic/wash.md) | 非磁三次允许。所需实际空间幂可严格小于三 |
 | X1314 | [至多沿两处固定位置](analytic/twotrace.md)，[两盒似然对数之和保留任意给定系数](analytic/higherpeak.md) | X1313、[三处互离](analytic/remote.md)、[驻定高阶分隔](analytic/highmix.md) | 高比持续的实际概率仍待估计 |
 | X1315 | **[用祖先空隙及平移体积把高比对数放大到任意固定倍](sixshell/amplify.md)** | X1313、[稀疏祖先](extended/ridge.md)、[平移散布](equator/disperse.md)、[真实三处](analytic/remote.md)、[驻定内外分离](leaf/separate.md) | 细层盒半宽可为任意小的固定负幂，阈值系数先于空间和时间余量选定 |
+| X1316 | [大于三的幂只须用于实际一侧的镜对，得最高矩改进](activation/compare.md) | X1294、X1297、X1305、X1309、X1312 中的整盒恢复 | 条件为实际端内侧有界分解的余项有高于三的空间幂 |
+| X1317 | **[单个聚点无可独自保留的三次正底轨道就有 W，且反例须有真实窗口上可见的高壁值](activation/visible.md)** | X1312、X1316、[有限高度消去](extended/admissible.md)、X1298 | 不限磁重数。未排除真实可见的三次非磁正底 |
+| X1318 | [两实际时刻的互距次数](extended/polar.md)、[后验余项求差](extended/versus.md)、[共同选势](extended/partner.md)给[实际整柱和漂移高阶割线](extended/secant.md) | X1305、X1309 | 共同驻定参照，互距下限可取任意预设大次幂 |
+| X1319 | [共同光滑延拓上的误差变化](extended/elastic.md)和[相对熵扣除磁项后的近似数据处理不等式](extended/entropy.md) | X1305–1306、X1318 | 保留互距的二次及到驻定律距离的近 $\rho-1$ 次，未得严格压缩 |
