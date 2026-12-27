@@ -54,3 +54,4 @@
 | O48 | [多项式熵下的低阶行和](sector.md)。若双层权的熵至多 $C s^{-M}$，$M\ge1$，两端只需 $p>2/(1+\sin(\pi/(2M)))$ 次矩 | O46–47、对称 Markov 热步的复时间收缩角。仍要求完整端的行和 |
 | O49 | [倒时间熵与一阶尾](residue.md)。$sE[W_s\log^+ W_s]$ 有界时，O46 只需完整两端行和一阶一致可积 | O47–48。实时间核的纯虚极点使主要贡献成为有界的真实热步 |
 | O50 | [短板全纯逼近和时间切面的费用](contact.md)。有界真角权与正离相位的欧氏时间配对为 Gevrey 二阶。若斜面附近的表以 $L\log L$ 切面费用达到 $e^{-cL}$ 精度，则可唯一延拓 | O29、[真表分隔](../pulse/rigid.md)、[全正一臂](../aperture/kernel.md)、[面芽插入](../comparison/germ.md)、[全尺度曲率](../cofinal/bound.md)。未证所列斜面精度 |
+| O51 | [小孔的非磁热范数与同层相位](annular.md)。局部任意量子收缩的非磁热范数和任意远端的相位差均为 $O((r/s)^{4\gamma})$，$4\gamma>2$。两孔同时缩小再乘第二份，保留全部幂次 | [双切口](../density/hole.md)、[任意切口](../surplus/plate.md)、[两孔坐标](../armmotion/product.md)、[物理协变](../armmotion/boost.md)、[实时间空档](../equality/phase.md)。尚无相邻片联合的同率比较 |

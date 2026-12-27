@@ -44,5 +44,8 @@
 | S38 | [整格窗的位移标记](wave.md)。立方及内部有限群不变的 $0<\lambda\le3$ 层在全空间有 $\mathcal S_\infty$ 值分布，作用于 $\sigma>\lambda-\beta$ 的 Hölder 窗。非零频率按 (3) 精确更新，能量三的整格积分就是正式中心代表 | S36–37、[正式整格谱](../relative/variation.md) |
 | S39 | [真角穿面的条件信息密度](seam.md)。预读有限张 Lipschitz 图固定宽度邻域中的任意点表，间隙 $r$ 处有 $E\exp(c\lvert i\rvert)\le\exp(C(R/r)^2)$ | 无 W。[局部条件信息上盖](../guard/square.md)、[固定比例删边](../stress/volume.md)与[标准柱曲率 H](../column/history.md)。只要求间隙的内部完整 |
 | S40 | [预读后的条件秩与真面切口](row.md)。固定比例的条件联合律有任意阶秩幂，对调条件行的 $L^1,L^p$ 后只损任意小幂。真面切口对整壁及其余全部面角的预测同真空波函数相差 $O((h/l)^{1+\eta})$ | S39、[保留第一处低秩](../twoleg/segment.md)、[再访开孔](../twoleg/raw.md)、[两侧矩阵元](../twoleg/slit.md)，首项再用 S34 |
+| S41 | [半壁乘积检验](sign.md)。任意量子切口对正距联合记录的总变差平方按允许共用余面角的两端乘积检验计费。允许任意固定几何点组 | S40、[对角积分](../twoleg/slit.md)与[高斯取号](../channel/round.md) |
+| S42 | [双端联合量子切口](plate.md)。每端固定 $m$ 孔和一枚联合量子收缩，中面小事件的代价至多 $C_m P(E)^{1/2}$ 加两侧 $\sum_i(r_i/l)^{4\gamma}$ 的乘积乘 $C_m$ | S41、[双端双低](../density/hole.md)、[真壁迹类](../twoleg/matrix.md) |
+| S43 | [允许全部余面控制](control.md)。任一非磁热向量的模方同真空律忽略一个小孔后的亲和度至多 $C(r/s)^{4\gamma}$。同一事件可同时容许任意一片丢失 | S42、[中面稀有事件](../operator/annular.md)、[两孔坐标](../armmotion/product.md)。尚不能一次丢掉整组 |
 
 S1 至 S10 的推导没有使用标准柱曲率或固定剂量正场检验。S11 与 S12 使用了这两项由 W 推出的结论。S2 不直接涉及横向二阶矩长度，也没有把有限场上界传到全正边界。S5、S6 中的磁化指数用 $2\Delta$ 表示，避免与本页的正场参数 $q$ 混用。

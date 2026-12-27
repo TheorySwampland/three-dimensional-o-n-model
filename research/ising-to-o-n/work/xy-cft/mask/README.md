@@ -49,5 +49,8 @@
 | Ma43 | [保留整面系数的逐盒预测](direction.md)在原格给近端总变差的二阶界 $R^{-1+\epsilon}$，及两盒平均绝对条件协方差 $R^{-2+\epsilon}$ | W、U、Ma7、Ma26、[条件秩](../twoleg/segment.md)和[偶部尺度](../witten/gap.md)。两端均可使用整张中面 |
 | Ma44 | [消偶矩的单腿组合](packet.md)在热距离 $s^\lambda$ 时有一阶范数正幂，任取 $\lambda<2-2\Delta$ | W、U、Ma28–29、[共用外端增量](../twoleg/frame.md)、[薄盒两向预测](../twoleg/sliver.md)、[去首项的奇部界](../witten/gap.md)。消矩阶数依赖目标指数 |
 | Ma45 | [恢复原时间积分](integral.md)在某个 $p>1$ 强收敛，去掉 Ma40 的磁维数附加限制 | W、U、Ma36、Ma39–40、Ma44。尚未得切向局部可测性 |
+| Ma46 | [自由环的共同二值事件](wire.md)若在内外两层均可旋转不变地读出，可送到六根独立正侧壁直筒，两个对角块的质量保有正下界 | 无 W。[小接线](../smoothing/pin.md)、[低维公号](../density/line.md)、[双号转移](../density/balance.md)、[六臂](../screen/crossbox.md)、[正背景](../risk/background.md) |
+| Ma47 | [正侧壁的热回返](pillar.md)把 Ma46 的异常压到单个正能级上的近非负单位向量，对自由端的归一投影至少为一 | 无 W。Ma46、[自由侧壁热对角](../operator/return.md)、[稀有低能](../relative/rare.md)。未排除这样的能级 |
+| Ma48 | [近非负能级的角动量系数](fourier.md)在二阶中由首向量控制，给整数链上一份有界近本征函数 | 无 W。Ma47 的正侧壁或相同估计下的自由侧壁，角动量表取整层 |
 
 Ma9 的[交错配对 (7)](frame.md#同一个反对称核)仍须给出 $o(N)$。Ma12 能压低两侧同时经过一个孔的条件协方差。将它用于[阶梯推进 (5)](../membrane/front.md#条件预测的交错一次差)时，还要处理得分增量乘一侧条件变化的项。单凭一侧增益，尚未证明第一轮的有号求和消失。

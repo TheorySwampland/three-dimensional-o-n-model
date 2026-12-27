@@ -1464,3 +1464,15 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X716 | [混合补表的链式上盖](armmotion/chain.md)限制大盒见证只能落在小概率事件。[逐个私有数的消去](weakform/doob.md)使贯穿真实切向只取决于给定磁场后的读数 | X666、X670–672、X674 | 前项损失矩阶。后项须读位严格内支及缓增控制，未给切向的全局非消失 |
 | X717 | [驻定律的有限盒四角](multiplication/stationary.md)、[最高阶根方程](multiplication/socle.md)及[真实余项的扩张](multiplication/extension.md)可在每个底点读同一形式漂移 | X673–674、X707、X709、X715 | 还需实际余项的盒权、非消失与三次层权弱势。未要求解析截面 |
 | X718 | [平坦方向的精确实形式弧](relative/arc.md)及[共用一条弧的两枚标记](relative/family.md)给两独立维三方向。两方向全平面三点数逐阶消失，第二个还可保持磁维数 | X709、X673、X715、X717 | 在各阶实际展开及配对条件下用于全列选择失败的反设。尚未从 XY 排除此正式场 |
+
+## 切口、隐藏荷和三能临界情形
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X719 | [两孔中面密度](density/hole.md)在非负量子切口下给 $C P(f)^{1/2}+C(r/l)^{8\gamma}$。[时移与同面配对](operator/annular.md)在非磁空间得单端 $4\gamma$ 次幂，$\gamma>1/2$ | X698、X693、[双接线](clock/double.md)、[切口分裂](clock/shell.md) | 任一磁聚点，先给两侧各一孔 |
+| X720 | [半壁乘积](surplus/sign.md)、[多孔纠缠切口](surplus/plate.md)和[孔外控制](surplus/control.md)给丢失一片时的辨认误差。[磁压缩为零的真壁切口](twoleg/vanish.md)趋零 | X719、X693、X412–414 | 固定片数及分离比。未转到自由壁的相同范数 |
+| X721 | [两孔独立重抽](clock/defect.md)落在真律零区的概率至多 $C_b(r_Dr_E/a^2)^b$，每个 $b<4\gamma$。可同时测可数多局部相位 | X719、X693、X500、X490 | $a$ 为两孔间隙。未证明整面标签消失 |
+| X722 | [非磁物理荷下界](pairball/charge.md)为 $2\Delta_2>2$。[全物理荷的类空插入](copy/spacelike.md)跨场连续 | X691–695、[双切口尾](screen/pairflag.md) | 不动场，未排除三能临界层 |
+| X723 | [体积律的可读部分](fixed/part.md)按正底射线取一完整物理荷。[等变球内点](pulserow/escape.md)使方向平均相对熵斜率至少为二。[双曲卷积](pulserow/hyperbolic.md)及[正跳过程](pairball/levy.md)实现抽象体积等式 | X701、X692、X656、X500 | 双曲模型不属 XY。体积饱和、保球对称和正热步本身尚不够 |
+| X724 | [任意平衡标号的严格正核](oddgain/strict.md)和[有限带插值](oddgain/control.md)使去真空的内部单态齐次层仅首标量能在所有同步正读数上保持正号 | X659、X627–628、X600–601 | 未推出单个中性复磁词的同类结论 |
+| X725 | [正侧壁稀有态的角动量系数](mask/fourier.md)受有界整数流测试控制，具有一致平移抵消 | X702、[簇号倾斜](clock/cosh.md) | 尚未排除该能级 |
