@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**三、四分量在任意固定被动场的[活动相界](work/screen/graph.md)有统一的研究证明候选。** 固定 $\kappa>0,\ u,h\ge0$，在 $\gamma\ge\kappa$ 上，活动周期磁化率发散当且仅当 $\gamma\ge A_h(\kappa,u)$，而 $\gamma>A_h$ 即有活动自发磁化。任一发散点还可只增单点势、只减被动键或只减正被动场，任意小余量即有序。等强端的磁化单独读取。这个结论使用[带场的整轨反证](work/screen/orbit.md)，尚未判定活动、被动键同时等量增加时的方向。
+
 有被动场时，[片状已钉背景的换缝](work/screen/seam.md)只付棱长和次线性热余量，[两次接线间的半径表](work/screen/wire.md)给小接线比平方根更快的幂。[整球预测](work/screen/predict.md)和[条件信息](work/screen/report.md)保留全部真坐标，后者把辅助高斯报告限制在活动平面。
 
 在固定正被动场的单点势开段反设下，[三分组行列式](work/screen/minor.md)保留一项表协方差，利用远侧两枚磁窗的集中恢复所需的一次尺度比。[两种相对幂](work/screen/base.md)和[真实齐次场定标](work/screen/scale.md)由此给出 H965–H970 的原表前提。

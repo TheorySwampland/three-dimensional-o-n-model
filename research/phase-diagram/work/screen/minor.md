@@ -5,7 +5,7 @@
 三维三、四分量，有固定非负被动场及非负单点易面。活动平面零场。沿用引文的 $G,g_R,u_R,X_R,b_R,d_R$ 及二荷纪录 $B(s)$，用 $v$ 记真单点势。$\lambda$ 记平方半径表律。假定在一段内有下列输入。
 
 * 真实普通二点、二荷与单链保留引文[带标签和定量旋转的格点输入](../enhancement/history.md#适用于两块不等强的格点输入)，至该文 (4) 为止。特别在 $B(s)\lesssim b_s$ 有壳平均 $H_{UU}(0)\gtrsim b_s g_s$ 和对应的一访逐项上盖。
-* 对几乎每个 $v$，有 $g_R\lesssim R^{-1-\epsilon}$、$g_R\gtrsim R^{-3/2}$，$\epsilon>0$，且 $u_R\lesssim g_R$ 时有 $d_R\gtrsim R g_R/\log^3(2R)$。单位条件角二点有[全阶正矩上界](../enhancement/upper.md#结论)，普通自由角图在该表上给出真实条件磁词。表的增量按 $v$ 用[单点导数](../track/site.md#参数微分和有限图)。
+* 对几乎每个 $v$，有 $g_R\lesssim R^{-1-\epsilon}$、$g_R\gtrsim R^{-3/2}$，$\epsilon>0$，且 $u_R\lesssim g_R$ 时有 $d_R\gtrsim R g_R/\log^3(2R)$。单位条件角二点有[全阶正矩上界](../enhancement/upper.md#全表上倾斜)，普通自由角图在该表上给出真实条件磁词。表的增量按 $v$ 用[单点导数](../track/site.md#参数微分和有限图)。
 
 则对几乎每个这样的参数，若 $s\le R$ 二进、$B(s)\lesssim b_s$ 且 $u_R\lesssim g_R$，有
 $$
