@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+[普通桥的全部时间矩](work/targetclock/sequence.md)在[齐次周期](work/targetclock/volume.md)及[单强轴](work/approach/solo.md)不付体积。[真实改键](work/targetclock/operator.md)把四分量的两个温差窗口以次幂损失带到三分量。[被动场几何平均宽度](work/approach/geometric.md)在 $N=3,4$ 的整个零磁化集给出[相界下幂](work/approach/gatepower.md)。[强块加场](work/approach/align.md)另给[磁化上幂](work/approach/nearzero.md)。
+
 [三访分档](work/targetclock/ramsey.md)用同一桥上的取样替代三分量缺失的[实号单调](work/approach/scalar.md)，只需两根最强空轴。[实际键的双向窗口](work/approach/sandwich.md)在三、四分量的可和侧给 $S L_*\gtrsim\operatorname{dist}^{-2}$，其中 $L_*$ 是真桥平均步数。[有场位移](work/approach/budget.md)另保留两个标记间的体积。
 
 在同一收缩段反设下，[两种相对幂](work/enhancement/turn.md)和[齐次场两荷分解](work/enhancement/loft.md)已移到有限尺度。后续[加权斜率](work/enhancement/sandbar.md)允许普通与二荷的单点端因子没有统一高矩。
