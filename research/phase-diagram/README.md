@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+[真实右邻上盖](work/upgrade/double.md)已加强到 $\exp[-\exp(c b^{-\epsilon})]$。假设只需要三、四分量减小被动键后仍零磁化，$b$ 为正的逆温增量。四分量的[局部次数大偏差判据](work/upgrade/cell.md)若能成立才给固定温差。
+
 三、四分量有[冻结曲率到真实曲率的传递](work/passage/relay.md)。在某个正减量的原始无场表上，若条件圆周的固定比例环带曲率依概率紧，则每个较小减量包括原温的真实环带曲率一致有界。这个传递不预设无序。另在有限图上，[被动齐向分隔](work/passage/cut.md)给活动记录的单向密度比较，代价指数是两组活动硬端曲率的平方。
 
 四分量若有[真实减键无序带](work/enhancement/interior.md)，几乎每个内点的磁二点满足[全部相对幂](work/enhancement/board.md) $(R/s)^{1+\epsilon}\lesssim g_s/g_R\lesssim(R/s)^{3/2-\epsilon}$。普通磁场的每个缩放聚点均非高斯，且[两任意弱端命中界](work/enhancement/harbor.md)在大概率的同一张半径表上成立。这里保留了被动块的真实配分。
