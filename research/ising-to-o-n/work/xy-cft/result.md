@@ -2402,3 +2402,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1230 | [输入的零方向及单次条件振幅调整](sixshell/oscillation.md) | X1228、[私有核](leaf/stage.md) | 需要母胞还留一只未开的子格 |
 | X1231 | [有号读数的带场自由预测](massive/annulus.md)和[球面格胞](massive/grid.md)给**[稠密三维体积中的全阶展开](massive/polymer.md)** | [稀疏气体](guard/polymer.md)、[正场壳](screening/wall.md)、[带号读数](equator/double.md) | 初始活动要求带场预测的加权小量，整壳要有正场 |
 | X1232 | [避开固定极帽的低次上盖给全部球面半径上共同无零圆盘](massive/pole.md) | 独立引理，[用于球面](massive/README.md) | 低次的位置分解须与所选极点无关 |
+| X1233 | [有同号横簇时的断环下界](closure/sandwich.md)及[接出点在商空间的零维像](closure/quotient.md) | X1217、[方向像](pulserow/ratio.md)、[实际载体](pulserow/carrier.md) | 仍允许只有任意短的等价点对积累 |
+| X1234 | [条件矩可分别指定](sixshell/reservoir.md)和[只用真实分数的条件方差逆](leaf/variance.md) | X1228、X1230 | 两种单次转移工具，沿整条路径另需相乘 |
+| X1235 | [等变光滑模板按整链换图](massive/template.md)及[体积级碰撞积分](massive/point.md)给球面磁压强在驻定弧上取对数前的统一复界 | X1232、[固定磁带](analytic/spectrum.md)、[驻定磁表](leaf/formal.md) | 只在实基点用自由壁，尚需对数低次的局部分配 |
