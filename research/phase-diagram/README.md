@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+有序区的一处重接给[带原点通场腿的严格正响应](work/relink/tag.md)。不加该腿的响应与它的比值趋于刚度的导数，尚缺带腿到原差的符号传递。[跳率恒等式](work/relink/clock.md)与[非负鞅](work/relink/score.md)把代价放在实际减时路径上。[给定别处重叠后的反例](work/relink/fold.md)排除了另一种逐条件正性。
+
 [有限回路数的球谐界](work/extremal/rank.md)对任意 $j$ 得到指数 $j(j+N-2)/(N-1)$，常数依赖回路数。对于 $j=2$，[多路并联后反复串入热核](work/extremal/parallel.md)没有常数损失，依据为[负对数角导数的凹性及时间比](work/extremal/force.md)。若一般图精确指数失败，[有限极小图](work/extremal/witness.md)在最少回路上达到且任意拆点的一阶代价都为零。
 
 四分量若互补平面减键后仍有无序温带，则带内几乎处处的固定表磁二点有[共同的端点因子](work/enhancement/factor.md)，在[一致的正负矩](work/enhancement/unit.md)的范围内无需任何幂损失。[任意固定枚分离磁腿](work/enhancement/leg.md)仍逐端使用相同因子。该温带的存在性尚未确定。
