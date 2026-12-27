@@ -51,3 +51,5 @@
 * S31 [同一物理网的平带下界 (1)、(6)](strip.md)用 S30 的第二份增量、[矩形分离](../guard/square.md)、[实际矩形极限](../cofinal/rectangle.md)、[原格矩形逼近](../guard/strip.md)及[同列的率](../comparison/tilted.md)直接支付 $Z_P(2R)$。只需一只长矩形，另有端部分档的定量版。
 * S32 [同向词的全部拼接 (1)–(4)](repeat.md)在[短词递推](../selection/pulse.md)的表上利用 S30–31，给两种纯脉冲的费用率、任意两长度的拼接和全部二进长度的归一拼接和。若直臂初斜率不超过条带率，固定严格平均速度后送步长所得误差为 $O(\sqrt\epsilon)$。实际管的直臂比较及续臂见[运动臂](../armmotion/tube.md)，两类局部差见[等末端替换](../pulserow/replace.md)。
 * S33 [正末端试验与原格开邻域 (3)–(9)](gap.md)由 S32、[严格运动臂](../armmotion/tube.md)、[短词递推](../selection/pulse.md)、[同列有限臂](../selection/contact.md)及[真条带](../comparison/tilted.md)得到。严格速度下全部二进拼接或[保留续臂的标记](../surplus/trial.md)的正上极限迫使一段半径及所有短臂出现统一严格差额。误差按预选臂长的 $\log_2(7/6)$ 次幂计，接[局部输运](../secant/local.md)与[轨道总量](../secant/flow.md)后，平静场及任一轨道两头聚点在各半径均取等。
+* S34 [归一化多盒和指定一端的真实后验 (1)–(4)](condition.md)由[全角删边](../../ising-ii/annulus/twist.md)、[单轴与无号记录](../risk/uncolored.md)及[真实匹配](../relative/matched.md)给出。允许任意远端第一色、未着色的第二色开闭及固定阶一般字母偏置。中间报告按同一模型生成。未预设 W。
+* S35 [任意互离盒的第二色真号 (1)、(4)](cluster.md)由[单轴及无号资料](../risk/uncolored.md)和[截断穿越](../risk/truncated.md)给各盒一组外连簇真号的双向密度，允许盒间异号。每个盒可依本盒无号记录自适应选一枚批准读号的簇。两端交比误差为半径比的严格高于半次幂。未预设 W。

@@ -1257,7 +1257,7 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | 编号 | 结论 | 上游 | 外加条件和未决项 |
 |---|---|---|---|
 | X581 | [带限再平均](relative/filter.md)放宽相对互易的误差。[对数二点作几何平均](column/mean.md)后，固定有限个小窗检测多项式折扣峰。[单个实读数的单侧差分](column/crest.md)在上极限附近给 W 的充分判据 | X529–530、X420、X527 | 尚缺实际二阶下界。对二点的有限窗检测在平均后成立 |
-| X582 | [实稳定次数表的协方差](column/loewner.md)满足 $e^{-\operatorname{osc}u}L_\psi\preceq L_{\psi+u}\preceq e^{\operatorname{osc}u}L_\psi$，指数常数一最优 | 非负系数齐次实稳定多项式。应用于 X465 | 含给定次数后的余表，允许正外权，未扩至任意有号观测 |
+| X582 | [逐位置取补的正二次型](column/loewner.md)细分[实稳定次数表的协方差比较](charge/hessian.md)，有 $e^{-\operatorname{osc}u}L_\psi\preceq L_{\psi+u}\preceq e^{\operatorname{osc}u}L_\psi$，指数常数一最优 | 非负系数齐次实稳定多项式。应用于 X465 | 含给定次数后的余表，允许正外权，未扩至任意有号观测 |
 | X583 | [自由端稀有低能](relative/rare.md)若存在则可取全对称正能级、负部消失的单位向量，自由端谱相对真空有至少一的原子 | X532 | 仅有限自由横截面，未排除这种原子 |
 | X584 | [近极大标签的分散](interior/scatter.md)允许小高斯扰动以固定正概率分别命中两组。[二值后验占据律](interior/balance.md)在临界尾率下为 $\operatorname{Beta}(2,2)$ | X459、X521、X457 | 前项在 W 和不共形下使用。后项对固定标签，尚未由二值量控制整组大的特征值 |
 | X585 | [删方盒和内胞小位移](sampling/grid.md)及[只留网格薄壁](sampling/wall.md)保留非零三形式配对，$O(l^2\log^2 l)$ 枚窗足以使外微分小于任意负幂 | X521、X454 | W 且不共形。网距 $r$ 壁宽 $w$ 时误差至多 $e^{-c l w/r}$ |
@@ -1305,3 +1305,17 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X612 | [固定角的所有实现](selection/critical.md)给 $m$ 在 $F$ 上连续且 $m(F)=m(K)$ 为闭区间。[两弧管的逼近](selection/accuracy.md)给统一幂次。[一枚远端控制位](secant/flag.md)使同一对有限直臂可区分全部不动场 | X597、X609、X420、X540、X591 | 未证明无控制的同一臂长可区分全部场。原格的时间起点可依赖角度 |
 | X613 | [两层读数的选择](selection/level.md)将 W 限至固定 $m,\Delta$ 纤维的连通性、固定 $m$ 时维数的区间及晚期访问覆盖的势值区间 | X609–610、X612 | 三类排除条件未齐。若 $F$ 至多可数则充分 |
 | X614 | [有限字母的实际匹配后验](relative/matched.md)给空间指数分隔及根条件比的任意固定阶均值尾。[反向预测](relative/reverse.md)在多项式加权窗层上收敛到常数，有限幂零扰动的归一不变泛函唯一 | X154、X185、X411–415、X515 | 在固定共形场片上按真实概率平均。尚缺步差单位下的强入口及正向相容、互易 |
+
+## 净端点四阶、单轴和薄板的相对密度
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X615 | [给定次数的复相位](column/acute.md)在实偏移后给实部的 $\cos d,\sec d$ 比较及全阶导数估计。[四阶恒等式](column/fourth.md)将逐对四次差减四阶累积量写成非负亏损，支配逐位置余量的平方 | X582、X465–466、[实权锐角](charge/acute.md) | 复权按锐角假设，四阶式适用于齐次实稳定表 |
+| X616 | [净端点方差的对数场斜率](column/slope.md)介于零与 $2-c$ 之间。[四阶亏损的局部下界](column/deficit.md)和[反向界](column/balance.md)给任意紧支实测试 $D(f)\asymp\sum_B E_B(f)^2$。微小支撑上为方差平方的 $3+o(1)$ 倍 | X615、X421、X528、[齐次正场谱隙](operator/bulk.md) | 无 W。正场在固定尺度紧带，按文中格胞均匀位置和相应连续点表 |
+| X617 | [去端内作用的两色亏损](density/bare.md)保留四臂幂。[将低维集并入两枚公号](density/line.md)有反向幂次比较。[跨端实路](density/parity.md)的段数有指数矩，奇偶差读出固定振幅的符号接线 | X565–567、X367、[相对转角](../lee/phase/angle.md) | 低维集的局部覆盖指数严格小于 $2\gamma$。段数矩单独不控制奇偶差的下尾 |
+| X618 | [两方孔的标签](hitting/label.md)取遍同一离散荷群。伸缩不动场上直边窄隙 $s$ 时，固定荷平移的平均 Hellinger 平方为 $O(s\log(e/s))$ | X500、X535、X568、X490 | 未排除非平凡荷群 |
+| X619 | [分离记录的位移得分](interior/entropy.md)及[面积费用](interior/shift.md)给 $\|d S\|_p\lesssim\sqrt{Kp}+p$ 及邻近位置两向密度矩，$K=(1+R/d)^2$ | X412–413、X368、[真实热算子](action/direct.md) | 无 W。固定正间隙 $d$，另一端可为无界半空间 |
+| X620 | [两张薄板间的量子收缩](clock/plate.md)和[整壳比较](clock/shell.md)将外壳密度的尾交给单色 Ising 接线的尾。[传回原磁网](clock/relay.md)给 $\mathcal K_0=\mathcal H$ 且 $M(O)=N(O)$ 的充分条件 | X617、X568、X534、X526 | 无 W，后一结论还需固定方环上给定振幅后的单色接线紧性 |
+| X621 | [双层权的图投影](operator/strip.md)、[复时间转线](operator/sector.md)及[纯虚极点](operator/residue.md)给相位差消失的端点条件。熵为 $O(s^{-1})$ 时只需两端完整行和一阶一致可积 | X568、X619、[正端回返](action/direct.md) | 未由实际两孔给出所需熵及行和控制 |
+| X622 | [单轴远端条件下的多盒分离](screening/condition.md)及[每盒一枚外连簇号](screening/cluster.md)给有余量的互离盒之间逐记录双向密度比较。两端极宽环的对数交比为 $O((r/R)^\gamma)$，$\gamma>1/2$ | X614、X367、[单轴与无号开边](risk/uncolored.md)、[截断簇](risk/truncated.md) | 任意第一色真值及限定的第二色开闭和标签。未允许第二色任意固定符号 |
+| X623 | [每胞只问一枚第二色外连簇](hitting/seed.md)可作真实更新的两位入口，先走一步可用全部匹配字母 | X614、X622、X154 | 仍有入口细胞数的损失。尚未得到任意粗字母历史的统一屏蔽 |

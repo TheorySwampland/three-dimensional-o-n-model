@@ -29,6 +29,8 @@
 | Ht23 | [同一半面内的欧氏读数](lift.md)。有界真空零读数支在固定空间半面内时，其欧氏板算子和伴随均消去整个 $\mathcal K_{\rm loc}$。共同标签的任意固定高度半壳因此实现相应热夹投影 | [原格谱锥](../../ward/flux/cone.md)、[真实量子块](../energy/band.md)。后项另用 [A14](../armmotion/hemisphere.md) 和 [A15](../armmotion/pinching.md) |
 | Ht24 | [漏孔整面与正负两块](gap.md)。对漏掉任一固定开孔的时间零整面，联合读取其正负两侧各一只有正时间间隙的有界真盒，真空概率趋零的事件对两端局域物理态仍趋零。单侧时有强消失 | Ht23、[两孔条件乘积](../armmotion/product.md)、[任一小盒循环](../cofinal/generate.md)、[反向绝对连续](../entropy/reverse.md)。逐磁聚点适用，未覆盖触面竖壁 |
 | Ht25 | [边带相位抵消](collar.md)。非平凡对角对称在任意正余量 $\eta$ 内的局部实现必弱趋零，与宽 $O(\eta)$ 边带的量子读数配对至多 $O(\sqrt{\eta\log(e/\eta)})$。精确收圈若有非零交织即排除该对称 | 伸缩不动的磁聚点、[紧对角群](../comparison/symmetry.md)、[局部实现](../screening/local.md)、[正伸缩群](../cofinal/dilate.md)、[平面量子最大相关](../../ising-ii/maximal.md)。未证明能取非零极限 |
+| Ht26 | [同一荷群中的共同标签](label.md)。两只正距方孔的标签取遍同一离散群，编号差给出全局对角对称的特征标。伸缩不动时直边间隙 $s$ 处每个固定荷平移的平均 Hellinger 平方为 $O(s\log(e/s))$，$d$ 个独立荷给条件熵下界 $\frac d2\log(1/(s\log(e/s)))-C$ | [两孔表示](../armmotion/product.md)、[局部相位](../screening/local.md)、[本征支撑](../armmotion/boost.md)、Ht25。第一项逐聚点，未排除非平凡荷群 |
+| Ht27 | [每胞一枚横色外连簇号](seed.md)。两位等变报告在同一真自旋耦合下距理想正弦核至多 $C\epsilon\lambda^3$，可作真实重块的入口，终点律仍能辨认双色场 | [穿越簇数尾](../risk/truncated.md)、[单轴开边](../risk/uncolored.md)、[逐聚点真盒分隔](../aperture/cube.md)。终点项另用[真实重块的局部条件](../relative/step.md)，尚未限制成整表只问一对 |
 
 [完整窗的无零原子检验](../pruning/window.md)仍须控制整条普通桥在指定分隔带上的短时间。[按首次损失停止](../twoleg/clock.md)已有另一份候选证明。Ht5 控制的是给定前缀的均值，计入所有后来的返回。即使到达带的内侧才停，Ht3 仍成立，故不能直接逐层作为首次穿越的成功率相乘。
 
