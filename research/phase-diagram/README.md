@@ -7,7 +7,9 @@
 
 ## 磁化率与有序
 
-**四分量的弱块反向比较已有[双重指数的范围](work/stream/surplus.md)。** 用[同一角图上先求行和](work/stream/row.md)和[有限搜索](work/stream/brief.md)，在 $\delta=\gamma-\kappa+u$、$\ell=1+\log(\min(V,1/h))$ 且 $\delta(1+\log\ell)^B\le1$ 时，活动点积对两块键的响应绝对值都和单点势响应同阶。[正场相界](work/stream/stroke.md)满足相同局部条件时斜率不损对数。各向同性基点减被动键 $s$ 后的磁化至多为加 $Cs$ 单点易面后的磁化加 $K\exp[-\exp(c s^{-\eta})]$。尚未判定两块响应相减的符号。
+**三、四分量的两键相界已有[全段统一斜率界](work/stream/graph.md)。** 四分量在[有序抽取半径](work/stream/inward.md)时把被测角词附近的内盒留到最后，弱轴换色使预读的总费用只随场与强弱差中较大者的倒数多项式增长。接[等强实验](work/stream/full.md)后，任意活动角词对弱块普通键的总响应绝对值与单点势响应同阶。被动减键和单点易面之间的磁化比较没有余项。主问题仍须比较斜率和一。
+
+**前一步的四分量反向比较有[双重指数的范围](work/stream/surplus.md)。** 用[同一角图上先求行和](work/stream/row.md)和[有限搜索](work/stream/brief.md)，在 $\delta=\gamma-\kappa+u$、$\ell=1+\log(\min(V,1/h))$ 且 $\delta(1+\log\ell)^B\le1$ 时，活动点积对两块键的响应绝对值都和单点势响应同阶。[正场相界](work/stream/stroke.md)满足相同局部条件时斜率不损对数。各向同性基点减被动键 $s$ 后的磁化至多为加 $Cs$ 单点易面后的磁化加 $K\exp[-\exp(c s^{-\eta})]$。尚未判定两块响应相减的符号。
 
 [固定投影后的纵向符号](work/approach/screen.md)给出跨边界的逐记录多项式放大界。[球谐串联](work/manyaxis/heatcount.md)另有超几何次数公式，[弱并联](work/manyaxis/harmonicjoin.md)可在任意球谐起始次数上保留热核幂界。
 
