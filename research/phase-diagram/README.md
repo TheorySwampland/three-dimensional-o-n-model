@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+[收缩单点势段](work/enhancement/stair.md)的定量路线已有[场尺度](work/enhancement/oath.md)、[小接线](work/enhancement/narrows.md)、[真报告分隔](work/enhancement/oriel.md)及[固定开角输运](work/enhancement/sluice.md)。仍缺所有聚点共同的两端共形实现和增长支撑下的峰值反证，未得到伸展指数型的磁化下界。
+
 [外腿各一次预测](work/screen/pair.md)和[差分任意矩](work/screen/filter.md)把一访超额的余图检验降到两枚一阶绝对预测。[冻结符号行分散](work/screen/spread.md)及[弱报告漂移](work/screen/dose.md)是两个尚缺证明的充分条件。
 
 [普通桥的全部时间矩](work/targetclock/sequence.md)在[齐次周期](work/targetclock/volume.md)及[单强轴](work/approach/solo.md)不付体积。[真实改键](work/targetclock/operator.md)把四分量的两个温差窗口以次幂损失带到三分量。[被动场几何平均宽度](work/approach/geometric.md)在 $N=3,4$ 的整个零磁化集给出[相界下幂](work/approach/gatepower.md)。[强块加场](work/approach/align.md)另给[磁化上幂](work/approach/nearzero.md)。
