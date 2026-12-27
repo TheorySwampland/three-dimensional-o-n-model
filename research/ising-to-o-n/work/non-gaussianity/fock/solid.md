@@ -6,13 +6,12 @@
 
 取三维最近邻零场单位球面，$N=3,4$，在[偶周期磁化率端点](../../continuity/endpoint.md#定理)先取该温度的周期热力学极限 $\pi$。假设 W。用 $3/2<\rho<2$、$s\to\infty$ 的宽二荷纪录 $B_s\lesssim b_s$。$q$ 为任意保留完整 $Q_R$ 的零场铁磁球面图，如[盒及单位](squeeze.md#原图盒与单位)。要求 $s=o(R)$ 及
 $$
-        \sup_{1\le d\le s} e_N(d,R)\longrightarrow0.                \tag{1}
+        m_R\sqrt{g_s}/b_s\longrightarrow0.                \tag{1}
 $$
-这里 $e_N$ 用[同向磁化费用](squeeze.md#比较)。例如可取
+这里 $m_R$ 是[外壁同向磁化](squeeze.md#原图盒与单位)，故由[全内尺度 (5)](squeeze.md#一组明确的倍率)有 $\sup_{1\le d\le s}e_N(d,R)\to0$。例如可取
 $$
    s\le R^\kappa,\qquad
-    0<\kappa<\frac{7}{90\,\xi_N},
-       \qquad \xi_3=\max\{2,(3\rho-1)/2\},\quad \xi_4=\rho-1/2 .
+    0<\kappa<\frac{7}{90(\rho-1/2)} .
                                                                     \tag{2}
 $$
 取任一共同分离子列。以下不再要求 $q$ 在盒外的任何半空间保持原样，$q$ 也不必来自桥。没有增加严格向外幂的假设。
