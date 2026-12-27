@@ -1292,6 +1292,8 @@
 | L191 | [真实线性磁通的窄谱窗](work/uniform/signal.md)与[对偶角和整数提升的总变差](work/uniform/angle.md) | L186–L187、L185、L147–L148、B82、B28、B79、L2、L168、L165、L170 | 普通软标量格，$c_0\le c<c_\chi$，冻结 Villain 质量 $M\downarrow0$。具有面对角反射的真空，任意标量二次项、$\lambda>0$，法向单面在 $[0,(2+\epsilon)M]$ 的谱质量至少 $M^{C_\epsilon}$，$M_X^\perp\le M_X^\parallel\le(2+\epsilon)M$。另若 $RM\asymp1$、$\lambda v^2\ge L_0$、$v\gg R(\log R)^{3/4}$，任一周期聚点和冻结自由角的角及提升在 $Q_{CR}$ 上总变差趋零 |
 | L192 | [有界一荷角片](work/uniform/patch.md)及[可见的两粒子阈值](work/uniform/visible.md) | L191、M55、B77–B78、L186–L187、M98、L148、M34、M54、L149、L185、B79、M1、XY 预测与谱锥 | $RM\to\mu>0$，$v/R\to\infty$、$\lambda v^2\ge L_0$。面对角反射真空逐层先读格步率，法向、切向单面及反号奇空间谱底乘 $R$ 均趋于 $2\mu$，非零磁荷的单位荷质量及平台乘 $R$ 均趋于 $\mu$。再有 L191 的强半径条件、定标法向谱 $\sigma_R([0,u])\le Ce^{Cu^\kappa}$、$0<\kappa<1$，任一模糊聚点谱底等于 $2\mu$，同时局部有界的切向谱极限亦然 |
 | L193 | [无流谱上界的单面距离下界](work/uniform/distance.md) | L191–L192、L186–L187、B82 | 取 L192 的面对角反射列，$R=M^{-1}$、$v\gg R(\log R)^{3/4}$。每个固定 $C_0,\epsilon>0$，$1\le n\le C_0R$ 时 $R^4\min(N(n),U(n))\ge a_\epsilon\exp[-(4/\pi+\epsilon)(n/R)\log\log R]$。无需法向谱上界，固定倍率距离仍损失对数幂 |
+| L194 | [局部态重叠和中性零频](work/phasebox/overlap.md)及[保留部分正规质量](work/phasebox/fraction.md) | L189、G246、P38 | 在磁像有界列上取平移、内旋转不变且化学势正能量的压强态。若中性零频单重、各固定盒与真空不能完全区分，则唯一传至局部正规磁态。若只给切线态和法向酉强星对应，不要求零频单重，每盒先取稀有事件再扩盒的极限上确界 $q<1$，则有权重 $1-q$ 的局部正规不变分量，密度满足 $\lvert b-(1-q)b_{\rm n}\rvert\le C q^{1/3}$ |
+| L195 | [稀有投影的方阵检验](work/phasebox/array.md) | L189、P35、G246、L194 | 原 GG 的全荷网，固定盒在充分稀疏的空间网格作类空复制。若固定正热时间下，真空稀有投影在任意预定正比例位置同时命中的热夹算子范数按命中数开根后趋零，则对单位面积平均能量有界的态，方阵平均命中概率也趋零。先扩方阵，再送观察尺度，最后降真空概率上界。未证原模型的检验前提 |
 
 ## P 两侧比较
 
