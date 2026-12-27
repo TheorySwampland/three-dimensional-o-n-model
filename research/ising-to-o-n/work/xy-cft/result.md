@@ -2135,3 +2135,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1082 | [粗化通道的一阶收缩](analytic/gain.md)及[逐代实际变化](analytic/iterate.md)给[相邻步的实际加权坐标](analytic/chain.md)和[固定律上的严格信息](analytic/limit.md) | X1074–1075、[共同概率通道](relative/step.md)、[整格根谱](modulus/packet.md) | 在实际秩一弧的内部，根方向是 $\partial U_3 A$，同一通道的相邻步可比。未将同一结论推广到跨访问的同参差 |
 | X1083 | [固定尖口的任意速率](closure/cusp.md)及[抽象反例](closure/block.md)，[最低荷的整侧熵率](closure/entropy.md) | X1065、[最低荷分类](oddgain/classify.md) | 速度可预定，空隙下界仍可依赖两点。未约束两侧联合律相对于独立配对的损失 |
 | X1084 | [正场外预测的根指数下尾](closure/predict.md)和[穿越小球的相位比较](closure/probe.md) | X1083、[真球正转移](oddgain/fixed.md)、[真外测](oddgain/compression.md) | 可给定整道窄层，在稍宽层仍有两号同时横穿的正质量。宽度差须固定 |
+
+## 小于二阶的变差与位移缩放
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1085 | [最小违反尺度](packing/young.md)、[位移二次展开](packing/scale.md)及[两个快端](packing/fast.md)给多项式梯度极限 | 实变量证明，动机为 X1072 | 变差阶数 $1<p<2$，三点系数沿表有变差控制，表方程有相应 Hölder 余量 |
+| X1086 | [半代数最小梯度的长度界](packing/gradient.md)和[多快谱下的慢线](packing/axis.md)把光滑三元式限到[一条完全平坦的临界线](packing/line.md) | X1085、X990、X1044–1045 | 环境三维，复二次方程 $B(z)z=0$ 只有零解 |
+| X1087 | [消元的非零四次项](packing/fourth.md)、[两条慢分支](packing/branch.md)给**[光滑三元式的统一 $p$ 变差界](packing/count.md)** | X1085–1086 | 实变量定理。要求三槽限制的定量对称性，尚须核对实际表的误差 |
+| X1088 | [实际亏损](equator/deficit.md)、[球面各位置的变分](equator/latitude.md)及[北极与平均](equator/center.md)给[磁压强的有限读取](equator/mean.md)和[同参压强的有号下界](equator/section.md) | X1054、X1070、X1078–1081 | 秩一非退化访问的内部子弧，平均窗内可取同一时刻对所有不动场给出下界，尚缺反向控制 |
