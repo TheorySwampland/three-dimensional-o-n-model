@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H434–H438 的[任意扣量表](work/relink/chess.md)有严格棋盘界。对单路的[真实终时得分](work/relink/arrival.md)，三分量在零磁化集附近的原点访问项严格有利，未访问项还须比较。另有[同点的精确平方和](work/relink/self.md)，将退序的必要发散压到非对角项。
+
 假设可严格削弱另一平面而仍无序，四分量[实际升温的磁化上盖](work/loading/slope.md)可提高至 $\exp(-c b^{-p})$，$b$ 是增加的逆温，$1<p<3/2$ 任取。新步骤是[在变大球内重排角荷](work/loading/replace.md)并让[次数在多层上传播](work/loading/shell.md)，从而把单点代价的对数幂降到任意大于 $2/3$。
 
 在假设 H306 的四分量真实无序带中，[普通磁化率增长历史](work/enhancement/history.md)给出二荷历史及[所有朝向的比较](work/enhancement/azimuth.md)。磁高斯极限可用[有号报告](work/enhancement/filter.md)和[二荷秩一](work/enhancement/refocus.md)，非高斯极限则由[同表两桥](work/enhancement/suture.md)迫使二荷平方乘体积不小于任意负幂。这些结论要求相应历史及好参数，尚未排除该温带。
