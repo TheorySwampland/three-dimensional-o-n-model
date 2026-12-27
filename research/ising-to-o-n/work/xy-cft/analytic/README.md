@@ -1,6 +1,6 @@
 # 从原格消元到不动场弧的解析坐标
 
-**研究推导，待复核。** 三维最近邻铁磁 XY，取 $\beta_\chi$ 零场自由态。记 $P$ 为伸缩不动磁聚点，$E_P$ 为内部及立方不变的能量三磁层。除 A6 外在基点用 $\mathcal K_P=\mathcal H_P$，不假定其它不动场满足同样的等式。以下结论都不预设真实割线。
+**研究推导，待复核。** 三维最近邻铁磁 XY，取 $\beta_\chi$ 零场自由态。记 $P$ 为伸缩不动磁聚点，$E_P$ 为内部及立方不变的能量三磁层。A1–A7 先在基点用 $\mathcal K_P=\mathcal H_P$，A6 连此条件也不需。A8 起把整个构造放宽至基点的非磁物理荷底能都不等于三。以下结论都不预设真实割线。
 
 [Ising II 的解析图](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/PolymerChart.lean#L85)将实际读数的识别和独立复变量上的有界延拓分开。XY 的[平均后验估计](../rayleigh/obstruction.md)在稀有事件上有解析性障碍。本目录选用任意多条原格消元链的磁矩，限定一次插入所动的链数，换取可迭代的全纯界。实际识别只用磁谱及原格散度的分离配对。
 
@@ -15,9 +15,16 @@
 | A5 | [有限控制路径](flow.md)对整张表给收敛的齐次展开和唯一性，另有闭路的二阶必要条件 | A4、[忠实性](../modulus/detect.md) |
 | A6 | [真实访问的平均引理](average.md)在有限相对长度下把端点差识别为精确三次方向，允许四次附近根分裂 | [实际格长速度](../copy/speed.md)、[自由壁传递第一式](../copy/relay.md)、[散度峰的旋度代数](../copy/peak.md) |
 | A7 | [实际不动场弧](visit.md)在秩一时解析到两端，任意秩在有界变差时由有限组有向磁路径唯一决定。给基点任意阶检验 | A3–A6、[秩一总变差](../comparison/variation.md)、[同层谱斜率](../copy/renew.md) |
+| A8 | [固定磁谱片及真实邻域](spectrum.md)分别放宽 A1–A7 的条件。无非磁三次底时给邻域内三次磁带的秩稳定 | A1–A7、[单镜到六臂](../screen/crossbox.md)、[实际高度尾](../extended/height.md) |
+| A9 | [任意重数的分数步](fraction.md)在真实格长给 $u_*=v+O(a^2)$，含非对称矩阵 | [三次根递推](../extended/history.md)、[单重的分数步](../extended/triad.md)、[实际截断](../extended/truncate.md) |
+| A10 | [真实图的格长微分](actual.md)允许点数随格长增加，每条未改链均保留收缩 | A1–A2、A8、[无散 Ward 式](../copy/ward.md)、[局部改动](../extended/contact.md) |
+| A11 | [一条新臂](point.md)在空位上把真实散度换成一个标量导数，相邻选择差二阶 | A9–A10、[梯度穿过消元](../extended/history.md)、[三臂分部求和](../extended/triad.md) |
+| A12 | [中心化的两端更新](shell.md)把接触和远端各壳的标量恢复到二阶，保留壳数的正幂 | A3、A10–A11、[一荷余项](../extended/contact.md)、[各腿的单位](../mobility/kelvin.md) |
+| A13 | **[整张真实表的方程](drift.md)** $\dot Y=\mathcal U(Y)v+O(a^2)$，$\dot v=-D(Y)v+O(a^2)$，$\mathcal U$ 全纯且只损一级，在实际三次方向恰为磁响应 | A4、A8–A12、[实际速度](../extended/history.md) |
+| A14 | **[秩一的解析不动弧](selection.md)** 同段到达别点迫使解析解全部阶退化，且足够小的同段到达从头至尾的聚点都不动 | A5、A13、[总变差](../comparison/variation.md)、[非磁低荷的接入](../extended/bottom.md) |
 
 ## 适用范围
 
-* 若同一次访问的极限整段不动，秩一的结论只需上述基点条件。任意阶检验使用收敛的解析解，允许所有低阶系数都退化。
+* 在没有非磁三次底的秩一点，若能在任意小邻域内同段到达不同的不动场，则实际访问给出一条解析不动场弧。任意阶检验使用收敛的解析解，允许所有低阶系数都退化。
 * 任意秩时，若访问的 $H_\nu$ 总量有界且极限整段不动，则全部磁矩由起点和 $r=\dim E_P$ 个点磁矩的有向路径恢复。改变路径可能改变终值。这里没有假定存在开集上的不动场参数族。
-* 尚未将该构造延及任意非静止实际轨道的有限中心漂移，也没有由此得到 [Ising 型真实相对配对](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/ActualRelative.lean#L28)。全格距唯一性仍待证明。
+* A13 对非静止实段也成立。尚未将有误差的受控方程化成精确的有限维中心漂移，也没有由此得到 [Ising 型真实相对配对](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/ActualRelative.lean#L28)。全格距唯一性仍待证明。

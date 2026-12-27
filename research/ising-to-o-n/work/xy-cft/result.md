@@ -2024,3 +2024,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1036 | [双弧的整外部](equator/biarc.md)、[左侧内带](equator/interior.md)给[端弧的速度加权和](equator/pressure.md) $O(m^{-1/1000})$ | X1034–1035、[两端开缝](selection/opening.md) | $m=T^{1/(3-\Delta)}$。半径与纬度联合平均，框宽取端点距离的 $24/25$ 次幂 |
 | X1037 | **[任一伸缩不动磁聚点满足 $m(P)=-\mathcal F(P)$](equator/loop.md)**。由此角势在绝对连续的可积维三变分路径上不变 | X1036、X1000、X945、X979 | 在完整物理网中保留量子条件信息，先格胞、再开角、最后强场。未断言所有不动场的角势相同 |
 | X1038 | [固定厚壳的单次交接](interior/capguard.md)及[径向十站折回](sixshell/fold.md)给[漂移的两种局部检验](sixshell/README.md) | X1014–1015、[有孔四配对](comparison/star.md) | 不同半径的壳不能逐项任取停止位置。未证统一保护的五链或指定内齿的延拓 |
+
+## 真实磁矩表与非磁单线的高阶检验
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1039 | [真实任意内测的整壁平移](extended/translation.md)及[特殊共形通量降层](extended/lower.md)给[非磁直线](extended/line.md)与[低速段上的根](extended/rate.md) | X1018、X1026、[物理标量 Ward](pairball/exterior.md) | 降层时要求磁三次对称层为空，非磁底能至三只有一荷且等于三 |
+| X1040 | [二阶磁接触](extended/collision.md)与[降层三点变分](extended/triple.md)给**[单荷四点检验](extended/hidden.md)**。可从 X1026 的例外中去掉 X1039 所列单荷且四点常数项非零的点 | X1039、[两端小速度](comparison/stop.md)、[完整谱带连续](copy/physical.md) | 不要求邻场有同样分类。未排除低底荷共存、物理三次多重或有限部分零 |
+| X1041 | [磁低谱稳定](analytic/spectrum.md)与[任意重数的分数步](analytic/fraction.md)把解析数表接到[真实格长的一次微分](analytic/actual.md) | X1031–1032、X1026 | 无非磁三次正底，不要求其它荷消失。单独在固定磁谱片上可直接作不动场的解析插入 |
+| X1042 | [空位的梯度臂](analytic/point.md)、[逐壳恢复](analytic/shell.md)给**[整张修正磁矩表的实际方程](analytic/drift.md)**。$\dot Y=\mathcal U(Y)v+O(a^2)$、$\dot v=-D(Y)v+O(a^2)$ | X1041、X1021、X1019 | 任意磁重数，基点无非磁底能恰三。$\mathcal U$ 在复 Banach 空间尺度全纯且只损一级 |
+| X1043 | **[一维实际选择](analytic/selection.md)** 同段到达别点迫使整个解析漂移芽为零。足够小的一次访问从头至尾只留下解析不动弧 | X1042、X993、X1032 | 一端为指定基点，另一端不动。未排除沿解析不动弧无限移动 |
