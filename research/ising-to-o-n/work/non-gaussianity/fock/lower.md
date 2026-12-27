@@ -55,3 +55,18 @@ $$
                \nu(h)\exp\{\nu(h[tL(v)-\log h])/\nu(h)\},
 $$
 $\nu$ 为参考单桥概率。取 $h(u)=\min(M,e^{tu})$，指数非负，送 $M\to\infty$ 即得 $\nu(e^{tL(v)})$。由[参考时间矩](../saturation/zero.md#宽纪录)及非负级数，它恰为 (1) 的右端。
+
+## 两色磁矩和任意固定阶
+
+设 $Y(f)$ 为第二平面的一根磁轴，规范同 $X(f)$。取非负整数 $i,j$，$k=i+j\to\infty$，$i/k\to\lambda$，记 $m_\pm=\nu(e^{\pm t L(v)})$。则
+$$
+ \liminf_{k\to\infty}\liminf_R
+    \left(\frac{\langle X(f)^{2i}Y(f)^{2j}\rangle_t}
+                        {(2i-1)!!(2j-1)!!}\right)^{1/k}
+                  \ge m_+^\lambda m_-^{1-\lambda}.
+$$
+零次双阶乘因子取一。确实两个颜色的腿各自配对，桥权前 $i$ 条取上节的正向截断，后 $j$ 条取 $h_-(u)=\max(1,M e^{-tu})$。(2) 只用两种权的共同上界，(3) 允许各条不同，故两次 Jensen 保留。负向的指数校正里，去掉确定的 $\log M$ 后，剩余误差的绝对值至多
+$\nu[tL(v)\mathbf1_{t L(v)>\log M}]/\nu(e^{-tL(v)})$，趋零。
+
+另外，(1) 左端可换成任意固定 $i\ge1$ 的
+$\liminf_R(\langle X(f)^{2i}\rangle_t/(2i-1)!!)^{1/i}$。确实[磁根乘积](quartic.md#为什么四阶误差必须为零)的每一有限截断都由 Newton 不等式给出阶乘乘系数的对数凹性，放开截断仍成立。常数项一，故其 $i$ 次根随 $i$ 不增。此步只对优待的第一平面使用。
