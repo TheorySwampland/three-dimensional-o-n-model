@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+[外腿各一次预测](work/screen/pair.md)和[差分任意矩](work/screen/filter.md)把一访超额的余图检验降到两枚一阶绝对预测。[冻结符号行分散](work/screen/spread.md)及[弱报告漂移](work/screen/dose.md)是两个尚缺证明的充分条件。
+
 [普通桥的全部时间矩](work/targetclock/sequence.md)在[齐次周期](work/targetclock/volume.md)及[单强轴](work/approach/solo.md)不付体积。[真实改键](work/targetclock/operator.md)把四分量的两个温差窗口以次幂损失带到三分量。[被动场几何平均宽度](work/approach/geometric.md)在 $N=3,4$ 的整个零磁化集给出[相界下幂](work/approach/gatepower.md)。[强块加场](work/approach/align.md)另给[磁化上幂](work/approach/nearzero.md)。
 
 [三访分档](work/targetclock/ramsey.md)用同一桥上的取样替代三分量缺失的[实号单调](work/approach/scalar.md)，只需两根最强空轴。[实际键的双向窗口](work/approach/sandwich.md)在三、四分量的可和侧给 $S L_*\gtrsim\operatorname{dist}^{-2}$，其中 $L_*$ 是真桥平均步数。[有场位移](work/approach/budget.md)另保留两个标记间的体积。
@@ -532,6 +534,8 @@ $$
 [四轴二部行列式](work/center/determinant.md)、[双平面绕数](work/center/winding.md)及[两槽删除](work/interface/minor.md)保留场角及化学势响应。[辅助方阵](work/interface/reservoir.md)可读一般图上任意有限分量的中性荷。
 
 ## 临界边界
+
+XY 可在[任意部分振幅](work/rim/reveal.md)之后[逐点计总费用](work/rim/account.md)，还可比较[异色局部与远端](work/rim/opposing.md)和[保留空圈](work/rim/aperture.md)时的相对密度。整面无空圈时，[四号约束](work/rim/relay.md)保留了多点换色的障碍。
 
 临界 XY 的自由参考图可以在一批相隔足够远的[小盒中拆分两色振幅](work/rim/island.md)，远端的完整自旋联合律所付总变差只按小盒的大小比和位置计，不含每盒点数。相邻小盒的汇合尚缺。对互补高斯观测，[重选像空间](work/manyaxis/lastreport.md)使保持两个事件的相对概率时只余一维报告。
 
