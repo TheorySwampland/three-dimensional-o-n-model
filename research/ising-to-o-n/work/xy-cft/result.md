@@ -1421,3 +1421,17 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X688 | [光线积分和抛物线曲率](pairball/cluster.md)、[相反零向旋转](pairball/opposite.md)与[推进平均](pairball/gaussian.md)使[物理自旋的两重交换](pairball/spin.md)可在[磁标量](pairball/scalar.md)上读。[抛物线窗口](pairball/quadratic.md)及[法向正则性](pairball/bandwidth.md)覆盖[热磁点](pairball/thermal.md) | X538、X599–601、X434 的光面计算 | 任一磁聚点。另在 W 下[一次标准份额](pairball/support.md)占满等价于整锥支撑为一 |
 | X689 | [质量预解恒等式](pairball/resolvent.md)和[连续伸缩读数](pairball/scale.md)使零迹时外楔半径保持磁一次。由[相对迹的质量曲率](pairball/relative.md)和[近共形漂移](pairball/drift.md)得到[整轨的维数差和正余量](pairball/orbitcost.md) | X688、X663、X610 | 需相对迹折扣上盖才作首阶展开。未得全部整轨的误差符号 |
 | X690 | [小异宿上保留两端的有限维曲线](pairball/passage.md)同时表示全部分离磁矩的相对差 | X689、X654、X663 | 要求所有峰均能在固定磁读数中检测，未排除隐藏方向 |
+
+## 完整物理空间、首荷与第一色
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X691 | [物理反演在时空局部的相位](fixed/chartgroup.md)和[正能共形群表示](fixed/group.md)给整个物理网的盘模群及 $D_{\rm p}=(H+C)/2$ | X656、X625、X590、X500 | 每个不动场。在共形群通用覆盖上，局部几何作用须在共同正则图内 |
+| X692 | [两份盘的径向热迹](copy/purity.md)使 $\log\operatorname{rank}E_{\le L}\le C(1+L^{2/3})$。[物理谱带](copy/physical.md)逐重数连续，[局部低态读数](copy/frame.md)有半径 $e^{-C(1+L)^2}$ 的定量右逆 | X691、X634、X661、X657 | 适用于完整物理空间。磁空间可能因[紧群像的变化](copy/subgroup.md)而失去同样的连续性 |
+| X693 | [预读真角的信息尾](surplus/seam.md)和[条件行与真面切口](surplus/row.md)给[单片迹类控制](twoleg/slit.md)。[同面多片](twoleg/joint.md)联合态有局部纯态混合逼近 | X632、X411、[真角面开孔](twoleg/raw.md)、[条件秩](twoleg/segment.md) | 原格无 W。给定片数、统一间隙，可用跨片纠缠试验 |
+| X694 | **[同面两片量子约化的一荷主项](twoleg/matrix.md)** 在迹范数下余相对正幂，片径可不同。[低能片的约化](twoleg/band.md)允许任意参考，平均能量 $e$ 时半径 $h$ 片距真空积至多 $C\sqrt{eh}$，幂不能提高 | X693、X632、[原格接线](aperture/kernel.md)、[首荷预测](aperture/principal.md) | 原格无 W。[仅一个自由盒切口](copy/slit.md)的额外一致可积性即足以排除物理标签，此输入未得 |
+| X695 | **[完整物理首层恰为两枚磁态](screening/low.md)**，到下一能有统一正隙。若每点真实割线的非零可见秩至多 $r$，则[全局可取 $2r+1$ 枚固定磁读数](copy/dimension.md) | X694、X691、X656。后者用 X662 | 不动场。后者另需真实割线的定性非消失，首层重数本身不给此项 |
+| X696 | [单轴与一对横色的辅助例](screening/rotor.md)及[逐个大偶频率的磁对差](screening/spin.md)限制了谱方法。[未读出的磁对](hitting/light.md)在一侧光锥有高频质量 | X662、X627–628、[径向展开](stress/contour.md) | 辅助例不满足三维共形局部性。高频结论按两场观测相同且不同场的反设使用 |
+| X697 | [第一色投影的双盘远移](hitting/separate.md)给保乘积真空、逐槽共形的极限投影。由[单色真应力的磁平移](pairsector/translate.md)，独立磁投影后的转移对足够大平移严格恒定 | X691、X695、X656、X627–628、X601 | 作用于两个磁输入。最低横色对的极限投影仅有零或一两种可能 |
+| X698 | [同一方向的两端判别](density/read.md)可[在互离盒中同时接线](density/direction.md)。[删去内部作用](density/bare.md)时各子盒可共用一个代价。[正交端](density/angle.md)有实际接线矩控制 | X567、X622、[逐盒转移](density/extend.md) | 固定同色同向。未得任意方向的一致估计 |
+| X699 | [两色簇号的有限图倾斜](clock/cosh.md)用于[真壳紧性](clock/shell.md)。[真角短板的复延拓](operator/contact.md)给时间 Gevrey 二阶。[位移标记](surplus/wave.md)给全部低层的分布及精确频率更新 | X614、X648–649、X411、X647 | 复延拓用有隙相位和短时间磁窗对易，未得拟解析性。位移标记在不动场的指定有限对称类中 |

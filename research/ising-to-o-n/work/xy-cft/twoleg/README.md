@@ -56,6 +56,16 @@ $N_0=1$。$\lambda_j$ 是[内外硬端的最优一致幂](../smoothing/ladder.md
 | T29 | [单枚磁腿的孔外光滑核](exterior.md)。孔径 $d$，在孔内有直至高度零的奇延拓，$k$ 阶导数的 $L^r$ 范数至多 $C d^{1-\Delta-k}$，$1<r<2$。任意有限个有正时间余量的磁词预测之积可在点尺度取一次项 | W、[单腿矩](../mask/root.md)、[孔外实差商](../mask/puncture.md)、[四份孔外记录](../mask/causal.md)。未证一次系数为零 |
 | T30 | [联合律的秩与后验总变差](rank.md)。固定正距时，联合密度在真实边缘积下的一阶秩误差按任意负幂下降。孔外一次点值可配对任意两侧正距和孔外联合读数 | 秩界只用 H、[多道删边权](../entropy/nearly.md)。开孔另用 W、U、[单侧正距盒](../membrane/half.md)、[一次点值](../membrane/puncture.md) |
 | T31 | [逐环条件秩](segment.md)。允许预读固定个长方体上的真角，包括开孔中面。内外尺度比 $u$，平均变差误差 $u^N$ 只需 $C_N(1+\log(1/u))$ 的条件秩。单侧测试可提升到双侧总变差 | 秩只用 T26、H、[删边比较](../../ising-ii/annulus/twist.md)。三维外域应用另用 W、U、[两侧远记录](../mask/exterior.md) |
+| T32 | [开孔抽样的重叠余项](match.md)。允许全部中面作系数，控制盒读数的条件协方差阵算子范数各阶矩 | W、U、T31、[单盒后验](../mask/direction.md)。重叠余项未消去 |
+| T33 | [补远测试的一阶费用](cover.md)。真整面上，半径一的近盒与距离 $R$ 外任意记录的条件协方差一阶矩至多 $C_\epsilon R^{-3/2+\epsilon}$ | W、U、[单盒后验](../mask/direction.md)、[双环](../mask/buffer.md)、[有盖比较](../comparison/cap.md) |
+| T34 | [补真薄盒的两个方向](sliver.md)。宽 $r$ 厚 $d$ 的薄盒对远测试的预测增量二阶矩至多 $C_\epsilon(d/r)^{1-\epsilon}$。两薄盒在给定整面后的协方差可按切向距离求和 | W、U、T33、[整面后的一盒方向](../mask/direction.md)。T32–34 先固定长度再送格距 |
+| T35 | [真角面挖一只实际格孔](raw.md)。整面挖去半径 $h$ 方孔，距 $R$ 外三维全记录的后验总变差二阶范数至多 $C(h/R)^{1+\epsilon}$，某个 $\epsilon>0$ | T26、T31、H、U、[普通桥再访](../mask/return.md)。不依赖 W |
+| T36 | [真薄盒的原格预测](lattice.md)。将 T33–34 改成任意实际格距间的结论，允许一步格厚度 | H、U、T27、T31、[原格接线](../aperture/kernel.md)。不依赖 W |
+| T37 | [复低能态的小片量子约化](positive.md)。单位态的一步能量至多 $B/R$ 时，半径 $r$ 方片内与真空的迹距离至多 $C(1+B)^{1/2}(r/R)^\delta$，某个 $\delta>0$ | T31、[板核](../charge/harmonic.md)、[真平面表示](../../ising-ii/plane.md)。不依赖 W |
+| T38 | [同面多片的量子约化](joint.md)。固定片数、片径至多 $h$、互距至少 $100l$，联合约化与局部纯态的经典混合的迹距离至多 $C(h/l)^{1+\epsilon}$。允许片间纠缠算子 | T31、T35、[单端代理](../surplus/proxy.md)、[真平面表示](../../ising-ii/plane.md)。不依赖 W。未给出双奇端的磁首项 |
+| T39 | [量子切口的两侧积分](slit.md)。任意量子收缩的原格切口在两倍半径处有统一的一阶预测上界。先对壁核取迹范数仍成立 | [穿面信息密度指数矩](../surplus/seam.md)、[删边比较](../../ising-ii/annulus/twist.md)、H。不依赖 W |
+| T40 | [两片联合真空约化的首荷展开](matrix.md)。在迹范数中保留磁主项和相对幂误差。允许对两片作纠缠测试，两个半径可任意不同 | T39、[背向删边的加权转移](../operator/wall.md)、[真实一荷系数](../aperture/principal.md)、[原格两阶接线](../aperture/kernel.md)。不依赖 W |
+| T41 | [低能态的完整一荷项](band.md)。任意参考，谱带压缩有量子首荷项。平均能量至多 $e$ 时小片迹距离至多 $C\sqrt{eh}$，并有同阶下界例 | T40、[整板夹心](../stress/sandwich.md)。不依赖 W |
 
 ## 高阶路线的余项
 
