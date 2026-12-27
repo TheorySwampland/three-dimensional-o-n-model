@@ -1561,12 +1561,19 @@
 | H659 | [两份终端报告之间的转场](work/manyaxis/endpoint.md)，只转动一份平面场 | H358，H656，H657 |
 | H660 | [依整张可见表选权的旋转平方恒等式](work/manyaxis/adaptive.md) | H371，H500 |
 | H661 | [由目标读数选权的线性解](work/manyaxis/design.md)，给实际变权的余项 | H660 |
+| H662 | [同一块硬板比较两种周期](work/track/thermal.md)，真实环带直接给 $0\le n^3(p_n-p)\le C$，包括假想带的零减量 | H535，H538，H594 |
+| H663 | [角柱的局部换片与热迹](work/track/corner.md)，实 Gram 绝对和，受压热迹余量为对数阶 | H535，H538，H662，原单元的[正则盖](../ising-to-o-n/work/embedding/association/regular.md) |
+| H664 | [斜向三角扇区与迹范数](work/track/sector.md)，在尖角附近只付线性棱长 | H538，H662，H663，原单元的[中央平板](../ising-to-o-n/work/xy-cft/intersect/diagonal.md) |
+| H665 | [非整数短时间热迹](work/track/sector.md#一点的非整数热迹)，用球面矩截断估奇异值 | 单点指数核 |
+| H666 | [三、四分量带内的真实整层与磁准备](work/track/layer.md)，自由、周期、无穷柱的共同局部极限，尾平凡及一步无核 | H561，H575，H594，H595，H608，H625，H663，原单元的[整面 Markov](../ising-to-o-n/work/ising-ii/plane.md)与[实时间强实现](../ising-to-o-n/work/xy-cft/action/transfer.md) |
+| H667 | [保留全部球面坐标的量子切口与单位速度](work/track/plate.md)，允许外侧任意辅助 | H662–H664，H666，原单元的[量子八点图](../ising-to-o-n/work/xy-cft/modular/quantum.md)、[四孔](../ising-to-o-n/work/xy-cft/equality/four.md)及[单位速度](../ising-to-o-n/work/xy-cft/action/unit.md) |
+| H668 | [分离量子因子的共同核分解与信息夹逼](work/track/rank.md)，任意物理能量上界 $M$ 付信息 $O(1+M^{2/3})$ | H662，H663，H665–H667，原单元的[两次斜反射](../ising-to-o-n/work/xy-cft/action/rank.md)、[直接核分解](../ising-to-o-n/work/xy-cft/action/direct.md)及[信息夹逼](../ising-to-o-n/work/xy-cft/action/information.md) |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51，H82–H89，H139，H222–H225，H243–H249，H256–H258，H263–H275，H290–H330，H335–H339，H347–H350，H353–H375，H382–H394，H403–H412，H414，H421–H433，H442–H512，H516–H520，H527–H545，H554–H661。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51，H82–H89，H139，H222–H225，H243–H249，H256–H258，H263–H275，H290–H330，H335–H339，H347–H350，H353–H375，H382–H394，H403–H412，H414，H421–H433，H442–H512，H516–H520，H527–H545，H554–H668。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
 | 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H139，H216，H217，H226–H242，H250，H251，H254，H255，H276–H280，H340–H346，H376，H377，H380，H381，H395–H402，H434–H438，H513–H515 | 一般 $N$ 的共线短长键检验 H238、单侧预测 H242 或条件符号簇 H251 需控制相应温度积分，或直接比较真实记录。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215，H218–H221，H259–H261，H283–H289，H521–H526，H546–H553 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G118，H262，H281，H282，H331–H334，H351，H352，H378，H379，H413，H415–H420，H439–H441 | 排除无色配对记录过多的似然信息，或提高放大偏移允许范围或增强平面合并的收益 |

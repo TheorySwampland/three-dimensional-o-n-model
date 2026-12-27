@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H662–H668 从[同一块活动端板](work/track/thermal.md)给周期压强与热迹。三、四分量假想无序带内，量子记录保留全部球面坐标，[单位速度](work/track/plate.md)和[正距信息](work/track/rank.md)已接到原单元的物理网路线。各结论为研究推导，尚依赖所引原稿。
+
 另在一般有限图上，[四轴重采](work/manyaxis/observer.md)对任意平方可积函数没有统一谱隙。补对角后的谱顶可取到 $N+\epsilon$，而[谱顶至多 $N$](work/manyaxis/ceiling.md)则有统一下界。坏图上的[单调半径测试](work/manyaxis/reveal.md)仍有余量，故此反例未否定实际单调信号路线。
 
 [四分量](work/stream/transfer.md)与[三分量](work/stream/axis.md)的实际活动平面现可传递固定温差。若 $M(\beta,\beta-q_*,0)=0$，则充分小的固定 $s>0$ 有 $M(\beta+s,\beta,0)=m_*(\beta+s)=0$，不要求 $\beta$ 在发散区。核心是将有序插入的真活动键响应压在[半径响应与原二点](work/stream/step.md)内，不再损失对数。这条方向比较还不能从各向同性开区间无序得到正减量无序。
