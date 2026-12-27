@@ -215,6 +215,15 @@
 | B166 | B164、[活动时间的绝对密度](traceaxis/active.md) | [预报三次积分](axispair/budget.md)由真三荷控制。[独立前缀的径向混合](axispair/preheat.md)在三四分量给单档 $e^l R^6 k_R g_R^{1/5}$，最小增长下达到临界幂 |
 | B167 | B164、[角方向和两块格条件](../os/vector/cluster.md) | [一至三荷混用的内边价格](rise/port.md)及[按各带差额连通](rise/debt.md)控制四分量整列的二阶槽，要求单带子表正底，单真点无 W 即可 |
 | B168 | B167、[实锥分组](fock/pairpressure.md)、[局部取根](fock/release.md) | [整层上任意真三荷的中心化](rise/slab.md)，四分量带两端用全部向量，不要求点的高度分离，单带子表正底如 B167 |
+| B169 | [逐枚交换](../xy-cft/endpoint/groups.md) | [两份稳定分布的同集重叠](axispair/common.md)给任意有限分量移动 $m$ 枚的平方根和，只付 $e^m$ |
+| B170 | [普通断口](fock/pursuit.md)、[同时取根](fock/release.md)、[转向](fock/steer.md) | 三分量在严格向外幂下，[任意固定次数](harmonic/repetition.md)及[空间转向](harmonic/turning.md)给整层中心化，每枚真点的 $h$ 荷用 $g_s^{h/2}(b_s/g_s)^{h-1}$ |
+| B171 | [二荷整层](fock/freecenter.md)、[矩阵切口](tensor/cut.md)、[单色 Wick](../os/vector/cluster.md) | [交替加长](harmonic/shelter.md)与[真实空轴占时](harmonic/axialtime.md)给保留旧有角表及新增桥的空位时间界。三分量 |
+| B172 | B164、B171、[实际切口](traceaxis/active.md) | [一条共同终窗的行和](axispair/row.md)将三分量真三荷费用归到一行几何平均。给出删空处的时间与导数两种读法，未得所需价格 |
+| B173 | B74、[真实时间](traceaxis/active.md)、[末图插值](slow/angle.md) | [命中真点前的磁响应变差](rise/terminal.md)在到点单臂保留事件概率，按离点距离及剩余高度分档。三四分量 $p=9/8$ |
+| B174 | [两块格条件](../center-plane/twoblock.md)、[两根空轴](../os/vector/cluster.md) | [钉集的单点半径导数](rise/pin.md)在三四分量可按原图二荷的钉壁边缘和收费，[极点法](../../../phase-diagram/work/turn/pin.md)又去尽对数 |
+| B175 | B74、[末图平方和](harmonic/chainrow.md)、[正交块](duplicate/orthogonal.md)、[半径导数](traceaxis/slope.md) | [活动点平方权的远处变差](rise/reverse.md)在三四分量 $p=9/8$ 给终时二次矩 $R^{-1/8+o(1)}$ 和任一正幂以远的相对幂省 |
+| B176 | B174、B175 | [增长钉集](rise/wall.md)在 B175 条件下若活动权超过末值一个幂，迫使任意小幂以内、某一正幂以外的中档至少有正比于 $\log R$ 的相对下降 |
+| B177 | B81、[两组换色](fock/relay.md) | [两次抽取首碰位置](fock/quadruple.md)及[保留盒和单调](fock/narrow.md)将 $p=9/8$ 时所有分量的必要范围收至 $45/41\le\liminf\log_R X_R\le x<1827/1600$ |
 
 ## 桥、圈和磁链
 
@@ -522,6 +531,9 @@
 | C300 | C298、C299、[两槽实参数](fock/julia.md)、[一次平方和](frame/array.md) | [近窗中心化速度](rise/near.md)同时保留各内档二荷正底与跨窗小量，[一次位移费用](rise/locus.md)在有效图只损一次二阶行和 |
 | C301 | C300、[最大生成树](fock/bottleneck.md) | [允许奇圈的指定配对](rise/knot.md)与[带权响应 (1)](rise/read.md#响应的同高质量)给 C295 所需的 M |
 | C302 | C297、C298、C301、[单臂费用](rise/horn.md) | [四分量共同纪录上的任意弱桥 (3)](rise/read.md#最后一枚时间和终点)给全阶真实次序和一段避锥费用，不需二荷比正底。多段的几何与总长度仍待处理 |
+| C303 | C302、C297、[实际入步](harmonic/infinite.md) | [首越入步前换终窗](forecast/entrance.md)与[按入口选段](forecast/greed.md)给有条件的多段费用，$p=x=9/8$ 时若能使用 $11/24$ 的下降并控制后段代价即可跨过 $1/8$ |
+| C304 | C303 | [首越横向预报](forecast/compass.md)及[信息不等式](forecast/information.md)联合下界后段磁响应和横向条件熵，尚须在合格段外付费 |
+| C305 | B173、C304、[前方换窗](rise/layer.md) | [近远窗的上冲](forecast/uptick.md)在横向预报费用充分小时把首越的必要增加限在 $R^{109/160+\epsilon}$ 以内 |
 
 ## 极点尺度与双层压力
 
