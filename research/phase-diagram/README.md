@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H770–H776 给出两种检验两键正关联的有限极小图。三、四分量按回路数取极小，[标记所接的边只可能是纯热段](work/enhancement/rind.md)。按[最少高斯标记](work/inequality/pole.md)取极小适用于全分量，所有点的邻居中都须有严格正费用的非边。还未排除这两类图。
+
 H755–H767 在任意有限分量数下给出[逐次读取整根自旋](work/manyaxis/successive.md)及[仅隐一轴时的整点输运](work/manyaxis/hamming.md)。H768–H769 对任意临界边界给出[更高的单色接线必要分位数](work/rim/budget.md)和[共享的跨环连续统](work/rim/family.md)，目前限于 XY。
 
 H744–H750 在有序点附近同时保留场路的步数、端点和[布朗占用极限](work/approach/wave.md)，并以[两枚局部二荷](work/approach/rotate.md)控制长度矩。对角线上的真实热导数可由[钉根恒等式](work/approach/cavity.md)或[等温局部作用](work/enhancement/tide.md)继续。
