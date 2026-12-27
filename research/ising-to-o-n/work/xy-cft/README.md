@@ -16,11 +16,11 @@
 
 **只读一份实正场的原格判据。** 在边长 $2^n$ 的立方体内按[预定的一列图](hitting/bias.md)选一半格点。施加沿第一分量的同强正场，强度取所选点总磁化在零场下的第一分量标准差的倒数。在图外比较指定点与一条线段上各点的第一分量磁化，记低于指定点的比例为名次。**W 等价于每个充分晚的固定探针的名次随 $n$ 收敛**，也等价于它在一切等长连续段上的平均之差随段长一致趋零。这里没有使用未知的磁维数。还可检验[同体积首根的次序](comparison/order.md)或[一格换位](hitting/sequence.md)。各判据仍缺实际跨尺度比较。
 
-还可在整张原格上[一次性指定平方可和的非负场](hitting/schedule.md)，它的布置和强度都不需要零场标定。只读轴上各 $2^n e_1$ 处的普通第一分量磁化。对这些数分组作交错和、归一化，再比较同一阈值的两侧是否都有长段，也等价于 W。
+还可在整张原格上[一次性指定平方可和的非负场](hitting/schedule.md)，它的布置和强度都不需要零场标定。只读轴上各 $2^n e_1$ 处的普通第一分量磁化，可分组作交错和。更简单的读法是取[一份固定场的相邻磁化比值](hitting/odometer.md)。W 等价于如下重现性质。给定长度和正误差，任意两段足够晚、足够长的比值序列中，各能找出一段给定长度的读数，二者逐项相差小于该误差。
 
 **零场的键判据。** 取同一方向的最近邻自旋点积减去零场均值。只在互离的二进有理位置读偶数个这样的键，将乘积期望除以轴距 $2^n$ 的两键协方差的相应次幂。[W 等价于这些实数各自收敛](comparison/bond.md)。这里用到每份磁聚点的[内在热方向](comparison/thermal.md)，以及在不动场上[一枚标量的全部分离点矩确定磁场](pairsector/double.md)。尚未证这些键读数收敛。
 
-**平面上的磁信息。** 对任一共形不动磁场，[整面和球面的磁芽](clock/trace.md)均由该面上两色线性磁迹生成，因而给定这些线性迹就能分隔两侧。在有界开框内，目前还需保留任意正宽的外环角记录。这个结论作用在磁真空概率空间，完整物理空间可能仍有额外荷。
+**平面上的磁信息。** 对任一共形不动磁场，[整面和球面的磁芽](clock/trace.md)均由该面上两色线性磁迹生成，因而给定这些线性迹就能分隔两侧。进一步，[每个平面开片上的磁角记录也由片内线性迹生成](clock/atomic.md)，可以去掉外环。完整物理空间可能仍有额外荷。
 
 **主问题。** 在同一自由态上证明非零全格距弱极限 W，并证明其分离磁核共形。W 已蕴含[任意确定性正单位下的非零子列分类](normalization.md)，见[形式化的全列推论](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Result.lean#L24)。[局域首零点收敛](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Result.lean#L19)和[两个独立格距的单侧反演比较](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Ball/Result.lean#L50)分别给出判据，尚缺原格比较。另一条路线是沿 [Ising II 的平面选择](../ising-ii/README.md)找伸缩不变律，再用[局部观测](entropy/README.md)和[极限律的孤立性](isolation/README.md)。
 

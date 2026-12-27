@@ -63,3 +63,6 @@
 | O57 | [固定有限的盘内角表](spectrum.md)。伸缩不动场上，取径向能量至多 $\Delta_2/(2-\Delta_2)$ 的真球函数在水平开盘角记录上的条件平均。只用这张表的平移伸缩便生成整面磁角。局部仍允许一圈任意固定正宽余量 | O54、[真球矩](../oddgain/fixed.md)、[球核展开](../clock/proxy.md)、[局部互离网](../clock/fence.md)。每窗截在 $c$ 的条件信息损失至多 $C s^{2c}$，$s$ 为窗宽与外半径之比 |
 | O58 | [平面磁词给二次法导及应力](normal.md)。由切向无迹应力的两磁点函数读出 $\partial_3^2\Phi$，进而从三次能量消去全部标量后读出 $T_{33}$ | 伸缩不动场。[磁首层](../screening/low.md)、[应力模板](../stress/diagonal.md)、[应力定标](../oddgain/fixed.md)、[多槽准备](../isolation/band.md) |
 | O59 | [远移反射面排除未检出的低能层](mirror.md)。能量低于磁二荷的盘内磁角投影都在平面磁词闭包，满足[线性磁迹的低带条件](../clock/thin.md)。内部反号奇的法反射偶初级可到 $\Delta+\Delta_2$ 以下 | O58、[全阶偶法导](../oddgain/normaljet.md)、[真盒预测](../aperture/kernel.md)、[二荷率](../pairball/charge.md)、[双端准备](../isolation/band.md)。伸缩不动场 |
+| O60 | [独立两副本的和场生成交换偶部](replica.md)。真应力的和实现共同搬运，远盘插两枚和场分辨颜色，给任意两枚差场的乘积 | [双盘固定张量](../pairsector/double.md)、[全物理搬运](../pairsector/sector.md)、[两盘首项](../hitting/first.md)、[真流和应力](../oddgain/fixed.md)。伸缩不动场 |
+| O61 | [平面磁词等于全部法反射偶的径向空间](fold.md)。独立副本的有限带精确匹配放在同一场的镜像双球，误差逐槽由径向二阶与普通四阶付清 | O58–60、[全阶偶法导](../oddgain/normaljet.md)、[真球矩](../oddgain/fixed.md)。伸缩不动场。未将球面预测像的闭包认作原盘内记录 |
+| O62 | [只在大框内预读稀网](escape.md)。小盒中的两侧白表即使贴面，条件互信息仍有超过一的尺度幂。不动场可取任意 $b<2\Delta$ | O54–55、[两根矩](../twoleg/raw.md)、[单面触及](../drift/image.md)。先固定大小比和精度再送网宽 |

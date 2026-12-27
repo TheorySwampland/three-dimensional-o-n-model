@@ -54,5 +54,6 @@
 | S48 | [低能测量的平方费用](soft.md)。任意耦合读数的截带误差按各槽信号强度的平方和开根计。局部互离网加固定外环时，只读随机保留的扩大盘的有限磁测量号即可恢复角分割 | S46–47、[一窗加外环](../clock/fence.md)、[稀网](../operator/cantor.md)。伸缩不动场，尚有外环 |
 | S49 | [同号外积的二荷与单态比较](wedge.md)。第一荷第二能量 $2(\Delta+M_1)>\Delta_2+d_\varepsilon$ | [半和差 Gram](../report/wire.md)、[同步重叠](../oddgain/neutral.md)、[两次通量](../oddgain/fixed.md)、[首单态](../oddgain/simple.md)、[全部偶层](../operator/mirror.md)。伸缩不动场 |
 | S50 | [每个整数荷的严格外积界](double.md)。全部 $k\ge1$ 有 $2(L_k+M_k)> L_{2k}+d_\varepsilon$ | S49、[各荷严格凸](../surface/curvature.md)、[正腿位置导数](../oddgain/strict.md)。同一纯磁径向空间 |
+| S51 | [给定稀网的大协方差门槛](posterior.md)。小片半径 $r$，内外给定协方差超过任意固定正数的概率至多 $C_{b,\delta}r^b$，任取 $b<2\Delta$。同一上界传到[连续后验原子](../clock/atomic.md)所需的固定读数 | S40、[绕行代价](../operator/escape.md)、[两道壳](../operator/twin.md)、[分段分隔](../twoleg/ramp.md)、[面角投影](../fixed/footprint.md)。伸缩不动场 |
 
 S1 至 S10 的推导没有使用标准柱曲率或固定剂量正场检验。S11 与 S12 使用了这两项由 W 推出的结论。S2 不直接涉及横向二阶矩长度，也没有把有限场上界传到全正边界。S5、S6 中的磁化指数用 $2\Delta$ 表示，避免与本页的正场参数 $q$ 混用。

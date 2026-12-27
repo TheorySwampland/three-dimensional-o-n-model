@@ -49,3 +49,6 @@
 | O43 | [球面真角流](internal.md)实施全部物理荷上的原内部转角，无依赖特征标的附加相位 | [完整欧氏场](../copy/euclidean.md)、[正底态](../fixed/cone.md)和[一枚初态的可达荷](../pairball/reach.md) |
 | O44 | [完整物理标量双点](scalar.md)给 $1<2h<7$ 同维同反号的标量初级的高自旋首窗，包括各非磁三次底态。能量三且连续转角不变时，负偏移窗按物理荷积分别给初级重数下界 | O34–38、O42–43、[完整物理融合](../copy/fusion.md)、[欧氏 Ward](../pairball/exterior.md) |
 | O45 | [所有偶阶法向磁后裔](normaljet.md)及各磁点分别与反射像相加后的任意点词均在平面磁词闭包。上半球平移、特殊共形通量与磁塔最高球谐给相反符号 | [平面应力分量](../operator/normal.md)、[磁三点定标](../stress/diagonal.md)、[真应力 Ward](../pairball/exterior.md) |
+| O46 | [时零磁迹的单侧热隙](slice.md)在完整物理空间成立，任意两个正隙之间等同磁点场的平面积分 | [物理热板](../fixed/board.md)、[局部提升](../fixed/lift.md)、[短复时间换序](../copy/euclidean.md) |
+| O47 | [正底场与时零磁迹](touch.md)在任意有限乘积中有共同一阶穿面值，误差 $O(t^{2-\Delta})$。同一平面各磁腿独自移动有 $O(t^{2-2\Delta})$ 误差 | O46、[正底场](../fixed/fusion.md)、[球壳算子](../copy/fusion.md)。固定外测，未放大到任意有界角乘子 |
+| O48 | [一只缩盘的正相位转移](swap.md)在磁真律的两份局部记录上只改变一小盘，局部边缘有共同的四分之一次绝对连续，平均磁迹改变量 $O(r^{2-\Delta})$。由此得带噪线性窗表加任意固定外环逼近局部相位的幂下界 | [稀疏片与两份制备](../fixed/sparse.md)、[保正制备](../fixed/fusion.md)、[整面生成](../clock/trace.md)。未给反向速率 |
