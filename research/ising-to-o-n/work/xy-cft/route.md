@@ -110,6 +110,9 @@ flowchart TD
     TV -. "与实际速度作相对比较" .-> W
     TW --> TQ["共同延拓及弱原函数的交替求和"]
     TQ --> TG["只剩相对距离极慢且角势亏损大的步"]
+    EM --> OW["全物理高峰宽度与长时间窗"]
+    OW --> OP["第一色有限组压强有号差"]
+    OP -. "在一个聚点附近控制该差与实际穿行" .-> W
     TG -. "排除这一部分及未检测的底态" .-> W
     TT --> TP["同片不动场的强表比较"]
     TZ --> TP
@@ -141,6 +144,7 @@ flowchart TD
 2. [驻定弧上的交织](taylor/metric.md)、[磁表的严格响应](leaf/formal.md)及[字母辨认](leaf/return.md)给[沿弧的漂移首项](transport/order.md)。用高幂代入接一段[终点控制](transport/terminal.md)，孤立弧就有[满秩法向方程](transport/rank.md)。[带有阶数移位的隐函数](transport/inverse.md)给收敛弧。复形式分支上的[满秩解析族](transport/wedge.md)使[约化理想](transport/reduced.md)及[全部磁表读数](transport/graph.md)同时解析。
 3. [真实场的整表比较](analytic/proximity.md)在邻近不动场间达到任意预定阶，即使有非磁三次正底也可在共同片上使用。把[消元得到的对易场](leaf/commute.md)用于[各个连通聚点集](transport/restrict.md)，沿任何一次短邻域访问，极限聚点均在同一张光滑解析图上。对实际运动还要控制整表误差相对于速度的大小。
 4. [横向终点试验](transport/probe.md)及[赋值比较](transport/valuation.md)把约化集合加强到漂移理想的整闭包，得到[解析向量与相对配对](transport/force.md)。[两次真实访问](analytic/uniform.md)可用[任意固定阶的柱系数](analytic/whitney.md)相互换基。处理低于所有柱距幂的步长时，[分批补读](adaptive/README.md)另从实际律和解析参照的差出发，尚缺跨层归一上盖和分支之和的估计。
+5. [完整物理速度的峰宽](rigidity/width.md)和[同一片的弱原函数](rigidity/primitive.md)分别使用前面两条路线的余量。前者无需检测非磁三次底态，可直接问[第一色压强差](rigidity/pressure.md)。后者在全磁中心上使用，[与角势的共同限制](rigidity/dissipation.md)只留下关于到真实聚点片距离极慢的步。
 
 ## 先在原格取得的统一界
 

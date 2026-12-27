@@ -2390,3 +2390,5 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1218 | [将时间换基到移动驻定商](analytic/germ.md)，经[再求导](analytic/derivative.md)、[全格响应](analytic/response.md)和[共轭](analytic/conjugate.md)控制形式变化 | X1214、[双向求解](analytic/green.md) | 固定阶，模速度的任意高幂 |
 | X1219 | [Ising 全列选择的粗图](rigidity/README.md)、[全片共同延拓](rigidity/extension.md)及[带距离误差的弱原函数](rigidity/primitive.md)给**[普通步和慢步的交替求和](rigidity/sum.md)** | X1198、X1210、[形式配对](taylor/metric.md)、[有限阶法向收缩](relative/finite.md) | 无非磁三次正底，先给定任意 $M$ 再选小片，使用到该片全部真实聚点柱的距离 |
 | X1220 | **[角势与弱原函数共同限制慢步](rigidity/dissipation.md)**。非退化访问的绝对长度渐近全由低于距离指定幂且角势亏损超过对数可积门槛的步承担 | X1219、X1081、[整轴亏损](equator/deficit.md) | 仍需排除这一部分，非磁三次正底存在时还缺同样的全中心检测 |
+| X1221 | [一次高峰的宽度](rigidity/width.md)给**[除可和绝对长度外的真实低速窗](rigidity/window.md)** | X1081、[完整对称矩阵](extended/matrix.md)、[实际亏损](equator/deficit.md) | 全部物理三次秩，不限非磁荷。峰须相对两端足够高 |
+| X1222 | **[一组第一色压强在整批窗上给出严格正的角势亏损](rigidity/pressure.md)**，尺度 $\varepsilon/\log^{1+\delta}(e/\varepsilon)$，$\delta>0$ 任取。非唯一则每个聚点附近都须保留无穷绝对长度 | X1221、[实际压强](equator/mean.md)、[固定端消矩](equator/section.md) | 允许任意荷。无非磁三次正底的片可与 X1220 取交，尚未证明实际压强的相对上盖 |

@@ -48,3 +48,15 @@ Ising 的 [plane_endpoint](https://github.com/TheoryLandscape/three-dimensional-
 | Ri4 | **[再排除角势亏损小的步](dissipation.md)**。若 W 失败，余下的步仍要承担渐近全部绝对长度 | Ri3、[整轴平方尾](../equator/deficit.md) |
 
 具体说，$h=0$ 时只需在一片上，取某个 $M\ge2$，处理 $2s_i\le w_i<\rho_i^M$ 且 $E_i>w_i\omega(w_i)$ 的步。$\rho_i$ 为柱到同片真实聚点柱的距离，$s_i$ 是可和的时间尾，$w_i$ 为全散度包络加时间尾，$E_i$ 是剩余角势亏损，$\omega$ 可取任意关于对数可积的非减正函数。在 $h>0$ 的片内，还须让实际坐标检测相应的方向，或另行约束这些方向的累计作用。
+
+## 用完整速度再配一次
+
+在 $h>0$ 的片内，平方尾仍控制完整物理速度，实际压强仍由第一色磁矩取得。这两点使得只检测磁柱的限制可以从角势一侧移开。
+
+| 编号 | 结果 | 输入 |
+|---|---|---|
+| Ri5 | [高峰的宽度](width.md)，一次相对高的峰耗掉至少峰值的 $3/2$ 次方的平方积分 | [完整对称矩阵](../extended/matrix.md)、[磁矩速度](../copy/speed.md) |
+| Ri6 | **[去掉总长可和的部分](window.md)**，速度至多 $\varepsilon$ 的窗可有 $\varepsilon^{-1/2}$ 量级，角势亏损在整窗与 $\varepsilon/\log^{1+\delta}(e/\varepsilon)$ 同阶 | Ri5、X1081、[实际的一步](../equator/step.md) |
+| Ri7 | **[反复穿出迫使一组实际磁压强有正的有号差](pressure.md)**，任何秩与额外荷均可 | Ri6、[有限次消矩](../equator/mean.md)、[强场整圈](../equator/loop.md) |
+
+因此可以改为在一个聚点附近排除这种有号差同反复穿出并存。此前[秩一的下界](../equator/section.md)依靠沿一维弧的解析峰宽，现用对称速度方程承担此项。上盖需要优于未归一的速度一次量，只有固定强度磁压强的逐点收敛仍不够。
