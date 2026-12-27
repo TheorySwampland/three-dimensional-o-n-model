@@ -303,6 +303,8 @@ $$
 
 ## 临界边界
 
+**接线与定心。** XY [两色线网](work/wall/wire.md)可在保留有限批正接线比的条件下改键。[半侧截长](work/wall/detour.md)和[镜像位置判别](work/wall/orientation.md)限制了双切环异常，尚未控制完整切面。普通自由盒的[双向停止](work/centerlift/stop.md)给出中心异常的另一项必要代价。
+
 [张满全部坐标的实场](work/sign/solid.md)也可隔离任意外界，只要求隔离层各处有局部共同正投影。回到零场 $m=0$，[交叉两份外界](work/sign/layer.md)把完整内盒逐点对数密度比限制在 $O(R^{2-\alpha})$，其中全分量可取 $\alpha=3/61$。这仍是增长的界。[一轴投影](work/sign/shadow.md)另需外号可用。
 
 [实际接触的条件矩](work/sign/tail.md)在三分量及 XY 中允许先揭示一号无穷簇。[单号开边再喷洒](work/sign/directed.md)进一步只保留同号有限簇作为中间通道。也可只在[预定稀疏匹配](work/sign/pivotal.md)上借用[另一轴的二点正簇](work/sign/rotate.md)。另一方面，[冻结自由盒磁化率](work/resample/box.md)在任意外界的无序发散点给全部有限分量的体平均下幂。两类读数仍未排除固定原点的异常。
