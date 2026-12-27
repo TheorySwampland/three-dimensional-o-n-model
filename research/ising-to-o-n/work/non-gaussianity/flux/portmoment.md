@@ -57,5 +57,5 @@ $$
          \le\left\|\sum_x w_x B_x(A_x-A'_x)\right\|_p .
 $$
 右边的 $p$ 次矩可以逐项把 $w_x B_x$ 换成 $|w_x|$，角展开的系数换成绝对值。于是只留第一轴的标号差，其范数由三角及同色估计控制。第二块的剩余涨落
-$\sum_x w_x\mathbb E[A_x\mid a](B_x-\mathbb E[B_x\mid a])$
+$\sum_x w_x\mathbb E[A_x\mid a]\, (B_x-\mathbb E[B_x\mid a])$
 同理。合并得到 (1)，常数对 $P$ 的次数一致。
