@@ -102,7 +102,7 @@ $$
 
 ## 有混合 Wick 值时
 
-若 $q$ 的这两种纯张量混合真空词在互离高度的极限已是 Wick 值，对 $N=4$ 可由[正交两平面](../frame/tandem.md#结论)取得，则 (3) 在下列区域绝对收敛，
+若 $q$ 的这两种纯张量混合真空词在互离高度的极限已是 Wick 值，三、四分量可由[混色真空词](palette.md#结论)取得，四分量也可用[正交两平面](../frame/tandem.md#结论)，则 (3) 在下列区域绝对收敛，
 $$
       \alpha\sup_{z\in\operatorname{supp}f,\ \chi(z)\ne0}
           \left\|\sqrt{a_z}\,G\,\sqrt{a_z}\right\|<1,
