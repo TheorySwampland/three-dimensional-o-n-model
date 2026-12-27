@@ -4,7 +4,7 @@
 
 ## 纯弱远幂
 
-取[弱远腿的标准光滑轴盒](../duplicate/farword.md#结论) $w_s$ 及其中的 $u_0,\lambda_j$。则[纯反号表的相对点界及平方和](../duplicate/farword.md#结论)与[整张回归 (1)](../duplicate/weakpower.md#结论)均适用于全部固定有限 $N\ge3$。确实两文中分量限制只用于前一文的 (3)。按[实场高荷下界 (1)](dilution.md#有限图结论)取 $f=u_0,\ w=w_s$，两窗分别按概率归一，则 $V_f\lesssim g_r,\ D_{f|w}\le V_w\lesssim g_s,\ L\asymp g_s$。因此
+取[弱远腿的标准光滑轴盒](../duplicate/farword.md#结论) $w_s$ 及其中的 $u_0,\lambda_j$。则[纯反号表的相对点界及平方和](../duplicate/farword.md#结论)与[整张回归 (1)](../duplicate/weakpower.md#任意弱远磁幂在自身单位下的整张平方和)均适用于全部固定有限 $N\ge3$。确实两文中分量限制只用于前一文的 (3)。按[实场高荷下界 (1)](dilution.md#有限图结论)取 $f=u_0,\ w=w_s$，两窗分别按概率归一，则 $V_f\lesssim g_r,\ D_{f|w}\le V_w\lesssim g_s,\ L\asymp g_s$。因此
 $$
           \boxed{\quad
              \lambda_j\gtrsim_j (g_s/g_r)^{\binom j2}
@@ -44,7 +44,7 @@ $\pi[X^2Y^2]\sim 2\alpha d_s$ 由[外尺度的微观根](pairwise.md#两端的�
 $$
          \pi[Z^2 B\bar S_k]\ \pi[B^2 Z S_i]\lesssim\theta d_r
 $$
-由两团上界，且 $P\lesssim\theta d_r$。故除以这份单位后仍有该页相同的二点修正界。只取一次 $Y$ 时换用 $(\theta t+X)^j(1+\tau Y)/\theta^{j-1}$，期望为 $\theta t^j-j\tau t^{j-1}$，异号修正仅涉及 $X Y$，由空背景四标签三角即得。$j\le1$ 或没有 $Y$ 的表可直接用原有强回归或该页未放大的固定原点证明。按新均值协方差下的平方一致可积性，再插值取出所需项，证明固定原点结论。
+由两团上界，且 $P\lesssim\theta d_r$。故除以这份单位后仍有该页相同的二点修正界。只取一次 $Y$ 时换用 $(\theta t+X)^j(1+\tau Y)/\theta^{j-1}$，期望为 $\theta t^j-j\tau t^{j-1}$，异号修正仅涉及 $X Y$，由空背景四标签三角即得。$j\le1$ 或没有 $Y$ 的表可直接用原有强回归或另取 $(1+tX)(1+uY)$ 直接按未放大的固定原点证明。按新均值协方差下的平方一致可积性，再插值取出所需项，证明固定原点结论。
 
 ## 任意轴盒的最低三荷
 
