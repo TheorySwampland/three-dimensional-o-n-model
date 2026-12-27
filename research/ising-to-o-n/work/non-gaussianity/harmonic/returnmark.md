@@ -1,6 +1,6 @@
 # 远行折返保留两枚体窗的真实二荷
 
-**研究推导，待复核。** 取[首越点的远行折返](../overlap/return.md)的三维最近邻零场铁磁单位球面、$N=3,4$，偶周期磁化率端点处先取该温度的偶周期热力学极限。沿 $3/2<\rho<2$ 的[宽二荷纪录](../twoplane/regular.md#结论)取 $R$，写
+**研究推导，待复核。** 取[首越点的远行折返](../overlap/return.md)的三维最近邻零场铁磁单位球面、$N=3,4$，偶周期磁化率端点处先取该温度的偶周期热力学极限。沿 $3/2<\rho<3$ 的[宽二荷纪录](../twoplane/regular.md#结论)取 $R$，写
 $$
        p=\limsup_{s\to\infty}\log_s(s^3 b_s),\qquad 1\le p<2.
 $$
@@ -73,9 +73,13 @@ $$
 $$
 这里 $M_j$ 在**同一**余图上读。高度积分至多付 $d$，抵消环带分母。对两旧段和 $i,j,x$ 的求和一起用 Cauchy。在 $M_i$ 侧先固定 $i,x$ 后求和 $j$。在 $M_j$ 侧，$x$ 仍在离 $j$ 距离介于两个固定倍 $d$ 之间的环带，可先放大环带再固定 $j,x$ 求和 $i$。两侧均用 (1)，有 $O(R^3 d^3)$ 对，$K$ 用轴值上界。再除 $R$ 得 (2)，取初始小量充分小以吸收幂上界的损失。
 
-## 首越响应只用时间增长
+## 只用当前半径以前的时间包络
 
-给定任意 $0<\delta<1$，当 $p\le1+\eta_\delta$，$\eta_\delta>0$ 充分小时，有
+令
+$$
+          P_R=1+\max_{1\le h\le R}h^2 b_h .
+$$
+改用 $CR$ 作上端至多差固定倍数。给定任意 $0<\delta<1$，有 $a_\delta>0$ 使
 $$
  \boxed{\quad
   \frac1R\int_{-C'R}^{C'R}\!\!db\
@@ -83,19 +87,26 @@ $$
        \mathbf1_{\{i,j\in Q,\ i\ne j,\
                      \max(l,b-H(i))\ge R^\delta\}}
                          D(t,s)\,dt\,ds
-                    \lesssim R^{-c_\delta} .
+                    \lesssim P_R^4 R^{-a_\delta} .
        \quad}                                                       \tag{3}
 $$
-先取[分离档 (1)](../overlap/cut.md#结论)在截断 $\delta/2$ 下给出的 $\kappa>0$，限制 $p\le1+\kappa$。当 $l\ge R^{\delta/2}$ 且 $b-H(i)\le l^{1+\kappa}$ 时已经得到结论。其余档中 $L/d\lesssim R^{-\min(\kappa,1)\delta/2}$。由 (2)，与 $p=1$ 时的 $L/d$ 相比至多多付 $O(R^{4(p-1)+\epsilon})$。取 $4\eta_\delta+\epsilon<\min(\kappa,1)\delta/2$，对二进档求和即得 (3)。
+这里不先假设全序列的 $p$ 小。具体说明三个局部替换。
 
-从而在[真首越 (1)](../overlap/front.md#假设和结论)的几何下，仍令 $\mathcal C$ 表整路留在固定倍数盒内。对任意 $\epsilon>0$，存在 $\eta(\epsilon),c(\epsilon)>0$，当 $p\le1+\eta(\epsilon)$ 时有
+1. 在 $Q$ 的固定倍盒内，任一边长 $L$ 的盒，普通桥的总时间至多 $R^\epsilon P_R L$，除去任意负幂质量。确实[格盒时间的分离高矩](../replica/recordtime.md#分离高矩)中在距离 $h$ 处可取 $B(h)\lesssim P_R h^{-2}$，用的平滑指数取大于二。该页三维格盒的分格递推取固定奇数 $k$ 充分大，分离项为 $C_{k,A}P_R^k L^k$，集中项至多 $C_k A^3 F(L/A)$，$A$ 为固定细分数。先取 $k>3$ 再取 $A$ 充分大，得 $F(L)\lesssim_k P_R^k L^k$，增大 $k$ 即得所称界。故 (1) 的 $L^p$ 可换成 $P_R L$，(2) 的右端可换成 $C_\epsilon R^\epsilon P_R^4 L/d$。
+2. 两座边长 $\asymp L$、相隔同阶的格胞间，[末图的占时质量 (3)](../arrival/rectangle.md#结论)可上估为 $R^\epsilon P_R^3$，含对数时间。确实在该页 (4) 的分离位置上，每个三荷中心用 $B(h)^{3/2}\lesssim P_R^{3/2} h^{-3}$，两侧各 $m$ 处只多付 $P_R^{3m}$。两边同时作极大子胞选择时，单项和的分母用 $P_R^3(ab)^\xi$，$\xi>0$ 任给小量，子胞比例中 $P_R$ 相消。小到不收分离价格的侧，仍可多付这份 $P_R^{3/2}$。于是按该页同一抽样证明即可。
+3. 在 $l\ge R^{\delta/2}$，取[分离档证明](../overlap/cut.md#把不同余图拉回共同末图)中的真点指数 $a>0$。对于 $b-H(i)\le l^{1+\kappa}$，该页 (3) 的上界在距离档 $L$ 上至多
+   $C_\epsilon R^\epsilon P_R^4 L^{\kappa-a}+O(R^{-10})$。
+   这是因为路径经过的小胞数至多 $C_\epsilon R^{1+\epsilon}P_R/L$，使用第 1 步及速度界。每对胞再付第 2 步。取 $0<\kappa<\min(a/2,1)$。其余档中 $L/d\lesssim R^{-\kappa\delta/2}$，使用第 1 步的远行式。取足够小的 $\epsilon$ 后对二进档求和即得 (3)。
+
+从而在[真首越](../overlap/front.md#假设和结论)的几何下，仍令 $\mathcal C$ 表整路留在固定倍数盒内，$q$ 只扣到真首越入步为止。取 $0<\delta<1/10$，则任给 $K\ge1$，
 $$
    \boxed{\qquad
      \frac1R\int_J \mathbb P\{\mathcal C,\
-                   G_q(y,f)>R^\epsilon\sqrt{g_R}\}\,db
-                           \lesssim_\epsilon R^{-c(\epsilon)} .
+                   G_q(y,f)>K\sqrt{g_R}\}\,db
+            \lesssim P_R^4 R^{-a_\delta}+
+                         K^{-1}P_R R^{4\delta}.
           \qquad}                                                   \tag{4}
 $$
-这里 $q$ 只扣到真首越入步为止。确实取 $0<\delta<\min(\epsilon/12,1/10)$，再限 $\eta(\epsilon)\le\min(\eta_\delta,\delta/2)$。首越以前离高度不超过 $r=\lceil R^\delta\rceil$ 的已访点数，加上 $y$ 本身，按高度积分再除 $R$ 的期望至多 $C_\delta r R^{p-1+\delta/4}$，使用[一访盒和](../twoplane/average.md#结论)及[命中时间](../traceaxis/slope.md#同一点的时间分布)。因此超出 $R^{3\delta}$ 的部分有幂小费用。把这些点的半径 $2r$ 盒合并，点数至多 $C R^{6\delta}$。在后段末次离开此并集处分开，按[只比较外侧段](../overlap/front.md#只比较外侧段)给出的相同积分式，外段对数费用大于一的部分由 (3) 支付。余下后段总质量至多 $C R^{6\delta}\sqrt{g_R}$，相对所测门槛有幂小余量。
+取 $r=\lceil R^\delta\rceil$。首越以前离高度不超过 $r$ 的已访点数，加上 $y$ 本身，按高度积分再除 $R$ 的期望至多 $C r P_R$，使用[一访盒和](../twoplane/average.md#结论)及[命中时间](../traceaxis/slope.md#同一点的时间分布)。把这些点的半径 $2r$ 盒合并为 $U_b$，同样的 $|U_b|$ 平均至多 $C r^4 P_R$。在后段末次离开此并集处分开，按[只比较外侧段](../overlap/front.md#只比较外侧段)的积分式，外段对数费用大于一的部分由 (3) 支付。余下后段总质量至多 $C |U_b|\sqrt{g_R}$。$U_b$ 在入步已知，故在所测事件上相对完整后段质量至多 $C|U_b|/K$，按原桥概率积分得 (4)。
 
-特别当 $p=1$，(4) 允许任意固定正幂。此时可接[末步首越的总质量](../overlap/front.md#末步首越的总质量)的同一次截断，得到 $\sum_{y\in Q}B_y\gtrsim_\epsilon R^{1-\epsilon}/\sqrt{g_R}$。本页没有将右侧进一步换成 $R^{2-o(1)}$。
+故若所选列满足 $P_R=R^{o(1)}$，则 (4) 对 $K=R^\epsilon$ 给任意固定正幂的相对上界。可接[末步首越的总质量](../overlap/front.md#末步首越的总质量)的同一次截断，得到 $\sum_{y\in Q}B_y\gtrsim_\epsilon R^{1-\epsilon}/\sqrt{g_R}$。这里是局部条件推论，尚未取得这样的半径列。全局上指数已有[下界 $p\ge9/8$](../returnpath/midpoint.md#二荷时间)，故不能把全局 $p=1$ 当作待排除的主情形。
