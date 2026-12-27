@@ -2421,3 +2421,5 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1249 | [微观正试验的空间截断](realization/support.md)给**[驻定弧的平面和球面反射正性](realization/reflection.md)** | X1247–48、[基点磁空间](stress/fusion.md) | 仍需给成片实际报告的条件分隔 |
 | X1250 | [单侧细盒输入](analytic/oneside.md)经[二阶短段](analytic/oneband.md)、[有限处前史](analytic/onepath.md)给**[满维驻定片的单侧选择判据](analytic/oneexit.md)** | X1229、X1248、[实际反向收缩](analytic/twostep.md) | 只要求少数细盒的一次加性分解。正底已经取得，分解待证 |
 | X1251 | [整批隐藏转移](leaf/whole.md)和[冻结输入的交换](sixshell/frozen.md) | X1244、[局部核](relative/matched.md) | 重新预测的振幅尚须控制 |
+| X1252 | [可预定任意高的谱截止](analytic/highcut.md)给[驻定弧内外事件的相对乘积界](analytic/highmix.md)，加性误差可取任意指定空间幂 | X1248–49、[模板更换](analytic/spectrum.md) | 小参数半径允许依赖所选幂。仍需给定环带后的比较 |
+| X1253 | [稀疏整块的转移](leaf/block.md)和[预报连续偏高的三维局部反例](sixshell/wire.md) | X1251、[原始后缀](sixshell/gap.md) | 反例底图和边权随体积变，不排除同一临界 XY 的结论 |
