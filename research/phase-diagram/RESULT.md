@@ -1180,6 +1180,15 @@
 | H278 | [两组横向窄窗的四阶连通项](work/rigidity/quartet.md)，零场能量插入后没有五次幂首项 | H158，H159，H162，H239，H240，原单元的[有序旋转](../ising-to-o-n/work/uniform-phase-diagram/ordered/rotation.md) |
 | H279 | [两枚无一次转动响应的远窗](work/rigidity/lens.md)给球面 Hessian 的收缩及同圈概率 | H239，H240，H250，H277，H278，原单元的[二阶转动](../ising-to-o-n/work/uniform-phase-diagram/ordered/hessian.md) |
 | H280 | [两点共用场路与同闭圈](work/rigidity/joint.md)，三分量以上无步数重权，两概率比给刚度，两份条件占用之差给退序检验 | H239，H250，H276，H277，H279 |
+| H281 | [两份速度拼成同一条真实轨迹](work/centerlift/pair.md)，余量由两臂重访的上升阶乘比给出，另有未加权长轨迹的幂尾 | A3，G6，H262，[重访](work/centerstep/repeat.md)，原单元的[全纯相位](../ising-to-o-n/work/longitudinal-zero/phase.md)与[访问](../ising-to-o-n/work/uniform-phase-diagram/center/collision.md) |
+| H282 | [三根非负场轴下的空间切口](work/centerlift/exit.md)，五分量以上的中心异常须由两侧都跨宏观距离且有大交叠的真实轨迹承担 | A3，E1，G6，G28，H262，H281，原单元的[实场支配](../ising-to-o-n/work/ising-ii/lorentz.md) |
+| H283 | [双侧测试仅在镜面外读平方振幅](work/wall/projection.md) | H220，H261，原单元的[两端号核](../ising-to-o-n/work/xy-cft/channel/sign.md)和[管道代价](../ising-to-o-n/work/xy-cft/entropy/tube.md) |
+| H284 | [紧邻两侧各读一根实轴](work/wall/split.md)，允许去掉镜面上的完整角度 | H283，[表面比较](work/interface/surface-power.md)，原单元的[接线](../ising-to-o-n/work/xy-cft/risk/wiring.md) |
+| H285 | [两张带号面](work/wall/plate.md)，将符号信息移至任意远的两面，保留中间平方振幅 | H261，H283，H284，原单元的[号核](../ising-to-o-n/work/xy-cft/channel/sign.md) |
+| H286 | [跨越两面的振幅链](work/wall/chain.md)，链上整批删去振幅都要付条件负对数概率的代价 | H284，H285，原单元的[接线控制](../ising-to-o-n/work/xy-cft/cofinal/bound.md) |
+| H287 | [先固定有限个活跃号](work/wall/label.md)，可在单份图上选振幅链 | H285，H286，原单元的[无色记录](../ising-to-o-n/work/xy-cft/risk/uncolored.md) |
+| H288 | [振幅链选点的密度](work/wall/interior.md)，在每个足够大的格块中都须留固定比例的空格 | H286，H287，原单元的[小接线](../ising-to-o-n/work/xy-cft/smoothing/pin.md) |
+| H289 | [偏心六片的面对角移动](work/wall/diagonal.md)，将两面及振幅链必要条件传到偏心配置 | H260，H261，H285–H288，原单元的[偏心六臂](../ising-to-o-n/work/xy-cft/mask/twin.md)与[面对角绕行](../ising-to-o-n/work/xy-cft/pulserow/detour.md) |
 
 ## 尚未闭合的目标
 
@@ -1187,5 +1196,5 @@
 | --- | --- | --- |
 | $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51，H82–H89，H139，H222–H225，H243–H249，H256–H258，H263–H275。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
 | 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H139，H216，H217，H226–H242，H250，H251，H254，H255，H276–H280 | 一般 $N$ 的共线短长键检验 H238、单侧预测 H242 或条件符号簇 H251 需控制相应温度积分，或直接比较真实记录。XY 已有 |
-| 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215，H218–H221，H259–H261 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
-| $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G118，H262 | 提高放大偏移允许范围或增强平面合并的收益 |
+| 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215，H218–H221，H259–H261，H283–H289 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
+| $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G118，H262，H281，H282 | 提高放大偏移允许范围或增强平面合并的收益 |

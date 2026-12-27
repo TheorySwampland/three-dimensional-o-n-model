@@ -127,6 +127,8 @@ $$
 
 ## 任意临界边界
 
+XY 的[偏心六片](work/wall/diagonal.md)有两张带号面之间的振幅链，见 H283–H289。尚缺把大条件增量换成多臂代价的估计。自由盒异常可用[真实轨迹的空间切口](work/centerlift/exit.md) H281、H282 检验，关键是两臂交叠的上升阶乘比。
+
 自由盒异常在几乎所有尺度上还要求[电流的三点解耦](work/centerstep/solenoid.md)。尚缺能在保留非零的归一化两点时排除此事的机制。
 
 自由盒异常时可将反向响应移至[横向核近对角的稀疏场点](work/centerstep/thin.md)，或用[双向偏转](work/sign/ternary.md)压低横向响应的绝对和。还须控制[不同供给点的配对损失](work/oneaxis/loss.md)或混合轴的负协方差。[自然间距的同向硬钉](work/oneaxis/mesh.md)和[两个低磁化点的联合密度](work/oneaxis/joint.md)将强负响应限制到远隔的指定点。[标记端点的移动](work/centerstep/cover.md)给另一种精确概率读数。这些构造保留了实际自由边界。
