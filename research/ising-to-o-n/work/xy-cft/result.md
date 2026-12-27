@@ -1874,3 +1874,15 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X966 | [同一角的位置后验](pulse/counterpart.md)配[平面预解式](fixed/green.md)、[深度比](fixed/depth.md)和[两外点路径](fixed/bridge.md)使[定位分支](fixed/endpoint.md)在各指定时刻相同。[平面正热与平移](pulse/translator.md)的端点混合算子范数等于全变差 | X965、X918 | 调和输入的时间平均，端点为一阶和上确界。全部实频率有近似本征向量 |
 | X967 | [最终物理单位的驻定选择](fixed/station.md)分出端值全零和全无穷两支。[有限带消项](pulse/subunit.md)及[真壁倒振幅](pulse/walltime.md)在零支给低于一次的全部正矩 | X918–921 | 只重选最外层。在驻定律下，非零调和投影须正底矩无穷。有限时间退出仍未消去 |
 | X968 | [正底点后验的小球集中代价](pairball/concentration.md)及[非负原格读数的径向正锥](pairball/shell.md) | X921、X916、[真壁展开](pairball/radial.md) | 前者未排除重尾，后者须有自由壁预测一阶上界 |
+
+## 以接触点移荷处理整圈的条件信息
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X969 | [真实有限级输出配准](membrane/faithful.md)后，逐级 Bures 余项和增长的角档承载可能的非零势差 | X949、X941–942 | 同一补片、真实割线和磁网完备，未控制随档数的费用 |
+| X970 | **[接触点移荷](membrane/charge.md)** 使两端每一分量各接触连通给定片的物理条件信息等于磁条件信息。[补细桥](membrane/bridge.md)和[普通信息的同类展开](membrane/connect.md)处理断开项 | X905、X911、[物理去缝](armmotion/seam.md) | 不动场真空及相应群不变态。初始表的有号级数绝对可和 |
+| X971 | [磁网校正](membrane/neutral.md)与[仅用磁条件信息的表](membrane/simplify.md)将 X969 推广到磁空间不完备情形 | X969–970、X941 | 仍须真实割线和高分辨率尾，接桥的选择可加速到绝对上界 $C e^{-k^2}$ |
+| X972 | [互离内片的增量](cofinal/tile.md)、[相对熵图的投影](cofinal/kosaki.md)及[有限秩对准](cofinal/matching.md)给[整圈图残差判据](cofinal/orientation.md) | X944、X969 | 真实割线、磁网完备。固定普通投影及增量尾须另有相对界 |
+| X973 | [正隙的反向概率尾](cofinal/reverse.md)、[粗参考给超一次余量](cofinal/reference.md)和[普通信息的一阶式](cofinal/dual.md)给[单向通道检验](cofinal/channel.md) | X972、X692 | 两私有通道在边缘积四分之一次幂距离内差 $O(b)$ 且固定词差 $o(b)$ 时，目标信息超额 $o(b)$ |
+| X974 | [任意形状的模传递奇异值](cofinal/nuclear.md)和[两侧径向传播之差](cofinal/transport.md)将对偶范数检验转到各频带 | X973、X692 | 允许次指数带损，仍须有合用的两侧真实通道 |
+| X975 | [首端逐级有限输出](cofinal/one.md)把整圈模图判据移至真磁网，允许测量增量的投影平方和有 $2^{-\theta n}$ 权，$\theta<1$ | X971–972 | 无须磁网完备。仍须单向量相对速度 |
