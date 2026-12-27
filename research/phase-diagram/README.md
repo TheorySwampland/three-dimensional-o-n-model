@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+三、四分量在首次发散点的足够小邻域，以 $S=M_0/h$、$m=\Theta(u)S$ 和参考平均步数 $L_*$，[真实正场宽度](work/approach/splitwidth.md)至少为 $c\min\{u,\log(2+m/L_*)/m\}$。三分量先把两根强轴的差额并到一根轴上，使用[一根最强轴的路长](work/approach/strong.md)。
+
 **三、四分量在任意固定被动场的[活动相界](work/screen/graph.md)有统一的研究证明候选。** 固定 $\kappa>0,\ u,h\ge0$，在 $\gamma\ge\kappa$ 上，活动周期磁化率发散当且仅当 $\gamma\ge A_h(\kappa,u)$，而 $\gamma>A_h$ 即有活动自发磁化。任一发散点还可只增单点势、只减被动键或只减正被动场，任意小余量即有序。等强端的磁化单独读取。这个结论使用[带场的整轨反证](work/screen/orbit.md)，尚未判定活动、被动键同时等量增加时的方向。
 
 有被动场时，[片状已钉背景的换缝](work/screen/seam.md)只付棱长和次线性热余量，[两次接线间的半径表](work/screen/wire.md)给小接线比平方根更快的幂。[整球预测](work/screen/predict.md)和[条件信息](work/screen/report.md)保留全部真坐标，后者把辅助高斯报告限制在活动平面。
@@ -17,7 +19,7 @@
 
 向正被动场推广 H743 时，[四种硬端交比](work/screen/exchange.md)可由两束活动场的真实转角统一上盖。给两组都加很强的被动场，再在原位置钉活动方向，恰好得到四个同号费用的和。[真实环带](work/screen/period.md)和[三组转角集中](work/screen/threshold.md)以原表的角环和单点估计为输入。
 
-三、四分量上的[间隔代价](work/approach/loss.md)和[真端点限制](work/approach/reach.md)把开路二阶矩的损失收窄。若相界宽度过窄且满足所列矩尺度条件，[按续路改权](work/approach/age.md)后必须有正比例落在终点邻居行和异常大的前缀上。已有[诱导图反例](work/approach/comb.md)排除逐历史的简单二点比较。
+三、四分量上的[间隔代价](work/approach/loss.md)和[真端点限制](work/approach/reach.md)把开路二阶矩的损失收窄。若远超二荷包络所给单位的长尾仍占据一阶矩的固定比例，[按续路改权](work/approach/age.md)后必须有正比例落在终点邻居行和异常大的前缀上。已有[诱导图反例](work/approach/comb.md)排除逐历史的简单二点比较。
 
 三、四分量在各向同性发散集合上有统一的[正场宽度上界](work/stream/quartic.md) $Q_h\le C h^{1/4}\log^{3/4}(e/h)$。对活动有序和周期发散两种相界都成立，允许各向同性发散集合有孤立点。用[未读内盒的同路权](work/stream/weak.md)把任意活动角词的被动场响应换作易面势响应。
 

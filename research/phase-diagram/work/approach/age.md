@@ -1,4 +1,4 @@
-# 退序所需的长尾迫使真实终点余图行和比路长多一个发散因子
+# 超过包络的长尾迫使真实终点余图行和比路长多一个发散因子
 
 研究推导，待复核。用[一枚真端点](reach.md)的三、四分量实际活动路、起点均匀的归一化概率。先读完整步列 $v_0,\ldots,v_D$，还保留[真实停留时间](../turn/length.md#两个标记)。记第 $j$ 次停留结束后的物理余图为 $p^j$，$\omega_j$ 为到此的步列和停留，$0\le j\le D$。下文余图采用单实色单位
 $$
@@ -73,14 +73,14 @@ $$
                                        \gtrsim m .
 $$
 还可同时要求 $U>c_1 s D/m$，因为 $D\ge s$ 时用 $U\le c_1 sD/m$ 的部分至多付
-$C c_1\mathbf E[D^2\mathbf1_G]/m$。所以在[平均步数宽度检验](width.md#若相界比平均步数倒数还窄)中，若 $Q_L L_*\to0$ 且 $m=O(L_*)$，取该文的 $q$、$\epsilon=Q_L L_*$，则
+$C c_1\mathbf E[D^2\mathbf1_G]/m$。写 $\epsilon=m/s\to0$，于是
 $$
   \boxed{\qquad
-     \mathbf E\left[U\mathbf1_{\{D\ge c/Q_L,\ U>cD/\epsilon\}\cap G}\right]
-                            \gtrsim L_* .
+     \mathbf E\left[U\mathbf1_{\{D\ge s,\ U>cD/\epsilon\}\cap G}\right]
+                            \gtrsim m .
      \qquad}                                                       \tag{5}
 $$
-三分量仍沿用该文 (4)。此处 $\mathbf E U\asymp L_*$，因而整份续路质量要有固定比例来自 $U\gtrsim L_*/\epsilon^2$ 的前缀。这些前缀未改权的概率由 (2) 至多为 $C\epsilon^2$。在 (5) 还可以只计续路步数在 $[D/7,D/3]$ 中的部分，$U$ 的上门槛测试仍读全行和。确实 (3) 中的 $j$ 或 $d-a$ 正落在所需区间，移除小 $U$ 时再用全部续路。
+此处 $\mathbf E U\asymp m$，因而整份续路质量要有固定比例来自 $U\gtrsim m/\epsilon^2$ 的前缀。这些前缀未改权的概率由 (2) 至多为 $C\epsilon^2$。在 (5) 还可以只计续路步数在 $[D/7,D/3]$ 中的部分，$U$ 的上门槛测试仍读全行和。确实 (3) 中的 $j$ 或 $d-a$ 正落在所需区间，移除小 $U$ 时再用全部续路。
 
 对二次矩本身，(2)–(3) 也给任意常数 $B>0$ 下
 $$
@@ -89,3 +89,11 @@ $$
                      \mathbf E[D U\mathbf1_{\{U>B D\}\cap G}].
 $$
 余图行和只读当前终点的六个邻点。不要求对所有位置的所有图统一控制。尚未排除上述必要放大。
+
+## 首次倍增的尺度
+
+在[平均步数宽度检验](width.md#若相界比平均步数倒数还窄)的 $\chi_{Q_L}=2\chi_0$ 处，若同一包络适用于全段，则由[一阶场路等式及弱腿界 (1)–(3)](../stream/packet.md)有
+$$
+           \chi_0\le C Q_L\theta\chi_0^2 .
+$$
+因此中间位置 $m=\theta S\asymp\theta\chi_0$ 必须满足 $Q_L m\gtrsim1$。若 $Q_L L_*\to0$，相应的 $m/L_*$ 已经发散。上述长尾检验的条件 $s/m\to\infty$ 不能由 $s\asymp1/Q_L$ 得到。若再假设 $m=O(L_*)$，仅一阶比较已排除 $Q_L L_*\to0$，不需要 (5)。
