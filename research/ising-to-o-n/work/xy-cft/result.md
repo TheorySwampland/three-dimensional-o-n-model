@@ -2358,3 +2358,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1203 | [逐次增读的预测乘积](sixshell/history.md)及[不动场真球版本](sixshell/heatpath.md)，另有[一份固定外投影后仍须实际走出初始母格](leaf/exit.md) | X1188、X1197、X1201 | 历史必须在固定末端相应邻域之外。仍不保证每次得到新壳 |
 | X1204 | [中心行约束](analytic/pin.md)、[实际齐次列](analytic/homogeneous.md)及[字母势](analytic/lifted.md)给[同一有号测度的近二次割线](analytic/twoaxis.md)和[跨层条件核的相对精度](analytic/scatter.md) | X1198、[核相容](analytic/carrier.md) | 无非磁三次正底。容许多项式对数个位置，模截断外一阶极小 |
 | X1205 | [一批补读](extended/lot.md)把[双向切向恒定保留到略低矩](extended/parcel.md)，原矩逃向大盒须有[指数高尾和重复命中](extended/escape.md) | X1199、[覆盖计费](equator/sparse.md) | 允许非磁三次正底。尚未排除原矩的高尾 |
+
+## 两端真实割线和硬正壁
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1206 | [单枚预测](analytic/sensor.md)、[双点校准](analytic/adjust.md)和[树展开](analytic/projector.md)给[磁表原权的有号一次式](analytic/stable.md)。[分数倍率](analytic/radial.md)及[单插入](analytic/needle.md)将它传到[未修正磁表](analytic/parallel.md) | X1204、[切口图](analytic/network.md) | 无非磁三次正底。主项可同时用于全部有界分数倍率 |
+| X1207 | [修正磁表与速度的共同割线](analytic/motion.md)。**[取相邻一步作速度](analytic/measured.md)**，两端移动量为 $d$、速度及时间尾之和为 $W$ 时，余量 $O(d^{2-\epsilon}+Wd+W^N)$，保留真实微分式和正配对 | X1206、[实际漂移](analytic/drift.md)、[真实正配对](mobility/metric.md) | $N$ 可预先任取。还未将整个聚点集邻域的速度化成一个解析向量场 |
+| X1208 | [空间窗口](leaf/window.md)与[逐次区间](sixshell/interval.md)分别给不同历史下预测的指数乘积。[正传递](sixshell/height.md)亦可不先给壳。[内洞密度的极端尾](sixshell/cut.md)首幂等于最低非磁底能 | X1203、[真壁](pairball/wall.md)、[正锥](pairball/shell.md) | 前两者需一列中间壳。正传递有实际非中性误差。内洞结论先送格距后送阈值 |
+| X1209 | [异色四臂](closure/sparse.md)、[第三象限的端点比较](closure/quadrant.md)及[混合增压](closure/cross.md)给[远端完整角表](closure/couple.md)。[硬端化体源](closure/charge.md)给[小盒重访](closure/repeat.md)及**[硬正壁内侧的近面积幂](closure/area.md)** | X1200、[单标记角因子](../walsh/finite/release.md)、[真球面](oddgain/fixed.md) | 硬正壁结论取不动聚点，小盒幂任意小于二，未使二维整面可和 |
