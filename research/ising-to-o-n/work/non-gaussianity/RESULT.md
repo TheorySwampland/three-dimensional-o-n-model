@@ -194,6 +194,7 @@
 | B145 | [指定链的换色](traceaxis/color.md)、[宽纪录的圈矩](nullcone/wide.md)、[同轴四刀](duplicate/scalarpair.md) | [分离标记和中段](fock/mixed.md)及[三实轴重接](fock/braid.md)在原图上给所有有限 $N\ge3$ 的一访绝对连续性。报告后自选点集，主桥余时四阶矩受末图同终窗新桥在该集时间均值加格距的正幂控制。无需 W |
 | B146 | B138、B143 | [全程的活动响应](harmonic/ceiling.md)及[真首越最后一段](harmonic/spacing.md)在 $p=x=9/8$ 时，将三四分量首越的响应放大限于最后 $R^{11/16+\epsilon}$ 步 |
 | B147 | B146、[同迹游程](fock/jump.md) | [单向角矩阵](harmonic/chainrow.md)、[大跨度](harmonic/shortrange.md)和[逆序释放](harmonic/release.md)在全分量把首越响应上界归到一条普通桥的迹上，按两种次序分别去掉部分跨度。尚未控制所需的算子范数 |
+| B148 | [两份定向](../../../phase-diagram/work/neutrality/euler.md) | [异星混合导数](harmonic/arcpair.md)在固定圆周图将一荷的二次响应控制为增添一对二荷的费用 |
 
 ## 桥、圈和磁链
 
@@ -440,6 +441,8 @@
 | C239 | C212、C227、B145、C228 | 四分量的[余图中段](overlap/middle.md)及[活动端](overlap/relay.md)，三分量的[异距求和](fock/nested.md)及[重接](fock/rematch.md)。合格表上已读一条弱桥及固定批普通桥，另开普通主桥仍有一访绝对连续性 |
 | C240 | C205、C223 的删腿比较 | [横源消去](overlap/broad.md)给三四分量宽纪录的多方向弱腿最高项，四分量另得[真实时间以后保留末图词](overlap/right.md)和[任意指定的三访](overlap/chain.md) |
 | C241 | C142、C201、B140 的分组矩、C240 的条件角矩估计 | [双平面转移](frame/tandem.md)在四分量有效空带恢复任意一批互离高度的一、二荷词，允许置于两个正交平面，含四次单位根所需的矩阵 |
+| C242 | C240、C241、[逐点的短带算子](fock/nested.md) | [圈时间幂和](fock/stock.md)、[等高和小圈](fock/height.md)恢复[弱首行和闭圈的完整递推](overlap/total.md)。[单位根矩母式](fock/unity.md)在四分量有到磁极点的开盘，三分量保留初表真空系数，有[两区交叉项](fock/bicolor.md) |
+| C243 | C242、C208、[首铃公式](growth/cone.md) | [壳算子和首铃](frame/ring.md)给出四分量[旧桥后任意弱起点的避锥幂](frame/lamp.md)。有效空带的宽纪录上，四次单位根使每枚圈的负轴因子至少为一，先固定层数再送格距，不要求二荷可积。指数尚未达到 C222 |
 
 ## 极点尺度与双层压力
 
