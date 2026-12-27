@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H838–H842 给出[热臂极值的一致条件](work/enhancement/brake.md)和四分量径向方程的[反号例](work/enhancement/forked.md)。H843–H849 将完整自旋、无向轴的[稀疏抽取](work/manyaxis/axispressure.md)推进到任意改权的熵收缩。自由定心异常另需[弱精度中带](work/rim/sieve.md)在补读幂次多个位置后仍有足量未解释信息。
+
 H830–H837 以[一根强轴的记录矩阵](work/turn/slot.md)和[随机点增场](work/turn/sprinkle.md)给出全分量的[活动场撤去幂次](work/turn/power.md)。零被动场时在各向同性点和整个易面一致，任意间距的[定向态全变差](work/turn/array.md)只乘点数。
 
 H821–H826 把[真实两块的条件律](work/manyaxis/characteristic.md)放在可逆单调轨线上，扩展[原表带易轴的角荷](work/manyaxis/direct.md)。H827–H829 对自由定心给出[两端分别须有高费用返回开迹](work/rim/side.md)的条件，只在高次数时计入两臂的近邻接触。
