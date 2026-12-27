@@ -11,7 +11,7 @@
 
 **真键的方向差。** [方格上两对边的能量差](work/pressure/plaquette.md)在全温区、任意有限分量及齐次场有五次衰减。[每条键的共同标量](work/pressure/trace.md)留给立方体能量。[交错转移](work/thresholdshell/alternate.md)与[实表估计](work/thresholdshell/contrast.md)使任意加权方向差、标量梯度为次高斯。[真实改键](work/pressure/tilt.md)的角矩比和[逐键平方和](work/pressure/gradient.md)中只有剩余的标量项读取压强二阶商。这里还用了 [XY 全温区的撤场幂](work/response/fan.md)。
 
-**磁腿之间的热响应。** [整层磁预测](work/targetclock/projection.md)和[复平移圆盘](work/targetclock/crossing.md)允许两磁点分处局部观测的两侧。由此[逐键导数](work/targetclock/energy.md)的方向差保留 $r^{-5/2}$，共同项保留比热的跨尺度平方和。
+**磁腿之间的热响应。** [整层磁预测](work/targetclock/projection.md)和[复平移圆盘](work/targetclock/crossing.md)允许两磁点分处局部观测的两侧。由此[逐键导数](work/targetclock/energy.md)的方向差保留 $r^{-5/2}$，共同项保留比热的跨尺度平方和。[轴交换差的全格响应](work/pressure/shear.md)可在正场求真实导数后再撤场。
 
 **整盒的实际变化。** [带源凸性](work/targetclock/holder.md)在所有零磁化点给[按场上界选择的复键宽度](work/targetclock/width.md)。在零场几乎每个温度，[任意有界号表](work/targetclock/quiet.md)乘盒体积的负二分之一次幂后，指定两磁点的变化在磁盒平均尺度上趋零。方向差在所有温度都成立。另有[同温磁二次型](work/targetclock/quadratic.md)与[磁化率倍增](work/targetclock/shellrate.md)。
 
