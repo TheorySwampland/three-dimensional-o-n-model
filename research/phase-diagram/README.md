@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**四分量的条件易轴有序。** 在无磁化发散点，先将一张平面减键任意小量，按无场无易轴真律抽另一张平面的长度。冻结这些长度后，任意小的单轴平方势就使[条件圆周的记录平均磁化为正](work/enhancement/order.md)。关键是[未切格面](work/bypass/block.md)和[两层费用](work/bypass/cost.md)给[固定邻域高点](work/enhancement/sign.md)，再用[逐次撤场](work/enhancement/iterate.md)。
+
 **退序所需的真实长连接。** 若刚度温导为负，原点处正星改权使[远处两盒的横轴绝对值与内部开边联合增大](work/rigidity/order.md)，而给定[两端记录](work/rigidity/port.md)后的跨原点长连接概率严格下降。这里只比较固定大小的端盒，尚未控制中段。
 
 **逐项比较的障碍。** [四价图的两个负号](work/twomark/negative.md)在每个整数 $N\ge3$ 都可为负。先把真实温导的全部位置和两个磁端点求和，[逐边次数的负号](work/twomark/slope.md)仍可保留。不排除先按温度总次数或空间几何求和的正性。
