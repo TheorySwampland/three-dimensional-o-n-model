@@ -2149,3 +2149,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1091 | [特殊共形壳的放大](extended/enlarge.md)及[回到单位三角形](extended/outer.md)给**[三槽限制下的定量 Codazzi 式](extended/codazzi.md)**及[四次有限部](extended/quartic.md) | X1090、X1072–1073 | 真实对称矩阵 $D_*$，所有非对称项有一自由槽先被 $D_*$ 作用，正三角形三点的一次导数另含定标旋转 |
 | X1092 | [二元立方的第四阶](packing/cube.md)、[二元全零的第二次缩放](packing/zero.md)给统一的 $p$ 变差界 | X1085–1087 | 立方时核上四次系数非零。全零时一次变分全对称，四次式定号且无重复复因子 |
 | X1093 | [真实三槽误差和基点定标](packing/actual.md)给**[一个聚点的三类充分条件](packing/depart.md)**，各自推出 W | X1081、X1085–1087、X1090–1092 | 全部对称三次层为三维且三次式复光滑，或二维且满足 X1092 的四点检验。另一端允许谱窗分裂。尚未证明必有这样的聚点 |
+
+## 非磁三次激发的消元和原格根对数势
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1094 | [低层的磁图](extended/lowgraph.md)及[配磁词的梯度](extended/excitation.md)在一次原格访问中用可达速度表示全部非磁三次激发，系数在中性表上为零 | X1090、X1072–1073、[高度上盖](extended/height.md)、[全荷到达](pairball/reach.md) | 允许低底荷。未要求单个积分对激发单射 |
+| X1095 | [有限控制及非磁位移](extended/control.md)。固定能窗与群像上，低于二阶的有界变差极限只由磁三次驱动 | X1094、X1058–1060、X1081、X1085 | 仅须在有限磁坐标和正底商上控制变差，尚无一般变差界 |
+| X1096 | [同一真场的二阶收缩](analytic/strong.md)补 X1082 的长史比较。[有限种通道](analytic/cover.md)及[后验条件熵](analytic/entropy.md)把实际根条件比写成一份势的梯度，每步按整格后验转移加有界源 | X1081–1082、[逐档补读](interior/ladder.md)、[匹配分隔](relative/matched.md) | 初始项按初始格长平方计 |
+| X1097 | [真角与私有核的传递](analytic/carry.md)、[低能检测](analytic/read.md)给[真实势的高矩指数局部性](analytic/bounded.md) | X1096、[根低带](pruning/relevant.md)、[单镜传递](screen/crossbox.md) | 本段所用聚点没有三以下或等于三的非磁底。局部使用须付初始项，全部聚点都满足时可一次启动 |
+| X1098 | [端点截幅](analytic/clip.md)及[有限盒梯度逼近](analytic/box.md)给**[实际缓增割线无对数线性项](analytic/jordan.md)**和[最近不动弧的速度小量](analytic/near.md) | X1096–1097、X739、X756、[祖先四角](armmotion/rectangle.md)、X1082 | 需未相减的高矩指数尾势。最近弧估计在秩一内部再选小弧。未排除不变割线和归一差逃向大盒 |
