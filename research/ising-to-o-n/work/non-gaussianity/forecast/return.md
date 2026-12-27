@@ -4,7 +4,7 @@
 
 ## 结论
 
-用主特征值单位的磁列 $Y$，$K v=v$，$\|v\|=1$，$\eta^4=1-\mathbb E(v^\top Y^1)^4/3$。固定实色空间 $E$，$2\le\dim E\le N-1$，在其中取时间方向 $e$，写
+用主特征值单位的磁列 $Y$，$K v=v$，$\|v\|=1$，$\eta^4=1-\mathbb E(v^\top Y^1)^4/3$。固定实色空间 $E$，$2\le\dim E\le N$，在其中取时间方向 $e$，写
 $$
       U=(-\mathrm iY^e,Y^\perp),\qquad A=\pi UU^\top
                    =K\otimes\operatorname{diag}(-1,1,\ldots,1),
@@ -69,7 +69,7 @@ $$
 
 ## 短步只消耗一部分半径
 
-暂设 (1) 已在 $t$ 成立，半径 $r$。在 $t=0$ 这就是[初始张量 (1)](tint.md#结论)。记
+暂设 (1) 已在 $t$ 成立，半径 $r$。$t=0$ 的情形若仍有一根空轴则用[初始张量 (1)](tint.md#结论)，满色空间时用[全色二阶界](../harmonic/plane.md#结论)及[高阶归约](strip.md#二阶接口)。记
 $$
    \Gamma'=I+sBC_tB^\top,\quad
    D=\sqrt s\,(\Gamma')^{-1/2}B,\qquad H=I-C_tD^\top D.

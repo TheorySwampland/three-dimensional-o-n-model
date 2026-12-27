@@ -15,7 +15,7 @@ $$
     \tfrac14\partial_h V(f)\ge0\quad(f,h\in\mathscr H),\qquad
     \tfrac14\partial_h E(f)\ge0\quad(f,h\in\mathscr C) .              \tag{2}
 $$
-$\mathscr C$ 为原严格未来锥。第一式可将每个方向独立地在报告方向中取凸组合。第二式没有使用这种扩大。
+$\mathscr C$ 为原严格未来锥。第一式可将每个方向独立地在报告方向中取凸组合。第二式还可在 $f,h$ 属于同一份报告的方向锥 $P_{\mathcal Q}\mathscr C$ 时使用，见下文。
 
 ## 一条实直线上的矩阵
 
@@ -69,4 +69,4 @@ $$
       \tfrac14\partial_h V(f)=\sum_{\lambda\ {\rm 不同根}}
                          m_\lambda\lambda^{-4} r_\lambda(h).
 $$
-故 (2) 第一式及[单腿的正势包络](majorant.md#结论)成立。第二式由[零位的剩余正质量](residue.md#只移动一条腿)给出。这里只把可见根的四次和从总四次式中拆出，没有令两者相等。
+故 (2) 第一式及[单腿的正势包络](majorant.md#结论)成立。第二式由[零位的剩余正质量](residue.md#只移动一条腿)给出。在同一份报告的方向锥 $P_{\mathcal Q}\mathscr C$ 内，先取两个多项式窗，由[报告后第四阶的零位质量](residue.md#两种情形)及[切片的额外幂](erase.md#结论)，得 $\partial_h E(f)\ge0$。再用该锥的开性及多项式窗的稠密性即可去掉多项式限制。没有将全部报告的锥同时凸化给 $E$ 使用。
