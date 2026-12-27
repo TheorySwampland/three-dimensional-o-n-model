@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+稀疏与弱精度观测可用[两份同支集](work/manyaxis/overlapaxis.md)、[删低阶](work/manyaxis/overlaprank.md)。$N\ge4$ 时零磁化原态下，删一次给任意 $\gamma<0.4851393\ldots$，删至二次给 $\gamma=1/2$。另有[固定窗同时反号后的方向熵](work/manyaxis/windowaxis.md)。自由盒异常的两种测量入口见[高斯截面漏一轴](work/rim/blind.md)及[块角重采样](work/rim/plane.md)。
+
 三分量可将同向场的整星估计改用[实际的二阶矩变化](work/turn/mono.md)，允许从非零低场升起，去掉 H810 中的精度损失。两键符号另有[校正后的钉根读数](work/enhancement/pivot.md)及[正交两端的一阶费用](work/enhancement/nib.md)，后者还须处理中心化。
 
 H859–H860 对三、四分量[同向场下的半径与整颗星](work/turn/pin.md)给出无截断的一访界，允许同时钉住任意多点。H856–H858 将三路转到[额外空间轴的补槽条件](work/coneprobe/rank.md)，秩二情形已得符号。
