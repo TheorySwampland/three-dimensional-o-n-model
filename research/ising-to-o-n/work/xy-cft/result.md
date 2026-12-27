@@ -2331,3 +2331,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1191 | [横场下盖](closure/orthogonal.md)、[负号簇尾](closure/reach.md)、[混合压差](closure/mixed.md)及[垂直屏的选择](closure/screen.md)给**[同一开闭表的三枚双侧整簇](closure/three.md)** | X1185、[双口](closure/label.md)、[正壁](closure/README.md) | 非平凡共同记录的必要条件。未排除两色混号 |
 | X1192 | [单个重抽的复时间移动](sixshell/walk.md)、[端面绝对连续](sixshell/endpoint.md)给[联合芽支撑行的两侧读法](sixshell/support.md)。[薄层](sixshell/tube.md)及[有限混合](sixshell/bin.md)、[角环投影](sixshell/chart.md)给[实际密度紧性](sixshell/compact.md) | X1179、[切口](twoleg/slit.md)、[球面芽](clock/trace.md)、[实际角表](interior/guard.md) | 使用指定真场及读区，不含独立后验的一般逆尾 |
 | X1193 | [第三份样本对齐两半支撑行](sixshell/align.md)，经[单环交换](sixshell/three.md)得**仿射切向的 $J(H)=0$** | X1179、X1185、X1192 | 要求[真实前史](rayleigh/switch.md)及两个点态的[四角条件](sixshell/diagonal.md)。只消去该切向的线性漂移 |
+
+## 形式漂移的解析替代
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1194 | [驻点出发的有限阶横向检验](transport/probe.md)及有限个赋值给**[形式漂移理想的整闭包有解析生成元](transport/valuation.md)** | [终点检验](transport/terminal.md)、[约化图](transport/graph.md)、[Rees 赋值定理](https://www.math.purdue.edu/~iswanso/reesvals.pdf#page=6) | 所有磁秩。形式弧上准确保留消失阶，未断言原理想已有收敛生成元 |
+| X1195 | **[任意相对阶的解析漂移和相对配对](transport/force.md)**。实步的误差为相对指定高阶加任意阶绝对量。[整表及固定柱的解析代表](transport/thick.md)计到漂移首次出现前一阶 | X1194、[共同中心配对](taylor/metric.md)、[逐弧字母恢复](leaf/return.md) | 真实步应用到无非磁三次正底处。对小于所有柱距幂的实际速度，尚缺相对精度 |
+| X1196 | [非中性距离对整盒一步的增益](extended/increment.md)给[真实同参的磁速度与高矩距离上盖](extended/match.md) | X1190、X1178 | 允许非磁底。仍有非中性坐标的近二次误差 |
+| X1197 | [真实双后验在多壳上的交叉误差矩](leaf/alarm.md)与[同一份条件下的外移投影](leaf/outward.md) | X1181、X1188 | 完整内外端，整圈激活时未去掉最小原子代价 |
