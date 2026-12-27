@@ -1800,3 +1800,18 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X922 | [自由壁到球态](copy/relay.md)与[固定低带消元](copy/filter.md)给[各层余项导数](copy/marked.md)及**[实际低能谱坐标](copy/renew.md)**，[固定带交织资料](copy/ladder.md)端差为 $O(h)$ | X899、X880、X730、X860 | 只假定基点物理空间等于磁空间。微小整轨允许根分裂和变化的磁维数，端差用有限长度 |
 | X923 | [真实迹的递推](copy/memory.md)及**[有限维速度方程](copy/center.md)** 给 $v'=-D_*v+O(A)$ 和 $D_*'=-4\pi\mathcal C(v)+o(\sqrt A)$，$\|v\|\sim\sqrt A$ | X922、X730 | 基点物理空间等于磁空间。$D_*$ 在不动端为三次标量簇减三 |
 | X924 | [一维根的端点公式](copy/scalar.md)和[晚期访问的次序](copy/exit.md)使秩一非零自三点处同次访问的极限至多含两个不动场 | X923、X718、X655 | 仍须基点磁空间完整和局部不动集完全不连通。自三点零处只得弱次序 |
+
+## 薄壳与共形群上的漂移检验
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X925 | [大值向祖先薄层的转移](multiplication/lattice.md)及[环带双号穿越](multiplication/ring.md) | X852、X883、X622 | 尚需给定单轴后的独立开边尾及薄层本身的控制 |
+| X926 | [整张圆周表](guard/circle.md)、[真壁替换](modulus/wall.md)、[指数细环](pruning/wall.md)和[格雷码分解](pruning/gray.md)把四次读数留在不同块上 | X885、X887、X824 | 小组可反复替换，尚未控制最后大块的费用 |
+| X927 | [完整陪同行的一次循环](interior/split.md)与[一行降到三标记](relative/row.md) | X884、X886 | 首行流与三标记并用的费用尚不相合 |
+| X928 | [四次边带](relative/collar.md)与[单圈两壁](operator/collar.md)把漂移定位到对数厚度。[平面三窗](relative/sheet.md)给出有向面积 | X890、X824、X884 | 余一槽仍含整张外带 |
+| X929 | [擦去一锥](weakform/opposite.md)、[任意竖列](weakform/axisline.md)和[横向对数权](weakform/logaxis.md)给轴上平方和 $O(1/R)$ 的必要条件 | X890、X928 | 同一权的单格得分方差为 $O(R/\log R)$，合并所有位置的方差待估 |
+| X930 | [同心整壳](operator/ring.md)及[逆密度的平方根尾](modulus/harmonic.md)给[连续填孔](operator/batch.md)的[分散首段](modulus/comb.md) | X898、X888、X855 | 可按分量逐次补入，仍有一段末端厚度损失 |
+| X931 | [缺整壳的角向分隔](interior/guard.md)允许 $M=N^\delta$ 个壳中缺对数幂个整壳，角区的误差小于 $\exp(-M/(\log N)^C)$ | X884、X822、[真实分隔](relative/matched.md) | 需适当的高斯细表。未直接允许 X930 的一般末端 |
+| X932 | [三球面上的热浴](rayleigh/heat.md)、[共形偶部的快速衰减](screening/boost.md)与[近闭一形式](screening/orbit.md)给[整球运动](screening/sweep.md)及[群上四形式](screening/lie.md)的原函数 | X889、X822、X738 | 解在整份真场上，尚未局部化 |
+| X933 | [球外极点的三次系数](sampling/pole.md)及[保球分次](rayleigh/cartan.md)把纤维体积改写成扭曲微分。[最高次 Green 核](screening/green.md)与[二次矩阵逆](sampling/twist.md) | X932、X889 | 需逐阶支付横向导数，单有球外模型不充分 |
+| X934 | [标量后继](sampling/scalar.md)、[径向逆](sampling/radialkernel.md)、[张量核](sampling/tensor.md)和[横向 Codazzi 检验](screening/codazzi.md)给普通二次项的[末次散度界](sampling/last.md)，三次标量仍有[临界项](rayleigh/endpoint.md) | X933、X932 | 后者单独在极点重现维三值，仍须检验全部分量的相消 |

@@ -72,3 +72,6 @@
 | O66 | [平面余项的同核](jet.md)。三次内部及空间单态的归一响应若对所有平面双色磁点词为零，则对全部三维磁点词为零。用一阶最高球谐和双通量逐级取偶法导，最后移远反射面 | O58–59、O61、O65、[全阶偶法导](../oddgain/normaljet.md)。伸缩不动场，识别 $z$ 自身再用[固定字母检测](../modulus/detect.md) |
 | O67 | [单色平面的全部径向像及一阶检测](axisplane.md)。平面内一实色点词张成法反射与横色反射的共同偶部。其一阶响应同核于全三维双色检验，维三初级只要求内部带号置换不变 | O60–61、O64–66、[单色张成](../hitting/even.md)、[单色同核](../screening/discrete.md)。伸缩不动场 |
 | O68 | [径向空环的逆密度](radialtail.md)。真内外记录相对独立律的密度 $k$ 满足 $\Pr_{\rm 积}(k<e^{-u})\le C\exp(-c (t\wedge1)^{4/5}u^{2/5})$，$t$ 为对数空宽。可把候选旁一部分固定叶与候选合组 | [真球热步](../oddgain/fixed.md)、[热迹](../copy/purity.md)、[双向耗散](../interior/entropy.md)。伸缩不动场，接[短闭链](../rayleigh/atomic.md)的一项几何检验 |
+| O69 | [径向整壳的共同质量](ring.md)。分块为任意完整同心球壳，允许任意已固定的壳，只要候选与活动壳不相邻就有逆密度下尾。参考仅条件于已固定的两相邻壳 | O68、[共同前缀](../interior/switch.md)、[真实分隔](../relative/matched.md)。接[短闭链](../rayleigh/atomic.md)的条件核，尚需切向改分块 |
+| O70 | [候选可变的连续填孔](batch.md)。候选概率在每一未读分量的质量及删一位时的变化均至多 $\delta_m$，则连续段的对数费用仅 $O(1+\sum_m\delta_m)$。可保留初始误差及早先的特殊方向 | [连续填孔 R46](../relative/refill.md)、[近逆 R47](../relative/gram.md)、O69。第一步后利用上边界再作用为零 |
+| O71 | [完整单壳与两壁](collar.md)。任意保留一圈宽 $w$ 完整立方壳的子表给同一漂移检测，误差 $N^C e^{-cw}$。只用这圈壳时，内壁与外壁的四枚活动位分别给相反读数，可取对数平方厚度 | [真实换表](../rayleigh/switch.md)、[有孔配对](../comparison/star.md)、[星形链](../sampling/star.md)、[有限点](../modulus/finitepole.md)。未把壳上其余未微分的读数舍去 |
