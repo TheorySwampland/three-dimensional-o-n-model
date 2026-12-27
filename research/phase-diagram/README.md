@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+圆周实场方向的[两枚同号荷合并](work/turn/sine.md)给出了固定半径的显式常数，平均后在[真实半径表](work/turn/frozen.md)下不再要求半径有正底。四分量仍有半径协方差，也可只检验[一束场的零场偶矩条件](work/turn/ladder.md)。场路二次矩另见[二阶子式的响应](work/approach/wedge.md)。
+
 稀疏与弱精度观测可用[两份同支集](work/manyaxis/overlapaxis.md)、[删低阶](work/manyaxis/overlaprank.md)。$N\ge4$ 时零磁化原态下，删一次给任意 $\gamma<0.4851393\ldots$，删至二次给 $\gamma=1/2$。另有[固定窗同时反号后的方向熵](work/manyaxis/windowaxis.md)。自由盒异常的两种测量入口见[高斯截面漏一轴](work/rim/blind.md)及[块角重采样](work/rim/plane.md)。
 
 三分量可将同向场的整星估计改用[实际的二阶矩变化](work/turn/mono.md)，允许从非零低场升起，去掉 H810 中的精度损失。两键符号另有[校正后的钉根读数](work/enhancement/pivot.md)及[正交两端的一阶费用](work/enhancement/nib.md)，后者还须处理中心化。
