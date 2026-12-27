@@ -66,3 +66,4 @@
 * [格点球质量上界](thin.md#结论)允许四根格窗满足 $\int_{B_r}|u|\lesssim r^\sigma$，$\sigma>3\rho/2$，无额外高度门槛。对全部 $N\ge3$，改变[粗糙标记](../harmonic/rough.md)的自由点测度，在亏损首次达到固定大倍数时应用[一次真报告](signal.md)，得 $|S_R|\lesssim\eta^4$。
 * [平移打包](pack.md#结论)以非负窗上的超可加性及略小的球质量指数，消去[球质量窗界](thin.md)中的加项。全部 $N\ge3$ 有 $d_R(f)\lesssim\eta^4[f]_\sigma^3\int f$。
 * [一枚真点与三份球质量窗](pinpoint.md#结论)适用于三四分量。在[加权的一步报告](thin.md)下先去掉远处部分，再对每个近壳插值，应用[平移打包](pack.md)及稍小的球质量指数。得 $|S_R(f,g;h,k)|\lesssim\eta^4[f]_\sigma[g]_\sigma[h]_\sigma\int|k|$，末端可为任意真实单点。
+* [最近根对另一窗的上界](first.md#结论)在全分量有限图以实场的真实方差和虚场的两荷 Rayleigh 符号得到 $B_f(g)\lesssim\lambda_f G(|g|,|g|)$，$\lambda_f$ 为第一根模倒数平方的两倍。横纵二点按这个参数在最近根以内的每个固定比例复盘上接近零场。
