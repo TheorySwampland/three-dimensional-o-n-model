@@ -202,6 +202,10 @@
 | B153 | [联合小亏损](slow/sample.md)、[条件角图](amplitude/tilt.md) | [成对磁窗](flux/duo.md)在普通图给许多条件交叉二点同时偏小的任意幂代价，允许每对相关趋一 |
 | B154 | [同窗变差](continuation/energy/window.md)、[五次合并](splice/five.md)、[半径导数](traceaxis/slope.md) | 三四分量在[沿桥读另两根磁腿](rise/variation.md)时用共同角点得到实际核总变差，不计两根探针的自配方差，起端可以任意弱 |
 | B155 | B154、[后验熵](traceaxis/charge.md)、[向内增长](twoplane/regular.md) | [末图磁核的逐对熵](rise/spatial.md)对原图普通桥及任意分离真点成立，费用 $1+(X_s/s^{9/8})^{8/5}$，不需 W |
+| B156 | [一访三角](traceaxis/active.md)、[行列式](newton/minor.md)、[同轴四槽](blocktilt/diamond.md) | [一条指定直连](rise/six.md)在三四分量有限图保留另外两个伙伴的各自费用，无两伙伴之间的短边。假设有两枚满足对角优势的辅助窗 |
+| B157 | B156 的两次换端、[同纵轴截断](armmass/commonthird.md)、[批量换端](../xy-cft/endpoint/groups.md) | [唯一内边与一次割](rise/inner.md)在三四分量有限图上按每次重复付一份二荷比，指定内边逐条支付，可用最大生成树的平方和 |
+| B158 | B157、B118、[带内平移](frame/gap.md)、[动整行](frame/array.md) | [有效空带的多点费用](rise/cell.md)给同胞的逐行平方和及一枚任意弱外腿的价格。该页 (1) 另用 W 和 B79 |
+| B159 | B154 的合并、[三荷与旧点](harmonic/priced.md)、[半径导数](traceaxis/slope.md) | [旧点的低响应变差](axispair/aged.md)与[对数变化](axispair/temper.md)控制三四分量桥途中对先前真实位置的磁行，起端任意弱 |
 
 ## 桥、圈和磁链
 
@@ -484,6 +488,14 @@
 | C275 | C239、C273、C274、[磁行相对误差](overlap/relative.md) | [保留中段](rise/hold.md)在 $d$ 有正底时只付跨过整个中段的真空二荷及单个左端响应。普通桥另得报告后按格胞体积的小集界 |
 | C276 | C273、C274、[两腿导数](traceaxis/slope.md) | [在中间加一刀](rise/between.md)，只留跨间段的真空二荷及两份单臂一访。在 $d$ 有正底时三笔费用必须至少有一项不紧 |
 | C277 | B155、C205、[前缀缺口](spur/lock.md) | [普通二点位置表](rise/spatial.md)在 $X_s=O(s^{9/8})$ 时，原图普通桥的每个报告上可依报告选小体积的位置对。有效图任意弱主桥也有内盒变差界 |
+| C278 | C193、C142、[高荷费用](armmass/commonthird.md) | 任意有限分量在共同宽纪录上[多处三荷混色](axispair/triple.md)可用真三荷二点的平方根。由[高矩分格](axispair/visibility.md)将 C193 的向内指数放宽到六以下，仍须控制每个内档 |
+| C279 | C266、C267 | [换一条续臂](fock/graft.md)使奇异时间以前的三臂接点须有很大的近档能量，[整段响应](fock/pulse.md)在卸下的一臂上也须发散 |
+| C280 | C266、C279、[普通行](frame/array.md) | [两路间的弦](fock/prong.md)、[树上合并](fock/bottleneck.md)、[双臂互换](fock/quench.md)和[不截断的时间积分](fock/shroud.md)给三四分量正二荷比时，奇异标记以前整段的末图响应消失 |
+| C281 | C212、C239、C280 | [四次换臂](fock/quartet.md)把末图响应的时间原子转给普通桥，[终端原子](fock/tip.md)在普通桥无瞬时远游时消失。另有[普通桥的整段初始预报](fock/opening.md) |
+| C282 | C158、C159、C205、C246、[协方差的切断](forecast/screen.md) | 三四分量在正二荷比时，[有效图的三色磁槽](harmonic/triad.md)及[按弱行切断](harmonic/screenrow.md)允许任意次数的互离真点及一根弱腿 |
+| C283 | C280、C282、C252、C213 | [三臂的空间等式](harmonic/clockrow.md)及[每份报告的时间等式](harmonic/shellclock.md)排除全部奇异余时，恢复任意弱端到普通终窗的所有有序占时。三四分量、正二荷比、宽纪录及有效空带 |
+| C284 | C283、C222 的连续计算 | [单臂避锥](rise/horn.md)在 C283 条件下给磁盒和比的平方根费用，容许任意小幂损失，不需二荷可积 |
+| C285 | B79、B158、C280 的换臂 | [保留两次二荷比的树界](rise/string.md)给三四分量 $\rho<19/10$ 时 C280 的全部高矩及奇异时间以前的消失，允许 $b_s/g_s\to0$。该情形由 C168 可见 C283 的正系数另须改换单位 |
 
 ## 极点尺度与双层压力
 
@@ -650,6 +662,8 @@
 | D157 | D156 | [两根入点的同号排除](overlap/neutral.md)将返回一次的零读数推广到任意分离的平面荷表。至少五分量、首根有正底 |
 
 ## 尚缺的蕴含
+
+* C283、C284 已处理三四分量正二荷比时的单臂。要接到[逐段预算](twoplane/budget.md)与[第一次过面](twoplane/cut.md)，须保留另一条臂、旧势和下一段实际未动的区域。比值为零时，C285 没有控制按真三荷磁矩重新放大的量。高分量还需两块比较的替代品。
 
 * A25 或 A26 到三、四分量可积纪录的亏损。要控制一圈真自旋或一份符号报告前缀下的联合条件矩。
 * B37、B70、B71 到可积纪录。一般 $p\ge9/8$，$x=2$ 时 $p=2$。可积纪录由 $p>3/2$ 保证，在 W 下只需 $x>7/4$，三四分量由 B79 降到 $x>5/3$。B74、B75、B77 的等幂情形待排除，高分量可尝试 B78 的重抽上界或 B81、B82 的带标记比较。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
