@@ -461,6 +461,8 @@
 | C258 | C257 | [两个壳](harmonic/twoshell.md)给真实闭圈壳量的离对角协方差 $2NU^2$，极限核平方局部可积时有二次均值极限。四分量另有[两平面差额](harmonic/twoblock.md) |
 | C259 | C217、C252 | [常规时间的末段](duplicate/lastclock.md)和[可预测时间集](duplicate/subclock.md)将任意弱桥一访绝对连续性归到排除终点前一整段奇异占时 |
 | C260 | C248、C259 | [只计常规时间的尾](duplicate/retime.md)用参考过程的一段表示缺失项。[末枚奇异时间](duplicate/finalmark.md)将 $N$ 阶共同误差同坏终点和最后一枚时间联系起来 |
+| C261 | C244、C246、C247 | [正圈权的真实收敛边界](mellin/ray.md)在三分量把开路和闭圈的联合期望延拓至最大正实根所许的全部剂量，允许其余两根的模越过 Taylor 半径 |
+| C262 | C261、C254 的圆柱估计 | [三分量两剂量](mellin/third.md)及[区间计算](mellin/third.py)在同一近幂律条件下得避锥指数 $0.063$，已超过 $1/16$。仍为单臂 |
 
 ## 极点尺度与双层压力
 
