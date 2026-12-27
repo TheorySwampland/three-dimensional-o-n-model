@@ -1474,6 +1474,8 @@
 | U103 | [同向角读数的整函数](work/localcost/entire.md)及[高斯空间上的作用](work/localcost/oscillator.md) | U101–U102 | 同 U102。多项式一形式乘高斯的有限和作同向角窗，放大插入的复指数矩阵元在紧集连同固定阶剂量导数收敛，极限为 Gram 乘角多项式的指数。同向固定阶读数在横向高斯空间有升降算子表示及范数下界，未给相反角数的混合绝对矩 |
 | U104 | [流涨落与三条切向量](work/localcost/variance.md) | U101–U102、U92、S12、L82、U64 | 同 U101。正时间复流窗可穿正端点，反射协方差及普通方差乘 $s$ 的下极限至少为临界两端场读数对负端两个横向偏导的模平方和乘 $d^2/\alpha$。再加时间偏导一项，XY 仍逐点成立，GG 先以非负光滑窗对间隔 $d>0$ 积分。未给完整涨落律 |
 | U105 | [相对费用的二次响应](work/localcost/response.md)及[真实磁流的二重中偏差](work/localcost/moderate.md) | U60、U58、U64、U76 | 任意紧支中性实测度、固定 Schwartz 实偏置 $F_0$，令 $W=3c_*\lvert Z_0\rvert(\mathbf1+\widehat Z_0\otimes\widehat Z_0)$，零点取零。临界相对压强有加权投影的二次响应。U64 两侧及 U76 的倾斜真流，先按原实验取限再送 $\delta\downarrow0$，$(Y-v_0)/\delta$ 在速度 $s\delta^2$ 有好率 $\frac12\int w\cdot W^{-1}w$，要求无散且在零权集消失。未作任意同步取限 |
+| U106 | [移动单位点的稀释轴向律](work/step/axis.md) | G148、U84、U93 | 固定连续 GG 单侧，任意轴向，$n,D/\sqrt n\to\infty$。固定网距的长度 $D$ 柱，横向半宽 $D$ 或 $c\sqrt n$，取 $\lfloor\lambda n\rfloor$ 对或不超过此数的互异单位端点。轴向配对经验除以 $n$ 后在速度 $nD$ 有好率 $h_*W_1(\mu^+,\mu^-)$，只读两边际。宽柱只给轴投影律 |
+| U107 | [任意长方柱的确定场](work/step/channel.md)与[柱内整数单极下界](work/step/strip.md) | U49、G76、U8、U45、U3、U6、G24、U44、U48、U5、U47、U93、L93、U84、U10、U17、U20、U9、G30、U15、G120、U46、G132、R72 | 齐次 GG，$t_N\to t$、$N,n,D/\sqrt n\to\infty$ 任意联动，格轴长 $O(D)$、横径 $O(\sqrt n)$ 的柱内中性表总变差 $O(n)$。整表定标有 $\liminf(\log\Xi^\#+h_*\int\lvert Q(u)\rvert\,du)/(nD)\ge0$，无间距条件。非对角绝对能 $o(nD)$ 可改逐点定标。再加有界荷、正间距和逐层半宽收敛即得等式到 $o(nD)$，先连续则可取任意方向且无需半宽收敛 |
 
 ## 交接
 
