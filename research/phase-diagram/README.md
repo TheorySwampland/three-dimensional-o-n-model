@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+[多圈穿越](work/screen/crossing.md)在固定半径下把每一圈的幂小量相乘，从而[正被动场屏蔽](work/screen/ring.md)不需要改变被钉的正交轴。结合[带场的被动层截断](work/screen/gap.md)，给出[两向熵、四种交比和同阶热迹](work/screen/density.md)的条件传递。
+
 向正被动场推广 H743 时，[四种硬端交比](work/screen/exchange.md)可由两束活动场的真实转角统一上盖。给两组都加很强的被动场，再在原位置钉活动方向，恰好得到四个同号费用的和。[真实环带](work/screen/period.md)和[三组转角集中](work/screen/threshold.md)以原表的角环和单点估计为输入。
 
 三、四分量上的[间隔代价](work/approach/loss.md)和[真端点限制](work/approach/reach.md)把开路二阶矩的损失收窄。若相界宽度过窄且满足所列矩尺度条件，[按续路改权](work/approach/age.md)后必须有正比例落在终点邻居行和异常大的前缀上。已有[诱导图反例](work/approach/comb.md)排除逐历史的简单二点比较。
