@@ -114,3 +114,28 @@ $$
  \qquad \int T_{x_i} V_p(x_i,F)\,d\Pi_{\mathbf a-3e_i}.
 $$
 二荷空位时间的[已有估计](../harmonic/axialtime.md#留空一带的星形价格)使用另一种正负交替的带背景。在这里，即使能取到该估计，仍须保留余图响应，并按共同分母给出三荷的单位。
+
+## 逐个伸缩角度只须几何平均
+
+还有一个更弱的充分条件，端点不再需要超线性的附加窗重。对于平衡角表，记 $I$ 是负号组，$\sum_{i\in I}a_i=m/2$，则
+$$
+ \boxed{\quad \pi\prod_i U_i^{a_i}
+           \le M\min_{B=I,I^c}\prod_{i\in B}(J_i/M)^{a_i}
+           \le M\prod_i(J_i/M)^{a_i/2}.\quad}                        \tag{6}
+$$
+确实在 (3) 的证明中，对 $i\in I$ 让 $u_i$ 自由取正实数，其余仍取零。各个 $L_i$ 仍是同纵轴零方向的正倍数，且同 $\bar z$ 的收缩未变。常数项中 $I^c$ 的腿不能互接，恰好用完 $I$ 中的全部腿。于是
+$$
+      P(0)=\left(\prod_{i\in I}u_i^{2a_i}\right)\pi\prod_i U_i^{a_i},
+  \qquad
+      [t^{m-2}]P\le\sum_{i\in I}a_i u_i^2 J_i,
+$$
+后式用 $(u_i-u_j)^2\le u_i^2+u_j^2$。取 $u_i^2=M/(J_i+\varepsilon)$，根的算术平均至多一。令 $\varepsilon\downarrow0$ 即得 $I$ 的界。共轭整个角表给出 $I^c$ 的界。
+
+仍取 (4) 的整层谱矩，现只令 $F=F_0+\mathbf1_E$。首式由单调性保留，第二式只需每个额外端组有 $J_i/M\le C_{s,D,v}n^4$，按其证明取 $t=1$、$\|F\|_1=O_{s,D,v}(n)$ 即得。若 $I_0$ 为内列的奇数或偶数编号集，则 (5) 可以改用
+$$
+      \liminf_{n\to\infty,\ 2\mid n}
+        \left(\frac{M^{1/n}}{\sqrt{k_s}}\right)
+        \min_{I_0}
+          \left(\prod_{i\in I_0}J_i/M^{n/2}\right)^{3/n}\le C_0,      \tag{7}
+$$
+其中括号内的乘积表示 $\big(\prod_{i\in I_0}J_i\big)/M^{n/2}$。由 (6) 取 $n$ 次根，端组的固定次多项式费用消失，得到同一个整层结论。因此对未另乘首因子的几何平均给出统一上界也够。这里没有用 $M$ 的任何下界或假定各个 $J_i/M$ 相互可比。
