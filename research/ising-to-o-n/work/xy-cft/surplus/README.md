@@ -35,5 +35,6 @@
 | S29 | [一段向前运动中的多点改动](packet.md)。长词 $X^n Y^{2n}X^n$ 首段中部同时抬高任意多个小平台，按全长计的有号费用增量至多 $C\sqrt\epsilon/R$ | 无 W。[单侧积分](../screening/rail.md)、[交叉增量](../armmotion/balance.md)和[脉冲间隔](../armmotion/period.md) |
 | S30 | [一份低费试验](trial.md)。把首段以后的全部运动臂放入探针，在首段选一点加给定帐篷。若 $\alpha_R=z_R$，按步长正幂达到零费 | S29、[实际运动表](../selection/pulse.md)、[运动管](../armmotion/tube.md)、[带帽对偶](../pulserow/capped.md)、[相对闭性](../pulserow/complement.md)和[内矩阵](../screening/matrix.md) |
 | S31 | [物理网射线等式](ray.md)。在任一伸缩不变概率支集上，真截锥与任意正高度的管生成同一代数 | S28、S30、[真实物理群律](../armmotion/boost.md)、[物理剖面](../pulserow/profile.md)和 Ising 的通用四角模群定理。使用同一实际运动表 |
+| S32 | [不变律支集的共形性](rigid.md)。在所有倍率斜率取等的轨道上，轴二点给连续严格单调量，任一正时间步取等则伸缩不动、全部磁矩共形。任一伸缩不变概率的整个支集都取等 | S31、[圆盘四角](../armmotion/end.md)、[物理角高度](../fixed/height.md)、[轴窗判据](../fixed/axis.md)、[全词判据](../fixed/word.md)、[平静轨道](../screening/gap.md)。尚未排除不同磁维数间的单向过渡 |
 
 S1 至 S10 的推导没有使用标准柱曲率或固定剂量正场检验。S11 与 S12 使用了这两项由 W 推出的结论。S2 不直接涉及横向二阶矩长度，也没有把有限场上界传到全正边界。S5、S6 中的磁化指数用 $2\Delta$ 表示，避免与本页的正场参数 $q$ 混用。

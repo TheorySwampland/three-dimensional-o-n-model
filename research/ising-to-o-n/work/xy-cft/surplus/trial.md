@@ -1,6 +1,6 @@
 # 保留整条续臂的一份低费用试验
 
-**条件推导，待复核。** 采用[运动表](../selection/pulse.md#所需的运动表)，下文 $d(p,q)$ 要取[物理开臂的条件信息](../armmotion/tube.md#条件信息及原格直臂)，$I$ 取[同网轨道的有号费用](packet.md#同时改动的代价)。就有号表而言，使用了两类局部替换。其它费用界、续臂、有限性、直臂上界及几何各项见[单侧费用](../screening/rail.md)、[交叉增量](../armmotion/balance.md)、[平带下界](../screening/strip.md)、[实际运动臂](../armmotion/tube.md)和[有限切口](../armmotion/finite.md)。以下不要求 W，不要求在同一半径上把物理直臂费用认成原格读数的极限。
+**研究推导，待复核。** 采用[运动表](../selection/pulse.md#所需的运动表)，下文 $d(p,q)$ 要取[物理开臂的条件信息](../armmotion/tube.md#条件信息及原格直臂)，$I$ 取[同网轨道的有号费用](packet.md#同时改动的代价)。两类局部替换由[等末端段替换 (3)](../pulserow/replace.md#同步替换)给出。其它费用界、续臂、有限性、直臂上界及几何各项见[单侧费用](../screening/rail.md)、[交叉增量](../armmotion/balance.md)、[平带下界](../screening/strip.md)、[实际运动臂](../armmotion/tube.md)和[有限切口](../armmotion/finite.md)。以下不要求 W，不要求在同一半径上把物理直臂费用认成原格读数的极限。
 
 ## 结论
 

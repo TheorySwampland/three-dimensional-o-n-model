@@ -29,5 +29,8 @@
 | [A23 图传播](graph.md) | A22 的水平投影 | 任一严格类空 Lipschitz 图上的整个因果影若局部可读，原点也可读 |
 | [A24 物理去缝](seam.md) | A22–23、[面角图细管](../guard/arc.md)、[条件投影](../cofinal/reset.md)、[单道距离带](../cofinal/collar.md) | 物理平面任一开片去掉有限条直线、圆弧后生成同一代数。允许在任意推动过的图面局部使用 |
 | [A25 交叉增量](balance.md) | A22–24 的直缝、[共同有限输出](../screening/matrix.md)、[单侧费用](../screening/rail.md)、[物理薄口](../pulserow/physical.md) | 两条无界轨道在两种顺序下的增量和相等，允许有两头外尾。以近光图的共同开片和新端点的薄片完成，不截断远端 |
+| [A26 前缘整图](tube.md) | A22–24、[曲边精确对偶](../cofinal/exact.md)、[补有限光边](../pulserow/seam.md)、[同列直臂](../selection/contact.md) | 全部严格速度的运动臂拼接、整管两种读法、盘外去一臂和真实直臂上界。半径无例外 |
+| [A27 有限切口](finite.md) | A26、[带帽对偶](../pulserow/capped.md)、[互补端与相对闭性](../pulserow/complement.md)、[单侧费用](../screening/rail.md) | 从两根平直臂逐侧转到任意有限字，不先假定局部替换或同步比较 |
+| [A28 圆盘四角式](end.md) | A2–3、A25–27、[等末端局部性](../pulserow/replace.md)、[完整平带](../screening/strip.md)、[幂次递推](../selection/pulse.md)、[恒速试验](../screening/gap.md)、[四模群](../fixed/matrix.md) | 实际运动给每一聚点的直臂初斜率下界。若在几乎每一半径斜率取等，则物理网满足全部连续角剖面的四角模群公式 |
 
-[所有方向条带率](../comparison/tilted.md)已给 A4、A5 所需的同列下界。[单侧费用](../screening/rail.md)和 A25 给 A2、A3 所需的有序剖面费用，$G$ 可取统一常数。继续在 A22 的物理网上拼接实际管和有号表。
+[各向条带率](../comparison/tilted.md)和[盘上的两根直臂](../cofinal/conditional.md#两根直臂直到相切点)给出的同列比较已足够使用 A28。由[平静列和轨道的两头](../screening/gap.md#平静列和轨道的两头)，每个平静极限及任一聚点的伸缩轨道两端的聚点均满足 A28 的取等条件。尚需从物理角公式得到真磁场上的相应约束。

@@ -2,9 +2,11 @@
 
 [证明路线](route.md)分开说明全格距选择和给定唯一性后的共形证明。[结果与依赖清单](result.md)按上游结论、推导入口和外加条件排列。
 
-近期入口为[全尺度增长](result.md#全尺度增长与原格正场压强)、[平面几何和量子空间](result.md#保护切分全尺度几何费用及平面物理空间)、[多孔标签与条带率](result.md#从多孔标签到两种条带率相同)、[白报告的后验尾](result.md#后验尾局部改值和等时单腿)及[单磁热损失和局部时间片](result.md#热损失光面最低扭率与局部时间片)。
+近期入口为[共形不动场与长窗](comparison/fixed.md)、[全尺度增长](result.md#全尺度增长与原格正场压强)、[运动管和角势](result.md#物理运动管与全部格距的直臂下界)、[单应力与迹](result.md#任一磁聚点的应力接触与迹)及[唯一性的局部条件](selection/level.md)。
 
-固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**全格距唯一性与无条件共形仍待证明。逐聚点应力构造已有推导，见下文。**
+固定零场自由态的磁化率端点 $\beta_\chi$，不把它等同于磁化阈值。起点为[已有的非高斯重构子列](../non-gaussianity/README.md#当前结论)。以下为研究推导，待复核。**已得到非高斯共形子列和 W $\Rightarrow$ C 的推导。尚未证明全格距唯一性。**
+
+[不动场定理](comparison/fixed.md)给出每个归一伸缩不变概率的支集全由共形不动场组成，磁维数严格在 $(1/2,3/4)$ 内。任意长对数时间窗中，原格磁场律离这一紧集有固定正距的时间占比趋于零。这允许例外时刻，也允许不同的共形不动场。
 
 **主问题。** 在同一自由态上证明非零全格距弱极限 W，并证明其分离磁核共形。W 已蕴含[任意确定性正单位下的非零子列分类](normalization.md)，见[形式化的全列推论](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Result.lean#L24)。[局域首零点收敛](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Result.lean#L19)和[两个独立格距的单侧反演比较](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Ball/Result.lean#L50)分别给出判据，尚缺原格比较。另一条路线是沿 [Ising II 的平面选择](../ising-ii/README.md)找伸缩不变律，再用[局部观测](entropy/README.md)和[极限律的孤立性](isolation/README.md)。
 
@@ -17,15 +19,17 @@ $$
 
 **每份磁聚点上的共同结论。** 给定任意一条磁场收敛列，可用[联合重构](companion.md)和[内在二荷](drift/intrinsic.md)的历史条件。[正场局部限律及压强](operator/field.md)由同一份零场磁律决定。[单盒磁恢复 (P)](aperture/cube.md)、[多盒强投影及开区 Markov 分隔](aperture/local.md)均无需 W。对两只充分远的真盒，[二阶预测](multiplication/uniform.md)还可用不依赖格距的有限秩逼近。[局部平移荷及双锥时间片](pairsector/motion.md)也可在任一聚点上构造。这里用[无散运动的局部插入](pairsector/sensor.md)。任意[有界局部面芽乘子](comparison/germ.md)都属于原磁网相应的实时间邻域。极限之间的识别仍待证明。
 
-**逐聚点的应力与角流。** [五点公式](pairsector/chain.md)提取[无散速度所见的对称无迹部分](pairsector/shear.md)。[空间平均](pulse/disk.md)和[标量原函数](pulse/trace.md)给出对称守恒、与磁场类空交换的应力候选，具有三次能量界。一般涂抹的同区从属及所有接触项仍需处理，守恒不自动给迹消失。另有[内在的真角流](oddgain/current.md)及[四次幂比较](oddgain/spectrum.md)。
+**逐聚点的应力与角流。** [五点公式](pairsector/chain.md)提取[无散速度所见的对称无迹部分](pairsector/shear.md)。[空间平均](pulse/disk.md)和[标量原函数](pulse/trace.md)给出对称守恒、与磁场类空交换的应力候选，具有三次能量界。[球面代表](pairsector/primitive.md)与[双侧真空换序](pulse/domain.md)给涂抹闭包的同区从属。[单应力 Ward 式](pulse/contact.md)含全部磁碰撞，[迹二点](pairsector/orbit.md#迹的单个正数)恰在共形不动场上消失。多应力接触仍待处理。另有[内在的真角流](oddgain/current.md)及[四次幂比较](oddgain/spectrum.md)。
 
-**从 W 接到应力。** 给定 W，[小盒命中](twoleg/grid.md)与[柱纪录排除](comparison/entry.md)给出[标准柱曲率界 H](../os/vector/twist.md)，再推得正场检验 U，进而有[单盒磁恢复 (P)](tilt/iterate.md)、[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。由[实时间应力](pairsector/wightman.md)及[环带耗散](pairsector/damping.md)还得到有限双锥的局部时间片。此时共形只缺一枚迹二点为零。若成立，自动有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
+**从 W 接到应力。** 给定 W，[小盒命中](twoleg/grid.md)与[柱纪录排除](comparison/entry.md)给出[标准柱曲率界 H](../os/vector/twist.md)，再推得正场检验 U，进而有[单盒磁恢复 (P)](tilt/iterate.md)、[非零带迹应力及完整单插入 Ward](separated/sensor-ward.md)。由[实时间应力](pairsector/wightman.md)及[环带耗散](pairsector/damping.md)还得到有限双锥的局部时间片。由[真实轴窗上界](surplus/rigid.md)可得共形，因而有 $B>0$、[固定格步应力](stress/singlebox.md)、[真角流唯一性](stress/onlycurrent.md)及[所有整数荷的全格距极限](harmonic.md)。[任意带荷内盒](fused.md)均有一维主项，给[完整真角律的全变差展开](record.md)。
 
 ## 从原格比较接两项目标
 
-**全列选择。** [上半壳振幅](guard/amplitude.md)与[带保护的四项切分](guard/strip.md)在每个固定方向恢复完整条带率。[方环开缝](guard/ring.md)及[局部费用求和](selection/bootstrap.md)给各档几何费用和方环闭口信息的一致上盖，[扣周长圆盘熵](secant/exponential.md)有指数矩。原来的两处链式方向问题见[结果清单](result.md)。[多孔对称](comparison/symmetry.md)和[斜矩形开缝](comparison/tilted.md)使每个聚点上的原格条带率一致趋于该场的磁率，覆盖全部方向。[任意长窗](selection/near.md)已有平均下界。[直臂及其端点](selection/contact.md)已由同一磁聚点决定，[任一伸缩不动场](surplus/balance.md)有直臂初斜率等于磁条带率。仍需接通实际运动表，取得固定局部时间窗内的有号下界和[平静时的取等检验](fixed/quarter.md)，再处理同场势差及[局部访问](isolation/passage.md)。
+**全列选择。** [上半壳振幅](guard/amplitude.md)与[带保护的四项切分](guard/strip.md)在每个固定方向恢复完整条带率。[方环开缝](guard/ring.md)及[局部费用求和](selection/bootstrap.md)给各档几何费用和方环闭口信息的一致上盖，[扣周长圆盘熵](secant/exponential.md)有指数矩。原来的两处链式方向问题见[结果清单](result.md)。[多孔对称](comparison/symmetry.md)和[斜矩形开缝](comparison/tilted.md)使每个聚点上的原格条带率一致趋于该场的磁率，覆盖全部方向。[任意长窗](selection/near.md)已有平均下界。[直臂及其端点](selection/contact.md)已由同一磁聚点决定，[任一伸缩不动场](surplus/balance.md)有直臂初斜率等于磁条带率。[真实运动表](armmotion/end.md)给[全格距直臂下界](screening/gap.md)及[内在角势](secant/potential.md)。[分层选择](selection/level.md)剩下固定角势和磁维数下的连通性及相应的局部访问问题。
 
-**从 W 推共形。** 在光面上令 $P_u$ 为平移，$\mathcal R$ 为反向曲率。给出 $\mathcal R\ge(\Delta-1/2)P_u$ 可沿[正振子](copy/harmonic.md)推共形。给出 $\mathcal R\le P_u$ 也可由[单向等距半群](weakform/onto.md)和[横向切分](copy/row.md)推共形，压强输入已有[原格推导](cofinal/bound.md)。单一输入可用[短时的模共轭比](modulus/short.md)。在[完整齐次白报告](sampling/continuum.md)上，也可检验后验协方差前四特征值和的时间积分，在一列中间尺度证明一次严格超过一的上尾指数。尚未取得这些比较。另一条路线用[整面生成元](membrane/generator.md)，[二阶及更高阶的端点差](membrane/triple.md)为 $o(s)$，[一阶差除以间距后的极限](membrane/crossing.md)只依赖中面上的乘积。还未证明这一极限消失或生成元为零。
+**从 W 推共形。** 在任一伸缩不动场上，[匀速运动的两翼](armmotion/end.md)和[射线等式](surplus/ray.md)给[双锥的角排序](fixed/height.md)。[一次和全词的同一轴窗](surplus/rigid.md)依次给出严格单调量和全磁矩共形性。W 时场必不动。
+
+**其它充分条件。** 以下是可独立使用的条件推导。在光面上令 $P_u$ 为平移，$\mathcal R$ 为反向曲率。给出 $\mathcal R\ge(\Delta-1/2)P_u$ 可沿[正振子](copy/harmonic.md)推共形。给出 $\mathcal R\le P_u$ 也可由[单向等距半群](weakform/onto.md)和[横向切分](copy/row.md)推共形，压强输入已有[原格推导](cofinal/bound.md)。单一输入可用[短时的模共轭比](modulus/short.md)。在[完整齐次白报告](sampling/continuum.md)上，也可检验后验协方差前四特征值和的时间积分，在一列中间尺度证明一次严格超过一的上尾指数。尚未取得这些比较。另一条路线用[整面生成元](membrane/generator.md)，[二阶及更高阶的端点差](membrane/triple.md)为 $o(s)$，[一阶差除以间距后的极限](membrane/crossing.md)只依赖中面上的乘积。还未证明这一极限消失或生成元为零。
 
 [比较及依赖 X1–X110](result.md#磁场唯一性与共形性的原格比较)、[普通桥与正场 X111–X119](result.md#普通桥的命中与正场检验)和[真实报告 X120–X125](result.md#从同一份报告到共形响应)把已取得的估计与条件检验分开。
 
@@ -44,7 +48,7 @@ $\Lambda_L(r)$ 比较普通桥的命中质量和十倍盒内按二荷单位归�
 * **从分隔到共形。** [独立参数](isolation/mark.md)可用于[三扇区证明](isolation/sector.md)。W、U 下，[有限自由盒](transmission/finite.md)给同一真样本上不同半径互离盒的误差乘积。[平稳精度表](paths/height.md)给[整区增读得分的局部化](paths/increment.md)及[恒定表上的 Fisher 信息体积上界](gradient/uniform.md)。还须控制[局部试验门槛](isolation/full.md)随胞宽的变化，或消去[第一轮得分](gradient/latent.md)。
 * **单点检验。** 若一条磁子列有无接触纯幂二点，$1/2<\Delta<1$，只需证明[一枚正欧氏时间点的两次实投影上界](coboundary/heat.md)即可得到这条子列的共形性。尚缺该上界。
 
-* **从 W 推共形。** [严格维数和碰撞](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Collision/Result.lean#L18)已从 W 给出伸缩律及 $1/2<\Delta<3/4$。沿 [Ising 的条件证明](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)，先在一层内用[命中转体积](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/Erasure/Contact.lean#L38)和噪声平均取得[严格负幂](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/ExternalField/BandPower.lean#L28)，再逐层放大，才能把特殊共形响应局域化。XY 尚缺相应的屏蔽估计。[有号背景](../ising-ii/background.md)阻止直接套用逐背景比较。另有 [H 下的镜奇估计](smoothing/visible.md)、[单盒方向试验](entropy/compass.md)和[自然半径内的后验预测](witten/reveal.md)。
+* **沿磁观测法的条件推导。** [严格维数和碰撞](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Collision/Result.lean#L18)已从 W 给出伸缩律及 $1/2<\Delta<3/4$。沿 [Ising 的条件证明](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)，先在一层内用[命中转体积](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/Erasure/Contact.lean#L38)和噪声平均取得[严格负幂](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/f339630163792719524599b8a05268244be3bf3a/UniqueCFT/Lattice/ExternalField/BandPower.lean#L28)，再逐层放大，才能把特殊共形响应局域化。XY 尚缺相应的屏蔽估计。[有号背景](../ising-ii/background.md)阻止直接套用逐背景比较。另有 [H 下的镜奇估计](smoothing/visible.md)、[单盒方向试验](entropy/compass.md)和[自然半径内的后验预测](witten/reveal.md)。
 * **屏蔽的原格输入。** 给定 W，[全正边界单臂](crown.md)及[两个格距的条件似然正负矩](witten/mesh.md)可直接使用。仍须区分一次给定真角的几何分隔和多时刻分别补全报告的联合估计。
 * **伸缩律的用途。** W 和 H 下可把[任意有界中圈插入](replica/space.md)放入同一个可见空间。用[两圈专门选择的磁报告](replica/filter.md)，每种输出都能将预选的有限谱压成秩一，给任意预定幂的内外条件总变差。此处各圈之间必须留空，尚未取得平坦观测表上的同类结论。
 * **转动与反演。** [任意固定阶的复旋转拼接](coboundary/vertical.md)在每个格长给出盒单位下分离磁矩的幂次旋转误差，无需 W。[远腿的球谐](atlas/sphere.md)用它将实际反演响应压到球平均与一次球谐。

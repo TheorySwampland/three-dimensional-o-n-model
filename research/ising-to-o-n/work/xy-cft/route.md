@@ -1,50 +1,41 @@
 # 磁场全格距收敛与共形协变的证明路线
 
-固定三维最近邻铁磁 XY 在 $\beta_\chi$ 的零场自由态。选择一个非零实测试窗，以其第一分量方差为一确定场的单位。目标 **W** 是这个场有非零的全格距弱极限，目标 **C** 是同一极限的全部分离磁核按同一维数共形协变。两项均待证明。以下箭头中，实线表示已有推导或引用的推论，虚线表示仍缺输入。原格研究推导待复核。结论、假设及其它路线见[依赖清单](result.md)。
+固定三维最近邻铁磁 XY 在 $\beta_\chi$ 的零场自由态。选择一个非零实测试窗，以其第一分量方差为一确定场的单位。目标 **W** 是这个场有非零的全格距弱极限，目标 **C** 是同一极限的全部分离磁核按同一维数共形协变。[共形不动场](comparison/fixed.md)给出 **W $\Rightarrow$ C**。尚未证明 W，已有无条件的非高斯共形子列。以下箭头中，实线表示已有推导或引用的推论，虚线表示仍缺输入。原格研究推导待复核。结论、假设及其它路线见[依赖清单](result.md)。
 
 ~~~mermaid
 flowchart TD
-    A["固定自由态与探针单位"] --> B["非高斯子列与紧轨道"]
-    A --> O["全尺度一荷与二荷增长、同盒四阶亏损"]
-    O --> L["自然剂量磁化和空盒吸收"]
-    O --> M["单根命中比较"]
-    M --> H["柱曲率界 H"]
-    L --> H
-    H --> D["周期压强与平面角势"]
-    D --> DG["固定方向条带率、方环和每档费用"]
-    DG --> SP["多孔标签与框内对称"]
-    SP --> ID["所有倾角的条带率由磁聚点决定"]
-    ID -. "固定时间窗的下界" .-> E["可用于选择的斜率下界"]
-    E -. "平静时的轴窗上界" .-> F["严格单调量与不动场的共形性"]
-    F -. "同场端点与局部访问" .-> G["全列选择的全部输入"]
-    B --> G
-    G --> W["W"]
-    W --> J["伸缩律、严格维数与正单位分类"]
-    H --> U["固定剂量正场检验 U"]
-    M --> U
-    L --> U
-    O --> S["全部聚点的单盒恢复和分隔"]
-    U --> S
-    S --> E0["两盒联合密度、热核和互信息的极限"]
-    S --> J0["真盒有限秩逼近和共形聚点的径向谱界"]
-    W --> T
-    S --> T["带迹应力与单插入 Ward"]
-    T --> TS["有限双锥的局部时间片"]
-    S --> HT["无散运动与局部平移荷"]
-    HT --> ST["逐聚点的对称守恒应力与三次能量界"]
-    HT --> TS
-    T -. "迹二点为零" .-> C["C"]
-    S -. "第一轮得分的有号配对" .-> C["C"]
-    S -. "三扇区上构造原函数" .-> C
-    J -. "两种实际前缀的双根衰减" .-> C
-    J -. "局部高能检验或弱交换子界" .-> R["消去整锥的模谱偏移"]
-    R --> C
-    J --> Z["格距、单位与共形目标全部满足"]
-    C --> Z
-    G --> C
+    A["固定自由态与探针单位"] --> B["磁场紧轨道 K"]
+    A --> O["全尺度一荷、二荷增长和四阶亏损"]
+    O --> H["单根命中、柱曲率、正场检验和周期压强"]
+    H --> S["全部磁聚点的真盒恢复和分隔"]
+    S --> ST["无散运动、局部平移和时间片"]
+    ST --> T["逐聚点的守恒应力、同区从属与单应力 Ward"]
+    H --> D["原格平面熵和每档几何费用"]
+    S --> N["多孔标签、物理网和磁压缩"]
+    D --> N
+    N --> ID["各方向条带率和有限直臂由磁聚点决定"]
+    N --> L["物理光面切口与实运动管"]
+    ID --> E["四步词与全格距直臂下界"]
+    L --> E
+    E --> M["内在势与不变概率支集上的取等"]
+    E --> Q["圆盘四角模公式和射线等式"]
+    M --> Q
+    Q --> V["角排序与真实轴窗上界"]
+    V --> F["平静轨道的严格单调量和不动场共形性"]
+    B --> F0["存在伸缩不变概率"]
+    F --> CF["非高斯共形不动场与长窗占比"]
+    F0 --> CF
+    F --> G["全列选择的两层读数"]
+    M --> G
+    G -. "排除固定场族的局部访问" .-> W["全格距唯一 W"]
+    W --> C["共形极限 C"]
+    F --> C
+    W --> P["磁维数与正单位分类"]
+    T --> Z["迹二点刻画共形不动场"]
+    F --> Z
 ~~~
 
-单根命中、相对增长、柱曲率、正场检验及白报告分隔均有原格证明。对一条给定的磁场收敛列，可在没有 W 时传递单盒预测、真角联合密度及局部 Markov 分隔。在[旋转和平移的二阶恒等式](pairsector/rigid.md)中使用[双网分隔](pulse/rigid.md)及[原格镜奇增益](oddgain/mirror.md)，可用无散运动构造[局部平移与有限双锥时间片](pairsector/motion.md)。[五点外链](pairsector/chain.md)及[迹的实时间原函数](pulse/trace.md)给每一磁聚点的守恒应力候选，含跨聚点的伸缩关系。同一场内的精确伸缩、中面法向变分及单磁高斯的模群检验仍使用 W。
+单根命中、相对增长、柱曲率、正场检验及白报告分隔均有原格证明。对一条给定的磁场收敛列，可在没有 W 时传递单盒预测、真角联合密度及局部 Markov 分隔。在[旋转和平移的二阶恒等式](pairsector/rigid.md)中使用[双网分隔](pulse/rigid.md)及[原格镜奇增益](oddgain/mirror.md)，可用无散运动构造[局部平移与有限双锥时间片](pairsector/motion.md)。[五点外链](pairsector/chain.md)及[迹的实时间原函数](pulse/trace.md)给每一磁聚点的守恒应力，含跨聚点的伸缩关系。[球面代表](pairsector/primitive.md)给[同区从属](pulse/domain.md)，[单应力 Ward](pulse/contact.md)允许任意磁碰撞。同一场内的精确伸缩、中面法向变分及单磁高斯的模群检验仍使用 W。
 
 ## 先在原格取得的统一界
 
@@ -56,7 +47,7 @@ flowchart TD
 
 设 $R_i\to\infty$ 时磁场收敛到某份场律。用[实测尺度比](twoleg/design.md)及[原格分段分隔](twoleg/ramp.md)后，从[逐层信息增量](aperture/layer.md)传到[任意长方体的单盒投影](aperture/cube.md)。因此正距两盒的互信息、磁窗预测平方可随聚点律连续改变，[开区分隔](aperture/local.md)也在同一实现列成立。这里只把 $D$ 和 $rD$ 当作同一极限场内的两个区域，没有认定两份缩放后的场律相同。
 
-另一方向从[周期模板](multiplication/template.md)及[真实二阶预测的秩界](multiplication/uniform.md)得到共形聚点的径向有限带。经[球面模板](multiplication/sphere.md)后，用四到五奇值及三点检测可把此类场限到可数。两项检验未得，也还需要一条迫使晚期极限共形的选择论证。
+另一方向从[周期模板](multiplication/template.md)及[真实二阶预测的秩界](multiplication/uniform.md)得到共形聚点的径向有限带。经[球面模板](multiplication/sphere.md)后，用四到五奇值及三点检测可把此类场限到可数。两项检验未得。若能证明共形不动场至多可数，[分层选择](selection/level.md)已足以推出 W。
 
 ## 从 Ising 取出可共用的步骤
 
@@ -68,18 +59,29 @@ flowchart TD
 
 ## 平面路线上的取等
 
-[快速缩角](selection/disk.md)允许沿格距选择开角，弧长趋于无穷而弧高小于一格。[圆盘余项的一致上界](cofinal/bound.md)已经具备。[全部前缀](selection/bootstrap.md#每个前缀上的平均平衡)有割线的有号平均控制，[任意长时间窗](selection/near.md)也有平均下界。固定局部时间窗内的负部仍未排除。从[两条八段路径](fixed/pulse.md)到[固定横宽的长词](armmotion/growth.md)，目标是把平静时的熵预算换成同一轴窗的两种上界。
-
-* 对整段平静集中的每个非白场，验[一次空间角读数](fixed/axis.md#只读时间轴的试验)的单侧下极限。由此得到沿伸缩严格增加的量，例外只有纯白和无接触的幂二点。
-* 对无接触幂二点的场，在 $1<2\Delta<3$ 时还验[同一向量的全词上界](fixed/word.md#结论)。这给出场律伸缩和分离矩共形。下端 $2\Delta=1$ 已由调和性处理。
-
-两项检验尚缺。[全列选择](fixed/order.md)允许平静段内存在单向过渡。另两项输入只在伸缩不动场上检验，即[同场端点差](selection/endpoint.md)和[局部访问](isolation/passage.md)。其中端点差要用实际随动角，直接改用固定开角还需证明两者的联系。
-
-两项可以合为[一枚固定的复热准备](fixed/quarter.md)。记 $H'$ 为时间能量，取 $x=(1+e^{i\pi/4}H')^{-3/2}\phi^1(0)\Omega$。在每一整段平静场上，用开过去锥内的自伴磁词真空向量作实图试验。若其分数次积分 $B_{E_-}(x)\ge\|x\|^2$，即得同一个严格单调量和高阶取等。该页给出原格热隙及有限 Gram 表的极限次序。尚缺从平静的角费用推出这一个实数的下界。
-
 [上半壳的振幅](guard/amplitude.md)把真角预读后的纯态熵交给条件互信息。由此得到[矩形和圆盘的分离](guard/square.md)。[固定方向的完整条带](guard/strip.md)使用 Ising 的带保护切分，恢复固定矩形比较。另由[方环开缝](guard/ring.md)及[每档局部费用](selection/bootstrap.md)，有 $N(a)=O(1)$。[扣周长圆盘熵](secant/exponential.md)满足对数时间的指数矩和逐点对数下界。[异侧长斜翼](selection/band.md)另证所需薄带小量。
 
 在轴向，完整条带已经读到[物理空间的率](armmotion/physical.md)。物理与磁率的差是[单侧压缩的相对熵率](armmotion/residual.md)。在任意聚点上，[小开盒真空循环](cofinal/open.md)及[共同漏片](screening/third.md)使[两孔条件积](armmotion/product.md)表示整个物理空间。磁投影为两份标签相同的指标。[四孔的可数阿贝尔群](armmotion/four.md)给框内特征标。[取定远处读数](comparison/symmetry.md)得到保持每个局部代数的紧交换群，[重复读数](comparison/orbit.md)只须共同选择一个编号，从而消去两率之差。再用[旋转矩形的轴网开缝](guard/slit.md)和[切开一侧的传递](comparison/tilted.md)，可在任意磁聚点实现列上将原格所有方向的条带缺额换成这份磁场的率。
+
+[圆盘和直臂](selection/contact.md)给每个磁聚点 $P$ 的直臂读数 $e_P(v)$。令 $z(P)=Z_P(2)$。用[运动管与水平字](armmotion/tube.md)、[任意等末端的局部替换](pulserow/replace.md)、[横向费用](screening/rail.md)及[平带下界](screening/strip.md)，[两种四步词](selection/pulse.md)在实际物理网上给
+$$
+    e_P(v)/v\ge z(P)-C v^{\log_2(7/6)},\qquad
+    \delta(P)=e_P'(0+)-z(P)\ge0 .
+$$
+同样的误差用于原格任一充分晚的时间窗，起点可依赖 $v$，允许把臂[任意缩短](screening/gap.md)。[整轨道增量](secant/flow.md)与[有隙回路](secant/potential.md)给有界上半连续内在势 $m$，满足
+$$
+        m(S_tP)-m(P)=\pi\int_0^t\delta(S_sP)\,ds .
+$$
+
+在整轨道 $\delta=0$ 的场上，[临界速度的两翼](armmotion/end.md)给圆盘四角式，[单点标记](surplus/trial.md)给[任意高度管与截锥取等](surplus/ray.md)。由[有界逆剖面](fixed/ceiling.md)和[两次换盘](fixed/height.md)得光锥上的角排序。将[物理模形式的上界](surplus/rigid.md)传至原磁实图，得[一枚轴窗的严格单调量](fixed/axis.md)。纯幂二点时同一窗还给[全部词共形性](fixed/word.md)。这条推导允许物理空间比原磁空间大。
+
+因而每个伸缩不变概率都集中在共形不动场集 $F$ 上。特别是 W 已足以推出 C。[移动长窗和增长指数](comparison/fixed.md)给出实际格距上的含义。
+
+## 全格距选择的剩余问题
+
+[固定角逼近](selection/critical.md)使 $m$ 在 $F$ 上连续，且 $m(F)=m(K)$ 是闭区间。第二个读数在 $F$ 上是 $3-2\Delta$。[分层选择](selection/level.md)将 W 缩到以下三项。第一项要求固定 $m,\Delta$ 的不动场族没有非退化连通紧集。第二项要求固定 $m$ 后维数不覆盖区间。第三项只在每处 $m$ 像都含区间的紧子族上，要求有一处足够小的邻域，使一次晚期访问的极限不能在该子族内覆盖一段 $m$ 值。第二项亦可用该页的局部版本。若能排除每一完美子族里的某处反复访问，则可沿[可数交的原有判据](isolation/passage.md)比较。
+
+[实际重块](relative/step.md)给弱拓扑上的有限字母更新。由[真实报告的匹配估计](relative/matched.md)可以在实律下控制远端后验和固定阶插入。[强坐标](relative/chart.md)及[局部配对](relative/README.md)还缺对实际步差一致的估计和标记互易。此处不把真实平均的指数小量直接用于任意指定的极罕见字母背景。
 
 ## 两个无需再建的终点
 
@@ -87,6 +89,8 @@ flowchart TD
 * 若能直接跨格距比较，[局部首零点](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Result.lean#L19)已给 W 的充要条件。[单球反演检验](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Ball/Result.lean#L50)可同时给出两个目标。两格距须能独立送到零。
 
 ## 只用极限场的另一条路线
+
+以下记录可独立使用的充分条件。上面的 W 推 C 证明不依赖这些附加检验。
 
 在 W 下，[外楔交的正半径](modular/pencil.md)给出与质量有关的闭二次形式。以半径对数的 Fourier 频率 $\tau$ 表示，它是
 $$
@@ -191,6 +195,6 @@ $$
 ## 把候选场化到可比较的读数
 
 * [窄频带压力](column/band.md)及[两枚二值报告的互信息](column/bit.md)各自能分开所有磁聚点。前者靠正场截断矩的频率解析性，后者可在同一张平面上读出。[单位强度的有向点表](operator/cloud.md)还把伸缩化为实际增减场端。
-* 若能在平静场上取得[连续标量](fixed/continuous.md)的非负性，就同时有单调量和固定场上的共形性。只要检验稠密子集即可。只证一份经验律的平均非负，则得到该律支撑上的结论。
+* [连续标量](fixed/continuous.md)提供另一项非负性检验，平面路线已有[真实轴窗上界](surplus/rigid.md)。只要检验稠密子集即可。只证一份经验律的平均非负，则得到该律支撑上的结论。
 * [一次伸缩的亲和度](operator/equality.md)和[两次伸缩之间的几何平均压强](operator/midpoint.md)给另外两种选择固定场的充分条件。尚未从原格证明取等或所需的压强符号。
-* [局部费用有界的时刻](selection/good.md)可用可和角档选出。对同一固定场，若剩余常数只有至多可数种，就可在同一常数上比较固定实角的端点势差。仍需该文对下降时段的控制以及访问条件。
+* [固定角的全部实现](selection/critical.md)已给不动场端点的统一识别。尚缺[局部访问](selection/level.md)的排除。

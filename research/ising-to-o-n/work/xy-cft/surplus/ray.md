@@ -1,6 +1,6 @@
 # 从单位半径的直臂平衡到所有截锥的射线等式
 
-**条件推导，待复核。** 沿用[单点试验](trial.md)对真实运动表的条件，先在同一物理网、同一半径工作。用 [Ising 的一般模群定理](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/Modular/Table/PhysicalCone.lean#L22)接收实际试验。以下列出在 XY 中取哪些代数、哪些量有强极限、换半径用了哪些信息。全程不要求 W，也不要求预先识别物理空间和磁空间。
+**研究推导，待复核。** 沿用[单点试验](trial.md)及[每一物理网的实际运动表](../armmotion/end.md#运动表的全部输入)，先在同一物理网、同一半径工作。用 [Ising 的一般模群定理](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/Modular/Table/PhysicalCone.lean#L22)接收实际试验。以下列出在 XY 中取哪些代数、哪些量有强极限、换半径用了哪些信息。全程不要求 W，也不要求预先识别物理空间和磁空间。
 
 ## 射线与半径
 
@@ -18,13 +18,13 @@ $$
      \mathcal F(T(0,2R,2R))
                       =\bigcap_{t>2R}\mathcal F(T(0,t,t)),           \tag{1}
 $$
-且相应的真实运动表可用，则对所有 $a,b>0$ 及 $d\in\mathbb R$，
+则对所有 $a,b>0$ 及 $d\in\mathbb R$，
 $$
       \boxed{\qquad
           \mathcal F(T(d,a,b))=\mathcal F(C(d,a)).
                  \qquad}                                           \tag{2}
 $$
-这里 $\alpha_R=\alpha(S_{\log R}P)/R$，$z_R=z(S_{\log R}P)/R$，见[直臂平衡](balance.md)。第二项条件只排除可数个半径，因[物理 Hilbert 空间可分](../screening/matrix.md#结论)，递增代数族单位球的弱算子拓扑有可数基，每一右跳可用一个基开集区分，该基开集以后不再适用。因此若表对每一半径可用，第一项只需对几乎处处的正半径成立。下文末节给出在不变概率支集上取得所有半径第一项的方法。
+这里 $\alpha_R=\alpha(S_{\log R}P)/R$，$z_R=z(S_{\log R}P)/R$，见[直臂平衡](balance.md)。第二项条件只排除可数个半径，因[物理 Hilbert 空间可分](../screening/matrix.md#结论)，递增代数族单位球的弱算子拓扑有可数基，每一右跳可用一个基开集区分，该基开集以后不再适用。因此第一项只需对几乎处处的正半径成立，甚至只需任意小半径内都有不可数多个取等点。下文末节给出在不变概率支集上取得所有半径第一项的方法。
 
 ## 一列真实试验
 
@@ -81,4 +81,4 @@ $$
 
 对任意目标 $a,b>0$，取已成立的正方形边长 $l=2R\le\min(a,b)$。按[一次纵向推进](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Conformal/Modular/Table/AllCone.lean#L21)，取 $q\mapsto aq/l,\ v\mapsto lv/a$。深度变为 $a$，高度变为 $l^2/a\le b$，截锥的上端仍无高度限制。夹入所需高度再平移到 $d$，即得 (2)。
 
-假定真实运动表在每一磁聚点可用。由[幂次递推 (7)](../selection/pulse.md#幂次下界和全时间窗)有 $\alpha(P)\ge z(P)$。又由[任一不变律的平衡 (1)](balance.md#结论)，$\alpha-z$ 在每一伸缩不变概率 $\rho$ 下积分为零。它是下半连续的，故在 $\operatorname{supp}\rho$ 上恒零。支集在伸缩下不变，所以每一支集内的 $P$ 有所有半径 $\alpha_R=z_R$。第二项右正则只排除可数集，故每个这样的物理网都有 (2)，包括 W 的单点情况。
+在每一磁聚点应用真实运动表，由[幂次递推 (7)](../selection/pulse.md#幂次下界和全时间窗)有 $\alpha(P)\ge z(P)$。又由[任一不变律的平衡 (1)](balance.md#结论)，$\alpha-z$ 在每一伸缩不变概率 $\rho$ 下积分为零。它是下半连续的，故在 $\operatorname{supp}\rho$ 上恒零。支集在伸缩下不变，所以每一支集内的 $P$ 有所有半径 $\alpha_R=z_R$。第二项右正则只排除可数集，故每个这样的物理网都有 (2)，包括 W 的单点情况。

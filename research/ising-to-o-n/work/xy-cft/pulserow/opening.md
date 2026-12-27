@@ -60,7 +60,7 @@ $$
 
 * $g_a$ 为两个 $\mathrm{AffineRemote}(128w)$ 背景，$f$ 是同一非负 Lipschitz 增量，支在 $|x|\le w/64$，高至多 $w/64$。$U_a=N(\Gamma_-(g_a))$、$U_a^+=N(\Gamma_-(g_a+f))$。旧切口满足 $U_a=N(\Gamma_+(g_a))'$。$Y_a$ 由与 $\operatorname{dev}K$ 严格类空的开区域生成，$K$ 用前页 $r=8w$ 的上半框。用 (3)。没有假定 $N$ 的一切区域均有 Haag 对偶。
 * 用[类空图的传播](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Entropy/Pulse/Propagation.lean)及其局部直缝去除。具体地，若一片开域的每点在一张全局严格类空 Lipschitz 图上的全部因果投影都在另一开集的局部可读区域内，则前者的代数包含于后者的代数中。局部可读指有一个开邻域的代数在其中。还须在一张平面小盘上，移去过盘的直线后，两侧任意小厚度开邻域的代数仍生成整盘发展代数。这个去缝条件只在 $q=v=0$ 的平直区使用，并允许整体推进。
-* 对 $0<d\le2w$，$N(\operatorname{dev}((-8w,8w)\times(0,d)))$ 上的有限读数满足[前页 (1)](frame.md#矩形的两端)的强实现。假设 $\Lambda(8w)<\infty$。开口及固定上盖是可逼近测试代数。这些条件均在同一磁空间要求。若使用真磁网本身且它满足上述传播，强实现由[窄内磁代数的实现](../fixed/entire.md#闭场与原格代表)给出，因为 $\operatorname{dev} P$ 可从支在 $\sqrt2|t|<\operatorname{dist}((z,x),P^c)$ 的内部试验传播得到。
+* 对 $0<d\le2w$，$N(\operatorname{dev}((-8w,8w)\times(0,d)))$ 上的有限读数满足[前页 (1)](frame.md#矩形的两端)的强实现。开口及固定上盖是可逼近测试代数。真磁网和[双锥楔交扩网](join.md#时空中的同一代数)的这项强实现见前页，尺度上界 $\Lambda(8w)<\infty$ 由[逐档求和](../selection/bootstrap.md#闭口与局部求和)给出。若在全部物理空间使用本页，只须改用[物理网中的同一估计](physical.md)。[共同标记段的比较](matched.md)在物理空间实现了本页的条件，并进一步移除横宽和高度之间的比例要求。
 
 取共同 $L\ge1$ 上盖 $g_a,g_a+f$ 的 Lipschitz 常数。用 $0<\rho\le1$，$\rho L<1$。设
 $$
