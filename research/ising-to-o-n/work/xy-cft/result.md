@@ -2398,3 +2398,7 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1226 | [非磁正底环带](extended/optic.md)和[末端次序](extended/glass.md)给[单端与不动律比较的稀有事件上盖](extended/dim.md)。两真实端可[共享历史](extended/share.md)并在[同一镜像程序上读到正底](extended/stereo.md) | X1215、[物理荷](extended/README.md)、[固定核](modulus/label.md) | 允许非磁三次正底。单端式依赖到基点的距离，两端式允许共同可见 |
 | X1227 | [两枚未知向量之间的磁面乘子](extended/beam.md)给[共同程序的完整物理向量相等](extended/identitywall.md)、[一枚共同投影传递整荷](extended/cyclic.md)和[向前史排除](extended/past.md) | X1226、[物理锥](cofinal/polar.md)、[磁面](armmotion/masa.md) | 任意非磁荷。受两枚比较高度的乘积限制 |
 | X1228 | [外端分数](sixshell/response.md)、[按时序装入条件积](leaf/amend.md)及[单次调整](leaf/adjust.md) | X1225、[多壳](leaf/shell.md) | 沿确定的互离壳，先后切换的失效后验已有乘积上盖。尚未把所有路径置于同一参考 |
+| X1229 | [真壁代表](analytic/trace.md)、[一次局部插入](analytic/localize.md)、[两端](analytic/endcap.md)、[周期读数](analytic/cycle.md)和[体积分](analytic/density.md)经[双向逆](analytic/strip.md)给[周期控制](analytic/drive.md)及[真实磁柱](analytic/coordinate.md)。**[任意短控制误差付漂移积分](analytic/control.md)**。在[满维图](analytic/flat.md)上全部横向系数只付当下表距离和速度 | X1223、[满维判据](transport/sheet.md) | 无非磁三次正底。表距离仍可能大于速度 |
+| X1230 | [输入的零方向及单次条件振幅调整](sixshell/oscillation.md) | X1228、[私有核](leaf/stage.md) | 需要母胞还留一只未开的子格 |
+| X1231 | [有号读数的带场自由预测](massive/annulus.md)和[球面格胞](massive/grid.md)给**[稠密三维体积中的全阶展开](massive/polymer.md)** | [稀疏气体](guard/polymer.md)、[正场壳](screening/wall.md)、[带号读数](equator/double.md) | 初始活动要求带场预测的加权小量，整壳要有正场 |
+| X1232 | [避开固定极帽的低次上盖给全部球面半径上共同无零圆盘](massive/pole.md) | 独立引理，[用于球面](massive/README.md) | 低次的位置分解须与所选极点无关 |
