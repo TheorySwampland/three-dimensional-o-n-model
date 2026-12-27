@@ -446,6 +446,15 @@
 | C243 | C242、C208、[首铃公式](growth/cone.md) | [壳算子和首铃](frame/ring.md)给出四分量[旧桥后任意弱起点的避锥幂](frame/lamp.md)。有效空带的宽纪录上，四次单位根使每枚圈的负轴因子至少为一，先固定层数再送格距，不要求二荷可积。指数尚未达到 C222 |
 | C244 | C240、C242、C243 的壳算子 | [极化磁源](fock/majorant.md)与[按分量求和](fock/shellsum.md)给扣去二点后的混色真空级数统一正半径。另有[次高项](overlap/penultimate.md)、[孤立强边](overlap/quota.md)及[同向求和](overlap/ring.md)给三分量同向单位根的上界 |
 | C245 | C242 至 C244 | [实轴鞍点](forecast/saddle.md)、[共轭薄层](forecast/stripe.md)及[两种真空的比对](forecast/mixed.md)给三分量[两侧偏差及避锥幂](forecast/bell.md)。同样无需二荷可积，不预设旧路后混合高阶真空的值 |
+| C246 | C205、C240、[单中心切断](forecast/screen.md)、[有号更新](fock/shifted.md) | [两处全色试验](fock/prism.md)与[多处删腿](fock/palette.md)恢复合格初表的全部混色分离 Wick 词及有间隙的磁槽平方和。C242 的行列式形式也涵盖三分量 |
+| C247 | C224、C242、C246 | [筛掉真二荷的异常位置对](fock/corridor.md)，把混色词、[全部弱首行](fock/hall.md)及 C243、C245 的避锥幂推广到完整盒。外壁同向磁化平方须为 $o(g_s)$ |
+| C248 | C242、C246 或 C247 | [三色辨别](harmonic/detector.md)及[零对角行列式](harmonic/rankword.md)给出标记数小于 $N$ 的每种主路及闭圈次序。第 $N$ 阶只有一份公共有号误差 |
+| C249 | C248 | [逐段误差](harmonic/tally.md)、[按序的共同质量](harmonic/carrier.md)及[可数稀疏壳](harmonic/tailorder.md)在相邻半径比可和时给出几乎处处严格有序且有正归一时间的壳子列 |
+| C250 | C243、C245、C246 | [参考线性方差](forecast/variance.md)、[实际正态涨落](forecast/normal.md)及[四分量中偏差](forecast/moderate.md)。三分量由[相同二次费用](forecast/rate.md)、[大圈尾](forecast/window.md)和[定平方和](forecast/slant.md)给部分精确区间及较远下尾的常数比，偏差率另要求终点质量正底和方差下界 |
+| C251 | C243、C246、C250 的参考方差 | [交替转动](overlap/twist.md)降低四分量的真空费用，[负轴反向界](overlap/lower.md)在 $nt^5\to0$ 时仍保留相对于参考式的三阶精度 |
+| C252 | C248、C242 的跨区二访 | [同圈壳平均](fock/wake.md)证明跨区二访没有不可见余项。[从位置读时间](fock/clockmap.md)与[六次交替](fock/timed.md)在弱桥和每个可见圈上给两向几乎处处唯一性，不排除跳跃 |
+| C253 | C252、C243、C245、C246 | [三轴的补偿](fock/sectorprice.md)和[两侧锥壳](fock/arcclock.md)在真实内标两侧给指数尾。合用六访得到[时间平移正幂](fock/modulus.md)，先取格距极限再变时间差 |
+| C254 | C243 或 C247、[无源盒比较](slow/ball.md) | [对数圆柱](mellin/cylinder.md)、[半球角权](mellin/estimate.md)和[区间计算](mellin/estimate.py)经[相对扰动](mellin/perturb.md)给四分量[避锥指数 $0.126$](mellin/cone.md)。另需极限磁核在零点附近的所有二倍区间上接近 $r^{-15/8}$ 的比值，未要求严格齐次 |
 
 ## 极点尺度与双层压力
 
