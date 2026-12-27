@@ -1684,3 +1684,15 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X856 | [连续补孔的升降式](relative/refill.md)与[少数候选的条件投影](relative/gram.md) | X824、X855、[星形消孔](sampling/erase.md) | 未取得任意已读表下的逆界和例外概率 |
 | X857 | [四区管口](screening/pipe.md)、[私有补位](modulus/proxy.md)及[逐块路径的几何限制](screening/prism.md) | X824、X770 | 不论改读次序，总有一个候选项不能用完整实测环分隔。尚有密度与相消的可能 |
 | X858 | [局部能量乘子](pruning/capenergy.md)与[单磁腿的对数平移](weakform/logleg.md) | X822–823、X784 | 前者还留远区与常数项。后者只给带交换项的零式 |
+
+## 从分离磁矩到仪器及普通标量的整圈驻值
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X859 | [磁点的负阶数据距离](copy/magnet.md)下，[固定磁仪器](copy/readout.md)在 Lipschitz 半范数中可用普通分离磁矩线性逼近 | X828、X804、X805 | 磁空间无需等于物理空间。逼近作用于磁仪器 |
+| X860 | [相邻负阶比较](copy/gauge.md)及[磁窗低带定标](copy/calibrate.md)给高能逃逸的必要条件。[真实矩阵斜率](copy/motion.md)保留可能分裂的能簇 | X859、X797、X728 | 前者在磁谱稳定片。后者用共同磁维数及所列真实割线输入 |
+| X861 | [楔测试](cofinal/wedge.md)、[正欧氏时距](cofinal/euclid.md)及[实际分片的实时间延拓](cofinal/real.md)给各级标量响应。[条件槽精度](cofinal/margin.md)允许同时保留外部模估计 | X829、X805、X766 | 固定分隔几何，跨片边缘须另证 |
+| X862 | [共同时间平移](cofinal/time.md)允许有限测度跨零时距积分。[势的一次磁矩近似](cofinal/magnet.md)保留逐级下降权 | X859、X861、X805 | 后者需磁空间完整。仍须控制实际割线的条件信息费用 |
+| X863 | [局部台阶](selection/saw.md)、[两端截角](secant/flip.md)与[同心交替图](secant/tooth.md)使近圆响应为 $O(h^{1+1/128})$ | X831–832、X807、X746 | $d\ge3$ 的所列普通实标量，无穷远或实类空远端 |
+| X864 | **[短弧管首导](membrane/tangent.md)与[整圈驻值](secant/stationary.md)给普通实标量的整圈一阶响应消失** | X863、X832、X746 | 先取固定正时距或无穷远，短管为 $O_\epsilon(h^{3/2-\epsilon})$。未传至一般两场实际差商 |
+| X865 | [球柱低频](pairsector/geodesic.md)与[类空图交换子](pairsector/flux.md)给[局部时间荷的一次能量界](pairsector/weight.md) | X750、X793、X728 | 共形不动场的磁空间，取有限能带间配对 |
