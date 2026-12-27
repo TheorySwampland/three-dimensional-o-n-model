@@ -177,6 +177,9 @@
 | B129 | [折返费用](overlap/return.md)、[共同交换](../xy-cft/endpoint/groups.md)、B37 | [以另一根作时间标记](harmonic/returnmark.md)在三四分量把远行项中的磁增长换成二荷时间增长。首越结论只在局部增长够慢时使用 |
 | B130 | [双角](reconnect/cluster.md)、[分离词上界](twoplane/envelope.md) | [分组的正交符号](fock/hadamard.md)给全分量条件圆周桥出盒质量的高矩，带 $1+R^2 B_R$ 因子。增长倍率不足时仍有损失 |
 | B131 | [两窗实场](largefield/gauss.md)、[同号矩阵](summable/average.md) | [最近磁根](forecast/first.md)在全分量给同号亏损的跨窗上界。在[首根以内](forecast/allroot.md)还控制任意颜色的混合累积量 |
+| B132 | B130、[两团真二荷](fock/opposite.md)、B125 | [触壁根圈](fock/spread.md)、[角表高矩](fock/higher.md)、[完整大盒](fock/tower.md)与[新桥时间矩](fock/envelope.md)。三四分量在全部旧前缀上取得出盒费用的高矩，四分量可同时保留任意固定多枚互离真二荷 |
+| B133 | [普通桥首达](continuation/response/all.md)、[单点亏损](../../../phase-diagram/work/fieldpower/pole.md) | [三次矩](harmonic/frontmoment.md)和[保留当前窗亏损](harmonic/frontloss.md)给全分量普通桥在首越点的响应上界。三四分量在 W 下另有相对小量。[相对起点的面](harmonic/fixedheight.md)可逐张指定 |
+| B134 | B131、[反向场](axispair/angle.md) | [复场的行和](forecast/cone.md)与[两窗零点的幂界](forecast/pairlaw.md)。[逐档计数](forecast/binwise.md)进一步将两窗同号亏损的六次幂控制在两份单腿亏损乘积的单位内 |
 
 ## 桥、圈和磁链
 
@@ -400,6 +403,10 @@
 | C216 | C211、[格点报告](forecast/tile.md) | [逐格保留一根](forecast/site.md)、[球质量窗](forecast/thin.md)和[平移副本](forecast/pack.md)给全分量的单窗亏损上界。三四分量[逐点的四阶式](forecast/pinpoint.md)允许另三根都只付球质量，球指数需超过 $3\rho/2$ |
 | C217 | C213、[两枚反号插入](duplicate/predecessor.md) | [停下后的两份时间](frame/partial.md)在三四分量的有效尺度把常规时间和能再读到常规时间的终点相配。按前一枚时间抽停法，剩余奇异部分与完全没有常规时间的终点也满足同样的一阶式 |
 | C218 | C212、[反号比较](overlap/meeting.md) | [以弱端的横响应加权](overlap/weighted.md)控制带场条件角表在扣量前后的能量差。另开桥不占时的位置可在原表上测试 |
+| C219 | C218、[三阶三角](schur/triangle.md) | [一次切口的尾](overlap/taper.md)给弱桥在任意历史后识别两刀的充分条件，尚缺带场横响应的相对尾界 |
+| C220 | B132、[截断一访](fock/clamp.md) | [较早的入盒历史](fock/ancestor.md)保留单根弱端对内窗的普通磁读数，四分量还控制一访下偏差。须有足够大的完整倍率和两次筛选间有界的质量损失 |
+| C221 | C165、[正交配对亏损](forecast/pump.md) | [补偿后的两枚振荡腿](forecast/frequency.md)给四阶型的频率衰减，有部分不对称的补偿 |
+| C222 | C205、B118、[带编号分格](nullcone/wide.md)、[终点判别](arrival/order.md) | [可积纪录上的末图矩](frame/inside.md)与[弱桥全阶无序时间](frame/propagate.md)给三四分量避锥的平方根上界，容许任意小的幂损失。仍要有效尺度、未动半空间和 $\rho_0<3/2$ |
 
 ## 极点尺度与双层压力
 
