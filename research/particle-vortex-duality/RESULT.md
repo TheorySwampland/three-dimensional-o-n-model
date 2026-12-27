@@ -1440,6 +1440,7 @@
 | U97 | [两个有序模型的大荷与长波流对应](work/determinant/duality.md) | U96、L1、U80、U70、U39、G139、U81–U82、U69、U59、U32、U57、P16、I90、U19、XY 正边界态 | U96 的 XY 与 $\liminf_N A_{1,N}>0$ 的原齐次 GG，按各自真实单点振幅归一，$T_{\rm X}=T$、$T_{\rm G}=T\rho_\beta/\sigma_{\rm G}$，$\sigma_{\rm G}=e^2w_{t+}/(4\pi^2)$ 用右侧留数。有限互离点 $x_i/(LT_a)\to z_i$、$n_i/L^2\to b_i\ne0$，先大荷再送 $T$，GG 内层 $N,L$ 任意联动。两边速度 $L^3/T$ 的未归一好率均为 $(P_\rho+\lVert v-U\rVert_2^2/2)/\rho_\beta$，保留重叠窗及实倾斜，非中性用选相版。未识别有限间隔核 |
 | U98 | [弱收敛带号源的二次极限](work/determinant/source.md)及[互离团的交叉项](work/determinant/separate.md) | U80–U82、U59 | 固定有序余弦 XY 的变分费用，$A_T(v)=T^4 A(v/T^2)$。紧支集固定、总变差有界的实测度 $\nu_T$ 弱星趋于 $\nu$，无需中性。扣当次最优费用后，强缓增分布等紧变分极限为散度 $\nu$ 下的 $\lVert v-U_\nu\rVert_2^2/(2\rho_\beta)$。有限个互离紧支团若只逐团扣费，则再加团间 Coulomb 交叉项除以 $\rho_\beta$，允许团内任意集中 |
 | U99 | [任意带号源的有序流律和裸配分比](work/determinant/compare.md) | U97–U98、U81、U47、U80、G139、U64、U59、U88、U90、U43、U96、U70 | 沿 U97 的单位及极限次序，GG 只须 $w_{t+}>0$。两边实际中性格表总变差 $O(L^2)$、共同宏观紧支，荷除以 $L^2$ 逐次弱星趋于 $\nu$。自归一流律同有速度 $L^3/T$、散度 $\nu$ 下的好率 $\lVert v-U_\nu\rVert_2^2/(2\rho_\beta)$。另在 U88 的逐团复制及平衡计次下，裸配分对数组合除速度趋于负的团间 Coulomb 交叉能组合除以 $\rho_\beta$，无需单极平台 |
+| U100 | [时间片动能的折线逼近](work/dilution/particle.md)与[仅用可见质量的横向流](work/dilution/passage.md) | U94–U95、I82、I92、U74、I83 | 同 U95 两排端团，$M=\mu>0$，无需最优耦合唯一。先送格距再送 $L$，最后 $D\to\infty$，轴向按 $D$、横向按 $W=o(D)$，$\log^2(2+D)=o(W^2/D)$。扣线性距离项后，实际 XY 净流在速度 $L^3 W^2/D$ 的强缓增分布未归一好率为指定两端散度下的 $\frac{\mu}{2}\int\lvert du/d\rho\rvert^2d\rho$，$\rho\ge0,u\ll\rho$。保留实光滑紧支倾斜，不要求宽板等号 |
 
 ## 交接
 
