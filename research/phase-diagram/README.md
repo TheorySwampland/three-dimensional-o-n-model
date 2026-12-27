@@ -17,6 +17,8 @@
 
 **真实局部改键。** [全分量实改键](work/targetclock/coarse.md)在 $c/(t^3 D(t))$ 内保持各固定阶多点权，另有[复键窗口](work/targetclock/tube.md)。 [三个短表](work/targetclock/chart.md)和[逐键窗口](work/targetclock/reserve.md)在二至四分量给出边长 $t$ 的盒中各键独立改动 $c/(t^3 B(t))$ 后的多点界，允许改向。三、四分量的[两枚远端](work/targetclock/distant.md)从盒外任意远处读取，过点量仍有双边。
 
+**分离的一荷与二荷。** [二荷纪录上的整盒复窗](work/targetclock/plate.md)和[任意权的解耦](work/targetclock/independent.md)在 $3/2<\rho<2$ 保留二荷本身的尺度。对自由盒中心，[电流的三点平方和](work/centerstep/solenoid.md)给出与两根分离磁腿的必要解耦。
+
 **两个瓶颈。** XY 阈值分离迫使[所有活动键出现同一超对数斜率](work/thresholdshell/optimizer.md)。自由盒定心失败迫使[几乎各尺度的无质量电流谱](work/centerstep/current.md)和[面元环流的相对消失](work/centerstep/vortex.md)。两种必要条件尚未排除。
 
 **双向检验。** [一层实自旋](work/thresholdshell/layer.md)在给定有限体积增压下逐点区分无磁化发散温度。[同一张有限温度表](work/thresholdshell/equivalence.md)只取一个增压，主命题成立时上极限至多零，失败时某个区间的下极限至少 $7/142$。尚缺反向的实际数值上界。
