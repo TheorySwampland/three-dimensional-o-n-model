@@ -1001,6 +1001,7 @@
 | G276 | [比较有界实时间相位足以给出精确三次上界](work/failure/phase.md) | G268、G259、P41、I37、G245、I7 | 固定 GG 质量且真空磁通窗二点受控。面积能带上的偶相位格网平均检验给统一静态上界，正弦交错平均同 XY 的比较判定精确三次上界。未由真空强收敛推出这两项 |
 | G277 | [越过正质量停止高度后的有效密度](work/convex/hotstop.md)、[热质量和三向磁密度同时增大时的终点积分](work/convex/hotatom.md)、[同时大正质量和大磁密度的恒场行列式](work/convex/hotfield.md) | G40、G108–G109、D22–D23、G51、G45、D12–D13、G57、G37、G34、G90、U26–U27、U12、G44、G50、L72 | 原 GG，正热质量和三向磁密度可同时增大。经两高度估计、终点积分和格回路行列式得到含质量的恒场布朗闭桥积分，保留同一反项与周期 |
 | G278 | [原 GG 的恒场自由能在全部大正质量比值下的首项](work/convex/landau.md) | G277、G110、D97、U14、G262、G57、G136 | 原 GG 先热力学再去格距。$t\ge0$、$t+\lvert B\rvert\to\infty$、$B\ne0$，扣 Maxwell 项的 $A$ 渐近于 $D_t(B)$，适用任意相对速度并给所有支撑斜率。对应的恒源余项渐近于 $D_t(c_e^2 H)$ |
+| G279 | [逐点复时间给出任意三维运输势的配分上界](work/gauge/geodesic.md) | R72、P35、L98、G122、L96 | 连续 GG 单侧，整数荷有界且正间距，三维最短欧氏配对长 $\mathcal L$。面积增长、直径 $O(L)$ 和总绝对荷 $k=o(L^2)$ 时 $\log S\le-h_*\mathcal L+o(kL)$。未给同等一般性的反向界 |
 
 ## D 反项与连续极限
 
@@ -1503,6 +1504,8 @@
 | U105 | [相对费用的二次响应](work/localcost/response.md)及[真实磁流的二重中偏差](work/localcost/moderate.md) | U60、U58、U64、U76 | 任意紧支中性实测度、固定 Schwartz 实偏置 $F_0$，令 $W=3c_*\lvert Z_0\rvert(\mathbf1+\widehat Z_0\otimes\widehat Z_0)$，零点取零。临界相对压强有加权投影的二次响应。U64 两侧及 U76 的倾斜真流，先按原实验取限再送 $\delta\downarrow0$，$(Y-v_0)/\delta$ 在速度 $s\delta^2$ 有好率 $\frac12\int w\cdot W^{-1}w$，要求无散且在零权集消失。未作任意同步取限 |
 | U106 | [移动单位点的稀释轴向律](work/step/axis.md) | G148、U84、U93 | 固定连续 GG 单侧，任意轴向，$n,D/\sqrt n\to\infty$。固定网距的长度 $D$ 柱，横向半宽 $D$ 或 $c\sqrt n$，取 $\lfloor\lambda n\rfloor$ 对或不超过此数的互异单位端点。轴向配对经验除以 $n$ 后在速度 $nD$ 有好率 $h_*W_1(\mu^+,\mu^-)$，只读两边际。宽柱只给轴投影律 |
 | U107 | [任意长方柱的确定场](work/step/channel.md)与[柱内整数单极下界](work/step/strip.md) | U49、G76、U8、U45、U3、U6、G24、U44、U48、U5、U47、U93、L93、U84、U10、U17、U20、U9、G30、U15、G120、U46、G132、R72 | 齐次 GG，$t_N\to t$、$N,n,D/\sqrt n\to\infty$ 任意联动，格轴长 $O(D)$、横径 $O(\sqrt n)$ 的柱内中性表总变差 $O(n)$。整表定标有 $\liminf(\log\Xi^\#+h_*\int\lvert Q(u)\rvert\,du)/(nD)\ge0$，无间距条件。非对角绝对能 $o(nD)$ 可改逐点定标。再加有界荷、正间距和逐层半宽收敛即得等式到 $o(nD)$，先连续则可取任意方向且无需半宽收敛 |
+| U108 | [任意固定荷的宽方柱与二维碰撞集合](work/dilution/boson.md) | I82、M84、M13、M55、M54、U94–U95、M1、XY 自由横向平铺 | 标准柱界，$Rm_{\rm ax}\to\mu>0$，固定整数 $q\ge1$，同一格距列上先取可数横宽表的共同极限，$\limsup_{K\to\infty}K^2(E_q(K)-q\mu)\le q\pi^2/\mu$。另给可见磁流条件时相同上界用于可见质量，不假定可见质量等于 $\mu$ |
+| U109 | [比扩张端部更宽的两相流](work/dilution/joint.md) | U95、U100、U72、U86、G131、U39、U21、U62、U74、U94 | 正平台 GG 的两排端团，先取格距和大荷极限，后 $D,W$ 放大。$U_c(W)=o(W^2/D)$ 时扣线性项的真流有动能好率。$h=\mu=M>0$ 且满足 U100 的 XY 条件时，全部 $\sqrt D\log D\ll W\ll D$ 的共同未归一费用等价于 $U_c(R)=O(\log^2 R)$ |
 
 ## 交接
 
