@@ -2086,3 +2086,11 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1063 | [局部伸缩的交换式](equator/dilation.md)、[正场的二次配对](equator/pair.md)和[球面真空系数](equator/coefficient.md)给待接入的正系数 $\pi^4/3$ | X1037、X1052、[正场壳](screening/wall.md) | 双迹配对的原格识别仍为条件，未证明真实速度平方在整条半轴上可积 |
 | X1064 | [前几档的积分与传递次序](closure/order.md)给出筛选真角稀有质量的两种条件 | X1033、[逐边得分](density/score.md)、[单片能量积分](density/integral.md) | 尚未得到活动时间控制 |
 | X1065 | [正源下的移动真孔](closure/walk.md)和[两枚错开的锥形半壳](closure/gate.md)给出非磁荷质量在参数对角处的任意预定幂零点 | X1033、[细缝场的环](clock/slender.md)、[横色开簇](smoothing/mass.md) | 各幂需各自选定锥角。异参数时仍有正下界，归一与余面律依赖参数对 |
+
+## 更高物理层的实际表和速度读取
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1066 | [完整物理有限带](extended/band.md)和[准确对偶行](extended/dual.md)给[无散平移的两端指数尾](extended/exact.md) | X1049–1050、[完整首层](screening/low.md) | 任意预定的有限能量上端，代价可依赖上端。无高度假定 |
+| X1067 | [连续换基的点表](extended/moving.md)和[应力定标](extended/stress.md)给[非磁距离的横向控制](extended/transverse.md)。两、三点读数可在两端误差内直接给原格速度 | X1066、[物理守恒初级](oddgain/physical.md) | 至中性表的距离控制非磁速度。尚未取得所有表统一的一次速度因子 |
+| X1068 | [梯度消元恢复真格标量](equator/primitive.md)，[有号两端的真实正场分离](equator/double.md) | X1049、X1052、[旋度估计](extended/curl.md)、[物理径向展开](pairball/radial.md) | 无非磁谱条件，正源局部先去盒。未完成双迹转移 |
