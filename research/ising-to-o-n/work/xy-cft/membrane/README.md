@@ -43,3 +43,6 @@
 | M37 | [真图和有限白板](graph.md)。任意一致 Lipschitz 图下全部真磁记录的预测平方，由宽 $w$、半径 $R$ 的白板逼近至 $O(R^{-1/10}+w^\rho)$ | [预读真角远端](../fixed/relay.md)、[穿带图形](../aperture/germ.md)、M1。$w$ 和自然单位为预定负幂 |
 | M38 | [线性增长光滑图](shape.md)的预测平方有两侧导数，线性依赖位移 | M37、[有限阶的共形坐标](../pruning/jet.md)、[薄板高阶微分](../pruning/order.md)。逐半径保留曲率 $O((1+|x|)^{-1})$ |
 | M39 | [折面预测的一阶导数](hinge.md)是能量密度的一侧一次矩，允许任意全局 Lipschitz 法向位移 | M38、[紧支图](../pruning/shape.md)、[二次速度正性](../pruning/positive.md)、[能量三矩](../pruning/density.md)。未认定折面导数为旋转生成元的正谱部 |
+| M40 | [真图与外表的信息差](information.md)。四张光滑图下侧同一张正距白表的互信息混合差为 $O_\epsilon(t^{2-\epsilon})$，允许间距按足够小正幂缩小 | M37–38、[条件信息的远端](../guard/translate.md)。先固定 $t$ 再送格距，外表在取图导数时固定 |
+| M41 | [互离水平薄层](seam.md)。两块高 $t$ 的上移新增域在给定下侧后的原格条件信息为 $O_\epsilon(t^{2-\epsilon})$，两份真实预测增量的交叉为 $O_\epsilon(t^{3/2-\epsilon})$ | M40、[薄带长走](../mask/hole.md)、[两根的贴边比较](../separated/raw-touch.md)、M39。两块支撑有固定正距 |
+| M42 | [相交图与转角](angle.md)。两图预测平方差的一次项由两速度之差的绝对值积分给出，绕直线的真欧氏角频率有精确的 $L^{-1}$ 尾系数 | M39–41、[正能量三矩](../pruning/density.md)。未把角频率与反射空间的旋转生成元相同化 |

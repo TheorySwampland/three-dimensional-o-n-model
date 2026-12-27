@@ -1326,10 +1326,26 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 |---|---|---|---|
 | X624 | **[用轴上的迹测试](pairsector/flat.md)得 $E=F$**。整条轨道上 $\alpha=z$ 当且仅当场本身共形不动。用三次权 Möbius 窗和无漂移核，将 $e^{6s}\|\theta(g_s\otimes\delta_0)\Omega\|^2$ 定为常数，再由轨道中的共形聚点定为零 | X599–601、X607–610、[无漂移正核](recurrent/convex.md) | 无 W。使用射线等式与全部半径的圆盘四角。仅一列半径取等尚不够 |
 | X625 | [双向 Abel 反演](fixed/inverse.md)给 $q(T)=bT^2+dT+e$，盘读数为 $-q'(T)-2q(T)/a$。[整锥分离](armmotion/future.md)、[两锥模酉互逆](fixed/opposite.md)及[局部图解析延拓](fixed/scale.md)给整个物理网由未来锥模群实现的伸缩 | X611、X591、X535 | 整轨平静。作用于全部物理开区，磁外网亦然 |
-| X626 | [原格平面开孔](twoleg/raw.md)对 $1\le h\le R$ 给补远端总变差二阶范数 $O_\epsilon((h/R)^{1-\epsilon})$。[量子收缩的有界三维代表](surplus/proxy.md)保留该幂。[真面伸缩速度](armmotion/velocity.md)有小盘量子实现 | X364–368、X411、X625 | 前两项无 W、无需平静。最后一项用整锥生成元 |
+| X626 | [原格平面开孔](twoleg/raw.md)对 $1\le h\le R$ 给补远端总变差二阶范数 $O((h/R)^{1+\epsilon_*})$。[量子收缩的有界三维代表](surplus/proxy.md)保留该幂。[真面伸缩速度](armmotion/velocity.md)有小盘量子实现 | X364–368、X411、X625 | 前两项无 W、无需平静。最后一项用整锥生成元 |
 | X627 | [双切向镜奇](oddgain/axial.md)给原格及热夹版本。[各不动场的真通量](oddgain/fixed.md)满足 $C_T=9\Delta^2/(64\pi^2B)$、$C_J=1/(16\pi^2 B_J)$，四个正数连续且共同离零 | X573、X575–577、X599–602、X610 | 严格双镜幂的全格距版本按 W 使用。逐不动场定标无需 W，磁二点单分量系数取一 |
 | X628 | [全磁词中的整数自旋守恒初级](oddgain/conserved.md)仅余一份真角流和一份应力。[维三不变标量的同能角矩](oddgain/angular.md)中，零次与共形代数对易，二次投到应力给非退化配对 | X627、[两磁点可见部分](surface/spin.md)、[径向作用](stress/radial.md) | 逐共形不动场。未排除维三不变标量本身 |
 | X629 | [两个实际矩阵态的中点公式](cofinal/midpoint.md)以中点处熵的一阶式近似差值，余项至多绝对常数乘 Bures 距离平方，适用于同一联合态的条件信息 | 有限维正算子与谱积分，应用于 X590、X612 | 与最小本征值和矩阵阶数无关。未取得不同不动场的共同二次小量 |
 | X630 | [有序的同次访问](secant/visit.md)将不唯一化为一份共形不动场 Cantor 集，任意小片上都能在同一次晚期访问中依次逼近指定的有限有序样本，可由直臂或一位控制的曲线标记 | X612–613、X420、X609 | 一次只须排除某个有限词。未排除这种访问 |
 | X631 | [形式单点条件相消](relative/formal.md)使一份驻定根方程推出形式 DLR、平移不变和正向相容。[按幂零阶分配矩](relative/graded.md)使一阶局部方向只需二阶矩及多项式层尾 | X614、X413 | 没有给出实际根方程或共同的解析半径 |
 | X632 | [共同有限纯态的有号回路](cofinal/loop.md)把两场的 $2m$ 差写成有限分槽的中点一阶项、Bures 距离平方余项及 $O(h^\sigma)$。[原格有界量子奇算子的单磁主项](surplus/leg.md)在真外壳上有相对正幂的小量 | X629、X612。单磁主项用 X626 及[首荷预测](aperture/principal.md) | 前者仍缺跨场校准和一阶项消去。后者无需 W，可保留某个严格高于一的矩 |
+
+## 逐格步薄盒、真图形变与实际报告
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X633 | [真角盖的重叠](twoleg/match.md)、[一阶费用](twoleg/cover.md)及[两向薄盒](twoleg/sliver.md)给[消偶矩](mask/packet.md)后的单腿时间组合正幂，因而[恢复法向积分](mask/integral.md)可去掉 X578 的额外维数门槛 | X603、X578、X579、X353 | W。某 $p>1$ 的强收敛，尚未识别切向局域性 |
+| X634 | [逐格步薄盒](twoleg/lattice.md)给无 W 的两向投影、条件协方差和行和。[真层低能态在小片的约化](twoleg/positive.md)给迹距 $O(\sqrt{1+B}(r/R)^\delta)$，允许复向量 | X626、X411、X364–368、[板核](charge/harmonic.md) | 能量形式 $\langle 1-T\rangle\le B/R$。未从小片量子态的距离得到整面波函数的逼近 |
+| X635 | [真图与外表的信息](membrane/information.md)及[互离薄层](membrane/seam.md)给下侧固定后两次新增的条件信息 $O_\epsilon(t^{2-\epsilon})$。[相交图](membrane/angle.md)给真实转角频率尾的一次系数 | X604–605 | 此版本用 W，角频率读自欧氏记录 |
+| X636 | [光滑板](pruning/board.md)与[两网的图形导数](pruning/tilt.md)给[任意聚点的真图预测变分](pruning/first.md)，局部法向密度光滑，余项 $O_\epsilon(t^{2-\epsilon})$。[半空间后的远端增益](pruning/cover.md)为 $O(L^{-2}\log^M L)$ | X515、X413、X489、[侧框](mask/buffer.md) | 无 W。预测变分取紧支光滑速度，远端增益为平方 |
+| X637 | [两端共同律的竖移](membrane/vertical.md)有总变差解析带，[下域对真外记录的互信息](membrane/external.md)有一阶图形变分，固定隙余项 $O_\epsilon(t^{2-\epsilon})$ | X636、X412–413、X619 | 无 W。可对上盒作任意私有处理，记录与基准平面留正距 |
+| X638 | [圆球中心积分](multiplication/angular.md)及[两极的分解](multiplication/pole.md)给一只尺度上的标量势。[局部速度](multiplication/local-velocity.md)、[小失真形变](multiplication/warp.md)及[小的加法和乘法](multiplication/source.md)有相应一阶局部控制 | X586、[全尺度积分](isolation/period.md) | 逐共形聚点，按各页的消去与支撑条件。未直接得到驻定互易 |
+| X639 | [两张薄板间的分隔](sampling/slab.md)给[镜像薄板上的交错三形式](sampling/plate.md)。另可[逐胞剪切](rayleigh/shear.md)、[限制线性尾](rayleigh/tail.md)及[删掉固定比例方向](rayleigh/projection.md) | X585、X521、X454、X569 | 保留假设 W 且不共形的独立归约。X610 已用另一方法排除此前件 |
+| X640 | [局部通道的更换](rayleigh/channel.md)可取[符号乘积加高斯](rayleigh/sign.md)，隐藏信号的有限阶独立数目可预定 | X639 | 同样保留反设下的比较，三形式外微分估计由局部换表得到 |
+| X641 | [真实访问的跨层乘积](sampling/visit.md)在同一真实重块链上给局部小概率权 $E\prod h_j\le b^{-s\#J}$，任意 $s<4\gamma$。可在原点再加任意非负权 | X614、X622、[自由盒](entropy/iterate.md)、[内孔](risk/affinity.md) | 需文中局部逼近尾及预定权。加权版通常付起点自由盒的期望 |
+| X642 | [稀薄方向的解析交叉差](rayleigh/letter.md)和[一般局部插入](rayleigh/insert.md)给共同空间指数。[后验中心化](rayleigh/center.md)将有界有限程方向 $k$ 阶成本压到 $C^{k+1}(k!)^3$ | X614、[局部揭露](sampling/probe.md) | 仅前项的受限方向有共同解析半径。一般方向的阶数损失未消去 |
+| X643 | [平面能量的零、一次矩](pruning/mass.md)给总量 $H$ 和旋转生成元 $L_i$，正密度在半径 $L$ 以远的质量为 $O_\epsilon(L^{-3/2+\epsilon})$ | X636 | 任一磁聚点。未从此尾界取得二阶矩 |
