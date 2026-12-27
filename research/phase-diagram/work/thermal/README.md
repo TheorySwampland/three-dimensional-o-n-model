@@ -4,6 +4,8 @@
 
 [一份能量带任意外部动量](../thresholdshell/carrier.md)给出[单条近邻键的局部能量](../thresholdshell/directional.md)在慢变场下的各阶系数。若两枚横向自旋与这条边相隔宏观距离，[三点公式](../thresholdshell/elbow.md)可按位置直接读出两种温度响应。
 
+[零场纵向交矩](../thresholdshell/cusp.md)的首项把三向能量的远点相关化为刚度温导。[有序桥的全格绝对和](../thresholdshell/absolute.md)允许保留任意选出的部分键。
+
 ## 实际增键
 
 对 $N=3,4,6$，有两种方法把磁腿放在热列的正交补上。
