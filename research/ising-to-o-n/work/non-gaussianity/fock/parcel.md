@@ -47,7 +47,7 @@ $$
     \qquad
      \alpha\int_U p_{\theta w}\,\mu_i^\lambda\le P_i .              \tag{3}
 $$
-第一式见[首次观测](sweep.md#用首次观测的质量)。第二式用[首达后预解式 (2)](../nullcone/entrance.md#全部占用矩)，以 $\theta w$ 作终窗，保留乘 $e^{-\lambda L(U)}$ 后的非负性。实际减掉的量正是 $\alpha\lambda M_{A_i}(\mathbf1_U G_{\lambda\mathbf1_U}\theta w)$，将限制预解式移到另一侧即得所示积分。可先对连续非负筛选和光滑势使用，再由限制算子有界、正预解式及支配收敛逼近；筛选可在 $L^2(P)$ 中逼近，由 (1) 在固定 $U$ 上取限。
+第一式见[首次观测](sweep.md#用首次观测的质量)。第二式用[首达后预解式 (2)](../nullcone/entrance.md#全部占用矩)，以 $\theta w$ 作终窗，保留乘 $e^{-\lambda L(U)}$ 后的非负性。实际减掉的量正是 $\alpha\lambda M_{A_i}(\mathbf1_U G_{\lambda\mathbf1_U}\theta w)$，将限制预解式移到另一侧即得所示积分。可先对连续非负筛选和光滑势使用，再由限制算子有界、正预解式及支配收敛逼近。筛选可在 $L^2(P)$ 中逼近，由 (1) 在固定 $U$ 上取限。
 
 $p_{\theta w}$ 在 $[0,T]\times\overline{K'}$ 上有正下界。故由谱定理，
 $$
