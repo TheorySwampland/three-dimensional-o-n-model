@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+五分量起，四轴重采只须给定[互补圈的普通访问数](work/manyaxis/counts.md)便仍有反向格条件。这让[不带停留时间的单圈方差检验](work/manyaxis/discrete.md)和自由盒的访问数问题使用同一类记录。
+
 自由柱中的无色表还可只留[删留后的整数访问数](work/centerlift/erase.md)。对实际输入，依次自选点位时的[相对熵费用](work/centerlift/repair.md)至多为常数乘平均读取点数。因此若定心失败，保留正比例判别熵至少需平均读取 $L\log L$ 阶的位置。
 
 H434–H438 的[任意扣量表](work/relink/chess.md)有严格棋盘界。对单路的[真实终时得分](work/relink/arrival.md)，三分量在零磁化集附近的原点访问项严格有利，未访问项还须比较。另有[同点的精确平方和](work/relink/self.md)，将退序的必要发散压到非对角项。
