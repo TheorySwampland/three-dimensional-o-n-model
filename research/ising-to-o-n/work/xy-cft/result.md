@@ -2015,3 +2015,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1032 | [有限控制路径](analytic/flow.md)和[真实端差的平均引理](analytic/average.md)给[全段不动的实际访问](analytic/visit.md)的解析恢复及秩一的全部阶必要条件 | X1031、X993、X990 | 任意秩要有界变差。秩一只要求段的极限全在不动集。一阶即自三点零 |
 | X1033 | [补缝的两孔配对](closure/seam.md)将锥场中的横向幂传至真实量子切口。[正场后的外部筛选](closure/effect.md)允许任意外测。[错位壁的可分反例](closure/block.md) | X1001–1002 | 沿缝可加硬钉，但尚无分隔面全覆盖。相位矩阵正性不推出单荷核正性 |
 | X1034 | [大圆加长](equator/shoulder.md)和[两次实源推进](equator/boost.md)给相对宽度平方乘对数的两端条件信息 | X1020、X996、[两次反向推进](pairsector/boost.md) | 整半球为参考。仍需合并全部位移并控制小角集中 |
+
+## 角势等于三球面强场常数项的相反数
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1035 | [整网 Haar 平均](equator/cell.md)、[逐胞读数](equator/mark.md)和[尖端分档](equator/fine.md)给二次接触处的截短代价 | X1020、X1034、[真实制备](selection/prepare.md)、[完整条件对偶](cofinal/exact.md) | 强度固定后先送格胞宽度趋零 |
+| X1036 | [双弧的整外部](equator/biarc.md)、[左侧内带](equator/interior.md)给[端弧的速度加权和](equator/pressure.md) $O(m^{-1/1000})$ | X1034–1035、[两端开缝](selection/opening.md) | $m=T^{1/(3-\Delta)}$。半径与纬度联合平均，框宽取端点距离的 $24/25$ 次幂 |
+| X1037 | **[任一伸缩不动磁聚点满足 $m(P)=-\mathcal F(P)$](equator/loop.md)**。由此角势在绝对连续的可积维三变分路径上不变 | X1036、X1000、X945、X979 | 在完整物理网中保留量子条件信息，先格胞、再开角、最后强场。未断言所有不动场的角势相同 |
+| X1038 | [固定厚壳的单次交接](interior/capguard.md)及[径向十站折回](sixshell/fold.md)给[漂移的两种局部检验](sixshell/README.md) | X1014–1015、[有孔四配对](comparison/star.md) | 不同半径的壳不能逐项任取停止位置。未证统一保护的五链或指定内齿的延拓 |

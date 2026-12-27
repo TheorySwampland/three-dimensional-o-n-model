@@ -1,0 +1,9 @@
+# 有孔四配对的局部检验
+
+三维临界自由 XY，固定一枚伸缩不动磁聚点。以下均是条件推导，待复核。使用[真实前史](../rayleigh/switch.md)的多项式矩、完整报告带及四角估计来检验[仿射切向](../modulus/driftindex.md)中线性漂移的三层系数。这里不从原格磁矩收敛推出这些切向条件。
+
+| 编号 | 结果 | 上游及限制 |
+|---|---|---|
+| Z1 | [三个内点与一个外点](../interior/capguard.md#把四余链移到指定方向)给几何直径相对指定点的下界。中段少孔时，可[投到一份共同前缀](../interior/capguard.md#只换到一份共同的前缀)，丢去任意多内孔不影响外面的分隔 | [四配对](../comparison/star.md)、[单截面](../relative/singlecut.md)、[任意形状切口](../relative/bandcut.md) |
+| Z2 | [共同厚壳的单次交接](../interior/capguard.md#中段的换表)只须在一只指定小壳上给满表四循环的一份受保护五链。可取五份或六份同域副本 | Z1、[同格多份的分隔](../interior/switch.md)、[星形提升](../sampling/star.md)。[不同半径六壳](../relative/start.md)只保证每项各有一只固定壳，不能直接断言这些壳位于同一处 |
+| Z3 | [十站在指定半径折回](fold.md)使全部换序项的指定段投影严格为零。只剩一份五对内齿的有号质量，允许另选一对外齿上的延拓来控制它 | [Wf77](../weakform/interlace.md)、[分站中心](../interior/pair.md)、[多道空环](../modulus/harmonic.md)、[单段修补](../interior/splice.md)、[有号局部投影](../relative/signed.md)、[指定截面](../relative/singlecut.md)。尚缺式 (1) |
