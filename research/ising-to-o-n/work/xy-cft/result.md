@@ -1625,3 +1625,16 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X822 | [消矩表](relative/difference.md)及[读出变分](relative/readout.md)给所有阶恒等式。[两场过渡区](weakform/transition.md)、[大支撑层](weakform/mismatch.md)及[单磁腿积分](weakform/leg.md)给不同的漂移检验 | X784、X756、X738 | 局部混合场层矩有足够多项式权可消去漂移。未证该权 |
 | X823 | [一次传感器微分](rayleigh/commute.md)及[双球](modulus/balls.md)化到[固定平面](modulus/flatten.md)。[单侧边沿](rayleigh/flux.md)和[两种展开之差](rayleigh/balance.md)恢复同一个维三投影 | X784、X756、X738 | 该次交换给恒等式，未给新的零关系 |
 | X824 | [有孔整块的四循环](comparison/star.md)以任意小于盒宽的块代表计算维三漂移，余微分只付无孔环宽的指数尾 | X770、X738、X670、[星形链](sampling/star.md) | 仍需填充的范数和末端空缺控制 |
+
+## 单盘标量响应、谱界与相邻比值
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X825 | [同一正场相邻轴点的比值](hitting/minimal.md)只看有限小段是否重现。W 等价于这条序列的平移聚点只含一个极小集 | X813、X710、X610 | 施场用零场二点。未从原格证明唯一极小集 |
+| X826 | [半和差上的外积](surplus/wedge.md)与[相反剂量](surplus/double.md)给每个整数荷 $k\ge1$ 的严格谱界 $2(L_k+M_k)>L_{2k}+d_\varepsilon$ | X793、X659、X627、[半和差](report/wire.md) | 不动场的磁层，$L_k,M_k$ 是前两能量，按重数计 |
+| X827 | [单只小盒](fixed/test.md)检验额外荷的真空振幅是否有全面等式 | X799–800、X796 | 仅以三为底能，待证反向 |
+| X828 | [两场的交织差](copy/compare.md)控制有界局部仪器的 Bures 距离，[有限带误差](copy/seminorm.md)在差商中也有任意幂 | X804、X805 | 需负阶弱型上界和保真空的收缩，尚无全局相对坐标 |
+| X829 | [公平标号信息](cofinal/binary.md)的[二值读数加强](cofinal/inertia.md)给条件互信息差 $O(\sqrt{t\lambda}+t\gamma)$。[短臂判据](cofinal/growth.md)及[条件槽统一化](cofinal/uniform.md) | X805、X746、X790 | 须有相对序控制和新增标号信息上界 |
+| X830 | [盘模半周期与标量轴](secant/axis.md) | X806、X750 | 同心环响应以 $O_\epsilon(h^{1/2-\epsilon})$ 接到无穷远标量投影，常数项未自动消去 |
+| X831 | [双曲面圆盘](selection/hyperbola.md)及[分层窄环](selection/zero.md)给**单盘无穷远标量响应为零** | X807、X789、X808 | $d>2$ 的标量初级，要求时间反射实与盘模共轭固定 |
+| X832 | [局部共同解析](membrane/chart.md)、[圆盘公式](membrane/analytic.md)和[反演延伸](selection/centre.md)给**单盘标量响应在所有正时距消失** | X831、X789、X766 | 加楔模共轭实条件。覆盖能量三的磁实单态，尚未消去短管及跨场差商 |

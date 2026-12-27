@@ -52,5 +52,7 @@
 | S46 | [多个局部对称的联合信息](twirl.md)。孔盘半径比 $s_i$，独立选各孔群元的 Holevo 信息至多 $C\sum_i s_i^{4\Delta_2}$。联合态变化至多此量开根。单孔任意效果有相对比较和任意幂加性尾 | 伸缩不动场。[带权矩阵](../membrane/quarter.md)、[远端低能表](../cofinal/filter.md)、[非磁荷隙](../pairball/charge.md)、[径向热迹](../copy/purity.md)。保留共同正距 |
 | S47 | [小盘的测量和制备](prepare.md)。半径比 $s_i$ 的多盘与远端的联合态离全可分态至多 $C_P\sum_i s_i^P$，$P$ 任取。预定多只非平凡荷槽可乘开各自衰减 | S46、[低带右逆](../copy/frame.md)。伸缩不动场，各扩大盘互离。制备态不要求磁性 |
 | S48 | [低能测量的平方费用](soft.md)。任意耦合读数的截带误差按各槽信号强度的平方和开根计。局部互离网加固定外环时，只读随机保留的扩大盘的有限磁测量号即可恢复角分割 | S46–47、[一窗加外环](../clock/fence.md)、[稀网](../operator/cantor.md)。伸缩不动场，尚有外环 |
+| S49 | [同号外积的二荷与单态比较](wedge.md)。第一荷第二能量 $2(\Delta+M_1)>\Delta_2+d_\varepsilon$ | [半和差 Gram](../report/wire.md)、[同步重叠](../oddgain/neutral.md)、[两次通量](../oddgain/fixed.md)、[首单态](../oddgain/simple.md)、[全部偶层](../operator/mirror.md)。伸缩不动场 |
+| S50 | [每个整数荷的严格外积界](double.md)。全部 $k\ge1$ 有 $2(L_k+M_k)> L_{2k}+d_\varepsilon$ | S49、[各荷严格凸](../surface/curvature.md)、[正腿位置导数](../oddgain/strict.md)。同一纯磁径向空间 |
 
 S1 至 S10 的推导没有使用标准柱曲率或固定剂量正场检验。S11 与 S12 使用了这两项由 W 推出的结论。S2 不直接涉及横向二阶矩长度，也没有把有限场上界传到全正边界。S5、S6 中的磁化指数用 $2\Delta$ 表示，避免与本页的正场参数 $q$ 混用。
