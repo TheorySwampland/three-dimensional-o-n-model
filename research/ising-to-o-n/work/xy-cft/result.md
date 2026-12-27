@@ -1381,3 +1381,18 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X663 | [轨道导数的平方上盖](pulse/response.md)用迹二点的指数卷积。[归一迹的可见极限](pulse/direction.md)在共形场附近落到能量三层，固定时间的磁矩差商是 $t\mathcal V_z$ | X599–601、X624、X627、X514 | 条件为折扣包络及足够小指数。[伸缩与特殊共形同测](pulse/moment.md)可检出可见标记。未保证 $z$ 非零或单用 $\mathcal V_z$ 无核 |
 | X664 | [实际得分的四次式](aperture/score.md)、[短表换律](aperture/transport.md)与[转动二阶式](aperture/casimir.md)给[相对的球面预测](aperture/relative.md)。由[网距交界](aperture/belt.md)及[变网距表](aperture/ring.md)得**[原格磁点差商的维三响应](aperture/response.md)** | X514–515、X413、X627、[参照扣除](isolation/insertion.md) | 趋于共形不动场的原格列，使用含局部增删读数的增强步长。步长的反向可见性未证 |
 | X665 | [楔推进能量](aperture/boost.md)、[双锥单点模核](aperture/diamond.md)与[真格单点圆盘](aperture/site.md)给独立检验。[零向旋转轨道](copy/orbit.md)及[小谱带算子](copy/aperture.md)可[制备低质量磁束](copy/ray.md) | X544、X549、X587、X526 | 按 W 的模谱分析使用。X610 的共形推导不以这些条件为前提 |
+
+## 从真实割线到整格势与驻定互易
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X666 | [弱表白化](interior/weak.md)及[细孔预留](interior/mask.md)给[相邻两档逐块补读](interior/ladder.md)，混合图形任取仍有真实平均的指数分隔。[错位](interior/offset.md)可取任意深度多份严格不交读位 | X411、X614、[原格奇量](aperture/kernel.md) | 在给定不动场附近固定一次通道。错位先定稀疏比例再取块大小 |
+| X667 | [同一重编码](guard/recode.md)在[逐值本地参照](guard/menu.md)中保留有限邻域补读。另有[稀疏抽样](rayleigh/draw.md)、[直接求积](multiplication/sparse.md)及[私有掩膜的整树改写](multiplication/mask.md) | X614、X411、X418、X515 | 换小数目树的高矩控制不保证改写正密度的所有树。各类通道的附加性质须分别满足 |
+| X668 | [真稀疏表的密度矩](rayleigh/sparse.md)接[已给标记的后验探测](rayleigh/root.md)。[罕见自由盒的辅助反例](rayleigh/obstruction.md)显示平均分隔和弱重块一般不足以给解析半径 | X614、X642、[多孔真外部](transmission/finite.md) | 预测使用足够弱的标记、充分大间距并付位置表费用。反例不属 XY |
+| X669 | [模中线配对](armmotion/midpoint.md)在[高斯格胞报告](armmotion/record.md)给固定阶相对一阶式。[全外表平均后验](armmotion/posterior.md)有接近二次的余项，[实际正配对](armmotion/pairing.md)下标记在同一根商取值 | X614、X650、[实际距离](relative/metric.md) | 盒权付多项式。只由此得到实部一步的驻定响应 |
+| X670 | [根方向的实际传递](modulus/score.md)用同一基准律。[祖先层四配置](armmotion/rectangle.md)给分离改字的指数混差和根差的指数局部性。[历史分层](interior/history.md)将完整盒折扣峰半径限到对数级 | X614、X646、X666 | 归一得分有多项式盒权的某个高于一次的矩，并按四配置所列深度控制祖先。传递到整格势另要提升 |
+| X671 | **[补读的一步得分差](comparison/step.md)** 等于单份指数局部势的粗周期梯度加后一步根条件比的回拉。两份读位不交的回拉之差有局部势 | X666、X670 | 每个余类用同一势。未分别提升两张传回表，也未排除实际割线逃向大盒 |
+| X672 | [单个弱矩的实谱](modulus/moment.md)给所有双向缓增割线恒定且只余维三方向。[实际加权压缩](sampling/predict.md)、[固定场任意权](sampling/radial.md)及[同一空间的势谱](sampling/potential.md)给范数版本 | X641、X647、X670、[高带](multiplication/weak.md) | 割线须有 $3+\eta$ 次层权可和的势及缓增的统一常数。临界三次权对单份给定势有趋零余项 |
+| X673 | [驻定弧的体积和](relative/variation.md)、[核的直和](multiplication/quotient.md)及[局部插入的两尺度估计](weakform/insertion.md)给**[各阶两点互易与混合共形律](weakform/reciprocity.md)** | X631、X647–651 | 给定有限阶驻定势弧。以低一阶的自伴性选代表，不要求真实维三方向全可见 |
+| X674 | [固定盒 Taylor 系数的传递](multiplication/taylor.md)与[逐阶单矩升级](weakform/upgrade.md)可用三次权。[粗表回拉的私有噪声](weakform/private.md)在 $1<p<\infty$ 的算子范数指数下降 | X670–673、X614 | 升级须已有弱势及有源根方程。噪声须单点影响乘读位数平方根小于一，未除物理临界项 |
+| X675 | [有限阶相对配对](relative/finite.md)及[逐点穿越的障碍](relative/barrier.md)给 W 的局部充分条件。形式固定环维数至多一时可用各点自身的有限截断 | X651、X673、[访问选择](relative/README.md) | 还须物理坐标的峰步长可见、实际 Taylor 逼近及截面幂界或形式维数界。未证这些条件 |

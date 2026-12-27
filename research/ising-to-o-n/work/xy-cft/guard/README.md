@@ -15,3 +15,10 @@
 | G9 | [旋转矩形与固定网格](slit.md)，用 G8、[开缝恒等式](../entropy/slit.md)、[逐尺度直边费用](../selection/bootstrap.md) | 全角和格胞平移平均后，给定矩形内余部的量子条件互信息 $\langle I(W:G\mid F\setminus W)\rangle\to0$。固定端点的混合熵差在同一平均下可开缝，不用格距平均 |
 | G10 | [Lipschitz 图与圆弧](arc.md)，用[小片循环](../cofinal/open.md)、[格形生成](../cofinal/exterior.md)、[平移局域](../cofinal/speed.md)和 G8 的白表段 | 沿一根横向平移积分虚部，正谱给出图上有界物理算子为标量。G7–8 的细缝结论延至圆弧，给出[物理去缝](../armmotion/seam.md)的两项真角输入 |
 | G11 | [固定方向的开缝](fixed.md)，用 G2、G8–10、[斜矩形传递](../comparison/tilted.md)和[物理去缝](../armmotion/seam.md) | 正离有界远端下，整张 Lipschitz 图的边带费用 $O(h+1/R)$。矩形另有尺度平均证明。接[曲边传递](../cofinal/arc.md)后，任一正离远端的固定尺寸逐姿态去缝，无需平均 |
+
+## 真实有限字母的局部更新
+
+| 编号 | 推导与依赖 | 结论 |
+|---|---|---|
+| G12 | [重叠参考的共同编码](recode.md)，有限概率 | 同一严格正通道对每个实际输出给小损失及小解码误差。各参考允许不同解码。有限染色时不改变已固定的外部父报告 |
+| G13 | [逐个本地菜单值](menu.md)，用 G12、[R6](../relative/step.md)、[R28](../relative/matched.md)、[X411](../twoleg/ramp.md)、[X418](../aperture/germ.md)及 G8 的白表段 | 保留标记更新、用固定有限半径额外私参。本地参考的后验分隔误差对每个菜单值都小，可预定任意大固定范围内的补读。尚未把本地参考换成给定无界报告后的真实律 |
