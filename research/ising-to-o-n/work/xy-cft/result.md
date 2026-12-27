@@ -2303,3 +2303,13 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1178 | [真实磁秩一解析弧内部的逐时刻配准](extended/interior.md)和[非负正底量对全速度的限制](extended/positive.md) | X1166、X1177、[可达层收缩](extended/reduce.md) | 允许多枚正底，尚缺法向量沿长时间的控制 |
 | X1179 | [有限串双口振幅](closure/chain.md)给[共面双口的共同二值记录](closure/label.md)。[指定中带重抽](sixshell/repair.md)和[相对面的两个缺口](sixshell/window.md)给[同面两帽对数尾的充分条件](sixshell/diagonal.md) | X1167、[联合谱锥](../ward/flux/cone.md)、[整带分隔](relative/bandcut.md) | 第一条需排除共同非退化记录，第二条的条件上盖尚未证明 |
 | X1180 | [稀疏多份拷贝将实带号表的一盒负质量放大](leaf/replica.md) | X1154、X1158、[真空替换](leaf/slot.md) | 若总变差在无界半径列只有多项式增长，则已是概率。尚未取得这一增长上盖 |
+
+## 任意层数的几何壳与两条实际轨道
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1181 | [多道自由壳上的真实乘法](leaf/shell.md)与[按对数半径的磁图求导](leaf/cylinder.md)给**[几何缩小报告的带号分隔](leaf/nested.md)** | X1175、[真实匹配](relative/matched.md) | 有正比例的完整壳，允许移动中心。复参数半径可与层数无关 |
+| X1182 | [真实一侧的双端中心化](adaptive/contrast.md)及[单格报告树](adaptive/tree.md)给[带号根差的条件判据](adaptive/criterion.md)。[边缘组代价有磁化下界](adaptive/dual.md) | X1181、[磁腿与块平均](relative/step.md) | 在有共同余量的倍率族上，把全部边缘步算作失败会与下界冲突。仍缺重叠区域的分解和归一差上盖 |
+| X1183 | [随参照移动的投影](analytic/mobile.md)、[子位移平均](analytic/carrier.md)、[平移误差](analytic/phase.md)给[实际低层的有限观测](analytic/signal.md)与[两条实际链的递推](analytic/couple.md)，进而有**[两动点的柱速度差](analytic/twostep.md)** | X1124–1125、X1133、X1146、[真实低层识别](equator/reverse.md) | 实际参照无非磁三次正底，混合矩接近二，双向折扣窗口。两律互距可远小于各自到基点的距离，尚未消去大盒峰 |
+| X1184 | [常控制的正底归零](extended/straight.md)和[解析提升](extended/lift.md)得到[多正底下的中性误差](extended/section.md)。[任意阶实际位移](extended/series.md)、[当前表移位群](extended/clock.md)给[有限步对所有固定次导数的检验](extended/sample.md) | X1162、X1176–1178、[完整物理运动](extended/offset.md) | 解析提升另有横向积分要求。移位按速度的任意固定阶，不要求额外积分 |
+| X1185 | [上半截面恢复共同位](closure/surface.md)与[两侧负号](closure/negative.md)经[整簇强度](closure/intensity.md)给**[一枚负号整簇中两条异侧的口到口开路](closure/signal.md)**。另有[两帽的定尺度检验](sixshell/link.md) | X1179、[两色振幅](../os/cluster.md)、[真球](clock/trace.md) | 第一条是额外荷的必要条件，第二条尚缺一份定尺度的反向比较 |

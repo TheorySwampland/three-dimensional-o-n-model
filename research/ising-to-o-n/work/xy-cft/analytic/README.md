@@ -95,6 +95,12 @@
 | A85 | [增长标记在约化代数内的同时比较](filtered.md)，固定阶 $k$ 保留 $D^{(k+1)/2}$ | A77–81、A84 |
 | A86 | [在约化图上给每个归一标记词选择可控全纯代表](restricted.md)。不在零集外要求物理关系 | A82、A84–85、[分支满秩参数族](../transport/wedge.md)、[整张解析图](../transport/graph.md) |
 | A87 | **[任意秩、任意退化时整张磁表到约化解析图的距离](proximity.md)**。不动场为 $O_N(d^N)$。当下真场为 $O_N(d^N+\lvert u\rvert^\epsilon)$，$u$ 为一步真实柱增量，$\epsilon>0$ 在 $N$ 以前固定 | A83 的整图计数、A84–86、[有额外荷的不动律](../extended/fixed.md)、[真实一步检测](../precision/speed.md)、[实解析梯度不等式](../isolation/angle.md) |
+| A88 | [两份实际链中用一侧真壁选择统一模板](mobile.md)。无需基点附近的某份不动字母律与两者同距 | [真实高度消去](../extended/height.md)、[有界外行](../trial/rate.md)、[中心化偶传播](../pulse/direction.md) |
+| A89 | [整格势的物理读数与私人核的准确移动递推](carrier.md) | A34、A88、[整胞求和](../modulus/letter.md) |
+| A90 | **[微观位移差只损一份超一次余项](phase.md)**，对接近二次的小势先以全格一阶传播，再用高层收缩和私人核收缩 | A88–89、[单镜到整壁](../screen/crossbox.md) |
+| A91 | [实际低层矩阵和有限柱观测有共同指数尾，固定长度极限的系数有单侧左逆](signal.md) | A88–90、[磁标签](../modulus/label.md)、[高层估计](../equator/reverse.md)、[低带单射](../pruning/relevant.md) |
+| A92 | [两份移动真律的势差有同一低层递推，系数由有限柱上盖](couple.md)，混合距离的矩取二或充分近二 | A56、A58、A90–91、[两律熵势](../equator/balance.md)、[真实反向一步](../equator/columnpair.md) |
+| A93 | **[两动点的柱速度差](twostep.md)** 满足 $\lvert\Delta u\rvert\le o(1)\lvert\Delta x\rvert+O(d^{1+c})$，全部固定柱有共同方向。允许互距远小于各自到基点的距离 | A91–92、[完整外部预测](../aperture/kernel.md)、[反向望远镜](../equator/reverse.md) |
 
 ## 适用范围
 
@@ -111,4 +117,5 @@
 * A71–75 先固定报告倍率 $b$，再取消元倍率 $B$ 为它的充分大整数次幂。三次矩阵的割线适用于当下的非不动实际场。
 * A76–83 与 A71–75 为两条独立路线。A83 先选磁表倍率 $B$，再令 $b$ 为其大幂，要求基点形式漂移全部为零。任意阶估计的常数可依赖基点。尚未把平坦误差直接判为零。
 * A84–87 取消 $F\equiv0$ 条件。不动场允许在有额外物理荷的共同片内取两点，实际场沿无非磁三次正底片的等比轴取样。到约化图的最近点在实部选择，未要求该点属于磁聚点集。
+* A88–93 用同一通道及两条真实访问，要求共同窗口和真实高度余量，$d$ 取折扣强距离上盖。没有要求强距离事先由固定柱差检出。
 * A13 对非静止实段也成立。尚未将有误差的受控方程化成精确的有限维中心漂移，也没有由此得到 [Ising 型真实相对配对](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/ActualRelative.lean#L28)。全格距唯一性仍待证明。
