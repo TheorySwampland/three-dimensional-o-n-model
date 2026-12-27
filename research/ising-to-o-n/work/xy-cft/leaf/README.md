@@ -59,3 +59,6 @@
 | L53 | **[任意互离布局的真磁局部误差有乘积上盖](truemark.md)**。在外薄带以字母逼近给定界面的误差符号，只传预订的有限联合表 | L47、[长方体芽](../tag/wall.md)、[固定局部表任意阵列](../sixshell/array.md)、[底部递归](../frontier/bottom.md) |
 | L54 | [下一代中带全部误配的连通编码](pathcode.md)。一份样本上的见证在互离区域有联合指数矩，条件算法例外可另计 | L53、[探测](../frontier/sweep.md)、[同时穿越](../frontier/tree.md)。未处理不断重抽的辅助样本 |
 | L55 | **[多球同心缩小后每枚磁点只付常数](flag.md)**。可用固定长度嵌套段，或每球只用一段而长度任取 | L51、[真球面 Markov 性](../tag/wall.md)。要求该文 (2) 或 (5) 的失配量联合上盖；(5) 不用长串比较 |
+| L56 | **[正驻定场的任意多互离小事件积](separate.md)**。距离大于局部半宽的 $d^{-\epsilon}$ 倍时，每只单独付 $C_J P(F_i)+d^J$，$J$ 任意预定 | 固定只数只用[径向谱窗](../analytic/highmix.md)。任意只数再用[同时失配估计](../analytic/portion.md)及[环内条件积](../tag/portion.md) |
+| L57 | **[正驻定侧的同号镜和小组消去](pairtest.md)**。正场直接以检验自身概率充当壁费用，细化后只须删去相交的有限末位 | L56、[反射正性](../realization/reflection.md)、[驻定试验](../sixshell/trial.md)、[实际侧原证明](../analytic/reflect.md)。要求[有号势 (1)–(3)](../analytic/signed.md)对所比较的两端成立 |
+| L58 | **[一侧或两侧为正驻定律的相对小事件洗去](mixwash.md)**。正驻定侧占优的符号只用一次内外估计 | L56–57、[共同次序](../joining/order.md)、[薄圈下界](../joining/thin.md)、[面积计数](../analytic/area.md)、[实际侧的平方 Hellinger 余量](../analytic/wash.md) |

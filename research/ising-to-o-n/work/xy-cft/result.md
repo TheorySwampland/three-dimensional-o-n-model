@@ -2463,3 +2463,8 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1289 | [径向报告字串](analytic/radialword.md)的[多组比较](analytic/radialarray.md)给[任意层嵌套也有共同概率幂](analytic/radialnest.md) | X1271、[任意格宽的阵列](sixshell/array.md)、[整壁](screen/crossbox.md)、[内洞外测](armmotion/outer.md) | 只读每个倍比段有固定个数的报告，长串另付任意小的长度指数 |
 | X1290 | [环内径向预读](sixshell/radial.md)和[双壁替换](analytic/ringmark.md)给**[全部嵌套球环的条件失配量联合上盖](analytic/portion.md)** | X1286、X1289、X1271 | 此为 X1288 所需的输入。先指定任意比例幂，环中报告有限，允许固定正底很小 |
 | X1291 | **[真实正试验与驻定律在任意同层位置的总变差至多为位置数乘预定幂](tag/forest.md#接回同一真实试验)**。由此取得[驻定势的双向比较](joining/order.md)和[薄外圈试验](joining/thin.md) | X1274、X1288、X1290 → X1281 的结论 → X1282–83 | 不再假设一般的球内事件积。所需矩阶可在固定报告核后增加，仍待处理两端互距的最高矩 |
+| X1292 | [在一只长环只给一张短报告](sixshell/short.md)的替代证明，利用[两段空隙](sixshell/clearance.md) | X1286、[内端外测](armmotion/outer.md)、X1271、X1290 中的双壁替换 | 另证 X1288 的失配量输入，不必对长串作两律比较 |
+| X1293 | [加第二色场的比值](closure/coat.md)、[外口改四片](closure/panel.md)、[真面传递至上下两片短缝](closure/blade.md) | [混合口](density/mixed.md)、[正时间转移](pulserow/double.md) | 删缝可任意短，尚不能送长度到零 |
+| X1294 | [互离组](leaf/separate.md)、[共同有号和](joining/signed.md)、[镜像](leaf/pairtest.md)及[面积比较](leaf/mixwash.md) | X1291、[两动点低层](analytic/couple.md) | 此处仍假设基点无三次非磁正底 |
+| X1295 | **[一条实际链接一份实驻定参照，得到强距离和速度的任意阶误差](joining/compare.md)** | X1294、[高矩降阶](analytic/amplify.md)、[双向深度](precision/depth.md) | 参照与实际端可远比各自到基点更近。余项由一侧速度和时间尾控制 |
+| X1296 | **[同维驻定图迫使 W，特别是无三次非磁正底且磁三次秩至多二的一个聚点就足够](joining/sheet.md)** | X1295、[满维图](transport/sheet.md)、[二重开片](transport/patch.md)、[真实一步](precision/speed.md)、X1140 | 条件只需在一个聚点成立。更高秩的非满维图及全体有三次非磁正底的情形仍开放 |
