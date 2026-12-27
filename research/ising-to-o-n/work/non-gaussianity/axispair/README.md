@@ -49,3 +49,7 @@
 
 * [尖端角场](../harmonic/variation.md)、[逆余量比较](../rise/variation.md)与[每根行的误差](../frame/array.md) → [保留一枚真实旧点 (1)–(5)](aged.md#保留当前旧点响应的小值)。弱腿仅用一次，旧点响应低于初始值的 $\tau$ 倍时，远档总变差多付小因子 $\tau^{1/20}$。
 * [旧位置变差](aged.md)、[普通磁行](../frame/array.md)、[末图消失](../fock/quench.md) → [跨距的高响应比 (4)](temper.md#必要的高比值)。固定格距内的全部对数变化紧。二荷比有正底且原核以 $\lambda>3/2$ 衰减时，合格区域内仅须处理响应比超过间距的 $\theta$ 次幂，$\theta<2\lambda-3$。
+
+## 真实三荷
+
+* [分离 Wick](../frame/rigid.md)、[同平面三荷](../reconnect/three.md)、[一次截断](../replica/crossweak.md) → [任意多处的三荷指定配对 (1)–(4)](triple.md#分离上界)。在同距宽纪录上，所用复平面各自可变，每处三荷付真二点的平方根，允许另有远窗。
