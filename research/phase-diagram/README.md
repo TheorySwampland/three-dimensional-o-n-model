@@ -19,7 +19,7 @@
 
 **临界零场二荷与真实邻温。** [两枚外腿](work/fieldpower/outer.md)和[场与温度的应用](work/fieldpower/thermal.md)给全分量的磁化下界改进因子及二至四分量真实磁化率倒数的连续模。因子只用 $\beta_*$ 的二荷比。[真实倒数界](work/pressure/envelope.md)把该因子在磁化下界中的次数提到一。$N\ge3$ 时还可用[任意盒连续模](work/pressure/modulus.md)，所需观测尺度由真实磁化定标。若该比可任意小，$M(h)/h^{5/11}$ 趋于无穷。若仅在一列场上同阶，[邻温零场盒和](work/fieldpower/single.md)在全部 $N\ge3$ 也至多损失四次对数。保留原表时，[留盒步数](work/percolation/envelope.md)及[轴向质量](work/percolation/time.md)另给全分量的弱侧界。
 
-**条件角图的热响应。** 在 $\beta_*$、二荷时间上指数 $p<6/5$，任一固定 $N\ge3$ 有[桥迹的远距二荷平方和幂降](work/fieldpower/ribbon.md)。沿已读桥的任意削弱，均保留[迹上能量方差的算子界](work/fieldpower/tube.md)。
+**条件角图的热响应。** 在 $\beta_*$、二荷时间上指数 $p<6/5$，任一固定 $N\ge3$ 有[桥迹的远距二荷平方和幂降](work/fieldpower/ribbon.md)。沿已读桥的任意削弱，均保留[迹上能量方差的算子界](work/fieldpower/tube.md)。[固定场腿总数](work/fieldpower/sector.md)后可用二倍荷比控制磁窗在真迹上的相对热导数。另见[局部四次亏损与共同极点](work/fieldpower/pole.md)。
 
 **零场真键。** [径向方差](work/pressure/radius.md)把真键加权和的方差控制在辅助磁窗方差的立方根乘一个加权平方和内，适用全部有限分量。[零磁化点的真实扰动](work/pressure/leverage.md)可在 $R$ 盒逐键改动 $c R^{-7/3}$，[任意系数的指数矩](work/pressure/weight.md)只用 $\ell^{9/7}$ 范数。尚缺真实响应下界。
 

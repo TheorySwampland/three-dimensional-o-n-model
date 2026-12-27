@@ -1123,6 +1123,8 @@
 | H221 | [两端带权的逐点密度](work/centerstep/peel.md)在 XY 双切反向绝对连续下容许任意多项式权，并给填孔误差。异态要求删点比每步倍率趋于无穷 | H200，H211，H220，[删点比](work/radial/growth.md)，原单元的双切传播与半周商 |
 | H222 | [初图二荷在普通桥迹上的限制](work/fieldpower/ribbon.md)。全 $N\ge3$，$\beta_*$、$p<6/5$，已读迹上每档的 $3p/(3-p)$ 次和至多损任给小幂，平方和有远距幂降 | A2，B56，B204，原单元的[五次和](../ising-to-o-n/work/non-gaussianity/fock/five.md)、选字、双角比较和逐处二荷费用 |
 | H223 | [迹上角图热响应](work/fieldpower/tube.md)，同时允许任意位置削弱，远距部分的能量协方差与半径 Hessian 的算子范数均按幂消失 | H222，原单元的[两颗星](../ising-to-o-n/work/non-gaussianity/fock/current.md)及角图能量比较 |
+| H224 | [磁窗的局部四次亏损](work/fieldpower/pole.md)改进单点四次幂下界。高响应点要共享配分零点，并有归一留数的空间差比较 | A5，H82，H84，H86，H89，原单元的[平衡实稳定逼近](../ising-to-o-n/work/continuity/cone-source.md)及[远距响应](../ising-to-o-n/work/non-gaussianity/fock/level.md) |
+| H225 | [双角展开固定场腿数](work/fieldpower/sector.md)，真迹上所有正窗的相对热导数平方和只付二倍荷比及任给小幂 | B162，H223，原单元的[两荷源](../ising-to-o-n/work/continuity/cone-source.md) |
 
 ## 尚未闭合的目标
 
