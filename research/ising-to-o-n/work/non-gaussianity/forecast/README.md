@@ -45,3 +45,4 @@
 * [三色薄球壳](shell.md#设定与结论)是连续核引理。对正径向差测度 $M$，若球质量受磁核 $G$ 控制，且同一个零方向分量在逐点报告后保持双线性非负，则两者的薄球壳自比在零处趋零。若 $\int_0^R tG(t)\,dt$ 有正的上增长指数，还可推出 $M=0$。
 * [完整四阶的近场](contact.md#结论)把[同一报告的三比一次序](pump.md)送进三壳检验。若 $p(r)=\int_{B_r}G$，小窗 $d(B_r)=o(r^3p(r)^3)$ 且内端磁核满足文中两侧条件，则光滑大窗 $a$ 有 $S(a,a;B_r,B_r)=o(r^3p(r))$。这一步也控制无穷远余量。
 * [两盒共同转移](union.md#设定和结论)使用[小盒放大](../harmonic/sieve.md)、[面对角线插值](../harmonic/rough.md)和[固定精度报告](../harmonic/report.md)，在内外倍率无界时保留联合亏损的额外幂。接[三张实横色壳](shell.md)，在[连续宽纪录区间](cascade.md#结论)得到两内两外物理亏损 $M_r$ 的幂次比较，含内外各自亏损及两个端点的费用。
+* [实场幂界与磁根质量](grain.md#结论)把[撤场磁化上界](../../../../phase-diagram/work/anisotropy/combine.md)与[化学势分割](../onset/chemical.md)合用。不用 W，在宽纪录上 $\Delta_R/g_R\gtrsim_\epsilon R^{14/71-\epsilon}$，且小于该阈值乘 $g_R$ 的谱质量有幂衰减。
