@@ -14,3 +14,5 @@
 | Ad8 | [同报告的两份后验可逐区域作对称改权](defect.md)。占 $m$ 格的改动把全带指数上盖改为 $C(1+R)^C e^{-cH+Cm}$ | [逐根耦合](../relative/matched.md)、[立即读出](../sampling/probe.md)。应用时使用未归一质量 |
 | Ad9 | **[密盒子式按总节点与全带宽度计费](dense.md)**。任意树的总变差至多 $\exp(C n\lvert t\rvert)$。同层完整带的子式另获宽度指数 | Ad7–8、[实局部代表](../leaf/size.md)。可取共同解析圆盘，不控制 $\lvert t\rvert n$ 远大于带宽的情形 |
 | Ad10 | **[多壳的宽度可相加](stack.md)**。带号子式上盖 $C\exp(-c\sum R_i+C n\lvert t\rvert)$，折返的旧支只计树大小 | Ad9、[完整壳的配置](../leaf/shell.md)。全部壳有固定比例余量，允许不同格宽和中心 |
+| Ad11 | [逐位改字的完整条件分解](current.md)。全部新读数可在本批保留，各位一阶费用只付实际改动概率 | Ad1、Ad4、[当档共同正底](../leaf/stage.md)。一阶以上须控制改字中途的概率 |
+| Ad12 | **[按探测连通集大小给出两种上盖](cluster.md)**。$r$ 间距的更新在探测 $k$ 步时付上确界 $\exp(C_b(1+k/r))$，总一阶付 $Ce^{-c k}$。同一档上可同时得到任意预定有限矩 | Ad11、[逐根真实探测](../relative/matched.md)、[分档](../interior/ladder.md)。有限检测区另有到边界的一项，尚未逐次相乘 |

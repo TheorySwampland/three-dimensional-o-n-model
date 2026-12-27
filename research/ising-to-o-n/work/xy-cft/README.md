@@ -19,6 +19,8 @@ $t$ 为对数格长，$H_\nu$ 为真实应力散度的[自由壁包络](equator/
 
 **[任意重数的驻定解析集合](transport/README.md)**。由[逐弧首项](transport/order.md)和[收敛法向方程](transport/inverse.md)，中心形式方程的[根式有收敛生成元](transport/reduced.md)，全部磁矩和字母柱在[同一张约化图](transport/graph.md)上解析。若 W 失败，从任何开片都可再取一份非空开片，使其中[每个连通聚点集](transport/restrict.md)都落在一张光滑解析图上，允许额外荷。尚未证明图中所有实参数给正概率，也未排除实际格距以比到图上各固定点的任意幂更小的速度反复经过同一片。
 
+[整闭包](transport/valuation.md)使形式漂移和配对有[相对任意阶的解析替代](transport/force.md)。在无非磁三次正底的片内，可用[相邻一步的实际磁柱](analytic/measured.md)校准速度。两次实际访问的[所有固定阶柱系数](analytic/whitney.md)还满足带端点误差的平移公式。若实际步长比柱位移的每个固定幂都小，解析替代中的绝对余项仍可能盖过步长。为处理这种情形，[分批补读](adaptive/README.md)在压缩过的报告树上直接比较实际律和带号解析参照。
+
 [同外圈的补角试验](trial/README.md)将整盒的概率比归入局部费用与远外圈，允许整盒比值任意大。局部稀有事件有两种处理。一种以[同心报告壳](renewal/README.md)反复给出下一层的小概率事件，另一种按[镜像两处](extended/reflection.md)同时出现的概率改善自由壁上盖。两种方法都排除了原有的[秩一解析弧](analytic/selection.md)非退化穿越。
 
 若 W 失败，**每个**聚点均须有 $r\ge2$ 或 $h\ge1$。在[同窗的可达层选择](occupation/active.md)所给的非退化集合中，还须 $r+h\ge2$。若 $r+h=2$，三点张量在可达平面上的三次式须为实一次式的立方，含零式。更高维仍有[方向分布限制](occupation/physical.md)。

@@ -105,6 +105,10 @@ flowchart TD
     TC --> TO["解析磁控制给漂移在每条形式弧的首项"]
     TO --> TS["终点检验、法向补秩和收敛弧"]
     TS --> TZ["约化驻定集合解析，整张表同时收敛"]
+    TZ --> TV["整闭包有收敛生成元，解析向量保留形式相对精度"]
+    TT --> TW["两次真实访问之间有全阶柱换基"]
+    TV -. "与实际速度作相对比较" .-> W
+    TW -. "排除任意阶余量中的漂移" .-> W
     TT --> TP["同片不动场的强表比较"]
     TZ --> TP
     TP --> TL["每个小连通聚点集落在共同解析图上"]
@@ -134,6 +138,7 @@ flowchart TD
 1. [增长盒的相对精度](precision/ratio.md)和[同一片的一步检测](precision/speed.md)给[有限维中心方程的任意固定阶](taylor/center.md)。在无非磁三次正底的开片上，若 W 失败，则[稠密多点的驻定方向集必须连通一对对径方向](taylor/direction.md)。
 2. [驻定弧上的交织](taylor/metric.md)、[磁表的严格响应](leaf/formal.md)及[字母辨认](leaf/return.md)给[沿弧的漂移首项](transport/order.md)。用高幂代入接一段[终点控制](transport/terminal.md)，孤立弧就有[满秩法向方程](transport/rank.md)。[带有阶数移位的隐函数](transport/inverse.md)给收敛弧。复形式分支上的[满秩解析族](transport/wedge.md)使[约化理想](transport/reduced.md)及[全部磁表读数](transport/graph.md)同时解析。
 3. [真实场的整表比较](analytic/proximity.md)在邻近不动场间达到任意预定阶，即使有非磁三次正底也可在共同片上使用。把[消元得到的对易场](leaf/commute.md)用于[各个连通聚点集](transport/restrict.md)，沿任何一次短邻域访问，极限聚点均在同一张光滑解析图上。对实际运动还要控制整表误差相对于速度的大小。
+4. [横向终点试验](transport/probe.md)及[赋值比较](transport/valuation.md)把约化集合加强到漂移理想的整闭包，得到[解析向量与相对配对](transport/force.md)。[两次真实访问](analytic/uniform.md)可用[任意固定阶的柱系数](analytic/whitney.md)相互换基。处理低于所有柱距幂的步长时，[分批补读](adaptive/README.md)另从实际律和解析参照的差出发，尚缺跨层归一上盖和分支之和的估计。
 
 ## 先在原格取得的统一界
 

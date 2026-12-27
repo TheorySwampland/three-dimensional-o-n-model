@@ -4,7 +4,7 @@
 
 固定零场最近邻铁磁模型在磁化率端点 $\beta_\chi$ 的全格自由态。不识别 $\beta_\chi$ 与磁化阈值。除注明的已有定理外，以下均为研究推导，待复核。**X1081 已得[全部磁聚点非高斯共形且角势相同](equator/global.md)，原格速度平方可积。全格距唯一性仍缺对同一势值不动场族的选择，[X1140](renewal/rank.md) 和[镜像归纳](extended/simple.md)已排除磁三次秩一且无非磁三次正底的聚点发生穿越。其余可达秩判据见 [X1060](witness/choice.md) 及 [X1077](occupation/active.md)。[X1093 的单点条件](packing/depart.md)另从完整三次层的三四点张量给出 W。X575–577、X599–601 已有逐聚点应力、同区从属与单应力分布 Ward 式。**
 
-**最新的解析路线。** [X1159](transport/order.md) 把漂移首项转成解析控制。[X1160](transport/patch.md) 给二重磁中心的单点检验。[X1165](transport/arc.md) 和 [X1168–1169](transport/graph.md) 给任意重数的约化驻定集合和整表收敛。[X1174](transport/restrict.md) 把真实连通聚点集放到光滑子图上。各结论仍待复核，尚未排除无限阶平坦运动。
+**最新的解析路线。** [X1159](transport/order.md) 和 [X1160](transport/patch.md) 给解析控制与二重磁中心的单点检验。[X1168–1174](transport/restrict.md) 使小连通聚点集落在光滑驻定解析图上。[X1194–1195](transport/force.md) 给形式漂移的解析替代。无非磁三次正底时，[X1207](analytic/measured.md) 在两次真实访问之间保持正配对，[X1210](analytic/whitney.md) 给任意有限阶的换基。仍缺对无限阶平坦速度的相对精度。
 
 按编号前后排列有向无环图。每行的箭头从「上游」各项指向本行，只列本表所用的主要数学输入，细部见各行链接。「外加条件」写明该行结论适用的情形，条件判据本身不证明条件成立。沿用上游的证明方法时以本行所列适用范围为准。几种证明分行列出。
 
@@ -2367,3 +2367,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1207 | [修正磁表与速度的共同割线](analytic/motion.md)。**[取相邻一步作速度](analytic/measured.md)**，两端移动量为 $d$、速度及时间尾之和为 $W$ 时，余量 $O(d^{2-\epsilon}+Wd+W^N)$，保留真实微分式和正配对 | X1206、[实际漂移](analytic/drift.md)、[真实正配对](mobility/metric.md) | $N$ 可预先任取。还未将整个聚点集邻域的速度化成一个解析向量场 |
 | X1208 | [空间窗口](leaf/window.md)与[逐次区间](sixshell/interval.md)分别给不同历史下预测的指数乘积。[正传递](sixshell/height.md)亦可不先给壳。[内洞密度的极端尾](sixshell/cut.md)首幂等于最低非磁底能 | X1203、[真壁](pairball/wall.md)、[正锥](pairball/shell.md) | 前两者需一列中间壳。正传递有实际非中性误差。内洞结论先送格距后送阈值 |
 | X1209 | [异色四臂](closure/sparse.md)、[第三象限的端点比较](closure/quadrant.md)及[混合增压](closure/cross.md)给[远端完整角表](closure/couple.md)。[硬端化体源](closure/charge.md)给[小盒重访](closure/repeat.md)及**[硬正壁内侧的近面积幂](closure/area.md)** | X1200、[单标记角因子](../walsh/finite/release.md)、[真球面](oddgain/fixed.md) | 硬正壁结论取不动聚点，小盒幂任意小于二，未使二维整面可和 |
+
+## 真实基点和分批补读
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1210 | [低层提取](analytic/source.md)和[两式求解](analytic/green.md)用于[任意固定阶真实更新](analytic/update.md)。在[每个基时刻](analytic/jets.md)建立全部柱系数，保持[一步复合](analytic/shift.md)及[任意两份真实窗口换基](analytic/change.md)，得**[所有有限阶的 Whitney 平移公式](analytic/whitney.md)** | X1198、X1204、[形式后验](taylor/prefix.md) | 无非磁三次正底。允许不相邻的两次访问，保留两端速度与时间尾的任意指定幂，未证明系数收敛成解析函数 |
+| X1211 | [稀有末端](extended/faint.md)、[格面挖孔](extended/grating.md)和[分开小盒](extended/crowd.md)给[祖先薄壁读取](extended/ridge.md)、[补读的原矩费用](extended/ceiling.md)及**[两份独立补全的共同命中下界](extended/common.md)** | X1205、[单镜](screen/crossbox.md) | 允许任意额外荷。要求有原矩峰逃向大盒，尚未从薄壁并发命中导出矛盾 |
+| X1212 | [逐档激活的两代输入](leaf/stage.md)和[锥形先决次序](leaf/cone.md)给[路径的完整壳数](leaf/layer.md)。另由**[逐位改字](adaptive/current.md)** 及[真实连通集计费](adaptive/cluster.md)得到一批的完整条件分解 | X1202、X1208、[真实分档](interior/ladder.md) | 一阶只付实际改字概率。分开的新位可付有限高矩。长路径还缺多步费用及带号归一差 |
+| X1213 | [移动势的尾](analytic/medium.md)、[祖先上传的整盒相容](analytic/ancestor.md)、[平移](analytic/lattice.md)及[无插入处的分隔](analytic/shield.md)给[任意预定阶的跨层相对换基](analytic/thread.md) | X1210、X1204、[真实分档](interior/ladder.md) | 无非磁三次正底。支持多项式对数个跨层位置，保留任意小的指数损失 |
