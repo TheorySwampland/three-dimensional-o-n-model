@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**三、四分量的易面判据已有研究证明候选，待复核。** [H732](work/track/plane.md) 把 $\beta\in\mathcal D_N$ 等价为保持活动平面不变、任意弱减键其余分量即有序。H728–H731 已补齐 R、S，H702 取得整轨两端共形，合 H686 排除真实无序减量带。这仍没有给各向同性升温方向的阈值重合或排除重入。
+
 H716–H727 给出[平面交叉抵消](work/manyaxis/cancel.md)和[实际擦除差分](work/manyaxis/difference.md)。小阈值标记或独立稀疏投影有[一致单点谱隙](work/manyaxis/gaussianrow.md)。读完整自旋时，另有[任意稀疏设计](work/manyaxis/information.md)及[独立抽样](work/manyaxis/batch.md)的熵收缩。
 
 H703–H715 研究被动实场 $h$ 下的活动临界线。已在各向同性**有序点**取得[精确临界斜率](work/approach/slope.md)和[单点易面交换率](work/approach/site.md)。[真实场路的相对熵](work/approach/entropy.md)给扩散尺度紧性。在各向同性零磁化端还可用[统一红外消失](work/stream/slide.md)与[有限环面的能量层](work/approach/coarea.md)。
