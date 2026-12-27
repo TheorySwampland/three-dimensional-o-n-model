@@ -75,3 +75,6 @@
 | Wf62 | [真实根的严格整格轨道](closure.md)。双向缓增切向在取梯度以前有严格 $\mathcal P H_j=H_{j+1}$、$\partial H_j=h_j$ 的势代表。一次补读势的 $J_3$ 为零 | Wf61、[一次补读](../comparison/step.md)、[四配置根控制](../armmotion/rectangle.md)。势在三次方以下，单点改字总差绝对收敛。临界权尚缺 |
 | Wf63 | [维三标量在字母间隙上的周期恒等式](gap.md)。Casimir 势与任意维三标量点态配对，作格平移和后在全部格间空隙上恒定 | [Casimir 势](../modulus/casimir.md)、[真场换表](../rayleigh/switch.md)、[薄片分解](../multiplication/slice.md)。要求来自有限盒实得分，尚未据此消维三读数 |
 | Wf64 | [闭四形式与线性漂移](tetrahedron.md)。维三 Casimir 读数恰为四点改写闭形式在伸缩与三个平移上的配对的三倍。若有限盒闭形式的逼近误差满足 (6)，则无仿射漂移 | [Casimir 势](../modulus/casimir.md)、[漂移系数](../modulus/driftindex.md)。固定共形聚点及光滑单格表。未证 (6) |
+| Wf65 | [真实球内重抽与过渡尺度](transition.md)。若存在非零漂移，高带磁词与两场之差光滑化后的响应，在任意预定窄对数带内必有反比于相对宽度的均值 | [R44](../relative/difference.md)、[M61](../modulus/driftindex.md)、[高带磁响应](../multiplication/null.md)、[维三单射](../modulus/detect.md)。消矩表可依赖带宽。未有过渡区统一上盖 |
+| Wf66 | [过渡区的大支撑层](mismatch.md)。一个固定消矩表的局部混合场层矩有多项式权可和即无漂移。无此条件时，扣掉真实重抽端之后，漂移完全由超过 $c(\log\log\rho^{-1})^{1/3}$ 的层读出 | Wf65、[双径向热迹](../copy/purity.md)、[高带磁响应](../multiplication/null.md)。混合只用独立场或同球外的两份场，比例受层半径限制。未证该矩可和 |
+| Wf67 | [线性漂移的单磁腿积分](leg.md)。在一份消矩表上，取总势对磁场的加法导数，配一条平移磁腿、三层标量及其一次后裔。一个绝对可积的径向积分等于维三读数的三倍 | [R44](../relative/difference.md)、[M61](../modulus/driftindex.md)。只在原场上使用一次磁微分，不需要过渡场。尚未证明积分为零 |

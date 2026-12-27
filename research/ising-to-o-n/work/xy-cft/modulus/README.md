@@ -73,3 +73,6 @@
 | M59 | [物理根总差的 Casimir 方程](casimir.md)由[同外配对](../weakform/path.md)与共形运动的二次算子得到。对光滑表 $T$ 和未取得势的闭根 $a$，$f=\mathcal H_T a$ 满足 $(D^2+3D-\Delta_{SO(3)})f=\mathcal I H$，$H$ 为普通快尾物理势 | 不直接要求固定核光滑。$a$ 需某个 $p>1$ 的全部多项式层权 |
 | M60 | [三点递推](angularshift.md)以 M59、[共同前缀](../interior/switch.md)、[光滑换表](../rayleigh/switch.md)、[逐档补读](../comparison/step.md)和[临界回拉](../weakform/path.md)给相邻差的势，随后用 M55–56、M58 得 $\nu_j=\nu_0+jD_z$。所有非一单位圆频率消失 | 对具有[祖先四角界](../armmotion/rectangle.md)和多项式密度上界的真实双向缓增割线。仍需排除线性漂移和一般不变标量根的无势余量，并在访问上保持非零读数 |
 | M61 | [线性漂移的真实维三系数](driftindex.md)由 M58–60、[单元补读临界读数](../weakform/closure.md)、[低层单射](../pruning/relevant.md)给出。若 $\nu_j=\nu_0+jD_z$，每层光滑表的 Casimir 势均满足 $j_3^B H_j=-3z/\log b$，旋转平均总差的伸缩导数已有普通物理势 | M60 的输入。只须在一个光滑表上一阶计算该投影。尚未证明它恒为零 |
+| M62 | [真面 Casimir 差](seam.md)用 M59 的生成元及真面 Markov 性，将 $\Pi C$ 配对三次标量时的法向部分写为相邻两面的二阶四角差和两侧一阶响应的乘积。公式逐有限表精确，第二项只读跨面混差 | 还需一致控制第一项及外盒边缘，不能直接把两次真面条件化当作两种独立平移 |
+| M63 | [两球面消去外盒](balls.md)由 M61–62 和[真面交换式](../rayleigh/commute.md)给出。相减 $Z_R-2^{-3}Z_{2R}$，普通 Casimir 配对和两面投影的配对之差把 $\tfrac{7\pi}3 J(H)$ 化为仅含球壳附近快速层的 $D_R-B_R+o(1)$ | 可用略高于一的原矩。球面法向配对仍可能多一幂半径 |
+| M64 | [球面读数的固定平面形式](flatten.md)由 M63、[法向和切向交换](../rayleigh/commute.md)及[换表截断](../rayleigh/switch.md)给出。$\tfrac23J(H)$ 为四组固定局部测试与趋近真面的标量初级及其一次归一化导数的配对极限，四组系数分别为 $1,s,s^2,s^3$ | 原始得分只需一份 $p>1$ 及指数四角界。有充分高矩时只留零阶。仍有未消项 |
