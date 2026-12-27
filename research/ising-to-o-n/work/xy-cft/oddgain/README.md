@@ -42,3 +42,7 @@
 | O36 | [四级以内的后裔](strip.md)及[三维初级首窗](primary.md)给初级扭度重心 $6-192/(\pi^4 C_T l)+O(l^{-1-\gamma})$。充分大每个 $l$ 在严格负偏移窗内按奇偶性至少有 $\dim\operatorname{Sym}^2 E$ 或 $\dim\bigwedge^2 E$ 份初级 | O35、[径向生成元](../stress/radial.md)。逐场、未指定单条初级能量 |
 | O37 | [磁双点高频](light.md)用角流、应力两塔定标交叉道，导出低奇性幂的系数与二步差分 | O12–13、O30–31、[径向正和式](../stress/contour.md) |
 | O38 | [高自旋磁初级](magnet.md)的中性与二荷首扭度重心相差 $\Gamma(\Delta)^2/(\pi^3\Gamma(\Delta-1/2)^2 C_J l)+o(l^{-1})$，均值一阶项定出 $C_T$ | O34–37。含奇自旋行列式表示，不声称逐条初级都具有同一偏移 |
+| O39 | [变化场的有限能带](uniform.md)给磁欧氏插入及分离的联合准备一致范数 | [小球制备](../fixed/balance.md)、[双热板](../stress/sandwich.md) |
+| O40 | [近守恒排除](short.md)给固定自旋初级离短表示的共同隙；[双点一致量化](common.md)使 O31、O36–38 的扭度隙与偏移估计可在全体不动场上统一 | O12–13、O20、O31、O36–39。全自旋统一仅对上述两类双点可见谱 |
+| O41 | [物理初级的局域选择](selector.md)把带荷局域齐次场读到同一能量和自旋，给两局域场交换子的平移不变外测 | [盘图选择](../pairball/physical.md)、[物理板](../fixed/board.md) |
+| O42 | [非磁荷通量](charge.md)及[实时间的两处接触](physical.md)把整数自旋守恒分类推进到完整物理空间 | O13、O41、[物理首层](../screening/low.md)、[完整共形 Ward](../pairsector/conformal.md)及[非磁底能](../fixed/cone.md) |

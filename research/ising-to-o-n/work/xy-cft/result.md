@@ -1571,3 +1571,16 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X788 | [短管二进合并](membrane/binary.md)允许[活动原子成团](membrane/cluster.md)。[模带](membrane/band.md)与[空间差集](membrane/difference.md)提供无 W 的小量 | X745、X747、X767 | 重叠时保留联合真空均值，先定原子数 |
 | X789 | [无穷远的标量投影](selection/far.md)定义[有号熵读数](selection/valuation.md)。[重叠窗口](selection/primitive.md)及[两份补片](selection/dual.md)将两处变化传回单片 | X766、X746、X692 | 单片取 $d>2$ 标量初级及直线圆弧图形。未使用单片裸熵 |
 | X790 | [矩阵槽增读](cofinal/tower.md)和[跨场共同阶数](cofinal/slot.md)使[可和割线](cofinal/slope.md)给[固定矩阵坐标的一阶势逼近](cofinal/coordinate.md) | X767、X681–682、X746 | 在同一伪距离下，还须取得实际方向的一阶配对 |
+
+## 磁名次的精度、物理荷的消失和实际割线
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X791 | [扣除零场卷积](hitting/smooth.md)及[名次读出](hitting/precision.md)给磁维数差的任意 $1-\epsilon$ 次幂上界 | X768、X695、X692 | 以一枚平界附近的共同名次误差计。探针取距随误差改变，还须控制原格收敛 |
+| X792 | [有限能带范数](oddgain/uniform.md)与[近守恒排除](oddgain/short.md)给跨不动场的[扭度及重心估计](oddgain/common.md) | X776、X786、X761 | 逐种外腿和所列窗口 |
+| X793 | [局域初级选择](oddgain/selector.md)及[非磁荷的两个通量](oddgain/charge.md)证明**完整物理空间的[整数自旋守恒初级](oddgain/physical.md)只有角流和应力** | X627–628、X750、X695、X722 | 自旋至少一。没有排除非磁标量 |
+| X794 | [荷乘积的能量上界](fixed/growth.md)给[有界底能的荷与极限商群](fixed/quotient.md)。[一枚迹及磁词](pairball/reach.md)张成该迹所到的每一个完整物理荷 | X751、X779、X730、X692 | 商群用各行不动。后一项在给定不动场 |
+| X795 | [面上振幅分档](pulse/packet.md)及[实际相对迹热板](pulse/slab.md)给相乘前后两个质量指数的差至多一 | X730、X761、X750 | 可用于趋向不动场的非静止行，尚未确定实际正质量指数 |
+| X796 | [三次荷真空振幅](fixed/ratio.md)按正比例截取后有唯一共同首项，方向为该荷正底态在单位球的体积平均 | X795、X751、X723、X761 | 各行均不动，该荷在极限子群上平凡。各荷的单位还未与迹速度等同 |
+| X797 | [相邻 Schur 补比值](copy/ratio.md)检测持续磁能级，[固定纤维的降维](copy/slice.md)至多用可见秩减一份磁矩 | X695、X715、X692 | 共同磁维数，定性割线非消失和一条非零能级约束 |
+| X798 | [相邻层均方费用](cofinal/cost.md)与[固定矩阵匹配](cofinal/response.md)给角势的实际割线和驻值检验 | X790、X746、X766 | 须有总费用相对上界及逐级标量匹配 |

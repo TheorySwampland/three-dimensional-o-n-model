@@ -11,10 +11,10 @@
 | 方向 | 已有推导 | 决定下一步的缺口 |
 |---|---|---|
 | 实际格距的选择 | [连续角势](secant/continuity.md)可由[三个固定回路](secant/readout.md)一致逼近。[两类局部排除](selection/level.md#轴迹判据后的简化)足以给 W | 在同一次晚期访问中排除固定势的连通片，以及能覆盖一段势值的反复通过 |
-| 局部尺度步 | [实际一步势差](comparison/step.md)、[整格实谱](modulus/moment.md)、[维三响应的单射性](modulus/detect.md)与[驻定势弧的互易](weakform/reciprocity.md)可接[有限阶判据](relative/barrier.md) | 排除步差逃向大盒，把单侧根方向提升成可求和的势，并从实际步得到有横截约束的有限阶展开 |
-| 不动场的可辨认性 | [完整物理谱](copy/physical.md)逐重数连续，[最低层](screening/low.md)只有两枚磁态。[原格特殊共形微分](aperture/axial.md)与伸缩响应合测可检出维三标记 | 找到能检测实际相对步长的有限组读数。区分完整物理谱、磁谱与一色可见谱 |
+| 局部尺度步 | [实际一步势差](comparison/step.md)和[共形 Casimir 递推](modulus/angularshift.md)将双向缓增的实际方向压成仿射族，斜率来自[一个维三投影](modulus/driftindex.md) | 排除归一差集中在大盒稀有事件，消去线性漂移，识别常项并接[有限阶判据](relative/barrier.md) |
+| 不动场的可辨认性 | [首根有限表](comparison/centroid.md)能辨认全部磁维三方向。[微小整轨](pairball/peak.md)上按应力迹归一不损失物理范数，可由[固定正窗](screening/dyadic.md)读出磁投影 | 排除迹方向全落在额外物理荷的三次层。[双切自由环的共同事件](armmotion/annulus.md)若能排除，亦可消去[全部额外空间](copy/slit.md) |
 
-**单色原格判据。** [同体积首根的次序](comparison/order.md)把 W 化为只读第一分量的条件。在单位立方体内任取一层二进格胞中的一半，与一张固定参照图分别测总磁化特征函数的首个正零点。若 W 失败，就有一张图和同一个正相对余量，使正反两种严格次序都在任意长的连续二进尺度段上出现。这里使用[单色重构](screening/rebuild.md)。实际次序比较仍待证明。
+**只读一份实正场的原格判据。** 在边长 $2^n$ 的立方体内按[预定的一列图](hitting/bias.md)选一半格点。施加沿第一分量的同强正场，强度取所选点总磁化在零场下的第一分量标准差的倒数。在图外比较指定点与一条线段上各点的第一分量磁化，记低于指定点的比例为名次。**W 等价于每个充分晚的固定探针的名次随 $n$ 收敛**，也等价于它在一切等长连续段上的平均之差随段长一致趋零。这里没有使用未知的磁维数。还可检验[同体积首根的次序](comparison/order.md)或[一格换位](hitting/sequence.md)。各判据仍缺实际跨尺度比较。
 
 **主问题。** 在同一自由态上证明非零全格距弱极限 W，并证明其分离磁核共形。W 已蕴含[任意确定性正单位下的非零子列分类](normalization.md)，见[形式化的全列推论](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Result.lean#L24)。[局域首零点收敛](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Result.lean#L19)和[两个独立格距的单侧反演比较](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/cf436bd15eca3e73e0bbd03d654d2a7dcf32284d/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/FirstZero/Ball/Result.lean#L50)分别给出判据，尚缺原格比较。另一条路线是沿 [Ising II 的平面选择](../ising-ii/README.md)找伸缩不变律，再用[局部观测](entropy/README.md)和[极限律的孤立性](isolation/README.md)。
 
