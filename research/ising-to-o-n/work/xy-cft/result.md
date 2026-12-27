@@ -2476,3 +2476,9 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1302 | [实零集上的共同驻定正参照](arrival/reference.md)和[在实际层上作任意阶代入](arrival/mixed.md) | X1291、X1295、X1300 中的主化、[实际展开](analytic/jets.md) | 第一项允许任意物理荷。第二项仍要求基点无三次非磁正底 |
 | X1303 | [正驻定律的多只末环读数](arrival/marker.md)给**[解析零集上实际展开和驻定表的高阶相遇](arrival/meet.md)** | X1302、X1290、[多球磁点](leaf/flag.md)、[整图展开](analytic/armjet.md) | 一条实际链和一份随窗口变化的参照，允许实零层奇异。已满足 X1301 所需的起点精度 |
 | X1304 | **[只须一个聚点没有底能恰为三的非磁荷即有 W](arrival/select.md)** | X1301、X1303、X1296、X1081、[固定柱速度](precision/speed.md)、[弱原函数](isolation/weighted.md) | 撤去对称磁三次重数及驻定图维数限制。尚余每份聚点均有三次非磁正底的情形 |
+| X1305 | [驻定谱尾](extended/tempered.md)和[三次窄带分裂时的横向中心](extended/homolog.md)，经[分次运算](extended/degree.md)、[真实势代表](extended/entrance.md)和[实际更新](extended/feedback.md)得**[任意物理荷下实际步和整盒的任意阶展开](extended/model.md)** | X1297–1298、[中心展开](taylor/center.md) | 只输入一个混合矩 $\rho>1$。有 $d^{\rho-\epsilon}$ 的余项，$d$ 按窗口上盖，未消去最高矩 |
+| X1306 | [零层两点强距](extended/mesh.md)、[两向线性逆](extended/coupled.md)及[相互换基](extended/recenter.md)给[整层漂移各固定阶的 Whitney 相容](extended/whitney.md) | X1305、X1302 的共同参照 | 不限制非磁物理荷。相容性包括全部横向 |
+| X1307 | [横向有限弧](sixshell/fiber.md)、[带标记二阶密度](sixshell/mark.md)、[整盒内外分配](sixshell/interior.md)及[分阶后验](sixshell/reverse.md)给**[各个实驻点上的中心识别](sixshell/match.md)** | [解析厚化图](transport/thick.md)、X1291、X1297、X1305 | 对在整闭包中驻定到该阶的有限弧成立，不要求弧能继续延长 |
+| X1308 | **[主化以后连续除掉各坐标重数，实际一步为解析漂移加相对小量和窗口距离的近 $\rho$ 次](sixshell/divide.md)** | X1300、X1305–1307 | 已有该页的 Whitney 输入。不设非磁荷限制，保留独立的互距余项 |
+| X1309 | [驻定一侧的正似然峰](analytic/positivepeak.md)及[实际一侧只需控制双重触发](analytic/negativepeak.md) | X1297、X1305、[两端地方下界](joining/thin.md) | 任意 $\rho>1$。还要估计实际端较大的粗层事件和细层高阈值事件的联合质量 |
+| X1310 | [正时间口的竖直小矩形](closure/tablet.md)及[任一远坐标矩形删键都能检验同一异常](closure/remote.md) | X1293、[单远盒](twoleg/space.md) | 单片的方向大小任意但固定，未令面积为零 |
