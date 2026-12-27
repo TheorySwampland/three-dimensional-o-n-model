@@ -60,3 +60,7 @@ Ising 的 [plane_endpoint](https://github.com/TheoryLandscape/three-dimensional-
 | Ri7 | **[反复穿出迫使一组实际磁压强有正的有号差](pressure.md)**，任何秩与额外荷均可 | Ri6、[有限次消矩](../equator/mean.md)、[强场整圈](../equator/loop.md) |
 
 因此可以改为在一个聚点附近排除这种有号差同反复穿出并存。此前[秩一的下界](../equator/section.md)依靠沿一维弧的解析峰宽，现用对称速度方程承担此项。上盖需要优于未归一的速度一次量，只有固定强度磁压强的逐点收敛仍不够。
+
+## 用全体解析参数作同坐标的参照
+
+[有号自由壁的强场估计](../massive/annulus.md)使[空间展开](../massive/polymer.md)可支付完整体积。[移动模板和局部微分](../massive/README.md)把这项上盖转给驻定弧，继而使强球源的常数对全部参数一致。于是 [Ri8 同一窗口内的配准](sheet.md)可以在满维图上使用真正和实际磁柱值相同的解析参照。这一步没有再索取邻近真实聚点的存在性。还需把实际方程在磁图附近的误差估到该窗口的尺度内。
