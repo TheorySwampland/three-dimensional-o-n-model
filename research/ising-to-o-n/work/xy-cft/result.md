@@ -2457,3 +2457,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1283 | [补读的前驱](sixshell/order.md)及[逐层试验](sixshell/draw.md)给**[正驻定律的地方下界](sixshell/trial.md)** | X1277、X1282 | 支撑半宽按截断量四次，常数与迭代长度无关 |
 | X1284 | [清空细骨架](closure/support.md)、[联通障碍](closure/obstacle.md)、[网格下密度](closure/net.md)及[极小集](closure/minimal.md)给[预定片的严格维数](closure/thin.md) | X1273、[两色截断](risk/bands.md) | 预定极小性尚需与依样本选择的集合接合 |
 | X1285 | **[两色强迫处可同时赋四向](closure/forced.md)**和[端组的全部旧号表](closure/palette.md) | X1284、[强点对的传递](twoleg/link.md) | 尚需把强迫集合外的其余点并回 |
+| X1286 | [真磁场上的局部误差积](leaf/truemark.md)及[所有下一层误配的编码](leaf/pathcode.md) | X1269、X1271、[任意固定深度](sixshell/array.md) | 允许在分离的盒中直接按真芽取局部预测 |
+| X1287 | [逐腿光滑差窗](extended/mollify.md)给[单球全部图在预定高矩下仍有逐标记幂](extended/superpose.md)，用于[固定个球](extended/assembly.md) | X1278、[两套截止](tag/double.md) | 不需 X1281 的多球事件积 |
+| X1288 | [球芽上的条件失配量](tag/portion.md)和[多球磁点](leaf/flag.md)给**[任意支数与任意嵌套的多球估计](tag/forest.md)**，可替换 X1281 的多球事件积 | X1278、X1287、[径向有限报告](analytic/radialword.md) | 现只需相隔的嵌套环上有联合失配量上盖，取总变差时可只用单球二阶 |
