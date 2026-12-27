@@ -1409,3 +1409,15 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X681 | [正距互信息的端点比较](cofinal/first.md)和[物理一阶向量](cofinal/score.md)可[任意阶数跨场匹配](cofinal/match.md)。[分区乘积](selection/score.md)及[离切口小盒](selection/probe.md)在缩缝中可用同一扰动 | X629、X657、X591、X590 | 先固定正距片和扰动。匹配不保证正反位移相反 |
 | X682 | [规范分裂](cofinal/split.md)给[同一位移的有号一阶式](cofinal/average.md)和[局部酉乘积检验](cofinal/atom.md)。同形表 $N$ 个实位置的[方差比较](cofinal/replicate.md)将信息差控制为 $C(1+\log K)d_N/\sqrt N$ | X681、X679、X629、[最大相关](../ising-ii/maximal.md) | $d_N$ 为多位置共同输出的距离，可能随 $N$ 增大。未取得势差在实际步长单位下的高阶界 |
 | X683 | [全倍率真面熵](pulserow/tilt.md)给[有序访问中的熵代价](pulserow/ballot.md)。[自由端整截面的反向对数矩](pulserow/cylinder.md)排除同截面自由柱的稀有低能态 | X630、[六面预测](../continuity/prediction.md)、[补棱](entropy/iterate.md)、[热对角](operator/return.md) | 尚缺访问内的次线性熵上盖。柱结论没有涵盖整只球壳 |
+
+## 原格特殊共形读数、正场剂量和相对迹
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X684 | [重叠磁窗的无接触传递](aperture/contact.md)与[实际转动误差](aperture/rotation.md)可取同一步长。若 $\mathcal V_z=0$，[一次齐次得分](aperture/vector.md)在[反对称插入消去](aperture/axial.md)后为 $2\int y\langle z(y)F\rangle\,dy$ | X664、X663 | 伸缩与特殊共形两类固定测试合取可检出 $z$。须根改动及模板导数的增强折扣步长，未排除单位差商的所有固定测试趋零 |
+| X685 | [双份短偶极权](column/dipole.md)给[连续正场长波四阶系数](column/quartic.md)和刚度导数的严格余量。[无界实偏移](column/gradient.md)下的[长波压强密度](column/action.md)有梯度 Hessian 公式。[真实转角](column/chord.md)保留弦长余量 | X421、X470、X531、[相位下界](../embedding/phase.md) | 无 W。无界实偏移需斜率小。未给多圈真实转角的局部压强极限 |
+| X686 | [正端点的 Mellin 坐标](column/mellin.md)在一个强度上已可判等。[实际切向内积](column/tangent.md)及[共同剂量段](column/packet.md)保留峰上的非零极限 | X421、X470、X528 | 可数或无限读数容许与每份固定读数正交的余量 |
+| X687 | [全部阶乘密度](column/table.md)在匹配单位后给固定物理盒的带权变差上盖，低剂量端多一正幂。[真实剂量更新](column/dose.md)给二次余项与标尺修正 | X686、X421 | 在相对紧局部源族上取强切向。未控制随相关长度增大的盒 |
+| X688 | [光线积分和抛物线曲率](pairball/cluster.md)、[相反零向旋转](pairball/opposite.md)与[推进平均](pairball/gaussian.md)使[物理自旋的两重交换](pairball/spin.md)可在[磁标量](pairball/scalar.md)上读。[抛物线窗口](pairball/quadratic.md)及[法向正则性](pairball/bandwidth.md)覆盖[热磁点](pairball/thermal.md) | X538、X599–601、X434 的光面计算 | 任一磁聚点。另在 W 下[一次标准份额](pairball/support.md)占满等价于整锥支撑为一 |
+| X689 | [质量预解恒等式](pairball/resolvent.md)和[连续伸缩读数](pairball/scale.md)使零迹时外楔半径保持磁一次。由[相对迹的质量曲率](pairball/relative.md)和[近共形漂移](pairball/drift.md)得到[整轨的维数差和正余量](pairball/orbitcost.md) | X688、X663、X610 | 需相对迹折扣上盖才作首阶展开。未得全部整轨的误差符号 |
+| X690 | [小异宿上保留两端的有限维曲线](pairball/passage.md)同时表示全部分离磁矩的相对差 | X689、X654、X663 | 要求所有峰均能在固定磁读数中检测，未排除隐藏方向 |
