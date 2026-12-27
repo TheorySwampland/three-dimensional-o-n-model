@@ -155,6 +155,7 @@
 | B97 | [原格窄窗的增长阶数](work/separation/polynomial.md)及[运动壳的纵横极化](work/separation/boost.md) | B96 的谱记号、B81–B82、B79、B78、B29、M34、M36、XY 复快度 | 无序自由 XY，$R=1/m_{\rm ax}\to\infty$。在 $\big(\sqrt{4+\lvert p_*\rvert^2},p_*\big)$ 的任一固定有界开邻域，$s=E^2-\lvert p\rvert^2$ 的三分量多项式矩阵及原格纵横投影各自的矩阵按 $R^4$ 定标，均至少为 $e^{-C(n+1+S_R)}$ 倍单位阵。$n\le A\log R$，$A$ 任意固定，无需假设 $S_R$ 有界 |
 | B98 | [移动能差截断](work/separation/cutoff.md)与[两片真空局部荷](work/separation/contour.md) | I47、B78、B28、B82、XY 小盒截断 | 自由 XY，$0<b\le\beta_\chi$。可随格距分母 $D$ 选取有共同固定阶导数界的能差截断，固定低能带的局部荷交换误差为 $O(e^{-cD})$。在 B78 的两片分离几何内，两类时间高斯宽度取充分大的常数乘 $D^{-1/2}$，真空局部荷恒等式亦有此精度 |
 | B99 | [固定格距的全阶矩阵与正对数容量](work/separation/capacity.md) | B97–B98 | 同 B97，每个充分大 $R$ 的全部整数 $n\ge0$ 同时成立，无柱界及预算上界。任一固定单位极化或实际纵横投影的窗内自谱推至 $s$，支撑的对数容量有与温度无关的正下界。在任意 $k\ge1$ 个实数中心各删半径 $e^{-C'k}$ 的窗，余质量仍至少 $e^{-C''(k+1+S_R)}$，未证绝对连续 |
+| B100 | [对数积分和最短实时间窗](work/separation/clock.md)、[分离磁点的真空低能谱](work/separation/packet.md)及[磁接触列的流谱下界](work/separation/visibility.md) | B79、P29、B98、P8、B81、P5–P6、B24、XY 低能谱锥及重叠比较 | 零场自由 XY，$0<b_R\le\beta_\chi$，磁二阶局部有界且有一对分离同色窗配对下极限为正，允许磁二点有原点质量。若每个 $a>0$ 有支于 $[-a,a]$ 的实偶概率窗 $v_{a,R}$ 使 $\int\lvert\widehat v_{a,R}\rvert^2d\sigma_R$ 一致有界，则任一法向谱模糊聚点有 $\limsup_j 2^{-4j}\sigma([0,2^j])\ge c>0$。对数积分尾一致可积即够 |
 
 ## I 多流与局域性
 
@@ -703,6 +704,8 @@
 | R105 | [空带两侧的共轭范数](work/radial/holder.md)与[同阶积分给出的复位置界](work/radial/scatter.md) | G264、R72、M137、L85、R95、D65、L39、D63、L126、L93、XY 平移插值 | 连续普通概率的正距复平移二阶界在小复邻域可换为任意一对普通共轭范数。加真点共同旋转和局部修正角，G264 的 $k$ 点表只需同阶 $k$ 点分离积分上界，偶数 $k$。截于 $L$ 的各最近距 $r_i\ge1$ 时，独立复平移半径 $c_k r_i$ 内有 $C_k\prod_i a_L(r_i)$ 上界，与总直径无关 |
 | R106 | [真空四阶零方向](work/radial/fourth.md)、[固定光滑窗](work/radial/smooth.md)及[二阶以上的矩](work/radial/fraction.md) | R102、G188、R101、G8、G31、R104、L54 | 同 R102 的单正方形和二点输入，逐实光滑紧支窗只给某个共同 $2+\epsilon$ 阶矩上界，即有每个此类有旋窗的实际四阶累积量下极限严格正。若只给单位动量二点上界，则一枚显式无穷卷积光滑窗及其固定平移、旋转和缩放像有此结论。未由此排除单独的互离 Wick 取等 |
 | R107 | [有界操作重叠检验 Gaussian 流](work/radial/visible.md) | R101、P35、L181、L178、R102、R106 | 真实 GG 实质量紧段，实时间 $5/4$ 阶 Gevrey 流酉矩趋于 Gaussian 的 Weyl 矩。若零质量原子 $w=0$ 且二点半距比有界，则单极与每只固定双锥的局部换荷重叠趋零。若 L178 的双对数在零处一致可积而重叠上极限为正，则 $w>0$ 且短距二点比的对数满足 R102 的必要下界。无需四单极读数 |
+| R108 | [共同切向背景的反射正性](work/screen/cut.md)及[任意实背景板分别收缩](work/screen/transfer.md) | R100、R103、R10、S11、H1–H2、R98、R93、XY 扭转和李杨比较 | 同 R103。切面邻带保持同一静态切向实背景，两因子的拼接矩阵各自半正定，磁因子允许严格内置的磁点。任意实光滑紧支三分量背景在板内支撑时两板算子分别收缩，$P(A),-\log V_R(A)$ 均非负、和至多 $E_0X(A)^2/2$。未证两因子各自为经典特征函数 |
+| R109 | [其余一荷存在时的规范流变分](work/screen/label.md) | R98、R94、R1、R80、S11、R97、R93、XY 磁分箱与扭转 | 同 R98 的共形磁场、柱界及非零磁应力，$1/2<\Delta<3/4$。固定互异单位磁点词 $a$ 与实光滑紧支背景 $A$，沿 $n$ 的相位补偿磁偶极经 $f$ 积分，归一实部趋于 $\int f\,\langle a\rangle_A$，按 $4\pi B_J h^2$ 除的虚部趋于 $dP(A)[fn]\langle a\rangle_A-\partial_{fn}\langle a\rangle_A$ |
 
 ## G 规范场与响应
 
