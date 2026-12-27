@@ -59,7 +59,7 @@ $$
              \big(\mathbb E_\nu V_p(a_J,a_J)\big)^{1/2}.             \tag{2}
  \end{aligned}
 $$
-取 $J_t=\mathbf1_{\{\mathcal N_\delta(\Gamma,t)\le M\}}$。能量展开中第一坐标相隔小于 $\delta s$ 的项至多 $M$ 乘整桥在紧盒的时间；其余项去掉两个指示，用[末图的弦 (3)](../axispair/chord.md#旧路后的一根弱桥)，时间对积分除以 $e^2$ 后的一次均值至多 $C_\delta$。于是
+取 $J_t=\mathbf1_{\{\mathcal N_\delta(\Gamma,t)\le M\}}$。能量展开中第一坐标相隔小于 $\delta s$ 的项至多 $M$ 乘整桥在紧盒的时间。其余项去掉两个指示，用[末图的弦 (3)](../axispair/chord.md#旧路后的一根弱桥)，时间对积分除以 $e^2$ 后的一次均值至多 $C_\delta$。于是
 $$
           \mathcal G\{\mathcal N_\delta\le M\}
             \le \sqrt{\epsilon_s(CM+C_\delta)} .                    \tag{3}

@@ -18,7 +18,7 @@ $$
                               \longrightarrow 0
                                   \quad\text{依测度} .\qquad}       \tag{1}
 $$
-这里没有第三枚时间，不需要在原路触发 $\sigma$ 时就预知 $I_t$ 的位置。若 $\eta_s=o(d^{2+\epsilon})$ 对某个固定 $\epsilon>0$ 成立，则也不要求 $d$ 有正底。
+这里没有第三枚时间，不需要在原路触发 $\sigma$ 时就预知 $I_t$ 的位置。若 $\eta_s=o(d^{4+\epsilon})$ 对某个固定 $\epsilon>0$ 成立，则也不要求 $d$ 有正底。
 
 取 $t<u<v$，令 $x=I_t,\ y=I_u$ 落在两座预定的第一坐标相隔 $\delta s$ 的盒 $sX,sY$ 中，$v$ 仍落在 $D$。记 $R_p(x,y)$ 为末图同时从 $x,y$ 各接一臂到 $f$ 的共表质量。用[两刀接弦 (2)](prong.md#在两路之间接弦)卸下 $t,u$ 之间的整段。前段从 $W$ 接第一条臂至 $f$，后段从第二条臂的 $f$ 倒读至 $y$ 再沿原路到 $f$。后一条 $f\to f$ 仍有 $v$ 这一标记在 $D$，前一条 $W\to f$ 仍能在 $t$ 以前读取 $\sigma,D$。把 $v$ 改读成第二路的时间，移去原顺序的限制，得到
 $$
@@ -27,7 +27,7 @@ $$
         \mathbf1_{\{x\in sX,y\in sY,\ I_v\in D\}}
                          \frac{R_p(x,y)}{e^2}\,dt\,du\,dv\\
   &\qquad\le \int S_{XY}L'(D)\,d\Pi
-        \ \lesssim_{\delta,\epsilon'}\ d^{-2}\eta_s^{1-\epsilon'}
+        \ \lesssim_{\delta,\epsilon'}\ d^{-4}\eta_s^{1-\epsilon'}
                           \qquad(0<\epsilon'<1) .                    \tag{2}
  \end{aligned}
 $$

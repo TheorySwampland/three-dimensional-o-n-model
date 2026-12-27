@@ -40,7 +40,7 @@
 取三、四分量、W、宽纪录、向外条件和有效空带。$p$ 是新开的 $W\to f$ 弱桥的整条末图，$e=b_s/\sqrt{g_s}$，$d=b_s/g_s$。假定真实停法 $\sigma$ 选出的格点集 $D$ 在末图另开的 $f\to f$ 桥上时间均值趋零。
 
 1. [有界方差的末图探针](../axispair/dual.md)和[单桥弦](../axispair/chord.md) → [一条续臂](graft.md)，[整段响应](pulse.md)。在 $I_t$ 的末图响应不低时，若 $\sigma<t<u<v$ 且 $I_v\in D$，从 $I_t$ 另接一臂换掉原后段，则新主桥上承载接点的每个固定小段对 $I_u$ 的磁响应总和除以 $e^2$ 都须发散。
-2. [高度分离的合格角词](../frame/chamber.md)和[单桥弦](../axispair/chord.md) → [两根桥之间加弦](prong.md)，在任何 $d$ 得一次界。由[每行的平方和](../frame/array.md) → [按最大生成树选角](bottleneck.md)，弦权乘 $d^2$ 后有全部固定阶矩。
+2. [高度分离的合格角词](../frame/chamber.md)和[单桥弦](../axispair/chord.md) → [两根桥之间加弦](prong.md)，在任何 $d$ 得一次界。由[每行的平方和](../frame/array.md) → [按最大生成树选角](bottleneck.md)，弦权乘 $d^4$ 后有全部固定阶矩。
 3. 第二步和[末图加两臂](prong.md#末图上两条非弱续臂) → [奇异余时以前的响应消失](quench.md)。$d$ 有正底时，在 $\sigma<t<v,\ I_v\in D$ 的两刀测度上 $V_p(I_t,f)/e\to0$。再用树界 → [响应的全部时间积分](shroud.md)，连同时间上的大值均消失。尚未由此排除奇异余时。
 
 ## 弱桥与真空圈的共同极限
