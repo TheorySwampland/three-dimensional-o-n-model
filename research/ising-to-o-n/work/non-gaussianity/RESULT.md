@@ -169,6 +169,7 @@
 | B121 | B116、[有限图角荷稳定性](../continuity/cone-source.md) | [分组压强](frame/pressure.md)及[带内中心化](frame/center.md)使普通腿的插入在任意两张远层之间趋于原图均值乘整层转移，全部固定分量。三分量的[实锥插入](fock/pairpressure.md)、[随机角压强](fock/group.md)、[多仿式取根](fock/release.md)、[真点调制](fock/carrier.md)和[薄层积分](fock/ribbon.md)还允许法向分离的二荷。各自有向外幂条件 |
 | B122 | B116、B121 | [先剥普通端口](fock/pursuit.md)令所有所需行可取任意 $0<\delta<1$。[真二荷各设一个可删伙伴](fock/freecenter.md)给三四分量的整层中心化，无 W。另有[面对角的成组位移](fock/slant.md)和[多尺度平滑](fock/steer.md)给空间分离真点的各阶格差 |
 | B123 | B115、[空背景实根式](larger/spectral.md) | [多模板一起取二阶范数](frame/array.md)在三四分量给旧桥以后磁行误差的统一平方和，不要求原图行本身平方可积 |
+| B124 | B122、B123 | [从带到空间](fock/spatial.md)准许真点在任意方向分离。[盒外预测](fock/exterior.md)对三四分量预定的普通磁窗给失效尺度数的幂次尾界，指数依赖失效比例 |
 
 ## 桥、圈和磁链
 
@@ -381,6 +382,10 @@
 | C205 | C204、C203 的实根测试、B118、[弱桥的极点比较](saturation/weak/pair.md) | [单根与双根](frame/intercept.md)给任意弱端在当前图上的逐位下界。[终点壳取等](frame/restart.md)在三四分量恢复全部一访、有序二访及物理终点附近的正时间。另一端为未动侧体积窗，仍需 C204 的条件 |
 | C206 | C203 | [分享一根弱腿](harmonic/sharing.md)与[整张平方和](harmonic/twolabel.md)给活动端和无穷远端同号时的二次磁表。由[真点的方向值](harmonic/samepoint.md)、[二荷的强回归](harmonic/doubleroot.md)接[多枚分离点](harmonic/manyroot.md)，适用于全分量 |
 | C207 | C202 | [一根有号窗](forecast/eight.md)令 Dirichlet 候选的异轴式与对应四阶型之比至多 $-8+o(1)$，覆盖牛顿核。尚缺来自格点的相反界，[圆周短图](forecast/cycle.md)排除一条更强的有限图符号 |
+| C208 | C205、[初始图终点锥](saturation/weak/cone.md) | [沿壳二阶取和](frame/narrow.md)控制旧桥以后真实终点的全部法向。连续 $k$ 层上时间势小于小常数乘 $k$ 的权重至多 $C/k$ |
+| C209 | C206、C203 | [异号首达与远端](harmonic/crossed.md)、[加二荷](harmonic/crossmark.md)及[任意实轴](harmonic/allaxis.md)恢复全色强回归。[有序标记](harmonic/ranktime.md)在至多 $N-1$ 处给到无穷桥与首达报告的联合总变差。另有[矩阵差](harmonic/mobile.md)只读经过标记的主路 |
+| C210 | C209、[当前磁表](fock/cap.md) | [只有一枚远端](overlap/remote.md)用[两份判别式回拉](overlap/pullback.md)和[多项式次数](overlap/intercept.md)给[全色分离表](overlap/allaxis.md)。首根有正底时[一访的联合密度](overlap/rowwise.md)可去掉截区并保留真实两格点 |
+| C211 | C202、[四阶报告](forecast/four.md) | 三四分量的[一处自由端](forecast/capacity.md)由另三处的磁势上界控制。正漂移时[任意形状的三窗](forecast/spread.md)有可积性幂次增益 |
 
 ## 极点尺度与双层压力
 
@@ -544,6 +549,7 @@
 | D154 | D149、D150 | [外端优化](overlap/outer.md)给杀死系数和时间余项界。[移动实标记](overlap/displace.md)和[后段补偿](overlap/compensate.md)限制首根消耗概率。另在至少五分量给[矩阵势](overlap/thermal.md)及[两层实角](overlap/layer.md)的额外核上界 |
 | D155 | D154 | [任意水位](overlap/perimeter.md)在参考桥少去的开侧区域控制旧表筛选后的额外系数，并把势送至无穷，得到入口投影与迹跳率的不等式。至少五分量 |
 | D156 | D150、[首达表](fock/active.md) | [回到原入点](overlap/retrace.md)在至少五分量正首根分支给同一真点起讫时开侧的一访为零 |
+| D157 | D156 | [两根入点的同号排除](overlap/neutral.md)将返回一次的零读数推广到任意分离的平面荷表。至少五分量、首根有正底 |
 
 ## 尚缺的蕴含
 
