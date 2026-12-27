@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H859–H860 对三、四分量[同向场下的半径与整颗星](work/turn/pin.md)给出无截断的一访界，允许同时钉住任意多点。H856–H858 将三路转到[额外空间轴的补槽条件](work/coneprobe/rank.md)，秩二情形已得符号。
+
 H853–H855 用[一根空轴的条件预测](work/turn/clock.md)控制只有两根强空轴时的三条指定路。在异常狭窄的实场相界旁，给活动路按时间乘权必须对[低精度报告](work/turn/length.md)有可测影响。
 
 H838–H842 给出[热臂极值的一致条件](work/enhancement/brake.md)和四分量径向方程的[反号例](work/enhancement/forked.md)。H843–H849 将完整自旋、无向轴的[稀疏抽取](work/manyaxis/axispressure.md)推进到任意改权的熵收缩。自由定心异常另需[弱精度中带](work/rim/sieve.md)在补读幂次多个位置后仍有足量未解释信息。
