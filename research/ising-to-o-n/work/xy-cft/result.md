@@ -2471,3 +2471,5 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1297 | [正驻定球面弱矩](extended/tube.md)、[整胞谱](extended/weak.md)和[移动带响应](extended/transit.md)给**[实际链减驻定律在全盒上是磁响应加超一次余项](extended/pivot.md)**，并有[全部较低矩](extended/fraction.md) | X1291、[根左逆](analytic/frameinverse.md)、[更新与配对](joining/order.md) | 不限制非磁荷。前提为某一严格大于一的矩有折扣互距上界。最高矩本身的超一次余项未得 |
 | X1298 | [移动磁响应的体积开根矩](extended/circle.md)、[实驻定参数切向恰在三次带](extended/tangent.md)和[正底外行](extended/wind.md) | X1297、[整盒复上盖](leaf/report.md) | 驻定参数可沿实弧。切向外的磁窄带仍可分裂 |
 | X1299 | [无需真实速度检测的同柱首出判据](sixshell/exit.md) | [共同轴](analytic/cover.md)、[字母单射](relative/step.md) | 只须同柱参照及窗口内二阶强互距的充分改进。基点有三次非磁正底时还需要证明此改进 |
+| X1300 | [主化图内从实驻定点出发的短路](arrival/resolve.md)，[有限弧上的移动表极限](arrival/contact.md)给**[真实控制场在解析参照上的两种积分余项](arrival/residue.md)** | X1295 的同一报告选择、[厚化](transport/thick.md)、[解析替代](transport/force.md)、[移动约束](analytic/coordinate.md) | 无三次非磁正底。表误差可与漂移同阶，速度方程额外得到小量 |
+| X1301 | **[只须移动展开在一处驻定参照上达到高阶精度，即有对一切速度都有效的相对漂移](arrival/path.md)** | X1300、[有限阶的控制误差](analytic/control.md) | 还需验证起点的相遇。路长按终点漂移的固定正幂计，未用到聚点距离的幂下界 |
