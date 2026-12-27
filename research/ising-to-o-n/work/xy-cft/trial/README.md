@@ -9,3 +9,6 @@
 | T3 | [不动律的双向代表列](orbit.md)保留 T2 和有共同原函数的更新式 | T2、[平滑相邻步](../analytic/commute.md)。不要求势的不动性 |
 | T4 | [零梯度部分的三个平移差](flux.md)。有限表上只检查局部记录即可消去 | T3、[相对一步](../equator/balance.md)、[整盒配对](../equator/reverse.md)、[对数步的层尾](../rarity/lift.md)。需中心配准 |
 | T5 | **[全部大似然比只需地方及外圈检验](pair.md)**。包括[极端部分](../rarity/gap.md) | T2–4。抽取两份概率逐表较小者作比较，不要求高能磁带 |
+| T6 | [把可用幂放到首个不低于三的非磁底能以下](rate.md)。近端用真二阶，传递中每次留磁模板及高度误差 | [低底整荷消去](../extended/restriction.md)、[两段传播](../rarity/transfer.md)、[真二阶起步](../analytic/remote.md)。条件只在基点 |
+| T7 | [局部截幅直接按总和收费](weight.md) | T5、[外圈估计](../extended/exterior.md)。祖先半宽可到任意低于 $d^{-\rho/3}$ 的固定幂 |
+| T8 | **[一个秩至多一且无指定区间非磁底能的聚点推出 W](rank.md)**。所需区间 $[3,3+3/\sqrt2]$ | T6–7、[实际秩一穿越](../analytic/selection.md)、[固定参照](../rarity/lift.md)、[对数盒峰](../rarity/peak.md)。不要求自三点或四点有限部分非零 |
