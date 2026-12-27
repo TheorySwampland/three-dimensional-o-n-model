@@ -2405,3 +2405,5 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1233 | [有同号横簇时的断环下界](closure/sandwich.md)及[接出点在商空间的零维像](closure/quotient.md) | X1217、[方向像](pulserow/ratio.md)、[实际载体](pulserow/carrier.md) | 仍允许只有任意短的等价点对积累 |
 | X1234 | [条件矩可分别指定](sixshell/reservoir.md)和[只用真实分数的条件方差逆](leaf/variance.md) | X1228、X1230 | 两种单次转移工具，沿整条路径另需相乘 |
 | X1235 | [等变光滑模板按整链换图](massive/template.md)及[体积级碰撞积分](massive/point.md)给球面磁压强在驻定弧上取对数前的统一复界 | X1232、[固定磁带](analytic/spectrum.md)、[驻定磁表](leaf/formal.md) | 只在实基点用自由壁，尚需对数低次的局部分配 |
+| X1236 | [完整球面上的一次局部微分](massive/local.md)和[各连通区域的全部阶](massive/activity.md)给**[收敛驻定弧的压强在所有球面半径上有共同解析邻域](massive/analytic.md)**，复源局部导数亦有空间伸指数 | X1231–32、X1235、[驻定球孔式](leaf/formal.md) | 正源有固定上下界。驻定弧毋须为正律。未将此解析性用于真实一步 |
+| X1237 | [真实权的参考转移](leaf/tilt.md)及[稀疏批内的加权条件平均](sixshell/tilt.md) | X1234 | 还须控制不同前缀间的组合 |
