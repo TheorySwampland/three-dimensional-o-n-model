@@ -1968,3 +1968,11 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1015 | [六个偏心整字](pruning/eccentric.md)和[内带压缩](modulus/exclusion.md)给[两薄壁配对](modulus/outerleg.md)，[方向平均](pruning/triangle.md)给球面闭链的角多项式 | X982–983、[两带混差](interior/sleeve.md) | 共同保留两壁的普通报告。未消去三顶点项 |
 | X1016 | [有限单腿](operator/replacement.md)与[任意阶检测](operator/filter.md)接[真球热浴](operator/bath.md)。[两球删位](guard/pair.md)和[互离小团](guard/degree.md)限制整网测试 | X985–986、X715 | 检测测试本身亦有慢分量。外围预测的影响尚未消去 |
 | X1017 | [平行面投影](rayleigh/face.md)、[赤道代表](rayleigh/rotation.md)、[双曲逆核](rayleigh/kernel.md)与[跨赤道零频](sampling/equator.md) | X987–989、[有限带矩](oddgain/fixed.md) | 未证单侧支撑或随原表分辨率的统一性 |
+
+## 非磁三次层与小角集中
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1018 | [整壁旋度](extended/curl.md)与[完整物理峰](extended/peak.md)在全部物理空间得到三次梯度，保留非零性。[零秩局部静止](extended/quiet.md)只须非磁空间无能量恰好为三的态 | X990、[真实球面态](pairball/radial.md) | 基点为任一不动场。未断言非磁三次梯度能由磁矩检测 |
+| X1019 | [标量和矢量的共同消元](extended/filter.md)、[单腿消去](extended/contact.md)给[三次速度](extended/history.md)及[空环四点变分](extended/triad.md)。**[按低带作局部选择](extended/choice.md)** 将 X994 的物理例外限制在非磁能量至多三 | X1018、X991–994、[低荷下界](pairball/charge.md) | 有维三方向时只要求非磁物理空间在三及以下为空。非磁例外若出现，能量至少为 $2\Delta_2>2$ |
+| X1020 | [真弧平均](selection/hinge.md)和[正角表](equator/coarse.md)给 $m(P)+\mathcal F(P)\le0$。[双支点](equator/pivot.md)把薄口费用中 $w/l^2$ 改为 $w/l$ | X1000、X998、[两支点](entropy/band.md) | 反向所缺恰为 $h\lesssim T^{-\sigma/(3-\Delta)}$ 的非负角损失，任取 $0<\sigma<1/3$ |
