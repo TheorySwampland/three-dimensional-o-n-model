@@ -1151,6 +1151,8 @@
 | H249 | [同尺度立方体方差](work/thermalrow/fejer.md)，扣除近块的绝对响应和实际倍增估计去掉对数，给定半径上界时端点余量有显式下界 | A2，A11，B110，H18，H163，H185，H248 |
 | H250 | [任意两个远窗的零场响应](work/rigidity/probe.md)，取向平均后由两纯态均值的球面梯度内积给出方向系数，测试可只要求先验可积 | H234，H239–H241，原单元的[有序旋转](../ising-to-o-n/work/uniform-phase-diagram/ordered/rotation.md) |
 | H251 | [真实横轴符号簇的长连接](work/rigidity/cluster.md)，原点星局部得分的条件增量测出刚度对数温导，负部判据只留一根轴的长度表 | H239，H242，H250，原单元的[横轴符号唯一](../ising-to-o-n/work/continuity/resample.md)与[刚度边缘](../ising-to-o-n/work/uniform-phase-diagram/ordering/stiffness.md) |
+| H252 | [两个负号的逐系数反例](work/twomark/negative.md)，每个整数 $N\ge3$ 均有负值，包括高围长四正则二分图，可细分嵌入三维格。附[整数例子](work/twomark/example.py) | [四线通道](work/inequality/cut.md)的张量记号，[高围长归约](work/inequality/regular.md)，原单元的[系数定义](../ising-to-o-n/work/dimer-hit/parity.md) |
+| H253 | [磁化率分子的逐边次数](work/twomark/slope.md)，同时对全部真键取齐次温导、求和全部磁点之后仍有负系数，负部相对量可达总次数的一次幂 | H252 |
 
 ## 尚未闭合的目标
 

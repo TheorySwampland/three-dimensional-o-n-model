@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**逐项比较的障碍。** [四价图的两个负号](work/twomark/negative.md)在每个整数 $N\ge3$ 都可为负。先把真实温导的全部位置和两个磁端点求和，[逐边次数的负号](work/twomark/slope.md)仍可保留。不排除先按温度总次数或空间几何求和的正性。
+
 **可和分支的绝对响应。** [轴向二点尺度](work/thermalrow/axis.md)经[实路径移动](work/thermalrow/middle.md)和[圆周平均](work/thermalrow/circle.md)给出[按位移和键距的平方和](work/thermalrow/sum.md)。任意各自选符号的全格真键响应按磁点位移的二范数至多为磁化率乘同温比热加一的平方根再乘常数。[同尺度能量截断](work/thermalrow/fejer.md)在磁化率倍增时直接扣除近块方差，去掉原来的对数损失。
 
 **四分量的冻结平面。** 在 $N=4$ 零磁化发散点，[整盒旋转再用最后离开](work/enhancement/weak.md)给出按原温度抽半径、降低圆周耦合后的退火指数衰减。退火磁化率和指数质量的阈值已定位。尚需证明强侧有序及与真实变温的比较。
