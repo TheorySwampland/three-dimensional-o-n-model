@@ -1746,7 +1746,7 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 
 | 编号 | 结论 | 上游 | 外加条件和未决项 |
 |---|---|---|---|
-| X891 | [白表独立稀释](aperture/thin.md)传到两份原格律的相对熵、平方 Hellinger 距离和[同阶高矩](aperture/power.md)。另有[逐次数条件 Poisson 表示](column/fock.md) | X819、X853、X772 | 给定公共资料后逐块加噪，保留率与精度比同阶 |
+| X891 | [白表独立稀释](aperture/thinning.md)传到两份原格律的相对熵、平方 Hellinger 距离和[同阶高矩](aperture/power.md)。另有[逐次数条件 Poisson 表示](column/fock.md) | X819、X853、X772 | 给定公共资料后逐块加噪，保留率与精度比同阶 |
 | X892 | [已知一色的横向矩](column/cross.md)和[双色同窗的逐值比较](column/abel.md)给出[反号擦除](column/erase.md)、[无向角](aperture/axes.md)和[无向报告密度矩](aperture/even.md) | X891、X819、X785 | 预定两侧矩阶后取足够小的固定增益，余每块一枚反号 |
 | X893 | [逐格选轴](column/axis.md)、[一位阈值](aperture/ridge.md)与[任意秩共同选轴](column/panel.md)给[分档单轴](aperture/frame.md)比较 | X891、X892 | 保留方向，可限同一窄角内，尚未统一所有块的选轴 |
 | X894 | [直边相位抵消](oddgain/line.md)可有[任意强线性源](oddgain/twistline.md)，给[信号数及白噪声下界](oddgain/coding.md)和[整板高矩](oddgain/array.md) | X839、X697、X499 | 不动场中若有额外物理荷。热压缩的能量阈值随直边变细而发散 |
@@ -1778,3 +1778,11 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X910 | [平面弱报告的有向森林界](surplus/grove.md)、[网宽及保留率](surplus/fleet.md)给[整网换表的信息上界](surplus/exchange.md) | X882、X869、X839 | 真实二荷比网宽。预留固定远字母，先送格距 |
 | X911 | **[任一磁聚点的每个平面开片上，两色等时线性迹生成局部磁角](surplus/trace.md)**，整面给定后两侧条件独立 | X910、X869、X494 | 不假定聚点不动。不排除物理额外荷 |
 | X912 | **[一张平面上的一份标量迹判等](surplus/slice.md)**，固定方向场 $\cos(\vert x\vert^2)M^1+\sin(\vert x\vert^2)M^2$ 的分离点矩或所列标量投影律确定任意磁聚点 | X911、X870、[物理网内在性](cofinal/intrinsic.md) | 点矩只需一份维数大于一的点集。标量律允许有限能量测度，尚未证原格收敛 |
+
+## 纵色条件下的分档二点表
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X913 | [稀疏强表的正负阶密度](aperture/sparse.md)、[双端带标记](aperture/marked.md)和[局部预测](aperture/posterior.md)给出[大阶尾](aperture/intense.md) | X891–893、X772 | 两项实测稀释精度。预测上盖不按总观测体积计费 |
+| X914 | [近轴符号转移](column/flip.md)与[条件横色的重叠](column/stable.md)。[全给真纵色](column/posterior.md)时横色负阶密度无强度门槛 | X893、X892、[横轴实稳定](pressure/longitudinal.md) | 部分纵色时须先在给定真纵色的律下平方，不能换成平方均值 |
+| X915 | [横向重叠按块求和](aperture/bands.md)、[算子与平方和两范数的折扣](column/trade.md)及[纵向输出后的径向增益](aperture/radialcost.md) | X913–914 | 逐输出可自适应控制，固定增益需排除坏输出 |
