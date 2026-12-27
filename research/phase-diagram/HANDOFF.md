@@ -6,6 +6,8 @@
 
 ## 首先接续的全分量问题
 
+排除重入可直接读[严格零场三处共线检验](work/thresholdshell/collinear.md)。新结果 H226–H238 沿变场频带、双能量及镜面估计得出。仍须在真实三维格上控制共线短长两键协方差的归一化负部。用不变测试已无须先选向。阈值重合仍需独立论证。
+
 最简统一检验见[逐点单层判别](work/thresholdshell/layer.md)和[双向有限周期判据](work/thresholdshell/equivalence.md)。后者在主命题成立与失败时有严格间隔。它已去掉有序内部的干扰，只用一个增压、同一张与外场和温度无关的测试函数。仍须给出有号温度积分的上界，或在格上另证单层判别取一的温度至多一个。注意式 (3) 是等价改写，本身不排除异常区间。
 
 有序退去还可从[横向桥中段](work/thresholdshell/interior.md)直接检测。[带动量的能量](work/thresholdshell/carrier.md)和[方向刚度](work/thresholdshell/directional.md)已补上宏观分离时的半幂。[全格绝对和](work/thresholdshell/absolute.md)进一步给任意边集的温导分布，删去两个渐增的端点邻域及任意 $o(R^3)$ 条边仍保留主体。现在只须估[单条格边的直角检验 (4)](work/thresholdshell/elbow.md#单键检验退序)在退序边缘的单侧积分。也可直接用[零场纵向远腿](work/thresholdshell/cusp.md#退序的必要符号)。若退序，三向最近邻能量与远处纵向自旋必须在趋近端点的一些开区间内严格负相关，归一化的首项负部不可积。[双能量键的六次幂](work/thresholdshell/specific.md)给出了有序内部能量谱的二阶正则性。[镜面投影下界](work/thresholdshell/lower.md)迫使有序退去时能量两点首项下极限的平方根也不可积。未得到边缘附近的一致常数。
