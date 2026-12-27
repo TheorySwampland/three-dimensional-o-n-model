@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+普通指数图在[每点入射耦合之和充分小](work/extremal/weak.md)时有同一比较，无需限制回路数。这由[两种路径熵](work/extremal/route.md)给出。定图任意正耦合还有 $-\log h_n=\ell n\log n+O(n)$，相邻根比较的对数余量 $U_n=\ell\log n+O(1)$，$\ell$ 是最少边数。
+
 对三分量起的热核图，[回路数固定而各边充分长](work/extremal/long.md)时全部 $h_n^{1/\lambda_n}$ 递增，允许非串并块和任意长短比，且可作 H386 的内部替换。若最小费用的整数流有分路，[独立加入一条路的互信息](work/extremal/shift.md)在三分量的费用临界等号下仍有增益。若全走主路，则[首次改道](work/extremal/bypass.md)随荷数增加迅速变得便宜。
 
 **球面热核图的有效电阻。** 以热核时间为电阻，任意两组端口的联合律可分出[独立的共同转动](work/extremal/voltage.md)，时间恰是有效电阻 $R$。全部球谐有 $h_j\le e^{-Rj(j+N-2)}$，且[大次数展开](work/extremal/tail.md)识别了下一项和整数流修正。另有[任意实际两端图的全阶子式](work/extremal/transmit.md)及按整图一次球谐匹配的[内部替换](work/extremal/replace.md)。
