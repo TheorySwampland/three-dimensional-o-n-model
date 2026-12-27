@@ -7,9 +7,11 @@
 
 ## 磁化率与有序
 
-[四个未来零方向](work/coneprobe/cross.md)的形式轴稳定性在定长图上也不成立，反例可置于[非齐次三维最近邻易面图](work/coneprobe/square.md)。仍可针对三个方向或直接比较六次系数。
+[三个非负窗的反例](work/coneprobe/three.md)排除在两根最强空轴上补形式轴后直接使用三角形的整函数稳定性。可以只检验三份窗的同一复参数，窗在每一点可以任意接近同比例。原来的真实三空轴结论保留。
 
-H916 的[正定反例](work/coneprobe/polygon.md)已经排除 H856 中任意实表的全槽稳定性。四个正多边形组的低阶效应趋于[只留简单开路](work/coneprobe/empty.md)，高阶尾由一次固定截断消去。同点共享源时另见 H917，三个给定光锥方向及真正的球面三路不等式仍须单独判断。
+[四个未来零方向](work/coneprobe/cross.md)的形式轴稳定性在定长图上也不成立，反例可置于[非齐次三维最近邻易面图](work/coneprobe/square.md)。三个方向见 H919。
+
+H916 的[正定反例](work/coneprobe/polygon.md)已经排除 H856 中任意实表的全槽稳定性。四个正多边形组的低阶效应趋于[只留简单开路](work/coneprobe/empty.md)，高阶尾由一次固定截断消去。同点共享源时另见 H917，三个给定光锥方向见 H919，真正的球面三路不等式仍须单独判断。
 
 四分量的[钉绝对纵坐标](work/rim/pin.md)给出本点场导数的真实二阶响应界。[已走臂](work/approach/cleared.md)之外要压的是带宏观外腿的两项超额。圆周删路若只用[剥后次数](work/enhancement/pinwheel.md)，即使在有界度的真边例子上也会有指数损失。另有[球面热时间的升维匹配](work/manyaxis/heatslot.md)和[双副本的奇重链](work/manyaxis/oddbridge.md)。
 
