@@ -192,3 +192,4 @@
 * [普通桥上任意次线性的空隙](late.md)用[小盒命中](../transport/box.md)、[共表换端](../onset/guest.md)和[终点壳](../frame/column.md)。后段时间在较早步列邻域中趋零，一直取到任意实际前缀。可将[未动盒](vacant.md)在原图普通桥上放宽为 $M=o(s)$。
 * [首入报告按格胞重计](monitor.md)以[可见重启](../duplicate/visible.md)和大跳落点密度控制实际终点或切口所在胞的过去事件，接[完整盒](../fock/boxtable.md)及[窄带角表](../frame/stripprice.md)。允许给定旧普通桥，在固定比例后取内缩，格胞的计数误差不付额外真点因子。
 * [开路接合数的方差](route.md)把[有荷的直接路](../harmonic/rowgap.md)分解成各点维数可变的无荷球面，直接核整张半正定。触面估计只需上控每处一个整数所产生的可见磁化方差。
+* [余图中段的无场平方和](middle.md)用[旧桥有效尺度](../frame/baseline.md)、[单锚点分格](../frame/stay.md)和[两份角表](../duplicate/shellpair.md)。四分量时读完一根任意弱桥和固定条普通桥后，经两平面分离短圈，互离盒间的中段仍有可积平方和。
