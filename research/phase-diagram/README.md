@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+在三、四分量[假想的无序带](work/passage/scale.md)内，[按横向行上盖反复删点](work/rowfield/weight.md)已给出所需的一次和。带内几乎每个减量上真实齐次小场满足 $h m s^3\asymp1$，冻结角图的环带和标准柱曲率有界。对每个更小减量直到原温，**真实**活动硬端的环带曲率有界。带内好参数的真实全同向一臂还与零场二点平方根同阶。前提含 $\beta\in\mathcal D_N$ 及某个正减量上仍无序，尚未排除此带。
+
 高分量四轴重采方面，[秩至多四](work/manyaxis/gram.md)或[弱底图加任意强度非负秩一项](work/manyaxis/background.md)均给出全函数一致谱隙。按真实五分量做逐层均场极限时，[全部确定矩阵](work/manyaxis/matrix.md)的二阶判据都有余量，不能由确定矩阵直接推断按可见列改变的 Hessian。
 
 三分量已[取得同样的相对幂及二荷定标](work/loading/ratio.md)。对三、四分量的真实齐次场，[高密度点集上的横向二荷一次和](work/distant/criterion.md)足以给[磁化的自然尺度](work/enhancement/keel.md)。新用到[平方和权的二荷指数矩](work/distant/weight.md)，使远处异常点比例按二荷比的四次幂下降。

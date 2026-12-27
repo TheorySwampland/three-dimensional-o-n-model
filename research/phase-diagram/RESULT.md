@@ -1474,7 +1474,7 @@
 | H572 | [按平方和给二荷实场计费](work/distant/weight.md)，单表好点上的自选权，损失任意小幂 | H571，原单元的[纯二荷交换](../ising-to-o-n/work/non-gaussianity/radiallaw/charge.md)、[正场补奇偶](../ising-to-o-n/work/xy-cft/pulse/tilt.md) |
 | H573 | [一枚远标记和另一座格胞的加权时间](work/distant/record.md)，用同一辅助窗保留一次 Ward 行和 | H555，H570，H571，原单元的[中间端换位](../ising-to-o-n/work/xy-cft/amplitude/face.md) |
 | H574 | [按异常位置数配二次场](work/distant/exception.md)，异常比例得到可和的第四次幂 | H572，H573，原单元的[横场二次变分](../ising-to-o-n/work/xy-cft/surplus/quadratic.md) |
-| H575 | [保留点间的一次和给出平方和小量](work/distant/criterion.md)，可接 H569，大密度点集上的一次和仍须取得 | H566，H567，H569 的检验，H573，H574，原单元的[六面预测](../ising-to-o-n/work/continuity/prediction.md) |
+| H575 | [保留点间的一次和给出平方和小量](work/distant/criterion.md)，可接 H569，一次和见 H593 | H566，H567，H569 的检验，H573，H574，原单元的[六面预测](../ising-to-o-n/work/continuity/prediction.md) |
 | H576 | [只有一份任意小的负匹配时仍无界](work/manyaxis/faint.md)，四分量确定矩阵的逐项余量不足 | H501，H502 |
 | H577 | [正半定耦合矩阵的谱顶严格小于分量数时四轴重采有隙](work/manyaxis/margin.md)，所有平方可积测试 | H371，H444，H500 的问题背景 |
 | H578 | [单列 Hessian 的符号平均及弱负部](work/manyaxis/parity.md)，用真实二次谐波范数 | H371，H414，H499，H576 |
@@ -1487,12 +1487,19 @@
 | H585 | [一次临界升图的全函数谱隙](work/manyaxis/liftgap.md)，允许副本数无界 | H499，H577 |
 | H586 | [补对角后正半定且秩至多四](work/manyaxis/gram.md)，任意强度有一致四轴谱隙 | H371，H577，原单元的[弦定位](../ising-to-o-n/work/ising-ii/annulus/chord.md) |
 | H587 | [足够弱的任意底图及任意强度非负秩一项](work/manyaxis/background.md)，谱隙仍有统一下界 | H499，H577，H586 |
+| H588 | [在真实有场表上选点](work/rowfield/support.md)，允许少量例外位置组，普通行有高于平方的矩 | H328，H329，H347，H452，H554，H555，H559，H563–H567 |
+| H589 | [两端外的横向核排成匹配](work/rowfield/label.md)，$M$ 次标记最多付行上盖的 $M/2$ 次方 | H588，原单元的[横向交换](../ising-to-o-n/work/xy-cft/pulse/exchange.md) |
+| H590 | [核心点稀疏时间及停止后的余程](work/rowfield/sparse.md)，同时用局部尺度与全局行上盖 | H588，H589，原单元的[稀疏时间](../ising-to-o-n/work/xy-cft/pulse/sparse.md) |
+| H591 | [起点加权和场路计时](work/rowfield/measure.md)，反射只在真实图同根出盒使用 | H347，H555，H564，H588–H590，原单元的[场路](../ising-to-o-n/work/xy-cft/pulse/path.md) |
+| H592 | [横向二荷的次线性行和](work/rowfield/trace.md)，逐表上界 $R$ 给表与体积平均上界 $C R^{2/3}$ | H564，H588–H591 |
+| H593 | [漏点任意少的一次和](work/rowfield/weight.md)，有限自由角盒逐表选点及整格平移协变两种形式 | H555，H556，H566，H588，H592 |
+| H594 | [三、四分量无序带内的场定标及真实环带](work/passage/scale.md)，平均原表曲率有界传回零减量，带内好参数一臂双向定标 | H535，H538，H556，H561，H562，H564，H567，H569，H575，H593 |
 
 ## 尚未闭合的目标
 
 | 目标 | 可从哪些结果接续 | 仍须证明 |
 | --- | --- | --- |
-| $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51，H82–H89，H139，H222–H225，H243–H249，H256–H258，H263–H275，H290–H330，H335–H339，H347–H350，H353–H375，H382–H394，H403–H412，H414，H421–H433，H442–H512，H516–H520，H527–H545，H554–H587。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
+| $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51，H82–H89，H139，H222–H225，H243–H249，H256–H258，H263–H275，H290–H330，H335–H339，H347–H350，H353–H375，H382–H394，H403–H412，H414，H421–H433，H442–H512，H516–H520，H527–H545，H554–H594。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
 | 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H139，H216，H217，H226–H242，H250，H251，H254，H255，H276–H280，H340–H346，H376，H377，H380，H381，H395–H402，H434–H438，H513–H515 | 一般 $N$ 的共线短长键检验 H238、单侧预测 H242 或条件符号簇 H251 需控制相应温度积分，或直接比较真实记录。XY 已有 |
 | 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215，H218–H221，H259–H261，H283–H289，H521–H526，H546–H553 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G118，H262，H281，H282，H331–H334，H351，H352，H378，H379，H413，H415–H420，H439–H441 | 排除无色配对记录过多的似然信息，或提高放大偏移允许范围或增强平面合并的收益 |
