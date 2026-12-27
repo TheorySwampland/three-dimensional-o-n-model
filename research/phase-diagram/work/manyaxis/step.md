@@ -51,7 +51,13 @@ $$
  J_{ij}\sqrt{t_i t_j}\, M_j(t,H)\le C M_i(t,H),
  \qquad M_i(t,H)\ge cH .
 $$
-对最近邻图，这两个均值下界可先给所有轴的绝对值，仅保留纵向符号图，按 Griffiths 留下一条边或一点场。乘回两端长度时，将这两个位置的绝对值都提升到 $[1/2,3/4]$，由于条件符号读数随纵轴长度递增，且给定其它点后两端落入该区间概率有正底，至多损失固定常数。不必对给定的两端进行点积增边。
+确实先给定各点的纵轴绝对值 $b_i$ 及其正交补方向，令 $\sigma$ 为纵向符号，$\kappa_{ij}=J_{ij}\sqrt{t_it_j}$。按 Griffiths，
+$$
+ b_i\langle\sigma_i\rangle_b
+    \ge b_i\langle\sigma_i\sigma_j\rangle_b\langle\sigma_j\rangle_b
+    \ge c\kappa_{ij} b_i^2 b_j\langle\sigma_j\rangle_b .
+$$
+给定 $b$ 的其余点后，$b_i$ 落在 $[1/2,1]$ 的条件概率有正底，而 $b_j\langle\sigma_j\rangle_b$ 随 $b_i$ 不减。一维正关联即可去掉 $b_i^2$，再积分得邻点比较。单点用 $b_i\langle\sigma_i\rangle_b\ge b_i\tanh(Hb_i)$ 即可。
 
 对每个二次幂 $k$，在固定 $t$ 下按起点的带场条件表平均，[条件角高矩 (1)](../anisotropy/clock.md#结论)及其无易轴 $A_j\le M_j^2$ 给
 $$

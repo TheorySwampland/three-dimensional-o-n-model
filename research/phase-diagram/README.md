@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+全分量的四轴重采有两种新检验。一种是[无色圈上的有号计数方差](work/manyaxis/occupation.md)，另一种允许在[逆矩阵的混合导数差](work/manyaxis/curl.md)中先积分可见轴。对零场表的[自选局部角度偏向](work/manyaxis/posterior.md)还可在看表后任意稀疏硬钉。
+
 从任一有序分支逼近零磁化集合，[单条通场路](work/relink/speed.md)按格步计的扩散常数必须发散，远端格林函数的牛顿系数趋零。[等磁化曲线](work/relink/level.md)给任意散布的有限点阵上联合密度的温度模，一端零磁化时可取任意 $\tau<7/104$。
 
 关于全分量，[总量受限的任意角势](work/manyaxis/field.md)有稀少热点界，不需要弱场的逐表控制。[一列可见的旋转平方公式](work/manyaxis/column.md)给出一个充分条件，涉及四分量起隐藏图上任意实对称二次型。已在[换边树](work/manyaxis/twig.md)上得到尖锐常数，在[割点](work/manyaxis/joint.md)处可无损拼接。
