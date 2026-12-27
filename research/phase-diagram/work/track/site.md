@@ -45,7 +45,7 @@ $$
 以下均先以 $u$ 替换减量参数，再按各页的同一尺度取极限。
 
 * [中性响应](../enhancement/budget.md#固定位置积分)对活动磁词 $F$ 的 $\sum_i\operatorname{Cov}(F,a_i)$ 就是 $\partial_u E F$。下端 $u=0$ 的活动对仍以上述各向同性 $\beta$ 对为下界，高阶下界按正关联相乘。故除以 $EF$ 作积分仍只付 $O(\log R)$。余下局部替换、分离解析和空间差分所用上下界不变。这也给[重复腿](../enhancement/fork.md)和[有场表上的端点](../enhancement/pier.md)的零场输入。
-* [全表正矩 (3)](../enhancement/upper.md#全表上倾斜)对每个固定自由子图由 (1) 先取等号。[低表负矩](../enhancement/negative.md)或[带对数的截断](../enhancement/short.md#结论)对递减倾斜权改号。需要用基准角强度给负矩的起值时，在 $J$ 的条件角图保留当前表。它在活动键及表的两种次序中均支配各向同性 $\beta$ 给出的对应角读数。局部盒的半径密度比至多多付 $e^{u_* |D|}$，固定盒及其壳的步骤只改常数。故[端因子](../enhancement/factor.md)、[一致正负矩](../enhancement/unit.md)及[整表磁柱集中](../enhancement/concentration.md)仍成立。
+* [全表正矩 (3)](../enhancement/upper.md#全表上倾斜)对每个固定自由子图由 (1) 先取等号。负矩另需处理。[低端对数权](../enhancement/negative.md#低端的幂测试)还用到了被动配分项，不能只把 (1) 改号。先由正矩取[两只小窗](../enhancement/meso.md)，其直接证明只对事件支付改动点数，再由[最长原段](logarithm.md)把正矩损失减到对数幂。[长连接](latch.md)把端盒缩到对数幂大小，[共同平移的短跳](bypass.md)和[下降事件的积分](reserve.md)给出任意阶固定端盒多项式负矩。由此可从[允许阶负矩](../enhancement/full.md)接续。故[端因子](../enhancement/factor.md)、[一致正负矩](../enhancement/unit.md)及[整表磁柱集中](../enhancement/concentration.md)仍成立。
 * 在[净流割 (2)](../enhancement/cut.md#真实导数的边权)，先对 $a_i$ 微分给定表的活动角二点，得到活动边协方差乘 $1-a_i$ 的上盖。再用 (1) 在全表上求和。这给
 $$
       \partial_u G_u(x-y)\ge
