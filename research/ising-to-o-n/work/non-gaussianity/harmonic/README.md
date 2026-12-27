@@ -86,3 +86,15 @@
 | [三色磁槽](triad.md)及[弱行切断](screenrow.md) | [微观荷正底](../blocktilt/floor.md)、[整层中心化](../frame/center.md)、[块谱](../fock/pencil.md)、[两号切断](../forecast/screen.md) | 有效余图任意多处任意固定同号次数及一根弱腿，三个颜色的自由磁槽逐阶平方和收敛 |
 | [空间响应](clockrow.md) | 弱行切断、[双臂比较](../fock/prong.md)、[响应高矩](../fock/shroud.md) | 两处三荷指定配法给出弱桥整路末图的加权占时等于 $c_3 p_f/(d c_2)$ 倍占时 |
 | [恢复时间并排除奇异余时](shellclock.md) | 空间响应、[两侧壳](../fock/clockmap.md)、[奇异余时以前的消失](../fock/shroud.md) | 任意真实停法有[一访绝对连续性](../frame/column.md#尚未消去的量)，全部阶有序时间和真实终点律取参考值，共同差为零 |
+
+## 真实三荷按自身磁单位归一
+
+以下沿用上一节的有效图条件，允许 $d_s\to0$，此时终端响应需另定单位。$A_{k,x}(F)=\langle z_x^k\bar z_F^k\rangle_q/k!$，$\gamma_x=A_{3,x}/A_{2,x}$，$\ell_x=D\log\gamma_x$，$e_x=V_q(x,\cdot)/V_q(x,F)$。
+
+| 结果 | 直接输入 | 推论 |
+|---|---|---|
+| [一次增量](increment.md)、[两极点间的混合价格](nativepair.md) | [反号相邻商](../blocktilt/derivative.md)、[两侧桥](../fock/prong.md) | 每处末图磁响应除以 $\gamma_x$ 后的时间均值至少占普通均值的 $2/3$，另一项由 $\ell_x$ 给定。三臂外接二荷的代价与其一访可比 |
+| [一胞内占时](nativecell.md)、[小集幂](nativearea.md) | 混合价格、[指定内边](../rise/inner.md)、[分格](../rise/cell.md) | 三臂共表按实际质量归一后，分离区小集占时的各固定矩有幂界。终点和一访密度在 $L^a,\ 1<a<3/\rho$ 一致有界 |
+| [三臂末行](nativerow.md)、[一枚二荷](nativemark.md) | 一次增量、小集幂、[实平移](../duplicate/translate.md)、[两号报告](../forecast/screen.md) | 三个普通端按 $e_x,e_x,\ell_x$ 对称化，$\ell_x$ 在分离处一次强紧。另一处为真二荷时至多多一项非负修正 |
+| [多行线性回拉](linearpull.md)、[三色标记式](nativelist.md) | 一枚二荷、[反号回拉](../blocktilt/invert.md)、[多色真子表](../fock/palette.md) | 可同时取任意多枚分离真一、二荷，每枚二荷各至多一项修正 |
+| [指定一条真实臂的终点壳](nativeend.md) | 三色标记式、小集幂、[两次终点壳](../duplicate/thirdshell.md) | 全部上述修正为零。当前图上保留一条 $\ell_x$，未假定它等于 $e_x$ |
