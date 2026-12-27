@@ -77,3 +77,33 @@ $$
                   \left|\int (R_t-1)\,d\Pi_k\right|=0 .
 $$
 这里不能把绝对值移到积分以内。
+
+## 正剂量下的高磁阶下界
+
+取 $N=4,\ \rho<2$，保持 $G(f,f)=1$。用[真实两平面势](pressure.md)的 $tV$，$0\le t\le c$，及[磁窗](cubic.md)的 $X(f)$。令 $\nu$ 是零场同窗单桥的极限占用概率。对非负光滑紧支窗 $w_0$ 置
+$$
+     h=1+L(w_0),\qquad m=\nu(h),\qquad d\nu_h=h\,d\nu/m .
+$$
+则有
+$$
+   \boxed{\quad
+     \liminf_{k\to\infty}\liminf_R
+       \left(\frac{\langle X(f)^{2k}\rangle_t}{(2k-1)!!}\right)^{1/k}
+        \ge m \exp\{\nu_h[t L(v)-\log h]\}.
+         \quad}                                                     \tag{5}
+$$
+这里先固定剂量。取 $w_0=0$ 即得 $\exp(\alpha t\langle f,GvGf\rangle)$。对正剂量，同一右端还是 $\liminf_R\langle X(f)^2\rangle_t$ 的下界，由[磁根乘积](quartic.md#为什么四阶误差必须为零)逐阶比较指数即知。若 $\nu(e^{tL(v)})$ 有限，(5) 的右端与此量之比为 $\exp[-D_{\rm KL}(\nu_h\Vert e^{tL(v)}\nu/\nu(e^{tL(v)}))]$。
+
+在 $\Pi_k$ 上以 $\prod_i h_i=\prod_i(1+L_i(w_0))$ 换权再归一，记期望为 $\mathbb E_* $。按 (1) 有 $\mathbb E_* \Delta\to0$。还有
+$$
+                  \sup_k\limsup_R \mathbb E_* B(q_k)<\infty .
+$$
+确实在第二平面开桥，给定其振幅后，各条桥选一访或不选。若有 $j$ 条各一访，指定标记位置 $a_1,\ldots,a_j$，相应的条件角矩正是
+$$
+      \frac1{(k+j)!}
+         \left\langle w_f^{k+j}\bar w_f^{k-j}
+                               \prod_{l=1}^j\bar w_{a_l}^{\,2}\right\rangle_{\rm 角} .
+$$
+这里 $w=y_1+\mathrm i y_2$ 用实际半径，$w_f$ 带磁单位。按[不同桥一次标记](quartic.md#不同桥的一次标记)的同一拼回，每枚负二荷都接向普通正腿。上式随第二块振幅不减，故[四次和的分格证明](quartic.md#末图二次和不随磁对数失控)中的 FKG 在此归一律仍适用，同样的常数不依赖 $k$。
+
+按[末图配分下界 (3)](cubic.md#两次吸收正部)在去掉指数前的 Jensen，$\log R_t\ge t^2\Delta/2-Ct^4(1+B(q_k))$。把磁矩写成 $\int e^{t\sum L_i(v)}R_t\,d\Pi_k$，用上述换权律再作对数 Jensen。先送格距，由[无权多桥乘积律](../saturation/zero.md#宽纪录)和时间高矩，归一常数趋于 $m^k$，而 $\sum_i(t L_i(v)-\log h_i)$ 的均值趋于 $k\nu_h[tL(v)-\log h]$。末图配分的对数均值下极限至少 $-C't^4$。最后除以 $k$ 再送 $k\to\infty$ 即证 (5)。
