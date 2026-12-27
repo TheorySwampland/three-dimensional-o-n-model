@@ -131,6 +131,7 @@
 | B85 | [开链染色](traceaxis/color.md)、[二次场的角比较](traceaxis/field.md) | [四分量两种分面](frame/sectorpair.md)把单色偶矩在相反平面势下的偶部变化量控制为剂量平方乘开链二访矩，奇部有精确一阶项 |
 | B86 | B67、B85、[短表](../../../phase-diagram/work/targetclock/chart.md)、[实际时间分格](../../../phase-diagram/work/targetclock/reserve.md)、[两根远腿](../../../phase-diagram/work/targetclock/distant.md) | [站点势窗口](frame/sector.md)在四分量给两平面的真实小剂量 Taylor 余项。远盒宽度 $r$ 上给 $t/m_r$ 的相反势时，磁二点相对响应除以 $t$ 与 $b_R^2/(b_s b_r)$ 可比，不用 W |
 | B87 | B85、B86 的本地短表、[站点分格](../../../phase-diagram/work/targetclock/reserve.md) | [二荷偶部](frame/even.md)在四分量和势远离两端时有一致的二次误差。用一条带奇数枚标记的闭迹支付异势平面里同号腿互接的开销。奇部的一访仍是正剂量的平均 |
+| B88 | B85、[两块的合并图](../../../phase-diagram/work/doubling/merged.md)、[无序对](discovery/gap.md) | [和报告的系数](frame/coefficient.md)在四分量把两份振幅和上任意标记的每个矩控为同一组真桥的一访加余图矩。两种标记之差只保留奇次，至少两访 |
 
 ## 桥、圈和磁链
 
@@ -346,6 +347,8 @@
 | D93 | C3、C5、C9、[真面根闭迹](positive/gain.md#结论) | [半空间能量](frame/half.md)在 $\rho<2$ 下证明，若整核饱和则至少一组三点的单圈值严格超过磁场 Wick 平方的三点值 |
 | D94 | D93 的设定、[分离磁矩](duplicate/mixed.md)、[两份 Wick 平方](duplicate/square.md) | [同向多点判据](overlap/parallel.md)给任两枚以外同向时的磁源实根充要条件。[四个转角](overlap/square.md)联合约束四个三点值和三种平面四点亏损。正四面体的三点常数小于 $28$，仍未达到 D93 所需的 $8$ |
 | D95 | D87、D90、D91 | [二访取等](overlap/factorize.md)在直连稀疏下确定两臂各一访和同臂有序二访的逐格点平均绝对误差。[秩一限制](overlap/matrix.md)及[任意内磁平移](overlap/translate.md)恢复各实轴独立选窗时的同一个完全平方 |
+| D96 | D89、D95 | [逐格乘积检验](overlap/grain.md)、[删腿消去振荡](overlap/rough.md)和[按真点选窗](overlap/adapt.md)允许两臂和两枚真二荷的磁响应中各轴各腿使用不同的格点权 |
+| D97 | D96、D90 的终点壳 | [迭代粗窗](overlap/many.md)和[两层终点壳](overlap/joint.md)允许任意固定数分开的普通磁点按联合绝对误差积分。两枚真磁终端亦给联合绝对误差，尚未将其余磁腿合并为第三枚真二荷 |
 
 ## 尚缺的蕴含
 
