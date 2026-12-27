@@ -2460,3 +2460,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1286 | [真磁场上的局部误差积](leaf/truemark.md)及[所有下一层误配的编码](leaf/pathcode.md) | X1269、X1271、[任意固定深度](sixshell/array.md) | 允许在分离的盒中直接按真芽取局部预测 |
 | X1287 | [逐腿光滑差窗](extended/mollify.md)给[单球全部图在预定高矩下仍有逐标记幂](extended/superpose.md)，用于[固定个球](extended/assembly.md) | X1278、[两套截止](tag/double.md) | 不需 X1281 的多球事件积 |
 | X1288 | [球芽上的条件失配量](tag/portion.md)和[多球磁点](leaf/flag.md)给**[任意支数与任意嵌套的多球估计](tag/forest.md)**，可替换 X1281 的多球事件积 | X1278、X1287、[径向有限报告](analytic/radialword.md) | 现只需相隔的嵌套环上有联合失配量上盖，取总变差时可只用单球二阶 |
+| X1289 | [径向报告字串](analytic/radialword.md)的[多组比较](analytic/radialarray.md)给[任意层嵌套也有共同概率幂](analytic/radialnest.md) | X1271、[任意格宽的阵列](sixshell/array.md)、[整壁](screen/crossbox.md)、[内洞外测](armmotion/outer.md) | 只读每个倍比段有固定个数的报告，长串另付任意小的长度指数 |
+| X1290 | [环内径向预读](sixshell/radial.md)和[双壁替换](analytic/ringmark.md)给**[全部嵌套球环的条件失配量联合上盖](analytic/portion.md)** | X1286、X1289、X1271 | 此为 X1288 所需的输入。先指定任意比例幂，环中报告有限，允许固定正底很小 |
+| X1291 | **[真实正试验与驻定律在任意同层位置的总变差至多为位置数乘预定幂](tag/forest.md#接回同一真实试验)**。由此取得[驻定势的双向比较](joining/order.md)和[薄外圈试验](joining/thin.md) | X1274、X1288、X1290 → X1281 的结论 → X1282–83 | 不再假设一般的球内事件积。所需矩阶可在固定报告核后增加，仍待处理两端互距的最高矩 |

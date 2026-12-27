@@ -31,3 +31,4 @@
 | Tg19 | **[条件式的任意布局上盖，费用只按位置数线性增长](volume.md)** | Tg16–18、Tg6–7。多球事件积用两次，分别在最内层的磁点和各最外球 |
 | Tg20 | [条件乘积以外的失配量可在同一样本上反复保留](portion.md) | Tg9。定义 (1) 和一次预算 (2) 不依赖乘积上盖 |
 | Tg21 | **[在嵌套链上逐空档追踪，控制任意多个外球的带图读数](forest.md)** | Tg20、[多球磁腿](../leaf/flag.md)、[真实二阶](../leaf/ball.md)及[单球高矩](../extended/superpose.md)。条件为 Tg20 (3) 的嵌套环联合上盖，由此可直接使用 Tg19 的末端求和 |
+| Tg22 | **[嵌套环联合上盖已由径向报告取得](../analytic/portion.md)**，故 Tg21 给出 Tg19 (1)–(3)，并可用于[共同驻定势](../analytic/triallimit.md) | [径向字串](../analytic/radialnest.md)、[径向穿越](../sixshell/radial.md)、[双壁替换](../analytic/ringmark.md)、Tg16、Tg20–21。没有使用 Tg17 的一般事件条件 |
