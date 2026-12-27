@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+三分量已[取得同样的相对幂及二荷定标](work/loading/ratio.md)。对三、四分量的真实齐次场，[高密度点集上的横向二荷一次和](work/distant/criterion.md)足以给[磁化的自然尺度](work/enhancement/keel.md)。新用到[平方和权的二荷指数矩](work/distant/weight.md)，使远处异常点比例按二荷比的四次幂下降。
+
 在四分量真减键无序带的好参数上，已得[二荷严格相对幂](work/enhancement/valve.md)和[有场磁词的逐端分解](work/enhancement/pier.md)。沿用零场的两种随机系数。按实际磁化选格距 $s$，可知二荷均值与 $b_s$ 同阶。[齐次场到标准柱](work/enhancement/beam.md)还需要 $h m s^3$ 的统一正底。
 
 [真实场和只动圆周的场斜率](work/passage/slope.md)给出三、四分量的强比较。若减弱被动块后仍无序，几乎每个内点上，磁化和二荷均值的任意固定阶对数场微分，分别在真图、零场表和真场表上只动圆周时计算，彼此只差相应均值乘一个严格小幂。此处对数场微分是对 $\log h$ 作微分。
