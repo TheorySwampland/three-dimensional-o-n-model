@@ -133,6 +133,8 @@
 | B87 | B85、B86 的本地短表、[站点分格](../../../phase-diagram/work/targetclock/reserve.md) | [二荷偶部](frame/even.md)在四分量和势远离两端时有一致的二次误差。用一条带奇数枚标记的闭迹支付异势平面里同号腿互接的开销。奇部的一访仍是正剂量的平均 |
 | B88 | B85、[两块的合并图](../../../phase-diagram/work/doubling/merged.md)、[无序对](discovery/gap.md) | [和报告的系数](frame/coefficient.md)在四分量把两份振幅和上任意标记的每个矩控为同一组真桥的一访加余图矩。两种标记之差只保留奇次，至少两访 |
 | B89 | [多层物理矩递推](../large-charge/mergepair.md)、B3 的逐腿上界、[层内谱锥](../../../phase-diagram/work/targetclock/projection.md) | [真面二荷预测](frame/layer.md)在 $1<\rho<2$ 纪录上有 $C_p b_R$ 的全部固定阶矩，无需 W |
+| B90 | B85、B86 | [反侧二次势](frame/dose.md)在四分量给归一权传至真面的 $O(t^{3/2})$ 误差。B87 的奇部可用零剂量导数，不要求二荷局部平方可积 |
+| B91 | B88、[两块合并图](../../../phase-diagram/work/doubling/merged.md) | [相邻边的正分部](duplicate/incidence.md)为四分量的任意非负和报告测试给出共用的无色边缘。[合并图的半边选择](duplicate/halfedge.md)把每个格点的一次测试换为两个整数及合并半度的函数 |
 
 ## 桥、圈和磁链
 
@@ -353,6 +355,8 @@
 | D96 | D89、D95 | [逐格乘积检验](overlap/grain.md)、[删腿消去振荡](overlap/rough.md)和[按真点选窗](overlap/adapt.md)允许两臂和两枚真二荷的磁响应中各轴各腿使用不同的格点权 |
 | D97 | D96、D90 的终点壳 | [迭代粗窗](overlap/many.md)和[两层终点壳](overlap/joint.md)允许任意固定数分开的普通磁点按联合绝对误差积分。两枚真磁终端亦给联合绝对误差，尚未将其余磁腿合并为第三枚真二荷 |
 | D98 | D97、[八次代数](overlap/quartet.md)、D93 的三点 | [三枚真二荷与双弱腿](overlap/eight.md)的磁平移在典型三元组上化为 $F^2+\lambda F-hX_0^2-c$，$h$ 为三点值乘角系数，$c\ge0$ |
+| D99 | D98、D97 | [普通桥的终壳](overlap/collar.md)、[四角色表](overlap/stereo.md)及[终壳消元](overlap/reduce.md)在角表逐系数和位置弱星意义下给 $\lambda=0$ |
+| D100 | B90、C3、[反侧近点](blocktilt/satellite.md)、D93 的三点 | [重根的正方向导数](frame/bound.md)在四分量、宽纪录整核饱和时给单圈三点至多两份 Wick 值。仍需缩小常数或加强下界 |
 
 ## 尚缺的蕴含
 
