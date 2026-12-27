@@ -6,6 +6,8 @@
 
 **最新的解析路线。** [X1159](transport/order.md) 和 [X1160](transport/patch.md) 给解析控制与二重磁中心的单点检验。[X1168–1174](transport/restrict.md) 使小连通聚点集落在光滑驻定解析图上。[X1194–1195](transport/force.md) 给形式漂移的解析替代。无非磁三次正底时，[X1207](analytic/measured.md) 在两次真实访问之间保持正配对，[X1210](analytic/whitney.md) 给任意有限阶的换基。仍缺对无限阶平坦速度的相对精度。
 
+[全列选择的粗图](rigidity/README.md)记录已迁移的分工。[X1219–1220](rigidity/dissipation.md) 合用弱原函数和角势平方尾，只在速度低于到真实聚点集距离的预定幂时需要新的端点控制。这里要求没有非磁三次正底。
+
 按编号前后排列有向无环图。每行的箭头从「上游」各项指向本行，只列本表所用的主要数学输入，细部见各行链接。「外加条件」写明该行结论适用的情形，条件判据本身不证明条件成立。沿用上游的证明方法时以本行所列适用范围为准。几种证明分行列出。
 
 * $z_x=s_x^1+\mathrm i s_x^2$，$G(x)=\langle z_x\bar z_0\rangle$，$K(x)=\langle z_x^2\bar z_0^2\rangle$。$X_R,Y_R$ 依次是两核在半径 $R$ 格盒上的和，$a_R=X_R/R^3$，$b_R=\sqrt{K(Re_1)}$，$d_R=b_R/a_R$。$p_-,p_+$ 为 $\log_R X_R$ 的下、上极限。
@@ -2376,3 +2378,15 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1211 | [稀有末端](extended/faint.md)、[格面挖孔](extended/grating.md)和[分开小盒](extended/crowd.md)给[祖先薄壁读取](extended/ridge.md)、[补读的原矩费用](extended/ceiling.md)及**[两份独立补全的共同命中下界](extended/common.md)** | X1205、[单镜](screen/crossbox.md) | 允许任意额外荷。要求有原矩峰逃向大盒，尚未从薄壁并发命中导出矛盾 |
 | X1212 | [逐档激活的两代输入](leaf/stage.md)和[锥形先决次序](leaf/cone.md)给[路径的完整壳数](leaf/layer.md)。另由**[逐位改字](adaptive/current.md)** 及[真实连通集计费](adaptive/cluster.md)得到一批的完整条件分解 | X1202、X1208、[真实分档](interior/ladder.md) | 一阶只付实际改字概率。分开的新位可付有限高矩。长路径还缺多步费用及带号归一差 |
 | X1213 | [移动势的尾](analytic/medium.md)、[祖先上传的整盒相容](analytic/ancestor.md)、[平移](analytic/lattice.md)及[无插入处的分隔](analytic/shield.md)给[任意预定阶的跨层相对换基](analytic/thread.md) | X1210、X1204、[真实分档](interior/ladder.md) | 无非磁三次正底。支持多项式对数个跨层位置，保留任意小的指数损失 |
+
+## 从同势到端点
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1214 | [奇标记反对称积](analytic/wedge.md)和[同距校准](analytic/exchange.md)给[全部点词](analytic/wordjet.md)和[两臂权](analytic/armjet.md)。在[整张磁表](analytic/magjet.md)上取得同一份柱系数的平移和复合。[真实换基](analytic/frame.md)使[完整一步的反对称部](analytic/pairing.md)由速度一次量控制 | X1207、X1213、[正内积](mobility/metric.md) | 无非磁三次正底。对称误差只在实际点计算 |
+| X1215 | [单律补读回拉](extended/retract.md)、[分级的势差](extended/stepback.md)、[稀疏改动](extended/patch.md)给[稀有终端的薄面消去](extended/slab.md) | X1211、[单律恒等式](equator/balance.md) | 可有非磁底，仍需由确定薄面扩展到体积 |
+| X1216 | [任意形状的整带](leaf/domain.md)消去终点的回退损失，[多次回退留壳](leaf/retreat.md)核算未动区域。[局部乘积律换后缀](sixshell/batch.md)给任意长分解路径的振幅权一阶式 | X1212、X1202 | 后缀权只对给定的每条路径取期望，不直接控制所有路径之和 |
+| X1217 | [纵场得分](closure/field.md)和[指数矩](closure/layer.md)用于[整片前沿](closure/front.md)及**[壁前小盒的负号近体积幂](closure/cube.md)**。另有[标记 Pick 函数](closure/pick.md)、[同侧真角](closure/sector.md)和[开半圈的响应](closure/chord.md) | X1209、[正层抑制](screening/wall.md) | 先送格距再取小盒，角比较仍有弧的条件 |
+| X1218 | [将时间换基到移动驻定商](analytic/germ.md)，经[再求导](analytic/derivative.md)、[全格响应](analytic/response.md)和[共轭](analytic/conjugate.md)控制形式变化 | X1214、[双向求解](analytic/green.md) | 固定阶，模速度的任意高幂 |
+| X1219 | [Ising 全列选择的粗图](rigidity/README.md)、[全片共同延拓](rigidity/extension.md)及[带距离误差的弱原函数](rigidity/primitive.md)给**[普通步和慢步的交替求和](rigidity/sum.md)** | X1198、X1210、[形式配对](taylor/metric.md)、[有限阶法向收缩](relative/finite.md) | 无非磁三次正底，先给定任意 $M$ 再选小片，使用到该片全部真实聚点柱的距离 |
+| X1220 | **[角势与弱原函数共同限制慢步](rigidity/dissipation.md)**。非退化访问的绝对长度渐近全由低于距离指定幂且角势亏损超过对数可积门槛的步承担 | X1219、X1081、[整轴亏损](equator/deficit.md) | 仍需排除这一部分，非磁三次正底存在时还缺同样的全中心检测 |

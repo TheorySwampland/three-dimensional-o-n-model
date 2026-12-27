@@ -1,0 +1,50 @@
+# 从 Ising 的全格距选择到 XY 的证明图
+
+**研究推导，待复核。** 目标是三维最近邻铁磁 XY 在 $\beta_\chi$ 零场自由态的归一磁化场唯一性 W。按证明普适类的方法，把 Ising 的[全列定理](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/UniqueLimit.lean#L29)用作整张图的初值。这里记每一段交给下一段的量、余量如何使用及尚缺的输入。已有推导的详细依赖留在[总清单](../result.md)。两种自旋不要求有共同的磁场律或谱。
+
+## 初值
+
+固定同一个小内窗，沿真实格长取方差单位。由尾部紧性取得候选场。用平面读数的取等条件选出不动场族，在此族附近由一份共同的格胞读数识别候选，同时编码实际访问。把实际位移分到会衰减的方向与有限维中心，在中心上用物理配对构造弱原函数。它应控制一次访问的两端，继而把整族缩为唯一场。
+
+~~~mermaid
+flowchart LR
+    N["临界态与固定单位"] --> K["紧轨道"]
+    K --> E["平面取等与稳定场"]
+    E --> C["物理坐标与终点单射"]
+    N --> A["同一报告的真实步"]
+    A --> C
+    C --> D["有限维漂移"]
+    C --> B["球面标记的相对配对"]
+    D --> P["弱原函数"]
+    B --> P
+    P --> R["一次访问的端点控制"]
+    R --> W["全格距唯一"]
+    E --> W
+~~~
+
+Ising 的 [plane_endpoint](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/AngularEndpoint.lean#L28) 同时给取等族的不动性与平面比较。[cube_chart](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/Neighborhood.lean#L47) 给的是同一开放片上的真实轨道、坐标和后验唯一性。[actual_relative](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/ActualRelative.lean#L28) 将中心送到同一真球上，得到原点正定和漂移上的相对反对称界。[weak_control](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Selection/ChartFinal.lean) 同时使用这项配对和同一张图的解析性，继而由 [cube_hereditary](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/Hereditary.lean) 和 [hereditary_cft](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/HereditaryLimit.lean#L44) 关掉全列的例外子族。这里有两个不能拆开的要求。实际步与被配对的漂移须相配，收敛到坐标端点还须能辨认原场。
+
+## 在 XY 重新配平
+
+| 分工 | 原格上已经能交付的量 | 对下游的改变 |
+|---|---|---|
+| 启动以及平面取等 | [无需 W 的柱曲率和正场](../route.md#先在原格取得的统一界)、[保护切分](../guard/strip.md)、[轴迹取等](../pairsector/flat.md)、[整圈](../equator/loop.md)及[真实二次增量](../equator/step.md)给出[全部聚点不动且同势](../equator/global.md) | 不用对每个等式子族分别排除穿越。在任何一个聚点附近排除一次晚期离开就够，另有真实速度的平方尾可用 |
+| 坐标 | [共同重块与辨认](../relative/step.md)、[真实激活的梯度单射](../modulus/detect.md)、[柱检测](../precision/speed.md) | 无非磁三次正底时，可直接用有限个固定柱计算一步，不要求给所有可能的输入都定义解析更新 |
+| 漂移与配对 | [球面标记互易](../taylor/metric.md)和[驻定解析集合](../transport/reduced.md)使形式漂移有一份[满足相对配对的解析替代](../transport/force.md)。[实际柱系数](../analytic/whitney.md)还给任意两次真实访问间的平移 | 形式理想中的相对精度并未使实际误差相对于速度为小量。距固定点的任意幂仍可能大于速度 |
+| 局部端点 | [一个磁秩至多一且无非磁三次正底的聚点](../renewal/rank.md)即足够。任意重数在[不变三四点张量](../packing/depart.md)上有另一组判据 | 这些实现都不要求全体 CFT 离散。尚未证明聚点集中总有一点满足任一判据 |
+| 磁读数看不到的项 | [实际可达层](../extended/reduce.md)及[正底排除条件](../extended/eligible.md)已经排除部分额外方向。[角势](../equator/peak.md)对完整物理散度有正费用 | $h>0$ 时先处理真实中心可能漏掉的速度，不能直接以磁柱代全体中心。$h$ 计非磁底能恰为三的对称轨道 |
+
+为什么保留初值。前两段已经能独立启动，标记互易在形式商中成立，且秩一的全列推论已经实际用上同一个报告与球面标记。现有[反例](../../ising-ii/background.md)排除特定的全背景比较，[辅助有限字母例](../rayleigh/obstruction.md)表明平均分隔单独不能提供解析性。[光滑圆柱例](../relative/finite.md#无限阶平坦的障碍)说明仅在驻点匹配所有阶仍不够。三者都没有把真实 XY 的空间分隔、物理配对和原格角势放进同一个反例。
+
+## 把角势的余量交给弱原函数
+
+改动发生在实际步、配对与端点三处。以往要求一个解析坐标同时描述所有真实步，或要求速度对到聚点集的距离有某个幂下界。现在从同一份有限阶原函数取得普通步的正增量，极慢步即使原函数倒走，其损失也按到聚点集的任意预定幂打折。角势只须在后一组的一个子集起作用。
+
+| 编号 | 结论 | 输入 |
+|---|---|---|
+| Ri1 | [全片有共同的有限阶延拓](extension.md)，对到整个真实聚点片的距离取余项 | X1198、X1210 及[固定点系数](../analytic/shift.md) |
+| Ri2 | [同一弱原函数在全部步的带号估计](primitive.md) | Ri1、[正式配对](../taylor/metric.md)、[法向收缩](../relative/finite.md) |
+| Ri3 | **[允许任意交替的求和](sum.md)**，非退化访问的绝对长度集中在速度小于预定距离幂的部分 | Ri2 |
+| Ri4 | **[再排除角势亏损小的步](dissipation.md)**。若 W 失败，余下的步仍要承担渐近全部绝对长度 | Ri3、[整轴平方尾](../equator/deficit.md) |
+
+具体说，$h=0$ 时只需在一片上，取某个 $M\ge2$，处理 $2s_i\le w_i<\rho_i^M$ 且 $E_i>w_i\omega(w_i)$ 的步。$\rho_i$ 为柱到同片真实聚点柱的距离，$s_i$ 是可和的时间尾，$w_i$ 为全散度包络加时间尾，$E_i$ 是剩余角势亏损，$\omega$ 可取任意关于对数可积的非减正函数。在 $h>0$ 的片内，还须让实际坐标检测相应的方向，或另行约束这些方向的累计作用。
