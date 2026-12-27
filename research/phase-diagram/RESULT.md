@@ -1142,6 +1142,8 @@
 | H240 | [两端同阶的严格零场长键](work/rigidity/dipole.md)与原点三向能量的协方差，首项为牛顿场之差的模平方乘刚度温导及正因子 | A2，H228，H234，H239 |
 | H241 | [单条实际格边的方向系数](work/rigidity/transport.md)由固定场的相邻尺度比较传回严格零场 | H227，H230，H231，H234，H236，H239，H240 |
 | H242 | [两种镜面的单侧预测](work/rigidity/mirror.md)，用条件方差迹及一个非负项测出刚度对数温导，给退序的必要积分 | A1，H238，H239，H241，原单元的[整层拼接](../ising-to-o-n/work/continuity/glue.md)与[刚度边缘](../ising-to-o-n/work/uniform-phase-diagram/ordering/stiffness.md) |
+| H243 | [坏格胞的末次离开](work/enhancement/exit.md)，任意半径律的一档联合稀疏条件给条件符号或圆周模型的退火指数界 | G158 的路径切割 |
+| H244 | [冻结平面弱侧的指数质量](work/enhancement/weak.md)，四分量零磁化发散点上退火磁化率阈值、退火与几乎处处质量消失阈值均为实际逆温 | A1，B45，B72，E1，G158，H243，[两平面旋转](work/center/turn.md)，[条件角高矩](work/anisotropy/clock.md)，原单元的[正场加权旋转](../ising-to-o-n/work/ising-ii/positive.md) |
 
 ## 尚未闭合的目标
 

@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**四分量的冻结平面。** 在 $N=4$ 零磁化发散点，[整盒旋转再用最后离开](work/enhancement/weak.md)给出按原温度抽半径、降低圆周耦合后的退火指数衰减。退火磁化率和指数质量的阈值已定位。尚需证明强侧有序及与真实变温的比较。
+
 **有序相内的零场长键。** [分别调和](work/rigidity/harmonic.md)将[两枚磁点和短键同阶分离](work/rigidity/dipole.md)的首项定为牛顿场之差的模平方乘刚度温导及正因子。[逐方向结果](work/rigidity/transport.md)还给出[过点和过键两种镜面检验](work/rigidity/mirror.md)，允许长键两端对称分居短键两侧。
 
 **XY 排除开温带的推导。** [峰值插入](work/scalar/peak.md)在[同一条极限轨道](work/scalar/orbit.md)内端显出首标量，在外端的归一化作用却为零。[消去主方向](work/scalar/line.md)和[当地有限矩界](work/scalar/remote.md)使双副本正性给出[行列式等式](work/scalar/determinant.md)。以[内端向量系数](work/scalar/vector.md)沿一枚磁腿微分该式，得到[矛盾](work/scalar/threshold.md)。没有要求 W。此链依赖原单元的共形不动场、同温度的延续以及新的格点推导，均须复核。
