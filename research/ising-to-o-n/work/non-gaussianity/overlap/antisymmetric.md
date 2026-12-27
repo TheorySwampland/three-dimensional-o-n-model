@@ -57,3 +57,28 @@ $$
                          \tfrac12\alpha^2\int u G_{jk}^2G_{jc}\,d^4x .
 $$
 这份下界对每份弱星聚点都成立。特别若能从原图证明在这一配置下 (2) 左边随壳缩小消失，即可排除直连稀疏。只在相邻格点控制反对称磁差，仍不能把上式中先取的正距离格距极限换成 (1) 的重合读数。
+
+## 无外腿时所有分量的单处判据
+
+另给一份不加外腿的结论。只取本页的端点态、W、宽纪录及[混色磁链](../duplicate/mixed.md#混色的分离极限)的共同子列。现在固定有限 $N\ge3$，不预设稀疏或饱和。给定格点坐标面反射 $\theta$，真位置 $x$ 严格在正侧，$y$ 也在正侧且 $y\ne x$。以 $j,a$ 为其格点近似，用未改变的原图定义
+$$
+         J_R(y,x)=(X_aY_j-X_jY_a)Z_j/(\sqrt g\,b) .
+$$
+$X,Y,Z$ 为三个正交的实分量各乘 $\sqrt2$。写 $G_{uv}=G(u-v)$，$K_{uv}=K(u-v)$。则
+$$
+ \begin{aligned}
+     \lim_R\langle J_R(y,x)\,\theta J_R(y,x)\rangle
+          &=K_{x,\theta x}G_{y,\theta y}
+            -2\alpha^2 G_{y,\theta x}G_{x,\theta x}G_{x,\theta y},\\
+     \lim_{y\to x}\lim_R\langle J_R(y,x)\,\theta J_R(y,x)\rangle
+          &=G_{x,\theta x}
+                        (K_{x,\theta x}-2\alpha^2G_{x,\theta x}^2).
+ \end{aligned}                                                       \tag{3}
+$$
+确实平方中的两个不换端项各为 $K_{x,\theta x}G_{y,\theta y}/2$，因两个普通磁端只能互接。两个换端项中，含磁腿的连通式按磁链给 Wick 值，各为 $\alpha^2 G_{y,\theta x}G_{x,\theta x}G_{x,\theta y}$。同侧 $y,x$ 间的磁腿颜色不同，没有任何同侧的奇异缩并。分离核连续给第二行。
+
+特别，若只对**一张坐标面和一处正侧真位置**能证明 (3) 的二重极限为零，就有
+$$
+                         K=2\alpha^2G^2
+$$
+在全部非零位移上成立。事实上 $B=K-2\alpha^2G^2$ 满足 $B(x-\theta y)$ 对正侧位置半正定，见[真面余方差 (1)](../frame/predict.md#结论)。取面为第一坐标零面，置 $d=x_1>0$。因 $G(2d e_1)>0$，有 $B(2d e_1)=0$，由 Cauchy 得 $B(x-\theta y)=0$ 对任意正侧 $y$ 成立，故 $B$ 在第一坐标大于 $d$ 的所有位移上消失。用 $3d/4$ 代替 $d$ 再重复，最后用偶性与连续性即可。其逆命题由 (3) 直接成立。若有整核饱和则 (3) 的第二行恰为 $2\alpha^2 G_{x,\theta x}^3>0$。这里把缺口缩到一个无迹三腿读数的反射范数，仍需在格距一致的意义下控制它。
