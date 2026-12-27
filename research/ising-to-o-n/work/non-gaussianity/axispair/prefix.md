@@ -1,6 +1,6 @@
 # 全部前缀上的后验二点与自选子窗
 
-**研究推导，待复核。** 取[前缀的秩一方向](../spur/direction.md)的有限零场铁磁球面图列、固定整数 $N\ge2$，非负起窗 $w$ 与终窗 $f$，实色 $X$ 已含实际半径。初图二点 $G$ 满足 $G(f,f)=1,\ G(w,f)>0$，并假设
+**研究推导，待复核。** 由[有限图的两个辅助角](../returnpath/phase.md#有限图结论)和[实角曲率](spike.md#两个方向上的结论)，把比较常数取成显式数值，再写成全部格点的总变差形式。取[前缀的秩一方向](../spur/direction.md)的有限零场铁磁球面图列、固定整数 $N\ge2$，非负起窗 $w$ 与终窗 $f$，实色 $X$ 已含实际半径。初图二点 $G$ 满足 $G(f,f)=1,\ G(w,f)>0$，并假设
 $$
                  d=1-\langle X_f^4\rangle/3\to0.
 $$
@@ -60,64 +60,14 @@ $$
 $$
 另由[单根公式](../spur/single.md#任意分量只可能漏掉一个首根)，$V_\tau(f,f)$ 与 $a_\tau$ 同时一致紧，且 $V_\tau(f,f)-B_\tau(f,f)-a_\tau\to0$ 依概率一致成立。
 
-固定任一满足 (4) 所述误差趋零、上述量有界及最后一个差趋零的确定性样本与时刻列。任意选择两枚子窗 $h,k$，它们可依赖整份当前图。限制在 $f,h,k$ 这张有限表，取子列使 $V_\tau,B_\tau,L_\tau,a_\tau$ 有极限 $V,B,L,a$。紧性来自各项逐点非负与 $L_\tau(f)=1$。以下目标是识别当前图的配分极限，无需事先对所有子窗使用末图二点与初图二点的比较。
+在每个未读完的前缀，用[两个辅助角 (1)](../returnpath/phase.md#有限图结论)，取 $u=f$，起点为当前活动点，$e=\mathbb E[d_*(f)\mid\mathcal H_\tau]$。得到 (1) 首行，且有显式误差。该文已给第二行的绝对常数版本及 $O_K(e^{1/5})$ 的误差。以下把极限中的系数换成 $16$。
 
-## 同号活动腿与末图的条件方差
-
-记 $x$ 为活动点，$z=(X+\mathrm iY)/\sqrt2$。对 $p,q$ 取 $f,h,k$ 的实线性组合，先限于 $cf\le p,q\le C f$，其中 $c>0$。写
+若第二行失败，取满足 (4)、$V_\tau(f,f)$ 及 $a_\tau$ 有界、首行误差趋零的确定性违例序列，允许逐份选择时刻及两枚窗。限制在 $f,h,k$ 这张有限表，取子列使 $V_\tau,B_\tau,L_\tau,a_\tau$ 有极限 $V,B,L,a$。紧性来自各项逐点非负与 $L_\tau(f)=1$。在任意 $cf\le g\le C f$ 上，$c>0$，将当前余桥换到终窗 $g$，密度在 $[c/C,C/c]$ 中。由同一[有限图的方差与交错 (1)–(2)](../returnpath/phase.md#一次变终窗及一侧荷源)，换窗后的末图二点 $V_*(g,g)$ 均值趋于 $B(g,g)$，且末图 $g$ 亏损均值趋零。当前配分的第一倒根趋于 $V(g,g)-B(g,g)=a L(g)^2$，其余倒根的平方和趋零。故在此实开集上，
 $$
- \begin{aligned}
-     P(s)&=\langle e^{s z_p+\bar z_q}\rangle_\tau,\qquad
-     Q(s)=\frac{\langle z_x e^{s z_p+\bar z_q}\rangle_\tau}
-                          {V_\tau(x,q)},\\
-     d\mathbb P_\tau^q&=
-       \frac{q_b}{f_b L_\tau(q)}\,d\mathbb P(\,\cdot\mid\mathcal H_\tau).
- \end{aligned}
+       \langle e^{X_g}\rangle_\tau\longrightarrow
+                       e^{B(g,g)/2}(1+aL(g)^2/2).
 $$
-这里 $q$ 只作负源窗。按[活动端拼接 (5)](../overlap/interlace.md#从全部活动腿退回)，
-$$
-            Q(s)=\mathbb E_\tau^q\langle e^{s z_p+\bar z_q}\rangle_* .
-                                                                    \tag{5}
-$$
-这是有限图恒等式。活动腿只能接负源，经配对路到 $b$，全部余下项按末图计算。实际停留内部先平移已用时间即可。
-
-按[同号导数交错 (3)](../overlap/interlace.md#一边沿正荷源交错)，$P,Q$ 常数项为一，分别有公共指数因子乘负根乘积，降序倒根满足 $\lambda_j\ge\mu_j\ge\lambda_{j+1}\ge0$。特别
-$$
- \begin{aligned}
-  0\le\sum_j \mu_j^2
-      &=Q'(0)^2-Q''(0)\\
-      &=\mathbb E_\tau^q\left[V_*(p,q)^2
-                         -\tfrac12\langle z_p^2\bar z_q^2\rangle_*\right]
-                           -\operatorname{Var}_\tau^q V_*(p,q).     \tag{6}
- \end{aligned}
-$$
-方括号非负，且由[同窗逐侧放大](../spur/mixed.md#受控子窗)至多为 $C^4 d_*(f)$。换终窗的条件密度在 $[c/C,C/c]$ 中。因此 (4) 给出
-$$
-          \sum_j\mu_j^2=o(1),\qquad
-          Q'(0)=\mathbb E_\tau^q V_*(p,q)=B_\tau(p,q)+o(1).
-$$
-第二式先由 (6) 得换窗后的方差趋零，再用反向密度有界。这个论证允许在前缀以后选 $p,q$，未对末图上自选窗与初图作比较。
-
-## 配分及额外根
-
-$\sum_{j\ge2}\lambda_j^2\le\sum_j\mu_j^2$，两表尾部一次和相差至多 $\mu_1$，即 $0\le Q'(0)-(P'(0)-\lambda_1)\le\mu_1$。因 $P'(0)=V_\tau(p,q)$，在复紧集上一致有
-$$
-   \begin{aligned}
-      P(s)&\longrightarrow e^{sB(p,q)}(1+s A(p,q)),
-                     \qquad A=V-B,\\
-      \frac{\langle z_x e^{s z_p+\bar z_q}\rangle_\tau}
-                          {V_\tau(x,f)}
-             &\longrightarrow L(q)e^{sB(p,q)} .
-   \end{aligned}                                                     \tag{7}
-$$
-这些极限也在 $p,q$ 的全部复系数紧集上一致成立。确实在有界系数集上，可由荷矩非负把源放大到固定倍 $f$。对应同窗配分及单腿式均在 (7) 的已知范围。因此有正规族，由 $p,q$ 各自在 $f$ 附近的实开集确定极限。
-
-按[复源对数导数](../spur/direction.md#复源对数导数)的论证，$A=aL\otimes L$。具体地，在 (7) 置 $s=1,\ p=q=g/\sqrt2$，这给同轴配分及一枚活动实腿的公式。由实 $g$ 的特征函数得 $A(g,g)\ge0$，因为负系数在高斯密度乘二次式时会导致负尾，$B(g,g)=0$ 时由有界性。对 $L(g)=0$，取 $\xi=f+\mathrm i t g$。单轴源的对数导数实部非负，乘回分母模平方再取极限，得
-$$
-                 1+\tfrac12 A(f,f)-\tfrac12 t^2 A(g,g)\ge0
-                                   \quad(t\in\mathbb R).
-$$
-故 $A$ 消去 $\ker L$，又 $A(f,f)=a$。这证明了 (1) 首行。第二行即对同一候选列使用[额外首根界 (2)](spike.md#两个方向上的结论)。若任一上确界结论失败，可选出同时满足确定性要求的违例样本、前缀及窗，与刚才的论证矛盾。
+将格点权的绝对值放大到固定倍 $f$，用磁矩非负及 $V_\tau(f,f)$ 有界，得全部复系数紧集的一致上界。正规族唯一性给所有实线性组合的同一公式。代入[额外首根界 (2)](spike.md#两个方向上的结论)，排除违例序列。
 
 ## 回到整行
 
