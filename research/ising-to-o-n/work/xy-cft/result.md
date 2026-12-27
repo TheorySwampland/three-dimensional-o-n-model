@@ -2210,3 +2210,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1132 | **[整盒所有高比值归到局部或远外圈](trial/pair.md)**，可直接用于 X1110 的极端部分 | X1130–1131、[覆盖数](equator/sparse.md) | 无高能磁带要求。用在稀有粗层测试上尚需估计各项的条件概率 |
 | X1133 | [实际访问上低底荷排除后的传递幂](trial/rate.md)及[远外圈的真空消去](extended/exterior.md)给[局部费用按截幅求和](trial/weight.md)的应用范围 | X1108–1110、X1126、X1132、[整荷消去](extended/restriction.md) | 可选任意严格低于首枚不小于三的非磁底能的幂。无需排除底能在三以下的荷 |
 | X1134 | **[任一磁三次秩至多一、非磁底能避开 $[3,3+3/\sqrt2]$ 的聚点推出 W](trial/rank.md)** | X1081、X1096、X1101–1102、X1109、X1124–1125、X1130–1133、[秩一选择](analytic/selection.md) | 包括完整物理空间等于磁空间且秩至多一的情形。不需自三点或四点检验。未证必有符合条件的聚点 |
+| X1135 | [平移体积](equator/disperse.md)给稀有测试上的单盒上盖。[同时删去许多孔](analytic/erase.md)只留预定网格，[单张原格面](analytic/slice.md)可按接近一次的幂控制壁费 | X1126、X1109、[高阶平移](concentration/wall-motion.md)、[单层正性](locality/slice.md) | 体积幂恰为三。单面法还允许反射半正定的正厚度插入 |
+| X1136 | [两道薄壳](equator/annuli.md)加强为**[任意多壳的极小参照事件](equator/detector.md)**，[两侧余项传播](equator/remainder.md)将普通概率项与壁费用的乘积分开 | X1133、[完整报告环](relative/matched.md)、[反向对数矩](entropy/iterate.md)、[固定场球面](multiplication/weak.md) | 多壳替换可以在带有外读数的四倍自由盒上用。固定参照概率能取任意预定幂 |
+| X1137 | [紧直角的两份真表](closure/corner.md)与[自由端贴壁带代价](closure/lip.md)，[单侧方向的遮挡事件](sixshell/defect.md)和[跨组二次差](sixshell/cross.md) | X1127–1128、[正柱传递](twoleg/pillar.md)、[角向三次泛函](pruning/triangle.md) | 两条单独路线，分别仍缺内帽同时激活的排除和局部角向原函数 |

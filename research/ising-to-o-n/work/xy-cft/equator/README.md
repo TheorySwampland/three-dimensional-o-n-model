@@ -59,3 +59,7 @@
 | E53 | [各个中间格长的共同高比值](level.md)。在粗测试条件下，细端阈值可增至 $S=H^{1-\nu}$，每一份预选保留了 $W$ 格顶表的增强记录都至少达到 $cS/W$，$W\le H^{1-2\nu}$ | E50 的整条路径、[稀有测试的整表](../rarity/gap.md)、[小盒尺度](../rarity/mesh.md)。允许不同相位和重新抽取的通道 |
 | E54 | [横向绕满的热步与单板](cylinder.md)。分子取周期，分母取双向无限真空柱，若干平行板的概率比极大时必有一张板自身给出高比值 | [非负张量配对](../rarity/vacuum.md)、[回返与隙](../operator/return.md)、[周期曲率](../cofinal/charge.md)。时间方向的首尾必须留出空隙 |
 | E55 | **[同时留下三个方向的单板](slab.md)**。周期分子配三个无限柱分母，稀有测试仍以 $c\lambda\pi$ 量级同时迫使各方向厚 $H^{1-\nu}$ 的某一单板似然对数超过 $H^{b_1}$ | E53–54、[内端换图](../extended/port.md)、[任意形状完整带](../relative/bandcut.md)。时间两端留完整护板。同向可重抽，$P$ 下单板事件本身的稀有性尚缺 |
+| E56 | **[平移体积下的稀有事件](disperse.md)**。无完整磁带条件，半宽 $r$ 小盒的任一预定低概率事件在 $\Gamma$ 下至多 $C d^{-\delta}(r/H)^3+O(d^{10})$。可同时清空预定稀疏薄层，远外沿可交换内外 | [平移差分](../concentration/wall-motion.md)、[多盒真二阶](../analytic/remote.md)、[末层正底](../rarity/guard.md)。全体积上尚缺严格超过三的幂 |
+| E57 | [局部坏事件经过两道互离薄壳](annuli.md)。在 $\Gamma$ 下实际侧的一处罕见事件会在两壳上迫使 $p/q>d^{-\rho/4}$。可同时选取各中间步的薄壳 | [完整环](../relative/matched.md)、[固定磁场的两端](../extended/exterior.md)、E49。实际侧不需高能磁带，薄壳自身的无条件概率估计尚不足 |
+| E58 | **[余项传播后再乘两端](remainder.md)**。保留原壁范数的空间幂，互离盒只有两份余项相乘时才付壁范数。乘一枚任意外读数的四倍自由盒版本只付一次内壁范数 | [高度余项](../trial/rate.md)、[互离多盒](../transmission/finite.md)、[单镜传递](../screen/crossbox.md)。最大半径距访问右端 $\omega(\log(1/d))$ |
+| E59 | **[多壳使本地事件在固定参照上小于任意预定幂](detector.md)**。每份局部费用可替换为支撑 $h^\delta$ 内的同层检测，在真实或四倍自由盒中未命中只付 $d^\eta$ 乘同一外乘子的期望 | E57–58、[真实完整环](../relative/matched.md)、[自由盒反向转换](../entropy/iterate.md)、[固定带](../multiplication/weak.md)。$3\varepsilon\delta<\kappa$，$\eta<\rho-\kappa$ |
