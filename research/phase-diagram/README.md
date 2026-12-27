@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+关于全分量，[总量受限的任意角势](work/manyaxis/field.md)有稀少热点界，不需要弱场的逐表控制。[一列可见的旋转平方公式](work/manyaxis/column.md)给出一个充分条件，涉及四分量起隐藏图上任意实对称二次型。已在[换边树](work/manyaxis/twig.md)上得到尖锐常数，在[割点](work/manyaxis/joint.md)处可无损拼接。
+
 **四分量互补平面减键的反设已有两侧指数限制。** 若在发散点保持活动平面普通边不动、削弱被动平面后仍无序，则在正减键区间内有 $R^{3/2}G(R)\to\infty$，见[净流割](work/enhancement/cut.md)。反向的[严格幂上盖](work/enhancement/seal.md) $G(R)\lesssim R^{-1-\epsilon}$ 还传回原始各向同性点。未知是否有这样的区间。
 
 在[热核单边](work/extremal/strand.md)上，一荷、二荷各有两个端部正级数。二荷多出一项[删边底图真桥的总耗时](work/extremal/flat.md)。在同一批路径上读指定第三点的访问，还能得到任意偶次球谐的等频率部分。所有系数源于[同一顶点的多臂正谱](work/extremal/slot.md)。
