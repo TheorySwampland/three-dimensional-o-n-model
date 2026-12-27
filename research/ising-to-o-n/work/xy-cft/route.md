@@ -88,6 +88,11 @@ flowchart TD
     G --> GF["全部归一聚点不动、共形、同势值"]
     SG --> GF
     GF --> DA
+    EM --> CD["同一实际表的定量三槽式与四次变分"]
+    CD --> PV["二元及三元的变差定理"]
+    PV --> DP["从一个聚点出发的三类充分条件"]
+    GF --> DP
+    DP -. "找出一枚满足条件的聚点" .-> W
     DA -. "排除解析复返和多方向抵消" .-> W["全格距唯一 W"]
     W --> C["共形极限 C"]
     F --> C
@@ -174,6 +179,8 @@ $$
 若该层至多一维，[两端误差下的标量速度](comparison/stop.md)把整段总变差控制在一枚[磁坐标的端差](comparison/variation.md)内。以此积分[真实格长的三点变分](copy/correct.md)，得[无额外割线的选择定理](comparison/choose.md)。若 W 失败，上述三类访问中的整份不动场集都落在例外内。完整依赖见 [X990–994](result.md#原格散度与同一次访问的选择)。
 
 [实际振幅的中位数](extended/median.md)与[高度截断](extended/truncate.md)把物理例外限于底能恰为三的非磁荷。用两个球心间的[相反伸缩](mobility/metric.md)，全部磁三次方向上的真实速度方程可取实对称根矩阵，误差仍为二次。在二维时，若 $B$ 是基点对称三点张量且 $x\mapsto B(x,\cdot,\cdot)$ 单射，[慢轴](mobility/axis.md)与[定比区间的长度](mobility/double.md)使两个根端同为零的访问必须退化。因此可以在三类访问中选取[共同谱窗内的非平凡子集](mobility/cube.md)，其中若有无三次非磁底荷的二维点，必须是三次式为立方的情形。
+
+另一条路线在[同一份全纯表](extended/flow.md)上保留全部三次槽。用[共同远壁](extended/terminal.md)及[定量三槽式](extended/codazzi.md)，在小谱子空间中对称化三点系数时不付大谱。若[最低违反尺度](packing/young.md)存在，位移缩放后得到多项式梯度，极限曲线的难点在临界线。三元三次式复光滑时，消去一个快方向会在完全平坦的临界线上留下[非零四次项](packing/fourth.md)，可再缩放分解成[两条慢分支](packing/branch.md)。二元式是立方或零时，[实际四点有限部](extended/quartic.md)也能给出下一阶。最后用[穿行次数](packing/count.md)控制小于二阶的变差，代回真实方程给[从一枚聚点出发的位移矛盾](packing/depart.md)。三个条件都只读出发点，目前未证明其中必有一项出现。
 
 ### 从完整物理速度到可达秩
 
