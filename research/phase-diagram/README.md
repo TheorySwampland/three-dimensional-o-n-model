@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+**三、四分量实际格点，齐次场方向**的[真边与单点二荷响应](work/turn/bond.md)已经得到无损双向比较，四分量在各向同性线成立。做法是[遇到近场时标出一枚腿](work/turn/tag.md)，再在两块分别查高次数。不需要 H886 的一般图条件。温度导数仍取绝对值。
+
 圆周实场方向的[两枚同号荷合并](work/turn/sine.md)给出了固定半径的显式常数，平均后在[真实半径表](work/turn/frozen.md)下不再要求半径有正底。四分量仍有半径协方差，也可只检验[一束场的零场偶矩条件](work/turn/ladder.md)。场路二次矩另见[二阶子式的响应](work/approach/wedge.md)。
 
 稀疏与弱精度观测可用[两份同支集](work/manyaxis/overlapaxis.md)、[删低阶](work/manyaxis/overlaprank.md)。$N\ge4$ 时零磁化原态下，删一次给任意 $\gamma<0.4851393\ldots$，删至二次给 $\gamma=1/2$。另有[固定窗同时反号后的方向熵](work/manyaxis/windowaxis.md)。自由盒异常的两种测量入口见[高斯截面漏一轴](work/rim/blind.md)及[块角重采样](work/rim/plane.md)。
