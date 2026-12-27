@@ -132,6 +132,7 @@
 | B86 | B67、B85、[短表](../../../phase-diagram/work/targetclock/chart.md)、[实际时间分格](../../../phase-diagram/work/targetclock/reserve.md)、[两根远腿](../../../phase-diagram/work/targetclock/distant.md) | [站点势窗口](frame/sector.md)在四分量给两平面的真实小剂量 Taylor 余项。远盒宽度 $r$ 上给 $t/m_r$ 的相反势时，磁二点相对响应除以 $t$ 与 $b_R^2/(b_s b_r)$ 可比，不用 W |
 | B87 | B85、B86 的本地短表、[站点分格](../../../phase-diagram/work/targetclock/reserve.md) | [二荷偶部](frame/even.md)在四分量和势远离两端时有一致的二次误差。用一条带奇数枚标记的闭迹支付异势平面里同号腿互接的开销。奇部的一访仍是正剂量的平均 |
 | B88 | B85、[两块的合并图](../../../phase-diagram/work/doubling/merged.md)、[无序对](discovery/gap.md) | [和报告的系数](frame/coefficient.md)在四分量把两份振幅和上任意标记的每个矩控为同一组真桥的一访加余图矩。两种标记之差只保留奇次，至少两访 |
+| B89 | [多层物理矩递推](../large-charge/mergepair.md)、B3 的逐腿上界、[层内谱锥](../../../phase-diagram/work/targetclock/projection.md) | [真面二荷预测](frame/layer.md)在 $1<\rho<2$ 纪录上有 $C_p b_R$ 的全部固定阶矩，无需 W |
 
 ## 桥、圈和磁链
 
@@ -245,6 +246,8 @@
 | C106 | C104、C85、[直接桥余量](duplicate/sourced.md) | [正根处的末图响应](duplicate/site.md)与[整批格点终端分离](duplicate/terminal.md)给出按一访强度的极限。五分量起的绝对连续性可允许真点起步和另一终窗 |
 | C107 | C106、C76、[低分量首根缺口](spur/lock.md) | [逐点后选子窗](duplicate/selected.md)在全部分量给一访等号。[整批后选](duplicate/table.md)允许在任意固定批新增桥每条报告一格点后，共同选择余下的磁窗。仅控制时间加权部分 |
 | C108 | C1 的删圈生成元、[正交亏损](traceaxis/exchange.md)、[空轴比较](schur/gram.md) | [根闭迹亏损漂移](duplicate/drift.md)对所有分量以半径与增键响应的异号项控制全程补偿鞅。XY 无需异号项。宽纪录和 W 下，若正剂量磁二点不集中，必有一张余图上增加某条铁磁键会降低所测方差。另有[原图取时中段](duplicate/drift.md#原图上两次取时的真实响应)的键响应极限 |
+| C109 | C3、[真面条件磁律](positive/mirror.md) | [带内磁创新](frame/strip.md)对任意正 Yukawa 混合同时逼近两端预测。第二面可测的有号权若满足磁矩的反射内积公式，则给定第一面后可把带内磁窗按高斯积分消去 |
+| C110 | B89、C109、[分离磁链](duplicate/mixed.md)、[真面触达](positive/gain.md) | [余张量的条件二阶矩](frame/predict.md)对 $3/2<\rho<2$ 的宽纪录成立。给定全部磁预测，二荷预测去掉磁平方预测后的协方差恰为余核反射值。在 D93 的饱和情形，真根触面上界可扣去严格正数 |
 
 ## 极点尺度与双层压力
 
@@ -349,6 +352,7 @@
 | D95 | D87、D90、D91 | [二访取等](overlap/factorize.md)在直连稀疏下确定两臂各一访和同臂有序二访的逐格点平均绝对误差。[秩一限制](overlap/matrix.md)及[任意内磁平移](overlap/translate.md)恢复各实轴独立选窗时的同一个完全平方 |
 | D96 | D89、D95 | [逐格乘积检验](overlap/grain.md)、[删腿消去振荡](overlap/rough.md)和[按真点选窗](overlap/adapt.md)允许两臂和两枚真二荷的磁响应中各轴各腿使用不同的格点权 |
 | D97 | D96、D90 的终点壳 | [迭代粗窗](overlap/many.md)和[两层终点壳](overlap/joint.md)允许任意固定数分开的普通磁点按联合绝对误差积分。两枚真磁终端亦给联合绝对误差，尚未将其余磁腿合并为第三枚真二荷 |
+| D98 | D97、[八次代数](overlap/quartet.md)、D93 的三点 | [三枚真二荷与双弱腿](overlap/eight.md)的磁平移在典型三元组上化为 $F^2+\lambda F-hX_0^2-c$，$h$ 为三点值乘角系数，$c\ge0$ |
 
 ## 尚缺的蕴含
 
