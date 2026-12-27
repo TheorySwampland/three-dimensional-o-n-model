@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+球面热核的精确球谐比较现覆盖[任意固定条数的短时间并联](work/extremal/short.md)，允许时间比无界，并可嵌入串并外接。主要修正由 $\log(w/\sinh w)$ 对 $w^2$ 的严格凸性给出，误差沿全部次数统一。
+
 五分量起，给定互补块到访数后有[两平面的凸序比较](work/manyaxis/balance.md)和[条件改权的体积输运](work/manyaxis/pressure.md)。若每条边已细分为足够多段且单步强度有界，[有号单列判据](work/manyaxis/wire.md)不需限制底图回路数。
 
 四分量真实减键无序带内，普通增长历史处可读[任意弱桥的分格时间和停后自选集](work/enhancement/mass.md)。在磁场高斯的典型经验根上，[真实的二荷磁链](work/enhancement/spine.md)给出所有含磁腿的联合累积量。
