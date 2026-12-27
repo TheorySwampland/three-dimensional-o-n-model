@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+[有限回路数的球谐界](work/extremal/rank.md)对任意 $j$ 得到指数 $j(j+N-2)/(N-1)$，常数依赖回路数。对于 $j=2$，[多路并联后反复串入热核](work/extremal/parallel.md)没有常数损失，依据为[负对数角导数的凹性及时间比](work/extremal/force.md)。若一般图精确指数失败，[有限极小图](work/extremal/witness.md)在最少回路上达到且任意拆点的一阶代价都为零。
+
 四分量若互补平面减键后仍有无序温带，则带内几乎处处的固定表磁二点有[共同的端点因子](work/enhancement/factor.md)，在[一致的正负矩](work/enhancement/unit.md)的范围内无需任何幂损失。[任意固定枚分离磁腿](work/enhancement/leg.md)仍逐端使用相同因子。该温带的存在性尚未确定。
 
 对所有有限分量，[全部坐标绝对值的对数方差](work/polarlog/axis.md)可用于[同强度正场的方向比较](work/polarlog/turn.md)，也有[撤场估计](work/polarlog/weight.md)。四分量若存在互补减键仍无序的开区间，[场幂](work/enhancement/flow.md)和[磁窗浓缩](work/enhancement/tail.md)给出附加限制。
