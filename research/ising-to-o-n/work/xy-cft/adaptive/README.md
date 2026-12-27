@@ -11,3 +11,6 @@
 | Ad5 | [远端投影的本地上盖](local.md)。同一份条件下多个分离区域的高代价出现有指数联合上盖 | Ad1、[真实壳乘法](../leaf/shell.md)。有界数目的条件也可用。逐次增读时仅有混合矩尚不足 |
 | Ad6 | [全树的空隙积分](mesh.md)。临时中心按祖先节点数计，辅助费用可在每步相消 | [原图权](../analytic/network.md)、[切口](../analytic/geometry.md) |
 | Ad7 | **[任意格胞树上的局部插入](insert.md)**。一次启用至多一枚未改字母。总变差的第 $k$ 阶费用至多 $(C(n+k))^k/k!$ | Ad6、[实图](../leaf/size.md)、[区域微分](../leaf/region.md)。$n$ 为全树大小，允许旧枝保留 |
+| Ad8 | [同报告的两份后验可逐区域作对称改权](defect.md)。占 $m$ 格的改动把全带指数上盖改为 $C(1+R)^C e^{-cH+Cm}$ | [逐根耦合](../relative/matched.md)、[立即读出](../sampling/probe.md)。应用时使用未归一质量 |
+| Ad9 | **[密盒子式按总节点与全带宽度计费](dense.md)**。任意树的总变差至多 $\exp(C n\lvert t\rvert)$。同层完整带的子式另获宽度指数 | Ad7–8、[实局部代表](../leaf/size.md)。可取共同解析圆盘，不控制 $\lvert t\rvert n$ 远大于带宽的情形 |
+| Ad10 | **[多壳的宽度可相加](stack.md)**。带号子式上盖 $C\exp(-c\sum R_i+C n\lvert t\rvert)$，折返的旧支只计树大小 | Ad9、[完整壳的配置](../leaf/shell.md)。全部壳有固定比例余量，允许不同格宽和中心 |

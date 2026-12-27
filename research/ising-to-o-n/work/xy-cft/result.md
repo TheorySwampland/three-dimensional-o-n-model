@@ -2349,3 +2349,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1199 | [第一核的高矩](extended/volume.md)及[恢复原矩与原盒权](extended/mutual.md)给[两个端点的共同折扣距离](extended/pair.md)。另由[两帽对齐后的割线](sixshell/secant.md)消去任意额外荷下的归一柱步差 | X1190、X1193 | 前者还付非中性距离，后者须给与互距相适应的双向窗口，独立使用 |
 | X1200 | [多口树](closure/tree.md)、[各口分组的共同判据](closure/partition.md)及[沿空带移动](closure/packet.md)给[两色负号同时接另一口](closure/simultaneous.md) | X1191、[异色双臂](risk/bands.md) | 尚不能把一维的可和估计铺满二维开口 |
 | X1201 | [母格空带及活动组](leaf/collar.md)能将局部新壳的宽度放至任意大的固定值。[任意格胞树的几何](adaptive/mesh.md)给**[每次只启用一枚新字母的总费用](adaptive/insert.md)** | X1181、X1197、[局部导数](leaf/region.md) | 可以保留不在当前路径上的已读细枝。激活最外一份预留壳时仍不保证有新的分隔 |
+
+## 依实际占格数计费
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1202 | [双份后验的局部对称改权](adaptive/defect.md)及[逐区交换](adaptive/dense.md)给**[任意有限树的带号子式上盖 $C\exp(-c\sum R_i+C n\lvert t\rvert)$](adaptive/stack.md)** | X1201、[预读检验](relative/matched.md)、[逐棵计数](multiplication/uniform.md) | $n$ 为树总节点，$R_i$ 是依各壳格宽的厚度。仍有体积费用 |
+| X1203 | [逐次增读的预测乘积](sixshell/history.md)及[不动场真球版本](sixshell/heatpath.md)，另有[一份固定外投影后仍须实际走出初始母格](leaf/exit.md) | X1188、X1197、X1201 | 历史必须在固定末端相应邻域之外。仍不保证每次得到新壳 |
+| X1204 | [中心行约束](analytic/pin.md)、[实际齐次列](analytic/homogeneous.md)及[字母势](analytic/lifted.md)给[同一有号测度的近二次割线](analytic/twoaxis.md)和[跨层条件核的相对精度](analytic/scatter.md) | X1198、[核相容](analytic/carrier.md) | 无非磁三次正底。容许多项式对数个位置，模截断外一阶极小 |
+| X1205 | [一批补读](extended/lot.md)把[双向切向恒定保留到略低矩](extended/parcel.md)，原矩逃向大盒须有[指数高尾和重复命中](extended/escape.md) | X1199、[覆盖计费](equator/sparse.md) | 允许非磁三次正底。尚未排除原矩的高尾 |
