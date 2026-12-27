@@ -191,6 +191,9 @@
 | B142 | B122、B140、[触壁根圈](fock/ghost.md) | [按各自邻距](fock/sizes.md)、[实轴换色](fock/axle.md)及[合并方向](fock/balance.md)在三分量可积纪录给整盒切口的二荷下降费用，允许任意预设的联合权，绝对值在位置和外 |
 | B143 | B138、[角荷几何平均](../../../phase-diagram/work/fieldpower/ribbon.md)、[半径导数](traceaxis/slope.md) | [沿桥变差](harmonic/variation.md)及[真二荷](harmonic/priced.md)控制三四分量对固定起点的磁响应。反读时[先合并全部入口](harmonic/passage.md)将一面首达代价转为带附加臂的根闭迹 |
 | B144 | [两侧实配对](../continuity/real-wick.md) | [带同号臂的触面费用](harmonic/screen.md)及[两侧过割](harmonic/rowgap.md)在全分量有限反射图给有重数的半正定余量和逐位置的二次矩 |
+| B145 | [指定链的换色](traceaxis/color.md)、[宽纪录的圈矩](nullcone/wide.md)、[同轴四刀](duplicate/scalarpair.md) | [分离标记和中段](fock/mixed.md)及[三实轴重接](fock/braid.md)在原图上给所有有限 $N\ge3$ 的一访绝对连续性。报告后自选点集，主桥余时四阶矩受末图同终窗新桥在该集时间均值加格距的正幂控制。无需 W |
+| B146 | B138、B143 | [全程的活动响应](harmonic/ceiling.md)及[真首越最后一段](harmonic/spacing.md)在 $p=x=9/8$ 时，将三四分量首越的响应放大限于最后 $R^{11/16+\epsilon}$ 步 |
+| B147 | B146、[同迹游程](fock/jump.md) | [单向角矩阵](harmonic/chainrow.md)、[大跨度](harmonic/shortrange.md)和[逆序释放](harmonic/release.md)在全分量把首越响应上界归到一条普通桥的迹上，按两种次序分别去掉部分跨度。尚未控制所需的算子范数 |
 
 ## 桥、圈和磁链
 
@@ -433,6 +436,10 @@
 | C235 | C233、[两种打乱](harmonic/erase.md) | [指定整数](forecast/integer.md)、[分色端点](forecast/table.md)、[加场报告](forecast/carry.md)、[追加代价](forecast/loss.md)及[停止估计](forecast/reserve.md)控制超过四阶单位的实际桥表 |
 | C236 | C234、C235 | 由[重新选取实场](forecast/profile.md)及[打乱旧表](forecast/shuffle.md)给 $m\asymp D^{-2/3}$ 时的显式正态位移，旧端两种似然之比由一维和决定 |
 | C237 | C236、[回归](onset/recurrent.md) | [双向重访](forecast/radial.md)排除开集内亏损与方差平方一致可比。[加倍检验](forecast/detect.md)、[两段根谱](forecast/outer.md)和[上界](forecast/criterion.md)联系可积纪录上端点总变差及倒根平方质量在零位的原子。尚缺真实两律的正重叠 |
+| C238 | B145、C106 | 将[不同端窗和真点起步](duplicate/terminal.md)的一访绝对连续性在 W 下推广到全分量。原图上的普通桥起步，未要求可积 |
+| C239 | C212、C227、B145、C228 | 四分量的[余图中段](overlap/middle.md)及[活动端](overlap/relay.md)，三分量的[异距求和](fock/nested.md)及[重接](fock/rematch.md)。合格表上已读一条弱桥及固定批普通桥，另开普通主桥仍有一访绝对连续性 |
+| C240 | C205、C223 的删腿比较 | [横源消去](overlap/broad.md)给三四分量宽纪录的多方向弱腿最高项，四分量另得[真实时间以后保留末图词](overlap/right.md)和[任意指定的三访](overlap/chain.md) |
+| C241 | C142、C201、B140 的分组矩、C240 的条件角矩估计 | [双平面转移](frame/tandem.md)在四分量有效空带恢复任意一批互离高度的一、二荷词，允许置于两个正交平面，含四次单位根所需的矩阵 |
 
 ## 极点尺度与双层压力
 
