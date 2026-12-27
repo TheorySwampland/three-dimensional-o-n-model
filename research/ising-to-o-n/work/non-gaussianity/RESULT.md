@@ -184,6 +184,7 @@
 | B136 | [两窗与场腿](../../../phase-diagram/work/fieldpower/coefficient.md)、[两块](../center-plane/twoblock.md) | [保留一侧](fock/outlet.md)、[保留两侧](fock/twoside.md)和[变转角](fock/rotate.md)估计任意编号的通场腿。两侧估计允许任意固定 $N\ge3$ |
 | B137 | B136、[内尺度](replica/collar.md)、[横向弱端](twoplane/weak.md) | [同向外壁](fock/squeeze.md)、[平移](fock/pivot.md)和[分支重排](fock/harvest.md)给三四分量完整盒的确定性夹逼。单锚点的异号二荷平均误差只付外壁磁化平方除普通盒均值 |
 | B138 | [同一位置的球面条件](traceaxis/slope.md)、B133 | [钉点后第一刀](harmonic/gate.md)给任意有限分量真到达时的全部同号插入，以及任意候选集的加权三次矩 |
+| B139 | B124、B125、B130、B138、[同点切口](twoplane/cut.md) | [失效尺度的二点下降](frame/drop.md)与[真实终点和切口](frame/ticket.md)在三四分量完整盒上控制普通磁表的位置误差。以真实切口为中心，保留首越量级的筛选，若两个增长幂均趋 $9/8$ 则有效尺度至少保留 $11/24-o(1)$ 倍总层数的对数下降。未转成筛选代价 |
 
 ## 桥、圈和磁链
 
