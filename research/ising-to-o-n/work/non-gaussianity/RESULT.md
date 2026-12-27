@@ -198,6 +198,8 @@
 | B149 | B147、B148 | [两次切开](harmonic/stretch.md)在 $p=x=9/8$ 时将实际首越后的大放大限于先近后远的一支带二荷的角表，适用全分量 |
 | B150 | B138、B139、B146、[整数凸性](../../../phase-diagram/work/fieldpower/ribbon.md) | [活动响应](rise/integer.md)在全分量给真实对数时间下所有整数 $m\ge2$ 的 $m^2-1$ 次矩。三四分量 B139 也允许所有这些整数 |
 | B151 | B146、B150、[末图两胞](arrival/rectangle.md)、[真点平均](arrival/frontcost.md) | [按最高层抽取](rise/layer.md)对真首达以前的响应变差给无权估计。三四分量 $p=x=9/8$ 且本列同幂时只余 $R^{19/32+\epsilon}$ 步，末段的响应放大待排除 |
+| B152 | B115、B117、[报告监测](arrival/monitor.md) | [同面旧端](flux/slice.md)、[移动镜面](flux/advance.md)和[入盒换端](flux/relay.md)给三四分量实际终点的指定高度费用。最后一项仍要求已读路径的全局高度约束 |
+| B153 | [联合小亏损](slow/sample.md)、[条件角图](amplitude/tilt.md) | [成对磁窗](flux/duo.md)在普通图给许多条件交叉二点同时偏小的任意幂代价，允许每对相关趋一 |
 
 ## 桥、圈和磁链
 
@@ -465,6 +467,13 @@
 | C260 | C248、C259 | [只计常规时间的尾](duplicate/retime.md)用参考过程的一段表示缺失项。[末枚奇异时间](duplicate/finalmark.md)将 $N$ 阶共同误差同坏终点和最后一枚时间联系起来 |
 | C261 | C244、C246、C247 | [正圈权的真实收敛边界](mellin/ray.md)在三分量把开路和闭圈的联合期望延拓至最大正实根所许的全部剂量，允许其余两根的模越过 Taylor 半径 |
 | C262 | C261、C254 的圆柱估计 | [三分量两剂量](mellin/third.md)及[区间计算](mellin/third.py)在同一近幂律条件下得避锥指数 $0.063$，已超过 $1/16$。仍为单臂 |
+| C263 | B153、[薄窗](replica/roughend.md)、[振幅监测](arrival/monitor.md) | 三四分量在[不留空带](flux/join.md)时有磁面窗及邻接体胞交叉正底，可保留另一整臂。[同向共表桥](flux/repeat.md)允许两端另取平均 |
+| C264 | C205、[实根测试](harmonic/roottest.md) | [整张三次表](flux/triple.md)、[有界外窗](flux/anchor.md)及[双端换胞](flux/visit.md)在有效盒上给双外端真二荷的同窗极限，先要求一端有界方差 |
+| C265 | C264、[有界核](frame/zoom.md) | [缩近球表](flux/apex.md)、[两端距离](flux/dust.md)、[混合一访](flux/parallel.md)及[远胞报告](flux/remote.md)允许两外腿任意弱。同号双臂有向内的归一正底就有直连桥绝对杀死量正底 |
+| C266 | C205、C212、[两根同向外腿](blocktilt/diamond.md)、[两横对](overlap/weighted.md) | [两刀之间的弦](axispair/chord.md)、[终窗能量](axispair/occupation.md)和[有界方差探针](axispair/dual.md)将奇异余时化为末图真实三次式或两枚条件终点的上界。两种充分估计均未得 |
+| C267 | C213、C266、[同表染色](traceaxis/color.md) | 若奇异末段有正质量，在[先到点](axispair/peak.md)和[只加回中段的分块图](axispair/segment.md)上都须有两点响应上冲。三四分量，宽纪录上的有效空带 |
+| C268 | C267、[共同负窗](traceaxis/exchange.md) | 在[同一份报告图](rise/common.md)上，奇异位置之前任选固定多枚时间，全部位置对的真实二点都须远超 $b_s^2/g_s$。在末图只加回相应中段也成立 |
+| C269 | C205、C264 | [一枚弱时间的经验平均](flux/empirical.md)允许用该时间所在格点挑选额外窗。[有序二访的联合总变差](flux/rowwise.md)适用于任意弱端和固定光滑终窗 |
 
 ## 极点尺度与双层压力
 
