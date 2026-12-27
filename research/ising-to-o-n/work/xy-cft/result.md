@@ -2094,3 +2094,11 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1066 | [完整物理有限带](extended/band.md)和[准确对偶行](extended/dual.md)给[无散平移的两端指数尾](extended/exact.md) | X1049–1050、[完整首层](screening/low.md) | 任意预定的有限能量上端，代价可依赖上端。无高度假定 |
 | X1067 | [连续换基的点表](extended/moving.md)和[应力定标](extended/stress.md)给[非磁距离的横向控制](extended/transverse.md)。两、三点读数可在两端误差内直接给原格速度 | X1066、[物理守恒初级](oddgain/physical.md) | 至中性表的距离控制非磁速度。尚未取得所有表统一的一次速度因子 |
 | X1068 | [梯度消元恢复真格标量](equator/primitive.md)，[有号两端的真实正场分离](equator/double.md) | X1049、X1052、[旋度估计](extended/curl.md)、[物理径向展开](pairball/radial.md) | 无非磁谱条件，正源局部先去盒。未完成双迹转移 |
+
+## 两次插入和两份边缘
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1069 | [一层上的单标改写](sixshell/row.md)与[弱坐标的后验差](sixshell/weak.md)把仿射漂移检验化为第五带外侧的单格求和。有足够矩的反对称分解即可消去漂移 | [偏心读数](pruning/eccentric.md)、[内带压缩](modulus/exclusion.md)、[共同面](modulus/outerleg.md)、[弱高斯坐标](pruning/weaksite.md) | 需此前的实际归一割线条件，现有直接分解缺一整字的零边缘 |
+| X1070 | [单磁腿的孔系数](equator/contact.md)与[带源双标量](equator/transfer.md)给[移动孔的两条原格 Ward 式](equator/ward.md)及[空间一次矩的尾](equator/tail.md) | X1068、X1039、[实际磁单位](mobility/ward.md) | 需要实际标量的壁一阶费用，允许非磁荷 |
+| X1071 | [两点的球面系数保留完整物理范数](equator/physical.md) | X1063、X1068、X1070、[物理点制备](fixed/board.md) | 仍须用相同实际参数把此系数传到整段的角势增量 |
