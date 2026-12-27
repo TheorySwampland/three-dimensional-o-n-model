@@ -2127,3 +2127,11 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1079 | **[有号的一步增量](equator/step.md)**。实际校正值在不动端趋于真角势，单位时间增量除以包络平方趋于 $\pi^4\lVert U_0\rVert^2/3$ | X1078、X1037、X1071 | 沿场趋于不动集、段内余量趋于无穷及包络指数趋零的序列读取，$U_0$ 可带非磁荷 |
 | X1080 | [峰宽及平方和](equator/peak.md)在不动集的一个共同邻域给出任意长的内部段的有号下界 | X1079、[完整径向展开](pairball/radial.md)、[单镜传递](screen/crossbox.md) | 先将每个包络值分摊给长度在 $1/\nu$ 量级的峰区，再固定小指数。无需共同三次谱隙 |
 | X1081 | **[全部磁聚点不动且非高斯共形，角势恒定，原格速度平方可积](equator/global.md)**。$K=F$，$m=-\mathcal F=m_\infty$，$\int H_\nu^2<\infty$ 对每个 $\nu>0$ 成立 | X1080、X1037、X609–610、[平静时间窗](selection/level.md)、[首次到达](secant/crossing.md)、[轴迹取等](pairsector/flat.md) | 不用 W。未由平方可积推出绝对可积。X1060、X1077 中只剩同势值的非退化紧连通集 |
+
+## 相邻格长的真实切向及物理荷读数
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1082 | [粗化通道的一阶收缩](analytic/gain.md)及[逐代实际变化](analytic/iterate.md)给[相邻步的实际加权坐标](analytic/chain.md)和[固定律上的严格信息](analytic/limit.md) | X1074–1075、[共同概率通道](relative/step.md)、[整格根谱](modulus/packet.md) | 在实际秩一弧的内部，根方向是 $\partial U_3 A$，同一通道的相邻步可比。未将同一结论推广到跨访问的同参差 |
+| X1083 | [固定尖口的任意速率](closure/cusp.md)及[抽象反例](closure/block.md)，[最低荷的整侧熵率](closure/entropy.md) | X1065、[最低荷分类](oddgain/classify.md) | 速度可预定，空隙下界仍可依赖两点。未约束两侧联合律相对于独立配对的损失 |
+| X1084 | [正场外预测的根指数下尾](closure/predict.md)和[穿越小球的相位比较](closure/probe.md) | X1083、[真球正转移](oddgain/fixed.md)、[真外测](oddgain/compression.md) | 可给定整道窄层，在稍宽层仍有两号同时横穿的正质量。宽度差须固定 |
