@@ -2392,3 +2392,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1220 | **[角势与弱原函数共同限制慢步](rigidity/dissipation.md)**。非退化访问的绝对长度渐近全由低于距离指定幂且角势亏损超过对数可积门槛的步承担 | X1219、X1081、[整轴亏损](equator/deficit.md) | 仍需排除这一部分，非磁三次正底存在时还缺同样的全中心检测 |
 | X1221 | [一次高峰的宽度](rigidity/width.md)给**[除可和绝对长度外的真实低速窗](rigidity/window.md)** | X1081、[完整对称矩阵](extended/matrix.md)、[实际亏损](equator/deficit.md) | 全部物理三次秩，不限非磁荷。峰须相对两端足够高 |
 | X1222 | **[一组第一色压强在整批窗上给出严格正的角势亏损](rigidity/pressure.md)**，尺度 $\varepsilon/\log^{1+\delta}(e/\varepsilon)$，$\delta>0$ 任取。非唯一则每个聚点附近都须保留无穷绝对长度 | X1221、[实际压强](equator/mean.md)、[固定端消矩](equator/section.md) | 允许任意荷。无非磁三次正底的片可与 X1220 取交，尚未证明实际压强的相对上盖 |
+| X1223 | [移动表的中继](analytic/relay.md)、[校准](analytic/calibrate.md)和[单格局部插入](analytic/field.md)给[整周期式](analytic/periodic.md)及[全轴折回](analytic/atlas.md)，由[共同的核](analytic/era.md)得到**[实际一步的全矩阵在漂移理想中的解析表达](analytic/monodromy.md)** | X1218、[磁臂预解](copy/memory.md) | 使用带统一有界系数的商，须无非磁三次正底。一周期的实际序列仍可有非平凡的相位 |
+| X1224 | [齐次正层的一致指数矩](closure/uniform.md)和[两色无号 FK 表的极端交比](closure/unsigned.md) | X1217、[振幅格条件](../os/cluster.md#分量不等式) | 两端可另指定本色正簇。仍未给指定任意负号的交比 |
+| X1225 | [允许旧振幅含未公开读数的单次分数转移](leaf/hidden.md) | X1216、[共同条件核](leaf/stage.md) | 多次转移仍需核算分母的切换 |
