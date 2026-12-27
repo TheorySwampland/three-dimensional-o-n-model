@@ -2102,3 +2102,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1069 | [一层上的单标改写](sixshell/row.md)与[弱坐标的后验差](sixshell/weak.md)把仿射漂移检验化为第五带外侧的单格求和。有足够矩的反对称分解即可消去漂移 | [偏心读数](pruning/eccentric.md)、[内带压缩](modulus/exclusion.md)、[共同面](modulus/outerleg.md)、[弱高斯坐标](pruning/weaksite.md) | 需此前的实际归一割线条件，现有直接分解缺一整字的零边缘 |
 | X1070 | [单磁腿的孔系数](equator/contact.md)与[带源双标量](equator/transfer.md)给[移动孔的两条原格 Ward 式](equator/ward.md)及[空间一次矩的尾](equator/tail.md) | X1068、X1039、[实际磁单位](mobility/ward.md) | 需要实际标量的壁一阶费用，允许非磁荷 |
 | X1071 | [两点的球面系数保留完整物理范数](equator/physical.md) | X1063、X1068、X1070、[物理点制备](fixed/board.md) | 仍须用相同实际参数把此系数传到整段的角势增量 |
+
+## 完整物理解析表和磁报告的得分
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1072 | [任意物理腿的消元图](extended/network.md)与[整图的伸缩式](extended/identity.md)由[两向接触消元](extended/green.md)给[完整物理插入](extended/insertion.md)及**[统一全纯方程](extended/flow.md)**。修正后的实际表满足 $Y'=\mathcal U(Y)v+O(a^2)$ | X1066–1067、X1042 | 任意预定有限物理能量上限，无非磁谱条件。场的参数尺度损失一级 |
+| X1073 | [偏移坐标](extended/offset.md)和[固定带的两处驻定端](extended/stationary.md)给非中性表的横向控制和每层的球面零模方程 | X1072、X1051、[有限带的子群](copy/subgroup.md) | 非中性部分的方程余项为 $O(a\Delta+\Omega_1)$。同一群像的驻定端有 $\Delta\to0$ |
+| X1074 | [真壁矩](analytic/wall.md)、[单格 Ward](analytic/cell.md)给[真实磁报告的有限盒得分](analytic/report.md)和[根条件比的一阶指数尾](analytic/root.md) | X1041–1042、[完整报告环](relative/matched.md) | 严格内支的三角报告，有限盒 $L^u$ 上界 $C(1+L)^4a(t)$，$u>1$ |
+| X1075 | [解析弧的单位体积 Fisher 信息](analytic/fisher.md)严格正，[参数配对](analytic/match.md)及[一格有界检验](analytic/probe.md)检测实际速度 | X1074、X1043、X1054、[根响应单射](modulus/detect.md) | 实际秩一弧。尚未证明相邻两步的反向控制 |
