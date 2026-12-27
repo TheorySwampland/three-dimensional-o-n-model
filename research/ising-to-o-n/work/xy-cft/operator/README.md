@@ -66,3 +66,6 @@
 | O60 | [独立两副本的和场生成交换偶部](replica.md)。真应力的和实现共同搬运，远盘插两枚和场分辨颜色，给任意两枚差场的乘积 | [双盘固定张量](../pairsector/double.md)、[全物理搬运](../pairsector/sector.md)、[两盘首项](../hitting/first.md)、[真流和应力](../oddgain/fixed.md)。伸缩不动场 |
 | O61 | [平面磁词等于全部法反射偶的径向空间](fold.md)。独立副本的有限带精确匹配放在同一场的镜像双球，误差逐槽由径向二阶与普通四阶付清 | O58–60、[全阶偶法导](../oddgain/normaljet.md)、[真球矩](../oddgain/fixed.md)。伸缩不动场。未将球面预测像的闭包认作原盘内记录 |
 | O62 | [只在大框内预读稀网](escape.md)。小盒中的两侧白表即使贴面，条件互信息仍有超过一的尺度幂。不动场可取任意 $b<2\Delta$ | O54–55、[两根矩](../twoleg/raw.md)、[单面触及](../drift/image.md)。先固定大小比和精度再送网宽 |
+| O63 | [类时平面的磁迹](timelike.md)。平面内双锥截面上的磁场生成对应物理盘中 $G$ 与该面反射的共同不动元。一整张平面的对易子由紧群与反射生成，两张不平行时只余紧群 | O61、[盘模作用](../fixed/group.md)、[时间整性](../modular/local.md)、[保时间乘子](../fixed/part.md)。伸缩不动场 |
+| O64 | [单实色平面判等](plane.md)。平面开片或任意维数超过一的平面集上的一色互离点矩决定整个三维不动场。也可用有限二点能量测度上的线性迹 | O58–59、[单色模板](../pairsector/translate.md)、[全阶偶法导](../oddgain/normaljet.md)、[双盘判等](../pairsector/double.md)。两份场使用同一组平面插入 |
+| O65 | [平面响应的留数规则](linear.md)。若维三单态给出的全部平面磁矩一阶变化为零，则每个能层上的两端响应按法反射偶部的反对称矩阵闭合；切向无迹应力的插入也给零 | O61、[两端分解](../screening/tangent.md)、[有限部](../pairsector/sew.md)、[局部平移](../pairsector/linearward.md)。伸缩不动场，不要求存在实际可微场族 |
