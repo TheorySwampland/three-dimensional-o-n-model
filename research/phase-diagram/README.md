@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H669–H675 在三、四分量[假想带](work/passage/scale.md)的活动磁聚点上，先由[给定原表的双网](work/enhancement/wave.md)和[二阶速度修正](work/flat/shear.md)取得相对局域守恒张量。在另加共形的聚点上，单网足以识别[首标量](work/flat/first.md)，其能量严格低于三。此处未用全部聚点共形。
+
 H662–H668 从[同一块活动端板](work/track/thermal.md)给周期压强与热迹。三、四分量假想无序带内，量子记录保留全部球面坐标，[单位速度](work/track/plate.md)和[正距信息](work/track/rank.md)已接到原单元的物理网路线。各结论为研究推导，尚依赖所引原稿。
 
 另在一般有限图上，[四轴重采](work/manyaxis/observer.md)对任意平方可积函数没有统一谱隙。补对角后的谱顶可取到 $N+\epsilon$，而[谱顶至多 $N$](work/manyaxis/ceiling.md)则有统一下界。坏图上的[单调半径测试](work/manyaxis/reveal.md)仍有余量，故此反例未否定实际单调信号路线。
