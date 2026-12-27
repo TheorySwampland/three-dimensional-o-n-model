@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+在假设 H306 的四分量真实无序带中，[普通磁化率增长历史](work/enhancement/history.md)给出二荷历史及[所有朝向的比较](work/enhancement/azimuth.md)。磁高斯极限可用[有号报告](work/enhancement/filter.md)和[二荷秩一](work/enhancement/refocus.md)，非高斯极限则由[同表两桥](work/enhancement/suture.md)迫使二荷平方乘体积不小于任意负幂。这些结论要求相应历史及好参数，尚未排除该温带。
+
 自由盒定心的五至七分量缺口可用[短自由柱的正交转移](work/centerlift/channel.md)检验。给定全部无色配对后，[相对熵的收缩系数](work/centerlift/shape.md)至多为 $(N-4)/4$，与重访次数和图的大小无关。还需排除实际输入的熵集中在无色形状上。
 
 一般分量的四轴重采有[连续薄化判据](work/manyaxis/flow.md) H404。由[停留时间的方差界](work/manyaxis/sieve.md)可只查无色圈的形状。另由[条件集中的重标](work/manyaxis/paint.md)可在原周期上改动少量长圈，甚至[插入开放路径](work/manyaxis/mark.md)。
