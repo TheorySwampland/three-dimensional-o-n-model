@@ -335,6 +335,8 @@ $$
 
 ## 临界边界
 
+在六、七分量的普通自由盒定心中，[一层同表双副本](work/centerlift/single.md)的增压与最优实场等价。进一步可只数[齐次场的热点](work/centerlift/homogeneous.md)，其中中间高度的计数压强仍缺。
+
 沿自由盒定心，新增[加列预测](work/centerlift/column.md)及[无权梯度放大](work/centerlift/rough.md)两项必要条件。另一边已将三张平面的充分条件归结到[单层高频观测](work/centerlift/noise.md)的附加信息。[六次谐波的二次体增压](work/centerlift/six.md)将所需幂降到严格大于 $1+33/68$。
 
 **接线与定心。** XY [两色线网](work/wall/wire.md)可在保留有限批正接线比的条件下改键。[半侧截长](work/wall/detour.md)和[镜像位置判别](work/wall/orientation.md)限制了双切环异常，尚未控制完整切面。普通自由盒的[双向停止](work/centerlift/stop.md)给出中心异常的另一项必要代价。
