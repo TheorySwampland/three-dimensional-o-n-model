@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H800–H806 对任意有限 $N\ge3$，用[同一张条件圆周图](work/track/step.md)得到严格易面上的对数撤场速度，包括任意被动实场。活动转角平均后有[中性多点密度的幂次估计](work/track/neutral.md)，再以[稀疏远窗选择方向](work/track/choose.md)，得到完整自旋的全变差界。
+
 H790–H797 把固定容差的[对数半径超额](work/manyaxis/early.md)推进到 $n^{7/9+o(1)}$，另给出[非线性投影的像稠密性](work/manyaxis/nonlinear.md)。H798–H799 对临界 XY 异态的必要条件用[同时选出的磁窗](work/rim/window.md)表述，共同连续统在每个开邻域都有超一次维数。
 
 H783–H789 把弱轴实场下的窄相界条件细化到[两端的二荷包络](work/approach/double.md)、[一步切口的端点窗](work/approach/window.md)和[强轴分离方向](work/approach/direction.md)。这些检验仍允许在趋于退序时出现异常偏置。
