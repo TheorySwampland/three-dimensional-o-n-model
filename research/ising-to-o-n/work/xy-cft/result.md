@@ -4,11 +4,11 @@
 
 固定零场最近邻铁磁模型在磁化率端点 $\beta_\chi$ 的全格自由态。不识别 $\beta_\chi$ 与磁化阈值。除注明的已有定理外，以下均为研究推导，待复核。**X1081 已得[全部磁聚点非高斯共形且角势相同](equator/global.md)，原格速度平方可积。全格距唯一性仍缺对同一势值不动场族的选择，[X1140](renewal/rank.md) 和[镜像归纳](extended/simple.md)已排除磁三次秩一且无非磁三次正底的聚点发生穿越。其余可达秩判据见 [X1060](witness/choice.md) 及 [X1077](occupation/active.md)。[X1093 的单点条件](packing/depart.md)另从完整三次层的三四点张量给出 W。X575–577、X599–601 已有逐聚点应力、同区从属与单应力分布 Ward 式。**
 
-**最新的解析路线。** [X1159](transport/order.md) 和 [X1160](transport/patch.md) 给解析控制与二重磁中心的单点检验。[X1168–1174](transport/restrict.md) 使小连通聚点集落在光滑驻定解析图上。[X1194–1195](transport/force.md) 给形式漂移的解析替代。无非磁三次正底时，[X1207](analytic/measured.md) 在两次真实访问之间保持正配对，[X1210](analytic/whitney.md) 给任意有限阶的换基。仍缺对无限阶平坦速度的相对精度。
+**选择进展。** [X1304](arrival/select.md) 将缺口缩至每一聚点都有非磁物理荷底能恰好为三。任一聚点不具此退化时，由[真实一步的相对漂移](arrival/path.md)和[解析相对配对](transport/force.md)给 W，对称磁三次重数任意。此前 [X1159](transport/order.md) 和 [X1160](transport/patch.md) 给解析控制与二重磁中心的单点检验。[X1168–1174](transport/restrict.md) 使小连通聚点集落在光滑驻定解析图上。[X1194–1195](transport/force.md) 给形式漂移的解析替代。无非磁三次正底时，[X1207](analytic/measured.md) 在两次真实访问之间保持正配对，[X1210](analytic/whitney.md) 给任意有限阶的换基。
 
 [全列选择的粗图](rigidity/README.md)记录已迁移的分工。[X1219–1220](rigidity/dissipation.md) 合用弱原函数和角势平方尾，只在速度低于到真实聚点集距离的预定幂时需要新的端点控制。这里要求没有非磁三次正底。
 
-**新驻定参照。** [X1248–1249](realization/README.md) 把通过真实聚点的收敛驻定弧实现为反射正的磁概率场。[X1257](frontier/README.md)、[X1266–1269](tag/README.md) 进一步得到同一报告的整圈分隔，连接[方盒与球面芽](analytic/openring.md)。仍须在给定一侧的资料下比较两份律的局部响应，或从[全部物理方向的实际割线](extended/pillar.md)排除无限阶绕行。
+**驻定参照。** [X1248–1249](realization/README.md) 把通过真实聚点的收敛驻定弧实现为反射正的磁概率场。[X1257](frontier/README.md)、[X1266–1269](tag/README.md) 进一步得到同一报告的整圈分隔，连接[方盒与球面芽](analytic/openring.md)。[X1291](tag/forest.md) 将真实正试验的精度提升到增长盒，[X1295](joining/compare.md) 得强距离上盖，[X1300–1303](arrival/README.md) 给极小漂移的相对精度。
 
 按编号前后排列有向无环图。每行的箭头从「上游」各项指向本行，只列本表所用的主要数学输入，细部见各行链接。「外加条件」写明该行结论适用的情形，条件判据本身不证明条件成立。沿用上游的证明方法时以本行所列适用范围为准。几种证明分行列出。
 
@@ -2473,3 +2473,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1299 | [无需真实速度检测的同柱首出判据](sixshell/exit.md) | [共同轴](analytic/cover.md)、[字母单射](relative/step.md) | 只须同柱参照及窗口内二阶强互距的充分改进。基点有三次非磁正底时还需要证明此改进 |
 | X1300 | [主化图内从实驻定点出发的短路](arrival/resolve.md)，[有限弧上的移动表极限](arrival/contact.md)给**[真实控制场在解析参照上的两种积分余项](arrival/residue.md)** | X1295 的同一报告选择、[厚化](transport/thick.md)、[解析替代](transport/force.md)、[移动约束](analytic/coordinate.md) | 无三次非磁正底。表误差可与漂移同阶，速度方程额外得到小量 |
 | X1301 | **[只须移动展开在一处驻定参照上达到高阶精度，即有对一切速度都有效的相对漂移](arrival/path.md)** | X1300、[有限阶的控制误差](analytic/control.md) | 还需验证起点的相遇。路长按终点漂移的固定正幂计，未用到聚点距离的幂下界 |
+| X1302 | [实零集上的共同驻定正参照](arrival/reference.md)和[在实际层上作任意阶代入](arrival/mixed.md) | X1291、X1295、X1300 中的主化、[实际展开](analytic/jets.md) | 第一项允许任意物理荷。第二项仍要求基点无三次非磁正底 |
+| X1303 | [正驻定律的多只末环读数](arrival/marker.md)给**[解析零集上实际展开和驻定表的高阶相遇](arrival/meet.md)** | X1302、X1290、[多球磁点](leaf/flag.md)、[整图展开](analytic/armjet.md) | 一条实际链和一份随窗口变化的参照，允许实零层奇异。已满足 X1301 所需的起点精度 |
+| X1304 | **[只须一个聚点没有底能恰为三的非磁荷即有 W](arrival/select.md)** | X1301、X1303、X1296、X1081、[固定柱速度](precision/speed.md)、[弱原函数](isolation/weighted.md) | 撤去对称磁三次重数及驻定图维数限制。尚余每份聚点均有三次非磁正底的情形 |
