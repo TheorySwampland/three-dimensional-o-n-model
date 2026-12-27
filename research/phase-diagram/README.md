@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H813–H820 的[纯热时间归约](work/enhancement/coil.md)保留底图的回路数。三、四分量另有[电阻补偿后的极大图](work/enhancement/shunt.md)，在每条标记热臂上都能读到另一点积的严格负热导数。
+
 H807–H812 在假设的退序端点给出[按定向二荷选取的温差](work/approach/scale.md)。三、四分量的单点及真边二荷在这段距离上均保持相对值，实场路的[熵费用](work/approach/far.md)允许横向行和无穷。
 
 H800–H806 对任意有限 $N\ge3$，用[同一张条件圆周图](work/track/step.md)得到严格易面上的对数撤场速度，包括任意被动实场。活动转角平均后有[中性多点密度的幂次估计](work/track/neutral.md)，再以[稀疏远窗选择方向](work/track/choose.md)，得到完整自旋的全变差界。
