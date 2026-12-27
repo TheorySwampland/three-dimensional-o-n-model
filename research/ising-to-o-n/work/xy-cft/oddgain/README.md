@@ -48,3 +48,4 @@
 | O42 | [非磁荷通量](charge.md)及[实时间的两处接触](physical.md)把整数自旋守恒分类推进到完整物理空间 | O13、O41、[物理首层](../screening/low.md)、[完整共形 Ward](../pairsector/conformal.md)及[非磁底能](../fixed/cone.md) |
 | O43 | [球面真角流](internal.md)实施全部物理荷上的原内部转角，无依赖特征标的附加相位 | [完整欧氏场](../copy/euclidean.md)、[正底态](../fixed/cone.md)和[一枚初态的可达荷](../pairball/reach.md) |
 | O44 | [完整物理标量双点](scalar.md)给 $1<2h<7$ 同维同反号的标量初级的高自旋首窗，包括各非磁三次底态。能量三且连续转角不变时，负偏移窗按物理荷积分别给初级重数下界 | O34–38、O42–43、[完整物理融合](../copy/fusion.md)、[欧氏 Ward](../pairball/exterior.md) |
+| O45 | [所有偶阶法向磁后裔](normaljet.md)及各磁点分别与反射像相加后的任意点词均在平面磁词闭包。上半球平移、特殊共形通量与磁塔最高球谐给相反符号 | [平面应力分量](../operator/normal.md)、[磁三点定标](../stress/diagonal.md)、[真应力 Ward](../pairball/exterior.md) |

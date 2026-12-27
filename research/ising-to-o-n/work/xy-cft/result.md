@@ -1599,3 +1599,14 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X806 | [盘模径向导数的强连续](secant/family.md)给[完整迹方向上的两槽值](secant/trace.md)。[同心环的模边值](secant/cocycle.md)约束不同厚度的互信息梯度 | X787、X730、X746 | 完整范数未排除三次底荷 |
 | X807 | [类空折面的分隔](selection/bridge.md)及[有号标量读数](selection/sheet.md)给[固定边界的内部不变](selection/deform.md)。[整圈合并](membrane/many.md)可增加到 $h^{-a}$ 片，$a<1/8$ | X789、X788、X746 | 需严格类空，前项为能量高于二的标量 |
 | X808 | [同顶点双曲面](membrane/hyperboloid.md)上的[无穷远响应](membrane/mark.md)在[去截角](membrane/unclip.md)后为 $O_\epsilon(u^{1-\epsilon})$ | X789、X807、X746 | 仍需固定宽高比双曲面与单盘的识别 |
+
+## 整面线性磁迹生成和一份静态场的轴点检验
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X809 | [硬核稀网](operator/cantor.md)及[保留外环的局部恢复](clock/fence.md)配[两端条件信息](operator/twin.md)，使稀窗的[共同角转动](operator/shift.md)保留局部相位 | X774、X782、X747 | 转动须满足能量或共同速度条件 |
+| X810 | [分离小盘的低带代价](surplus/soft.md)和[单侧概率表](clock/proxy.md)给[低带生成判据](clock/thin.md)，另可用[有限盘内表](operator/spectrum.md) | X809、X782、X692 | 不动场，只需覆盖盘角径向投影到 $\Delta_2(1-\Delta)/(2-\Delta_2)$ |
+| X811 | [平面应力](operator/normal.md)、[所有偶阶法向磁后裔](oddgain/normaljet.md)和[远移反射面](operator/mirror.md)给平面磁词覆盖能量低于 $\Delta_2$ 的盘角投影 | X793、X695、X779、X627、X719 | 每个不动场，无需排除高阶共振 |
+| X812 | **[整面和球面磁芽等于线性磁迹生成的事件域](clock/trace.md)**，从而两侧在给定线性磁迹后条件独立 | X810–811、X614、X656 | 不动场的磁真律。局部开框可保留任意正宽外环 |
+| X813 | [全格一份固定正场的轴点磁化](hitting/static.md)给 W 等价的长段频率检验，也可只保留比较位 | X768、X710、X610、X361–368 | 所施场用零场二点定标，未证实际稳定 |
+| X814 | **[固定非负场，无需零场标定](hitting/schedule.md)**。用[同几何小盒的交错和](hitting/contrast.md)，只读 $2^n e_1$ 处普通磁化，W 等价于所列有界比值不出现阈值两侧的反复长段 | X710、X610、X624、X361–368 | 任一阶先定精度与分组。还须排除反序 |
