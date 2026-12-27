@@ -144,6 +144,7 @@
 | B98 | B94 | [匹配似然的幂](harmonic/renyi.md)在全分量宽纪录给任意固定磁精度的正矩及小逆矩，允许先给真面，不需 W |
 | B99 | B95、[独立桥交叠](symmetric/shell.md) | [实际激活](duplicate/star.md)、[直线段](duplicate/corridor.md)及[分管手术](duplicate/bundle.md)在四分量可积纪录上给直到对数长度的同时激活交叠。W 要求大量线段能被同一次换份移走。[盒外判据](duplicate/outside.md)与[自选分隔集](duplicate/separator.md)控制交点周围删除后两块同时断开的质量 |
 | B100 | B85、B86、[无色染色](coloring/limit.md) | [四分量的真实二次势](fock/pressure.md)在宽纪录给中心化单圈二次和去对角、无色圈换权及扣去二次项的配分极限，不用 W |
+| B101 | B94、B98 | [分层精度](harmonic/intensity.md)将匹配 Rényi 积分上界的指数增量放到 $c/T$。[高精度条件矩](harmonic/high.md)允许随实际停止精度计费，未给任意增长速度的收敛 |
 
 ## 桥、圈和磁链
 
@@ -265,6 +266,12 @@
 | C114 | C109、C110、[微小近场](blocktilt/probe.md)、[噪声积分](../continuity/noisy-path.md) | [任意强度的逐点报告](matched/probe.md)含精确读出。在宽纪录上根闭迹软命中除以 $b_R$ 后不超过实际磁预测单轴二次矩的 $N\alpha/2$ 倍，可另扣横向不等的代价 |
 | C115 | C3、[实稳定平移](blocktilt/translate.md)、[两块根谱](fock/pencil.md) | [分离二次势](fock/tensor.md)先分离取限再扣二点积分，在标量和反射二阶空间内均有正收敛半径。未识别格点接触项 |
 | C116 | B96、B98、C111 | [带二次权的条件矩](harmonic/weighted.md)与[两份后验耦合](harmonic/coupled.md)允许随机小耦合及匹配高斯行列式归一 |
+| C117 | C111、C112、[整层预测](positive/mirror.md) | [多面条件高斯](matched/sector.md)给任意有限张平行真面预测和体积磁窗的条件矩。允许报告伸到分面、横跨各面并在两侧扩展 |
+| C118 | C117、[真面谱表示](frame/strip.md) | [时间消元](matched/hidden.md)在至少两种磁质量时给与全部格点磁坐标精确正交、与任意固定磁精度报告渐近独立的标准高斯极限变量 |
+| C119 | C118、A28、[避开方片](../continuity/predict-ward.md) | [相邻壳的有限盒逼近](matched/box.md)保留近正交，总梯度平方及全阶导数和为 $O(R^{-2})$，还可在加固定强度白噪声后的读数上检验 |
+| C120 | B93、B98、C116 | [多层矩阵](harmonic/matrix.md)、[重叠白噪声](harmonic/white.md)与[三阶正则行列式](harmonic/det.md)允许平方迹发散。[平滑增边](harmonic/envelope.md)给严格低于磁极点的整个区间 |
+| C121 | C115、B93、[普通区间增长](continuation/scales/interval.md) | [扣除两对](blocktilt/cancel.md)和[同时扣二点](blocktilt/dimer.md)在无纯接触子列的 W 下给全部固定有限分量、各固定阶真实二荷的标量及反射级数去对角 |
+| C122 | B100、C3、[多桥时间](nullcone/full.md) | [三阶](fock/cubic.md)与[四阶](fock/quartic.md)在四分量 W 下使真实正负对称二次势对磁矩的这两阶响应取高斯值 |
 
 ## 极点尺度与双层压力
 
@@ -376,13 +383,15 @@
 | D102 | C110、C111、[分离多圈](blocktilt/anchor.md) | [两点软命中](blocktilt/receiver.md)及[分离核的反射复制](blocktilt/replicate.md)在 W、所有 $N\ge3$、$3/2<\rho<2$ 二荷纪录且 $\liminf b_R/g_R>0$ 时给 $K=2\alpha^2G^2,\ \alpha=1/\sqrt2$。因此 D91 的直连稀疏须在放大的内端有 $b_r/g_r\to0$ |
 | D103 | D97 至 D99 | [分臂的第三个时间](overlap/trident.md)和直连末图新开桥二访取磁链值，三份删腿商的符号本身还不能消去稀疏性 |
 | D104 | D103、[双臂矩](overlap/limb.md) | [双臂末图的真实三点](overlap/circuit.md)在四分量起恢复原图三点。三分量还有与第三次占时共同的误差 |
+| D105 | D98、D99、D103、D104 | [分臂系数](overlap/fiber.md)、[末图同窗新桥](overlap/shadow.md)和[真实终端](overlap/terminaltriple.md)保留三位置修正。在[四分量](overlap/passivepair.md)可逐格消去，[一般分量](overlap/marginal.md)可平均任一处再消去 |
+| D106 | C3、C110，另有 D105 的带双弱腿情形 | [反对称靠拢](overlap/antisymmetric.md)给余核的一处检验。无双弱腿时，全部分量只须将一枚磁腿靠拢同侧真二荷并控制一个混合矩 |
 
 ## 尚缺的蕴含
 
 * A25 或 A26 到三、四分量可积纪录的亏损。要控制一圈真自旋或一份符号报告前缀下的联合条件矩。
 * B37、B70、B71 到可积纪录。一般 $p\ge9/8$，$x=2$ 时 $p=2$。可积纪录由 $p>3/2$ 保证，在 W 下只需 $x>7/4$，三四分量由 B79 降到 $x>5/3$。B74、B75、B77 的等幂情形待排除，高分量可尝试 B78 的重抽上界或 B81、B82 的带标记比较。[无纯接触时](continuation/scales/interval.md) W 给 $p=x$，还要解决指数范围。
 * B6、C15、C21、C34、C53 至 C56、C60 至 C65、C67 至 C81、C84 至 C94、B41、B44 至 B57、C99 至 C107、B69、B73、B76 到反驳 C6。需要首达后同一单位的近场正底，或者能代替此下界的真路径估计。即使有正底，还要处理有限谱总质量。
-* C13 的非牛顿回归须同时满足 C20、C29、C30、C32、C39、C41、C43、C45、C46、C48、C49、C52、C57。任取一路给相反的有界性或消失估计，即可排除此分支，仍要处理牛顿回归。
+* C13 的非牛顿回归须同时满足 C20、C29、C30、C32、C39、C41、C43、C45、C46、C48、C49、C52、C57、C118、C119。任取一路给相反的有界性或消失估计，即可排除此分支，仍要处理牛顿回归。
 * D91、D102 到仅有宽纪录时的真二访下界。由 B97 和 C114，若在分层小盒的强精度上仍有近等势的磁预测上界，D102 可去掉荷比限制。要在可能没有局部二阶矩的情形排除整张核饱和，或只排除它与直连稀疏同时成立。
 * D75 至 D79 到反驳 W。两条独立随机测度组成对角矩阵也能实现对称化与接触极限，仍须用逐点压缩或真桥的空间限制。
 * A11、D31 至 D74 到反驳 W。全部分量的精确压力是 Wick 反设下在可积纪录上的必要条件。最终只要任一路径得到 A3 的正上极限即可。
