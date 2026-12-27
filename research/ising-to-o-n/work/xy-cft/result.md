@@ -2273,3 +2273,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1165 | [孤立弧的法向秩](transport/rank.md)配合[收敛级数的隐函数](transport/inverse.md)，得**[任意实或复形式驻定弧都可保留指定有限阶改成收敛弧](transport/arc.md)** | X1164、[形式素理想](relative/family.md)、[短控制](analytic/flow.md) | 因而 X1151 的全部方向都能用解析弧实现。正向一步精确成立，尚无共同实区间的全盒正性 |
 | X1166 | [允许非磁三次正底的同片不动律](extended/fixed.md)经[一份共同消项多项式](extended/extract.md)取得[固定磁点表的全阶割线](extended/jet.md)及[可求长不动路径方程](extended/arc.md) | X1149、X1155、X1159、[同窗](extended/README.md) | W 失败时，若某片形式驻定维数至多一，内有真实相对开解析弧。仍需排除实际样本沿弧移动 |
 | X1167 | [单口硬正面再开镜像口](closure/latch.md)及[整带翻转的单个选带差](sixshell/gate.md) | X1163、[板内平移](mask/window.md) | 双口同时命中稀有事件及单个全局选带的影响仍未消去 |
+
+## 任意磁秩的驻定解析集合
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1168 | [复形式分支的满秩收敛族](transport/wedge.md)给**[约化驻定理想的收敛生成元](transport/reduced.md)** | X1165、[Gabrielov 秩定理](https://arxiv.org/pdf/2008.13130#page=3) | 形式漂移的各分量仍可能不收敛，约化零集已有解析方程 |
+| X1169 | **[驻定解析集合上的磁表、字母图及精确切向方程](transport/graph.md)** | X1158–1159、X1164、X1168、[强单射](https://arxiv.org/pdf/2008.13130#page=5) | 读数的解析代表可跨过奇异点。实现真实概率的范围仍未知 |
+| X1170 | [逐阶势与得分](analytic/exponent.md)、[整圈条件分隔](analytic/regional.md)和[单腿后验](analytic/polynomial.md)给[同时控制对数多个局部项](analytic/boundedword.md) | X1144、X1149、[完整厚带](relative/bandcut.md) | 只给固定阶，常数可依赖于基点 |
+| X1171 | [每腿本圈预测的乘积上界](analytic/ring.md)及[多个远标记](analytic/many.md)给[增长腿数的磁矩](analytic/manyfield.md)及**[形式漂移全零时整张表范数上的任意阶实估计](analytic/full.md)** | X1152、X1158–1160、X1166、X1170 | 同片不动律允许非磁三次正底。实际序列仍要求无此正底。没有从平坦性推出偏差为零 |
