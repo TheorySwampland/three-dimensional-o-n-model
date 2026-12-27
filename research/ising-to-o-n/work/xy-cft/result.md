@@ -2056,3 +2056,12 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 |---|---|---|---|
 | X1049 | [低态对称性及两腿定标](extended/alphabet.md)、[整段传递框](extended/frame.md)和[矩阵伸缩](extended/transport.md)保留全部物理三次标量，真实速度不进入低底荷的激发态 | X1039、X1025、[物理荷的可达性](pairball/reach.md) | 基点为任一不动磁聚点。低底荷的三次态仍进入矩阵的行和列 |
 | X1050 | [平移的三次与四次交换子](extended/commutator.md)及[两枚真实三次内测的共同伸缩](extended/probe.md)给**[完整物理速度方程](extended/matrix.md)**。$D_*$ 可取实对称，$v'=-D_*v+O(a^2)$，$D_*'=-4\pi\mathcal C(v)+o(a)$ | X1049、X1039、X990、X1018 | 无非磁谱条件。磁矩速度只见磁投影。将 X1044–1045 用到一次访问仍须处理端点量 |
+| X1051 | **[完整物理谱窗的同时零端](extended/endpoint.md)**。相同窗口内的两端可同时向内移至 $v,D_*,a\to0$，任一这样的深处极限还给整张三次表的等距识别 | X1049–1050、[物理谱连续](copy/physical.md)、[盘上的有限带制备](copy/frame.md) | 两端可以有不同物理荷。无需对三次传递表取二阶矩 |
+
+## 角势的单调性及同参曲线上的速度
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1052 | [原格体源的一次微分](equator/insertion.md)、[有号读数的正场壳](equator/shield.md)及[混合差的上盖](equator/density.md)给[不动集上角势的 Lipschitz 延拓](equator/extension.md) | X1037、X1046、[混合压强](screening/wall.md) | 对真实格长按绝对长度的极限曲线，允许非磁荷。延拓只在不动点与原角势认同 |
+| X1053 | **[任意有限绝对长度的极限曲线上角势不减](equator/ascent.md)**，两端同势不动则中间全不动。连续选点及有序 Cantor 反复下降中每一点都有三次正底荷或磁重数至少二 | X1052、X1026、[角势取等](pairsector/flat.md)、[三类访问](secant/crossing.md) | 尚未排除长度无界的下降或等势下的复返 |
+| X1054 | [有限反射 Gram 检测速率](analytic/pair.md)及[相同参数的距离比较](analytic/distance.md)给[双向倍率下的近五次上盖和速度峰的指数上盖](analytic/plateau.md) | X1042–1043、[磁响应单射](modulus/detect.md) | 后两项取秩一解析弧。距离要求对同一参照场使用不同倍率，尚未得到两场间的相对配对 |

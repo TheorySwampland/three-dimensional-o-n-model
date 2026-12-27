@@ -22,9 +22,13 @@
 | A12 | [中心化的两端更新](shell.md)把接触和远端各壳的标量恢复到二阶，保留壳数的正幂 | A3、A10–A11、[一荷余项](../extended/contact.md)、[各腿的单位](../mobility/kelvin.md) |
 | A13 | **[整张真实表的方程](drift.md)** $\dot Y=\mathcal U(Y)v+O(a^2)$，$\dot v=-D(Y)v+O(a^2)$，$\mathcal U$ 全纯且只损一级，在实际三次方向恰为磁响应 | A4、A8–A12、[实际速度](../extended/history.md) |
 | A14 | **[秩一的解析不动弧](selection.md)** 同段到达别点迫使解析解全部阶退化，且足够小的同段到达从头至尾的聚点都不动 | A5、A13、[总变差](../comparison/variation.md)、[非磁低荷的接入](../extended/bottom.md) |
+| A15 | [两尺度反射配对](pair.md)以正定的有限 Gram 表解析读出任意秩的实速度，误差 $O(a^2)$ | A9、A13、[三次态忠实性](../modulus/detect.md) |
+| A16 | [同参场的横向误差](distance.md)在短弧上沿两个方向传递，$|D|\le C\sqrt{|v|\delta}$。固定表的放大族给近三次速度上界 | A13–A15、[标量零点估计](../comparison/stop.md) |
+| A17 | [双向倍率及速度峰](plateau.md)对数权下速度受近五次幂控制，峰值比此距离的每个幂都小，根及各阶 Lie 导数有峰值乘对数幂上盖 | A5、A13、A16 |
 
 ## 适用范围
 
 * 在没有非磁三次底的秩一点，若能在任意小邻域内同段到达不同的不动场，则实际访问给出一条解析不动场弧。任意阶检验使用收敛的解析解，允许所有低阶系数都退化。
 * 任意秩时，若访问的 $H_\nu$ 总量有界且极限整段不动，则全部磁矩由起点和 $r=\dim E_P$ 个点磁矩的有向路径恢复。改变路径可能改变终值。这里没有假定存在开集上的不动场参数族。
+* A15–A17 中的严格配对只涉及同一实际场的不同倍率。近五次上界和峰值的任意幂上界使用同一不动场作全尺度参照，有限个固定倍率只得一次上界。
 * A13 对非静止实段也成立。尚未将有误差的受控方程化成精确的有限维中心漂移，也没有由此得到 [Ising 型真实相对配对](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Model/Report/Spatial/ActualRelative.lean#L28)。全格距唯一性仍待证明。

@@ -17,3 +17,8 @@
 | E11 | [端弧加权读数](pressure.md)。双弧夹住两份给定后用 $R=q^{24/25}$，按速度加权可对第 $q$ 档求和，总上盖 $O(m^{-1/1000})$ | E7、E9、E10。先限于固定有限档，再由共同上盖求和 |
 | E12 | [强源整圈](loop.md)。在每个伸缩不动磁聚点有 $m(P)+\mathcal F(P)=0$ | E2、E9、E11、[真源纬圈](../secant/latitude.md)、[接触项](../secant/crease.md)。最短弧改用纬度与半径的独立平均，先格胞、再开角、最后强场 |
 | E13 | [按绝对长度读取真实访问](length.md)。沿每个有界长度的实际极限曲线，不动时刻的磁矩导数几乎处处来自共同有界的三次插入。依次访问的连续不动场曲线只能在同一势水平 | E12、[球面常数的共同逼近](../hitting/infinitesimal.md)、[访问平均](../analytic/average.md)。不需排除非磁荷。连续选点的每个正长水平段迫使实际绝对长度发散 |
+| E14 | [原格散度对体源的实际微分](insertion.md)。在有界长度极限段，固定紧支体源的对数配分导数可先逐点插入后求和。第 $p$ 阶的绝对积分至多 $C^{p+1}(p!)^\lambda$，$\lambda<1$ | E13、[原格磁矩速度](../copy/speed.md)、[一荷预测](../pulse/response.md)、[偶预测](../pulse/direction.md) |
+| E15 | [有号读数的正场壳](shield.md)。对局部无共同模界的读数，远处换源代价只乘自由壁一阶范数。局部体源微分也保留指数 | E14、[混合压强与逐角删边](../screening/wall.md)。另在删去局部小盒的图上比较同一壳 |
+| E16 | [真实长度上的体源估计](density.md)。源尾为 $A(1+\lvert x\rvert)^{-4-\delta}$ 时控制真实曲线 Lipschitz 常数，中心扰动与远处换源的混合差指数小 | E14、E15、[普通体窗矩](../hitting/sphere.md)、[偶预测](../pulse/direction.md)。代价仅为 $A$ 的固定幂，允许任意固定阶参数导数 |
+| E17 | [角势在不动集上的 Lipschitz 延拓](extension.md)。用局部点均值的曲率变量定义全体磁聚点上的函数，沿任意真实有限长度段有共同上盖，导数在不动时刻几乎处处为零 | E12、E13、E16、[球面孔扣除](../hitting/marginal.md)、[互离窗逼近](../hitting/infinitesimal.md) |
+| E18 | **[有限长度的极限曲线只能沿角势上升](ascent.md)**。等势不动端之间的整段都不动。连续选点及有序 Cantor 反复下降上的每一场都有非磁三次底或至少二维的磁三次层 | E17、[连续角势](../secant/continuity.md)、[轴迹取等](../pairsector/flat.md)、[三类访问](../secant/crossing.md)、[秩一同段长度](../comparison/variation.md)。第一结论无重数假设 |
