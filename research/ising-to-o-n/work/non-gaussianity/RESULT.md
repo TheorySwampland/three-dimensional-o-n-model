@@ -170,6 +170,8 @@
 | B122 | B116、B121 | [先剥普通端口](fock/pursuit.md)令所有所需行可取任意 $0<\delta<1$。[真二荷各设一个可删伙伴](fock/freecenter.md)给三四分量的整层中心化，无 W。另有[面对角的成组位移](fock/slant.md)和[多尺度平滑](fock/steer.md)给空间分离真点的各阶格差 |
 | B123 | B115、[空背景实根式](larger/spectral.md) | [多模板一起取二阶范数](frame/array.md)在三四分量给旧桥以后磁行误差的统一平方和，不要求原图行本身平方可积 |
 | B124 | B122、B123 | [从带到空间](fock/spatial.md)准许真点在任意方向分离。[盒外预测](fock/exterior.md)对三四分量预定的普通磁窗给失效尺度数的幂次尾界，指数依赖失效比例 |
+| B125 | B124 | [含一枚圈的出盒费用](fock/boxclock.md)与[盒内位置表](fock/boxtable.md)给只留完整盒时四分量一正多负二荷与普通腿、三分量普通表等的联合位置比较。可用归一光滑旧端或未归一真点，误差依完整倍率按幂次下降 |
+| B126 | [有场真桥](../continuity/real-wick.md)、[振幅格条件](../os/vector/cluster.md) | [同时固定一组自旋](harmonic/forced.md)在有限图给定向响应的上界。三四分量还可控制在该集合上任意删弱长度后的磁二点 |
 
 ## 桥、圈和磁链
 
@@ -386,6 +388,11 @@
 | C209 | C206、C203 | [异号首达与远端](harmonic/crossed.md)、[加二荷](harmonic/crossmark.md)及[任意实轴](harmonic/allaxis.md)恢复全色强回归。[有序标记](harmonic/ranktime.md)在至多 $N-1$ 处给到无穷桥与首达报告的联合总变差。另有[矩阵差](harmonic/mobile.md)只读经过标记的主路 |
 | C210 | C209、[当前磁表](fock/cap.md) | [只有一枚远端](overlap/remote.md)用[两份判别式回拉](overlap/pullback.md)和[多项式次数](overlap/intercept.md)给[全色分离表](overlap/allaxis.md)。首根有正底时[一访的联合密度](overlap/rowwise.md)可去掉截区并保留真实两格点 |
 | C211 | C202、[四阶报告](forecast/four.md) | 三四分量的[一处自由端](forecast/capacity.md)由另三处的磁势上界控制。正漂移时[任意形状的三窗](forecast/spread.md)有可积性幂次增益 |
+| C212 | C205、[给出其它桥的切口](onset/guest.md)、[两块振幅](../os/vector/cluster.md) | [旧路后再读整条弱桥](frame/fresh.md)在三四分量给新增普通桥的历史切口与全部有序时间矩。闭圈与弱桥只在零场二访里一起收费，故允许 $\rho<2$ 宽纪录 |
+| C213 | C212、[首根缺口](spur/lock.md)、[单侧二次源](overlap/heat.md) | [每个真实停时的一访方向](frame/column.md)按格点总变差恢复新增普通桥的两端。弱桥余段一访的误差只能落在相对于该桥读数奇异的点集上。排除这项可得弱桥的全部有序时间矩 |
+| C214 | C209、[可积末图](arrival/integral.md) | [有死亡时的开侧时间](harmonic/clocked.md)恢复到无穷远桥上的开侧占用律，允许零时间部分。在一般宽纪录[入口的零容量部分](harmonic/polarset.md)可用真实时间检测。[给定较小的前缀](harmonic/conevisit.md)得无穷桥几乎处处进入各开锥无穷多次 |
+| C215 | C210、[逐处交换](overlap/balance.md) | [分离位置的联合密度](overlap/marked.md)及[无穷远端的裸桥高矩](overlap/high.md)在真首达后保留至多 $N-1$ 个指定次序的格点，不限首根大小。更高阶只给紧性 |
+| C216 | C211、[格点报告](forecast/tile.md) | [逐格保留一根](forecast/site.md)、[球质量窗](forecast/thin.md)和[平移副本](forecast/pack.md)给全分量的单窗亏损上界。三四分量[逐点的四阶式](forecast/pinpoint.md)允许另三根都只付球质量，球指数需超过 $3\rho/2$ |
 
 ## 极点尺度与双层压力
 
