@@ -13,6 +13,8 @@
 
 **磁腿之间的热响应。** [整层磁预测](work/targetclock/projection.md)和[复平移圆盘](work/targetclock/crossing.md)允许两磁点分处局部观测的两侧。由此[逐键导数](work/targetclock/energy.md)的方向差保留 $r^{-5/2}$，共同项保留比热的跨尺度平方和。
 
+**整盒的实际变化。** [带源凸性](work/targetclock/holder.md)在所有零磁化点给[按场上界选择的复键宽度](work/targetclock/width.md)。在零场几乎每个温度，[任意有界号表](work/targetclock/quiet.md)乘盒体积的负二分之一次幂后，指定两磁点的变化在磁盒平均尺度上趋零。方向差在所有温度都成立。另有[同温磁二次型](work/targetclock/quadratic.md)与[磁化率倍增](work/targetclock/shellrate.md)。
+
 **真实局部改键。** [全分量实改键](work/targetclock/coarse.md)在 $c/(t^3 D(t))$ 内保持各固定阶多点权，另有[复键窗口](work/targetclock/tube.md)。 [三个短表](work/targetclock/chart.md)和[逐键窗口](work/targetclock/reserve.md)在二至四分量给出边长 $t$ 的盒中各键独立改动 $c/(t^3 B(t))$ 后的多点界，允许改向。三、四分量的[两枚远端](work/targetclock/distant.md)从盒外任意远处读取，过点量仍有双边。
 
 **两个瓶颈。** XY 阈值分离迫使[所有活动键出现同一超对数斜率](work/thresholdshell/optimizer.md)。自由盒定心失败迫使[几乎各尺度的无质量电流谱](work/centerstep/current.md)和[面元环流的相对消失](work/centerstep/vortex.md)。两种必要条件尚未排除。
