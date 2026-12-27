@@ -135,6 +135,9 @@
 | B89 | [多层物理矩递推](../large-charge/mergepair.md)、B3 的逐腿上界、[层内谱锥](../../../phase-diagram/work/targetclock/projection.md) | [真面二荷预测](frame/layer.md)在 $1<\rho<2$ 纪录上有 $C_p b_R$ 的全部固定阶矩，无需 W |
 | B90 | B85、B86 | [反侧二次势](frame/dose.md)在四分量给归一权传至真面的 $O(t^{3/2})$ 误差。B87 的奇部可用零剂量导数，不要求二荷局部平方可积 |
 | B91 | B88、[两块合并图](../../../phase-diagram/work/doubling/merged.md) | [相邻边的正分部](duplicate/incidence.md)为四分量的任意非负和报告测试给出共用的无色边缘。[合并图的半边选择](duplicate/halfedge.md)把每个格点的一次测试换为两个整数及合并半度的函数 |
+| B92 | B91、[两组外腿的合并](duplicate/gate.md)、[删失位](reconnect/bit.md) | [相对定向](duplicate/relative.md)在四分量将正交亏损化为有界单位流的预测二阶矩。[秩一增边](duplicate/coupled.md)使两个流平方在同一个报告试验中可判别 |
+| B93 | [实锥](../continuity/cone-source.md)、B3 的逐腿上界 | [多仿射消去近对](fock/resolvent.md)与[匹配累积量](fock/cumulant.md)在全部分量宽纪录给 $k\ge3$ 的磁累积量及 Wick 张量 Hilbert–Schmidt 范数界，W 下趋零 |
+| B94 | B93 的锥展开、[两块根谱](fock/pencil.md)、[整盒熵的回填](matched/entropy.md) | [全阶反射薄层](fock/layer.md)和[创新矩](matched/moment.md)只要 $G_{ij}/g_R\lesssim(R/(1+d(i,j)))^\rho,\ \rho<2$，给全部固定有限分量磁单位下任意固定精度报告相对匹配高斯的对数似然全部固定阶矩，无需 W |
 
 ## 桥、圈和磁链
 
@@ -250,6 +253,7 @@
 | C108 | C1 的删圈生成元、[正交亏损](traceaxis/exchange.md)、[空轴比较](schur/gram.md) | [根闭迹亏损漂移](duplicate/drift.md)对所有分量以半径与增键响应的异号项控制全程补偿鞅。XY 无需异号项。宽纪录和 W 下，若正剂量磁二点不集中，必有一张余图上增加某条铁磁键会降低所测方差。另有[原图取时中段](duplicate/drift.md#原图上两次取时的真实响应)的键响应极限 |
 | C109 | C3、[真面条件磁律](positive/mirror.md) | [带内磁创新](frame/strip.md)对任意正 Yukawa 混合同时逼近两端预测。第二面可测的有号权若满足磁矩的反射内积公式，则给定第一面后可把带内磁窗按高斯积分消去 |
 | C110 | B89、C109、[分离磁链](duplicate/mixed.md)、[真面触达](positive/gain.md) | [余张量的条件二阶矩](frame/predict.md)对 $3/2<\rho<2$ 的宽纪录成立。给定全部磁预测，二荷预测去掉磁平方预测后的协方差恰为余核反射值。在 D93 的饱和情形，真根触面上界可扣去严格正数 |
+| C111 | B93、B94、C3 的宽纪录 | [匹配高斯](matched/channel.md)及[自适应试验](matched/adaptive.md)在 W、全部分量 $3/2<\rho<2$ 纪录给整盒报告总变差与相对熵趋零，均值、协方差及中心化高阶张量按全部格点的平方和恢复。格点精度单位为 $1/(R^3g_R)$ |
 
 ## 极点尺度与双层压力
 
@@ -357,6 +361,8 @@
 | D98 | D97、[八次代数](overlap/quartet.md)、D93 的三点 | [三枚真二荷与双弱腿](overlap/eight.md)的磁平移在典型三元组上化为 $F^2+\lambda F-hX_0^2-c$，$h$ 为三点值乘角系数，$c\ge0$ |
 | D99 | D98、D97 | [普通桥的终壳](overlap/collar.md)、[四角色表](overlap/stereo.md)及[终壳消元](overlap/reduce.md)在角表逐系数和位置弱星意义下给 $\lambda=0$ |
 | D100 | B90、C3、[反侧近点](blocktilt/satellite.md)、D93 的三点 | [重根的正方向导数](frame/bound.md)在四分量、宽纪录整核饱和时给单圈三点至多两份 Wick 值。仍需缩小常数或加强下界 |
+| D101 | D98、D99 | [八次式的三份删腿商](overlap/envelope.md)给出三个末图二荷比与单圈三点的联合判据。三比全一时容许三点达四份 Wick 值 |
+| D102 | C110、C111、[分离多圈](blocktilt/anchor.md) | [两点软命中](blocktilt/receiver.md)及[分离核的反射复制](blocktilt/replicate.md)在 W、所有 $N\ge3$、$3/2<\rho<2$ 二荷纪录且 $\liminf b_R/g_R>0$ 时给 $K=2\alpha^2G^2,\ \alpha=1/\sqrt2$。因此 D91 的直连稀疏须在放大的内端有 $b_r/g_r\to0$ |
 
 ## 尚缺的蕴含
 

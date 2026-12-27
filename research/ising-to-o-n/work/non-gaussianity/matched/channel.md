@@ -1,12 +1,12 @@
 # 宽纪录上的整盒磁报告
 
-**研究推导，待复核。** 三维最近邻零场铁磁单位球面，$N=3,4$，在偶周期磁化率端点先取原温度周期热力学极限。假设 W，取 $3/2<\rho<2$ 的二荷纪录。用[同协方差熵](entropy.md)的 $U,A,Y_t$，$P_t=\mathcal L(Y_t)$，$Q_t=\mathcal N(0,I+tA)$，$U$ 包含固定倍数盒内全部实轴，$U_i=\sqrt{2/(R^3 g_R)}\,s_i$。则对每个 $T<\infty$，
+**研究推导，待复核。** 三维最近邻零场铁磁单位球面，固定有限 $N\ge3$，在偶周期磁化率端点先取原温度周期热力学极限。假设 W，取 $3/2<\rho<2$ 的二荷纪录。用[同协方差熵](entropy.md)的 $U,A,Y_t$，$P_t=\mathcal L(Y_t)$，$Q_t=\mathcal N(0,I+tA)$，$U$ 包含固定倍数盒内全部实轴，$U_i=\sqrt{2/(R^3 g_R)}\,s_i$。则对每个 $T<\infty$，
 $$
           \boxed{\quad
             \sup_{0\le t\le T}\|P_t-Q_t\|_{\rm TV}\to0 .
                \quad}                                              \tag{1}
 $$
-即使 $\operatorname{tr} A^2\to\infty$ 也成立。两个输入是全部固定有限分量的[固定阶多项式比较 (2)](../fock/cumulant.md#结论)，以及三、四分量的[同协方差熵 (2)](entropy.md#与同协方差高斯报告比较的熵上界)。
+即使 $\operatorname{tr} A^2\to\infty$ 也成立。两个输入是全部固定有限分量的[固定阶多项式比较 (2)](../fock/cumulant.md#结论)，以及[反射薄层](../fock/layer.md#hermite-展开与熵)接[同协方差熵的回填](entropy.md#把间隔填回)。
 
 ## 从较强一次的报告降下来
 
