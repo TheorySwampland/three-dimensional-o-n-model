@@ -1951,3 +1951,20 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1008 | [团体积下尾](column/volume.md)给[逆同轴场](column/opposite.md)、[线性增长窗](multiplication/frost.md)及[条件协方差限制](column/sure.md)。另有[单轴条件端的相加误差](multiplication/screen.md) | [全尺度单根](twoleg/complete.md)、[截断穿越](risk/truncated.md)、[实际簇](twoleg/link.md) | 选窗依赖振幅，未排除强接线 |
 | X1009 | [两色共同费用](multiplication/conflict.md)在[强耦合例](column/vortex.md)可达 $t\log t$。[薄环检验](column/slab.md)放宽单侧要求到 $o(t^{3/2}\log(2+t))$，[错层单轴](column/slit.md)给失败时的四种强接线 | X622、X1008、[祖先格检验](multiplication/lattice.md) | 例子未否定临界原格版本。未使四类通路集中到同一位置 |
 | X1010 | [单色补钉](column/fill.md)、[实角填充](column/lift.md)及[三组场腿](multiplication/third.md)给[双正背景增压](multiplication/positive.md)和[半圆端角曲率](multiplication/sector.md)的比较。[角二次型](column/occupy.md)允许自选分割树 | X1009、[接线触及](arm/wire.md)、[正背景](risk/background.md) | 仅在真实活跃支持上计费。未定号合并及真实边界延拓的相容性尚缺 |
+
+## 应力的真空列与信息增量
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1011 | [真空列](pairsector/column.md)、[分裂四分之一幂](pairsector/quarter.md)与[有限层还原](pairsector/return.md)及[短谱段矩阵](pairsector/matrix.md)、[共同图域](pairsector/graph.md)、[两磁腿的型](pairsector/form.md)给**[一阶应力刚性判据](pairsector/vacuum.md)** | X803、X728、X715 | 纯应力响应为零。只须磁对真空列的多项式能带界，未证明这项增长率 |
+| X1012 | [单带增长](cofinal/window.md)和[磁片的通道](cofinal/magnetic.md)给固定普通残差的检验。[条件信息单侧下界](cofinal/lower.md)、[末端标号](membrane/bias.md)与[共用给定片](membrane/nest.md)控制比较余项 | X973–975、X829 | 需要私有通道与分辨率增量的相对速率 |
+| X1013 | [子态正离信息](membrane/canopy.md)、[剩余系统任意选择](membrane/residual.md)及[实源两片互信息](cofinal/source.md) | X998、X692、[两片极限](cofinal/arc.md) | 条件信息上盖保留完整给定片。相接时只对一端固定有限输出作传递 |
+
+## 有号位置与角向配对
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X1014 | [任意分隔带](relative/bandcut.md)、[六位置起始链](relative/start.md)、[相邻整齿修补](interior/splice.md)和[两站交错](weakform/interlace.md)保留相继五齿的费用检验 | X982–984、[六整字](weakform/six.md) | 单段局部费用未证。仍需有限盒的归一得分矩 |
+| X1015 | [六个偏心整字](pruning/eccentric.md)和[内带压缩](modulus/exclusion.md)给[两薄壁配对](modulus/outerleg.md)，[方向平均](pruning/triangle.md)给球面闭链的角多项式 | X982–983、[两带混差](interior/sleeve.md) | 共同保留两壁的普通报告。未消去三顶点项 |
+| X1016 | [有限单腿](operator/replacement.md)与[任意阶检测](operator/filter.md)接[真球热浴](operator/bath.md)。[两球删位](guard/pair.md)和[互离小团](guard/degree.md)限制整网测试 | X985–986、X715 | 检测测试本身亦有慢分量。外围预测的影响尚未消去 |
+| X1017 | [平行面投影](rayleigh/face.md)、[赤道代表](rayleigh/rotation.md)、[双曲逆核](rayleigh/kernel.md)与[跨赤道零频](sampling/equator.md) | X987–989、[有限带矩](oddgain/fixed.md) | 未证单侧支撑或随原表分辨率的统一性 |
