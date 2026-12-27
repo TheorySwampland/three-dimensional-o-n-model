@@ -7,6 +7,8 @@
 
 ## 磁化率与有序
 
+H703–H715 研究被动实场 $h$ 下的活动临界线。已在各向同性**有序点**取得[精确临界斜率](work/approach/slope.md)和[单点易面交换率](work/approach/site.md)。[真实场路的相对熵](work/approach/entropy.md)给扩散尺度紧性。在各向同性零磁化端还可用[统一红外消失](work/stream/slide.md)与[有限环面的能量层](work/approach/coarea.md)。
+
 H698–H702 从[逐尺度熵界](work/flat/budget.md)及[曲边信息](work/flat/joint.md)接到[光面与抛物线](work/track/light.md)。若再有[有限臂、条带输入 R](work/track/arm.md)与[固定角输运 S](work/track/limit.md)，则每条活动磁轨道在两端只能聚到共形点，与 H686 的假想带后果冲突。
 
 H687–H697 在三、四分量假想带的好参数上，把[预读后的条件信息](work/flat/cmi.md)、[真实白报告](work/flat/white.md)和[真量子面分离](work/flat/guard.md)传到[磁标签与有限孔](work/flat/label.md)。所得[物理局域网](work/flat/rotation.md)保留全部自旋的量子读数，只在活动磁子空间识别磁场。
