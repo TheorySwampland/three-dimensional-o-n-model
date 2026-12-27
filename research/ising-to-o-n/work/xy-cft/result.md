@@ -2418,3 +2418,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1246 | [球面尺度范数](realization/norm.md)、[低能主部](realization/band.md)和[严格高带](realization/replace.md)给[零场配分的解析升层](realization/step.md)及[父格坐标的共同右逆](realization/right.md) | X1235、X1236、[内向测度](leaf/slot.md)、[稀疏气体](guard/polymer.md) | 在给定收敛驻定弧上，以未必为正的磁表为底 |
 | X1247 | **[反向展开真实基点的正乘积](realization/input.md)**、[两端求解](realization/solve.md)和[目标磁源](realization/source.md)给[无源和一次源的校准](realization/tune.md) | X1246、[连通活动](massive/activity.md) | 真权的系数对待测源线性，控制不依赖网格数 |
 | X1248 | **[驻定实解析弧的磁概率性](realization/positive.md)及[全部报告盒同时为正](realization/letter.md)**。在满维驻定图上有共同实球 | X1247、[固定图核](leaf/report.md)、[全维图](transport/sheet.md) | 尚未由此取得一整圈报告的条件分隔或把新场认成原格聚点 |
+| X1249 | [微观正试验的空间截断](realization/support.md)给**[驻定弧的平面和球面反射正性](realization/reflection.md)** | X1247–48、[基点磁空间](stress/fusion.md) | 仍需给成片实际报告的条件分隔 |
+| X1250 | [单侧细盒输入](analytic/oneside.md)经[二阶短段](analytic/oneband.md)、[有限处前史](analytic/onepath.md)给**[满维驻定片的单侧选择判据](analytic/oneexit.md)** | X1229、X1248、[实际反向收缩](analytic/twostep.md) | 只要求少数细盒的一次加性分解。正底已经取得，分解待证 |
+| X1251 | [整批隐藏转移](leaf/whole.md)和[冻结输入的交换](sixshell/frozen.md) | X1244、[局部核](relative/matched.md) | 重新预测的振幅尚须控制 |
