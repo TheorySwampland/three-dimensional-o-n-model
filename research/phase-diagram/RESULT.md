@@ -1117,6 +1117,9 @@
 | H215 | [逐号的贯穿](work/centerstep/arm.md)，XY 异常纯态每轴每号至少 $(\log R)^{3/2}$ 条不交开路。反向分量和为 $o((\log R)^{5/2})$ 的任意边界可排除 | H211，H214，[事后删边](work/interface/arms.md) |
 | H216 | [有序桥的中段热响应](work/thresholdshell/interior.md)，任意有限分量，扣两端并逐壳删去若干最大项，退序仍迫使正漂移积分发散 | A7，H151，[横向终点](work/thermal/endpoint.md)，[混合导数](work/thermal/mixed.md) |
 | H217 | [宏观分离的单键分量](work/thresholdshell/axes.md)，场轴及桥轴给相反的 $R^{-1}$ 主项，总和至多 $O_\epsilon(R^{-5/2+\epsilon})$ | H216，[有序旋转](../ising-to-o-n/work/uniform-phase-diagram/ordered/rotation.md)，[局部系数](work/thermal/reading.md) |
+| H218 | [内洞外的两只半壳](work/seam/half.md)，已给内面时用有界精度白表隔开两侧内盒与外面 | [上侧取盒](../ising-to-o-n/work/xy-cft/twoleg/raw.md)，[单段回推](../ising-to-o-n/work/xy-cft/twoleg/ramp.md)，[原格尺度](../ising-to-o-n/work/xy-cft/aperture/kernel.md) |
+| H219 | [漏读窄带及极远面角](work/seam/omit.md)只改变正幂量级的平均预测总变差，允许镜像对称内洞 | H218，[同号预测](../ising-to-o-n/work/continuity/predict-ward.md)，[穿面条件秩](../ising-to-o-n/work/xy-cft/surplus/row.md) |
+| H220 | [正交镜面的联合测试](work/seam/rejoin.md)。双切环异常要求每一小固定带宽的条件积都有零区，且单侧联合密度的高分位数随带宽按幂增长 | H219，[正交镜面](../ising-to-o-n/work/xy-cft/twoleg/corner.md)，[偏心六臂](../ising-to-o-n/work/xy-cft/mask/twin.md)，[对角传播](../ising-to-o-n/work/xy-cft/smoothing/pair.md) |
 
 ## 尚未闭合的目标
 
@@ -1124,5 +1127,5 @@
 | --- | --- | --- |
 | $\beta_*=\beta_c$，$N\ge3$ | B3，B4，B24–B26，B38，B43–B47，B55–B57，B60–B65，B69–B72，B76–B79，B84–B88，B104–B106，B110–B126，B133–B150，B156–B175，B222–B236，F59–F65，F71–F82，F91，F92，F99–F106，F110–F152，F157，F162–F182，C2，C6，C10–C23，D96，D97，H7–H51。XY 另有 H208 研究证明候选 | 最近邻响应下界或有限程增键缩回最近邻。不能先设发散区间连通 |
 | 排除重入 | A1，B3，B6–B8，B11，B14，B30–B33，B40，B42，B50，B52，B54，B89，B94–B100，B143–B157，B166–B197，B214，B217–B221，B230，B233–B235，F129–F138，F146–F152，F167–F175，C4，C6，C7，C19–C21，D97，H7–H16，H216，H217 | 一般 $N$ 的负部温度积分控制或真实记录间比较。XY 已有 |
-| 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
+| 任意临界 Gibbs 态唯一 | E2，E3，F4–F16，F22–F24，F30–F37，F41–F45，F49–F58，F65–F70，F153–F166，G105，H200，H201，H211–H215，H218–H220 | 排除固定点偏差或异号无穷簇冲突。不能先设平移不变 |
 | $5\le N\le7$ 自由盒定心 | A2，G12–G23，G26–G118 | 提高放大偏移允许范围或增强平面合并的收益 |

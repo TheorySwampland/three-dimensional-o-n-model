@@ -42,7 +42,7 @@
 
 [排除开隙](work/scalar/threshold.md)不要求全格距极限。重点连接是[极限轨道两端](work/scalar/orbit.md)、[主方向外的严格余量](work/scalar/line.md)及[一次向量系数回传](work/scalar/vector.md)。
 
-若有开隙，几乎每个温度都有[非固定聚点上的中性插入](work/scalar/peak.md)，同时须有共形不动场满足[二荷约束](work/thresholdshell/witness.md)。其中任一必要条件的普遍排除即可。任意边界可尝试将[单色接线的高分位数](work/centerstep/geometric.md)降至 $o((\log R)^{5/6})$，或取得[反向密度矩](work/centerstep/selection.md)。用到内侧反号损失时注意[参考更换](work/centerstep/infimum.md)，已撤回原图上外侧损失低阶的断言。
+若有开隙，几乎每个温度都有[非固定聚点上的中性插入](work/scalar/peak.md)，同时须有共形不动场满足[二荷约束](work/thresholdshell/witness.md)。其中任一必要条件的普遍排除即可。任意边界可尝试将[单色接线的高分位数](work/centerstep/geometric.md)降至 $o((\log R)^{5/6})$，或取得[反向密度矩](work/centerstep/selection.md)。用到内侧反号损失时注意[参考更换](work/centerstep/infimum.md)，已撤回原图上外侧损失低阶的断言。对双切环，[镜面漏带](work/seam/rejoin.md)的绝对误差虽有正幂，仍需排除式 (5) 或 (6)。
 
 [最近邻首标量](work/scalar/plant.md)先用大而固定的非负角对，从低于三次的预测记录往后连续放大，再用固定范围改路将记录移到最近邻键。该文假设每个磁聚点伸缩不变；后续[整轨的峰值反证](work/scalar/power.md)已去掉这一前提。
 

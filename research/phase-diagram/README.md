@@ -11,7 +11,7 @@
 
 **假想 XY 开温带。** [同温度延续](work/thresholdshell/inherit.md)及[真空流温导](work/thresholdshell/circulation.md)给[跨温度的磁四点约束](work/thresholdshell/witness.md)。几乎每个温度必须同时有[三次以下全部预测幂](work/scalar/almost.md)和携带[全尺度中性插入](work/scalar/peak.md)的非固定聚点。
 
-**XY 任意临界边界。** [内外密度](work/centerstep/annulus.md)和[几何分层](work/centerstep/geometric.md)使异常所需的单色接线分位数至少达到 $(\log R)^{5/6}$。[反向矩判据](work/centerstep/selection.md)允许阶数随半径下降。[异常纯态](work/centerstep/arm.md)在每个方向的正负号都必须有多条不交贯穿。旧版单侧熵的参考变动见[修正](work/centerstep/infimum.md)。
+**XY 任意临界边界。** [内外密度](work/centerstep/annulus.md)和[几何分层](work/centerstep/geometric.md)使异常所需的单色接线分位数至少达到 $(\log R)^{5/6}$。[反向矩判据](work/centerstep/selection.md)允许阶数随半径下降。[异常纯态](work/centerstep/arm.md)在每个方向的正负号都必须有多条不交贯穿。旧版单侧熵的参考变动见[修正](work/centerstep/infimum.md)。对双切自由环，[有内洞的漏带](work/seam/omit.md)与[联合测试](work/seam/rejoin.md)使异常必须在每一小固定带宽留下条件独立重抽的零区。
 
 **有序分支。** [横向桥按壳删去最大项](work/thresholdshell/interior.md)后仍可检测刚度退去。[各轴真键](work/thresholdshell/axes.md)的场轴与桥轴在主阶抵消，尚缺总和正部的可积界。
 
