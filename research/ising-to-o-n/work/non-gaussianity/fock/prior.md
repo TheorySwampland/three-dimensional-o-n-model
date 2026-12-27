@@ -133,3 +133,25 @@ $$
                                   \longrightarrow0 .               \tag{5}
 $$
 确实在 $Q_t$ 下给定 $\omega$，$|\xi_t|^2$ 的律即 $p_t\chi_m^2$。对任意固定正精度，$p_t$ 有确定正下界且依概率紧，$\bar a p_t\le2/N$。因此两份磁报告在该精度的总变差趋零等价于 $a=o_{\mathbb P}(1)$。
+
+## 不给前缀也能检验首根
+
+在 (5) 中可以只比较**一枚实数的边缘律**。选一根实测轴 $j$，保留
+$$
+             H=b_h^\top Y_t^j,\qquad
+             s_t^2=\|b_h\|^2+t G_R(h,h).
+$$
+两份律都不另保留 $\omega$。记当前图和完成余桥后的相应边缘为 $P_t^H,P_{t,*}^H$。则
+$$
+ \boxed{\qquad
+       \left\|P_t^H-P_{t,*}^H\right\|_{\rm TV}
+               = c_1\,\frac{t}{s_t^2}\,E_\omega\bar a+o(1) .
+             \qquad}                                              \tag{6}
+$$
+确实 $H$ 在 $Q_t$ 下与 $\omega$ 独立。给定 $\omega$，它与 $\xi_{t,j}$ 的协方差恰为 $\sqrt t$，因为 $l^\top b_h=1$，与其它分量的协方差都是零。因此
+$$
+        E_{Q_t}[d_t\mid H]
+           =1+\frac{t E_\omega\bar a}{2s_t^2}
+                                  \left(\frac{H^2}{s_t^2}-1\right).
+$$
+用 (1) 和末图报告律，再取高斯下的绝对差即得 (6)。这里 $p_T$ 有确定正底，故 $\bar a$ 一致有界。对任一固定 $t>0$，(6) 的左边趋零仍等价于 $a=o_{\mathbb P}(1)$。这一步只使用 $\bar a$ 的均值，未把原始上冲量的概率收敛当成一次均值收敛。
