@@ -1741,3 +1741,16 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X888 | [远块补锥](rayleigh/cone.md)、[多层细分](sampling/refine.md)与[公共质量](rayleigh/accept.md)只比较固定数量条件核。[短闭链截断](rayleigh/atomic.md)允许伸缩指数密度尾 | X824、X855 | 未读完整环的远块仍需尾界，后一项需短原子分解 |
 | X889 | [三球面平移闭链](rayleigh/group.md)配[共形平均的真实谱隙](sampling/action.md)给[伸缩端面的中位数截断](sampling/median.md) | X888、X610–614 | 仍需远块的失败尾和局部三余链的读数 |
 | X890 | [四个内锥和一枚外环](weakform/sector.md)的相消条件。漂移非零则[局部热浴的慢谱](relative/bath.md)在至少多项式概率的内盒条件下有多项式权重 | X855、X857、X824 | 尺度 $1-D\lesssim(\log N)^4/N^2$，尚未排除该谱 |
+
+## 单色迹的检测、强源球柱与空环逆密度
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X891 | [白表独立稀释](aperture/thin.md)传到两份原格律的相对熵、平方 Hellinger 距离和[同阶高矩](aperture/power.md)。另有[逐次数条件 Poisson 表示](column/fock.md) | X819、X853、X772 | 给定公共资料后逐块加噪，保留率与精度比同阶 |
+| X892 | [已知一色的横向矩](column/cross.md)和[双色同窗的逐值比较](column/abel.md)给出[反号擦除](column/erase.md)、[无向角](aperture/axes.md)和[无向报告密度矩](aperture/even.md) | X891、X819、X785 | 预定两侧矩阶后取足够小的固定增益，余每块一枚反号 |
+| X893 | [逐格选轴](column/axis.md)、[一位阈值](aperture/ridge.md)与[任意秩共同选轴](column/panel.md)给[分档单轴](aperture/frame.md)比较 | X891、X892 | 保留方向，可限同一窄角内，尚未统一所有块的选轴 |
+| X894 | [直边相位抵消](oddgain/line.md)可有[任意强线性源](oddgain/twistline.md)，给[信号数及白噪声下界](oddgain/coding.md)和[整板高矩](oddgain/array.md) | X839、X697、X499 | 不动场中若有额外物理荷。热压缩的能量阈值随直边变细而发散 |
+| X895 | [保持单色的荷子群](oddgain/onecolor.md)与[由一色定位另一色的稀疏位置](clock/other.md)，后一色的条件二点支持于维数严格小于二的随机集的平方 | X839、X812、X499 | 不动场。只给另一色加固定强度白噪声即可恢复磁角。未得到任意窄带能以低维读数恢复 |
+| X896 | **[三次单态的平面响应](operator/jet.md)及[单实色平面同核](operator/axisplane.md)** 的零空间与三维双色点矩相同 | X871、X870、X715、X837 | 后者的内部对称只需带号置换。仍需从实际差商取得这类初级响应 |
+| X897 | [球面磁窗的一侧热界](hitting/pulse.md)给[严格正窗的球柱谱隙](hitting/tilt.md)及[两份强场基态重叠](hitting/overlap.md) | X812、X610–614、[正场壳](screening/wall.md) | $D-tX(g)$ 的两扇区能隙均与 $t^{1/(3-\Delta)}$ 可比，强度至少为一 |
+| X898 | [空环两边的逆密度尾](operator/radialtail.md)在联合律相对边缘积的密度低于 $e^{-u}$ 时给乘积概率 $\le C\exp(-c(t\wedge1)^{4/5}u^{2/5})$ | X888、X837、[径向热迹](copy/purity.md) | $t$ 为对数空宽。需有真实空环或能把部分固定叶与候选合组，未得负幂可积 |

@@ -69,3 +69,6 @@
 | O63 | [类时平面的磁迹](timelike.md)。平面内双锥截面上的磁场生成对应物理盘中 $G$ 与该面反射的共同不动元。一整张平面的对易子由紧群与反射生成，两张不平行时只余紧群 | O61、[盘模作用](../fixed/group.md)、[时间整性](../modular/local.md)、[保时间乘子](../fixed/part.md)。伸缩不动场 |
 | O64 | [单实色平面判等](plane.md)。平面开片或任意维数超过一的平面集上的一色互离点矩决定整个三维不动场。也可用有限二点能量测度上的线性迹 | O58–59、[单色模板](../pairsector/translate.md)、[全阶偶法导](../oddgain/normaljet.md)、[双盘判等](../pairsector/double.md)。两份场使用同一组平面插入 |
 | O65 | [平面响应的留数规则](linear.md)。若维三单态给出的全部平面磁矩一阶变化为零，则每个能层上的两端响应按法反射偶部的反对称矩阵闭合；切向无迹应力的插入也给零 | O61、[两端分解](../screening/tangent.md)、[有限部](../pairsector/sew.md)、[局部平移](../pairsector/linearward.md)。伸缩不动场，不要求存在实际可微场族 |
+| O66 | [平面余项的同核](jet.md)。三次内部及空间单态的归一响应若对所有平面双色磁点词为零，则对全部三维磁点词为零。用一阶最高球谐和双通量逐级取偶法导，最后移远反射面 | O58–59、O61、O65、[全阶偶法导](../oddgain/normaljet.md)。伸缩不动场，识别 $z$ 自身再用[固定字母检测](../modulus/detect.md) |
+| O67 | [单色平面的全部径向像及一阶检测](axisplane.md)。平面内一实色点词张成法反射与横色反射的共同偶部。其一阶响应同核于全三维双色检验，维三初级只要求内部带号置换不变 | O60–61、O64–66、[单色张成](../hitting/even.md)、[单色同核](../screening/discrete.md)。伸缩不动场 |
+| O68 | [径向空环的逆密度](radialtail.md)。真内外记录相对独立律的密度 $k$ 满足 $\Pr_{\rm 积}(k<e^{-u})\le C\exp(-c (t\wedge1)^{4/5}u^{2/5})$，$t$ 为对数空宽。可把候选旁一部分固定叶与候选合组 | [真球热步](../oddgain/fixed.md)、[热迹](../copy/purity.md)、[双向耗散](../interior/entropy.md)。伸缩不动场，接[短闭链](../rayleigh/atomic.md)的一项几何检验 |
