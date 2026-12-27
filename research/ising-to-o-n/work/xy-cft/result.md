@@ -2176,3 +2176,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1108 | [真角两端概率的乘积上盖](rarity/transfer.md)允许另加任意低于完整磁带上限的空间幂误差 | [磁消元](copy/filter.md)、[完整物理带](extended/filter.md)、[有界点预测](aperture/principal.md) | 规定能量以下无额外物理荷。未逐值固定外角 |
 | X1109 | [同参割线的对数盒和小概率测试](rarity/peak.md)及[整盒对数式](equator/ancestor.md) | X1107、X1102 | 秩一非退化穿越内部，须有真实势。对数盒的上盖不用 X1108 |
 | X1110 | [细层资料的近远改动](rarity/guard.md)、[精确零梯度和小势](rarity/lift.md)使[条件于稀有测试的整盒似然比必须跳到极端](rarity/gap.md) | X1108–1109、X1101–1102 | 固定穿越内点，指定的高能带中无非磁物理荷。一侧实际样本读到整盒极端比值的概率仍待控制 |
+| X1111 | [共同窗的相容轨道](extended/window.md)与[未出现时的坐标](extended/onset.md)给[任一相对开片上的单轨道判据](extended/single.md) | X1104、X1081、X1058–1060、X1055 | 片内无三次磁线，保留的非磁正底轨道中任意两条不相容。允许在一次访问内反复更换轨道 |
+| X1112 | [近端遮挡而保留完整中带](sixshell/side.md)及[只保护一处的局部变化](sixshell/local.md) | X1105、X1089、[切口分隔](relative/bandcut.md) | 两份更远的辅助报告不互换。尚未去除依赖活动位的遮挡 |
+| X1113 | [同一份粗细表上的逐孔比较](equator/excision.md)给整盒极端比值概率上盖 $C R^3 B^{-1+\delta}d^\rho L^{a\rho-3}$ | X1107–1109、[逐档补读](interior/ladder.md) | $B$ 为小负幂量级的对数似然阈值，需按幂选择完整磁带。X1110 所需升档倍率仍大于 $B^{1/3}$ |
