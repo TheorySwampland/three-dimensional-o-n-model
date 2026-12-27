@@ -283,6 +283,8 @@
 | I123 | [有孔自由域的细线与旋度好率](work/thermal/terrain.md) | I121、I73、I110、I103、I113、I93–I94、I120、I115、I89 | 同 I121，采用完整磁输入或裸点输入，经验散度和给定的可行周期收敛。速度 $nL$ 的强弱未归一好率在 $n\to\infty$ 时为闭域内指定散度及周期下的 $\mu\lVert U\rVert_{\rm TV}$。$n=1$、固定枚数端点逐个收敛、$a_{2,R}\to a_2>0$ 时，对 $U=N+\operatorname{curl}(B\mathbf1_\Omega)$ 最小化 $\mu\lVert N\rVert_{\rm TV}+\lVert B\rVert_2^2/(2a_2)$，$N$ 取指定整数弧圈，先延零再取旋度 |
 | I124 | [凸曲面族的切向守恒测度](work/bound/lamina.md) | I122、I105、I109、I92、I119 | 同 I122 的中间速度。$\varrho$ 为包围原点的光滑严格正曲率凸体的规范函数或非零线性函数。任一有限无散向量测度 $T$ 满足 $\nabla\varrho\cdot T=0$ 于原点外，则强弱缓增分布的确切局部率为 $\mu\lVert T\rVert_{\rm TV}$，允许连续多层和奇异测度 |
 | I125 | [环形自由域的极小圆与方位偏置](work/thermal/throat.md) | I123、I117 | 同 I123 的无端点情形，域为离轴的连通 Lipschitz 截面绕轴旋转，闭截面最小半径 $r_*$。固定绕数 $\lambda=q$ 或 $q_R/n\to\lambda$ 时，准确绕数的速度 $nL$ 费用为 $2\pi\mu r_*\lvert\lambda\rvert$。取最小半径的截面点唯一时，条件流依概率趋于相应圆的 $\lambda$ 倍。方位偏置 $f e_\theta$ 的严格内区条件为 $\min r(\mu-f)+\min r(\mu+f)>0$ |
+| I126 | [整条开迹和过点闭圈的步数](work/thermal/animal.md)与[Wulff 球内偏置](work/thermal/lamina.md) | I102、I93–I94、I99、I120、S31、H1、I113、I110、XY 开迹及圈计数 | 固定 $0<b<\beta_\chi$，格距一，有限自由子图或注入半径充分大的周期图，耦合在 $[0,b]$。开迹未归一权及过点圈计数均有统一步数指数矩。齐次全格在 $\sup\xi_b^*(F)<1$ 下，真实流对数增压为 $L a_{2,b}\int\lvert\operatorname{curl}F\rvert^2/2+o(L)$。不要求临界柱界，常数可依赖 $b$ |
+| I127 | [固定格温的方向长度与真实净流](work/thermal/facet.md) | I126、I102、I115、I123、I107、I110、I90、I121、I117 | 同 I126 的固定齐次格温，斜周期或有界连通 Lipschitz 自由域，实际周期可指定。$O(n)$ 枚中性裸标号满足面积计数、自由域离壁及端表和周期收敛条件。$n\to\infty,n=o(L^2)$ 时速度 $nL$ 的强弱好率为给定散度及周期的 $\xi_b$ 变差。$n=1$ 的固定枚数版本对整数弧圈和旋度分解最小化方向长度加平方费用，不要求方向范数严格凸 |
 
 ## A 稀疏选列
 
