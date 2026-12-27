@@ -950,6 +950,9 @@
 | G258 | [空球内的热磁三点密度](work/convex/gapdensity.md) | G31、D3、G79、I4 | 固定质量的全旋转单侧连续真空，$h,k$ 为实 $L^2$ 磁窗。在两窗几乎处处为零的任一开球，$-\operatorname{Cov}(T(dx),Y(h)Y(k))$ 有实解析密度。若 $k$ 光滑紧支，可将 $h$ 换为一阶分布导数，两窗彼此无需分离 |
 | G259 | [交错荷的原能量窄带检验](work/failure/strand.md) | G241、G245、P28、L57、L54 | 原 GG 连续真空，固定二维模板 $f$ 的时间零交错荷 $A_{R,n}$ 在 $n\times n$ 阵列读。若 $g(h)/h^3$ 在零点无界，则有固定 $E$ 使 $\limsup_R\limsup_n n^{-2}\lVert P_{En^2}A_{R,n}P_{En^2}\rVert=\infty$，$P$ 按 $RH$ 截断，$n$ 取二幂。只需真空磁通子空间，在静态阵列压强可微处还可用能量除面积的窄带。未证排除此情形 |
 | G260 | [把分离小盒移到独立真空](work/dopant/copy.md) | G245–G246、G257、P38、XY 实局域向量 | 对 G246 的实际平移平均态 $\sigma_R$，假定每盒有较大盒内的双副本单向转移收缩列，且在一段共同正宽时间内与原列的实配对下极限至少 $1-\varepsilon$。则有能量一致有限的局部真空制备 $\tau_R$，同盒正收缩上 $\sigma_R\le4\tau_R+2\varepsilon+4\sqrt\varepsilon$。再给 G257 的列逼近及 P38，真空概率趋零即有 $\sigma_R$ 概率趋零。未得转移条件 |
+| G261 | [正质量开盒的内部热均值](work/convex/opentrace.md)与[均匀场的物质流面积](work/convex/openarea.md) | G138、D26、G45、G90、G44、G57、G46、D23、G37、G34、D11、G48、G58、G247 | 原 GG，$t=s/r^2$、$1\le s\le S$，边长 $Ar$ 的开盒在内层 $(1-\eta)Ar$ 保留标量，$0<\eta<1/8$。固定 $A$ 先热力学、去格距再送 $r\downarrow0$，共同中心的归一内部热均值与原真空之差为任意阶 $O(A^{-m})$。$s=1$ 的物质流有向面积按 $r^2$ 定标，二阶矩除以 $A^3$ 的下极限至少 $(1-2\eta)^3/(24\pi)$ |
+| G262 | [大正质量的恒磁源压强修正](work/convex/highbias.md) | G261、G110、G138、D11、G139、G67 | 原 GG 每组参数先热力学及连续。$t\to+\infty$、$\alpha=e^2/\sqrt t$，$\sigma_*=c_e^2(1-\alpha/(24\pi))$。对任意 $0<\lvert H\rvert=o(t)$，$G(t,H)=\sigma_*\lvert H\rvert^2/2+o(\alpha\lvert H\rvert^2)$，全部次梯度为 $\sigma_* H+o(\alpha\lvert H\rvert)$。$0<\lvert B\rvert=o(t)$ 的密度费用及梯度用倒数系数，未及同阶强场 |
+| G263 | [可测热窗的严格磁响应](work/convex/measurable.md) | G234、G31、G247、G258、G225–G226、G79 | 同 G234，$u$ 为有界非负紧支可测函数，$h$ 实平方可积且 $P_T h\ne0$。若 $\int u\lvert P_T h\rvert^2>0$，或有开球 $B$ 满足 $\int_B u>0$ 且 $\operatorname{curl}h=0$ 于 $B$，则平方磁读数、实指数和余弦三种响应均严格。同一热改权、磁窗紧集逐窗满足条件时，对质量紧段一致 |
 
 ## D 反项与连续极限
 
