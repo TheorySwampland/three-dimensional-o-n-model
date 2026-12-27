@@ -180,6 +180,10 @@
 | B132 | B130、[两团真二荷](fock/opposite.md)、B125 | [触壁根圈](fock/spread.md)、[角表高矩](fock/higher.md)、[完整大盒](fock/tower.md)与[新桥时间矩](fock/envelope.md)。三四分量在全部旧前缀上取得出盒费用的高矩，四分量可同时保留任意固定多枚互离真二荷 |
 | B133 | [普通桥首达](continuation/response/all.md)、[单点亏损](../../../phase-diagram/work/fieldpower/pole.md) | [三次矩](harmonic/frontmoment.md)和[保留当前窗亏损](harmonic/frontloss.md)给全分量普通桥在首越点的响应上界。三四分量在 W 下另有相对小量。[相对起点的面](harmonic/fixedheight.md)可逐张指定 |
 | B134 | B131、[反向场](axispair/angle.md) | [复场的行和](forecast/cone.md)与[两窗零点的幂界](forecast/pairlaw.md)。[逐档计数](forecast/binwise.md)进一步将两窗同号亏损的六次幂控制在两份单腿亏损乘积的单位内 |
+| B135 | B134、[两窗单腿](harmonic/bilateral.md) | [谱带运输](forecast/transport.md)将倒根质量在对数坐标送到有界密度。[全色复小场](forecast/color.md)、[全实轴](forecast/arc.md)给两种最近磁根控制 |
+| B136 | [两窗与场腿](../../../phase-diagram/work/fieldpower/coefficient.md)、[两块](../center-plane/twoblock.md) | [保留一侧](fock/outlet.md)、[保留两侧](fock/twoside.md)和[变转角](fock/rotate.md)估计任意编号的通场腿。两侧估计允许任意固定 $N\ge3$ |
+| B137 | B136、[内尺度](replica/collar.md)、[横向弱端](twoplane/weak.md) | [同向外壁](fock/squeeze.md)、[平移](fock/pivot.md)和[分支重排](fock/harvest.md)给三四分量完整盒的确定性夹逼。单锚点的异号二荷平均误差只付外壁磁化平方除普通盒均值 |
+| B138 | [同一位置的球面条件](traceaxis/slope.md)、B133 | [钉点后第一刀](harmonic/gate.md)给任意有限分量真到达时的全部同号插入，以及任意候选集的加权三次矩 |
 
 ## 桥、圈和磁链
 
@@ -407,6 +411,10 @@
 | C220 | B132、[截断一访](fock/clamp.md) | [较早的入盒历史](fock/ancestor.md)保留单根弱端对内窗的普通磁读数，四分量还控制一访下偏差。须有足够大的完整倍率和两次筛选间有界的质量损失 |
 | C221 | C165、[正交配对亏损](forecast/pump.md) | [补偿后的两枚振荡腿](forecast/frequency.md)给四阶型的频率衰减，有部分不对称的补偿 |
 | C222 | C205、B118、[带编号分格](nullcone/wide.md)、[终点判别](arrival/order.md) | [可积纪录上的末图矩](frame/inside.md)与[弱桥全阶无序时间](frame/propagate.md)给三四分量避锥的平方根上界，容许任意小的幂损失。仍要有效尺度、未动半空间和 $\rho_0<3/2$ |
+| C223 | C222、[任意颜色的磁链](duplicate/mixed.md) | [实源最高项](overlap/leading.md)及[矩阵乘积](overlap/projection.md)推广至全色无迹阵。[分段占时](overlap/channel.md)恢复至多 $2N-1$ 枚的指定次序和至多 $N-1$ 刀的逐段占时律，假设仍同 C222 |
+| C224 | B137、C205 | [完整盒](fock/solid.md)与[普通二点校准](fock/minimum.md)在三四分量完整 $R$ 盒内给 $s$ 尺度的确定性弱端一访、二访及终点附近正时间，要求外壁磁化平方为 $o(g_s)$ |
+| C225 | B135、[分离磁点](forecast/spaced.md)、[中心化](harmonic/strong.md) | [增大的实场段](forecast/deep.md)在可积纪录上让中心化全磁矩的平方和逼近达到最近根且 $t^2D\le D^\epsilon$ 的范围 |
+| C226 | C225、B135、[分离位置](harmonic/chart.md) | [盘内增长阶数](forecast/rise.md)把整轴盘系数的有效次数提高到小幂，适用于内区的分离真点 |
 
 ## 极点尺度与双层压力
 
