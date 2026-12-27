@@ -18,6 +18,7 @@
 * [真桥小盒二访](frame/saturation.md)在 W 下只需内盒尺度 $t$、外距 $R$ 与端距 $s$ 满足 $3/2<\rho<2$ 的宽纪录。指定桥在盒中占时与 $t^3b_t$ 可比的概率为 $\asymp b_R^2/(b_s b_t)$，合点根取 $b_s=1$。二访过小迫使放大后的二荷核整张饱和，而[单轴 Walsh](fock/walsh.md)对所有固定有限分量排除了这一点。这个下界尚未转给带首达筛选的续桥。四分量另有[两平面真实二次势](blocktilt/product.md)下的[磁极点前延拓](forecast/branch.md)，见[依赖入口](frame/README.md)。
 * [多层虚角报告](frame/fan.md)和[分离二荷的 Wick 公式](frame/rigid.md)在 W、所有固定有限分量和 $3/2<\rho<2$ 的宽纪录上给 $K=G^2$、$\alpha=1/\sqrt2$。在一张真面后的任意正距分离词也有二阶条件公式。依赖 C137 至 C142。未控制接触项，也不推出格点 $b_R/g_R$ 有正下界。
 * 在此基础上，[四分量真实配分](frame/determinant.md)扣二次项后在同向磁极点的发散阶精确为一，[变平面](frame/orbit.md)也可用到同向阈值之前。全分量另得[单轴 Walsh 的偶词反射矩](frame/word.md)和[远双腿的内盒极限](blocktilt/horizon.md)，见 C143 至 C148。
+* 宽纪录间 $d_R=b_R/g_R$ 有[共同极限](blocktilt/floor.md)。[所有球谐](blocktilt/sphere.md)都可写出分离的 Wick 式，但系数可能为零。另一种归一是用磁四点亏损本身除四阶累积量。[实场定向](frame/orient.md)和[行质量排序](frame/rowmass.md)消去有号报告中的迹修正。[归一四点差](forecast/four.md)于是有三份磁势乘一次积分的上界，见 C158 至 C165。
 * [真首达当前图](fock/spike.md)在未动开侧的二点偏差至多沿活动端的一行作秩一修正，收敛按格点平方和，见 D129。三四分量上该修正为零。可积纪录的另一条路是 A30 至 A31 的[零场棋盘矩](frame/board.md)，需要很多盒的[高频估计](frame/high.md)。
 * [跨面条件律](matched/sector.md)在 W 和宽纪录下允许任意有限张真面。若磁谱有至少两种质量，[时间消元](matched/hidden.md)产生与所有格点一次型严格正交的变量，磁单位下任意固定精度的整盒观测不能预测它。[相邻壳的平均](matched/box.md)在大而固定比例的有限盒中近似实现，梯度平方和只需 $O(R^{-2})$。还缺相应的方差上界。
 * 若 $p=9/8$，则三、四分量所有尺度都要有[一至三荷等幂](fock/row.md)，初始角二点在[零场桥真迹上的算子范数](fock/five.md)也要达到上界的幂。全分量的磁盒和指数都要在[窄区间](fock/collision.md) $(153/140,183/160)$ 内，进一步约束可尝试[带标记的平行臂比较](onset/harmonic.md)。这一饱和情形仍待排除。
