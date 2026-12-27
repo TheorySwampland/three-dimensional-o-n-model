@@ -32,12 +32,13 @@ $$
        dp=\chi\alpha\gamma\,dQ,\qquad
                  1\le\chi\le C,\quad0<\alpha,\gamma\le C.
 $$
-这里 $\alpha,\gamma$ 可选内部旋转不变的版本。取 $Q$ 下两比值的任一联合极限 $\alpha_*,\gamma_*$。$r=\lfloor n/K\rfloor+1$ 时 [固定倍率的尺度变换](../column/choice.md)给 $Y_r\to P$，因 $P$ 不动。$S$ 在 $Q_{\lfloor Dr\rfloor}$ 外，故 $\lim_{\epsilon\downarrow0}\limsup q(\alpha\le\epsilon)=0$，用 (2) 及 $p(\alpha\le\epsilon)\le\epsilon$ 即可。外盒 (1) 同样给 $\lim_{\epsilon\downarrow0}\limsup\pi(\gamma\le\epsilon)=0$。因而
+这里 $\alpha,\gamma$ 可选内部旋转不变的版本。取 $Q$ 下两比值的任一联合极限 $\alpha_*,\gamma_*$。$r=\lfloor n/K\rfloor+1$ 时 [固定倍率的尺度变换](../column/choice.md)给 $Y_r\to P$，因 $P$ 不动。$S$ 在 $Q_{\lfloor Dr\rfloor}$ 外，故 $\lim_{\epsilon\downarrow0}\limsup q(\alpha\le\epsilon)=0$，用[单列内洞 (2)](outer.md#结论)及 $p(\alpha\le\epsilon)\le\epsilon$ 即可。外盒 (1) 同样给 $\lim_{\epsilon\downarrow0}\limsup\pi(\gamma\le\epsilon)=0$。因而
 $$
                    \{\alpha_*=0\}=\{\gamma_*=0\}\quad Q_*
                       \text{ 几乎处处}.
 $$
 例如 $Q(\alpha\le\epsilon,\gamma>\delta)\le q(\alpha\le\epsilon)/\delta$，再取连续阈值。且 $E_{Q_*}[\alpha_*\gamma_*]\ge1/C$。若共同零集有正质量，在原列取充分慢地趋于零的共同连续阈值，两份下水平事件即给 (*)。故极限乘积几乎处处正。对 $\{\alpha\gamma>\epsilon\}$ 用 $p$ 控制 $Q$，再送 $\epsilon$ 趋零，得 (1)。
+
 ## 单步截尾
 
 固定整数 $B\ge 16 K$。对任意 $\epsilon>0$，有 $P$ 的一个邻域、有限 $M$ 和格长门槛 $r_0$，使对 $r\ge r_0$，$n=Br$，$Y_n$ 在该邻域，有以下估计。$G\ge0$ 只读 $Q_r$，且 $E^{\rm free}_{Q_{4r}} G\le1$。取
@@ -58,6 +59,7 @@ $$
                    \quad(E\in\sigma(s_V)).
 $$
 同样 $E_p W\le C$。若 (2) 失败可取趋于 $P$ 的反例列及 $M\to\infty$。则 $p(W>M)\to0$，由 (1) 得 $Q(W>M)\to0$，矛盾。这里是标准的序列取邻域，允许把磁场律空间固定为一份可数测试度量。
+
 ## 任意空间幂
 
 给 $a>0$，取 $\epsilon=B^{-a}$，选 (2) 的邻域、门槛。设 $r\ge r_0$，$L\ge r$，在 $s_j=B^j r\le L,\ j\ge1$ 各处均有 $Y_{s_j}$ 在邻域内。令 $p'$ 为全格自由态或包含 $Q_{4L}$ 的任意完整内盒自由图。对任意非负 $Q_r$ 内读数 $G$ 及 $Q_L$ 外的 $0\le H\le1$，
@@ -82,6 +84,7 @@ $$
                    \epsilon^t E_{p'}[G_t H].
 $$
 末项中的 $E_{p'}G_t\le C$，只需在 $Q_{4s_t}$ 一次正向切盒。$\epsilon^t\le B^a(r/L)^a$，包括 $t=0$，这给 (3)。这里大截断 $M$ 的费用是一次的，未按起止半径的比反复乘入。
+
 ## 用在实际报告链
 
 用[逐层乘积](../sampling/visit.md#结论)及[延长所计层数](../sampling/predict.md#乘积中保留每个半径所覆盖的层数)的记号。在 (*) 的排除条件下，取任意固定 $s_*>0$，收小实际访问邻域并把起始格长门槛及 $N$ 增大，就有

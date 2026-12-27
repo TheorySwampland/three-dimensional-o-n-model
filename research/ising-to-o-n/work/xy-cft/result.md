@@ -1659,3 +1659,15 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X841 | [多个同向正场盒](hitting/pin.md)有不动场的硬钉极限，[公共远场中的小盒差](hitting/ambient.md)保留连通矩系数 | X814、X614、[硬壁](screening/wall.md) | 先定互离几何，按本地单位使场强趋于无穷 |
 | X842 | **[无标定静态正场的相邻比值判据](hitting/odometer.md)**，W 等价于任意两晚期长段内能各找到一段相近的短段 | X841、X825、X814、X710 | 若失败，有连续统多个两两不交的极小集。还须证明实际重现 |
 | X843 | [缩盘上的相位转移](oddgain/swap.md)用两份只在小盘内不同的记录给测量局部相位的误差下界 | X782、X751、X812 | 若有额外物理荷，所给下界限制有噪磁报告的逼近速度 |
+
+## 双切环的定向、正交镜面和临界振幅
+
+| 编号 | 结论 | 上游 | 外加条件和未决项 |
+|---|---|---|---|
+| X844 | [薄缝的正幂比较](mask/slit.md)及[真样本选缝](mask/scan.md)给宽 $h$ 删缝的奇异质量上盖 $O(h^{4\gamma-1})$，$\gamma>1/2$ | X775、X757、[同图多臂](density/forest.md) | 该幂对给定位置严格超一次。随样本扫动时少一幂，仍未排除固定宽度的奇异项 |
+| X845 | [两组相反号的合并](density/opposite.md)、[有限锚](density/anchor.md)和[近壁方向](pulserow/tower.md) | X775、[固定振幅](density/ratio.md) | 在一色两向均不通处，另一色远端强迫的两部分同时可用。未共同分配其余点 |
+| X846 | [强联系的闭等价](twoleg/link.md)和[实际开簇接触](pulserow/carrier.md)给[奇数号响应比的零长度像](pulserow/ratio.md) | X845、X719、[未接线端](density/bare.md) | 双臂集上每个非单点类都在一枚实际宏观簇上。尚缺零响应集附近的分配 |
+| X847 | [只计过远端的回路](armmotion/cycle.md)，[逐根抽取](armmotion/tag.md)及[保留另一色](armmotion/mixed.md)给[随机稀疏组](armmotion/packing.md)。[增振幅重采](armmotion/update.md)让对色接线脱离一 | X845、[同时退火](clock/double.md)、[开迹](risk/jointarms.md) | 联合估计须组间足够分离且局部覆盖幂低于 $2\gamma$。重采只在全正参考下直接保序 |
+| X848 | [有隙删键的物理制备](twoleg/outside.md)在空间镜正时无需反向矩。[两个正交镜面](twoleg/corner.md)允许半侧与另一段镜面合读 | X781、X693、X757、[楔反射](cofinal/mirror.md) | 两个方向仍需余量，未到一般两整层 |
+| X849 | [临界振幅的长方体饱和](pulse/shape.md)及[反向壁读数](pairball/reverse.md) | X800、X827、X799 | 固定长方体形状。尚缺有正质量的同档事件 |
+| X850 | [缺量的热过度性](pairball/excess.md)及[同一档的时间区间](fixed/interval.md)给升到截幅等式所需的条件 | X849、X827 | 还需排除不伴随小盒标记的退出等情形 |

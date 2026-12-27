@@ -44,5 +44,9 @@
 | [A38 真实增读链](chain.md) | A37、[分档补读](../interior/ladder.md)、[整盒峰](../interior/history.md)、[混合根差](../comparison/step.md) | 各个对数尺度整盒的低阶归一差在无固定窗信号时消失。若高阶峰仅在大盒上取得，归一差必集中于稀有事件 |
 | [A39 单列内洞](outer.md) | [不动场应力](../oddgain/fixed.md)、[匹配分隔](../relative/matched.md)、[外球界](../stress/cap.md)、[整面以外的平方预测](../stress/outside.md) | 任一共形不动场列上，内盒任意删边后远处全角事件概率的上极限至多为真空概率上极限的平方根乘常数。尚未同时切外盒 |
 | [A40 双切传播](annulus.md) | A39、[外盒反向](../entropy/iterate.md)、[共同事件](../stress/common.md)、[实际乘积](../sampling/visit.md) | 若能排除两张壳共同读出的不变非平凡事件，则双切环在该场列上相对真空一致绝对连续。实际访问上可取任意空间幂及任意固定的预测权矩 |
+| [A41 多根回路](cycle.md) | [独立端记录](../stress/label.md)、[固定振幅亏损](../clock/neutral.md)、[真实开迹](../risk/jointarms.md) | 对多个互离的同号组，只需对经过远端的简单回路求和。曲率矩阵足够小时有距离平方和界 |
+| [A42 根标签](tag.md) | [奇流上界](../density/crossing.md)、[真实开迹](../risk/jointarms.md) | 逐振幅只列实际经过的根，未选组从每项全部撤去。按访问比例的对数平均插标签，不受根度数影响 |
+| [A43 指定回路的另一色](mixed.md) | A41–42、[单色切口](../clock/double.md)、[去端交比](../density/bare.md)、[环带树](../density/forest.md) | 一圈标签配对与各内根另一色交比同时过阈值时，保留回路和最小树的两份空间幂 |
+| [A44 随机稀疏组](packing.md) | A42–43、[有限远端](../density/anchor.md) | 各尺度任意选取、允许看过样本，另一色坏格中有充分大互距及 Assouad 计数的一批可同时在本色各自同号，真实损失按严格幂下降。尚缺整套覆盖 |
 
 [各向条带率](../comparison/tilted.md)和[盘上的两根直臂](../cofinal/conditional.md#两根直臂直到相切点)给出的同列比较已足够使用 A28。由[平静列和轨道的两头](../screening/gap.md#平静列和轨道的两头)，每个平静极限及任一聚点的伸缩轨道两端的聚点均满足 A28 的取等条件。与[物理射线](../surplus/ray.md)合用，可走[轴应力迹](../pairsector/flat.md)得到整个平静集上的共形性，另可由 A29–32 读出真实局部速度。
