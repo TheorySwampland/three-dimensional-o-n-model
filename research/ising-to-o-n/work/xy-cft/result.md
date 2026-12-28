@@ -2499,3 +2499,7 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1323 | **[W 失败则能在一份小字母事件的预测上看见三次非磁正底，所需高度降至近负 $\rho$ 次](activation/height.md)** | X1317、X1322、X1313、X1298 | 高度下界近负 $\rho/2$ 次。字母事件在实际端的概率介于近 $2\rho$ 和近 $\rho$ 次之间 |
 | X1324 | [以共同报告同时筛去两端的非磁低带](extended/sieve.md)给**[完整内外任意事件的乘积上盖，余项有近 $\rho$ 次乘半径比的三次](extended/gasket.md)**。另有[给定正底激活时的反向高度](extended/gasket.md#由固定高度激活时的对偶上盖) | X1298、[轨道的转移](extended/orbit.md)、[平移体积](equator/disperse.md) | 允许任意非磁物理荷。三次空间幂与体积计数抵消 |
 | X1325 | **[多层不同宽度的全部稀有盒同时计数](sixshell/census.md)**，跨度次于对数时全部层共计次于对数 | [反向对数矩](entropy/iterate.md)、[单镜到壁](screen/crossbox.md)、[多盒同时切开](smoothing/sum.md) | 只在原格用。相互嵌套的检验可共用私有数，互离者需有条件独立 |
+| X1326 | [多层同一名单的检验只须单孔自由域的反向小量](sixshell/cavity.md)及[对数半宽的分块试验](sixshell/blockorder.md) | X1312–1313、X1325、[地方下界](sixshell/trial.md)、[共同来源](analytic/trialsource.md) | 仍缺带内孔的反向阈值，无内孔方向已有 |
+| X1327 | [一条半无限板上的真角能辨别整墙和任意固定截长](closure/ray.md) | X1320、[分段压强比](pulserow/double.md)、[有限横框谱隙](twoleg/junction.md) | 检验沿一条横轴的宽度可随格距增长 |
+| X1328 | **[正向真空坐标在给定最高矩上盖时直接小于近半阶](activation/forward.md)**。选取乘子使受控高度的实际输入有任意高幂单步衰减，余下全程用同一归一化行 | X1298、[轨道正乘子](extended/orbit.md)、[一维主项](extended/ray.md)、[正斜率](extended/slope.md) | 允许按所需幂精度选择固定乘子，未在此处给出反向上盖 |
+| X1329 | **[若 W 失败，每个聚点都有同一批窗口使漂移为距离主化阶的小量、完整物理速度小于近半阶](activation/velocity.md)** | X1312、X1328、[真实矩阵](extended/matrix.md)、[实际字母步](extended/letter.md)、[全纯真空坐标](extended/scalar.md) | 最高矩 $\rho\ge2$ 在主化重数 $N$ 与 $N+1$ 之间，速度余量允许任意预定小损失 |
