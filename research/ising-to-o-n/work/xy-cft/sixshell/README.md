@@ -96,3 +96,6 @@
 | Z88 | **[加固定正底的反演对称磁环在正输入上，减归一长行后可取任意高幂 (3)](apex.md#正向一次)**。用辅助环带的正测量判别长行的极限零点 | [单轨道正步](../extended/orbit.md)、[真实长行](../extended/ray.md)、[球上正锥](../pairball/shell.md)、[正向半阶](../activation/forward.md)。辅助环仅检验极限 |
 | Z89 | **[特殊共形流移动后的倒序正乘积，按标准分母归一后至多正向坐标加严格高于半阶的余项 (1)](returning.md#移动后的几何)** | Z88、[固定中心倒影几何](../extended/turn.md)、[完整外部预测](../aperture/kernel.md)。只在最初十分之一长度付上确界，用有限高矩和正向行一阶同付位置误差 |
 | Z90 | **[在同一时刻有 $\lvert r^-_O(t)\rvert\le C\lvert r^+_O(t)\rvert+C d^{\gamma+x/4}$ (1)](reflect.md#结论)**。非磁三次正底，保留同一反演对称试验及完整长段分母 | Z88–89、[慢速窗](../activation/slow.md)、[长图系数](../extended/scalar.md)、[转置正步](../extended/clasp.md)、[特殊共形流](../extended/turn.md)。故 $N r_O^-\gtrsim1$ 时同样有 $N r_O^+\gtrsim1$ |
+| Z91 | **[所有固定倍率共用两向真壁高度 $U=1/\lvert f\rvert$，各有幂次双尾 (1)–(2)](unit.md#结论)**。本阶系数为零的非磁三次正底在两向都超过任意固定倍 $U$ | Z86–87、Z90、[活动的真空上盖](../gas/source.md)、[中位数下界](../closure/floor.md)、[两壁混合](../pairball/mix.md)。先取实际极限再对固定倍率作上确界 |
+| Z92 | **[同一高度的两向壁估计、真实整面强截断和局部制备的全部最优范数 (1)–(5)](planeunit.md#同一高度的双向估计)** | Z91、[严格外部传递](../pairball/faithful.md)、[实际热板](../extended/sandwich.md)、[保范数提纯](../extended/cost.md)。不把截后的一阶当成原列的一阶 |
+| Z93 | **[任一固定倍率的近满盒平均都集中在 $T_\chi=1/(8a c_\chi)$ (1)–(2)](fullwall.md#结论)**。不另要求向外大盒的最终极限 | Z86–87、Z91、[同层低权试验](../closure/width.md)、[两位置估计和外路径](../closure/calibrate.md)。不引用该文的近满盒前提 |

@@ -92,3 +92,17 @@ Ising 的 [plane_endpoint](https://github.com/TheoryLandscape/three-dimensional-
 余下的坏情形在每个聚点都须给出[真实高比检验](../activation/pair.md)。它在驻定端极稀有，在实际端通过单点和一枚外部事件保持临界的空间三次幂。单点归一以后[确实给出三次非磁正底](../activation/profile.md)。反例窗口的速度及同心环带的移动又给[两向任意空间幂](../extended/egress.md)，额外费用在对数指数上恰是 $\rho/2$。由[实际高度指数](../activation/threshold.md)这样的轨道在后续时间共生于一份子群，其所有非平凡荷的底能都至少为三。由[两孔检验](../sixshell/offdiag.md)反例还要使两孔条件积的整块密度准确损失 $\rho$ 次。
 
 在这里，Ising 证明中由带边界条件的报告给统一解析控制的步骤还缺一个 XY 输入。一种充分的补充是[单孔反向概率](../sixshell/cavity.md)，只查高比事件的低分辨率报告即可。[辅助小报告](../closure/screening.md)在整图及两种单切图上都能取得所需概率。两处同时切开时，允许由额外物理荷在两端之间传播，须对这部分再作估计。
+
+## 在真实轨道上恢复正底的整面归一
+
+这里改用 Ising 证明中另一项分工。相对配对需要把所有真实位移搬到同一张保正的物理图上。磁图已有解析漂移，三次正底与磁图的距离则要从实际步本身读出。[代数峰](../activation/envelope.md)令整段的[完整速度严格小于半阶](../activation/slow.md)，于是可以使用增长对数长度的[特殊共形比较](../sixshell/reflect.md)。在每个预先给定的幂精度下，[实际律的局部换权](../gas/return.md)把磁参照读成真实测量的一份乘积。在这层报告上，若 $f$ 是[单枚活动的非磁三次系数](../sixshell/cubic.md)，则
+$$
+      a=|f|=d^{\rho/2+o(1)},\qquad f/a\to\sum_\chi c_\chi v_\chi ,
+           \qquad c_\chi\ge0,\quad\sum c_\chi^2=1 .
+$$
+按[逐轨道比较](../gas/source.md)和[两向振幅比值](../closure/ratio.md)，$c_\chi>0$ 识别出真实真空坐标与 $a$ 同阶的全部三次轨道。对每一条这样的荷，任意非负面向量 $u$ 及其原格二阶强代表 $u'$ 有
+$$
+               [u'\wedge C/(\kappa a c_\chi)]
+                             =u\wedge C W_\chi ,\qquad C>0 .
+$$
+这里 $\kappa$ 是单位球体积，$W_\chi$ 是将正底入射点在球内作均匀平均的角权。[等号证明](../gas/exact.md)先在真实格上用同一枚活动给两侧作测量，以[反向正列的外点公式](../closure/partner.md)补足单侧截幅的另一向。它把[单盒检验](../fixed/test.md)中可能的欠量消去。相同归一进入实际漂移及相对配对的阶数还要另算。特别不能因漂移对这批荷没有磁线性项，就在最高矩上将其删掉。

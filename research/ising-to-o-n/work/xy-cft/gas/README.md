@@ -12,3 +12,5 @@
 | Ga6 | [带权真壁预测按任意预定幂通过一份有限维驻定磁带分解](column.md) | Ga5、[高磁带](../analytic/highcut.md)、[实核](../analytic/magnetickernel.md)。像空间还可有非磁分量 |
 | Ga7 | [真实磁环带乘入局部权后，其真壁一阶按任意预定幂衰减](filter.md) | Ga5、[同律后验](../relative/matched.md)、[磁热步](../extended/wind.md)。环带按目标精度选，真角小壁可用同层的完整报告还原 |
 | Ga8 | **[正向真空坐标按单个活动的三次分量逐轨道比较 (1)–(3)](source.md)** | Ga7、[Z86–87](../sixshell/cubic.md)、[Z88](../sixshell/apex.md)、[C111 的双位置估计](../closure/calibrate.md)。精度按几何预选。反向上界另用 [Z90](../sixshell/reflect.md) |
+| Ga9 | [实际活动计数在真实平面的条件均值读出各条三次荷的截幅参数](plane.md) | [Z91–93](../sixshell/fullwall.md)、[单侧截幅](../pulse/lower.md)、[单盒检验](../fixed/test.md)。计数与截为一的计数均可使用 |
+| Ga10 | **[本阶出现的全部三次荷在真面取到保球权，条件截幅参数恒为一](exact.md)** | Ga9、[C112–113](../closure/partner.md)、[完整径向展开](../pairball/radial.md)、[热正性](../fixed/fusion.md)。不推断更高代价的荷亦然 |
