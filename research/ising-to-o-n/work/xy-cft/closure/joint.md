@@ -8,7 +8,7 @@
 $$
     \boxed{\quad
        \mathcal E_i=
-          \ell^{-2}U(x_i^\sharp)
+          \ell^{-1}U(x_i^\sharp)
              -\tfrac12\langle e_i,D_*(t_i)e_i\rangle
              -\tfrac{4\pi}{3}\mathcal C(e_i,e_i,e_i).
         \quad}                                                       \tag{1}
@@ -77,9 +77,9 @@ $$
 
 ## 计算原函数的差
 
-按[共同配对的零次值](../taylor/metric.md#全部有限弧上的同一配对)，磁配对为 $G(0)=\mathcal J^{-\mathsf T}\mathcal J^{-1}$。由原函数沿短线段的积分误差及 $D(Gf)(0)=0$，
+按[共同配对的零次值](../taylor/metric.md#全部有限弧上的同一配对)，磁配对为 $G(0)=\mathcal J^{-\mathsf T}\mathcal J^{-1}$。因 $f(x_i^\sharp)=\ell\mathcal J F_i$ 且 $\Delta x_i^\sharp=\ell\mathcal J V_{\rm m}+o(w_i)$，一步原始配对有两份 $\ell$。由原函数沿短线段的积分误差及 $D(Gf)(0)=0$，
 $$
-            \ell^{-2}\Delta U=\ell\,\langle F_i,V_{\rm m}\rangle+
+            \ell^{-1}\Delta U=\ell\,\langle F_i,V_{\rm m}\rangle+
                                    o\big(w_i(|F_i|+w_i)\big).
 $$
 写 $T_i=w_i+|e_i|^2+d^{\rho+c}$，将 $c$ 取小于 (5) 中的严格余量。由 (5) 有 $|P_{\rm x}D_*e_i|\le C T_i$，$\Delta e=\ell V_{\rm x}+o(T_i)$。$D_*=o(1)$，三次系数用基点固定张量。展开另两项得到

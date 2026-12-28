@@ -192,6 +192,18 @@
 | C184 | **[非磁原函数加一份速度配对后，增量精确到 $o(w^2)+O(w a^{2+\delta})$，只留下实际磁向二次力 (1)](energy.md#结论)** | C135、C141、C168、C179、C183、[实际壳](../extended/outer.md)、[Codazzi](../extended/codazzi.md) |
 | C185 | [足够小的球中，可在同高度下用与半径同阶的长度连到零集，门槛随各层距前沿至多损负幂](radial.md#结论) | [参数平凡化](https://arxiv.org/pdf/2110.05759#page=24) |
 | C186 | **[任意 $C^1$ 一形式与其外微分均由实解析高度控制时，弱原函数的误差严格高于高度一次 (1)–(7)](curl.md#结论)**。在整个零集附近统一，不损失到所选基点的距离 | C185、[法向收缩](../relative/finite.md#法向收缩)、[零层短路](../arrival/resolve.md) |
+| C187 | [整胞近一簇上的固定柱换基](basis.md)给势导数 $K_z$ 的全阶 Whitney 系数，精确消去普通差 | [E215](../extended/whitney.md)、[Ca2](../calibration/jet.md)、[整胞谱尾](../extended/tempered.md) |
+| C188 | [双步数提取](twopoint.md)用磁图给 $H_0,H_1$，在所有近邻有限驻定弧上与整胞作用相容且对称 | C187、[横向有限弧](../sixshell/fiber.md)、[基点互易](../weakform/reciprocity.md)、[局部字母](../leaf/report.md) |
+| C189 | [真实两点窗的配对](metric.md)给 $\mathcal G\,\widetilde F$ 的原函数，误差为解析漂移大小的严格超一次 | C186–188、[Ca7](../calibration/common.md)、[主化相除](../sixshell/divide.md) |
+| C190 | [两端实际采样](window.md)给 $\mathcal G(x)=L_t^\mathsf T L_t+O(d^\delta)$ 及势导数在三以下的正幂上盖 | C151–153、C187–189、[Ca3](../calibration/kernel.md)、[Ac15](../activation/row.md) |
+| C191 | [首磁接触展开](fold.md)给准确折回行 $A=D\mathcal M\,\mathcal V$ 与截断体积积分的比较，异荷输入有额外一份活动幂 | C125、C168、C175、[E 的接触级数](../extended/green.md)、[插入行](../extended/insertion.md) |
+| C192 | [全部磁方向一次校准](match.md)给 $\Lambda=A_{\rm m}^{-1}D\Phi=L_t+O(d^\delta)$，$\mathcal G=\Lambda^\mathsf T\Lambda+O(d^\delta)$，$\Lambda(x^\sharp)'=V_{\rm m}+O(a w)$ | C151–153、C190–191、[Ca3](../calibration/kernel.md)、[整格和](../extended/transit.md) |
+| C193 | [同层壳差](coupling.md)逼出 $P_{\rm m}D e=-P_{\rm m}\mathcal T(e,e)+D_{\rm m}Q_t(e,e)+O(a^{3-\epsilon})$，$Q_t'=O(w)$ | C177、C179–181、[实际三次点对](../extended/outer.md) |
+| C194 | [三次异轨道矩阵](orbit.md)等于实际 Codazzi 式作用在 $e$，到近二次精度，另有所有固定层的整步矩阵式 | C168、C193、[实际矩阵方程](../extended/codazzi.md) |
+| C195 | [相对两环积分](constant.md)把 C128–129 中的常数写成 $C(Z,h)(e,e)$，采样步不变，沿实际时间可微至绝对连续 | C126–131、C133–134、C183、C191 |
+| C196 | [零步和一步](second.md)给 $R_\ell(D_{\rm m})^{-1}\Lambda\widetilde F=V_{\rm m}-\mathcal T_{\rm m}(h,h)/2+D_{\rm m}Y_{\rm m}+O(a^{2+\delta})$，$Y_{\rm m}=O(a^2)$ | C184、C192–193、C195、[Ca6](../calibration/chart.md) |
+| C197 | [修正磁坐标](tilt.md)消去 $D_{\rm m}Y_{\rm m}$，一步的磁功只留 $-\mathcal T(V_{\rm m},h,h)/2$ | C153、C189–190、C192、C196 |
+| C198 | [实际联合原函数](relative.md)有 $\Delta\mathcal E_i^+=\ell\|V_i\|^2+o(w_i^2)+O(a^{2+\delta}w_i)+\mathrm{tail}_i$，两份修正坐标同时给出向量方程 | C141、C184、C197 |
 
 ## 尚待完成的连接
 
@@ -270,3 +282,7 @@
 * C181 的右边仍在固定复杂度。若在任意小的带权间距保留这一精度，可直接用于其余全纯表函数及中性方向的二阶整化。
 * C182 已足以在固定权间距下取得严格超一次。仍须检查联合原函数与实际一步的相对误差是否可由这份精度闭合。
 * C184、C186 将联合原函数的相对估计归于磁方向力的一次准确配对。原 Ca7 的解析替代误差并未相对于活动获得正幂。
+* C189 使用与实际窗同形的定标，还须在每个真实窗口比较 $L_t^\mathsf T L_t$，并给 C131 中的磁向力取得相同的幂余量。
+* C190 将实际方向的左、右归一归于磁点矩一次测量与分离积分的定量匹配。
+* C192 的一次配对不需要控制全部三次带的绝对偏离。余下关键是精确处理 C131 中的两份体积权、异荷块及未知磁初值。
+* C198 已取得磁、非磁一步的联合余量。若实际速度至多为 $a^{2+\delta}$ 量级，仍需用更强的几何、谱或实际作用信息。回查 C136、C140 时将旧磁原函数的前因子统一修为 $1/\ell$，因一份 $\ell$ 已在一步漂移内。

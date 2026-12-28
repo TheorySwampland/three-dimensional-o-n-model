@@ -20,7 +20,7 @@ $$
 [C133](regroup.md#仍能读正向测量) 的整份 $z_{3,t_j}$ 也可代替本页的 $z_j$。由 [C131 的初值上盖](beta.md#用零步确定图内高度)，磁图坐标至多 $C a^2$，非磁分量按 [C134 (1)](matching.md#结论) 只变严格高于二阶的小量。所以两列相差 $O(a^2)$，乘 $D_j=o(1)$ 即够。按 (1) 第二行，[共同原函数](joint.md#一步的两种结论) 还有
 $$
         \mathcal E_j=
-            \ell^{-2}U(x^\sharp_j)
+            \ell^{-1}U(x^\sharp_j)
                  -\tfrac{\pi}{3} a^3\mathcal C(v_*,v_*,v_*)+o(a^3).
                                                                     \tag{2}
 $$
