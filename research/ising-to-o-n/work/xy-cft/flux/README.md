@@ -22,3 +22,4 @@
 | Fl9 | **[正点外图每个端簇所碰的荷和为零，两色端簇所碰编号的交也有零荷和](family.md#结论)** | Fl7–8、[远点测量](../pairball/faithful.md)、[非中性点词](../extended/sectorlaw.md)。极小零和点词的每个色号都由同一外簇接到所有点 |
 | Fl10 | **[每枚实际贯穿簇在两段分别有固定下界的磁化质量](mass.md#结论)**。缺任一枚都会改动开面上的磁荷判别 | Fl4、Fl7–8、[全网开面辨认](../extended/openmesh.md)、[正点真壁](../pairball/wall.md) |
 | Fl11 | **[非磁底能至少为磁四荷与六臂幂之小者](fourth.md)**，若至少一份磁聚点 $L_4>3$ 则 W | Fl10、[真实配对](../risk/jointarms.md)、[磁荷严格凸性](../surface/curvature.md)、[无三次正底的选择](../arrival/select.md)。未证明该磁谱不等式 |
+| Fl12 | **[中带任意删弱下，任一单荷质量与两端磁四荷矩之和至少为 $c t^{d_\chi}$](weaken.md#结论)** | Fl7、Fl10–11、[单轴比较](../risk/uncolored.md)、[删边比较](../../ising-ii/annulus/twist.md)。在两端保留完整格盒，不要求中带磁场有极限 |
