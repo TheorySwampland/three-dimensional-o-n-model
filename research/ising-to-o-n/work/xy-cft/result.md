@@ -1,14 +1,16 @@
 # 三维自由 XY 的结果与依赖
 
+**[X1462 的候选证明](uniqueness.md)给出临界自由磁场唯一性 W，待独立复核。** [同一热律的两幂矛盾](infrared/magnetic.md)给严格正缩放质量，[有限剂量中带](temperature/window.md)排除三次额外正底，于是可用 [X1304](arrival/select.md)。[主线依赖图](uniqueness.md#依赖次序)另列这三条线的先后。下面各编号保留形成时的局部条件和缺口。
+
 **平面比较的适用范围。** X26 的固定矩形上盖完整条带率的原证撤回。X484 已由[带保护的四项切分](guard/strip.md)恢复该方向，X485 得到一致的方环上盖。X500 识别轴向两率，X502 由[切开斜矩形](comparison/tilted.md)识别任意方向的两率。X560、X592–594 已补 X245 运动表的输入。X243 的[异侧薄带](selection/same.md)式 (7) 也有链式方向问题。X372–373 已用[阶梯转矩](selection/torque.md)独立恢复 X244、X278–279 的消角和有号比较，并给角档求和。X473 又以[异侧长斜翼](selection/band.md)恢复 X243 所需的异侧平均小量。X284、X304 的更快下降及 X318 的正幂仍暂停。X305 所用加权费用未证，X427 已绕过这项。下表保留相关原尝试及条件，采用新证明时按 X372–373 的速率和上游。
 
-固定零场最近邻铁磁模型在磁化率端点 $\beta_\chi$ 的全格自由态。不识别 $\beta_\chi$ 与磁化阈值。除注明的已有定理外，以下均为研究推导，待复核。**X1081 已得[全部磁聚点非高斯共形且角势相同](equator/global.md)，原格速度平方可积。全格距唯一性仍缺对同一势值不动场族的选择，[X1140](renewal/rank.md) 和[镜像归纳](extended/simple.md)已排除磁三次秩一且无非磁三次正底的聚点发生穿越。其余可达秩判据见 [X1060](witness/choice.md) 及 [X1077](occupation/active.md)。[X1093 的单点条件](packing/depart.md)另从完整三次层的三四点张量给出 W。X575–577、X599–601 已有逐聚点应力、同区从属与单应力分布 Ward 式。**
+固定零场最近邻铁磁模型在磁化率端点 $\beta_\chi$ 的全格自由态。不识别 $\beta_\chi$ 与磁化阈值。除注明的已有定理外，以下均为研究推导，待复核。**X1081 已得[全部磁聚点非高斯共形且角势相同](equator/global.md)，原格速度平方可积。较早的选择判据中，[X1140](renewal/rank.md) 和[镜像归纳](extended/simple.md)已排除磁三次秩一且无非磁三次正底的聚点发生穿越。其余可达秩判据见 [X1060](witness/choice.md) 及 [X1077](occupation/active.md)。[X1093 的单点条件](packing/depart.md)另从完整三次层的三四点张量给出 W。X575–577、X599–601 已有逐聚点应力、同区从属与单应力分布 Ward 式。**
 
 **选择进展。** [X1304](arrival/select.md) 将缺口缩至每一聚点都有非磁物理荷底能恰好为三。任一聚点不具此退化时，由[真实一步的相对漂移](arrival/path.md)和[解析相对配对](transport/force.md)给 W，对称磁三次重数任意。此前 [X1159](transport/order.md) 和 [X1160](transport/patch.md) 给解析控制与二重磁中心的单点检验。[X1168–1174](transport/restrict.md) 使小连通聚点集落在光滑驻定解析图上。[X1194–1195](transport/force.md) 给形式漂移的解析替代。无非磁三次正底时，[X1207](analytic/measured.md) 在两次真实访问之间保持正配对，[X1210](analytic/whitney.md) 给任意有限阶的换基。
 
 [X1317](activation/visible.md) 进一步把单点条件放宽到每条三次非磁正底轨道自身能生成更低的非磁荷。反复穿出要求在真实访问中由高壁值读到三次正底，并且存在[至多两处集中的高比样本](analytic/twotrace.md)。[X1312](sixshell/summation.md) 给任意物理荷下只改进一个最高矩的充分条件。
 
-[X1391](flux/torsion.md) 排除了无穷阶物理荷。若 W 失败，反例峰上三次正底所生成的群必为有限群，阶数及其中全部底能在各聚点上一致有界。准确定标后的[实际磁漂移](closure/beta.md)与[非磁壳速度](closure/speed.md)均已读到二阶，尚须解决有限阶荷下的位移累积。
+[X1391](flux/torsion.md) 排除了无穷阶物理荷。若 W 失败，反例峰上三次正底所生成的群必为有限群，阶数及其中全部底能在各聚点上一致有界。准确定标后的[实际磁漂移](closure/beta.md)与[非磁壳速度](closure/speed.md)均已读到二阶，该路线自身没有控制有限阶荷下的累积位移。X1462 排除了相应正底。
 
 [全列选择的粗图](rigidity/README.md)记录已迁移的分工。[X1219–1220](rigidity/dissipation.md) 合用弱原函数和角势平方尾，只在速度低于到真实聚点集距离的预定幂时需要新的端点控制。这里要求没有非磁三次正底。
 
@@ -2637,3 +2639,4 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1459 | [变温行列中的真面、磁恢复与迹](reheat/field.md)给**[同一变温极限场伸缩轨道两端的聚点全部共形不动](reheat/orbit.md)** | X1457–1458、X484–485、X500、X502、[有限总增量](secant/flow.md)、[真实运动表](armmotion/end.md)、[轴迹取等](pairsector/flat.md) | 原极限按 $N m\to0$ 选列，先送格距再送倍率。原极限本身可以不共形 |
 | X1460 | [二次放大的磁紧性](infrared/scale.md)、[首磁单态](infrared/pair.md)、[移动谱隙](infrared/band.md)和[单镜及隐藏荷](infrared/wall.md)给**[同一固定内偶极在所有大二进倍率下的下盖](infrared/line.md)** | X1459、[整数交叉](../../../particle-vortex-duality/work/crossover/crossing.md)、[单镜传递](screen/crossbox.md)、[厚插入](pairball/radial.md) | 假设无质量。另有[临界额外荷与红外磁四荷比较](infrared/fourth.md)，不参与主证明 |
 | X1461 | **[每一份临界聚点的实际缩放质量 $M_Q>0$](infrared/magnetic.md)**。用真壁的一阶预测和有界磁分箱重作 X1460 的低态及迭代，再用[同一协方差的两幂矛盾](infrared/conflict.md) | X1452、X1456、X1457、X1459、X1460 的磁部及递推、[两色改接](screen/pairflag.md)、[双切](charge/fourth.md) | 假如无质量，内磁协方差同时有 $-11/4-\epsilon$ 下幂与 $-3+\epsilon$ 上幂。无须唯一红外聚点 |
+| X1462 | **[三维临界自由 XY 磁场在固定方差单位下的全格距唯一性 W](uniqueness.md)**，全部互离磁核共形，非零竞争极限仅差正常数。每个额外物理荷都满足 $d_\chi\ge6\gamma>3$ | X1081、X1304、X1451、X1454、X1461、[磁归一化](normalization.md) | 研究推导，待独立复核。只取最近邻、零场、磁化率端点和自由态。不依赖精确谱底识别、$L_4\ge3$ 或红外聚点唯一 |
