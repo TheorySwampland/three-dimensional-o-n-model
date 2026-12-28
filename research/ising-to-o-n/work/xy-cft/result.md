@@ -2497,3 +2497,5 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1321 | [全体保球运动及样本的共同入口测试](leaf/common.md)，以驻定平均取一份热调和函数 | [低带相消](fixed/power.md)、[物理热迹](copy/purity.md)、[单位加倍](fixed/station.md) | 真壁端值为零的分支。未排除正底矩无穷的非零函数 |
 | X1322 | **[只有近处的一项要高于三的衰减，额外幂误差几乎不损失地传到最高矩](activation/cap.md)** | X1316、[两端余项相乘](equator/remainder.md)、[三以下传递](trial/rate.md) | 高幂项只作用于一份细层检验，另一个因子取较远的旧壁 |
 | X1323 | **[W 失败则能在一份小字母事件的预测上看见三次非磁正底，所需高度降至近负 $\rho$ 次](activation/height.md)** | X1317、X1322、X1313、X1298 | 高度下界近负 $\rho/2$ 次。字母事件在实际端的概率介于近 $2\rho$ 和近 $\rho$ 次之间 |
+| X1324 | [以共同报告同时筛去两端的非磁低带](extended/sieve.md)给**[完整内外任意事件的乘积上盖，余项有近 $\rho$ 次乘半径比的三次](extended/gasket.md)**。另有[给定正底激活时的反向高度](extended/gasket.md#由固定高度激活时的对偶上盖) | X1298、[轨道的转移](extended/orbit.md)、[平移体积](equator/disperse.md) | 允许任意非磁物理荷。三次空间幂与体积计数抵消 |
+| X1325 | **[多层不同宽度的全部稀有盒同时计数](sixshell/census.md)**，跨度次于对数时全部层共计次于对数 | [反向对数矩](entropy/iterate.md)、[单镜到壁](screen/crossbox.md)、[多盒同时切开](smoothing/sum.md) | 只在原格用。相互嵌套的检验可共用私有数，互离者需有条件独立 |

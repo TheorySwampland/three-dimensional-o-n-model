@@ -82,3 +82,4 @@
 | Z74 | **[只须实际端在两层同时超过阈值的最高矩质量 (3)–(7)](excess.md#只留下一个方向)**。扣去 $N$ 阶中心后，二阶余项的一次严格幂改进 (9) 足够 | [实际高阶图](../extended/model.md)、[双重阈值](../analytic/negativepeak.md)、[整批补读](../extended/fraction.md)。原二阶若仍含 $|y|$，直接数值插值只到 $2+\delta$ |
 | Z75 | **[一个固定最高矩的尾改进蕴含 W (1)–(5)](summation.md#充分的单一输入)**。实零层任意维，允许完整物理有三次非磁正底，不另要求柱速度下界 | Z67、Z73–74、[解析原函数](../arrival/select.md#解析配对给长度)。只须在主化最大总重数 $N$ 以上指定一个 $\rho\le N+1$，最高矩的稀有尾仍待改进 |
 | Z76 | **[沿真实祖先的空白区选多层相离检验，将高似然阈值放大到任意固定倍数 (1)–(5)](amplify.md#结论)**。共同盒半宽可以是任意小的固定负幂 | [细层高似然盒](../analytic/localpeak.md)、[严格内支与祖先计数](../extended/ridge.md)、[平移体积](../equator/disperse.md)、[真实三盒](../analytic/remote.md)、[正驻定内外分离](../leaf/separate.md)。还未使真实高比质量本身减少 |
+| Z77 | **[同时统计不同层各位置的稀有盒 (1)、(6)](census.md#结论)**。全表对数跨度为 $\omega L$ 时，除任意指定指数小的例外外，全部层共计 $O(\omega L)$ 枚命中，单层 $O(L^{1-\alpha})$ | [反向自由盒](../entropy/iterate.md)、[任意幂整壁传递](../screen/crossbox.md)、[同时切盒](../smoothing/sum.md)。原格实际联合律，允许嵌套和共同私有处理 |
