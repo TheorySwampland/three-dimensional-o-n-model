@@ -2567,3 +2567,5 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1389 | [逐面分配棱校正](sixshell/cellular.md)及[周期的整格室荷](sixshell/gridphase.md)，[两层网的守恒式](sixshell/crossgrid.md)可在[同一不动场的多层上共用](sixshell/unifgrid.md) | X1382、X1383 | 每层读数在前后两次换网时不改，跨层偏差是逐面稀有事件的带向和 |
 | X1390 | [同层连通簇的指数尾](sixshell/chainbound.md)和[实同态下的重边簇重解](sixshell/balance.md) | X1389、[反向自由盒](entropy/iterate.md) | 在远离固定中性正底点词的整张边界截断到对数宽，不预设实同态有矩 |
 | X1391 | [轴向局部量的严格面积增益](flux/axial.md)及[整盒求和](flux/period.md)给**[每个聚点的每枚物理荷均为有限阶](flux/torsion.md)**，固定能带所生有限群有共同大小及底能上界 | X1390、X628、X722、[真格对称](extended/alphabet.md)、[跨场商群](fixed/quotient.md) | 不假设 W。仍允许额外的有限阶荷，任一有限批只在有限群中相加 |
+| X1392 | [高概率面值生成全部荷群](sixshell/finitecharge.md)，并且**[全体聚点的整个物理荷群有限且阶数、最大底能均有共同上界](sixshell/allcharge.md)** | X1390–1391、[跨场两孔表](copy/segment.md)、[跨场商群](fixed/quotient.md) | 在一个聚点附近只会出现其商群 |
+| X1393 | [磁与非磁的共同原函数](closure/joint.md)及[包含速度的代数时间权](closure/hull.md)给**[完整速度在整段小于活动平方的必要条件](closure/brake.md)** | X1385、X1387、[速度矩阵方程](extended/matrix.md)、[解析弱原函数](arrival/select.md) | W 失败时在每一磁聚点均可取长度至少为活动倒数某固定正幂的窗口，未排除近于驻定时两项抵消 |
