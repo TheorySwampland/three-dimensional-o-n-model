@@ -2549,3 +2549,9 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1373 | **[在磁模板确定的基下，实际伸缩矩阵的磁与非磁交叉块首项恰为物理插入导数](gas/matrix.md)** | X1372、X1355、[伸缩矩阵](extended/moving.md)、[基点响应](extended/base.md) | 真实正交化后两向成立。没有断言原基的同阶交叉块可略去换基项 |
 | X1374 | [长正行与有限带的费用](closure/cost.md)、[磁点碰撞](closure/nested.md)和[长段取样](closure/readout.md)给**[正底实际速度与两次标记的漂移式](closure/drift.md)** | X1371、X1365、[原表移位](extended/series.md) | 保留完整伸缩矩阵和同一细层扣近处伙伴的坐标，误差按振幅平方与速度之和比较 |
 | X1375 | [任意固定磁词的准确非磁行](gas/general.md)配合[两中心的壳](gas/centre.md)和[两段反演](gas/inversion.md)，给**[任意单个非磁三次槽在磁商中的绝对首项](gas/slot.md)** | X1373、X1354、[原格共形流](extended/turn.md)、[单槽检测](witness/injective.md) | 允许磁三层重数。控制读数本身，保留同一组磁商，不要求矩阵范数乘对数时间趋零 |
+| X1376 | [整壁上的总荷分类](extended/chamber.md)、[有限壁判别](extended/localface.md)、[外测的磁弱极限](extended/weaktest.md)及[条件有限秩](extended/rank.md)给出[一孔重抽的连续判据](extended/project.md) | X1370、[单盒外区](armmotion/outer.md)、[磁面分箱](fixed/sheet.md) | 有限正距，按连通分支分别保留总荷 |
+| X1377 | [跨零两切口的一致绝对连续](sixshell/doublecut.md)及[一孔条件积由全部荷对覆盖](sixshell/twocap.md) | X1376、[给定面环](fixed/relay.md)、[实际删边](smoothing/pair.md) | 可保留一侧外测，整面联合式按荷分块 |
+| X1378 | [正驻定形式图的局部实权](closure/formal.md)、[只剩磁图残差的真实局部权](closure/residue.md)和[残差的三次壳递推](closure/remnant.md) | X1361、X1371、[移动形式图](extended/homolog.md)、[形式条件化](analytic/ancestor.md) | 局部权真一阶至多 $d^{\rho-\epsilon}$，尚未由此给磁三次项的准确常数 |
+| X1379 | [正驻定单位置高带](calibration/stationary.md)及[移动参数的有限阶转移](calibration/jet.md)给**[单层测量中的形式磁点矩](calibration/kernel.md)**与[实零层上的共同导数](calibration/whitney.md) | [中央留空](relative/lift.md)、[任意预定磁谱](analytic/highcut.md)、[形式磁柱相容](extended/whitney.md) | 实零层附近的有限阶，未断言完整参数级数收敛 |
+| X1380 | [真实与形式磁矩的同一采样多项式](calibration/actual.md)、[点矩的对齐](calibration/chart.md)给**[不依赖窗口的点矩坐标及实际磁速度差](calibration/common.md)** | X1379、X1355、[有限阶移位](extended/sample.md)、[主化相除](sixshell/divide.md) | 以新坐标计算漂移，不将坐标差按二阶小量略去 |
+| X1381 | [整面加单侧](extended/onecut.md)、[两侧同时覆盖](extended/bothcut.md)及[任意中性背景的有限壁网格重抽](extended/background.md) | X1376、X1377、X1370 | 测度类按相邻区域间的荷转移分类，未把所有条件核的系数等同 |
