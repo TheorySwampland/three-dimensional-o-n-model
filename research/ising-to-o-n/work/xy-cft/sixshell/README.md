@@ -103,3 +103,6 @@
 | Z95 | **[互离盒的低权交集乘 $U^j$ 制备完整点词，及一盒双点的三见证误差 (1)–(4)](merge.md#固定数目的位置)**。任一积荷的整面高度上尾至多 $U^j$ 档 | Z94、[两位置见证](../closure/calibrate.md)、[正底配对](../fixed/fusion.md)、[有限高度消去](../extended/admissible.md) |
 | Z96 | **[间距至少 $e^{-\ell}$ 的两枚真实低权标记，非磁三次项为 $2\pi\kappa\,\ell\,U^{-2}\sum w_\chi W_{\chi,A}$ (1)–(4)](logpair.md#结论)**。允许 $\ell\to\infty$，需 $\ell=o(L)$ 且 $\ell\|M_3\|\to0$ | Z94–95、[同一末壁行](../extended/terminal.md)、[实际分块](../activation/block.md)、[有限高度消去](../extended/admissible.md) |
 | Z97 | **[两孔块上 $U\sqrt{k_n}$ 的截幅极限。已出现一枚时第二枚的条件概率乘 $U/\ell$ 趋于 $2\pi w_\chi/c_\chi$ (1)–(4)](resonate.md#本阶出现的荷)**。三次积荷有 $U^2\sqrt{k_n}/\ell$ 的下尾 | Z81、Z92、Z95–96、[真实平面取等](../gas/exact.md)、[全荷下限](../activation/floor.md) |
+| Z98 | **[同一低权指标和活动的纯三次系数除以 $a$ 在正比例对数区间一致趋于 $v$ (1)–(2)](octave.md#结论)** | Z86–87、Z90–94、[真空坐标的三种界](../gas/source.md)、[固定网格的积分](../gas/probe.md)。只变用于计费的半宽，环带精度和字母层保持不动 |
+| Z99 | **[任一固定点数的近团和一枚远标记，原格概率有一致的多点主项。三点为 $a^3 C(v,v,v)$ 乘三距离负三次方 (1)–(3)](cluster.md#结论)** | Z98、[特殊共形流](../extended/turn.md)、[三次旋转壳](../extended/rotation.md)、[实际连续定标](../extended/moving.md)。只需距离比至多 $d^{-\theta}$，无需 $L\|M_3\|$ 小 |
+| Z100 | **[给定两处低权标记后，在其中一处附近再出现一枚的概率为 $(4\pi C(v,v,v)+o(1))aJ$，出现同档互离两枚为 $(c_B+o(1))a^2J$ (1)–(2)](neighbor.md#结论)**。$J\asymp L$，第二个系数严格正 | Z98–99、[两位置见证](../closure/calibrate.md)。每档几何固定，若系数为正，组的位置在对数档位上渐近均匀 |

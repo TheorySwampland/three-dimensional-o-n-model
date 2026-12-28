@@ -2541,3 +2541,9 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1365 | [任意固定磁网格的全空间伙伴积分](gas/probe.md)给**[正向坐标及内放磁词的准确一阶导数公式](gas/derivative.md)** | X1361、X1363、[正方向的插入导数](extended/slope.md) | 先在一枚小壁上改动，按原样保留分母。一阶按零阶真值为零的坐标读取 |
 | X1366 | [正插入在周围无低权活动时三次正底的全部物理荷分量消失](extended/saturate.md) | X1361、[正底锥](sixshell/apex.md) | 允许与活动共用私有数，预设有限幂高度 |
 | X1367 | [极小因子指标的纯三次列](sixshell/seed.md)、[固定多处联合制备](sixshell/merge.md)及[两枚靠近的对数主项](sixshell/logpair.md)，给出[两孔条件权与第二次命中的相对概率](sixshell/resonate.md) | X1362、X1364、[正底融合](fixed/fusion.md) | 对数段长度 $\ell$ 先要求 $\ell=o(L)$ 且 $\ell\|M_3\|\to0$ |
+| X1368 | [同一枚低权标记在正比例对数区间体积归一不变](sixshell/octave.md)、[增长尺度的近团与一枚远点](sixshell/cluster.md)及[两标记条件下的临近概率](sixshell/neighbor.md) | X1365、X1367、[真实共形移动](extended/turn.md) | 固定点数，尺度比限制为距离倒数的充分小正幂，不需全簇分裂乘时间趋零 |
+| X1369 | [全部有限多孔的真密度首项](extended/angular.md)和[整份上侧壳的亲和系数](extended/pairedface.md) | X1364、X1349、X1367 | 归一密度只在同一阶出现的块上取极限 |
+| X1370 | [外部测试下的正点移动](extended/carry.md)给[空区内按总荷替换](extended/sectorlaw.md)和[半盒重抽的条件质量](extended/aperture.md) | [真实应力](extended/stress.md)、[一盒的整个外部](armmotion/outer.md)、X1369 | 前两项不用本阶出现。末项按完整余面及五面打分 |
+| X1371 | [两枚以内的硬标记展开](closure/mark.md)、[扣去近处伙伴后的二阶壳差](closure/shell.md)及[取样消去激发](closure/sample.md) | X1361、X1362、[准确投影](extended/terminal.md) | 近处标记对有固定截断，尚需和正向坐标的变化核对 |
+| X1372 | [至三全带的联合检验](gas/test.md)给**[消去磁带后由真实局部计数读取全部非磁三次响应](gas/cancel.md)**及[普通体积积分公式](gas/response.md) | X1361、X1365、X1368、X1354、[有限高度](extended/restriction.md) | 一份固定有限的高磁截止。计数可与输入重叠，误差有高于半阶的严格正幂 |
+| X1373 | **[在磁模板确定的基下，实际伸缩矩阵的磁与非磁交叉块首项恰为物理插入导数](gas/matrix.md)** | X1372、X1355、[伸缩矩阵](extended/moving.md)、[基点响应](extended/base.md) | 真实正交化后两向成立。没有断言原基的同阶交叉块可略去换基项 |

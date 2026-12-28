@@ -16,3 +16,7 @@
 | Ga10 | **[本阶出现的全部三次荷在真面取到保球权，条件截幅参数恒为一](exact.md)** | Ga9、[C112–113](../closure/partner.md)、[完整径向展开](../pairball/radial.md)、[热正性](../fixed/fusion.md)。不推断更高代价的荷亦然 |
 | Ga11 | [对任意固定几何消去网点小壁碰撞，正向归一行在任意有限磁词上有一份绝对可积核](probe.md) | Ga7–8、[C113](../closure/partner.md)、[一阶网点费](../extended/slope.md)。每次只改一枚网点预测，零次配对保持不动 |
 | Ga12 | **[正向归一行的实际首项恰为单枚方向的物理插入导数，全部坐标共用同一向量](derivative.md)** | Ga11、[基点微分](../extended/base.md)、[真实速度](../activation/slow.md)。有限步球孔先取常数项，后送长度 |
+| Ga13 | [磁外测与各轨道正向行合用，给至三全带的逆估计](test.md) | [原格高度排除](../extended/restriction.md)、[长行](../extended/ray.md)。余项按真实壁一阶计费 |
+| Ga14 | **[消去有限磁带后，可由局部低权计数替代原输入，通过三次时有严格正幂余量](cancel.md)** | Ga7、Ga13、[Z98](../sixshell/octave.md)、[Ac14](../activation/block.md)、[Ac15](../activation/row.md)。计数与输入允许用同一样本 |
+| Ga15 | [磁低层消去后的真实三次非磁响应恰为普通全空间积分](response.md) | Ga14、Ga11 的缩壁方法、[整带准确行](../extended/terminal.md) |
+| Ga16 | **[磁模板的伸缩交叉块除以 $a$ 恰给 $-4\pi\mathcal C(v_*)$ 的对应块](matrix.md)** | Ga15、[慢速余量](../activation/slow.md)、[伸缩矩阵](../extended/moving.md)、[球内簇](../copy/fusion.md)。采用磁模板张成的图及其正交补，未消去换基项 |
