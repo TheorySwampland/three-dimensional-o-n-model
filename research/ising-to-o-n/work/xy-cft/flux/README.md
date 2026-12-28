@@ -9,3 +9,10 @@
 | Fl3 | **[每枚物理荷有限阶，固定能带生成的有限子群有跨聚点共同阶数和底能上界](torsion.md#结论)** | Fl2、[周期整数网](../sixshell/gridphase.md)、[重边簇去环](../sixshell/balance.md)、[跨场商群](../fixed/quotient.md) |
 
 这里使用荷群的全部实同态，最初的面标签甚至无须一阶矩。有限循环群上若直接把剩余类换成整数，室内会出现整倍数的额外源，Fl2 不能用于这个替换。
+
+## 直接对有限群作差
+
+| 节点 | 结果 | 依赖 |
+|---|---|---|
+| Fl4 | [同一份两色开闭给十六张壁角表](reset.md#分类)。整批翻号保留相应反射荷，至少一色的活跃号设成相同时改为真空类 | [无号比较](../risk/uncolored.md)、[点词](../extended/sectorlaw.md)、[室荷](../extended/chamber.md) |
+| Fl5 | **[内部反射 $\iota$ 满足 $2(1+\iota)=0$](reflection.md#结论)**。在奇阶部分只能取反 | Fl4、[局部面和](../sixshell/cellular.md)、[两色截断穿越](../risk/bands.md)。直接在有限群中作差 |

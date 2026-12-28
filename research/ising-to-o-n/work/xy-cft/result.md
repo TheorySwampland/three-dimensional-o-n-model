@@ -2578,3 +2578,5 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1400 | [按整个余面任意分割选择局部制备](clock/select.md)，给**[保留孔内自选一色后的误判下界及带噪线性预测下界](clock/freeaxis.md)** | X1396–1397、X963、X1083、X843、[任一色制备](oddgain/margin.md)、[全物理热迹](copy/purity.md) | 选轴可依赖孔外全部记录。$L$ 为带噪线性窗的总平方范数开方，均方误差下界幂为 $(d-2+\epsilon)/(2-\Delta)$ |
 | X1401 | [弯切口的双向权和两副本交换的对角积分](extended/twistline.md) | X1398 | 两副本仍需共同磁角 |
 | X1402 | [低速段的直线切向](closure/level.md) | X1399、[正底速度导数](extended/slope.md) | 以真实位移作单位，可小于任意活动幂 |
+| X1403 | [低速段有活动长度的真实弧](closure/length.md)，[有限谱放大](closure/curve.md)、[实际方向律](closure/occupation.md)、[高点中心](closure/crest.md)给[核一维和非磁正底至二线的限制](closure/apex.md) | X1395、X1399、X1402、[交叉块](gas/matrix.md)、[速度方向](occupation/restrict.md) | W 失败的必要条件。仍容许高维核及纯磁切向 |
+| X1404 | [同一开闭上的十六种改号](flux/reset.md)给**[内部反射在整个荷群上满足 $2(1+\iota)=0$](flux/reflection.md)** | X1390、X1392、[原格无号密度](risk/uncolored.md)、[两色截断穿越](risk/bands.md) | 奇数阶部分上的内部反射只能取反。未排除反射取反的荷或二阶荷 |
