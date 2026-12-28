@@ -2,7 +2,7 @@
 
 **研究推导，待复核。** 三维零场最近邻铁磁 XY，取磁化率端点 $\beta_\chi$ 的全格自由态。假定方差归一的磁场有[唯一全格距极限 W](../xy-cft/uniqueness.md#结论)。以下使用本单元已有的研究命题。具体输入为
 
-* [W 下的共形性](../xy-cft/comparison/fixed.md#从直臂到共形不动场)、[柱曲率界](../xy-cft/operator/uniform.md)、[单盒恢复](../xy-cft/aperture/cube.md)和[非零应力与单盒定理](../xy-cft/stress/singlebox.md)。其中 $B>0$ 用[共形时的非零性](../xy-cft/separated/sensor-ward.md)，见[结果表 T26、T27](../xy-cft/result.md)。
+* [W 下的共形性](../xy-cft/comparison/fixed.md#从直臂到共形不动场)、[W 下的柱曲率界](../xy-cft/comparison/entry.md)、[单盒恢复](../xy-cft/aperture/cube.md)和[非零应力与单盒定理](../xy-cft/stress/singlebox.md)。其中 $B>0$ 用[共形时的非零性](../xy-cft/separated/sensor-ward.md)，见[结果表 T26、T27](../xy-cft/result.md)。
 * [真格无迹应力 (2)–(4)](../xy-cft/copy/stress.md)及其[无散 Ward 式 (1)](../xy-cft/copy/ward.md)。只用两个互离光滑磁窗，两窗邻域内各自为常速度。
 
 用[固定基准](../xy-cft/stress/ratio.md)的记号。对 $\tau=D,F$ 分别取

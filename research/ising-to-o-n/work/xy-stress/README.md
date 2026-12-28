@@ -8,5 +8,8 @@
 | --- | --- | --- |
 | S1 | [原格应力在固定正距的基准替换 (3)–(4)](unit.md#把换网误差投到同一枚基准)。每型有有界乘积 $c_R w(R)$，换网的加权误差可和 | W、[单盒定理](../xy-cft/stress/singlebox.md)、[一致消元](../xy-cft/stress/moving.md)、[有号泛函](../xy-cft/stress/dual.md)、[真格无迹应力](../xy-cft/copy/stress.md) |
 | S2 | **[两个基准的慢变单位分别趋于有限正常数](unit.md)**。固定基准按常数定标后与真格无迹应力的正距预测差有显式可和上界 | S1、[无散 Ward 式](../xy-cft/copy/ward.md)、[标准三点及 Ward](../xy-cft/stress/diagonal.md)、[基准极限](../xy-cft/stress/ratio.md) |
+| S3 | [两种星形探针](star.md)。在平移不变投影后分别给出一圈的半个系数。每型只须将一端固定为一枚充分大的磁对差，在一列无界轴距上检验 (3) 或 (4) | S2、[有号泛函的平移不变性](../xy-cft/stress/dual.md)、[远处定号](../xy-cft/stress/sign.md) |
+| S4 | [双镜对称的有限铁磁图](obstruction.md)可使星形与同向对角差的 Gibbs 配对为负。[直接计数](contraction.py)给首项的整数因子 $-128$ | 独立的单点圆周矩和三条路径 |
+| S5 | [等耦合立方格边子图](corridor.md)上两种几何均可有此负号，允许缺边。排除普遍的子图换路比较 | S4、单链角谐波 |
 
 对同型固定读数 $X$，应力系数是 $L_X=l_\tau\lambda_X$。已得到固定有号定标。指定的一圈还须证明 $\lambda_J,\lambda_{F_{12}}>0$。[远处的逐方向正号](../xy-cft/stress/sign.md)和[固定距离的真空平方严格正](../ising-iii/transfer.md#平面自相关严格正)各自不蕴含这两个不等式。
