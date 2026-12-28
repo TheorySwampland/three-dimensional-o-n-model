@@ -2531,3 +2531,7 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1355 | **[代数时间权的峰上有固定负幂长度的反例段](activation/envelope.md)，[完整速度在内部比半阶多一固定正幂](activation/slow.md)** | X1329、X1312、[实际速度矩阵](extended/matrix.md)、[弱原函数](arrival/select.md) | W 反设，任意聚点。每个对数子窗可用自己的共同参照 |
 | X1356 | [实际权的单枚活动在非磁部分只留三次](sixshell/cubic.md)，[三次首项符号确定且至多内端中位数的倒数](sixshell/activity.md) | X1345、X1354、X1336、[实际可达限制](extended/admissible.md) | 在足够宽的固定负幂壁上，非零极限分量分别受所对应的内端分位限制 |
 | X1357 | [正底路径在每一层有唯一一枚极小局部因子](closure/monomer.md)，[线性半宽单孔下界](closure/width.md)及[多点作用的计数测度极限](closure/contact.md) | X1348、X1350、[真角传播](extended/ray.md)、[正底融合](fixed/fusion.md) | 路径先取一份长制备再读各中间层。极限未与原格上的缩距交换 |
+| X1358 | [同一放大单位上的全部固定小盒读数](extended/constant.md)和[多孔中逐孔改号的真实两向指数](extended/palette.md) | X1351、X1349、X1352 | 指数可为无穷。放大单位另取一次极限 |
+| X1359 | [同一反演对称环带的正向控制](sixshell/apex.md)、[倒序正乘积](sixshell/returning.md)给**[慢速窗口在同一时刻由正向真空坐标控制反向坐标，误差严格高于半阶](sixshell/reflect.md)** | X1355、X1332、[共形移动](extended/turn.md)、[实际长乘积](extended/ray.md) | 三次非磁正底。一侧估计，未倒置真实壁上的函数 |
+| X1360 | [单枚活动的非磁三次系数有最小内端中位数倒数的量级](closure/floor.md)，[满足近满盒集中时的常数](closure/calibrate.md) | X1356、X1357、[盒平均](pulse/cube.md) | 第二项在同一高度可比较的轨道内使用 |
+| X1361 | [真实磁环带乘局部权后的高次上盖](gas/filter.md)给**[正向真空坐标在各条轨道上与单枚活动的三次首项同阶](gas/source.md)** | X1350、X1356、X1359、X1360 的双位置估计 | 按全首项的模归一后逐轨道比较。未据此断言各条轨道有相同的首项 |

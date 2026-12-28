@@ -10,3 +10,5 @@
 | Ga4 | [在有号读数和其余因子之间留一档空白，误差仍按有号真壁计费](gap.md) | Ga3、[反向任意幂](../extended/egress.md)、[三盒](../analytic/remote.md)。末项逐隔一档同时切出 |
 | Ga5 | **[带权有号内测在实际真壁的一阶由驻定端镜距平方根控制，另付任意高幂](mirror.md)**。也可只付驻定端真一阶 | Ga4、[单镜传递](../screen/crossbox.md)、[驻定高带](../analytic/highmix.md)。配置乘的是整份局部权，未给未改样本这样的矩估计 |
 | Ga6 | [带权真壁预测按任意预定幂通过一份有限维驻定磁带分解](column.md) | Ga5、[高磁带](../analytic/highcut.md)、[实核](../analytic/magnetickernel.md)。像空间还可有非磁分量 |
+| Ga7 | [真实磁环带乘入局部权后，其真壁一阶按任意预定幂衰减](filter.md) | Ga5、[同律后验](../relative/matched.md)、[磁热步](../extended/wind.md)。环带按目标精度选，真角小壁可用同层的完整报告还原 |
+| Ga8 | **[正向真空坐标按单个活动的三次分量逐轨道比较 (1)–(3)](source.md)** | Ga7、[Z86–87](../sixshell/cubic.md)、[Z88](../sixshell/apex.md)、[C111 的双位置估计](../closure/calibrate.md)。精度按几何预选。反向上界另用 [Z90](../sixshell/reflect.md) |
