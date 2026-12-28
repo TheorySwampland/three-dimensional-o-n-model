@@ -2580,3 +2580,5 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1402 | [低速段的直线切向](closure/level.md) | X1399、[正底速度导数](extended/slope.md) | 以真实位移作单位，可小于任意活动幂 |
 | X1403 | [低速段有活动长度的真实弧](closure/length.md)，[有限谱放大](closure/curve.md)、[实际方向律](closure/occupation.md)、[高点中心](closure/crest.md)给[核一维和非磁正底至二线的限制](closure/apex.md) | X1395、X1399、X1402、[交叉块](gas/matrix.md)、[速度方向](occupation/restrict.md) | W 失败的必要条件。仍容许高维核及纯磁切向 |
 | X1404 | [同一开闭上的十六种改号](flux/reset.md)给**[内部反射在整个荷群上满足 $2(1+\iota)=0$](flux/reflection.md)** | X1390、X1392、[原格无号密度](risk/uncolored.md)、[两色截断穿越](risk/bands.md) | 奇数阶部分上的内部反射只能取反。未排除反射取反的荷或二阶荷 |
+| X1405 | [正点试验中实际开闭的四个交集各自带有跨环连续统](flux/contact.md) | X1404、[同一网格面值](sixshell/cellular.md) | 在伸缩极限中成立，交集在固定壁的截面维数严格小于一。仍可有四个不同连续统 |
+| X1406 | [折角单侧分隔](sixshell/fan.md)及[双侧绕行的严格线幂](sixshell/wedge.md)，给**[漏棱号为零](extended/opencorner.md)及[全网由各开面辨认室荷](extended/openmesh.md)** | X1394、X1398、[整网磁芽](extended/netgerm.md)、[框外回返](surplus/return.md) | 开面联合辨认。未证明单面可在尖锐边界局部实施群元 |

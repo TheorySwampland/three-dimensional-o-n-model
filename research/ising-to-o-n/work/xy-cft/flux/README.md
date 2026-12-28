@@ -16,3 +16,4 @@
 |---|---|---|
 | Fl4 | [同一份两色开闭给十六张壁角表](reset.md#分类)。整批翻号保留相应反射荷，至少一色的活跃号设成相同时改为真空类 | [无号比较](../risk/uncolored.md)、[点词](../extended/sectorlaw.md)、[室荷](../extended/chamber.md) |
 | Fl5 | **[内部反射 $\iota$ 满足 $2(1+\iota)=0$](reflection.md#结论)**。在奇阶部分只能取反 | Fl4、[局部面和](../sixshell/cellular.md)、[两色截断穿越](../risk/bands.md)。直接在有限群中作差 |
+| Fl6 | **[一个正点背景中的四个色号交集在同一份实际开闭上均须有跨环连续统](contact.md#结论)** | Fl4–5。若 $(1+\iota)\chi\ne0$ 还须三种色号同时接触。没有要求逐格同路 |
