@@ -2512,3 +2512,7 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1336 | [同时选出两端各自有幂尾的中位数](extended/quantile.md)，[夹住整面振幅且给两向坐标下界](extended/bracket.md) | X1335、[小盒混合](pulse/cube.md)、[正行](extended/ray.md) | 远端与中心中位数 $N\lesssim M$，未得反向 |
 | X1337 | [实际镜对下同一真壁两向删边密度各为近负半阶](sixshell/paired.md)，[任一两孔条件积上整块有同一密度指数](sixshell/offdiag.md) | X1333–1335、X1332、[两孔满性](armmotion/product.md)、[共同编号](hitting/label.md) | 后一条用条件积概率，任意修整前的事件不能直接换真概率上界 |
 | X1338 | [双切稀有事件在任意对数宽的实报告上重现](closure/screening.md) | X1326、X1332、[同图分隔](relative/matched.md)、[两色望远](density/balance.md) | 允许抹去与宽度成比例的字母，仍需控制双切概率 |
+| X1339 | **[所有非磁荷的整面振幅下限及两孔整个真空零区的密度上盖](activation/floor.md)** | X1329、X1332、X1335、X1337、[原格小一阶列](extended/small.md) | 不需要在反例窗口中检测到该荷，不限制底能 |
+| X1340 | **[局部制备所需的高度指数在荷群上次可加](activation/threshold.md)**，[两向实际壁指数各有极限并夹住整面](activation/wall.md) | X1339、X1335、[正转移](extended/orbit.md)、[两壁混合](pairball/mix.md) | 所有有限高度指数的非磁荷底能至少三，允许子群无限 |
+| X1341 | [多孔条件积满表示和可加总荷](extended/polyhole.md)给[同一余面上所有指定角顶点的密度指数](extended/vertex.md) | [两孔坐标](armmotion/product.md)、[漏第三孔](screening/third.md)、[两端编号](hitting/label.md)、X1339–1340 | 表示本身不要求 W 失败，指数用反例窗口 |
+| X1342 | **[若 W 失败，任意指定的有限多只正离方孔在上半空间对数配分中都须有主阶混合差分](extended/interaction.md)** | X1334–1335、X1340–1341 | 对每个固定阶，给定共同余面后每孔独立取两份真样本。概率下界可依赖几何及阶数 |

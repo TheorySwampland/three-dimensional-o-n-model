@@ -13,3 +13,6 @@
 | Ac7 | [四倍自由图上，任一小概率检验的预测也按平移体积稀释](spread.md) | [平移位置平均](../equator/disperse.md)、[自由盒差分](../concentration/wall-motion.md)、[互离切盒](../transmission/finite.md) |
 | Ac8 | **[反例中一份实际端局部高比检验和一枚完整外测必须同时达到内外配对的临界幂](pair.md)** | Ac6、[反向半阶](../extended/egress.md)、[多层放大](../sixshell/amplify.md)、[最高矩恢复](../sixshell/excess.md)。内端检验在任何指定高幂下均可对驻定端稀有 |
 | Ac9 | **[同一份高比事件给出一枚非零三次正底的真实点制备](profile.md)**。在每个中间时间比例可选取位置，真壁预测归一后高度为近负 $\rho/2$ 次 | Ac7–8、[物理能级筛选](../extended/endpoint.md)、[球面正锥](../pairball/shell.md)、[有限高度消去](../extended/admissible.md)。只在 W 的反设上 |
+| Ac10 | [任一非磁荷在真壁及整面的振幅都以近负半阶为下限](floor.md)，两孔上的整个真空零区皆有密度上盖 | Ac6、[任意高带反向估计](../extended/descent.md)、[真一阶制备](../extended/small.md)、[整面分档](../extended/level.md) |
+| Ac11 | **[实际高度指数给一份荷群距离](threshold.md)**。全部先前见证共同生成无低底的子群，长度为 $k$ 的词在整面高度至多近负 $k\rho/2$ 次 | [单轨道逼近](../extended/orbit.md)、[分荷](../extended/active.md)、[正底融合](../fixed/fusion.md)、[低底消失](../extended/restriction.md)、Ac10 |
+| Ac12 | [先送格距再放大壁半径，两向振幅的对数指数各有极限](wall.md)。中心极限等于实际高度指数，两个极限夹住整面平方质量 | Ac10–11、[混合](../pairball/mix.md)、[两壁联合律](../pairball/wall.md)。可取无穷，未证上下限总相同 |
