@@ -10,3 +10,6 @@
 | Ac4 | **[实际反例可由半宽任意小负幂的字母事件，经真角壁预测在近负 $\rho$ 次的高度内见到正底](height.md)** | Ac2–3、[真实小势](../extended/entrance.md)、[小门槛](../analytic/nearpeak.md)、[正底外行](../extended/wind.md)。所取事件的概率上界为近 $\rho$ 次，下界为近 $2\rho$ 次 |
 | Ac5 | **[在正向实际真空坐标上直接得到近 $\rho/2$ 次的上盖](forward.md)**。与正斜率使用同一份有限磁环带 | [完整轨道投影](../extended/orbit.md)、[驻定参照的高度限制](../extended/wind.md)、[一维乘积](../extended/ray.md)。允许依幂次精度选取坐标 |
 | Ac6 | [用同一批折扣峰使主化漂移相对任意小，磁步有近 $N$ 次、完整物理速度有近 $\rho/2$ 次上界](velocity.md) | Ac5、[首出判据](../sixshell/summation.md)、[物理磁柱](../extended/letter.md)、[严格正斜率](../extended/slope.md)。W 失败时在任意聚点适用 |
+| Ac7 | [四倍自由图上，任一小概率检验的预测也按平移体积稀释](spread.md) | [平移位置平均](../equator/disperse.md)、[自由盒差分](../concentration/wall-motion.md)、[互离切盒](../transmission/finite.md) |
+| Ac8 | **[反例中一份实际端局部高比检验和一枚完整外测必须同时达到内外配对的临界幂](pair.md)** | Ac6、[反向半阶](../extended/egress.md)、[多层放大](../sixshell/amplify.md)、[最高矩恢复](../sixshell/excess.md)。内端检验在任何指定高幂下均可对驻定端稀有 |
+| Ac9 | **[同一份高比事件给出一枚非零三次正底的真实点制备](profile.md)**。在每个中间时间比例可选取位置，真壁预测归一后高度为近负 $\rho/2$ 次 | Ac7–8、[物理能级筛选](../extended/endpoint.md)、[球面正锥](../pairball/shell.md)、[有限高度消去](../extended/admissible.md)。只在 W 的反设上 |

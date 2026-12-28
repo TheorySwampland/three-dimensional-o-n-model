@@ -2503,3 +2503,8 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1327 | [一条半无限板上的真角能辨别整墙和任意固定截长](closure/ray.md) | X1320、[分段压强比](pulserow/double.md)、[有限横框谱隙](twoleg/junction.md) | 检验沿一条横轴的宽度可随格距增长 |
 | X1328 | **[正向真空坐标在给定最高矩上盖时直接小于近半阶](activation/forward.md)**。选取乘子使受控高度的实际输入有任意高幂单步衰减，余下全程用同一归一化行 | X1298、[轨道正乘子](extended/orbit.md)、[一维主项](extended/ray.md)、[正斜率](extended/slope.md) | 允许按所需幂精度选择固定乘子，未在此处给出反向上盖 |
 | X1329 | **[若 W 失败，每个聚点都有同一批窗口使漂移为距离主化阶的小量、完整物理速度小于近半阶](activation/velocity.md)** | X1312、X1328、[真实矩阵](extended/matrix.md)、[实际字母步](extended/letter.md)、[全纯真空坐标](extended/scalar.md) | 最高矩 $\rho\ge2$ 在主化重数 $N$ 与 $N+1$ 之间，速度余量允许任意预定小损失 |
+| X1330 | [在截长正墙后放一张竖隔板](closure/fork.md)及[壁外半无限检验在薄背层有指数上界](closure/depth.md) | X1327、[分段墙](pulserow/double.md)、[正向谱隙](twoleg/junction.md) | 未排除每种固定厚度有严格正下界 |
+| X1331 | [同时移动多环](extended/turn.md)、[对偶正转移只测正底](extended/clasp.md)给[非磁三次及以下的反向半阶](extended/reverse.md) | X1328–1329、[共形壳](extended/rotation.md)、[一维主项](extended/ray.md) | 在实际反例窗口取近 $\rho/2$ 次，别的窗口还付速度 |
+| X1332 | [高带的三角下降](extended/descent.md)给**[完整外部真预测的反向任意高幂，另付最高矩的近半阶](extended/egress.md)** | X1331、[正向高度](extended/wind.md)、[两向模板](extended/both.md) | 乘在外测实际的上确界上。允许内测高度任意 |
+| X1333 | **[若 W 失败，单枚高比检验在实际律上恰有近 $\rho$ 次的质量，各中间壁准确达到半阶和三次衰减](activation/pair.md)** | X1312、X1315、X1329、X1332、[有界余项分解](equator/remainder.md) | 驻定端的概率可要求达到任意预定高幂。指数对数比趋于无穷须按子列 |
+| X1334 | [平移稀释在自由壁上也有任意高幂的例外精度](activation/spread.md)给**[直接用高似然事件制备非零三次正底，归一高度恰为近负 $\rho/2$ 次](activation/profile.md)** | X1333、[自由图差分](concentration/wall-motion.md)、[双向筛选](extended/endpoint.md)、X1317、X1298 | 归一仅除以实际壁一阶。以 W 失败为前提 |
