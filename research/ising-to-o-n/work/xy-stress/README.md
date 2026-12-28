@@ -43,3 +43,10 @@
 | S19 | [正向键、反对称磁点对与全实格距 (1)–(3)](noether.md)。同一 $\Phi,J$ 的任意有限互离核及位置差商，连续点裂宽度可各自取极限。$J\Phi^1\Phi^2$ 系数 $-1/(4\pi)$，$C_J=1/(16\pi^2 B_J)>0$ | [X362、X573、X627、T25](../xy-cft/result.md)、[单盒恢复](../xy-cft/aperture/cube.md)、[点对模板](../../../particle-vortex-duality/work/radial/template.md) |
 | S20 | [原格流的任意中间长度点裂 (1)–(3)](splitting.md)。每槽可用独立的 $1\ll|\xi|\ll1/a$，按弦自身尺度的二点给出单位，有二次幂预测及正距替换 | S19、X602、[低次预测](../xy-cft/screen/low.md)、[X1081](../xy-cft/equator/global.md) 或 W |
 | S21 | [任意重叠磁窗与单流 (1)–(10)](insertion.md)。正向键、连续点裂和移动原格点裂给同一局部 $L^{12/11}$ 强极限，梯度 Ward 含磁点接触。二流源另有同键扣除 | S19、[混合逐点界](../xy-cft/channel/mixed.md)、[相位源](../xy-cft/screen/source.md)，移动格点用 S20 |
+
+## 格点测量与应力三点
+
+| 编号 | 结论 | 依赖 |
+| --- | --- | --- |
+| S22 | [原格读出 $\Delta,C_J,C_T$ (1)–(7)](measurement.md)。取 $R=\lfloor\sqrt n\rfloor$ 的两轴键差即可，不需要预先知道格长门槛。指定半径一的比值证明只需相应投影非零 | W、[磁二点](../xy-cft/normalization.md#标度和指数)、S2、S19、[移动模板](../xy-cft/stress/moving.md) |
+| S23 | [三点的实标量与 Majorana 分解 (1)–(5)](trilinear.md)。在各自单场的 Ward 单位有 $n_B+n_F=32\pi^2 C_T/3$，两数由两个轴值确定。取原格正距读数只须对角型 | 逐不动场用 X627、[多槽极限](../xy-cft/stress/multiple.md)、[局部共形运动](../xy-cft/stress/remove.md)及 Ising III 的通用三点引理。原格全距离测量另用 S22 |
