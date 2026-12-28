@@ -2,7 +2,7 @@
 
 **[全格距唯一性 W 的候选证明](uniqueness.md)已写出，待独立复核。** 限于三维最近邻铁磁 XY 在磁化率端点 $\beta_\chi$ 的零外场自由态。归一化固定一只非零实探针的第一分量方差，所得极限非零、非高斯且磁核共形协变。任何其它确定性正标量给出的非零弱子列极限仅差正常数。
 
-**[XY 形式化路线图](formalization.md)** 标出原格输入、逐聚点共形、全格距选择及应力构造的顺序，附[可复用的 Lean 定理](formalization.md#已有证明)、[Ising 证明对照](formalization.md#从-ising-复用的入口)与[分工建议](formalization.md#首批分工)。
+**[XY 形式化路线图](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/main/research/xy-cft/formalization.md)** 标出原格输入、逐聚点共形、全格距选择及应力构造的顺序，附[可复用的 Lean 定理](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/main/research/xy-cft/formalization.md#已有证明)、[Ising 证明对照](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/main/research/xy-cft/formalization.md#从-ising-复用的入口)与[分工建议](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/main/research/xy-cft/formalization.md#首批分工)。
 
 1. [变温行列的连续轨道](reheat/README.md)与[红外再放大](infrared/README.md)使正剂量的缩放质量有正下界。无质量时同一对内外磁偶极的协方差同时有 $S^{-11/4-\epsilon}$ 下盖和 $S^{-3+\epsilon}$ 上盖，见[同温响应](heated/local.md)。
 2. [临界单荷不能被有限热表激活](dose/wall.md)。若有能量三的额外正底，[中带热环](temperature/window.md)会给所有有限剂量同一个缩放质量上界，与第一步的变尺度推论矛盾。

@@ -1,6 +1,6 @@
 # 奇磁词的投影与局部应力
 
-三维最近邻零场自由 XY，固定 $\beta_\chi$。研究推导，待复核。下文保留各阶段原有的条件和问题。当前主线见[应力形式化路线](../formalization.md#应力张量)。[全格距唯一性候选证明](../uniqueness.md)和[共形场的非零性](../separated/sensor-ward.md)提供早期条件推导所需的磁极限及正剪切读数。固定大模板的[两个定标因子](../../xy-stress/unit.md)分别有正的常数极限。
+三维最近邻零场自由 XY，固定 $\beta_\chi$。研究推导，待复核。下文保留各阶段原有的条件和问题。当前主线见[应力形式化路线](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/main/research/xy-cft/formalization.md#应力张量)。[全格距唯一性候选证明](../uniqueness.md)和[共形场的非零性](../separated/sensor-ward.md)提供早期条件推导所需的磁极限及正剪切读数。固定大模板的[两个定标因子](../../xy-stress/unit.md)分别有正的常数极限。
 
 ## 格点与复返场
 
