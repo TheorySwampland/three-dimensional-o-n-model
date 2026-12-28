@@ -9,3 +9,4 @@
 | Ga3 | **[增长盒上的有界乘积换律 (1)–(5)](return.md#结论)**。每阶绝对积总和有整阶幂及阶乘分母，误差可取任意预定幂 | Ga1–2、[驻定整圈](../tag/local.md)、[单镜到整壁](../screen/crossbox.md)。保留一份有界外部读数，未识别实际物理三次漂移 |
 | Ga4 | [在有号读数和其余因子之间留一档空白，误差仍按有号真壁计费](gap.md) | Ga3、[反向任意幂](../extended/egress.md)、[三盒](../analytic/remote.md)。末项逐隔一档同时切出 |
 | Ga5 | **[带权有号内测在实际真壁的一阶由驻定端镜距平方根控制，另付任意高幂](mirror.md)**。也可只付驻定端真一阶 | Ga4、[单镜传递](../screen/crossbox.md)、[驻定高带](../analytic/highmix.md)。配置乘的是整份局部权，未给未改样本这样的矩估计 |
+| Ga6 | [带权真壁预测按任意预定幂通过一份有限维驻定磁带分解](column.md) | Ga5、[高磁带](../analytic/highcut.md)、[实核](../analytic/magnetickernel.md)。像空间还可有非磁分量 |

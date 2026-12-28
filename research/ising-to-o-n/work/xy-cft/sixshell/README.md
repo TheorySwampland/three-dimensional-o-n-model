@@ -90,3 +90,6 @@
 | Z82 | **[两个中位数相离时，在 $TN P$ 的一份 $\sigma$ 有限极限中所有活跃盒共享唯一一点 (3)–(6)](occupant.md#真律放大与活跃事件)**。在任一已活跃母盒内，活跃子盒恰为包含此点者，按远点振幅改权后该点均匀 | [内外中位数](../extended/quantile.md)、[近满盒集中](../pulse/cube.md)、[分离盒配对](../pulse/shape.md)。假设 $M/N\to\infty$，末步另选趋于无穷的固定倍率 |
 | Z83 | [给定一只活跃盒后有真鞅与逐次退出公式 (1)–(5)](occupancy.md#给定第一只盒)。未截幅的一阶由子盒体积找回。向上扩大后仍可能退出 | Z82、[外端估计](../pairball/exterior.md)。未证全部包含同一点的盒必活跃 |
 | Z84 | **[每一有限外点也给同一活跃期的真鞅，外积分的条件损失恰为新增体积 (1)–(5)](destination.md#有限的外点)**。可测核在外部紧集上按一阶局部 Lipschitz | Z82–83、[远点控制有限外部](../pairball/faithful.md)、[保球正底](../fixed/weight.md)、[内点的位移](../pairball/wall.md)。外积分损失未等同于退出概率 |
+| Z85 | **[反射双点下，半盒重抽密度为 $(TN)^{-1}$ 量级，整盒为 $T^{-2}$，另一半条件概率之比为 $N/T$ (2)–(5)](midface.md#几何及读数)**。各个高度精确至紧且紧离零 | Z82、Z84、[两侧半壳](../extended/affinity.md)、[一孔换图](../extended/glue.md)。本项不需两个分位数相离 |
+| Z86 | **[单个实际活动在半宽 $R=d^{-\alpha}$ 真壁上的非磁部分只留三次项，乘 $R^3$ 后误差 $O(d^{\gamma+\kappa})$ (1)–(5)](cubic.md#结论)**。磁部分可换成小上确界输入 | [实际两种制备](../activation/split.md)、[实际分块](../activation/block.md)、[整带末壁行](../extended/small.md)、[有限高度消去](../extended/admissible.md)。需 $\xi$ 相对 $\alpha$ 足够小 |
+| Z87 | **[活动的三次向量在每个极限非零方向至多为本荷内端中位数的倒数，且极限系数非正 (1)–(5)](activity.md#在单个时刻取高度)**。非负稀有指标的符号相反 | Z86、[分量分隔](../gas/component.md)、[真壁下限](../activation/floor.md)、[同时切盒](../transmission/finite.md)。不把 $d^{o(1)}$ 当成常数 |

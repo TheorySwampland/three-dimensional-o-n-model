@@ -2524,3 +2524,10 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1348 | [正底路径的两圈报告检验](closure/relay.md)给[单孔向内传递的近三次下界](closure/aperture.md) | X1344、X1335、X1326、[内外乘积](analytic/highmix.md) | W 反设，字母半宽为对数的严格大于一次幂 |
 | X1349 | [半壳交换式](extended/switch.md)与[一孔反射正制备](extended/glue.md)给[一批孔换号的全部顶点](extended/simultaneous.md)和[原半壳的亲和幂](extended/affinity.md) | X1341–1342、X1335、[完整环条件信息](surplus/seam.md) | 在同一上方记录上，分离的各孔按已见荷每改一处多付一份半阶。按固定正概率读取 |
 | X1350 | [局部权之间的空档分解](gas/gap.md)给**[带权内测在真实整壁按正驻定端的镜像计费，保留任意高幂误差](gas/mirror.md)** | X1346、X1332、[实际单镜传递](screen/crossbox.md) | 对有号内测，驻定端消去低磁投影时也可在实际侧使用，内测周围的权不能直接撤去 |
+| X1351 | [有限高度荷的全部真实矩最优指数](extended/cost.md)、[正底板的两向高度](extended/sandwich.md)及[整面指数分布的分位数比较](extended/law.md) | X1340、X1335、[严格正底融合](fixed/fusion.md) | 任一给定有限高度差荷，尚未识别单一振幅档 |
+| X1352 | [镜对插入下另一半盒条件概率之比精确到两中位数之比](sixshell/midface.md) | X1347、X1349、X1336 | 紧且紧离零，还不能断定两中位数可比 |
+| X1353 | [带权真壁的一阶近似通过有限维磁带](gas/column.md) | X1350、[高位磁谱](analytic/highcut.md)、[驻定实核](analytic/magnetickernel.md) | 每一预定幂精度，允许相应固定的高截止 |
+| X1354 | [远壁上的两种实际制备](activation/split.md)给**[任意固定能层的实际磁与非磁分块到近半阶](activation/block.md)**，以及[有界输入的准确非磁行](activation/row.md) | X1339、[整带消去](extended/small.md)、[实际定标](extended/moving.md) | 选择按交叉块取左逆的同一份定标。不要求全部非中性表已有上盖 |
+| X1355 | **[代数时间权的峰上有固定负幂长度的反例段](activation/envelope.md)，[完整速度在内部比半阶多一固定正幂](activation/slow.md)** | X1329、X1312、[实际速度矩阵](extended/matrix.md)、[弱原函数](arrival/select.md) | W 反设，任意聚点。每个对数子窗可用自己的共同参照 |
+| X1356 | [实际权的单枚活动在非磁部分只留三次](sixshell/cubic.md)，[三次首项符号确定且至多内端中位数的倒数](sixshell/activity.md) | X1345、X1354、X1336、[实际可达限制](extended/admissible.md) | 在足够宽的固定负幂壁上，非零极限分量分别受所对应的内端分位限制 |
+| X1357 | [正底路径在每一层有唯一一枚极小局部因子](closure/monomer.md)，[线性半宽单孔下界](closure/width.md)及[多点作用的计数测度极限](closure/contact.md) | X1348、X1350、[真角传播](extended/ray.md)、[正底融合](fixed/fusion.md) | 路径先取一份长制备再读各中间层。极限未与原格上的缩距交换 |
