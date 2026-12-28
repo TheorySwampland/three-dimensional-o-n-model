@@ -12,3 +12,9 @@
 | Te6 | [有限封闭热环两侧的带权转移由全格齐次轴向质量控制](belt.md#原端与接线端) | Te5、[柱曲率](../cofinal/bound.md)、[原格接线证书](../../../../particle-vortex-duality/work/mass/certificate.md#原格不等式) |
 | Te7 | **[非磁荷底低于 $6\gamma$ 时有限热剂量的实际缩放质量有与剂量无关的上盖，且真磁窗给接线四荷下界](window.md#单荷给出的统一下界)** | Te2、Te6、[磁窗配对](../../os/cluster.md)、[中带删弱 Fl12](../flux/weaken.md)、[单端消失 Do3](../dose/wall.md) |
 | Te8 | **[任一份正缩放质量排除该聚点的三次非磁正底，推出 W](mass.md#结论)**。若 W 失败，所有有界热剂量的真实缩放质量在全格距趋零 | Te7、[实际质量 Do6](../dose/mass.md)、[单点选择](../arrival/select.md)。[原格变式](mass.md#不用可见谱识别的变式)只用 Te7、[X1081](../equator/global.md) 与单点选择 |
+
+## 全列推论
+
+| 节点 | 结果 | 直接依赖 |
+|---|---|---|
+| Te9 | [高温侧相关长度、磁化率、李杨边及临界等温线的正规变化，二阶矩长度比严格介于零一](exponent.md) | [X1462](../uniqueness.md)、Te1–2、[Do5–6](../dose/mass.md)、[Do10](../dose/pressure.md)、[质量谱](../../non-gaussianity/spectrum/rank.md#从格点轴谱到质量谱)。单侧质量导数另用 [Do11](../dose/slope.md) |
