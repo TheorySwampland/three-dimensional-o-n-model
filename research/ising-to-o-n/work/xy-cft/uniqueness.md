@@ -126,6 +126,15 @@ $$
 
 由[归一化分类](normalization.md#只需要哪一种唯一性)即得 W 和全部其它正标量归一的结论。测试的共同高矩界使弱收敛给出全矩收敛。[不动场的性质](comparison/fixed.md#从直臂到共形不动场)给非高斯共形磁核，互离点和固定阶位置差商的收敛用[分离点解析性](../ward/flux/chart.md)。这里的结论针对同一最近邻模型的磁场律，没有断言所有物理荷消失，也没有断言其它晶格模型给出相同的场。
 
+## 现有 Lean 声明与新命题
+
+在 $O(2)$ 库的 [Planar.Scaling](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Definition.lean#L25) 中，$S_a$ 对应 IsRawField，$b(a)$ 为 probeNorm，目标是固定非零 $p$ 的 clusterLaws 只有一个元素。位于临界点的自由边界态在这里固定不动，变温行列只在中间的反证中使用。
+
+* [full_limit_iff](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Criterion.lean#L17) 给出这个单点命题与 HasFullLimit 等价，并给出比较不同正单位的等价命题。
+* [scaling_of_full_limit](https://github.com/TheorySwampland/three-dimensional-o-n-model--lean/blob/5ed572197ed1a2ae307f42588ef367eef01f9312/ONModel3D/QuantumFieldTheory/SpinField/Planar/Scaling/Result.lean#L23) 接收 HasFullLimit，输出该探针下的全列场、非高斯四阶亏损、伸缩律、联合重构以及每个竞争单位的分类。其磁维数上端允许 $3/4$，本稿的严格上端另用相对增长。
+* 上述两条都没有单独证明本页要交付的单点命题。这里将 [X1081](equator/global.md)、(8) 和 [X1304](arrival/select.md) 的组合留作研究证明，未作 Lean 核验。[变温行列的旋转](reheat/rotation.md)也单列了移用声明和改动原格前提的界面。
+
+
 ## 依赖次序
 
 下面实线只记录本稿所用方向。每个节点都须结合相应研究页的证明看待。

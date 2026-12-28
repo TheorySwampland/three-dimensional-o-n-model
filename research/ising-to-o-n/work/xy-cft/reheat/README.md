@@ -4,6 +4,7 @@
 
 | 节点 | 结果 | 直接依赖 |
 |---|---|---|
+| Rh0 | [温度随行改变时的磁旋转对称](rotation.md) | [分离角延拓](../../os/angular.md)、滑动红外、根处有正幂的普通历史。适用于 Rh2 的标记、Rh3–4 的质量谱和 Rh6，不需 Rh2–7 |
 | Rh1 | [当温普通纪录传到二荷，三盒代替远臂的裂腿比较](record.md) | [有限温度前缀 (3)–(5)](../../../../particle-vortex-duality/work/mass/drift.md#有限距离需要的估计)、[一次行列式](../../large-charge/conedrop.md)、[裂腿单段](../pole/split.md) |
 | Rh2 | **[当温单根常数一致有界](root.md)** | Rh1、临界 H、[实见证](../aperture/height.md)、[两近纪录](../column/pair.md)、[跨档](../twoleg/jump.md)、[点裂消失](../kelvin/orbit.md) |
 | Rh3 | [给超一次的未来增长时，固定物理前缀有严格普通和二荷增长](prefix.md) | Rh1–2、[两端增长](../aperture/record.md)、[相遇时间](../aperture/interval.md)、[一格增量](../screening/step.md)。无质量时可用 [He5](../heated/lower.md) 取得未来增长 |
