@@ -108,3 +108,4 @@
 | Z100 | **[给定两处低权标记后，在其中一处附近再出现一枚的概率为 $(4\pi C(v,v,v)+o(1))aJ$，出现同档互离两枚为 $(c_B+o(1))a^2J$ (1)–(2)](neighbor.md#结论)**。$J\asymp L$，第二个系数严格正 | Z98–99、[两位置见证](../closure/calibrate.md)。每档几何固定，若系数为正，组的位置在对数档位上渐近均匀 |
 | Z101 | **[两枚跨时零的重抽投影同时靠向时零时，联合磁记录对同一条件积一致绝对连续，端点支配单孔重抽 (1)–(6)](doublecut.md#几何及共同参考律)** | [有限自由框两次删边](../smoothing/pair.md)、[整室外部](../armmotion/outer.md)、[信息的逐片比较](../surplus/seam.md)、[原格秩一投影](../cofinal/rotate.md)。只需开上半侧远表 |
 | Z102 | **[一孔独立重抽的连续磁记录受各荷相反正底插入之和支配，保留整面后按荷给出 (1)、(6)](twocap.md#连续端)** | Z101、[分支内的正点替换](../extended/sectorlaw.md)、[球外读数](../pairball/shell.md)、[一侧有界读数](../hitting/lift.md)、[连续接口](../extended/project.md)。$X$ 比外端间隔足够小，(1) 与该接口给真实五面等价 |
+| Z103 | **[任一固定闭立方壁的室荷相位是六份有向面相位除以任意窄的棱带校正 (1)–(4)](edgephase.md#结论)**。共用一张面时面相位逐格消去 | [一孔重抽](../extended/background.md)、[局部差](../extended/deltalabel.md)、[任意窄面环](../screening/third.md)、[细管](../guard/line.md)、[给定后的远端](../fixed/relay.md)。棱带仍需校正，未给全部原格配置上的守恒 |

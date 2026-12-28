@@ -2555,3 +2555,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1379 | [正驻定单位置高带](calibration/stationary.md)及[移动参数的有限阶转移](calibration/jet.md)给**[单层测量中的形式磁点矩](calibration/kernel.md)**与[实零层上的共同导数](calibration/whitney.md) | [中央留空](relative/lift.md)、[任意预定磁谱](analytic/highcut.md)、[形式磁柱相容](extended/whitney.md) | 实零层附近的有限阶，未断言完整参数级数收敛 |
 | X1380 | [真实与形式磁矩的同一采样多项式](calibration/actual.md)、[点矩的对齐](calibration/chart.md)给**[不依赖窗口的点矩坐标及实际磁速度差](calibration/common.md)** | X1379、X1355、[有限阶移位](extended/sample.md)、[主化相除](sixshell/divide.md) | 以新坐标计算漂移，不将坐标差按二阶小量略去 |
 | X1381 | [整面加单侧](extended/onecut.md)、[两侧同时覆盖](extended/bothcut.md)及[任意中性背景的有限壁网格重抽](extended/background.md) | X1376、X1377、X1370 | 测度类按相邻区域间的荷转移分类，未把所有条件核的系数等同 |
+| X1382 | [一孔荷的局部差](extended/deltalabel.md)、[跨棱角开口的重抽](extended/leak.md)及**[任意有限真壁上正距各片的条件积分类](extended/netcharge.md)** | X1381、[细管](guard/line.md)、[孔间相位](screening/local.md) | 各粗壁按分支求和，所有相容的细标签都出现。只断言测度类 |
+| X1383 | [闭立方体室荷的六面相位及棱带校正](sixshell/edgephase.md) | X1382、[控制圈缩窄](screening/third.md) | 共享的面相位逐格消去，保留各盒校正 |
+| X1384 | [奇簇与远磁点](closure/odd.md)、[三次点的可积上盖](closure/potential.md)、[固定磁柱接触](closure/leg.md)及[消去外端的滤波](closure/border.md) | X1375、X1378、X1380 | 在实际减形式的磁矩中只留同一固定大球内的单、双局部权，尚须处理内端接触和中段 |
