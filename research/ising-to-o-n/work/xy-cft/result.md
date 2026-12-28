@@ -8,6 +8,8 @@
 
 [X1317](activation/visible.md) 进一步把单点条件放宽到每条三次非磁正底轨道自身能生成更低的非磁荷。反复穿出要求在真实访问中由高壁值读到三次正底，并且存在[至多两处集中的高比样本](analytic/twotrace.md)。[X1312](sixshell/summation.md) 给任意物理荷下只改进一个最高矩的充分条件。
 
+[X1391](flux/torsion.md) 排除了无穷阶物理荷。若 W 失败，反例峰上三次正底所生成的群必为有限群，阶数及其中全部底能在各聚点上一致有界。准确定标后的[实际磁漂移](closure/beta.md)与[非磁壳速度](closure/speed.md)均已读到二阶，尚须解决有限阶荷下的位移累积。
+
 [全列选择的粗图](rigidity/README.md)记录已迁移的分工。[X1219–1220](rigidity/dissipation.md) 合用弱原函数和角势平方尾，只在速度低于到真实聚点集距离的预定幂时需要新的端点控制。这里要求没有非磁三次正底。
 
 **驻定参照。** [X1248–1249](realization/README.md) 把通过真实聚点的收敛驻定弧实现为反射正的磁概率场。[X1257](frontier/README.md)、[X1266–1269](tag/README.md) 进一步得到同一报告的整圈分隔，连接[方盒与球面芽](analytic/openring.md)。[X1291](tag/forest.md) 将真实正试验的精度提升到增长盒，[X1295](joining/compare.md) 得强距离上盖，[X1300–1303](arrival/README.md) 给极小漂移的相对精度。
@@ -2560,3 +2562,8 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1384 | [奇簇与远磁点](closure/odd.md)、[三次点的可积上盖](closure/potential.md)、[固定磁柱接触](closure/leg.md)及[消去外端的滤波](closure/border.md) | X1375、X1378、X1380 | 在实际减形式的磁矩中只留同一固定大球内的单、双局部权，尚须处理内端接触和中段 |
 | X1385 | [分离的两枚权](closure/distance.md)、[内端与主区](closure/weight.md)及[两侧的快频消去](closure/end.md)给出**[磁点矩校准以后的实际磁速度](closure/beta.md)** | X1384、X1380、X1378、X1375 | 反例峰的固定步内，磁漂移外多 $+2\pi a^2 P_{\rm m}\mathcal C(v_*,v_*)+o(w+a^2)$，其中 $w$ 为完整速度包络。尚未控制长期累计 |
 | X1386 | [跨棱角的局部标签差](extended/caplabel.md)和[完整矩形网的磁芽预测](extended/netgerm.md) | X1382、[同一分支内的替换](extended/sectorlaw.md)、[开区强投影](aperture/germ.md) | 完整网要求各室 Lipschitz，相对开片取正则位置 |
+| X1387 | [低底激发的实壳](closure/excited.md)、[重新分组](closure/regroup.md)给[非磁三次坐标在不同起层的二阶相容](closure/matching.md)和[含真实测量行的非磁速度方程](closure/speed.md) | X1374、X1378、X1385 | 所用慢速段内保留严格幂，不要求每处活动振幅有下界 |
+| X1388 | [有限面网的磁加权条件密度](extended/netrank.md)、[折片上的荷差](extended/maglabel.md)和[长方体网的开面生成](extended/convextrace.md) | X1382、X1386、[凸壁漏读](separated/aperture.md) | 完整网的真空律，开片投影取正则位置 |
+| X1389 | [逐面分配棱校正](sixshell/cellular.md)及[周期的整格室荷](sixshell/gridphase.md)，[两层网的守恒式](sixshell/crossgrid.md)可在[同一不动场的多层上共用](sixshell/unifgrid.md) | X1382、X1383 | 每层读数在前后两次换网时不改，跨层偏差是逐面稀有事件的带向和 |
+| X1390 | [同层连通簇的指数尾](sixshell/chainbound.md)和[实同态下的重边簇重解](sixshell/balance.md) | X1389、[反向自由盒](entropy/iterate.md) | 在远离固定中性正底点词的整张边界截断到对数宽，不预设实同态有矩 |
+| X1391 | [轴向局部量的严格面积增益](flux/axial.md)及[整盒求和](flux/period.md)给**[每个聚点的每枚物理荷均为有限阶](flux/torsion.md)**，固定能带所生有限群有共同大小及底能上界 | X1390、X628、X722、[真格对称](extended/alphabet.md)、[跨场商群](fixed/quotient.md) | 不假设 W。仍允许额外的有限阶荷，任一有限批只在有限群中相加 |
