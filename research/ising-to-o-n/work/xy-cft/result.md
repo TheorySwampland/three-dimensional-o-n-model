@@ -2598,3 +2598,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1420 | [四通道的入口大跳可限制到任意固定批全正辅助延续的两个对应真簇](sixshell/entrance.md) | X1416、X1407、[端记录的格条件](stress/label.md) | 仍容许薄领本身的路径 |
 | X1421 | [候选边的局部预抽](extended/routeprobe.md)及[可变网格](extended/routemesh.md)给**[直管外两向典型对数密度按长宽比线性增长](extended/routeprice.md)** | X1413、X1417、[自由盒](smoothing/box.md) | 概率界不需要单壁正尾。尚未控制熵 |
 | X1422 | [壳碰撞的扣除](closure/mask.md)、[内外接触](closure/interior.md)、[多点展开](closure/assemble.md)、[两向特解](closure/particular.md)、[异能级消元](closure/frequency.md)给**[固定复杂度非中性词的近二阶余项](closure/precision.md)** | X1418–1419、[插入两向解](extended/green.md) | 一次插入在真实中性表上取值。未给全带权精度 |
+| X1423 | [夹层同号端在不给号时也有确定的配对](sixshell/matching.md)，且**[每对可绕过横色可指定的区域，在各强接触集上有整段条件路](flux/detour.md)** | X1407、[内盒重采](armmotion/update.md)、[开路紧支撑](closure/path.md) | 在振幅上重抽，可对有限个给定的障碍同时要求。未把不同路当成不同簇 |
+| X1424 | [分尺度试验](extended/portmix.md)与[总精度尾](extended/routecost.md)给**[直管外两向对数似然的指数尾，极限相对熵至多线性](extended/portprice.md)** | X1421、[单荷混合](pairball/mix.md) | 在有孔闭壁上有同阶熵下界 |
+| X1425 | **[全带权非中性表的一次插入有严格超一次的误差](closure/gain.md)** | X1419、X1422、[完整消元网络](extended/network.md) | 误差幂依赖带宽及权的间距，尚未给磁投影小于速度的误差 |

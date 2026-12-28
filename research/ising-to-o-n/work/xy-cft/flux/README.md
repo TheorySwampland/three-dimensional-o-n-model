@@ -23,3 +23,4 @@
 | Fl10 | **[每枚实际贯穿簇在两段分别有固定下界的磁化质量](mass.md#结论)**。缺任一枚都会改动开面上的磁荷判别 | Fl4、Fl7–8、[全网开面辨认](../extended/openmesh.md)、[正点真壁](../pairball/wall.md) |
 | Fl11 | **[非磁底能至少为磁四荷与六臂幂之小者](fourth.md)**，若至少一份磁聚点 $L_4>3$ 则 W | Fl10、[真实配对](../risk/jointarms.md)、[磁荷严格凸性](../surface/curvature.md)、[无三次正底的选择](../arrival/select.md)。未证明该磁谱不等式 |
 | Fl12 | **[中带任意删弱下，任一单荷质量与两端磁四荷矩之和至少为 $c t^{d_\chi}$](weaken.md#结论)** | Fl7、Fl10–11、[单轴比较](../risk/uncolored.md)、[删边比较](../../ising-ii/annulus/twist.md)。在两端保留完整格盒，不要求中带磁场有极限 |
+| Fl13 | **[两环夹层的每对同号端在原振幅上有趋一概率绕开横色可指定的任意固定片](detour.md#结论)**。四个强接触集各自有一份条件开路的整个横穿段 | [Z117](../sixshell/matching.md)、[单调重采](../armmotion/update.md)、[条件路形](../closure/path.md)。不同指定可用不同路 |
