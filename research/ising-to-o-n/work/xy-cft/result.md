@@ -2569,3 +2569,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1391 | [轴向局部量的严格面积增益](flux/axial.md)及[整盒求和](flux/period.md)给**[每个聚点的每枚物理荷均为有限阶](flux/torsion.md)**，固定能带所生有限群有共同大小及底能上界 | X1390、X628、X722、[真格对称](extended/alphabet.md)、[跨场商群](fixed/quotient.md) | 不假设 W。仍允许额外的有限阶荷，任一有限批只在有限群中相加 |
 | X1392 | [高概率面值生成全部荷群](sixshell/finitecharge.md)，并且**[全体聚点的整个物理荷群有限且阶数、最大底能均有共同上界](sixshell/allcharge.md)** | X1390–1391、[跨场两孔表](copy/segment.md)、[跨场商群](fixed/quotient.md) | 在一个聚点附近只会出现其商群 |
 | X1393 | [磁与非磁的共同原函数](closure/joint.md)及[包含速度的代数时间权](closure/hull.md)给**[完整速度在整段小于活动平方的必要条件](closure/brake.md)** | X1385、X1387、[速度矩阵方程](extended/matrix.md)、[解析弱原函数](arrival/select.md) | W 失败时在每一磁聚点均可取长度至少为活动倒数某固定正幂的窗口，未排除近于驻定时两项抵消 |
+| X1394 | [只读开面磁记录后的室荷后验支撑是固定子群的陪集](extended/openclass.md) | X1382、X1386、X1388、X1392 | 正插入的混合，未判定子群是否为零 |
+| X1395 | [实际低速段达到活动倒数的任意固定倍](closure/epoch.md)并给[二阶静态抵消式](closure/static.md) | X1393、X1385、X1387 | W 失败的必要条件，整段位移为振幅的小量 |
+| X1396 | [同能荷的平面环区分](clock/class.md)及[两样本条件积的严格偏差上盖](clock/biased.md)，给**[不能分成两枚更低荷时的准确熵率与支撑权指数](clock/shortest.md)** | X1392、[类时平面对易子](operator/timelike.md)、[相位转移](clock/sense.md)、[完整环相对熵率](clock/rate.md)、[支撑权](pulse/weight.md) | 含所有底能最小的非零荷，按平稳试验给定共同环后只剩两个相位候选 |
