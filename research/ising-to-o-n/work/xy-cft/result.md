@@ -2516,3 +2516,7 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1340 | **[局部制备所需的高度指数在荷群上次可加](activation/threshold.md)**，[两向实际壁指数各有极限并夹住整面](activation/wall.md) | X1339、X1335、[正转移](extended/orbit.md)、[两壁混合](pairball/mix.md) | 所有有限高度指数的非磁荷底能至少三，允许子群无限 |
 | X1341 | [多孔条件积满表示和可加总荷](extended/polyhole.md)给[同一余面上所有指定角顶点的密度指数](extended/vertex.md) | [两孔坐标](armmotion/product.md)、[漏第三孔](screening/third.md)、[两端编号](hitting/label.md)、X1339–1340 | 表示本身不要求 W 失败，指数用反例窗口 |
 | X1342 | **[若 W 失败，任意指定的有限多只正离方孔在上半空间对数配分中都须有主阶混合差分](extended/interaction.md)** | X1334–1335、X1340–1341 | 对每个固定阶，给定共同余面后每孔独立取两份真样本。概率下界可依赖几何及阶数 |
+| X1343 | [若两中位数相离，放大真律后所有活跃盒共有唯一一点](sixshell/occupant.md)，[扩盒至退出前的真鞅](sixshell/occupancy.md) | X1336、[近满母盒](pulse/cube.md)、[外壁行](pairball/exterior.md) | 不保证扩盒后仍然活跃 |
+| X1344 | [有限实报告上同时保持两向预测及两向删边的精确指数](closure/beacon.md)，[单孔余量获得任意三以下的幂](closure/shave.md) | X1337–1338、X1326、X1332 | 尚无严格超过三的幂 |
+| X1345 | [好外圈上的有号比较](gas/collar.md)给[异常分量的单枚局部权](gas/component.md) | X1329、[驻定端较大的情形](analytic/positivepeak.md)、[局部试验](joining/thin.md)、[内外乘积](analytic/highmix.md) | 从实际端返回驻定端，异常分量允许权为零 |
+| X1346 | **[实际底律上用一组有界局部因子和一份有界外测实现正驻定参照，误差为任意预定幂](gas/return.md)** | X1345、[正驻定整圈](tag/local.md)、[单镜整体传递](screen/crossbox.md)、[同时删边](smoothing/sum.md) | 对全部增长盒测试一致，各阶活动绝对积总和都有小幂。尚须处理外测和跨尺度变化 |
