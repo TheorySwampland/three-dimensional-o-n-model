@@ -2508,3 +2508,7 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1332 | [高带的三角下降](extended/descent.md)给**[完整外部真预测的反向任意高幂，另付最高矩的近半阶](extended/egress.md)** | X1331、[正向高度](extended/wind.md)、[两向模板](extended/both.md) | 乘在外测实际的上确界上。允许内测高度任意 |
 | X1333 | **[若 W 失败，单枚高比检验在实际律上恰有近 $\rho$ 次的质量，各中间壁准确达到半阶和三次衰减](activation/pair.md)** | X1312、X1315、X1329、X1332、[有界余项分解](equator/remainder.md) | 驻定端的概率可要求达到任意预定高幂。指数对数比趋于无穷须按子列 |
 | X1334 | [平移稀释在自由壁上也有任意高幂的例外精度](activation/spread.md)给**[直接用高似然事件制备非零三次正底，归一高度恰为近负 $\rho/2$ 次](activation/profile.md)** | X1333、[自由图差分](concentration/wall-motion.md)、[双向筛选](extended/endpoint.md)、X1317、X1298 | 归一仅除以实际壁一阶。以 W 失败为前提 |
+| X1335 | [后段的全部有限能量列有双侧半阶逼近](extended/active.md)，[两端在同一真壁上同阶](extended/reciprocal.md)给**[已见轨道在整面上的振幅平方质量都在近负半阶](extended/level.md)** | X1334、X1331、[整面投影](pairball/reverse.md)、[两端制备](pairball/wall.md) | 只对一处实际激活的轨道，允许相距次幂的多档 |
+| X1336 | [同时选出两端各自有幂尾的中位数](extended/quantile.md)，[夹住整面振幅且给两向坐标下界](extended/bracket.md) | X1335、[小盒混合](pulse/cube.md)、[正行](extended/ray.md) | 远端与中心中位数 $N\lesssim M$，未得反向 |
+| X1337 | [实际镜对下同一真壁两向删边密度各为近负半阶](sixshell/paired.md)，[任一两孔条件积上整块有同一密度指数](sixshell/offdiag.md) | X1333–1335、X1332、[两孔满性](armmotion/product.md)、[共同编号](hitting/label.md) | 后一条用条件积概率，任意修整前的事件不能直接换真概率上界 |
+| X1338 | [双切稀有事件在任意对数宽的实报告上重现](closure/screening.md) | X1326、X1332、[同图分隔](relative/matched.md)、[两色望远](density/balance.md) | 允许抹去与宽度成比例的字母，仍需控制双切概率 |
