@@ -2558,3 +2558,5 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1382 | [一孔荷的局部差](extended/deltalabel.md)、[跨棱角开口的重抽](extended/leak.md)及**[任意有限真壁上正距各片的条件积分类](extended/netcharge.md)** | X1381、[细管](guard/line.md)、[孔间相位](screening/local.md) | 各粗壁按分支求和，所有相容的细标签都出现。只断言测度类 |
 | X1383 | [闭立方体室荷的六面相位及棱带校正](sixshell/edgephase.md) | X1382、[控制圈缩窄](screening/third.md) | 共享的面相位逐格消去，保留各盒校正 |
 | X1384 | [奇簇与远磁点](closure/odd.md)、[三次点的可积上盖](closure/potential.md)、[固定磁柱接触](closure/leg.md)及[消去外端的滤波](closure/border.md) | X1375、X1378、X1380 | 在实际减形式的磁矩中只留同一固定大球内的单、双局部权，尚须处理内端接触和中段 |
+| X1385 | [分离的两枚权](closure/distance.md)、[内端与主区](closure/weight.md)及[两侧的快频消去](closure/end.md)给出**[磁点矩校准以后的实际磁速度](closure/beta.md)** | X1384、X1380、X1378、X1375 | 反例峰的固定步内，磁漂移外多 $+2\pi a^2 P_{\rm m}\mathcal C(v_*,v_*)+o(w+a^2)$，其中 $w$ 为完整速度包络。尚未控制长期累计 |
+| X1386 | [跨棱角的局部标签差](extended/caplabel.md)和[完整矩形网的磁芽预测](extended/netgerm.md) | X1382、[同一分支内的替换](extended/sectorlaw.md)、[开区强投影](aperture/germ.md) | 完整网要求各室 Lipschitz，相对开片取正则位置 |
