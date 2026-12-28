@@ -2547,3 +2547,5 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1371 | [两枚以内的硬标记展开](closure/mark.md)、[扣去近处伙伴后的二阶壳差](closure/shell.md)及[取样消去激发](closure/sample.md) | X1361、X1362、[准确投影](extended/terminal.md) | 近处标记对有固定截断，尚需和正向坐标的变化核对 |
 | X1372 | [至三全带的联合检验](gas/test.md)给**[消去磁带后由真实局部计数读取全部非磁三次响应](gas/cancel.md)**及[普通体积积分公式](gas/response.md) | X1361、X1365、X1368、X1354、[有限高度](extended/restriction.md) | 一份固定有限的高磁截止。计数可与输入重叠，误差有高于半阶的严格正幂 |
 | X1373 | **[在磁模板确定的基下，实际伸缩矩阵的磁与非磁交叉块首项恰为物理插入导数](gas/matrix.md)** | X1372、X1355、[伸缩矩阵](extended/moving.md)、[基点响应](extended/base.md) | 真实正交化后两向成立。没有断言原基的同阶交叉块可略去换基项 |
+| X1374 | [长正行与有限带的费用](closure/cost.md)、[磁点碰撞](closure/nested.md)和[长段取样](closure/readout.md)给**[正底实际速度与两次标记的漂移式](closure/drift.md)** | X1371、X1365、[原表移位](extended/series.md) | 保留完整伸缩矩阵和同一细层扣近处伙伴的坐标，误差按振幅平方与速度之和比较 |
+| X1375 | [任意固定磁词的准确非磁行](gas/general.md)配合[两中心的壳](gas/centre.md)和[两段反演](gas/inversion.md)，给**[任意单个非磁三次槽在磁商中的绝对首项](gas/slot.md)** | X1373、X1354、[原格共形流](extended/turn.md)、[单槽检测](witness/injective.md) | 允许磁三层重数。控制读数本身，保留同一组磁商，不要求矩阵范数乘对数时间趋零 |

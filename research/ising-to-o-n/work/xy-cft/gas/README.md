@@ -20,3 +20,7 @@
 | Ga14 | **[消去有限磁带后，可由局部低权计数替代原输入，通过三次时有严格正幂余量](cancel.md)** | Ga7、Ga13、[Z98](../sixshell/octave.md)、[Ac14](../activation/block.md)、[Ac15](../activation/row.md)。计数与输入允许用同一样本 |
 | Ga15 | [磁低层消去后的真实三次非磁响应恰为普通全空间积分](response.md) | Ga14、Ga11 的缩壁方法、[整带准确行](../extended/terminal.md) |
 | Ga16 | **[磁模板的伸缩交叉块除以 $a$ 恰给 $-4\pi\mathcal C(v_*)$ 的对应块](matrix.md)** | Ga15、[慢速余量](../activation/slow.md)、[伸缩矩阵](../extended/moving.md)、[球内簇](../copy/fusion.md)。采用磁模板张成的图及其正交补，未消去换基项 |
+| Ga17 | [对任意固定磁词同时读取准确三次行在磁图外的首项](general.md) | Ga14–16。非三次层用两个倍率的线性方程，三次层仍留同一模板图 |
+| Ga18 | [以固定两中心的伸缩和旋转消去三以下及同层非对称项](centre.md) | [旋转壳](../extended/rotation.md)、[固定中心配对](../extended/probe.md)。本项不需接近实际活动 |
+| Ga19 | [一枚对称三次点配全部磁词可由对面小盒准确行读取](inversion.md) | Ga17–18、[真实特殊共形运动](../extended/turn.md)、[实际分块](../activation/block.md)。取相同的两段对数长度，外测几何任意固定互离 |
+| Ga20 | **[一枚非磁三次槽扣除磁分量后，真实数值除以 $a$ 恰为基点插入的球孔有限部之差](slot.md)** | Ga17、Ga19、[单槽商](../extended/modulo.md)。包括所有三次激发，允许任意磁三次重数 |
