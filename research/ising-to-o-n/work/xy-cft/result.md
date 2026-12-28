@@ -2595,3 +2595,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1417 | [立方壁的球面向量](extended/shellscore.md)、[二点预测的负对数尾](extended/walllog.md)和[交替桥的熵比较](extended/bridgeentropy.md) | X1413、[物理融合](copy/fusion.md)、[真球等距](oddgain/fixed.md) | 线性熵上盖还需正尾 |
 | X1418 | [多壳相加](closure/sum.md)、[带投影](closure/band.md)、[外端退出](closure/outside.md)、[逐荷定标](closure/gauge.md)给**[任意固定能层的异荷块首项](closure/normal.md)** | X1414、[按荷定标](extended/moving.md) | 给原基上的逐荷矩阵元 |
 | X1419 | [单点接触](closure/local.md)、[多点体积分](closure/volume.md)、[普通表首项](closure/ordinary.md)、[多孔计数](closure/packing.md)、[变尺度网](closure/region.md)、[长链交换子](closure/carry.md)给**[全带权非中性表的一阶极限](closure/norm.md)** | X1418、[消元图](extended/network.md)、[偏移表](extended/offset.md) | 真实非中性距离与活动同阶。尚无全部二阶余项 |
+| X1420 | [四通道的入口大跳可限制到任意固定批全正辅助延续的两个对应真簇](sixshell/entrance.md) | X1416、X1407、[端记录的格条件](stress/label.md) | 仍容许薄领本身的路径 |
+| X1421 | [候选边的局部预抽](extended/routeprobe.md)及[可变网格](extended/routemesh.md)给**[直管外两向典型对数密度按长宽比线性增长](extended/routeprice.md)** | X1413、X1417、[自由盒](smoothing/box.md) | 概率界不需要单壁正尾。尚未控制熵 |
+| X1422 | [壳碰撞的扣除](closure/mask.md)、[内外接触](closure/interior.md)、[多点展开](closure/assemble.md)、[两向特解](closure/particular.md)、[异能级消元](closure/frequency.md)给**[固定复杂度非中性词的近二阶余项](closure/precision.md)** | X1418–1419、[插入两向解](extended/green.md) | 一次插入在真实中性表上取值。未给全带权精度 |
