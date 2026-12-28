@@ -2601,3 +2601,10 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1423 | [夹层同号端在不给号时也有确定的配对](sixshell/matching.md)，且**[每对可绕过横色可指定的区域，在各强接触集上有整段条件路](flux/detour.md)** | X1407、[内盒重采](armmotion/update.md)、[开路紧支撑](closure/path.md) | 在振幅上重抽，可对有限个给定的障碍同时要求。未把不同路当成不同簇 |
 | X1424 | [分尺度试验](extended/portmix.md)与[总精度尾](extended/routecost.md)给**[直管外两向对数似然的指数尾，极限相对熵至多线性](extended/portprice.md)** | X1421、[单荷混合](pairball/mix.md) | 在有孔闭壁上有同阶熵下界 |
 | X1425 | **[全带权非中性表的一次插入有严格超一次的误差](closure/gain.md)** | X1419、X1422、[完整消元网络](extended/network.md) | 误差幂依赖带宽及权的间距，尚未给磁投影小于速度的误差 |
+| X1426 | [正底点词下的磁矩和同步半和差](flux/polar.md)给**[任意物理非零荷的正底与最低磁单态的三点值严格负](flux/thermal.md)**，并[严格压低非空中性磁词](flux/strict.md) | [正底配对](fixed/fusion.md)、[小壁对齐](pairball/gap.md)、[首单态](oddgain/simple.md)、[磁正性](oddgain/positive.md)、[守恒层](oddgain/conserved.md)、[物理应力](pairsector/conformal.md) | 严格负号位于能量低于三的磁槽 |
+| X1427 | **[混合能量严格超过物理荷及磁荷各自底能之和](flux/offset.md)** | X1426、[整荷到达](pairball/reach.md)、[二次展开的单腿](oddgain/control.md)、[磁球面高矩](oddgain/fixed.md) | 两个荷都非零。没有给纯物理荷的额外下界 |
+| X1428 | [壁上端迹同时避开异色双臂和交迹](sixshell/tracehit.md)，[绕路可另避开临时端表的异色冲突](sixshell/sieve.md) | X1423、[开迹抽取](risk/jointarms.md)、[窄缝](clock/seam.md) | 首批指定片固定，后加端表的距离与比值可按小幂缩小 |
+| X1429 | [有背景的换路](extended/routeword.md)给[同室荷的外测双向幂](extended/sectorpower.md)、[磁球正负矩](extended/mirrorpower.md)及[同荷物理角比值矩](extended/signedpower.md) | X1424、[分室](extended/chamber.md)、[整角正锥](cofinal/polar.md) | 先固定互离几何，余量可随背景而变 |
+| X1430 | [保球运动](extended/anglecost.md)、[共同环最小条件原子](extended/phasefloor.md)和**[每枚候选的真空似然率](extended/phasepressure.md)** | X1429、[两孔标签](hitting/label.md)、[完整环](clock/rate.md)、[同能辨认](clock/class.md) | 真空中每个非平凡候选的率严格高于该荷底能 |
+| X1431 | [活动读数](closure/detector.md)及[非磁原函数的校正](closure/energy.md)，另有[短路](closure/radial.md)给[解析高度的严格超一次原函数余项](closure/curl.md) | X1425、X1422、X1419、[实解析配对](transport/force.md) | 非磁功还含 $O(w a^{2+\delta})$。实际磁力的相对精度另需证明 |
+| X1432 | **[重新抽取两色时闭壁荷读出两种端号奇偶之积，任一色的差异集可判对色奇偶](sixshell/bit.md)** | X1423、X1407、[棱带校正](sixshell/edgephase.md) | 连续极限前的判别误差可在所有互补片中同时控制 |

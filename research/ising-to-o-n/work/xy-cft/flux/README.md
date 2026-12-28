@@ -24,3 +24,12 @@
 | Fl11 | **[非磁底能至少为磁四荷与六臂幂之小者](fourth.md)**，若至少一份磁聚点 $L_4>3$ 则 W | Fl10、[真实配对](../risk/jointarms.md)、[磁荷严格凸性](../surface/curvature.md)、[无三次正底的选择](../arrival/select.md)。未证明该磁谱不等式 |
 | Fl12 | **[中带任意删弱下，任一单荷质量与两端磁四荷矩之和至少为 $c t^{d_\chi}$](weaken.md#结论)** | Fl7、Fl10–11、[单轴比较](../risk/uncolored.md)、[删边比较](../../ising-ii/annulus/twist.md)。在两端保留完整格盒，不要求中带磁场有极限 |
 | Fl13 | **[两环夹层的每对同号端在原振幅上有趋一概率绕开横色可指定的任意固定片](detour.md#结论)**。四个强接触集各自有一份条件开路的整个横穿段 | [Z117](../sixshell/matching.md)、[单调重采](../armmotion/update.md)、[条件路形](../closure/path.md)。不同指定可用不同路 |
+
+## 正底背景中的磁矩
+
+| 节点 | 结果 | 依赖 |
+|---|---|---|
+| Fl14 | [与全正小壁作半和差，给任意中性正底词背景下的逐磁词上盖和同步二次式](polar.md#逐词上盖) | [非负正底点](../fixed/bright.md)、[两角比较](../../ising-ii/annulus/twist.md)、[同步重叠](../oddgain/neutral.md) |
+| Fl15 | **[任一非零物理荷同首个磁单态的三点常数严格负](thermal.md#结论)** | Fl14、[首单态正定标](../oddgain/simple.md)、[守恒层](../oddgain/conserved.md)、[完整应力](../pairsector/conformal.md) |
+| Fl16 | [正底对严格压低任意非空中性磁荷词的模](strict.md#结论) | Fl14–15、[磁荷底词的正定标](../oddgain/positive.md) |
+| Fl17 | **[内部非零权 $k$ 与物理非零荷 $\chi$ 的共同能量严格高于 $d_\chi+L_k$](offset.md#结论)** | Fl14–15、[整荷到达](../pairball/reach.md)、[单腿的局部测试](../oddgain/control.md)、[逐磁荷最低层](../surface/curvature.md)。在空隙两侧重复同步正因子，取等给矩阵恒等式，再用首单态二阶平移项消去 |
