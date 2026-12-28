@@ -2520,3 +2520,7 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1344 | [有限实报告上同时保持两向预测及两向删边的精确指数](closure/beacon.md)，[单孔余量获得任意三以下的幂](closure/shave.md) | X1337–1338、X1326、X1332 | 尚无严格超过三的幂 |
 | X1345 | [好外圈上的有号比较](gas/collar.md)给[异常分量的单枚局部权](gas/component.md) | X1329、[驻定端较大的情形](analytic/positivepeak.md)、[局部试验](joining/thin.md)、[内外乘积](analytic/highmix.md) | 从实际端返回驻定端，异常分量允许权为零 |
 | X1346 | **[实际底律上用一组有界局部因子和一份有界外测实现正驻定参照，误差为任意预定幂](gas/return.md)** | X1345、[正驻定整圈](tag/local.md)、[单镜整体传递](screen/crossbox.md)、[同时删边](smoothing/sum.md) | 对全部增长盒测试一致，各阶活动绝对积总和都有小幂。尚须处理外测和跨尺度变化 |
+| X1347 | [在不平衡分支，各有限外点的改权皆给真鞅，外点体积分的损失恰为新增长方体差上的积分](sixshell/destination.md) | X1343、[外点](pairball/faithful.md) | 未识别为实际退出率 |
+| X1348 | [正底路径的两圈报告检验](closure/relay.md)给[单孔向内传递的近三次下界](closure/aperture.md) | X1344、X1335、X1326、[内外乘积](analytic/highmix.md) | W 反设，字母半宽为对数的严格大于一次幂 |
+| X1349 | [半壳交换式](extended/switch.md)与[一孔反射正制备](extended/glue.md)给[一批孔换号的全部顶点](extended/simultaneous.md)和[原半壳的亲和幂](extended/affinity.md) | X1341–1342、X1335、[完整环条件信息](surplus/seam.md) | 在同一上方记录上，分离的各孔按已见荷每改一处多付一份半阶。按固定正概率读取 |
+| X1350 | [局部权之间的空档分解](gas/gap.md)给**[带权内测在真实整壁按正驻定端的镜像计费，保留任意高幂误差](gas/mirror.md)** | X1346、X1332、[实际单镜传递](screen/crossbox.md) | 对有号内测，驻定端消去低磁投影时也可在实际侧使用，内测周围的权不能直接撤去 |

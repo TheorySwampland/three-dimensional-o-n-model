@@ -7,3 +7,5 @@
 | Ga1 | [好外圈上的两向有号比较及多圈存在性](collar.md) | [正向上盖](../analytic/positivepeak.md)、[地方试验](../joining/thin.md)、[驻定端内外乘积](../analytic/highmix.md)。多圈的联合上盖只用在 $p$ 端 |
 | Ga2 | [异常位置按分量只放一枚权](component.md)。正向过大的分量在驻定端可直接舍去，非小活动位置互相分离 | Ga1、[有限多球](../leaf/separate.md)、[实际切盒](../analytic/remote.md) |
 | Ga3 | **[增长盒上的有界乘积换律 (1)–(5)](return.md#结论)**。每阶绝对积总和有整阶幂及阶乘分母，误差可取任意预定幂 | Ga1–2、[驻定整圈](../tag/local.md)、[单镜到整壁](../screen/crossbox.md)。保留一份有界外部读数，未识别实际物理三次漂移 |
+| Ga4 | [在有号读数和其余因子之间留一档空白，误差仍按有号真壁计费](gap.md) | Ga3、[反向任意幂](../extended/egress.md)、[三盒](../analytic/remote.md)。末项逐隔一档同时切出 |
+| Ga5 | **[带权有号内测在实际真壁的一阶由驻定端镜距平方根控制，另付任意高幂](mirror.md)**。也可只付驻定端真一阶 | Ga4、[单镜传递](../screen/crossbox.md)、[驻定高带](../analytic/highmix.md)。配置乘的是整份局部权，未给未改样本这样的矩估计 |
