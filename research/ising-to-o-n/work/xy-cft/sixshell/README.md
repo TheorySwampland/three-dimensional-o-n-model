@@ -118,3 +118,5 @@
 | Z110 | **[任一固定磁聚点的物理荷群有限 (1)–(3)](finitecharge.md#结论)** | Z105、Z108、[Fl3](../flux/torsion.md)。约掉高概率标签所生子群，余群只在稀有边上传递，逐簇消去。无需预设存在非零有限商 |
 | Z111 | **[所有磁聚点有共同的荷群大小和荷底能上界 (1)–(2)](allcharge.md#结论)** | Z110、[两孔常数代表](../copy/segment.md)、[物理谱连续](../copy/physical.md)、[漏孔比较](../screening/third.md)、[Fl3](../flux/torsion.md)。每个聚点附近的群均为其商群 |
 | Z112 | **[给折片去棱记录后，内外小盒全部体磁的条件信息及有界相关至多为尺度比的 $b$ 次，任意 $b<\Delta_2$ (1)–(2)](wedge.md#结论)**。一般聚点仍有 $b>1$ | [单侧分隔](fan.md#结论)用[原格分段](../twoleg/ramp.md)、[精度计划](../twoleg/design.md)、[取盒](../aperture/mesh.md)、[触线](../aperture/factorial.md)。再用[框外回返](../surplus/return.md)、[固定场二荷率](../pairball/charge.md)、[E265](../extended/netgerm.md)。先在有限精度两端递推，整壳补表只放在费用估计中 |
+| Z113 | **[四端单侧比值恰为四通道开闭约束不锁住奇偶的概率 (1)–(2)](quad.md#结论)** | [Fl8 的单侧权](../flux/socket.md#给无号记录再指定终端)。取 $10,01$ 两份独立角，每内点四通道号乘积为正。$d_\chi<6\gamma$ 时每侧都须以趋一概率强制四终端的号乘积 |
+| Z114 | **[给两份角在任意正距内壁对齐，指定一对通道仍须在薄领里相接 (1)–(4)](against.md#结论)** | Z113、[Fl8](../flux/socket.md)、[E263](../extended/netcharge.md)。对齐可预选任一轴反射。薄领宽度固定后取极限 |
