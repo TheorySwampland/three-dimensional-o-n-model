@@ -2582,3 +2582,5 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1404 | [同一开闭上的十六种改号](flux/reset.md)给**[内部反射在整个荷群上满足 $2(1+\iota)=0$](flux/reflection.md)** | X1390、X1392、[原格无号密度](risk/uncolored.md)、[两色截断穿越](risk/bands.md) | 奇数阶部分上的内部反射只能取反。未排除反射取反的荷或二阶荷 |
 | X1405 | [正点试验中实际开闭的四个交集各自带有跨环连续统](flux/contact.md) | X1404、[同一网格面值](sixshell/cellular.md) | 在伸缩极限中成立，交集在固定壁的截面维数严格小于一。仍可有四个不同连续统 |
 | X1406 | [折角单侧分隔](sixshell/fan.md)及[双侧绕行的严格线幂](sixshell/wedge.md)，给**[漏棱号为零](extended/opencorner.md)及[全网由各开面辨认室荷](extended/openmesh.md)** | X1394、X1398、[整网磁芽](extended/netgerm.md)、[框外回返](surplus/return.md) | 开面联合辨认。未证明单面可在尖锐边界局部实施群元 |
+| X1407 | **[正底能量至三的长环恰有四色号各一枚截断穿越簇](flux/count.md)**。在固定足够长的环上还给[两侧各自全正真空配分的四端判据](flux/socket.md) | X1404、[截断穿越](risk/bands.md)、[两壁混合](pairball/mix.md)、[真壁上盖](pairball/wall.md)、[单环检验](clock/three.md) | 两侧都须允许每色各自的异号，却禁止两色同时异号。适用所有非零 $d_\chi<6\gamma$ |
+| X1408 | [固定磁检测的两尺度读法](closure/magnetic.md)与[真实后验中的形式导数](closure/tangent.md)，给[三次磁块和驻定漂移导数的矩阵对数相似](closure/jacobian.md)及[有界磁谱的解析读法](closure/spectrum.md) | X1403、X1385、[真实后验](extended/feedback.md)、[移动图](extended/model.md)、[实际三次行](extended/readback.md) | 矩阵绝对精度用 Whitney 延拓，解析替代沿有界谱方向保持所需的一次小量 |
