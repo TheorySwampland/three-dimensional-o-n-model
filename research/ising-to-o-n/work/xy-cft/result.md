@@ -2571,7 +2571,10 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1393 | [磁与非磁的共同原函数](closure/joint.md)及[包含速度的代数时间权](closure/hull.md)给**[完整速度在整段小于活动平方的必要条件](closure/brake.md)** | X1385、X1387、[速度矩阵方程](extended/matrix.md)、[解析弱原函数](arrival/select.md) | W 失败时在每一磁聚点均可取长度至少为活动倒数某固定正幂的窗口，未排除近于驻定时两项抵消 |
 | X1394 | [只读开面磁记录后的室荷后验支撑是固定子群的陪集](extended/openclass.md) | X1382、X1386、X1388、X1392 | 正插入的混合，未判定子群是否为零 |
 | X1395 | [实际低速段达到活动倒数的任意固定倍](closure/epoch.md)并给[二阶静态抵消式](closure/static.md) | X1393、X1385、X1387 | W 失败的必要条件，整段位移为振幅的小量 |
-| X1396 | [同能荷的平面环区分](clock/class.md)及[两样本条件积的严格偏差上盖](clock/biased.md)，给**[不能分成两枚更低荷时的准确熵率与支撑权指数](clock/shortest.md)** | X1392、[类时平面对易子](operator/timelike.md)、[相位转移](clock/sense.md)、[完整环相对熵率](clock/rate.md)、[支撑权](pulse/weight.md) | 含所有底能最小的非零荷，按平稳试验给定共同环后只剩两个相位候选 |
+| X1396 | [同能荷的平面环区分](clock/class.md)及[两样本条件积的严格偏差上盖](clock/biased.md)复得 X963 的检验，推广为**[不能分成两枚更低荷时的准确熵率与支撑权指数](clock/shortest.md)** | X963、X1392、[类时平面对易子](operator/timelike.md)、[相位转移](clock/sense.md)、[支撑权](pulse/weight.md) | X963 已含全群的最低非零层。此处也含每个群元的最低非平凡层，平稳试验下给定共同环后只剩两个相位候选 |
 | X1397 | [多孔相位误判下界按孔数相加](clock/puncture.md)，面积代价幂由 $2d-2$ 改进至任意 $d-2+\epsilon$ | X1396、[任意幂分离](analytic/highmix.md)、[局部实施](pulse/phase.md) | $d$ 取在这枚群元不平凡的最小底能。允许各孔有自己的预测量 |
 | X1398 | [棱线的分段叠加](extended/segmentlaw.md)、[局部号的完备性](extended/localclass.md)、[漏棱条件似然上尾](extended/linekernel.md)给[非零不可辨号的弯切口配对下界](extended/bentcut.md) | X1394、X1388、X1392、[交点信息界](guard/translate.md) | 允许切口窄化后取极限，未得收缩上界 |
 | X1399 | [原函数插值](closure/smooth.md)、[最小群阶处的同图性](closure/endpoint.md)、[速度模二阶差](closure/bend.md)给**[在低速窗中还有归一化的近核速度](closure/kernel.md)** | X1392–1393、X1395、[对称速度方程](extended/codazzi.md) | W 失败的必要条件，活动量取自真实离散时刻 |
+| X1400 | [按整个余面任意分割选择局部制备](clock/select.md)，给**[保留孔内自选一色后的误判下界及带噪线性预测下界](clock/freeaxis.md)** | X1396–1397、X963、X1083、X843、[任一色制备](oddgain/margin.md)、[全物理热迹](copy/purity.md) | 选轴可依赖孔外全部记录。$L$ 为带噪线性窗的总平方范数开方，均方误差下界幂为 $(d-2+\epsilon)/(2-\Delta)$ |
+| X1401 | [弯切口的双向权和两副本交换的对角积分](extended/twistline.md) | X1398 | 两副本仍需共同磁角 |
+| X1402 | [低速段的直线切向](closure/level.md) | X1399、[正底速度导数](extended/slope.md) | 以真实位移作单位，可小于任意活动幂 |
