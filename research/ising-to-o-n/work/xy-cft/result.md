@@ -2617,3 +2617,9 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1439 | [端簇磁化质量的互相奇异](sixshell/separate.md)、[两色同时接线的二荷幂](sixshell/stagger.md)给[允许先删已读位置的分割检验](sixshell/partition.md) | X1432、X1428、[双旗](screen/pairflag.md)、[真二荷](aperture/kernel.md)、[实场交比](channel/sign.md) | 只按振幅选色，固定细集可按低于二荷的维数先测，尚不能读完闭壁 |
 | X1440 | [低速窗口外的一步](closure/every.md)和[共同势](closure/join.md)给**[双侧各有任意固定倍 $a^{1-\kappa}$ 长度的超低速弧](closure/span.md)**，其上速度均为 $o(a^{2+\kappa})$ | X1434、X1393、X1395、X1399、X1403 | 允许活动在中间趋于极小。弧长没有直接给净位移 |
 | X1441 | [活动无下界时的非中性上盖](closure/envelope.md)、[能量按磁净位移展开](closure/frozen.md)给[长段共用一个三次多项式的近临界集合](closure/cubic.md) | X1440、X1434、X1422 | 给长于活动的一段上磁势与非磁立方的差。未排除沿近临界集合移动 |
+| X1442 | [两份有序局部删弱的首磁单态若相同则全部远处磁矩相同](flux/ordered.md)，故**[有额外荷时切出一只自由洞的首磁单态系数严格负](flux/hole.md)** | X1426–1427、[内删权的全部荷](sixshell/cut.md)、[厚插入](pairball/radial.md)、[单镜传递](screen/crossbox.md) | 固定物理尺度的小洞，可缩小。未要求最近邻键能已经定标 |
+| X1443 | [真壁合并与多代线性界](flux/buffer.md)给[逐代小洞在外壁的纯磁替代](flux/dilution.md)，可在真正的删边图上[严格增大磁四荷传递幂](flux/attenuation.md) | X1442、X1427、X659、[多盒增边](../ising-ii/annulus/twist.md) | 有额外荷且其最低能量高于首个磁单态时，误差在固定外壁计 |
+| X1444 | **[单点条件放宽为 $L_4\ge3$ 即 W](flux/threshold.md)** | X1443、X1411、X1415、X1296 | 若 W 失败，每一份聚点都严格 $L_4<3$。尚需排除整个剩余区间 |
+| X1445 | [赔率的普通环检验](extended/ringtest.md)、[多孔匹配](extended/manyphase.md)、[角锥上的正转移](extended/radialpositive.md)与[可选制备](extended/adaptivephase.md)给[保一色及带噪观测下的误判下界](extended/colorodds.md) | X1438、X1400、[中带换轴](pulse/cap.md) | 在 $N$ 个孔上至少为 $c N r^d/\sqrt{\log(1/r)}$，按文中的互离与剂量限制 |
+| X1446 | [每格按局部振幅只留一色仍可恢复磁窗](sixshell/selector.md)、[逐批的四角耦合检验](sixshell/jointcost.md)及[按磁权二的维数抹去强接触](sixshell/thinset.md) | X1439、X1432、[骨架重采](closure/skeleton.md) | 最后一项在支撑中保留指定的正比值，不是一致高概率断开 |
+| X1447 | [单轨道慢速段](closure/strip.md)、[远离段端后速度贴近磁层](closure/cone.md)给[一维磁层的穿越长度上界及全表提升](closure/crossing.md) | X1440–1441、[速度变号](occupation/sign.md)、[物理表提升](extended/lift.md) | 磁秩一，单条非磁三次正底轨道且自三点正。仍可沿无端点的弧循环 |
