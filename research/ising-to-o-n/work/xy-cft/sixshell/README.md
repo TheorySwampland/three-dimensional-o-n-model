@@ -99,3 +99,7 @@
 | Z91 | **[所有固定倍率共用两向真壁高度 $U=1/\lvert f\rvert$，各有幂次双尾 (1)–(2)](unit.md#结论)**。本阶系数为零的非磁三次正底在两向都超过任意固定倍 $U$ | Z86–87、Z90、[活动的真空上盖](../gas/source.md)、[中位数下界](../closure/floor.md)、[两壁混合](../pairball/mix.md)。先取实际极限再对固定倍率作上确界 |
 | Z92 | **[同一高度的两向壁估计、真实整面强截断和局部制备的全部最优范数 (1)–(5)](planeunit.md#同一高度的双向估计)** | Z91、[严格外部传递](../pairball/faithful.md)、[实际热板](../extended/sandwich.md)、[保范数提纯](../extended/cost.md)。不把截后的一阶当成原列的一阶 |
 | Z93 | **[任一固定倍率的近满盒平均都集中在 $T_\chi=1/(8a c_\chi)$ (1)–(2)](fullwall.md#结论)**。不另要求向外大盒的最终极限 | Z86–87、Z91、[同层低权试验](../closure/width.md)、[两位置估计和外路径](../closure/calibrate.md)。不引用该文的近满盒前提 |
+| Z94 | **[低权指标的纯非磁三次项，系数除以 $a$ 也趋于 $v$ (1)–(3)](seed.md#一枚的系数)** | Z86–87、Z91、Z93、[一枚真实概率](../closure/monomer.md)、[磁外测](../activation/split.md)、[实际分块](../activation/block.md)、[三种读数的校准](../closure/calibrate.md) |
+| Z95 | **[互离盒的低权交集乘 $U^j$ 制备完整点词，及一盒双点的三见证误差 (1)–(4)](merge.md#固定数目的位置)**。任一积荷的整面高度上尾至多 $U^j$ 档 | Z94、[两位置见证](../closure/calibrate.md)、[正底配对](../fixed/fusion.md)、[有限高度消去](../extended/admissible.md) |
+| Z96 | **[间距至少 $e^{-\ell}$ 的两枚真实低权标记，非磁三次项为 $2\pi\kappa\,\ell\,U^{-2}\sum w_\chi W_{\chi,A}$ (1)–(4)](logpair.md#结论)**。允许 $\ell\to\infty$，需 $\ell=o(L)$ 且 $\ell\|M_3\|\to0$ | Z94–95、[同一末壁行](../extended/terminal.md)、[实际分块](../activation/block.md)、[有限高度消去](../extended/admissible.md) |
+| Z97 | **[两孔块上 $U\sqrt{k_n}$ 的截幅极限。已出现一枚时第二枚的条件概率乘 $U/\ell$ 趋于 $2\pi w_\chi/c_\chi$ (1)–(4)](resonate.md#本阶出现的荷)**。三次积荷有 $U^2\sqrt{k_n}/\ell$ 的下尾 | Z81、Z92、Z95–96、[真实平面取等](../gas/exact.md)、[全荷下限](../activation/floor.md) |

@@ -14,3 +14,5 @@
 | Ga8 | **[正向真空坐标按单个活动的三次分量逐轨道比较 (1)–(3)](source.md)** | Ga7、[Z86–87](../sixshell/cubic.md)、[Z88](../sixshell/apex.md)、[C111 的双位置估计](../closure/calibrate.md)。精度按几何预选。反向上界另用 [Z90](../sixshell/reflect.md) |
 | Ga9 | [实际活动计数在真实平面的条件均值读出各条三次荷的截幅参数](plane.md) | [Z91–93](../sixshell/fullwall.md)、[单侧截幅](../pulse/lower.md)、[单盒检验](../fixed/test.md)。计数与截为一的计数均可使用 |
 | Ga10 | **[本阶出现的全部三次荷在真面取到保球权，条件截幅参数恒为一](exact.md)** | Ga9、[C112–113](../closure/partner.md)、[完整径向展开](../pairball/radial.md)、[热正性](../fixed/fusion.md)。不推断更高代价的荷亦然 |
+| Ga11 | [对任意固定几何消去网点小壁碰撞，正向归一行在任意有限磁词上有一份绝对可积核](probe.md) | Ga7–8、[C113](../closure/partner.md)、[一阶网点费](../extended/slope.md)。每次只改一枚网点预测，零次配对保持不动 |
+| Ga12 | **[正向归一行的实际首项恰为单枚方向的物理插入导数，全部坐标共用同一向量](derivative.md)** | Ga11、[基点微分](../extended/base.md)、[真实速度](../activation/slow.md)。有限步球孔先取常数项，后送长度 |

@@ -2538,3 +2538,6 @@ X334 后本节的 W、U 可合为 W。各项仍保留原文的空间余量、精
 | X1362 | [全部固定倍率的真壁同一高度](sixshell/unit.md)、[真面强截幅及最优范数](sixshell/planeunit.md)、[每个固定倍率的近满盒集中](sixshell/fullwall.md) | X1361、X1360、X1359 | 只对本阶出现的荷，先取原格极限，后可对固定倍率一致 |
 | X1363 | [两向真空坐标的准确比值](closure/ratio.md)给**[反向归一正列的真质量都能由一枚有限距离的活动解释](closure/partner.md)** | X1361、X1359、[固定中心的共形移动](extended/turn.md) | 环带网格和读数位置集可随精度改变 |
 | X1364 | [整面上的实际计数读出截幅参数](gas/plane.md)，从而**[本阶出现的三次荷在真实平面取到完整的保球权](gas/exact.md)** | X1362、X1363、[单盒等价](fixed/test.md)、[径向展开](pairball/radial.md) | 本阶每一荷的任意非负二阶强代表，排除无标记退出和无穷占据。尚未排除这些荷本身 |
+| X1365 | [任意固定磁网格的全空间伙伴积分](gas/probe.md)给**[正向坐标及内放磁词的准确一阶导数公式](gas/derivative.md)** | X1361、X1363、[正方向的插入导数](extended/slope.md) | 先在一枚小壁上改动，按原样保留分母。一阶按零阶真值为零的坐标读取 |
+| X1366 | [正插入在周围无低权活动时三次正底的全部物理荷分量消失](extended/saturate.md) | X1361、[正底锥](sixshell/apex.md) | 允许与活动共用私有数，预设有限幂高度 |
+| X1367 | [极小因子指标的纯三次列](sixshell/seed.md)、[固定多处联合制备](sixshell/merge.md)及[两枚靠近的对数主项](sixshell/logpair.md)，给出[两孔条件权与第二次命中的相对概率](sixshell/resonate.md) | X1362、X1364、[正底融合](fixed/fusion.md) | 对数段长度 $\ell$ 先要求 $\ell=o(L)$ 且 $\ell\|M_3\|\to0$ |
