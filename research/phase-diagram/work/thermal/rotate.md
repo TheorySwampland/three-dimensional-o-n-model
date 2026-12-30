@@ -95,4 +95,4 @@ $$
               =v_x \mu_0 D_a G_x^*+O(R^{-1/6+2\delta}).
                                                                   \tag{4}
 $$
-只有一个坐标是 $T$ 且另一个是 $Z$ 时才需计算。将 $\overline T$ 换成 $M$，误差至多 $C h d^{-1}d^{-1/2}L^{5/2}$，由[纵向块矩](../../../ising-to-o-n/work/uniform-phase-diagram/ordered/rotation.md#结论)和横向块矩及 $S$ 的二阶界得到。主项 $M h Q(k)\bar f$ 与 $v_x a_d$ 之差至多 $C(d^{-1}+d/R)$。这证明 (4)。
+只有一个坐标是 $T$ 且另一个是 $Z$ 时才需计算。将 $\overline T$ 换成 $M$，误差至多 $C h d^{-1}d^{-1/2}L^{5/2}$，由[纵向块矩](../../../ising-to-o-n/work/uniform-phase-diagram/ordered/rotation.md)和横向块矩及 $S$ 的二阶界得到。主项 $M h Q(k)\bar f$ 与 $v_x a_d$ 之差至多 $C(d^{-1}+d/R)$。这证明 (4)。

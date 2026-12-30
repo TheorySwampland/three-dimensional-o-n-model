@@ -72,7 +72,7 @@ $$
 
 ## 一般指数尾的阵列
 
-将 (2) 归一到 $B=1$。由[任意块最大相关](../../continuity/maximal.md#结论)，$|\operatorname{Cov}(\xi_i,\xi_j)|\le C(1+|i-j|)^{-1}$。行和至多 $C k^2$，故
+将 (2) 归一到 $B=1$。由[任意块最大相关](../../continuity/maximal.md)，$|\operatorname{Cov}(\xi_i,\xi_j)|\le C(1+|i-j|)^{-1}$。行和至多 $C k^2$，故
 $$
                     Z=k^{-5/2}\sum_i h_i\xi_i
 $$

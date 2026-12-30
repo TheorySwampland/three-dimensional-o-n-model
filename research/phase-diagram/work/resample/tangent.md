@@ -52,7 +52,7 @@ $$
        \lambda U=\pi_b(S^2)\ge cL^4,\qquad
        \lambda U^2\le\pi_b(S^4)\le3\pi_b(S^2)^2 .
 $$
-下界对 $B$ 的内半盒每个起点分别求和。由[实际切面下界](../sign/shell.md#结论)，以该点为中心每一层外邻上的二点之和至少是固定正数，前 $cL$ 层均在 $B$ 中。第四矩上界是单轴 Lee–Yang 的四阶式，例如用[同向场的逼近](../../../ising-to-o-n/work/continuity/cone-source.md)在有限周期先取二、四阶系数再传极限。于是 $U\ge c L^4$ 的概率至少为固定正数，取 $L=\lceil h^{-1/2}\rceil$ 即得 (3)。
+下界对 $B$ 的内半盒每个起点分别求和。由[实际切面下界](../sign/shell.md)，以该点为中心每一层外邻上的二点之和至少是固定正数，前 $cL$ 层均在 $B$ 中。第四矩上界是单轴 Lee–Yang 的四阶式，例如用[同向场的逼近](../../../ising-to-o-n/work/continuity/cone-source.md)在有限周期先取二、四阶系数再传极限。于是 $U\ge c L^4$ 的概率至少为固定正数，取 $L=\lceil h^{-1/2}\rceil$ 即得 (3)。
 
 ## 旋转后再投影
 

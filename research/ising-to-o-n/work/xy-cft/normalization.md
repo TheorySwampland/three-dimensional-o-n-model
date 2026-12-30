@@ -90,4 +90,4 @@ $$
 
 ## 与共形性的边界
 
-以上条件等价于**唯一非零标度极限，允许正常数倍**。二点已经满足反演律。四点及更高阶的反演律仍须证明。在 [Ising II 的归一化归约](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/e60b95c7253eac7b63706e7ea85914555057/research/unique-cft-lean/output/UniqueCFT/Model/Uniqueness.lean#L29)中，由尺度极限得到共形核调用了[观测路径估计](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/e60b95c7253eac7b63706e7ea85914555057/research/unique-cft-lean/output/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)。其中来自格点的外场屏蔽和局部奇偶估计不能从 (1)–(6) 直接引用到连续自旋。
+以上条件等价于**唯一非零标度极限，允许正常数倍**。二点已经满足反演律。四点及更高阶的反演律仍须证明。在 [Ising II 的归一化归约](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/unique-cft-lean/output/UniqueCFT/Model/Uniqueness.lean#L29)中，由尺度极限得到共形核调用了[观测路径估计](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/unique-cft-lean/output/UniqueCFT/Conformal/ObservationBoundPath.lean#L49)。其中来自格点的外场屏蔽和局部奇偶估计不能从 (1)–(6) 直接引用到连续自旋。

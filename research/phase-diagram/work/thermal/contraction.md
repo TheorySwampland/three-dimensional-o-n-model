@@ -19,7 +19,7 @@ $$
                       \le C'\kappa^R\widehat m_i.
                                                                      \tag{2}
 $$
-在齐次周期立方格上结合[固定记录正响应 (2)](forest.md#结论)，当前范围内有
+在齐次周期立方格上结合[固定记录正响应 (2)](forest.md)，当前范围内有
 $$
          c M_i\le
           \mathbb E\left[\partial_{\log\beta}

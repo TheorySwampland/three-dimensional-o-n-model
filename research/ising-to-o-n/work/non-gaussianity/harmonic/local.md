@@ -99,7 +99,7 @@ $$
 * 对 (4)，加一个单位球面点 $\partial$，按非负耦合 $\sqrt2 t f_i$ 接到原图。给定 $s_\partial=e_1$ 就是带场律。对任何表 $P$ 用 $\partial$ 上若干普通腿补成中性，则它在扩图零场的期望和 $\langle Z_P\rangle_t$ 相差至多只依赖总腿数及 $N$ 的因子。事实上，给定 $s_\partial$ 后按实配对将每枚标记接到另一标记或场端，余下配分由方向不变性固定。所得各项是非负系数乘 $z_\partial^a\bar z_\partial^b$，$a+b$ 不超过标签数，沿 $e_1$ 时此因子是一。补齐总荷后取 $s_\partial$ 均匀方向平均，给正的固定矩。故可在扩图做普通标签交换，给每根 $\partial$ 腿权一。
 * 对 (5)，[空轴插入](../duplicate/field.md#额外的零方向)允许所有 $z,\bar z,A_f$ 的右半平面源。固定任何一批标签，其余每根作一次可选，只有总腿数为偶的读数非零，且系数非负。因此[任意标号交换 (3)](../radiallaw/charge.md#任意标号同时换表)直接成立。$A_f$ 互相的二点严格等于零。没有 $A_f$ 的中性平面表只保留标记腿彼此相接的项，故至多为相同表在 (4) 的带场期望。带一根 $A_f$ 时，只有平面总荷为 $\pm1$ 的项可能存活。
 
-两种图中，只含普通标签的表可与真空依次交换，付固定常数乘最大配对积。先给出所需二点。对 $t$ 的纵向图在 (1) 取空背景，$\lambda(E)\lesssim\tau$ 由[实源乘积](../continuation/hidden/flow.md#图与记号)或零点平方和得到。原图各点 $h_i=\langle z_i\bar z_f\rangle_0\lesssim\sqrt{g_R}$，用非负窗的上界和盒和。故
+两种图中，只含普通标签的表可与真空依次交换，付固定常数乘最大配对积。先给出所需二点。对 $t$ 的纵向图在 (1) 取空背景，$\lambda(E)\lesssim\tau$ 由[实源乘积](../continuation/hidden/flow.md)或零点平方和得到。原图各点 $h_i=\langle z_i\bar z_f\rangle_0\lesssim\sqrt{g_R}$，用非负窗的上界和盒和。故
 $$
      \langle z_i\rangle_t\lesssim t\sqrt{g_R},\qquad
      \langle z_i\bar z_j\rangle_t\lesssim

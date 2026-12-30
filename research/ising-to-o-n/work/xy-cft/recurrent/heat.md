@@ -93,7 +93,7 @@ $$
 $$
                M_{\mu,k,Q}(v)=e^{2kAv}M_{\mu,k,Q}(0).                 \tag{7}
 $$
-相对[先取两种倍率再用稠密性](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/e60b95c7253eac7b63706e7ea85914555057/research/unique-cft-lean/output/UniqueCFT/Model/Balance.lean#L90)，(6) 来自同一对固定宽度的单次比较，中间宽度由高斯相乘确定。
+相对[先取两种倍率再用稠密性](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/unique-cft-lean/output/UniqueCFT/Model/Balance.lean#L90)，(6) 来自同一对固定宽度的单次比较，中间宽度由高斯相乘确定。
 
 在二点情形，只用 $Q=I$，共同平移不变性把 (7) 化为
 $$

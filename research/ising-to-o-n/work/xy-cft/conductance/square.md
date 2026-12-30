@@ -56,7 +56,7 @@ $$
   b_r^2=\langle z_0^2\bar z_{r e_1}^2\rangle_0,\qquad
   Y(r)=r^3 b_r^2 .
 $$
-用[二荷指数和正则变化](../pole/harmonic.md)及[严格小于三半](../endpoint/coincidence.md)，即 $b_r$ 的指数为 $-D_2$，$2\Delta<D_2<3/2$。$Y$ 是与二荷盒和可比的单位。场取齐次 $h>0$，$M=M(h)$。取整数 $s$ 使 $M\le\epsilon_0 a_s$，常数同[整层中性矩](../amplitude/layer.md#分离二荷的固定阶上界)及[外场净荷](../pressure/net.md#结论)。前者在齐次场下允许三维位置，反射和辅助点均在三维中取。
+用[二荷指数和正则变化](../pole/harmonic.md)及[严格小于三半](../endpoint/coincidence.md)，即 $b_r$ 的指数为 $-D_2$，$2\Delta<D_2<3/2$。$Y$ 是与二荷盒和可比的单位。场取齐次 $h>0$，$M=M(h)$。取整数 $s$ 使 $M\le\epsilon_0 a_s$，常数同[整层中性矩](../amplitude/layer.md#分离二荷的固定阶上界)及[外场净荷](../pressure/net.md)。前者在齐次场下允许三维位置，反射和辅助点均在三维中取。
 
 在边长 $r\le s$ 的任意格盒 $F$ 中，对任意固定实数 $p\ge1$ 有
 $$

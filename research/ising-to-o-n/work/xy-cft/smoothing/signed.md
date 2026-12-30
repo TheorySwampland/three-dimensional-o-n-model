@@ -27,7 +27,7 @@ $$
 
 ## 真二阶估计
 
-对 $p\in[-\pi,\pi]^3$，设 $r(p)=\max(1,\lfloor |p|_\infty^{-1}\rfloor)$。由[临界频率比较](../../infrared/scale.md#频率比较)和[任意两尺度幂界](scale.md#结论)，
+对 $p\in[-\pi,\pi]^3$，设 $r(p)=\max(1,\lfloor |p|_\infty^{-1}\rfloor)$。由[临界频率比较](../../infrared/scale.md#频率比较)和[任意两尺度幂界](scale.md)，
 $$
        \widehat G(p)\asymp X_{r(p)}\quad\text{几乎处处},\qquad
        X_L/X_l\le C(L/l)^\nu\quad(L\ge l\ge1),\quad \nu<2.         \tag{4}

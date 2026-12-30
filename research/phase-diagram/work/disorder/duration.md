@@ -66,7 +66,7 @@ $L(h)\ge c s(h)^2/L(h)^2$，即加强的 $2/3$ 次幂。
 
 ## 确定一次矩
 
-在 $h>0$ 时，令 $a_{ij}=\langle X_i X_j-Y_iY_j\rangle$。配对中 $a_{ij}$ 恰要求两枚标记腿分别连接场腿。取下这两支场腿后就是给定 $i,j$ 再各引一条空色腿走向求和端点的两条指定路，系数为 $h^2$。由[端点自由的标记链](../../../ising-to-o-n/work/phase-diagram/reciprocal.md#端点自由的标记链)中的删一步计数，正场下同样有
+在 $h>0$ 时，令 $a_{ij}=\langle X_i X_j-Y_iY_j\rangle$。配对中 $a_{ij}$ 恰要求两枚标记腿分别连接场腿。取下这两支场腿后就是给定 $i,j$ 再各引一条空色腿走向求和端点的两条指定路，系数为 $h^2$。由[端点自由的标记链](../../../ising-to-o-n/work/phase-diagram/reciprocal.md#三端点自由的标记链)中的删一步计数，正场下同样有
 $$
                    \mathbb E l= 6\beta \frac{a_{0,e_1}}{h^2s}.
 $$

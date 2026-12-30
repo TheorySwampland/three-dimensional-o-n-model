@@ -85,7 +85,7 @@ $$
      \lambda_q\int_0^1\frac{dh}{m_B(a,h)^3}
           \le C_q+C_q\sum_R\frac1{R^3u_R^2}<\infty .
 $$
-大场段可用任一已估的更小 $h_R$。最后用 $u_R\gtrsim g_q(R)$ 和[三分量外割](range.md#减轴导数和外割)或[四分量外割](../enhancement/cut.md#结论)。在每一张半径处处正的表上，接场至公共角点，用零场角二点三角式得
+大场段可用任一已估的更小 $h_R$。最后用 $u_R\gtrsim g_q(R)$ 和[三分量外割](range.md#减轴导数和外割)或[四分量外割](../enhancement/cut.md)。在每一张半径处处正的表上，接场至公共角点，用零场角二点三角式得
 $$
        m_0(a,h)\ge
           \min_{x\in B}\{r_0 C^a(0,x)\}\, m_B(a,h).

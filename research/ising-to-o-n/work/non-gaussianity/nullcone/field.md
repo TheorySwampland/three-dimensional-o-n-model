@@ -82,7 +82,7 @@ $$
 
 ## 只看三轴剩余图上的稀疏记录
 
-现在固定 $k=3$，第三轴记为 $W$。设 $0<\alpha\le1$ 满足真实全模型 $M(h)\lesssim h^\alpha$，可用[磁化幂界](../../../../phase-diagram/work/anisotropy/modulus.md#结论)。写 $m_i(r,h)=\langle X_i\rangle_{r,h}$。由实场凸性再用 Jensen，
+现在固定 $k=3$，第三轴记为 $W$。设 $0<\alpha\le1$ 满足真实全模型 $M(h)\lesssim h^\alpha$，可用[磁化幂界](../../../../phase-diagram/work/anisotropy/modulus.md)。写 $m_i(r,h)=\langle X_i\rangle_{r,h}$。由实场凸性再用 Jensen，
 $$
       \limsup_L\int V^{-1}\sum_i m_i(r,h)\,d\mu_L(r)
           \le \limsup_L\frac1{hV}

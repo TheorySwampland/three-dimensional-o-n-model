@@ -4,7 +4,7 @@
 
 ## 两向同时控制振幅和整个历史
 
-三维自由 XY 在 $\beta_\chi$，沿[全部前缀的磁场平移表](../../non-gaussianity/recurrence/window.md)取任一平稳经验极限 $\nu$，左移为 $T$，$h=\log 2$。用[高斯探针](../source.md#热核探针补回二点) $f_0$ 的第一分量方差一作为各个样本的单位。沿用[伸缩记号](average.md#结论及所需输入)，对样本 $\omega$ 写
+三维自由 XY 在 $\beta_\chi$，沿[全部前缀的磁场平移表](../../non-gaussianity/recurrence/window.md)取任一平稳经验极限 $\nu$，左移为 $T$，$h=\log 2$。用[高斯探针](../source.md) $f_0$ 的第一分量方差一作为各个样本的单位。沿用[伸缩记号](average.md#结论及所需输入)，对样本 $\omega$ 写
 $$
  \begin{aligned}
     B_s f(x)&=e^{-3s}f(e^{-s}x),\qquad

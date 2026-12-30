@@ -26,7 +26,7 @@ $$
                  c(s/R)d_s\le d_R\le C d_s .                        \tag{2}
 $$
 
-取[严格上幂](seal.md#结论)给定的 $\epsilon>0$，使 $G(x)\lesssim(1+|x|)^{-1-\epsilon}$，将 $\tau$ 固定于 $(0,\min(\epsilon,1/4))$。这时有以下任意四点的同号估计。在任一 $B<\infty$ 固定、$R$ 满足 (H)、$x,x',y,y'\in Q_{BR}$ 且任一正端到任一负端均至少 $R/B$ 时，记
+取[严格上幂](seal.md)给定的 $\epsilon>0$，使 $G(x)\lesssim(1+|x|)^{-1-\epsilon}$，将 $\tau$ 固定于 $(0,\min(\epsilon,1/4))$。这时有以下任意四点的同号估计。在任一 $B<\infty$ 固定、$R$ 满足 (H)、$x,x',y,y'\in Q_{BR}$ 且任一正端到任一负端均至少 $R/B$ 时，记
 $$
        l=1+|x-x'|,\quad m=1+|y-y'|,\qquad
        t_R(j)=\min(j,1/d_R).
@@ -105,6 +105,6 @@ $$
 $$
 分别在 $x,x'$ 最大坐标的同向轴上取距 $y$ 为 $\lfloor R/(2B)\rfloor$ 的辅助点，再用正交轴连接这两点；若为相反两点，可经第三个轴点。每一相邻对连同原来的两负端都可如此反射，且沿用的普通核各自与 $g_R$ 可比。有限步合并即得所述单团界。没有小团时用两对普通二点给上界 $C g_R^2$。
 
-尚需把任意小团送到合适的二荷纪录。给定足够大的整数 $j$，在 $h\le Cj^2$ 的二进半径上取 $X_h/h^{1+\tau}$ 的最大点 $s$。由[三半下界](cut.md#被动减键的净流割与三半幂倒数可和)及[严格上幂](seal.md#结论)，在最右点该量至少为 $c j^{1-2\tau}$，而在 $h\le j$ 至多 $C j^{1-\epsilon-\tau}$。故 $j\le s\le Cj^2$ 且 $s$ 满足 (H)。其二荷纪录性质来自 (1)，且 $d_s\gtrsim s g_s/\log^3(2s)$ 由[真窗下界](donor.md#结论)。为了无对数地得到 $d_s^{-1}\lesssim j$，可在选取 $s$ 时将 $Cj^2$ 改为 $Cj^{2-\delta}$，$\delta>0$ 足够小使 $(2-\delta)(1/2-\tau)>1-\epsilon-\tau$。这样 $d_s^{-1}\lesssim s^{1/2}\log^3(2s)\lesssim j$。常数个小 $j$ 用任一足够大但固定的纪录。
+尚需把任意小团送到合适的二荷纪录。给定足够大的整数 $j$，在 $h\le Cj^2$ 的二进半径上取 $X_h/h^{1+\tau}$ 的最大点 $s$。由[三半下界](cut.md#被动减键的净流割与三半幂倒数可和)及[严格上幂](seal.md)，在最右点该量至少为 $c j^{1-2\tau}$，而在 $h\le j$ 至多 $C j^{1-\epsilon-\tau}$。故 $j\le s\le Cj^2$ 且 $s$ 满足 (H)。其二荷纪录性质来自 (1)，且 $d_s\gtrsim s g_s/\log^3(2s)$ 由[真窗下界](donor.md#结论)。为了无对数地得到 $d_s^{-1}\lesssim j$，可在选取 $s$ 时将 $Cj^2$ 改为 $Cj^{2-\delta}$，$\delta>0$ 足够小使 $(2-\delta)(1/2-\tau)>1-\epsilon-\tau$。这样 $d_s^{-1}\lesssim s^{1/2}\log^3(2s)\lesssim j$。常数个小 $j$ 用任一足够大但固定的纪录。
 
 只在 $j\le 1/d_R$ 时需选纪录，此时 $j\lesssim R^{1/2}\log^3(2R)$，所以 $Cj^{2-\delta}\le c_B R$ 于大 $R$ 成立。对两处宽度各作这个选择，合并双团、单团和无团上盖即得 (3)。

@@ -45,7 +45,7 @@ $$
 
 ## 在实心盒下预测点自旋及其无迹平方
 
-取有内部的闭直角盒 $B$，$y$ 在盒外正距，$\mathcal F_B$ 表 $B_R$ 内全部真自旋，$P_R$ 为**零场**给定 $\mathcal F_B$ 的条件期望。用[实心盒投影](../steep/capacity.md#盒内的全部自旋)，记
+取有内部的闭直角盒 $B$，$y$ 在盒外正距，$\mathcal F_B$ 表 $B_R$ 内全部真自旋，$P_R$ 为**零场**给定 $\mathcal F_B$ 的条件期望。用[实心盒投影](../steep/capacity.md)，记
 
 $$
        m_B(y)=P_B X(y),\qquad

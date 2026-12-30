@@ -48,7 +48,7 @@ $$
 
 ## 条件方差的可加误差
 
-记 $W_i=V_i\mathbf1_{\{L_i\le s\}}-E[V_i\mathbf1_{\{L_i\le s\}}]$。每个 $W_i$ 在全格有一致二阶矩，支撑半径至多 $n+r+1$，由[任意块最大相关](../../continuity/maximal.md#结论)得
+记 $W_i=V_i\mathbf1_{\{L_i\le s\}}-E[V_i\mathbf1_{\{L_i\le s\}}]$。每个 $W_i$ 在全格有一致二阶矩，支撑半径至多 $n+r+1$，由[任意块最大相关](../../continuity/maximal.md)得
 $$
             |E W_i W_j|\le C(1+|i-j|)^{-1}.
 $$

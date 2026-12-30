@@ -35,7 +35,7 @@ $$
                              +{:}\mathcal X_2^2{:}),\qquad
       J(v)=e^{-Q(v)}/\mathbb E e^{-Q(v)} .
 $$
-$\mathcal X_j$ 是磁单位的极限实场。$Q(v)$ 在原物理图的极限中可由 $H_-$ 内第三至第 $N$ 轴的真实读数逼近。事实上由[可积纪录没有余张量](../blocktilt/vanish.md#结论)，格点的无迹方向
+$\mathcal X_j$ 是磁单位的极限实场。$Q(v)$ 在原物理图的极限中可由 $H_-$ 内第三至第 $N$ 轴的真实读数逼近。事实上由[可积纪录没有余张量](../blocktilt/vanish.md)，格点的无迹方向
 $$
                 e_1e_1^\top+e_2e_2^\top-2 e_3e_3^\top
 $$

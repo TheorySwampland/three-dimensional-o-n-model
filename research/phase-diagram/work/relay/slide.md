@@ -29,7 +29,7 @@ $C,\eta>0$ 与 $m,\delta$ 无关。这里选壁只用于取得任意小的有界
 $$
                 \exp\{h(G_j^\delta)-h(G_{j+1})\}
 $$
-由[全对齐的增边比较](../../../ising-to-o-n/work/ising-ii/annulus/twist.md#增边只需检查对齐观测)。两者的总变差至多该指数减一及一中较小者。
+由[全对齐的增边比较](../../../ising-to-o-n/work/ising-ii/annulus/twist.md)。两者的总变差至多该指数减一及一中较小者。
 
 在原表的共同好事件上，
 $$

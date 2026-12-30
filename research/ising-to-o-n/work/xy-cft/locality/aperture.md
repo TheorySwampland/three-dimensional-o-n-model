@@ -49,7 +49,7 @@ $$
             E|\bar Q(X_0)-\bar Q(X_1)|^2
                        \le 2 E\operatorname{Var}_N\bar g .
 $$
-一步转移为正压缩，换成 $m$ 步右侧只须乘 $m$。$\bar Q$ 用的片直径仍为 $O(L)$，故 $m=\lceil C_0 L\rceil$、$C_0$ 充分大时，[任意块最大相关](../../continuity/maximal.md#结论)使此 $m$ 步平方差下控 $\operatorname{Var}\bar Q$。从而
+一步转移为正压缩，换成 $m$ 步右侧只须乘 $m$。$\bar Q$ 用的片直径仍为 $O(L)$，故 $m=\lceil C_0 L\rceil$、$C_0$ 充分大时，[任意块最大相关](../../continuity/maximal.md)使此 $m$ 步平方差下控 $\operatorname{Var}\bar Q$。从而
 $$
              \operatorname{Var}R
                   \le C(\delta^2+e+\delta^{-2}L\Xi_E e) .

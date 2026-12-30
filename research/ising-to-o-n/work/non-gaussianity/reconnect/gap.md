@@ -147,7 +147,7 @@ $$
     H_i+1+L(0,i)\le T\quad(j_0\le i\le j,\ i\text{ 好}),
      \qquad \#\{j_0\le i\le j:i\text{ 坏}\}\le T.
 $$
-只要 $\tau$ 充分小，在好点 $a_i\asymp M_i$。由[四荷接触 (1)](../summable/third.md#结论)按[宽窗下界](../summable/logarithm.md#对每个右端点使用接触和)求和，
+只要 $\tau$ 充分小，在好点 $a_i\asymp M_i$。由[四荷接触 (1)](../summable/third.md)按[宽窗下界](../summable/logarithm.md#对每个右端点使用接触和)求和，
 $$
                \sum_{i\ \text{好}}\frac{M_i^8 m_4(R_i)^2}{\sqrt i}
                                   <\infty .

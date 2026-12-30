@@ -36,7 +36,7 @@ $$
        C_{p,A}(z+x)\le m_A^p(z)m_A^p(x)\lesssim a_s m_A^p(z),
                          \qquad a_s^2=g_s .
 $$
-第一步用[真实触及](../winding/replace.md#实际触及)，第二步用[同号软二矩](../../switch/visit/bridge.md#软二矩)，末步由补边及[全正一臂](../crown.md)。取一座固定的 $s$ 级大格块 $P$ 包住 $Q$ 的二倍邻域，令 $F$ 为其均匀概率。$C_0$ 选到使所用弱窗比较在 $P$ 仍成立。将 $A$ 分成有界多片，逐片包在半径 $\lfloor s/1000\rfloor$ 的小盒内。取 $c_0$ 足够小，各小盒及十倍邻域在原图完整且没有被刚读去的那段路碰到。由[一枚直接场端的分片](../winding/replace.md#每次只保留有明腿直接到达的支撑)、[小盒换端](../smoothing/exchange.md#小盒替换)及[一次剂量](nearly.md#中间正场的二次对数剂量)，
+第一步用[真实触及](../winding/replace.md#实际触及)，第二步用[同号软二矩](../../switch/visit/bridge.md#软二矩)，末步由补边及[全正一臂](../crown.md)。取一座固定的 $s$ 级大格块 $P$ 包住 $Q$ 的二倍邻域，令 $F$ 为其均匀概率。$C_0$ 选到使所用弱窗比较在 $P$ 仍成立。将 $A$ 分成有界多片，逐片包在半径 $\lfloor s/1000\rfloor$ 的小盒内。取 $c_0$ 足够小，各小盒及十倍邻域在原图完整且没有被刚读去的那段路碰到。由[一枚直接场端的分片](../winding/replace.md#每次只保留有明腿直接到达的支撑)、[小盒换端](../smoothing/exchange.md#小盒替换)及[一次剂量](nearly.md)，
 $$
          m_A^p(z)\le C L(s) G_p(z,F)/a_s .
 $$

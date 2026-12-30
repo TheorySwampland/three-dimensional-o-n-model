@@ -100,7 +100,7 @@ $$
              &<\infty .
  \end{aligned}                                                       \tag{5}
 $$
-确实 $K(i,0)\le C_\epsilon(1+|i|)^{2p_*-6+\epsilon}$，用[轴值上界](../../large-charge/tensorhardy.md#轴值和盒内和)于同一球谐，再按壳计数。这两式适用于所有固定 $N\ge3$。
+确实 $K(i,0)\le C_\epsilon(1+|i|)^{2p_*-6+\epsilon}$，用[轴值上界](../../large-charge/tensorhardy.md)于同一球谐，再按壳计数。这两式适用于所有固定 $N\ge3$。
 
 在 $N=3,4$ 还有
 $$

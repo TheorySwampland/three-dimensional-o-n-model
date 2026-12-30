@@ -137,7 +137,7 @@ $$
 
 在以 $G(h,h)$ 为平方范数的完备化中，每个 $u c_i$ 都有有限范数，$u$ 为光滑紧支窗。确实在原图对全部块的核能量求和，其期望至多由 $G^2$ 的局部可积性控制，见[同一能量论证](../replica/obstacle.md#零值约束传至整条路径)。这也说明非负光滑近似单位给出的卷积 $h_l=\eta_l*(u c_i)$ 在该范数中趋向 $u c_i$。按[狄利克雷比较](../replica/balayage.md#狄利克雷比较)，$G^{\mathbf c}$ 的二次型正是到所有这些 $u c_i$ 的正交补的投影平方范数。
 
-先只选一枚块 $c$，取 $u\ge0$。由[磁化损失 (3)](../replica/balayage.md#结论)及 $G^c(u c,u c)=0$，给定 $c$ 后有
+先只选一枚块 $c$，取 $u\ge0$。由[磁化损失 (3)](../replica/balayage.md)及 $G^c(u c,u c)=0$，给定 $c$ 后有
 $$
        \mathbb E^c \sum_{d\ne c} d(h_l)^2
                                 \le G^c(h_l,h_l)\longrightarrow0 .

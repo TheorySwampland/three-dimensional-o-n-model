@@ -64,7 +64,7 @@ $$
 
 ## 只用原预测作远距比较
 
-$\operatorname{Cov}(R(X_0),R(X_n))$ 由整层 Markov 性与反射等于 $F$ 和其镜像向外移 $n$ 格的协方差。由[任意块最大相关](../../continuity/maximal.md#结论)，$n=\lceil C_a L/b\rceil b$，取 $C_a$ 充分大后，得 $E|R(X_0)-R(X_n)|^2\ge a$。这里没有对 $Q$ 的非紧支系数使用空间混合。对 $Q$ 仅用 $1-p^n\le(n/b)(1-p^b)$ 的正谱界，再比较两端即得
+$\operatorname{Cov}(R(X_0),R(X_n))$ 由整层 Markov 性与反射等于 $F$ 和其镜像向外移 $n$ 格的协方差。由[任意块最大相关](../../continuity/maximal.md)，$n=\lceil C_a L/b\rceil b$，取 $C_a$ 充分大后，得 $E|R(X_0)-R(X_n)|^2\ge a$。这里没有对 $Q$ 的非紧支系数使用空间混合。对 $Q$ 仅用 $1-p^n\le(n/b)(1-p^b)$ 的正谱界，再比较两端即得
 $$
         a\le C(\delta^2+L^{\rho\alpha}e_*+L^{-\kappa/3})
                         +C_{a,\delta} (L^{-3}+L^{1-\eta}e_*).

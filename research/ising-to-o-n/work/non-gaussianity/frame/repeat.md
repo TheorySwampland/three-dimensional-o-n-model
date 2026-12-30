@@ -19,7 +19,7 @@ $$
                                       \qquad(i\ne j).
                  \qquad}                                          \tag{1}
 $$
-因此若 $\lambda_i=\langle Z_i^2\rangle\asymp c$，则[中心化带内估计 (2)](../larger/spectral.md#设定及条件)和[移动镜面的一访 (1)](../larger/wall.md#结论)都成立，无需 W。这里把真腿的 $1/c$ 改为 $1/\lambda_i$ 时仍只改常数。
+因此若 $\lambda_i=\langle Z_i^2\rangle\asymp c$，则[中心化带内估计 (2)](../larger/spectral.md#设定及条件)和[移动镜面的一访 (1)](../larger/wall.md)都成立，无需 W。这里把真腿的 $1/c$ 改为 $1/\lambda_i$ 时仍只改常数。
 
 ## 只保留有限长度时的代价
 

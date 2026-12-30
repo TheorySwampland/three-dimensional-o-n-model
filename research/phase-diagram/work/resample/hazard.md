@@ -89,7 +89,7 @@ $$
             \partial_a D(a)=
                \frac{f_{T,h}(a)}{\int_a^T f_{T,h}}[D(a)-W(a)]\ge0 .
 $$
-沿路径积分即得 (6)。危险率序允许两份密度再乘同一个正的非减函数后保留普通随机序，见[上尾比的应用](../../../ising-to-o-n/work/phase-diagram/signal.md#上尾比与任意非降乘子)。
+沿路径积分即得 (6)。危险率序允许两份密度再乘同一个正的非减函数后保留普通随机序，见[上尾比的应用](../../../ising-to-o-n/work/phase-diagram/signal.md#二上尾比与任意非降乘子)。
 
 ## 半表的条件图
 

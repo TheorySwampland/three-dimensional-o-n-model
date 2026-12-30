@@ -18,7 +18,7 @@ $$
 $$
 $\delta>0$ 为固定小数。
 
-先取有限磁柱并作内部群投影，固定 $r,R$，每份读数仍有共同界。由[整表集中](../flat/average.md#磁柱与局部代价)可选一列半径表使四项条件角矩都趋于相应真磁矩，且[二阶接线 (2)](../enhancement/shoal.md#结论)对相应两盒成立。用相差固定倍数的内外立方体，在角图中将远端私有记录先给定外盒壳。按[首荷单积 (2)](../../../ising-to-o-n/work/xy-cft/report/wire.md#任意模板与两端接线)，四项同时是一只矩阵秩至多一的积加逐项 $O(\tau_2/\tau_1)$，积本身各项 $O(\tau_1)$。故行列式 $O(\tau_2)$。此处 $\tau_1\asymp u,\ \tau_2\lesssim u^2 t^\delta$，末式为[二荷比相对幂](../enhancement/board.md#结论)及[三分量](../loading/ratio.md)。同理[反号商](../../../ising-to-o-n/work/xy-cft/screen/even.md)给 (2)。对任意有界磁读数用有界连续柱逼近，保持荷投影。
+先取有限磁柱并作内部群投影，固定 $r,R$，每份读数仍有共同界。由[整表集中](../flat/average.md#磁柱与局部代价)可选一列半径表使四项条件角矩都趋于相应真磁矩，且[二阶接线 (2)](../enhancement/shoal.md#结论)对相应两盒成立。用相差固定倍数的内外立方体，在角图中将远端私有记录先给定外盒壳。按[首荷单积 (2)](../../../ising-to-o-n/work/xy-cft/report/wire.md#任意模板与两端接线)，四项同时是一只矩阵秩至多一的积加逐项 $O(\tau_2/\tau_1)$，积本身各项 $O(\tau_1)$。故行列式 $O(\tau_2)$。此处 $\tau_1\asymp u,\ \tau_2\lesssim u^2 t^\delta$，末式为[二荷比相对幂](../enhancement/board.md)及[三分量](../loading/ratio.md)。同理[反号商](../../../ising-to-o-n/work/xy-cft/screen/even.md)给 (2)。对任意有界磁读数用有界连续柱逼近，保持荷投影。
 
 两式在每个读数只给 $L^p$ 单位时仍成立，允许将右端乘 $C_\eta t^{-\eta}$，$\eta>0$ 任给，$p$ 充分大。以高度 $t^{-\eta/4}$ 作模截断，余项用 Hölder 令其低于 $t^4$ 即可。对反号偶项还有加强。对每个固定 $1<l<\infty$
 $$

@@ -41,7 +41,7 @@ $$
                       &\lesssim A_R^3 B_R(L/R)^\epsilon .
  \end{aligned}
 $$
-首行用[单远端 (2)](../drift/occupation.md#本地数据)。次行从 $2r+a-i-j-k$ 与 $r-b$ 的差向中剩余的 $r$ 读起，对三种负伙伴求和。$C(r+a-j-k)$ 用[全过去的同号点裂](../axis/scale.md#结论)及[所有更远方向的有效半径](../axis/radius.md#对任意远端的推论)。$G(r,b)\asymp A_R$。因此 $A_R F$ 至多 $C A_R^3 B_R^2(L/R)^\epsilon$，证明 (1)。
+首行用[单远端 (2)](../drift/occupation.md#本地数据)。次行从 $2r+a-i-j-k$ 与 $r-b$ 的差向中剩余的 $r$ 读起，对三种负伙伴求和。$C(r+a-j-k)$ 用[全过去的同号点裂](../axis/scale.md)及[所有更远方向的有效半径](../axis/radius.md#对任意远端的推论)。$G(r,b)\asymp A_R$。因此 $A_R F$ 至多 $C A_R^3 B_R^2(L/R)^\epsilon$，证明 (1)。
 
 ## 两个平方
 

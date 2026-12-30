@@ -1,6 +1,6 @@
 # 复返场与圆盘平衡的共同取列
 
-**研究推导，待复核。** 固定 $\beta_\chi$ 的三维零场自由 XY，不识别别的临界温度。以下使用[热迹条件](../../ising-ii/thermal.md)，此条件在该温度尚未证明。给出一个把[磁场复返](../../non-gaussianity/recurrence/window.md)接到 [Ising II 的平衡选取](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/e60b95c7253eac7b63706e7ea85914555057/research/unique-cft-lean/output/UniqueCFT/Model/Balance.lean)上的三择一。它只需两个非负读数的累计界及圆盘余项正部的平均界，容许条带和接触在个别半径上无界。把局部熵传到连续场、并由平衡推出固定性仍有额外输入。
+**研究推导，待复核。** 固定 $\beta_\chi$ 的三维零场自由 XY，不识别别的临界温度。以下使用[热迹条件](../../ising-ii/thermal.md)，此条件在该温度尚未证明。给出一个把[磁场复返](../../non-gaussianity/recurrence/window.md)接到 [Ising II 的平衡选取](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/unique-cft-lean/output/UniqueCFT/Model/Balance.lean)上的三择一。它只需两个非负读数的累计界及圆盘余项正部的平均界，容许条带和接触在个别半径上无界。把局部熵传到连续场、并由平衡推出固定性仍有额外输入。
 
 ## 两个读数
 
@@ -92,4 +92,4 @@ $$
 * 在某列末端满足 (4) 的前缀上，$d_-$ 一致可积，即 $\lim_{M\to\infty}\limsup_T T^{-1}\int_0^T d_-\mathbf1_{d_->M}\,dt=0$。在 $Z\le B$ 部分负差趋零，在 $Z>B$ 部分先按一致可积性截断负差，再用 (2) 使比例趋零。
 * 有某列经验极限在零号位置的 $h_a$ 也有限。这里把 $h_a$ 以扩充实轴紧化后加入表。由 $h_a'=d$ 和 (3)，有限性是平移不变事件。在这个事件内，$h_a$ 沿每条极限轨道不减，平稳性使它几乎处处恒定。若有限性只对部分样本成立，则还须与非高斯且 $1<p<2$ 的事件有正概率交集。这个方法完全不用负差的一致可积性。
 
-[Ising II 的累计比较](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/e60b95c7253eac7b63706e7ea85914555057/research/unique-cft-lean/output/UniqueCFT/Selection/Loop/Balance.lean)由逐点的圆盘余项上界和条带率界得出。此处累计尺度的选择使用了一个接触项的符号及两向指数表。它还没有把格点熵极限识别为磁场代数的熵，也没有证明所需的逆比较。
+[Ising II 的累计比较](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/unique-cft-lean/output/UniqueCFT/Selection/Loop/Balance.lean)由逐点的圆盘余项上界和条带率界得出。此处累计尺度的选择使用了一个接触项的符号及两向指数表。它还没有把格点熵极限识别为磁场代数的熵，也没有证明所需的逆比较。

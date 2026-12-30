@@ -1,6 +1,6 @@
 # 在真实基时刻抽取一次漂移理想
 
-**研究推导，待复核。** 在[两端柱的形式式](whitney.md)和[整表平移公式](magjet.md)的条件下。记 $\ell=\log b$，$u_s=x_{s+\ell}-x_s$，$f_s(y)=u_s+\sum_{k\ge1}\Phi_{s,k}(y)$，$P_s(y)=y+f_s(y)-u_s$。设 $w_s=w(s)$。本页使用的 Ising 入口是[一批晚期段的两个端点相同](https://github.com/TheoryLandscape/three-dimensional-ising-model-lean/blob/556d5061f6ba8ddf87e684cc077620ae24f5ca06/UniqueCFT/Selection/ChartRigidity.lean#L49)。对应的路线是先保留当前真实基点，再将倍率变化及反对称误差分别交给实际漂移，在实际占据的短段取得端点计费，最后用连通片。若用极限的解析替代，[平坦余量](../transport/force.md#真实代入)可能大过该漂移本身。以下先处理第一项。
+**研究推导，待复核。** 在[两端柱的形式式](whitney.md)和[整表平移公式](magjet.md)的条件下。记 $\ell=\log b$，$u_s=x_{s+\ell}-x_s$，$f_s(y)=u_s+\sum_{k\ge1}\Phi_{s,k}(y)$，$P_s(y)=y+f_s(y)-u_s$。设 $w_s=w(s)$。本页使用的 Ising 入口是[一批晚期段的两个端点相同](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/unique-cft-lean/output/UniqueCFT/Selection/ChartRigidity.lean#L49)。对应的路线是先保留当前真实基点，再将倍率变化及反对称误差分别交给实际漂移，在实际占据的短段取得端点计费，最后用连通片。若用极限的解析替代，[平坦余量](../transport/force.md#真实代入)可能大过该漂移本身。以下先处理第一项。
 
 ## 有界系数的意义
 

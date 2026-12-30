@@ -111,7 +111,7 @@ $$
 
 ## 回到原支撑
 
-函数 $Q$ 本身仍只用原片和短平移。由正转移将 (8) 的时间步数增加到 $\lceil C_0 L/b\rceil b$，代价至多 $C L/b$。取 $C_0$ 充分大，用[任意块最大相关](../../continuity/maximal.md#结论)下控 $\operatorname{Var}Q$。由 (3) 及[有隙预测的切向平移](label.md#沿空间平移擦除重复的字母)，$\|Q-R\|_2\le C(\delta+\sqrt{e_*})$。结合 (4)、(6)、(8)，
+函数 $Q$ 本身仍只用原片和短平移。由正转移将 (8) 的时间步数增加到 $\lceil C_0 L/b\rceil b$，代价至多 $C L/b$。取 $C_0$ 充分大，用[任意块最大相关](../../continuity/maximal.md)下控 $\operatorname{Var}Q$。由 (3) 及[有隙预测的切向平移](label.md#沿空间平移擦除重复的字母)，$\|Q-R\|_2\le C(\delta+\sqrt{e_*})$。结合 (4)、(6)、(8)，
 $$
        a\le C(\delta^2+L^{-3})+
                     C\big(L^{1-\eta}+\delta^{-2}L\Xi_\rho(A)\big)e_* .

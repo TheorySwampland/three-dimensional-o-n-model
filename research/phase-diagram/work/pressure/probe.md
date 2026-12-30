@@ -65,7 +65,7 @@ $$
              \le C\log^4(2v/b_j)
                       \left(\sum_{i,k} c_i c_k K_{ik}^2\right)^{1/2}. \tag{4}
 $$
-给出阶数依赖。在本条件律中，[置换圈 (1)–(2)](../center/cycle.md#一个有限图的系数估计)给任意正偶数 $n$，
+给出阶数依赖。在本条件律中，[置换圈 (1)–(2)](../center/cycle.md)给任意正偶数 $n$，
 $$
        \left\|\sum_i c_i (X_i^2-W_i^2)\right\|_n
           \le C n^4\left(\sum_{i,k} c_i c_k K_{ik}^2\right)^{1/2}.

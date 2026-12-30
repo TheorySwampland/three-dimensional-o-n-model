@@ -34,7 +34,7 @@ $$
                   |S_b|\le R^{3\delta},\qquad
                   |U_b|\le C R^{6\delta}.                          \tag{2}
 $$
-确实每个访问点至多计长度 $r$ 的高度。按[单点命中时间](../traceaxis/slope.md#同一点的时间分布)及[一访盒和 (2)](../twoplane/average.md#远端在壳上平均)，全路在 $Q$ 内访问的点数期望至多 $C R^3 b_R\lesssim_\delta R^{1+\delta}$。也可用[格盒时间和步数](../replica/recordtime.md#任意一层的局部时间)付任意小正幂。对高度积分后除以 $R$ 再用 Markov 即得。这里没有要求先前所有近高点靠近 $y$。
+确实每个访问点至多计长度 $r$ 的高度。按[单点命中时间](../traceaxis/slope.md#同一点的时间分布)及[一访盒和 (2)](../twoplane/average.md)，全路在 $Q$ 内访问的点数期望至多 $C R^3 b_R\lesssim_\delta R^{1+\delta}$。也可用[格盒时间和步数](../replica/recordtime.md#任意一层的局部时间)付任意小正幂。对高度积分后除以 $R$ 再用 Markov 即得。这里没有要求先前所有近高点靠近 $y$。
 
 在留盒路上，$U_b$ 与 $\operatorname{supp}f$ 分离。确实 $y$ 最多越过一步的高度，盒半径为 $o(R)$，其余中心均在首越高度以下。设后段为 $\beta$，在**末次**从 $U_b$ 步出时切开，删去该步。记保留步前停留的段为 $\beta_i$，从外邻点起、含外邻点首次停留的末段为 $\beta_o$。$\beta_o$ 完全不碰 $U_b$。给定 $\alpha$ 后这是后段上的唯一分解，不把末次离开当作停时。
 

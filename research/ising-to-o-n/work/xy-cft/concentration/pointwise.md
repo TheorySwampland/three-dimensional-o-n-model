@@ -34,7 +34,7 @@ $$
 
 ## 合上外部的差
 
-取 $0<h\le1$，$F_h$ 是[空球式 (1)](void.md)左侧所测的归一化体窗差。令 $r=h^\alpha$，其中 $0<\alpha<1$ 固定，$3\alpha/4>\Delta+\eta$。选 $k$ 充分大使 $k(1-\alpha)>\Delta+\eta$。将 $F_h$ 截至 $C_k\sqrt{p\log(2/h)}$，$2p$ 阶尾由 Wick 至多 $C_k\sqrt p\,h^2$。对截后部分使用 (3)，对完整外部预测用[高阶平移差](void.md#结论)。对数可用两个严格幂差吸收。因此对某个固定 $\eta'>\eta$，
+取 $0<h\le1$，$F_h$ 是[空球式 (1)](void.md)左侧所测的归一化体窗差。令 $r=h^\alpha$，其中 $0<\alpha<1$ 固定，$3\alpha/4>\Delta+\eta$。选 $k$ 充分大使 $k(1-\alpha)>\Delta+\eta$。将 $F_h$ 截至 $C_k\sqrt{p\log(2/h)}$，$2p$ 阶尾由 Wick 至多 $C_k\sqrt p\,h^2$。对截后部分使用 (3)，对完整外部预测用[高阶平移差](void.md)。对数可用两个严格幂差吸收。因此对某个固定 $\eta'>\eta$，
 $$
      \|E[F_h\mid a\Phi+W]\|_{2p}
         \le C\left[(pU)^{C_2}

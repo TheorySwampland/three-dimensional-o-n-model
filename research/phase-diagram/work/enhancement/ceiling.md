@@ -27,7 +27,7 @@ $$
 $$
                 0<\tau<\min(1/4,\epsilon,\delta_0/(8B)),
 $$
-其中 $\epsilon$ 来自[严格上幂](seal.md#结论)。假设 (2) 成立，$N/h\le m<N,\ n=N-m\asymp N,\ J_m=o(N)$。取 $(m,N]$ 上的平稳经验极限 $\pi$，记 $I,\mathcal G,\mathcal B$ 如[两类高度段](altitude.md#两种固定块的估计)。若 $\pi(\mathcal B)=0$，则
+其中 $\epsilon$ 来自[严格上幂](seal.md)。假设 (2) 成立，$N/h\le m<N,\ n=N-m\asymp N,\ J_m=o(N)$。取 $(m,N]$ 上的平稳经验极限 $\pi$，记 $I,\mathcal G,\mathcal B$ 如[两类高度段](altitude.md#两种固定块的估计)。若 $\pi(\mathcal B)=0$，则
 $$
                               (x_N-x_m)/n\longrightarrow2 .          \tag{3}
 $$
@@ -45,7 +45,7 @@ $$
 
 ## 最后一次非高斯
 
-由[三半倒数和](cut.md#结论)，$\liminf x_i/i\ge3/2$。若等号成立，取一列 $N$ 使 $x_N/N\to3/2$。可要求 $g_{2^N}\gtrsim u_{2^N}$。事实上在 $j\ge N$ 取使 $x_j-(1+\tau)j$ 最小的一处，超出 $N$ 至多 $o(N)$，因为 $x_j\ge 3j/2-O(1)$。在新处 $x_{j+1}-x_j\ge1+\tau$，而壳和 $X_{2R}-X_R\lesssim R^3 g_R$，故可改用新列。于是有 (2)。
+由[三半倒数和](cut.md)，$\liminf x_i/i\ge3/2$。若等号成立，取一列 $N$ 使 $x_N/N\to3/2$。可要求 $g_{2^N}\gtrsim u_{2^N}$。事实上在 $j\ge N$ 取使 $x_j-(1+\tau)j$ 最小的一处，超出 $N$ 至多 $o(N)$，因为 $x_j\ge 3j/2-O(1)$。在新处 $x_{j+1}-x_j\ge1+\tau$，而壳和 $X_{2R}-X_R\lesssim R^3 g_R$，故可改用新列。于是有 (2)。
 
 先取 $m_0\in[N/20,N/4]$ 使 $J_{m_0}=0$。由 $x_i\ge3i/2-O(1)$ 及 $x_i\le2i+C$，区间右端 $x_i-(1+\tau)i$ 严格大于区间左端以前的历史上界，故存在。取子列使 $m_0/N\to a$，在 $(m_0,N]$ 上取根，连同宏观位置 $t=i/N$ 取经验极限。该极限在平移表上平稳，换根时 $t$ 不动，其边缘为 $[a,1]$ 上的均匀律。若无 $\mathcal B$ 质量，直接取 $m=m_0$ 用 (3)，与 $x_{m_0}\ge3m_0/2-O(1)$ 矛盾。
 

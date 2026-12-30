@@ -72,7 +72,7 @@ $$
    G(i,j)\lesssim_\epsilon L^{-2+\epsilon},\qquad
                     b_{\lfloor c'd\rfloor}^2\lesssim_\epsilon d^{-4+\epsilon}.
 $$
-见[轴值与盒和](../../large-charge/tensorhardy.md#轴值和盒内和)和[二荷下界](../twoplane/current.md#结论)。取[宽纪录](../twoplane/regular.md#结论)上的两根非负光滑体窗 $w,f$，位于固定倍数盒内，权为 $R^{-3}/\sqrt{g_R}$ 乘母窗，要求 $G(w,f)$ 有固定正下界。则 $G(w,i),G(j,f)\lesssim\sqrt{g_R}\lesssim_\epsilon R^{-1+\epsilon}$。用 $\mathbb P$ 记普通桥概率，$Q=Q_{CR}$。任取固定 $0<\delta<1$，存在 $c_\delta>0$，使得
+见[轴值与盒和](../../large-charge/tensorhardy.md)和[二荷下界](../twoplane/current.md#结论)。取[宽纪录](../twoplane/regular.md#结论)上的两根非负光滑体窗 $w,f$，位于固定倍数盒内，权为 $R^{-3}/\sqrt{g_R}$ 乘母窗，要求 $G(w,f)$ 有固定正下界。则 $G(w,i),G(j,f)\lesssim\sqrt{g_R}\lesssim_\epsilon R^{-1+\epsilon}$。用 $\mathbb P$ 记普通桥概率，$Q=Q_{CR}$。任取固定 $0<\delta<1$，存在 $c_\delta>0$，使得
 $$
  \boxed{\quad
  \frac1R\int_{-CR}^{CR} db\,

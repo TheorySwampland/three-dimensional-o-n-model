@@ -60,7 +60,7 @@ $$
         \sum_{|y|_\infty\le 20t}
                    \langle X_0 X_y\rangle^2\lesssim t .             \tag{2}
 $$
-例如 $t$ 是共同指数 $1<\rho<3/2$ 的可积二荷纪录且 $t g_t\lesssim M_a$ 时，由[向内普通二点比较](../twoplane/regular.md#二荷纪录处的普通轴值)成立。设 $\mathcal X$ 是全部格点的真实 $X$ 轴。则
+例如 $t$ 是共同指数 $1<\rho<3/2$ 的可积二荷纪录且 $t g_t\lesssim M_a$ 时，由[向内普通二点比较](../twoplane/regular.md)成立。设 $\mathcal X$ 是全部格点的真实 $X$ 轴。则
 $$
     \boxed{\qquad
        \left\|U_X^Y(f)-\mathbb E[U_X^Y(f)\mid\mathcal X]\right\|_2

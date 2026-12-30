@@ -80,7 +80,7 @@ $$
 
 ## 在平面外加磁源
 
-加固定实光滑磁源 $\mathbf H$，仅作用在第 $3,\ldots,N$ 轴，按本场配分归一。对固定互离位置，(5) 中所需的 $V_{\mathbf H}(I_i,C)$、$\langle z_{I_i}z_{I_j}\bar z_C^2\rangle_{\mathbf H}$ 在格距极限与零场的差为零，$C$ 可取 $W_a,U,W_a+U$。$i=j$ 亦可。为核对，沿实场的任一射线用[共同纵轴的有限磁阶](../reconnect/degree.md#共同轴的次数)。当 $C$ 为非负窗时，每项的聚点为有限次多项式，前两根正端同号，负端也同号，不会出现 $V(W_a,W_a)$。一根正端时的取等用[一根远腿与一枚磁点 (3)](../reconnect/response.md#一枚远腿和一处磁点的所有实配对)，该处只需[单弱端末图](../unmarked/extra/weak.md#结论)、外窗移动和平面四腿界，此版本的尺度说明见[一访的位势](../arrival/site.md#一枚横色探针的位势)。普通窗的相同结论由 W。两根正端时由[实横场的同号上界](../reconnect/degree.md#光滑横场)，
+加固定实光滑磁源 $\mathbf H$，仅作用在第 $3,\ldots,N$ 轴，按本场配分归一。对固定互离位置，(5) 中所需的 $V_{\mathbf H}(I_i,C)$、$\langle z_{I_i}z_{I_j}\bar z_C^2\rangle_{\mathbf H}$ 在格距极限与零场的差为零，$C$ 可取 $W_a,U,W_a+U$。$i=j$ 亦可。为核对，沿实场的任一射线用[共同纵轴的有限磁阶](../reconnect/degree.md#共同轴的次数)。当 $C$ 为非负窗时，每项的聚点为有限次多项式，前两根正端同号，负端也同号，不会出现 $V(W_a,W_a)$。一根正端时的取等用[一根远腿与一枚磁点 (3)](../reconnect/response.md)，该处只需[单弱端末图](../unmarked/extra/weak.md#结论)、外窗移动和平面四腿界，此版本的尺度说明见[一访的位势](../arrival/site.md#一枚横色探针的位势)。普通窗的相同结论由 W。两根正端时由[实横场的同号上界](../reconnect/degree.md#光滑横场)，
 $$
         0\le\tfrac12\langle z_{I_i}z_{I_j}\bar z_C^2\rangle_{\mathbf H}
                        \le V_{\mathbf H}(I_i,C)V_{\mathbf H}(I_j,C).

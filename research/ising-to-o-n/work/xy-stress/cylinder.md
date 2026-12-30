@@ -84,7 +84,7 @@ $$
 $$
 这里上界用 $e^{bt/W} C_{YY}(t)$ 即可。由 (4)，$C_{X-cY,X-cY}(n)\le C_\delta W^{-4-2\eta}$ 于 $n\ge\delta W$。先取 $n=t$ 用来投影，再对任意该范围内的 $n$ 用 Cauchy–Schwarz 及 (7)，得到 (1)，可取 $c_0=\eta/b$。无需假定有限体积的标度极限。
 
-在二幂横宽，按[周期柱热迹](../embedding/cover.md#纯虚偏移的同号双盖)及标准柱曲率的上界，$\operatorname{Tr} P^W\le C$。因而 $\dim E_W\le e^b C$。也可在[两种周期的热迹 (3)](../ising-iii/cone.md#正交与对角周期的热迹)的证明中直接使用有界柱曲率。
+在二幂横宽，按[周期柱热迹](../embedding/cover.md#纯虚偏移的同号双盖与立方绕数)及标准柱曲率的上界，$\operatorname{Tr} P^W\le C$。因而 $\dim E_W\le e^b C$。也可在[两种周期的热迹 (3)](../ising-iii/cone.md#正交与对角周期的热迹)的证明中直接使用有界柱曲率。
 
 ## 两种层内耦合
 

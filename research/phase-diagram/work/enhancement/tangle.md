@@ -48,7 +48,7 @@ $$
 $$
 这里及下文，任意固定 $\nu>0$ 付一个 $l^\nu$ 后，所用的全部固定标签及多项式个位置的高表上界可在共同事件上成立，舍去 $O_H(R^{-H})$，任意 $H$。理由为 $l\ge R^\alpha$，普通表有任意固定阶的矩估计，而倾斜密度至多 $L^{-p}$。$C_n$ 的增长保证在 $l/2$ 的归纳步每枚普通腿费用至多 $\sqrt{A_l}$，二枚组至多 $C\min(A_l,s_i B_l)$。删一根而使一个二枚组拆开至多损失 $D_l$，故得 (3)。
 
-取小 $\delta_1>0$ 使 $(1-\delta_1)(1+\epsilon)>1$，用[严格磁上幂](seal.md#结论)的 $\epsilon$。若 $z,z'$ 相距有界，$|z-\xi|\ge l^{1-\delta_1}$，且 $|z'-\eta|\ge l/8$，普通角二点 $C^\circ$ 给出
+取小 $\delta_1>0$ 使 $(1-\delta_1)(1+\epsilon)>1$，用[严格磁上幂](seal.md)的 $\epsilon$。若 $z,z'$ 相距有界，$|z-\xi|\ge l^{1-\delta_1}$，且 $|z'-\eta|\ge l/8$，普通角二点 $C^\circ$ 给出
 $$
   C^\circ_{\xi z} C^\circ_{z'\eta} F(P_{\xi,\eta})
                  \lesssim l^{-1-c+3\nu}D_l^2 U(P)

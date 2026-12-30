@@ -4,7 +4,7 @@
 
 ## 一致下界
 
-有限树上取零场铁磁单位球面模型，$N\ge3$，$\alpha=N/2$，每条无向边 $e$ 的耦合 $J_e\ge0$。用普通桥的[实际时间](../../traceaxis/active.md#普通链的绝对时间) $T_i$，令
+有限树上取零场铁磁单位球面模型，$N\ge3$，$\alpha=N/2$，每条无向边 $e$ 的耦合 $J_e\ge0$。用普通桥的[实际时间](../traceaxis/active.md#普通链的绝对时间) $T_i$，令
 $$
     V_{ij}=\alpha^{-1}\mathbb E(s_i\cdot s_j),\qquad
     V_t(i,j)=\int e^{-\sum_l t_lT_l}\,d\mu_{ij},\qquad

@@ -84,7 +84,7 @@ $$
 
 ## 追加一张表
 
-先固定任意 $D$。由[体积熵后的逐点预测](../concentration/dyadic.md#局部预测)及[四阶空间模量](../concentration/reconstruct.md#结论)，
+先固定任意 $D$。由[体积熵后的逐点预测](../concentration/dyadic.md#局部预测)及[四阶空间模量](../concentration/reconstruct.md)，
 $$
        \|m_t(x)\|_4\le C t^{\alpha/2}.
 $$

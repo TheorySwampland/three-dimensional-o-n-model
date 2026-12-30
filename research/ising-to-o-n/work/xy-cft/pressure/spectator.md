@@ -55,7 +55,7 @@ $$
 
 ## 近处的两枚同号腿
 
-取 $r\le c_0 l,\ l\le c_0 s$，$c_0$ 充分小。辅助点 $w$ 在距 $x$ 可比于 $l$ 的小立方体 $x+l e_1+Q_{\lfloor l/5\rfloor}$ 上均匀，记该平均为 $\operatorname{Av}_w$。记 $u,u'$ 为 $P^-$ 腿。以下上界在普通边及振幅进一步任意减弱时仍成立。由[同号裂腿](../amplitude/split.md#结论)、[保留一根外腿](holder.md#保留一根外腿的裂腿)与[增广图内的裂腿 (4)](ghost.md#增广图内的输入)，有
+取 $r\le c_0 l,\ l\le c_0 s$，$c_0$ 充分小。辅助点 $w$ 在距 $x$ 可比于 $l$ 的小立方体 $x+l e_1+Q_{\lfloor l/5\rfloor}$ 上均匀，记该平均为 $\operatorname{Av}_w$。记 $u,u'$ 为 $P^-$ 腿。以下上界在普通边及振幅进一步任意减弱时仍成立。由[同号裂腿](../amplitude/split.md#结论)、[保留一根外腿](holder.md#保留一根外腿的裂腿界)与[增广图内的裂腿 (4)](ghost.md#增广图内的输入)，有
 $$
 \begin{array}{ll}
  C(x+v)\lesssim W^2 d_s/d_r,&

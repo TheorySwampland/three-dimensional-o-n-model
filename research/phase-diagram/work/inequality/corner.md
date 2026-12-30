@@ -36,7 +36,7 @@ $$
          \frac{h_2}{h_1}=\frac{k-1}{k+n},\qquad
          \frac{h_3}{h_1}=\frac{(k-1)(k-2)}{(k+n)(k+n+1)}
 $$
-由[单幂球谐积分](../../../ising-to-o-n/work/continuity/series.md#球谐商的另一侧比较)得到。直接代入，
+由[单幂球谐积分](../../../ising-to-o-n/work/continuity/series.md)得到。直接代入，
 $$
     \frac{2+nt_H}{n+2}-u_H-\frac{(1-u_H)^2}{n}
        =\frac{n(2k+n-1)((n-3)k+(n-1)^2)}

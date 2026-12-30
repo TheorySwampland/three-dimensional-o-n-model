@@ -35,7 +35,7 @@ $$
                   \lesssim e_R^2+d_R .
        \quad}                                                       \tag{1}
 $$
-由[二点反射能量](../summable/laplacian.md#结论)和[体积窗的四阶和](../summable/window.md#结论)，在上述所有窗上取上确界后，仍对二进尺度可和。固定的复色线性组合也可用，例如 $P=\sqrt R\,z_p$，$z=s^1+\mathrm i s^2$。这是反射半范数的三角不等式。
+由[二点反射能量](../summable/laplacian.md#结论)和[体积窗的四阶和](../summable/window.md)，在上述所有窗上取上确界后，仍对二进尺度可和。固定的复色线性组合也可用，例如 $P=\sqrt R\,z_p$，$z=s^1+\mathrm i s^2$。这是反射半范数的三角不等式。
 
 ## 外点写成体积窗和小反射向量
 

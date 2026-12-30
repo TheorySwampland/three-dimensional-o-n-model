@@ -74,7 +74,7 @@ $$
 
 ## 高荷与有限横截面强度
 
-若 $T=\mathcal T_R$ 是无界纪录，同一自由柱中取[线性能量范围](../../lee/spectrum.md#结论) $R E_j\le C j$。式 (1) 在所有 $j\le q$ 的首态张成空间上同时给
+若 $T=\mathcal T_R$ 是无界纪录，同一自由柱中取[线性能量范围](../../lee/spectrum.md) $R E_j\le C j$。式 (1) 在所有 $j\le q$ 的首态张成空间上同时给
 $$
              \|M_f^k w\|\le [C a_R(k+q)^\theta]^k \|w\| ,
         \qquad q\le c T.

@@ -67,7 +67,7 @@ $$
        \qquad
        \delta_g\le\tau\sqrt{51\tau\,g^{\mathsf T}K g}=o(\tau).
 $$
-后者正是[平方亏损 (1)](../continuation/decay/one.md#结论)和半正定核的 Cauchy。具体地，$B_v(f,h)$ 记该文 $B_v(f)$ 的极化，则 $\delta_g=B_v(g,v)$，$B_v(v,v)=\tau^2$。故在任何带 $W=\eta Y_g$ 的联合极限中，[主项支配](level.md#联合极限)仍成立，主项位于 $W=V$。这里 $W$ 只记这个磁读数。
+后者正是[平方亏损 (1)](../continuation/decay/one.md)和半正定核的 Cauchy。具体地，$B_v(f,h)$ 记该文 $B_v(f)$ 的极化，则 $\delta_g=B_v(g,v)$，$B_v(v,v)=\tau^2$。故在任何带 $W=\eta Y_g$ 的联合极限中，[主项支配](level.md#联合极限)仍成立，主项位于 $W=V$。这里 $W$ 只记这个磁读数。
 
 钉住 $V=x\ne0$，沿 $x$ 取纵轴。正窗 $W$ 的横向投影 $W_\perp$ 在该条件律下有原点原子。它具有 $O(N-1)$ 对称性，且任一坐标的矩母函数没有虚轴外的零点。确实在格点钉住的图上，只需选横向为[实铁磁图的时间轴](../../continuity/cone-source.md#实铁磁图)，其余实场不限，沿非负窗使用锥定理。单横向读数为对称变量，有 Lee–Yang 根乘积和以其方差为参数的次高斯界。在两次极限中方差都收敛，故可在复紧集上传递，Hurwitz 保留无零区。
 

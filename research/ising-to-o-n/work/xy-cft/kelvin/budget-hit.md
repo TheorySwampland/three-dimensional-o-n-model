@@ -58,7 +58,7 @@ $$
        \quad}                                                       \tag{5}
 $$
 
-由[已有的相对低阶时间 (1)](../wire/low.md#结论)，第一项至多 $C z^{-\kappa}$，$z\ge1$，某个 $\kappa>0$，不需新的 (1)。固定 $K$ 时 $\Gamma_s/\Gamma_r\to K^\tau$。故若有 (3)，先选固定 $K$ 使第二项贡献的 $\Lambda(r)$ 系数小于 $1/4$，再选固定 $z$ 使第一项贡献也小于 $1/4$。则所有充分大的 $s$ 均有 $\Lambda(s)\le z+\Lambda(\lfloor s/K\rfloor)/2$。用有限多个小半径作起点得到 (2)。
+由[已有的相对低阶时间 (1)](../wire/low.md)，第一项至多 $C z^{-\kappa}$，$z\ge1$，某个 $\kappa>0$，不需新的 (1)。固定 $K$ 时 $\Gamma_s/\Gamma_r\to K^\tau$。故若有 (3)，先选固定 $K$ 使第二项贡献的 $\Lambda(r)$ 系数小于 $1/4$，再选固定 $z$ 使第一项贡献也小于 $1/4$。则所有充分大的 $s$ 均有 $\Lambda(s)\le z+\Lambda(\lfloor s/K\rfloor)/2$。用有限多个小半径作起点得到 (2)。
 
 ## 低阶矩足够时
 

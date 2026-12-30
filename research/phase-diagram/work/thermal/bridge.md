@@ -46,7 +46,7 @@ $$
 $$
                (p+R)/W,\qquad W=C^{p+1}\exp\left(C\sum_{i\in\pi} n_i\right).
 $$
-这是用[半径的单点下界](palm.md#带度数权的单、双轨迹)逐点算 $\prod_{i\in\pi} r_i^{c_i}$，对其余 $z$ 一致。图权中先验及场边常数不变。新旧未配对资料之间为单射，按每条边的末编号删除，并恢复中间点原来的空保留图即可。故
+这是用[半径的单点下界](palm.md#带度数权的单双轨迹)逐点算 $\prod_{i\in\pi} r_i^{c_i}$，对其余 $z$ 一致。图权中先验及场边常数不变。新旧未配对资料之间为单射，按每条边的末编号删除，并恢复中间点原来的空保留图即可。故
 $$
    \mathbb E\left[\mathbf1_E\frac{|u_x-u_y|^2}{(p+R)W}\right]
      \le\max_{v\sim v'}\mathbb E[(a_{vv'}+a_{v'v})|u_v-u_{v'}|^2].

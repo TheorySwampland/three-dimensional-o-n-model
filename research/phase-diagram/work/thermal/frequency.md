@@ -188,4 +188,4 @@ $$
      \quad}
 $$
 
-此前[共同连续模](../../../ising-to-o-n/work/uniform-phase-diagram/ordering/modulus.md#结论)的对数指数可取任意小于 $1/12$。本页没有对温度给定符号。$N\ge5$ 时，若要使用同一传递，仍须给出半径表随场的随机序或别的平均比较。
+此前[共同连续模](../../../ising-to-o-n/work/uniform-phase-diagram/ordering/modulus.md)的对数指数可取任意小于 $1/12$。本页没有对温度给定符号。$N\ge5$ 时，若要使用同一传递，仍须给出半径表随场的随机序或别的平均比较。

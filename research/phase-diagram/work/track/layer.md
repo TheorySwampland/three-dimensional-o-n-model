@@ -22,7 +22,7 @@
 
 正交过点面、半格面和面对角反射均为正。过边反射用[实 Gram](corner.md#交换四张角柱的接法)，过点反射给定分隔面。因而[分离解析图](../../../ising-to-o-n/work/ward/flux/chart.md)、[联合谱锥 (1)](../../../ising-to-o-n/work/ward/flux/cone.md#联合谱的下界)适用于所有有界局部读数，不限于活动角。该段只用两组固定支撑在不同格向的正传播、立方对称和局部读数稠密。原谱中由 $E\ge c|p|$ 出发，[两种法向](../../../ising-to-o-n/work/xy-cft/modular/tilt.md)、[低能改进](../../../ising-to-o-n/work/xy-cft/modular/sharp.md)及[向量动量](../../../ising-to-o-n/work/xy-cft/modular/vector.md)的换标和小能管域插值也保持。磁投影在这些步骤以后才使用。
 
-磁量取 $a_n=\sqrt{g_n}$，以一个非零非负探针的单色方差为一，归一常数与 $1/a_n$ 可比。由[普通相对幂](../enhancement/board.md#结论)及[三分量版](../loading/ratio.md)，沿任意列可用同一对 $1/2<d_-<d_+<3/4$ 使
+磁量取 $a_n=\sqrt{g_n}$，以一个非零非负探针的单色方差为一，归一常数与 $1/a_n$ 可比。由[普通相对幂](../enhancement/board.md)及[三分量版](../loading/ratio.md)，沿任意列可用同一对 $1/2<d_-<d_+<3/4$ 使
 $$
        (n/l)^{d_-}\lesssim a_l/a_n\lesssim(n/l)^{d_+}
                            \qquad(1\le l\le n).

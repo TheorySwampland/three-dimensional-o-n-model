@@ -62,7 +62,7 @@ $$
 
 ## 只平均桥的续路
 
-在 $\mathcal A_i$ 内，用[空带的局部均值 (2)](../stair/local.md#设置和结论)于 $G_{Q'}(i,x)/Q'_i$。零面取在高度 $x_1-\lfloor h/2\rfloor$，有界 $h$ 时直接用真点。取 $x$ 周围半径 $c h$ 的均匀格点概率 $a$，$c$ 充分小，置 $F=c_1 a/\sqrt{a_h}$，使 $G(F,F)\le1$。这里用了[磁盒和及轴值比较](../../large-charge/tensorhardy.md#轴值与盒内和)。除去可付任意负幂的例外，
+在 $\mathcal A_i$ 内，用[空带的局部均值 (2)](../stair/local.md#设置和结论)于 $G_{Q'}(i,x)/Q'_i$。零面取在高度 $x_1-\lfloor h/2\rfloor$，有界 $h$ 时直接用真点。取 $x$ 周围半径 $c h$ 的均匀格点概率 $a$，$c$ 充分小，置 $F=c_1 a/\sqrt{a_h}$，使 $G(F,F)\le1$。这里用了[磁盒和及轴值比较](../../large-charge/tensorhardy.md)。除去可付任意负幂的例外，
 $$
           G_{Q'}(i,x)\lesssim_* \sqrt{a_h}\,G_{Q'}(i,F)+R^{-M}.
 $$

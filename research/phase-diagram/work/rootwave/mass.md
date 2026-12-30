@@ -56,7 +56,7 @@ $$
 
 ## 选面时保留衰减系数
 
-先说明各分量数下的切面输入。$N\ge3$ 用[同场切面式 (6)](../../../ising-to-o-n/work/continuity/charge-mass.md#二在有垂直实场的切面与四点)。$N=2$ 时，任取把两点 $u,v$ 分开的有限点割 $S$，有
+先说明各分量数下的切面输入。$N\ge3$ 用[同场切面式 (6)](../../../ising-to-o-n/work/continuity/charge-mass.md)。$N=2$ 时，任取把两点 $u,v$ 分开的有限点割 $S$，有
 $$
         T_h(u,v)\le C\sum_{z\in S}T_h(u,z)T_h(z,v).
 $$

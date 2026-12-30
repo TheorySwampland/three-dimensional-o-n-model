@@ -10,7 +10,7 @@ $$
       Y=\frac{1+q\cdot y}2,\qquad
      Q=|\operatorname{proj}_{\{p,q\}^\perp}y|^2 .
 $$
-设 $K(t)$ 在 $[0,1]$ 上严格正、光滑、对数凹，有在此区间收敛的非负幂级数。特别地，可以取外部任意两端铁磁图在内积 $2t-1$ 的[有效角权](../../longitudinal-zero/terminal.md#定理)，由该文 (1)、(3) 即可。则在 $a_i,b_j>0$ 上，
+设 $K(t)$ 在 $[0,1]$ 上严格正、光滑、对数凹，有在此区间收敛的非负幂级数。特别地，可以取外部任意两端铁磁图在内积 $2t-1$ 的[有效角权](../../longitudinal-zero/terminal.md)，由该文 (1)、(3) 即可。则在 $a_i,b_j>0$ 上，
 $$
    \boxed{\quad
      \log\mathbb E\left[ Q K(t)

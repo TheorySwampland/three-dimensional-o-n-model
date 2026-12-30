@@ -56,7 +56,7 @@ $$
         \le C_a(H)^{1-\gamma}
               C_a(H+E)^{3\gamma/4} C_a(H-3E)^{\gamma/4}.
 $$
-在正常计费点，右侧三份角表的净荷绝对值分别为 $2,4,4$。用 Hölder 分别对原振幅积分，各自接回一张物理图。按指定配对[移回邻点腿](../../../ising-to-o-n/work/non-gaussianity/returnpath/offset.md#按指定配对移动一步)，处内自配可最后读，仍有至少相应净荷数的外接腿。由[二荷的分离费用 (2)](../../../ising-to-o-n/work/non-gaussianity/returnpath/slow.md#结论)，每处 $j\ge2$ 条外腿可取该侧分离半径的 $-j\lambda/2$ 次幂，允许损失任给小幂。合计衰减幂为
+在正常计费点，右侧三份角表的净荷绝对值分别为 $2,4,4$。用 Hölder 分别对原振幅积分，各自接回一张物理图。按指定配对[移回邻点腿](../../../ising-to-o-n/work/non-gaussianity/returnpath/offset.md#按指定配对移动一步)，处内自配可最后读，仍有至少相应净荷数的外接腿。由[二荷的分离费用 (2)](../../../ising-to-o-n/work/non-gaussianity/returnpath/slow.md)，每处 $j\ge2$ 条外腿可取该侧分离半径的 $-j\lambda/2$ 次幂，允许损失任给小幂。合计衰减幂为
 $$
                  \lambda(1+\gamma)=3 .
 $$

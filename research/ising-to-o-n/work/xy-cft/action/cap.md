@@ -4,7 +4,7 @@
 
 ## 区域和结论
 
-格步为一，尺度 $R\to\infty$，时间坐标为 $t$。取[普通二点幂上界](../../large-charge/magneticpower.md#结论)和[柱曲率幂上界](../intersect/stiff.md#从磁二点的严格幂次到正场刚度)的 $\eta,\delta>0$，缩小使二者小于 $1/2$，
+格步为一，尺度 $R\to\infty$，时间坐标为 $t$。取[普通二点幂上界](../../large-charge/magneticpower.md#结论)和[柱曲率幂上界](../intersect/stiff.md#从磁二点的严格幂次到正场刚度与柱曲率)的 $\eta,\delta>0$，缩小使二者小于 $1/2$，
 $$
      G(x)=\mathbb E(s_0\cdot s_x)\le C(1+|x|)^{-1-\eta},\qquad
                       \mathcal T_r\le Cr^{1-\delta}.

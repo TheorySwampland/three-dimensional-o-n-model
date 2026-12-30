@@ -41,7 +41,7 @@ $C_F$ 可以在 $I$ 上统一取值。更一般地，把左侧第二项改为 $1
 
 ### 转移谱的质量
 
-在层上令 $U$ 为层内作用的一半的指数乘子，$K$ 为所有跨层单边核的张量积，$T=U K U$ 为时间转移。$T$ 严格正、实对称、迹类，取实本征基。$F$ 和 $s$ 的层内归一化 Fourier 和的第 $j$ 个坐标记作乘子 $F_j,s_j$，各自除以层点数的平方根。与[坐标切片](../../../ising-to-o-n/work/phase-diagram/corner.md#两个端点给出一条直线)相同，对每对不同本征值 $a,b$ 及相应的本征向量，记
+在层上令 $U$ 为层内作用的一半的指数乘子，$K$ 为所有跨层单边核的张量积，$T=U K U$ 为时间转移。$T$ 严格正、实对称、迹类，取实本征基。$F$ 和 $s$ 的层内归一化 Fourier 和的第 $j$ 个坐标记作乘子 $F_j,s_j$，各自除以层点数的平方根。与[坐标切片](../../../ising-to-o-n/work/phase-diagram/corner.md#一两个端点给出一条直线)相同，对每对不同本征值 $a,b$ 及相应的本征向量，记
 $$
       z=2-2\cos q,\qquad
       \mu_{ab}=a/b+b/a-2,\qquad
@@ -83,7 +83,7 @@ $$
 $$
        D(k)=1/S(k)-1/S(0)-\lambda(k)/A_L
 $$
-非负且按三个 $\lambda_d$ 分别不减。因此 $D(k)\le D(\pi_*)$。另一方面，[全动量弦界 (1)](../../../ising-to-o-n/work/phase-diagram/corner.md#两个端点给出一条直线)给出 $D(k)\ge\lambda(k)D(\pi_*)/12$。为证 (1)，只须排除一列 $L\to\infty$、$\beta\to\beta_0\in I$ 使 $D(\pi_*)\to0$。
+非负且按三个 $\lambda_d$ 分别不减。因此 $D(k)\le D(\pi_*)$。另一方面，[全动量弦界 (1)](../../../ising-to-o-n/work/phase-diagram/corner.md#一两个端点给出一条直线)给出 $D(k)\ge\lambda(k)D(\pi_*)/12$。为证 (1)，只须排除一列 $L\to\infty$、$\beta\to\beta_0\in I$ 使 $D(\pi_*)\to0$。
 
 取相应子列，令局部律收敛，$A_L\to A>0$，$1/S(0)\to a\ge0$。则在离开零频的每个紧集上一致有
 $$

@@ -69,7 +69,7 @@ $$
 
 ## 层宽与幅度的关系
 
-取 $\sigma=2/33$。由[齐次幂界](../skew/potential.md#结论)和[周期平板](../cascade/surface.md#周期地放置薄层)，$L_t(h)\lesssim(h l)^\sigma$。$hl$ 大时也可由振幅有界直接得出。结合 (1) 及 $b\gtrsim R^{-1-\eta}$ 得
+取 $\sigma=2/33$。由[齐次幂界](../skew/potential.md)和[周期平板](../cascade/surface.md#周期地放置薄层)，$L_t(h)\lesssim(h l)^\sigma$。$hl$ 大时也可由振幅有界直接得出。结合 (1) 及 $b\gtrsim R^{-1-\eta}$ 得
 $$
      \boxed{\qquad
        t^{(1-\sigma)u+\sigma-(7+3\sigma)\eta}

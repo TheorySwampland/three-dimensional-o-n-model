@@ -52,7 +52,7 @@ $$
                       \Pi_F(B_{D_{\mathbf j}-u})\,du .
              \quad}                                                \tag{3}
 $$
-事实上在 $I=\varnothing$ 的部分，根附近有半径 $L$ 的完整报告。由[匹配梯度的局域化](../separated/palm.md#从单环取得此版本)，可将 $B_{D_{\mathbf j}-u}$ 换为 $B_\infty$，在 (1) 中代价为 $O_k(m^{-k})$，任意 $k$ 可取。具体地，在半径 $cL$ 内用共同的局部比较，最外端的点数和速度代价至多 $m$ 的固定幂，因 $L=m^\epsilon$ 故可吸收。[二幂尾](../separated/spectrum.md#对有尾部变量的展开)亦可按 (1) 求和。内区体积的有号和恰为
+事实上在 $I=\varnothing$ 的部分，根附近有半径 $L$ 的完整报告。由[匹配梯度的局域化](../separated/palm.md#从单环取得此版本)，可将 $B_{D_{\mathbf j}-u}$ 换为 $B_\infty$，在 (1) 中代价为 $O_k(m^{-k})$，任意 $k$ 可取。具体地，在半径 $cL$ 内用共同的局部比较，最外端的点数和速度代价至多 $m$ 的固定幂，因 $L=m^\epsilon$ 故可吸收。[二幂尾](../separated/spectrum.md)亦可按 (1) 求和。内区体积的有号和恰为
 $$
            \prod_{i=1}^3 ((2m-2L)-(m-2L))=m^3 .
 $$

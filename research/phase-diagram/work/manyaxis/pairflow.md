@@ -84,7 +84,7 @@ $$
 $$
 （导数关于 $y_i$）。在固定图上 $\mathcal L$ 的紧支光滑像稠密于零均值子空间。确实 $d_i$ 光滑、有正下界且有界。若 $g\in L^2(\mu)$ 正交于像，局部椭圆正则性给 $\mathcal Lg=0$ 的光滑版本。在半径 $2r$ 球内取截断，测以 $g$ 乘截断平方，得半径 $r$ 球内的梯度能量至多 $C r^{-2}\mu g^2$，故为常数。现在用逼近 $F-\mu F$ 的像、一次分部及 Cauchy 即得 (4)。这也说明只在所需读数的线性解逼近上有 (3) 就够。
 
-在三维最近邻 $m_*(\beta)=0$ 的充分大偶周期上，[无迹二次场](../../../ising-to-o-n/work/large-charge/tensorpressure.md#定理)和 Jensen 给
+在三维最近邻 $m_*(\beta)=0$ 的充分大偶周期上，[无迹二次场](../../../ising-to-o-n/work/large-charge/tensorpressure.md)和 Jensen 给
 $$
          \|\sqrt{B_*}\|_q\le \|Z\|_q
                                \le C q n^{2/3}\qquad(q\ge2).

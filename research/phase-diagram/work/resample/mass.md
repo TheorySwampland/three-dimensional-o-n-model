@@ -90,7 +90,7 @@ $$
 
 ### 发散集之外
 
-当 $\beta\notin\mathcal D_N$，$G$ 有指数尾，见[可和处的周期极限](../../../ising-to-o-n/work/continuity/cut.md)及[指数长度 (1)](../disorder/gap.md#把转角全部放在弱场带内)，$N=2$ 用[自由与周期阈值](../../input/README.md#阈值重合与排除重入)所列的 XY 结论。由 (6)，$\nu(r_0 r_x C^r(0,x))=a G(x)/N$。Markov 不等式配合 (4) 及可和性给 (2)。若 (1) 成立，按 DLR 对外边界取混合并用自由盒二点不超过全格值，即与 (2) 矛盾。
+当 $\beta\notin\mathcal D_N$，$G$ 有指数尾，见[可和处的周期极限](../../../ising-to-o-n/work/continuity/cut.md)及[指数长度 (1)](../disorder/gap.md#把转角全部放在弱场带内)，$N=2$ 用[自由与周期阈值](../../input/README.md)所列的 XY 结论。由 (6)，$\nu(r_0 r_x C^r(0,x))=a G(x)/N$。Markov 不等式配合 (4) 及可和性给 (2)。若 (1) 成立，按 DLR 对外边界取混合并用自由盒二点不超过全格值，即与 (2) 矛盾。
 
 ## 小窗代价和任意边界
 

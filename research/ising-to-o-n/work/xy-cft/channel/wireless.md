@@ -58,7 +58,7 @@ $$
                       \sup_n E_\pi e^{L F^2}<\infty
                                 \quad\text{对每个固定 }L>0.        \tag{5}
 $$
-由[实复磁窗比较](thermal.md)，任一固定 $u$ 下 $\log E_\pi e^{u F}$ 与原值相差 $o(1)$。原值由[正窗的严格次二次](../arm/power.md)至多 $C u^{2-\epsilon}$，$u\ge1$。对改变后的图，依据[单方向 Lee–Yang 乘积](../../os/gaussian.md#lee–yang-的单方向约束)，$u^{-2}\log E_\pi e^{u F}$ 在实正轴不增。先选足够大的固定 $u_0$ 再取 $n$ 大，故对所有 $u\ge u_0$ 同时有 $\log E_\pi e^{u F}\le u^2/(8L)$，Chernoff 即给 (5)。有界 $n$ 用模界。
+由[实复磁窗比较](thermal.md)，任一固定 $u$ 下 $\log E_\pi e^{u F}$ 与原值相差 $o(1)$。原值由[正窗的严格次二次](../arm/power.md)至多 $C u^{2-\epsilon}$，$u\ge1$。对改变后的图，依据[单方向 Lee–Yang 乘积](../../os/gaussian.md#leeyang-的单方向约束)，$u^{-2}\log E_\pi e^{u F}$ 在实正轴不增。先选足够大的固定 $u_0$ 再取 $n$ 大，故对所有 $u\ge u_0$ 同时有 $\log E_\pi e^{u F}\le u^2/(8L)$，Chernoff 即给 (5)。有界 $n$ 用模界。
 
 在两份图的不交并上，用非负对称矩阵 $J$ 连接两份 $C$，两侧交换块分别取恒等阵或 $P$，其余行列置零。则 $\|J\|\le1$，按同场重叠的记号 $O_J=O$ 或 $O_P$，均值零。记 $K_t$ 为在 $e^{t O_J}$ 权下的第一分量二点除以 $X_n$，$\lambda_t=\|K_t\|$，$P_0(t)=\log E e^{t O_J}$。对 $0\le t\le T'$，由[首次新增键及大特征值 (2)–(5)](overlap.md#第一次用新增边)，
 $$
